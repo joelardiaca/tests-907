@@ -327,4 +327,36 @@ Pendent (passos 2–4): estadístiques per persona i dispositiu. Pla: desament l
 amb prefix propi, perquè totes les webs `*.github.io` comparteixen origen) i sincronització amb un
 Google Sheets del compte personal de l'usuari mitjançant un Apps Script publicat com a aplicació
 web (àlies + PIN, llista blanca d'usuaris). Cal preguntar si volen la vista comparativa entre
-tots dos i el botó «notifica un error».
+tots dos i el botó «notifica un error»: **resposta (2026-12-18): no cal cap dels dos.**
+
+## Publicació de la web, pas 2: historial i estadístiques (2026-12-18)
+
+- `assets/app/historial.js`: cada test acabat (test, simulacre o repàs) es desa a `localStorage`.
+  Amb àlies i PIN, es sincronitza amb el full de càlcul: el servidor mana, i els tests fets sense
+  connexió queden pendents fins que es poden enviar. En entrar, els tests fets abans d'identificar-se
+  en aquell dispositiu es poden afegir al compte.
+- Pàgina `estadistiques.qmd` (menú «Estadístiques») amb el resum, l'evolució de la nota, les
+  preguntes per repassar (la darrera resposta va ser un error o un blanc), on encertes i on falles
+  (per bloc, tema, dificultat i tipus, amb les preguntes vistes de cada grup) i l'historial.
+  La línia «Desat a l'historial…» surt als resultats de cada test.
+- Servidor: `_apps-script/Codi.gs`, amb els fulls `usuaris` (llista blanca: àlies i PIN) i
+  `tests`. Bloqueja un àlies 15 minuts després de 5 intents fallits i només deixa passar camps
+  validats (no hi pot arribar cap fórmula). Instruccions: `_apps-script/README.md`.
+- `config.js` encara té l'URL buida: fins al pas 4, l'historial es desa només al navegador.
+- `prova_web.R`: 72 proves superades, entre elles l'historial amb un servidor simulat que executa
+  `processa()` de `Codi.gs`.
+
+Pendent: pas 3 (l'usuari crea el full i publica l'script) i pas 4 (posar l'URL a
+`assets/app/config.js`, renderitzar, provar-ho contra el servidor real i fer push).
+
+## Publicació de la web, passos 3 i 4 (2026-12-18)
+
+- Pas 3 (usuari): full «Tests 907 · historial» al compte personal, Apps Script `tests-907` amb
+  `Codi.gs`, `configura` executada, usuaris donats d'alta i aplicació web publicada.
+- Pas 4: l'URL és a `assets/app/config.js`. Comprovat: el GET torna `{"ok":true,…}`, i una
+  petició buida des de la web oberta amb `file://` arriba al servidor i torna la resposta (no
+  hi ha problema de CORS; a github.io serà igual). `prova_web.R` no toca mai el full real: força
+  l'URL buida i, a la secció [10], fa servir el servidor simulat. 73 proves superades.
+- Falta la prova amb un àlies i un PIN reals, que la fa l'usuari: entrar a Estadístiques, fer
+  un test, veure'n la fila al full `tests` i entrar des del mòbil.
+- Si es canvia `Codi.gs`: Implementar → Gestionar implementaciones → versió nova (es manté l'URL).

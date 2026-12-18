@@ -78,6 +78,15 @@ Les preguntes poden contenir errors. En cas de dubte, preval la normativa vigent
 
 ## Dades
 
-La web no desa res entre visites ni envia dades enlloc. Només es guarda el test en
-curs a la pestanya del navegador, perquè no es perdi si es recarrega la pàgina;
-s'esborra en tancar la pestanya.
+Quan acabes un test o un simulacre, el resultat es desa a l'historial, que es veu a
+[Estadístiques](estadistiques.qmd): evolució de la nota, encerts per bloc, tema i dificultat,
+i les preguntes que vas fallar o deixar en blanc, per repassar-les.
+
+- **Sense identificar-te**, l'historial només es desa en aquest navegador.
+- **Amb l'àlies i el PIN**, es desa també en un full de càlcul de Google del propietari de la
+  web, i el pots veure des de qualsevol dispositiu. El propietari del full també el pot veure.
+  Només s'hi desen l'àlies i els resultats (quines preguntes has encertat, fallat o deixat en
+  blanc, la nota i el temps), cap altra dada.
+
+El test en curs es guarda a la pestanya del navegador, perquè no es perdi si es recarrega la
+pàgina; s'esborra en tancar la pestanya.

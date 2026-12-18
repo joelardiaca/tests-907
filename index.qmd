@@ -14,6 +14,9 @@ la dificultat i el nombre de preguntes. Correcció pregunta a pregunta o al fina
 **[Simulacre](simulacre.qmd)**: 25 preguntes de la part comuna, 30 de la part específica
 i 45 de supòsits pràctics, qualificades amb la fórmula de la convocatòria.
 
+**[Estadístiques](estadistiques.qmd)**: el teu historial, l'evolució de la nota, on
+encertes i on falles, i tests de repàs amb les preguntes fallades.
+
 **[Temari](temari.qmd)**: els 85 temes, agrupats per blocs, amb el nombre de preguntes
 de cada tema.
 :::

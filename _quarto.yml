@@ -7,6 +7,7 @@ project:
     - index.qmd
     - test.qmd
     - simulacre.qmd
+    - estadistiques.qmd
     - temari.qmd
     - com-funciona.qmd
   resources:
@@ -31,6 +32,8 @@ website:
         text: Fes un test
       - href: simulacre.qmd
         text: Simulacre
+      - href: estadistiques.qmd
+        text: Estadístiques
       - href: temari.qmd
         text: Temari
       - href: com-funciona.qmd

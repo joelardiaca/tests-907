@@ -1,0 +1,14 @@
+---
+title: "Estadístiques"
+description: "El teu historial: evolució de la nota, punts forts i febles, i preguntes per repassar."
+---
+
+```{=html}
+<link rel="stylesheet" href="assets/app/quiz.css">
+<div id="stats-app"><p>Carregant l’historial…</p></div>
+<script src="dades/banc.js"></script>
+<script src="assets/app/config.js"></script>
+<script src="assets/app/historial.js"></script>
+<script src="assets/app/quiz-core.js"></script>
+<script src="assets/app/estadistiques.js"></script>
+```

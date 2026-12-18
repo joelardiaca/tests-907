@@ -1,6 +1,6 @@
 # Estat del banc de preguntes
 
-Generat automàticament per `scripts/construir_banc.R` el 2026-12-18 20:44. No l'editeu a mà:
+Generat automàticament per `scripts/construir_banc.R` el 2026-12-18 21:36. No l'editeu a mà:
 les notes de seguiment van a `banc/REGISTRE.md`.
 
 - Total: **1490** preguntes (objectiu inicial: 50 per tema, 4250 en total).

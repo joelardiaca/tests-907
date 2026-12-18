@@ -2,8 +2,8 @@
  * Una mateixa aplicació per a dues pàgines, segons data-mode del contenidor:
  *   data-mode="test"       test a mida
  *   data-mode="simulacre"  simulacre amb el format oficial
- * No es desa res entre visites: només el test en curs, a sessionStorage,
- * perquè no es perdi si es recarrega la pàgina (s'esborra en tancar la pestanya).
+ * El test en curs es desa a sessionStorage, perquè no es perdi si es recarrega la pàgina
+ * (s'esborra en tancar la pestanya). Els tests acabats van a l'historial (assets/app/historial.js).
  */
 (function () {
   "use strict";
@@ -409,6 +409,7 @@
     state = {
       mode: opts.mode, cfg: opts.cfg, items: opts.items, i: 0,
       immediata: opts.immediata, pen: opts.pen, parts: opts.parts,
+      tipus: opts.tipus || null, // "repas": preguntes fallades d'abans
       inici: Date.now(), limit: opts.minuts ? Date.now() + opts.minuts * 60000 : null,
       fi: null, acabat: false
     };
@@ -612,9 +613,51 @@
     state.fi = Date.now();
     state.perTemps = !!perTemps;
     atura();
+    registraResultat();
     desa();
     renderResultats();
     puja();
+  }
+
+  // ---- Historial ---------------------------------------------------------------------
+  const arrod = function (x) { return x === null || x === undefined ? null : Math.round(x * 1000) / 1000; };
+  function registraResultat() {
+    if (!window.Historial || state.idRegistre) return;
+    const r = C.puntua(state.items, perId, state.pen);
+    const respostes = {};
+    state.items.forEach(function (it) {
+      respostes[it.id] = { encert: "+", error: "x", blanc: "-" }[C.estat(it, perId[it.id])];
+    });
+    const q = qualificacio(state.items);
+    state.idRegistre = window.Historial.registra({
+      data: new Date(state.inici).toISOString(), mode: state.tipus || state.mode,
+      n: r.n, encerts: r.encerts, errors: r.errors, blancs: r.blancs, penalitzacio: state.pen,
+      neta: arrod(r.neta), nota: arrod(r.nota),
+      punts: q ? arrod(q.total) : null, punts_max: q ? q.PT : null, apte: q ? q.apte : null,
+      durada_s: Math.round(((state.fi || Date.now()) - state.inici) / 1000), respostes: respostes
+    });
+  }
+  // Línia «desat a l'historial» dels resultats; si cal, l'envia al full de càlcul.
+  function estatDesat() {
+    const el = $(".qz-desat");
+    if (!el || !window.Historial || !state.idRegistre) return;
+    const e = window.Historial.estat();
+    const enllac = ' <a href="estadistiques.html">Estadístiques</a>';
+    if (!e.perfil) {
+      el.innerHTML = "Desat a l’historial d’aquest dispositiu." + enllac +
+        (e.configurat ? " · Identifica’t per veure’l també des dels altres dispositius." : "");
+      return;
+    }
+    const nom = "<strong>" + esc(e.perfil.alias) + "</strong>";
+    if (e.pendents.indexOf(state.idRegistre) < 0) { el.innerHTML = "✓ Desat a l’historial de " + nom + "." + enllac; return; }
+    el.innerHTML = "Desant a l’historial de " + nom + "…";
+    const id = state.idRegistre;
+    window.Historial.sincronitza().then(function () {
+      if (!state || state.idRegistre !== id || !document.body.contains(el)) return;
+      const pendent = window.Historial.estat().pendents.indexOf(id) >= 0;
+      el.innerHTML = (pendent ? "Desat en aquest dispositiu; s’enviarà a l’historial de " + nom + " quan hi hagi connexió." :
+        "✓ Desat a l’historial de " + nom + ".") + enllac;
+    });
   }
 
   // Tecles
@@ -662,6 +705,22 @@
       '<th class="text-end">Nota</th><th>Repartiment</th></tr></thead><tbody>' + files + '</tbody></table></div>';
   }
 
+  function qualificacio(items) {
+    if (!state.parts) return null;
+    const qualif = { total: 0, apte: true, PT: 0, files: [] };
+    state.parts.forEach(function (p) {
+      const its = items.filter(function (x) { return x.part === p.id; });
+      const rp = C.puntua(its, perId, 0.25);
+      const Q = C.qualificaPart(rp.encerts, rp.errors, its.length, p.P);
+      qualif.total += Q;
+      qualif.PT += p.P;
+      if (Q < p.minim) qualif.apte = false;
+      qualif.files.push({ p: p, n: its.length, r: rp, Q: Q });
+    });
+    if (qualif.total < qualif.PT / 2) qualif.apte = false;
+    return qualif;
+  }
+
   function renderResultats() {
     atura();
     const items = state.items;
@@ -669,20 +728,7 @@
     const durada = ((state.fi || Date.now()) - state.inici) / 1000;
 
     // Simulacre: qualificació oficial per parts
-    let qualif = null;
-    if (state.parts) {
-      qualif = { total: 0, apte: true, PT: 0, files: [] };
-      state.parts.forEach(function (p) {
-        const its = items.filter(function (x) { return x.part === p.id; });
-        const rp = C.puntua(its, perId, 0.25);
-        const Q = C.qualificaPart(rp.encerts, rp.errors, its.length, p.P);
-        qualif.total += Q;
-        qualif.PT += p.P;
-        if (Q < p.minim) qualif.apte = false;
-        qualif.files.push({ p: p, n: its.length, r: rp, Q: Q });
-      });
-      if (qualif.total < qualif.PT / 2) qualif.apte = false;
-    }
+    const qualif = qualificacio(items);
 
     let tiles =
       '<div class="qz-tiles">' +
@@ -767,10 +813,11 @@
       '<div class="qz-revisio">' + items.map(revisioHtml).join("") + '</div></section>';
 
     root.innerHTML = '<div class="qz-resultats">' +
-      '<section class="qz-card"><h2 class="qz-h">Resultats</h2>' + tiles + '</section>' +
+      '<section class="qz-card"><h2 class="qz-h">Resultats</h2>' + tiles + '<p class="qz-desat"></p></section>' +
       simulacre + accions + desg + revisio + accions + '</div>';
 
     matematiques($(".qz-revisio"));
+    estatDesat();
 
     root.querySelectorAll("[data-pestanya]").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -801,7 +848,7 @@
         if (b.dataset.accio === "repeteix") {
           const qs = items.filter(function (x) { return C.estat(x, perId[x.id]) !== "encert"; }).map(function (x) { return perId[x.id]; });
           iniciaRunner({
-            mode: state.mode, cfg: state.cfg, items: C.preparaItems(C.barreja(qs), true),
+            mode: state.mode, tipus: "repas", cfg: state.cfg, items: C.preparaItems(C.barreja(qs), true),
             immediata: state.mode === "simulacre" ? true : state.immediata, pen: state.pen, minuts: null, parts: null
           });
         } else if (b.dataset.accio === "nou") {
@@ -854,5 +901,15 @@
   try { ultimaCfg = JSON.parse(sessionStorage.getItem(CLAU + ":cfg")); } catch (e) { ultimaCfg = null; }
   if (MODE === "test" && ultimaCfg && !Array.isArray(ultimaCfg.temes)) ultimaCfg = null;
   if (MODE === "simulacre" && ultimaCfg && !ultimaCfg.mida) ultimaCfg = null;
-  if (MODE === "simulacre") renderConfigSimulacre(); else renderConfigTest();
+  // Test de repàs enviat des de la pàgina d'estadístiques (llista d'ids a sessionStorage)
+  let repas = null;
+  try { repas = JSON.parse(sessionStorage.getItem("web-tests-907:repas")); } catch (e) { repas = null; }
+  try { sessionStorage.removeItem("web-tests-907:repas"); } catch (e) { /* res */ }
+  const qsRepas = MODE === "test" && Array.isArray(repas) ? repas.map(function (id) { return perId[id]; }).filter(Boolean) : [];
+  if (qsRepas.length) {
+    iniciaRunner({
+      mode: "test", tipus: "repas", cfg: ultimaCfg || cfgPerDefecte(), items: C.preparaItems(C.barreja(qsRepas), true),
+      immediata: true, pen: PEN_DEFECTE, minuts: null, parts: null
+    });
+  } else if (MODE === "simulacre") renderConfigSimulacre(); else renderConfigTest();
 })();

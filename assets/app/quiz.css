@@ -1,5 +1,5 @@
 /* Aplicació de tests. Colors d'estat amb icona i etiqueta (mai només el color). */
-#quiz-app {
+#quiz-app, #stats-app {
   --qz-bordeus: #6D071A;
   --qz-bordeus-clar: #f6e9eb;
   --qz-vora: #dee2e6;
@@ -24,7 +24,7 @@
   margin-bottom: 1rem;
   background: #fff;
 }
-#quiz-app h2.qz-h {
+#quiz-app h2.qz-h, #stats-app h2.qz-h {
   font-size: 1.15rem;
   border-bottom: none;
   margin: 0 0 0.75rem;
@@ -272,3 +272,32 @@
   scrollbar-color: rgba(109, 7, 26, 0.45) transparent;
 }
 .katex-display.qz-desplaca.qz-final { -webkit-mask-image: none; mask-image: none; }
+
+/* ---- Historial i estadístiques (estadistiques.js) ------------------------------ */
+.qz-desat { margin: 0.75rem 0 0; font-size: 0.9rem; color: var(--qz-text2); }
+.st-camps { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.5rem 0.75rem; margin: 0.5rem 0; }
+.st-camps label { display: flex; flex-direction: column; gap: 0.2rem; font-weight: 600; font-size: 0.9rem; }
+.st-camps .form-control { width: 12rem; max-width: 100%; }
+.st-missatge { margin: 0.75rem 0 0; padding: 0.5rem 0.75rem; }
+.st-sync { margin-bottom: 0.5rem; }
+.st-pendent { font-size: 0.8rem; color: var(--qz-text2); }
+.st-historial td { white-space: nowrap; }
+.st-camp { display: inline-flex; align-items: center; gap: 0.4rem; }
+.st-fila-nom { display: none; }
+.st-grafic { position: relative; }
+.st-grafic svg { display: block; width: 100%; height: auto; touch-action: pan-y; }
+.st-eix { font-size: 12px; fill: var(--qz-text2); font-variant-numeric: tabular-nums; }
+.st-tooltip {
+  position: absolute; pointer-events: none; z-index: 2;
+  transform: translate(-50%, calc(-100% - 12px));
+  background: #fff; border: 1px solid var(--qz-vora); border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  padding: 0.35rem 0.6rem; font-size: 0.85rem; line-height: 1.35; white-space: nowrap;
+}
+@media (max-width: 576px) {
+  .st-camps label, .st-camps .form-control { width: 100%; }
+  .st-desg .st-nom { display: none; }
+  .st-desg .st-fila-nom { display: table-row; }
+  .st-desg .st-fila-nom td { border-bottom: 0; padding-bottom: 0; font-weight: 600; }
+  .st-camps .btn { width: 100%; }
+}

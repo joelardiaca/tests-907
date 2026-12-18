@@ -32,7 +32,8 @@ el render s'atura i els llista. Quarto troba l'R amb `_environment` (`QUARTO_R`)
 | `scripts/construir_banc.R` | Valida el banc i genera `dades/banc.js` i `_generat/*.md`. |
 | `scripts/prova_web.R` | Proves de cap a cap amb Edge/Chrome sense finestra (chromote). |
 | `scripts/importar_*.R`, `scripts/crear_temes.R` | Importacions d'una sola vegada. |
-| `assets/app/` | Aplicació (JS sense dependències) i estils. |
+| `assets/app/` | Aplicació (JS sense dependències) i estils: `quiz-core.js` (càlculs), `quiz-ui.js` (tests i simulacres), `formules.js` (fórmules al mòbil), `historial.js` (historial i sincronització), `estadistiques.js` (pàgina d'estadístiques), `config.js` (URL de sincronització). |
+| `_apps-script/` | Servidor de l'historial (Google Apps Script sobre un full de càlcul) i instruccions per posar-lo en marxa. No es publica a la web. |
 | `assets/vendor/katex/` | KaTeX 0.19.1 local (llicència MIT). |
 | `docs/` | Web generada (llesta per a GitHub Pages des de `docs/`). |
 
@@ -88,8 +89,18 @@ llargues fora de `\text{...}` (no es poden partir).
 "/c/Program Files/R/R-4.5.2/bin/Rscript.exe" scripts/prova_web.R [carpeta_captures]
 ```
 
-Inclou les comprovacions de publicació (noindex a totes les pàgines, `docs/.nojekyll`) i de
-mòbil (cap pàgina més ampla que la pantalla a 390 px).
+Inclou les comprovacions de publicació (noindex a totes les pàgines, `docs/.nojekyll`), de
+mòbil (cap pàgina més ampla que la pantalla a 390 px) i de l'historial: sense sincronització,
+i amb un servidor simulat que executa la lògica real de `_apps-script/Codi.gs` sobre un full en
+memòria (àlies i PIN, tests pendents sense connexió, un segon dispositiu, repàs, bloqueig
+després d'intents fallits).
+
+## Historial i estadístiques
+
+Cada test acabat es desa al navegador (`localStorage`, claus `web-tests-907:…`). Si
+`assets/app/config.js` té l'URL de l'Apps Script i la persona entra amb àlies i PIN a
+*Estadístiques*, l'historial es desa també al full de càlcul i es veu des de qualsevol
+dispositiu. Posada en marxa del full: `_apps-script/README.md`.
 
 ## Publicació
 

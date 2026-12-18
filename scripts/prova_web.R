@@ -47,6 +47,10 @@ b$Runtime$exceptionThrown(callback_ = function(m) {
   errors_js <<- c(errors_js, m$exceptionDetails$exception$description)
 })
 
+# Les proves no toquen mai el full de càlcul real: sense URL de sincronització (la secció [10]
+# hi posa després un servidor simulat).
+invisible(b$Page$addScriptToEvaluateOnNewDocument(source = "window.TESTS907_CONFIG = { urlSincronitzacio: '' };"))
+
 # ---------------------------------------------------------------------------
 cat("\n[1] Nucli (QuizCore) a test.html\n")
 obre("test.html")
@@ -205,6 +209,10 @@ captura("06_inici.png")
 
 # ---------------------------------------------------------------------------
 cat("\n[8] Publicació\n")
+url_sync <- regmatches(paste(readLines("docs/assets/app/config.js", warn = FALSE), collapse = "\n"),
+                       regexpr('urlSincronitzacio: "[^"]*"', paste(readLines("docs/assets/app/config.js", warn = FALSE), collapse = "\n")))
+comprova(grepl('^urlSincronitzacio: "(https://script\\.google\\.com/macros/s/[A-Za-z0-9_-]+/exec)?"$', url_sync),
+         "config.js: URL de sincronització buida o d'Apps Script (/exec)")
 pagines <- list.files("docs", pattern = "\\.html$", full.names = TRUE)
 noindex <- vapply(pagines, function(p) any(grepl('name="robots" content="noindex, nofollow"', readLines(p, warn = FALSE), fixed = TRUE)), logical(1))
 comprova(all(noindex), sprintf("totes les pàgines porten noindex (%d de %d)", sum(noindex), length(pagines)))
@@ -234,6 +242,128 @@ js("sessionStorage.clear()"); obre("simulacre.html")
 js("document.querySelector('#mida-reduit').click()"); js("document.querySelector('.qz-config button[type=submit]').click()"); Sys.sleep(0.4)
 js("window.confirm = () => true"); js("document.querySelector('[data-accio=finalitza]').click()"); Sys.sleep(0.6)
 comprova(js("document.documentElement.scrollWidth <= window.innerWidth + 1"), "sense desbordament horitzontal al mòbil: resultats del simulacre")
+
+# ---------------------------------------------------------------------------
+cat("\n[10] Historial i estadístiques\n")
+espera <- function(cond, max = 10) {
+  t0 <- Sys.time()
+  repeat {
+    if (isTRUE(js(cond))) return(TRUE)
+    if (difftime(Sys.time(), t0, units = "secs") > max) return(FALSE)
+    Sys.sleep(0.15)
+  }
+}
+# test de n preguntes respost amb la primera opció; `abans` s'executa abans de finalitzar
+fes_test <- function(n, abans = "") {
+  obre("test.html"); js("sessionStorage.clear()"); obre("test.html")
+  js(sprintf("(function(){ const i = document.querySelector('[data-camp=n]'); i.value = %d; i.dispatchEvent(new Event('input', {bubbles:true})); })()", n))
+  js("document.querySelector('[data-accio=comenca]').click()"); Sys.sleep(0.2)
+  for (k in seq_len(n)) {
+    js("document.querySelector('input[name=opcio]').click()")
+    js("document.querySelector('[data-accio=comprova]').click()")
+    if (k < n) js("document.querySelector('[data-accio=seguent]').click()")
+  }
+  if (nzchar(abans)) js(abans)
+  js("window.confirm = () => true; document.querySelector('[data-accio=finalitza]').click()"); Sys.sleep(0.3)
+}
+desat <- function() js("(document.querySelector('.qz-desat') || {}).textContent || ''")
+entra <- function(alias, pin) {
+  js(sprintf("(function(){ const f = document.querySelector('.st-entra'); f.alias.value = %s; f.pin.value = %s;
+              window.confirm = () => true; f.requestSubmit(); })()",
+             jsonlite::toJSON(alias, auto_unbox = TRUE), jsonlite::toJSON(pin, auto_unbox = TRUE)))
+}
+n_servidor <- function() js("JSON.parse(localStorage.getItem('mock-servidor') || '{\"files\":[]}').files.length")
+
+# Sense sincronització configurada: tot queda al navegador
+obre("index.html"); js("localStorage.clear()")
+fes_test(4)
+comprova(grepl("aquest dispositiu", desat()), "en acabar un test, es desa a l'historial del dispositiu")
+obre("estadistiques.html")
+comprova(js("document.querySelectorAll('.st-historial tbody tr').length") == 1, "estadístiques: el test surt a l'historial")
+comprova(js("document.querySelectorAll('[data-grafic] circle').length") == 1, "estadístiques: un punt al gràfic d'evolució")
+comprova(js("!document.querySelector('.st-entra')"), "sense sincronització configurada no es demana l'àlies")
+
+# Servidor simulat: la lògica real de _apps-script/Codi.gs sobre un full en memòria (a localStorage)
+codi <- paste(readLines("_apps-script/Codi.gs", encoding = "UTF-8", warn = FALSE), collapse = "\n")
+simulat <- paste0("window.TESTS907_CONFIG = { urlSincronitzacio: 'https://servidor.simulat/exec' };\n", codi, "\n",
+"(function () {
+  const K = 'mock-servidor';
+  const llegeix = () => JSON.parse(localStorage.getItem(K) || '{\"files\":[],\"intents\":{}}');
+  const desa = (s) => localStorage.setItem(K, JSON.stringify(s));
+  const magatzem = {
+    usuaris: () => [{ alias: 'Prova', pin: '1234' }, { alias: 'company', pin: '0042' }],
+    tests: (a) => llegeix().files.filter((f) => f[1] === a).map(filaAObjecte),
+    afegeix: (ts) => { const s = llegeix(); s.files = s.files.concat(ts.map(objecteAFila)); desa(s); },
+    intents: (a) => llegeix().intents[a] || null,
+    posaIntents: (a, v) => { const s = llegeix(); if (v) s.intents[a] = v; else delete s.intents[a]; desa(s); }
+  };
+  window.fetch = function (url, opts) {
+    if (window.__senseXarxa) return Promise.reject(new TypeError('Failed to fetch'));
+    const res = JSON.parse(JSON.stringify(processa(JSON.parse(opts.body), magatzem)));
+    return new Promise((r) => setTimeout(() => r({ ok: true, status: 200, json: () => Promise.resolve(res) }), 30));
+  };
+})();")
+invisible(b$Page$addScriptToEvaluateOnNewDocument(source = enc2utf8(simulat)))
+
+obre("estadistiques.html")
+comprova(js("!!document.querySelector('.st-entra')"), "amb sincronització, es demana l'àlies i el PIN")
+entra("prova", "9999")
+comprova(espera("/no són correctes/.test((document.querySelector('.st-missatge') || {}).textContent || '')"), "PIN incorrecte: es rebutja")
+entra(" Prova ", "1234")
+comprova(espera("(Historial.estat().perfil || {}).alias === 'prova' && Historial.estat().pendents.length === 0 && Historial.tests().length === 1"),
+         "entra (àlies sense majúscules ni espais) i hi afegeix el test fet abans d'identificar-se")
+comprova(n_servidor() == 1, "el test arriba al full de càlcul")
+fes_test(3)
+comprova(espera("/historial de prova/.test(document.querySelector('.qz-desat').textContent) && !/Desant/.test(document.querySelector('.qz-desat').textContent)"),
+         "un test nou es desa a l'historial del compte")
+comprova(n_servidor() == 2, "el full en té 2")
+fes_test(3, "window.__senseXarxa = true")
+comprova(espera("/connexió/.test(document.querySelector('.qz-desat').textContent)"), "sense connexió: queda pendent en aquest dispositiu")
+comprova(js("Historial.estat().pendents.length") == 1 && n_servidor() == 2, "un pendent i el full encara en té 2")
+obre("estadistiques.html")
+comprova(espera("Historial.estat().pendents.length === 0") && n_servidor() == 3, "amb connexió, el pendent s'envia en obrir una pàgina")
+# Un altre dispositiu: sense res desat al navegador
+js("Object.keys(localStorage).filter(k => k.startsWith('web-tests-907:')).forEach(k => localStorage.removeItem(k))")
+obre("estadistiques.html")
+entra("prova", "1234")
+comprova(espera("document.querySelectorAll('.st-historial tbody tr').length === 3"), "un altre dispositiu veu els 3 tests")
+comprova(js("document.querySelectorAll('[data-grafic] circle').length") == 3, "el gràfic té 3 punts")
+comprova(js("(function(){ const c = document.querySelector('.st-capa'), r = c.getBoundingClientRect();
+                c.dispatchEvent(new PointerEvent('pointermove', { clientX: r.right - 20, clientY: r.top + 60, bubbles: true }));
+                const t = document.querySelector('.st-tooltip'); return !t.hidden && /preguntes/.test(t.textContent); })()"),
+         "el gràfic mostra el detall en passar-hi per sobre")
+comprova(js("document.documentElement.scrollWidth <= window.innerWidth + 1"), "sense desbordament horitzontal al mòbil: estadístiques")
+captura("09_mobil_estadistiques.png", "body")
+if (isTRUE(js("!!document.querySelector('[data-st=repas]')"))) {
+  p <- b$Page$loadEventFired(wait_ = FALSE)
+  js("document.querySelector('[data-st=repas]').click()")
+  b$wait_for(p); Sys.sleep(0.5)
+  comprova(js("(function(){ const st = JSON.parse(sessionStorage.getItem('web-tests-907:test')); const d = {};
+                Historial.tests().forEach(t => Object.assign(d, t.respostes));
+                return st.tipus === 'repas' && st.items.length > 0 && st.items.every(it => d[it.id] && d[it.id] !== '+'); })()"),
+           "test de repàs: només preguntes fallades o en blanc")
+} else {
+  comprova(FALSE, "hi ha preguntes per repassar")
+}
+obre("estadistiques.html")
+js("window.confirm = () => true; document.querySelector('[data-st=surt]').click()")
+comprova(js("!!document.querySelector('.st-entra') && localStorage.getItem('web-tests-907:historial:compte:prova') === null"),
+         "surt: es torna a demanar l'àlies i s'esborra la còpia local")
+# Servidor: bloqueig després d'intents fallits i neteja de les dades rebudes
+r <- js("(function(){
+  const st = {}; const mg = { usuaris: () => [{ alias: 'a', pin: '1' }], tests: () => [], afegeix: () => {},
+    intents: (a) => st[a] || null, posaIntents: (a, v) => { if (v) st[a] = v; else delete st[a]; } };
+  const t0 = 1e12, ok = [];
+  for (let k = 0; k < 5; k++) ok.push(processa({ accio: 'sincronitza', alias: 'a', pin: 'x' }, mg, t0 + k * 1000).ok);
+  const bloc = processa({ accio: 'sincronitza', alias: 'a', pin: '1' }, mg, t0 + 6000);
+  const despres = processa({ accio: 'sincronitza', alias: 'a', pin: '1' }, mg, t0 + 6000 + 16 * 60000);
+  const n1 = neteja({ id: 'abcdef1', data: '=IMPORTXML(\"x\")', mode: '=HYPERLINK()', n: '=1+1', respostes: JSON.stringify({ 'E01-001': '+' }) }, 'a', t0);
+  const n2 = neteja({ id: 'abcdef2', respostes: JSON.stringify({ '=cmd': '+' }) }, 'a', t0);
+  return { fallits: ok.every(x => x === false), bloc: !bloc.ok && /intents/.test(bloc.error), despres: despres.ok,
+           net: /^\\d{4}-/.test(n1.data) && n1.mode === 'test' && n1.n === '', rebutja: n2 === null };
+})()")
+comprova(r$fallits && r$bloc && r$despres, "servidor: 5 intents fallits bloquegen l'àlies 15 minuts")
+comprova(r$net && r$rebutja, "servidor: cap text lliure ni fórmula arriba al full")
 
 comprova(length(errors_js) == 0, paste("cap error JS a la consola", if (length(errors_js)) paste(":", errors_js[1]) else ""))
 b$close()

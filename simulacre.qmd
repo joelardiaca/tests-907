@@ -14,6 +14,8 @@ les proporcions. La correcció es fa al final i cada part es qualifica per separ
 <script src="assets/vendor/katex/auto-render.min.js"></script>
 <script src="assets/app/formules.js"></script>
 <script src="dades/banc.js"></script>
+<script src="assets/app/config.js"></script>
+<script src="assets/app/historial.js"></script>
 <script src="assets/app/quiz-core.js"></script>
 <script src="assets/app/quiz-ui.js"></script>
 ```

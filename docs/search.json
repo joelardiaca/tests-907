@@ -46,14 +46,21 @@
     "href": "com-funciona.html#dades",
     "title": "Com funciona",
     "section": "Dades",
-    "text": "Dades\nLa web no desa res entre visites ni envia dades enlloc. Només es guarda el test en curs a la pestanya del navegador, perquè no es perdi si es recarrega la pàgina; s’esborra en tancar la pestanya."
+    "text": "Dades\nQuan acabes un test o un simulacre, el resultat es desa a l’historial, que es veu a Estadístiques: evolució de la nota, encerts per bloc, tema i dificultat, i les preguntes que vas fallar o deixar en blanc, per repassar-les.\n\nSense identificar-te, l’historial només es desa en aquest navegador.\nAmb l’àlies i el PIN, es desa també en un full de càlcul de Google del propietari de la web, i el pots veure des de qualsevol dispositiu. El propietari del full també el pot veure. Només s’hi desen l’àlies i els resultats (quines preguntes has encertat, fallat o deixat en blanc, la nota i el temps), cap altra dada.\n\nEl test en curs es guarda a la pestanya del navegador, perquè no es perdi si es recarrega la pàgina; s’esborra en tancar la pestanya."
   },
   {
-    "objectID": "simulacre.html",
-    "href": "simulacre.html",
-    "title": "Simulacre d’examen",
+    "objectID": "estadistiques.html",
+    "href": "estadistiques.html",
+    "title": "Estadístiques",
     "section": "",
-    "text": "Un examen complet amb les tres parts de l’exercici, o una versió reduïda que en manté les proporcions. La correcció es fa al final i cada part es qualifica per separat.\n\n\nCarregant el banc de preguntes…"
+    "text": "Carregant l’historial…"
+  },
+  {
+    "objectID": "test.html",
+    "href": "test.html",
+    "title": "Fes un test",
+    "section": "",
+    "text": "Tria què vols repassar i com vols el test. Per defecte, cada error resta 0,25 punts, com a l’examen.\n\n\nCarregant el banc de preguntes…"
   },
   {
     "objectID": "index.html",
@@ -67,7 +74,7 @@
     "href": "index.html#contingut-del-banc",
     "title": "Tests per a l’oposició 907",
     "section": "Contingut del banc",
-    "text": "Contingut del banc\n\nContingut del banc (actualitzat el 2026-12-18 20:44)\n\n\n\nPreguntes\nBaixa\nMitjana\nAlta\n\n\n\n\nPart general\n350\n0\n350\n0\n\n\nPart específica · teòriques\n572\n95\n349\n128\n\n\nPart específica · pràctiques\n568\n63\n366\n139\n\n\nTotal\n1490\n158\n1065\n267\n\n\n\nEl banc creix tema a tema. L’objectiu inicial és d’unes 50 preguntes per tema."
+    "text": "Contingut del banc\n\nContingut del banc (actualitzat el 2026-12-18 21:36)\n\n\n\nPreguntes\nBaixa\nMitjana\nAlta\n\n\n\n\nPart general\n350\n0\n350\n0\n\n\nPart específica · teòriques\n572\n95\n349\n128\n\n\nPart específica · pràctiques\n568\n63\n366\n139\n\n\nTotal\n1490\n158\n1065\n267\n\n\n\nEl banc creix tema a tema. L’objectiu inicial és d’unes 50 preguntes per tema."
   },
   {
     "objectID": "index.html#lexamen",
@@ -77,11 +84,11 @@
     "text": "L’examen\nL’exercici de la convocatòria 907 (torn de lliure accés) té tres parts, amb preguntes de quatre respostes alternatives i una de correcta:\n\n\n\n\n\n\n\n\n\nPart\nPreguntes\nPunts\nMínim\n\n\n\n\nPart comuna del temari\n25 (+3 de reserva)\n10\n5\n\n\nPart específica del temari\n30 (+4 de reserva)\n18\n9\n\n\nSupòsits o preguntes pràctiques de la part específica\n45 (+5 de reserva)\n32\n16\n\n\n\nEs disposa de 4 hores i 15 minuts. Cada resposta errònia descompta una quarta part del valor d’una de correcta, i cal un mínim de 30 punts sobre 60. Els detalls de la puntuació són a Com funciona."
   },
   {
-    "objectID": "test.html",
-    "href": "test.html",
-    "title": "Fes un test",
+    "objectID": "simulacre.html",
+    "href": "simulacre.html",
+    "title": "Simulacre d’examen",
     "section": "",
-    "text": "Tria què vols repassar i com vols el test. Per defecte, cada error resta 0,25 punts, com a l’examen.\n\n\nCarregant el banc de preguntes…"
+    "text": "Un examen complet amb les tres parts de l’exercici, o una versió reduïda que en manté les proporcions. La correcció es fa al final i cada part es qualifica per separat.\n\n\nCarregant el banc de preguntes…"
   },
   {
     "objectID": "temari.html",
