@@ -1,0 +1,1356 @@
+# E05 · Difusió i visualització de la informació estadística · importat de preguntes_especific_01_16.tex
+tema: 5
+part: especific
+bloc: E1
+titol: |-
+  Difusió i visualització de la informació estadística
+preguntes:
+  - id: E05-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Metadades estructurals
+    origen: |-
+      apunts: q:especifica5-metadades
+    enunciat: |-
+      Quina informació correspon a metadades estructurals?
+    opcions:
+      - |-
+        La descripció dels errors de cobertura.
+      - |-
+        Els codis i les etiquetes de les categories d'una variable.
+      - |-
+        La justificació del mètode d'imputació.
+      - |-
+        La valoració de la comparabilitat temporal.
+    correcta: B
+    explicacio: |-
+      Els codis i les etiquetes de les categories són metadades estructurals: descriuen l'organització i permeten interpretar les dades.
+
+      Els errors de cobertura, els mètodes d'imputació i la comparabilitat temporal formen part de les metadades de referència, relatives a metodologia i qualitat.
+    revisio: revisada
+
+  - id: E05-002
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Representació de distribucions
+    origen: |-
+      apunts: q:especifica5-histograma
+    enunciat: |-
+      Quin gràfic és més adequat per representar la distribució d'una variable quantitativa contínua agrupada en intervals?
+    opcions:
+      - |-
+        Un histograma amb intervals sobre un eix numèric.
+      - |-
+        Un gràfic de barres amb categories ordenades alfabèticament.
+      - |-
+        Un graf amb les observacions com a nodes.
+      - |-
+        Un diagrama de sectors amb un sector per observació.
+    correcta: A
+    explicacio: |-
+      L'histograma representa la distribució d'una variable quantitativa mitjançant intervals sobre un eix numèric.
+
+      L'àrea dels rectangles ha de ser proporcional a la freqüència. Si els intervals tenen amplades diferents, cal ajustar-ne l'altura mitjançant una densitat de freqüència.
+
+      El gràfic de barres, en canvi, representa categories diferenciades.
+    revisio: revisada
+
+  - id: E05-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Dades obertes
+    origen: |-
+      apunts: q:especifica5-obertes
+    enunciat: |-
+      Quina afirmació sobre les dades obertes és correcta?
+    opcions:
+      - |-
+        Publicar una API elimina la necessitat de documentar les dades.
+      - |-
+        Qualsevol document consultable gratuïtament és una dada oberta.
+      - |-
+        L'obertura obliga a publicar totes les microdades disponibles.
+      - |-
+        Requereixen condicions tècniques i jurídiques que permetin reutilitzar-les.
+    correcta: D
+    explicacio: |-
+      L'obertura requereix condicions tècniques i jurídiques que permetin reutilitzar les dades: formats adequats, documentació i condicions d'ús conegudes.
+
+      L'accés gratuït a un document no garanteix aquesta reutilització. Una API tampoc substitueix les metadades.
+
+      El secret estadístic i la protecció de dades personals limiten la publicació de microdades confidencials.
+    revisio: revisada
+
+  - id: E05-004
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Paletes de colors
+    origen: |-
+      apunts: q:especifica5-paletes
+    enunciat: |-
+      Quina correspondència entre paleta i ús és adequada?
+    opcions:
+      - |-
+        Divergent: qualsevol variable, encara que no tingui una referència significativa.
+      - |-
+        Qualitativa: exclusivament valors positius; divergent: exclusivament valors negatius.
+      - |-
+        Seqüencial: magnituds ordenades; divergent: desviacions respecte d'una referència.
+      - |-
+        Qualitativa: magnituds ordenades; seqüencial: categories sense ordre.
+    correcta: C
+    explicacio: |-
+      Les paletes **seqüencials** representen magnituds ordenades, habitualment variant la intensitat.
+
+      Les **divergents** representen desviacions a banda i banda d'una referència significativa, com zero o una mitjana.
+
+      Les **qualitatives** distingeixen categories sense ordre. No es defineixen segons si els valors són positius o negatius.
+    revisio: revisada
+
+  - id: E05-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Visualització de xarxes
+    origen: |-
+      apunts: q:especifica5-xarxes
+    enunciat: |-
+      Quina afirmació sobre la posició dels nodes en una visualització de xarxes és correcta?
+    opcions:
+      - |-
+        Els nodes situats al centre del dibuix són els que tenen més connexions.
+      - |-
+        Pot resultar d'un algorisme de disposició i no representar una magnitud interpretable.
+      - |-
+        La distància entre nodes representa la distància geogràfica quan els nodes són territoris.
+      - |-
+        Dos nodes dibuixats a prop comparteixen més connexions que dos nodes allunyats.
+    correcta: B
+    explicacio: |-
+      La posició dels nodes pot resultar d'un algorisme de disposició orientat a facilitar la lectura.
+
+      La proximitat visual no implica, per si sola, connexió directa ni distància geogràfica, encara que els nodes siguin territoris. Tampoc la posició central del dibuix garanteix més connexions o més centralitat estadística.
+    revisio: revisada
+
+  - id: E05-006
+    tipus: practica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Canvis absoluts i relatius
+    origen: |-
+      apunts: q:especifica5-canvis
+    enunciat: |-
+      La proporció de persones que utilitzen un servei passa del 40% al 50%.
+
+      Com s'ha d'expressar el canvi?
+    opcions:
+      - |-
+        Augment de 10 punts percentuals i del 25% en termes relatius.
+      - |-
+        Augment de 25 punts percentuals i del 10% en termes relatius.
+      - |-
+        Augment de 10 punts percentuals i del 10% en termes relatius.
+      - |-
+        Augment de 25 punts percentuals i del 25% en termes relatius.
+    correcta: A
+    explicacio: |-
+      El canvi en punts percentuals és:
+
+      \[ 50-40=10. \]
+
+      El canvi relatiu respecte del valor inicial és:
+
+      \[ \frac{50-40}{40}\cdot100=25\%. \]
+
+      Per tant, l'augment és de 10 punts percentuals i del 25% en termes relatius.
+    revisio: revisada
+
+  - id: E05-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Índex base 100
+    origen: |-
+      apunts: q:especifica5-index
+    enunciat: |-
+      Un índex pren el valor 100 l'any base i 125 l'any següent.
+
+      Què es pot afirmar?
+    opcions:
+      - |-
+        La magnitud ha augmentat 25 unitats en la seva escala original.
+      - |-
+        La magnitud ha augmentat un 25% respecte de l'any base.
+      - |-
+        La magnitud original de l'any base era necessàriament 100.
+      - |-
+        La magnitud ha augmentat un 125% respecte de l'any base.
+    correcta: B
+    explicacio: |-
+      En un índex base 100:
+
+      \[ I_t=\frac{Y_t}{Y_0}\cdot100. \]
+
+      Si l'índex passa de 100 a 125:
+
+      \[ \frac{Y_1}{Y_0}=1{,}25. \]
+
+      La magnitud ha augmentat un 25%. No es pot deduir el nivell original ni el canvi absolut sense informació addicional.
+    revisio: revisada
+
+  - id: E05-008
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Comparació territorial
+    origen: |-
+      apunts: q:especifica5-mapa
+    enunciat: |-
+      Es vol representar la incidència d'una malaltia entre municipis amb poblacions molt diferents.
+
+      Quin plantejament facilita més la comparació del risc, sense ajustar per altres característiques?
+    opcions:
+      - |-
+        Un mapa de casos per habitant, advertint de la inestabilitat de les taxes en municipis petits.
+      - |-
+        Un mapa de població total amb els municipis ordenats per superfície.
+      - |-
+        Un mapa coroplètic del nombre absolut de casos.
+      - |-
+        Un mapa en què el radi de cada cercle sigui proporcional al nombre de casos.
+    correcta: A
+    explicacio: |-
+      La comparació del risc requereix considerar la població exposada. Els nombres absoluts poden reflectir sobretot diferències de població.
+
+      Una taxa de casos per habitant facilita la comparació, però pot ser inestable en municipis petits. També pot requerir ajustos, per exemple per estructura d'edat.
+
+      Si s'utilitzen símbols proporcionals, ha de ser l'àrea del cercle, i no el radi, la que sigui proporcional al valor.
+    revisio: revisada
+
+  - id: E05-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Accessibilitat d'un visor
+    origen: |-
+      apunts: q:especifica5-accessibilitat
+    enunciat: |-
+      En un visor, el valor exacte d'un gràfic només apareix quan s'hi passa el ratolí, les sèries es distingeixen únicament pel color i els filtres no es poden utilitzar amb teclat.
+
+      Quina millora és més adequada?
+    opcions:
+      - |-
+        Ampliar la llegenda de colors i afegir una animació que ressalti cada sèrie.
+      - |-
+        Publicar també una captura de pantalla d'alt contrast com a alternativa.
+      - |-
+        Fer que els valors apareguin també en tocar la pantalla en dispositius tàctils.
+      - |-
+        Afegir una taula accessible, distingir les sèries amb més recursos que el color i fer els filtres operables amb teclat.
+    correcta: D
+    explicacio: |-
+      Cal proporcionar accés a les dades mitjançant una taula accessible, distingir les sèries amb recursos addicionals al color i permetre utilitzar els controls amb teclat.
+
+      La informació essencial no ha de dependre exclusivament d'una interacció de punter (ratolí o tàctil) ni del color. Ampliar la llegenda, afegir animacions o publicar una captura no resol aquestes barreres.
+    revisio: revisada
+
+  - id: E05-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Fal·làcia ecològica
+    origen: |-
+      apunts: q:especifica5-ecologica
+    enunciat: |-
+      Un estudi observa que els municipis amb més renda mitjana tenen més participació electoral.
+
+      L'informe conclou que, dins de cada municipi, les persones amb més renda voten més.
+
+      Quin problema presenta aquesta conclusió?
+    opcions:
+      - |-
+        Utilitza una escala temporal inadequada.
+      - |-
+        Confon una revisió estadística amb una correcció.
+      - |-
+        Incorre en fal·làcia ecològica.
+      - |-
+        Confon una variació absoluta amb una variació relativa.
+    correcta: C
+    explicacio: |-
+      La fal·làcia ecològica consisteix a atribuir als individus una relació observada entre agregats.
+
+      L'associació entre renda mitjana municipal i participació electoral no demostra que les persones amb més renda votin més dins de cada municipi.
+
+      Cal informació individual o un disseny adequat per estudiar aquesta relació.
+    revisio: revisada
+
+  - id: E05-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Finalitat de la difusió
+    enunciat: |-
+      Quina afirmació sobre la difusió estadística és correcta?
+    opcions:
+      - |-
+        És una activitat posterior i aliena a la qualitat estadística.
+      - |-
+        Consisteix a publicar un únic producte igual per a tots els públics.
+      - |-
+        Forma part de la qualitat estadística: unes dades rigoroses tenen poca utilitat si no es poden trobar, interpretar o descarregar.
+      - |-
+        Només s'adreça als investigadors especialitzats.
+    correcta: C
+    explicacio: |-
+      La difusió posa els resultats a disposició dels usuaris de manera accessible, comprensible i reutilitzable, i forma part de la qualitat estadística.
+
+      Cal adaptar els productes a públics diferents (ciutadania, mitjans, administracions, empreses i investigadors), mantenint la coherència dels resultats.
+    referencia: |-
+      Codi de bones pràctiques, principi 15
+    revisio: revisada
+
+  - id: E05-012
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Canals de difusió
+    enunciat: |-
+      Quin canal de difusió permet consultar dades automàticament des d'altres aplicacions?
+    opcions:
+      - |-
+        Una API.
+      - |-
+        Una nota de premsa.
+      - |-
+        Una infografia.
+      - |-
+        Una publicació en PDF.
+    correcta: A
+    explicacio: |-
+      Les API permeten consultar dades automàticament des d'altres aplicacions.
+
+      Les notes de premsa destaquen novetats, les infografies amplien l'abast de la difusió i les publicacions presenten els resultats amb context. Els canals han de ser complementaris.
+    referencia: |-
+      Canals de difusió
+    revisio: revisada
+
+  - id: E05-013
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Complementarietat dels canals
+    enunciat: |-
+      Un organisme vol difondre els resultats d'una nova enquesta publicant només una infografia a les xarxes socials. Quina valoració és adequada?
+    opcions:
+      - |-
+        És suficient si la infografia inclou la font i el període de referència.
+      - |-
+        És suficient si la infografia també es publica al web de l'organisme.
+      - |-
+        No és adequat, perquè la difusió oficial s'ha de fer mitjançant nota de premsa.
+      - |-
+        No és suficient: ha de remetre a les fonts completes, i no substitueix la taula de dades ni la metodologia.
+    correcta: D
+    explicacio: |-
+      Les xarxes socials i les infografies amplien l'abast de la difusió i han de remetre a les fonts completes.
+
+      Els canals han de ser complementaris: un gràfic divulgatiu, encara que citi la font, no substitueix la taula de dades ni la metodologia. Les xarxes socials es poden utilitzar en la difusió oficial.
+    referencia: |-
+      Canals de difusió
+    revisio: revisada
+
+  - id: E05-014
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Revisions i correccions
+    enunciat: |-
+      Quina és la diferència entre una revisió i una correcció de dades publicades?
+    opcions:
+      - |-
+        Una revisió resol un error detectat, i una correcció incorpora informació nova.
+      - |-
+        Una revisió pot incorporar informació nova o millores metodològiques, i una correcció resol un error.
+      - |-
+        Una revisió incorpora informació nova, i una correcció incorpora millores metodològiques.
+      - |-
+        Una revisió incorpora informació nova o millores, i només les correccions s'han de comunicar.
+    correcta: B
+    explicacio: |-
+      Una **revisió** pot incorporar informació nova o millores metodològiques. Una **correcció** resol un error.
+
+      En tots dos casos cal comunicar-ne la naturalesa i mantenir la traçabilitat de les versions. També cal distingir dades provisionals, definitives, revisades i corregides.
+    referencia: |-
+      Codi de bones pràctiques
+    revisio: revisada
+
+  - id: E05-015
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Accés privilegiat previ
+    enunciat: |-
+      Un conseller rep cada mes les dades de l'atur un dia abans de la publicació oficial. Quina condició ha de complir aquesta pràctica?
+    opcions:
+      - |-
+        Ha d'estar limitada, regulada i feta pública.
+      - |-
+        Ha d'estar autoritzada pel conseller competent en estadística.
+      - |-
+        Només és admissible si el conseller no en fa declaracions abans de l'hora oficial.
+      - |-
+        És admissible si l'organisme estadístic en deixa constància interna.
+    correcta: A
+    explicacio: |-
+      Tots els usuaris han de rebre els resultats al mateix temps, a l'hora anunciada. L'accés privilegiat previ, per exemple d'una autoritat política, ha d'estar limitat, regulat i fet públic: no n'hi ha prou amb una constància interna, una autorització política o el compromís de no fer declaracions.
+
+      Aquestes pràctiques es vinculen amb la imparcialitat i la independència professional del Codi de bones pràctiques.
+    referencia: |-
+      Codi de bones pràctiques
+    revisio: revisada
+
+  - id: E05-016
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Embargament
+    enunciat: |-
+      Un institut d'estadística lliura una nota de premsa a periodistes una hora abans de la publicació, amb el compromís que no la difondran fins a l'hora fixada. Com s'anomena aquesta pràctica?
+    opcions:
+      - |-
+        Revisió.
+      - |-
+        Supressió.
+      - |-
+        Embargament.
+      - |-
+        Correcció.
+    correcta: C
+    explicacio: |-
+      L'embargament permet lliurar dades a periodistes poc abans de la publicació, amb el compromís de no difondre-les fins a l'hora fixada.
+
+      Com l'accés privilegiat previ, s'ha de gestionar respectant la igualtat d'accés i la imparcialitat.
+    referencia: |-
+      Igualtat d'accés
+    revisio: revisada
+
+  - id: E05-017
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Productes de difusió de l'Idescat
+    enunciat: |-
+      Quin producte de l'Idescat ofereix fitxes amb dades bàsiques de cada municipi?
+    opcions:
+      - |-
+        El Programa anual d'actuació estadística.
+      - |-
+        *El municipi en xifres*.
+      - |-
+        El Registre de fitxers estadístics.
+      - |-
+        El calendari de difusió.
+    correcta: B
+    explicacio: |-
+      L'Idescat difon, entre altres productes, notes de premsa, taules i bancs de dades, fitxes municipals com *El municipi en xifres*, una API de dades i calendaris de difusió.
+
+      El programa anual és un instrument de planificació, i el Registre de fitxers estadístics, un instrument de control del secret.
+    referencia: |-
+      Idescat
+    revisio: revisada
+
+  - id: E05-018
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Canvis absoluts i relatius
+    enunciat: |-
+      La taxa d'abandonament escolar baixa del 12% al 9%. Com s'ha d'expressar el canvi?
+    opcions:
+      - |-
+        Una disminució de 3 punts percentuals, que també és una disminució relativa del 3%.
+      - |-
+        Una disminució de 25 punts percentuals.
+      - |-
+        Una disminució relativa del 33%.
+      - |-
+        Una disminució de 3 punts percentuals, que equival a una disminució relativa del 25%.
+    correcta: D
+    explicacio: |-
+      La variació absoluta és $9-12=-3$ punts percentuals. La variació relativa és:
+
+      \[ \frac{9-12}{12}\cdot 100=-25\%. \]
+
+      El 33% resultaria de dividir per 9 (el valor final) en lloc de 12 (el valor inicial). Confondre punts percentuals i variacions relatives pot distorsionar el missatge.
+    referencia: |-
+      Comunicació dels resultats
+    revisio: revisada
+
+  - id: E05-019
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Significació i rellevància
+    enunciat: |-
+      Amb una mostra molt gran, una enquesta detecta que la satisfacció mitjana amb un servei ha passat de 7,1 a 7,3 sobre 10, una diferència estadísticament significativa. La nota de premsa titula: "Gran millora de la satisfacció".
+
+      Quin problema té el titular?
+    opcions:
+      - |-
+        Cap, perquè la diferència és estadísticament significativa amb un nivell del 5%.
+      - |-
+        Confon una variació absoluta de 0,2 punts amb una variació relativa del 2,8%.
+      - |-
+        Confon la significació estadística amb la rellevància: una diferència significativa pot ser petita.
+      - |-
+        Confon dades provisionals amb dades definitives de l'enquesta.
+    correcta: C
+    explicacio: |-
+      La comunicació ha de diferenciar la significació estadística de la rellevància substantiva. Amb mostres grans, diferències molt petites poden ser estadísticament significatives: 0,2 punts sobre 10 no és una «gran millora».
+
+      El titular no confon variacions absolutes i relatives; exagera l'abast d'un canvi petit. Cal explicar els resultats principals sense exagerar-ne l'abast.
+    referencia: |-
+      Comunicació dels resultats
+    revisio: revisada
+
+  - id: E05-020
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dades i metadades
+    enunciat: |-
+      Un informe publica el valor "12,4" sense cap altra informació. Per què és insuficient?
+    opcions:
+      - |-
+        Perquè no se'n coneixen la variable, la unitat, el territori, el període ni la població de referència.
+      - |-
+        Perquè té decimals.
+      - |-
+        Perquè no està en format CSV.
+      - |-
+        Perquè no s'ha representat amb un gràfic.
+    correcta: A
+    explicacio: |-
+      Les dades expressen observacions o resultats. Les metadades descriuen què signifiquen, com s'han produït i en quines condicions es poden utilitzar.
+
+      Un valor com "12,4" és insuficient si no es coneixen la variable, la unitat, el territori, el període i la població de referència.
+    referencia: |-
+      Metadades
+    revisio: revisada
+
+  - id: E05-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Metadades de referència
+    enunciat: |-
+      Quin d'aquests elements és una metadada de referència?
+    opcions:
+      - |-
+        El codi i l'etiqueta de cada municipi.
+      - |-
+        La política de revisions i les ruptures de sèrie.
+      - |-
+        Les unitats de mesura de cada variable.
+      - |-
+        Les relacions entre les taules d'un conjunt de dades.
+    correcta: B
+    explicacio: |-
+      Les metadades de referència descriuen el contingut, la metodologia i la qualitat: objectius i definicions, univers i fonts, mostreig i recollida, depuració i imputació, errors i limitacions, comparabilitat i ruptures de sèrie, i política de revisions i difusió.
+
+      Codis, etiquetes, unitats i relacions entre taules són metadades estructurals.
+    referencia: |-
+      Metadades
+    revisio: revisada
+
+  - id: E05-022
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estàndards de metadades
+    enunciat: |-
+      Quina és la funció principal de SDMX i de DCAT?
+    opcions:
+      - |-
+        SDMX serveix per descriure catàlegs de dades, i DCAT, per intercanviar dades i metadades estadístiques.
+      - |-
+        Tots dos serveixen per intercanviar dades estadístiques; DCAT n'és la versió per a dades obertes.
+      - |-
+        SDMX serveix per intercanviar dades i metadades estadístiques, i DCAT, per publicar-les en JSON-stat.
+      - |-
+        SDMX serveix per intercanviar dades i metadades estadístiques, i DCAT, per descriure i connectar catàlegs.
+    correcta: D
+    explicacio: |-
+      SDMX proporciona un marc per intercanviar dades i metadades estadístiques, i DCAT facilita descriure i connectar catàlegs de dades. JSON-stat és un format de difusió diferent.
+
+      Compartir un format no és suficient: també calen definicions, codis i significats compatibles.
+    referencia: |-
+      Estàndards i interoperabilitat
+    revisio: revisada
+
+  - id: E05-023
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Elecció del gràfic
+    enunciat: |-
+      Es vol mostrar l'evolució mensual de l'atur registrat durant els últims cinc anys. Quin tipus de gràfic és el més adequat?
+    opcions:
+      - |-
+        Un gràfic de línies.
+      - |-
+        Un diagrama de sectors.
+      - |-
+        Un histograma.
+      - |-
+        Un graf de xarxa.
+    correcta: A
+    explicacio: |-
+      Les línies són adequades per representar evolucions temporals i mostrar continuïtat. Cal respectar les distàncies temporals i indicar els períodes sense observació.
+
+      Els sectors mostren parts d'un total, els histogrames, distribucions quantitatives, i els grafs, relacions entre unitats.
+    referencia: |-
+      Tècniques de visualització
+    revisio: revisada
+
+  - id: E05-024
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comparació de distribucions
+    enunciat: |-
+      Es vol comparar la distribució dels salaris entre cinc sectors d'activitat, mostrant-ne la mediana, la dispersió i els valors atípics. Quin gràfic és el més adequat?
+    opcions:
+      - |-
+        Un gràfic de barres amb el salari mitjà de cada sector.
+      - |-
+        Un histograma conjunt de tots els salaris, sense distingir sectors.
+      - |-
+        Diagrames de caixa per a cada sector, sobre un eix comú.
+      - |-
+        Un gràfic de dispersió del salari mitjà contra el nombre de treballadors de cada sector.
+    correcta: C
+    explicacio: |-
+      Els diagrames de caixa permeten comparar distribucions entre grups: mostren la mediana, els quartils, la dispersió i els valors atípics.
+
+      Les barres del salari mitjà no mostren ni la mediana ni la dispersió; un histograma conjunt barreja els sectors, i la dispersió de mitjanes compara sectors, no distribucions.
+    referencia: |-
+      Tècniques de visualització
+    revisio: revisada
+
+  - id: E05-025
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Diagrames de sectors
+    enunciat: |-
+      Quina limitació tenen els diagrames de sectors?
+    opcions:
+      - |-
+        No es poden fer servir per representar parts d'un total.
+      - |-
+        Comparar angles és difícil, i sovint un gràfic de barres és més clar.
+      - |-
+        Requereixen una escala logarítmica.
+      - |-
+        Només es poden utilitzar per a sèries temporals.
+    correcta: B
+    explicacio: |-
+      Els sectors representen parts d'un total amb poques categories. Comparar angles és difícil: sovint una barra és més clara.
+
+      Segons els estudis de percepció de Cleveland i McGill, l'angle es llegeix amb menys precisió que la posició sobre una escala comuna.
+    referencia: |-
+      Tècniques de visualització
+    revisio: revisada
+
+  - id: E05-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Barres apilades
+    enunciat: |-
+      En un gràfic de barres apilades que mostra la composició d'un total entre diversos grups, quina part es pot comparar amb precisió entre les barres?
+    opcions:
+      - |-
+        Totes les categories, perquè les barres comparteixen l'eix vertical.
+      - |-
+        Només la darrera categoria, perquè és la que arriba al total de cada barra.
+      - |-
+        La categoria amb més valor, perquè ocupa més espai a cada barra.
+      - |-
+        Només la primera categoria, perquè és l'única que parteix d'una base comuna.
+    correcta: D
+    explicacio: |-
+      Les barres apilades mostren la composició d'un total entre grups. Només la primera categoria es compara sobre una base comuna; les altres comencen a alçades diferents en cada barra, i la comparació és menys precisa. El total de cada barra també es pot comparar, però no la darrera categoria per separat.
+
+      Per comparar diverses categories alhora poden ser més adequats els petits múltiples o les barres agrupades.
+    referencia: |-
+      Tècniques de visualització
+    revisio: revisada
+
+  - id: E05-027
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Diagrames de Sankey
+    enunciat: |-
+      Es vol representar els fluxos de persones entre ocupació, atur i inactivitat d'un trimestre al següent. Quin gràfic és el més adequat?
+    opcions:
+      - |-
+        Una piràmide de població.
+      - |-
+        Un mapa de calor.
+      - |-
+        Un diagrama de Sankey.
+      - |-
+        Un histograma.
+    correcta: C
+    explicacio: |-
+      Els diagrames de Sankey representen fluxos entre estats o categories, com les transicions laborals.
+
+      Les piràmides mostren l'estructura per edat i sexe, i els mapes de calor, valors en una taula de dues dimensions, com mes per any.
+    referencia: |-
+      Tècniques de visualització
+    revisio: revisada
+
+  - id: E05-028
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Histograma amb amplades desiguals
+    enunciat: |-
+      Un histograma té dos intervals: de 0 a 10 anys, amb 20 persones, i de 10 a 30 anys, amb 30 persones.
+
+      Quina altura ha de tenir cada rectangle perquè l'àrea correspongui a la freqüència?
+    opcions:
+      - |-
+        2 persones per any i 1,5 persones per any.
+      - |-
+        20 i 30 persones, perquè l'altura ha de ser la freqüència.
+      - |-
+        1,5 persones per any i 2 persones per any.
+      - |-
+        2 persones per any i 3 persones per any.
+    correcta: A
+    explicacio: |-
+      Amb amplades desiguals, l'altura ha de ser la densitat de freqüència: la freqüència dividida per l'amplada de l'interval.
+
+      \[ \frac{20}{10}=2, \qquad \frac{30}{30-10}=\frac{30}{20}=1{,}5. \]
+
+      Dividir el segon interval per 10 en lloc de per 20 donaria 3. Si s'utilitzessin les freqüències com a altures, el segon interval semblaria tres vegades més gran que el primer, quan només té un 50% més de persones.
+    referencia: |-
+      Tècniques de visualització
+    revisio: revisada
+
+  - id: E05-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Percepció gràfica
+    enunciat: |-
+      Segons els estudis de percepció de Cleveland i McGill, quina codificació visual permet llegir les quantitats amb més precisió?
+    opcions:
+      - |-
+        La posició sobre escales no alineades.
+      - |-
+        La longitud.
+      - |-
+        L'angle.
+      - |-
+        La posició sobre una escala comuna.
+    correcta: D
+    explicacio: |-
+      La posició sobre una escala comuna és la codificació més precisa. Després vénen la posició sobre escales no alineades, la longitud, l'angle i la inclinació. L'àrea, el volum i la intensitat de color són els menys precisos.
+
+      Per això una barra acostuma a ser més clara que un sector o una bombolla.
+    referencia: |-
+      Cleveland i McGill (1984)
+    revisio: revisada
+
+  - id: E05-030
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Eix de les barres
+    enunciat: |-
+      Un gràfic de barres compara la taxa d'ocupació de dues comarques, 71% i 74%, amb l'eix vertical començant en el 70%. Quin problema té?
+    opcions:
+      - |-
+        Cap, perquè l'eix està etiquetat i es poden llegir els valors exactes.
+      - |-
+        Sense la base zero, la longitud de les barres exagera visualment la diferència.
+      - |-
+        Que caldria un eix logarítmic per comparar percentatges propers.
+      - |-
+        Que les barres s'haurien d'ordenar de més a menys.
+    correcta: B
+    explicacio: |-
+      Les barres requereixen habitualment una base zero, perquè la longitud codifica la magnitud. Amb l'eix començant en el 70%, una barra sembla quatre vegades més llarga que l'altra, encara que l'eix estigui etiquetat.
+
+      En un gràfic de línies pot ser justificable un eix truncat, però s'ha de fer visible i evitar interpretacions enganyoses.
+    referencia: |-
+      Principis de disseny
+    revisio: revisada
+
+  - id: E05-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ús del color
+    enunciat: |-
+      Quina recomanació sobre l'ús del color en els gràfics estadístics és correcta?
+    opcions:
+      - |-
+        El color no ha de ser l'únic portador d'informació: cal combinar-lo amb etiquetes, formes o patrons.
+      - |-
+        Cal utilitzar una paleta divergent per a qualsevol variable quantitativa.
+      - |-
+        Cal utilitzar una paleta seqüencial per a categories sense ordre.
+      - |-
+        El color pot substituir les etiquetes de les sèries si la llegenda és clara.
+    correcta: A
+    explicacio: |-
+      El color no ha de ser l'únic portador d'informació: cal combinar-lo amb etiquetes, formes o patrons. Això és especialment important per a l'accessibilitat.
+
+      Les paletes qualitatives serveixen per a categories sense ordre, les seqüencials per a magnituds ordenades i les divergents per a valors a banda i banda d'una referència significativa.
+    referencia: |-
+      Color i escales
+    revisio: revisada
+
+  - id: E05-032
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Escala logarítmica
+    enunciat: |-
+      En un gràfic amb l'eix vertical en escala logarítmica, la distància entre 10 i 100 és d'un centímetre. Quin valor queda un centímetre per sobre del 100?
+    opcions:
+      - |-
+        190.
+      - |-
+        200.
+      - |-
+        1.000.
+      - |-
+        110.
+    correcta: C
+    explicacio: |-
+      En una escala logarítmica, distàncies iguals representen ràtios iguals. De 10 a 100 hi ha un factor de 10:
+
+      \[ \log_{10}100-\log_{10}10=1=\log_{10}1.000-\log_{10}100. \]
+
+      Per tant, un centímetre per sobre de 100 hi ha el 1.000. Aquestes escales faciliten les comparacions relatives, però han d'estar identificades.
+    referencia: |-
+      Color i escales
+    revisio: revisada
+
+  - id: E05-033
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Representació de la incertesa
+    enunciat: |-
+      Un gràfic d'una enquesta mostra que la comarca A té una taxa del 15,2% i la B, del 15,6%. Les dues estimacions tenen intervals de confiança amplis que se superposen molt. L'informe afirma que la taxa de B és més alta.
+
+      Quina millora és adequada?
+    opcions:
+      - |-
+        Arrodonir les dues taxes a l'enter perquè coincideixin.
+      - |-
+        Mostrar els intervals de confiança i no interpretar com a real una diferència tan petita.
+      - |-
+        Fer una prova de significació i, si no ho és, eliminar el gràfic.
+      - |-
+        Mantenir l'afirmació i indicar el nombre d'observacions de cada comarca.
+    correcta: B
+    explicacio: |-
+      Quan és rellevant, cal mostrar intervals de confiança, bandes d'incertesa o advertiments sobre baixa precisió.
+
+      No s'han d'interpretar petites diferències entre estimacions com si fossin necessàriament reals. Arrodonir per amagar-les o eliminar el gràfic tampoc no comunica la incertesa.
+    referencia: |-
+      Incertesa i comparabilitat
+    revisio: revisada
+
+  - id: E05-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Infografies
+    enunciat: |-
+      Quin d'aquests criteris NO és adequat per elaborar una infografia estadística?
+    opcions:
+      - |-
+        Partir d'un missatge principal clar.
+      - |-
+        Mantenir una jerarquia visual clara.
+      - |-
+        Citar la font i el període de referència.
+      - |-
+        Ajustar la mida dels elements a l'estètica, no a les xifres.
+    correcta: D
+    explicacio: |-
+      Les infografies combinen text, xifres i elements visuals per explicar un missatge. Han de partir d'un missatge principal, mantenir una jerarquia visual clara, citar la font i el període, i no deformar les proporcions de les xifres per raons estètiques.
+    referencia: |-
+      Infografies i interactivitat
+    revisio: revisada
+
+  - id: E05-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Visors interactius
+    enunciat: |-
+      Un visor permet filtrar per sexe, edat i territori, però no mostra quins filtres hi ha aplicats ni permet tornar a la selecció inicial. Quina millora és adequada?
+    opcions:
+      - |-
+        Afegir més filtres per facilitar la cerca de dades.
+      - |-
+        Amagar les unitats per simplificar la pantalla.
+      - |-
+        Mostrar clarament els filtres actius i les unitats, i permetre restablir la selecció inicial.
+      - |-
+        Mostrar els filtres actius en passar el ratolí per sobre del gràfic.
+    correcta: C
+    explicacio: |-
+      Els visors interactius permeten filtrar, seleccionar, ampliar i consultar detalls. Han de mostrar clarament els filtres actius i les unitats, i facilitar restablir la selecció inicial.
+
+      La interactivitat ha d'aportar utilitat, i la informació essencial no pot dependre exclusivament de passar el ratolí per sobre d'un element.
+    referencia: |-
+      Infografies i interactivitat
+    revisio: revisada
+
+  - id: E05-036
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Eines de difusió
+    enunciat: |-
+      Quina aplicació utilitzen diversos instituts estadístics per difondre taules de dades?
+    opcions:
+      - |-
+        PX-Web.
+      - |-
+        QGIS.
+      - |-
+        D3.js.
+      - |-
+        Matplotlib.
+    correcta: A
+    explicacio: |-
+      PX-Web és una aplicació de difusió de taules que utilitzen diversos instituts estadístics.
+
+      QGIS és una eina de cartografia, D3.js és una biblioteca web per a visualitzacions interactives i Matplotlib és una biblioteca gràfica de Python. L'eina no substitueix les decisions de disseny estadístic.
+    referencia: |-
+      Eines
+    revisio: revisada
+
+  - id: E05-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índex base 100
+    enunciat: |-
+      Una magnitud val 80 l'any base, 88 l'any 1 i 100 l'any 2. Quins valors pren l'índex base 100?
+    opcions:
+      - |-
+        80, 88 i 100.
+      - |-
+        100, 110 i 125.
+      - |-
+        100, 108 i 120.
+      - |-
+        100, 110 i 113,6.
+    correcta: B
+    explicacio: |-
+      L'índex es calcula com $I_t=\frac{Y_t}{Y_0}\cdot100$:
+
+      \[ \frac{80}{80}\cdot100=100, \quad \frac{88}{80}\cdot100=110, \quad \frac{100}{80}\cdot100=125. \]
+
+      El valor 113,6 resultaria de calcular l'any 2 respecte de l'any 1 en lloc de l'any base.
+    referencia: |-
+      Dades temporals
+    revisio: revisada
+
+  - id: E05-038
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interpretació d'índexs
+    enunciat: |-
+      Dues comarques tenen un índex de població de 120 respecte del mateix any base. Què es pot concloure?
+    opcions:
+      - |-
+        Que tenen la mateixa població actual, perquè parteixen de la mateixa base.
+      - |-
+        Que han guanyat el mateix nombre d'habitants des de l'any base.
+      - |-
+        Que totes dues han crescut un 120% respecte de l'any base.
+      - |-
+        Que totes dues han crescut un 20%, però no se'n coneixen els nivells absoluts.
+    correcta: D
+    explicacio: |-
+      Un índex de 120 indica que la magnitud és un 20% superior a la de l'any base (no un 120%).
+
+      Els índexs faciliten comparar evolucions relatives, però no informen dels nivells absoluts. Dues comarques amb poblacions molt diferents poden tenir el mateix índex i haver guanyat un nombre d'habitants molt diferent.
+    referencia: |-
+      Dades temporals
+    revisio: revisada
+
+  - id: E05-039
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Símbols proporcionals
+    enunciat: |-
+      En un mapa de símbols proporcionals, el municipi A té quatre vegades més casos que el municipi B. Si el cercle de B té un radi d'1 mm, quin radi ha de tenir el cercle d'A?
+    opcions:
+      - |-
+        2 mm.
+      - |-
+        4 mm.
+      - |-
+        16 mm.
+      - |-
+        1 mm.
+    correcta: A
+    explicacio: |-
+      La superfície del símbol, i no el radi, ha de ser proporcional al valor. Com que l'àrea d'un cercle és proporcional al quadrat del radi:
+
+      \[ \frac{r_A}{r_B}=\sqrt{\frac{4}{1}}=2. \]
+
+      Si el radi fos de 4 mm, l'àrea seria 16 vegades més gran i exageraria molt la diferència.
+    referencia: |-
+      Dades geogràfiques
+    revisio: revisada
+
+  - id: E05-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Problema de la unitat espacial modificable
+    enunciat: |-
+      Els resultats d'una anàlisi territorial canvien quan les dades s'agrupen per comarques en lloc de per municipis. Com s'anomena aquest problema?
+    opcions:
+      - |-
+        Fal·làcia ecològica.
+      - |-
+        Autocorrelació espacial.
+      - |-
+        Problema de la unitat espacial modificable.
+      - |-
+        Efecte de vora.
+    correcta: C
+    explicacio: |-
+      El problema de la unitat espacial modificable consisteix que els resultats poden canviar segons les unitats i les agrupacions territorials que s'utilitzin.
+
+      La fal·làcia ecològica és atribuir a individus relacions observades entre agregats. L'autocorrelació espacial és la semblança entre valors d'unitats properes, i l'efecte de vora, la distorsió a prop dels límits de l'àrea d'estudi.
+    referencia: |-
+      Límits de la interpretació territorial
+    revisio: revisada
+
+  - id: E05-041
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Elements d'un graf
+    enunciat: |-
+      En un graf que representa els desplaçaments entre municipis, què representa el pes de cada aresta?
+    opcions:
+      - |-
+        La població dels municipis que connecta.
+      - |-
+        La distància geogràfica entre els municipis.
+      - |-
+        El sentit del desplaçament.
+      - |-
+        La intensitat de la relació, com el nombre de desplaçaments.
+    correcta: D
+    explicacio: |-
+      En un graf, els nodes són les unitats, les arestes, les relacions, la direcció, el sentit de la relació, i el pes, la intensitat o la freqüència.
+
+      La posició visual dels nodes depèn sovint d'un algorisme de disposició i no equival necessàriament a la distància geogràfica.
+    referencia: |-
+      Dades de xarxes
+    revisio: revisada
+
+  - id: E05-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Xarxes denses
+    enunciat: |-
+      Un graf de les relacions comercials entre 300 empreses té milers d'arestes i resulta il·legible. Quina alternativa pot ser més adequada?
+    opcions:
+      - |-
+        Augmentar la mida dels nodes.
+      - |-
+        Una matriu d'adjacència o l'agregació per comunitats.
+      - |-
+        Un diagrama de sectors amb una porció per empresa.
+      - |-
+        Eliminar a l'atzar la meitat de les arestes.
+    correcta: B
+    explicacio: |-
+      En xarxes denses, una matriu d'adjacència o l'agregació per comunitats pot ser més llegible que un graf amb moltes arestes.
+
+      Eliminar arestes a l'atzar distorsionaria la informació, i un diagrama de sectors no representa relacions entre unitats.
+    referencia: |-
+      Dades de xarxes
+    revisio: revisada
+
+  - id: E05-043
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Reutilització
+    enunciat: |-
+      Què vol dir reutilitzar informació del sector públic?
+    opcions:
+      - |-
+        Tornar a publicar la mateixa informació cada any.
+      - |-
+        Corregir errors de les dades publicades.
+      - |-
+        Emprar informació existent per a finalitats diferents de les que en van justificar la producció.
+      - |-
+        Destruir la informació quan ja no és necessària.
+    correcta: C
+    explicacio: |-
+      Reutilitzar és emprar informació existent per a finalitats diferents de les que en van justificar la producció.
+
+      Les dades obertes han de ser accessibles i reutilitzables tècnicament i jurídicament, amb condicions conegudes, i la reutilització ha de respectar el secret estadístic, la protecció de dades i els drets de tercers.
+    referencia: |-
+      Directiva (UE) 2019/1024; Llei 37/2007
+    revisio: revisada
+
+  - id: E05-044
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Formats per a la reutilització
+    enunciat: |-
+      Un organisme publica les taules estadístiques només en PDF, de consulta lliure i gratuïta, i considera que així ja ofereix dades obertes.
+
+      Quina valoració és adequada?
+    opcions:
+      - |-
+        No equival a dades obertes: calen formats llegibles per màquina, metadades i una llicència explícita.
+      - |-
+        És correcte, perquè l'accés és lliure i gratuït.
+      - |-
+        És correcte si el PDF conté les taules com a text i no com a imatge.
+      - |-
+        És correcte si el PDF és accessible amb lector de pantalla.
+    correcta: A
+    explicacio: |-
+      Un PDF consultable, encara que sigui gratuït i accessible, no equival a un conjunt de dades fàcilment reutilitzable.
+
+      Cal proporcionar formats oberts i llegibles per màquina (per exemple, CSV per a dades tabulars), metadades i documentació, identificadors estables, una llicència o condicions d'ús explícites, dates d'actualització i versions, i descàrrega o API.
+    referencia: |-
+      Reutilització i dades obertes
+    revisio: revisada
+
+  - id: E05-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Principis FAIR
+    enunciat: |-
+      Quina afirmació sobre els principis FAIR és correcta?
+    opcions:
+      - |-
+        FAIR és sinònim de dades obertes amb llicència lliure.
+      - |-
+        Unes dades d'accés restringit poden ser FAIR si estan ben descrites i se'n coneixen les condicions d'accés.
+      - |-
+        FAIR significa trobables, accessibles, interoperables i reutilitzables, i exigeix accés gratuït.
+      - |-
+        Unes dades d'accés restringit no poden ser FAIR, perquè no compleixen el criteri d'accessibilitat.
+    correcta: B
+    explicacio: |-
+      Els principis FAIR volen que les dades siguin localitzables (*findable*), accessibles, interoperables i reutilitzables.
+
+      FAIR no és sinònim d'obert ni exigeix gratuïtat: «accessible» vol dir que se'n coneixen les condicions i el procediment d'accés. Unes dades d'accés restringit també poden ser FAIR si estan ben descrites.
+    referencia: |-
+      Wilkinson et al. (2016)
+    revisio: revisada
+
+  - id: E05-046
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Principis de les WCAG
+    enunciat: |-
+      Quin d'aquests NO és un dels quatre principis de les pautes d'accessibilitat WCAG?
+    opcions:
+      - |-
+        Perceptible.
+      - |-
+        Operable.
+      - |-
+        Robust.
+      - |-
+        Atractiu.
+    correcta: D
+    explicacio: |-
+      Les WCAG s'organitzen en quatre principis: perceptible, operable, comprensible i robust.
+
+      En un visor estadístic això implica alternatives textuals, taules de dades accessibles, contrast suficient, navegació amb teclat, focus visible i controls etiquetats.
+    referencia: |-
+      WCAG
+    revisio: revisada
+
+  - id: E05-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Marc legal de l'accessibilitat web
+    enunciat: |-
+      Quina norma regula l'accessibilitat dels llocs web i les aplicacions mòbils del sector públic a Espanya?
+    opcions:
+      - |-
+        El Reial decret 1112/2018.
+      - |-
+        La norma EN 301 549.
+      - |-
+        La Llei 37/2007.
+      - |-
+        El Reglament d'execució (UE) 2023/138.
+    correcta: A
+    explicacio: |-
+      El RD 1112/2018 regula l'accessibilitat dels llocs web i les aplicacions mòbils del sector públic.
+
+      La norma EN 301 549 i les normes harmonitzades concreten els requisits tècnics, i les WCAG (inclosa la versió 2.2) són una referència de disseny. La Llei 37/2007 regula la reutilització de la informació del sector públic.
+    referencia: |-
+      RD 1112/2018; EN 301 549
+    revisio: revisada
+
+  - id: E05-048
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Validació de l'accessibilitat
+    enunciat: |-
+      Un nou portal estadístic supera sense errors una eina automàtica de validació de l'accessibilitat. Es pot donar per accessible?
+    opcions:
+      - |-
+        Sí, perquè l'eina automàtica aplica els criteris de la norma EN 301 549.
+      - |-
+        Sí, si a més el codi HTML supera la validació sintàctica.
+      - |-
+        No: cal combinar-ho amb una revisió manual (teclat, lector de pantalla, contrast, ampliació i mòbil).
+      - |-
+        No, perquè només una auditoria externa certificada en pot acreditar l'accessibilitat.
+    correcta: C
+    explicacio: |-
+      Cal combinar les comprovacions automàtiques amb una revisió manual: navegació amb teclat, lectors de pantalla, contrast, ampliació i ús en mòbil. Les eines automàtiques només detecten una part dels problemes.
+
+      L'accessibilitat també afecta els documents descarregables.
+    referencia: |-
+      Validació de l'accessibilitat
+    revisio: revisada
+
+  - id: E05-049
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Taules accessibles
+    enunciat: |-
+      Per mantenir el format, una web publica les taules de resultats com a imatges. Quina valoració és adequada?
+    opcions:
+      - |-
+        És adequat si les imatges tenen bona resolució.
+      - |-
+        És adequat, perquè així no es poden modificar.
+      - |-
+        És adequat si les imatges es poden ampliar.
+      - |-
+        No és adequat: una imatge d'una taula no substitueix una taula accessible, amb capçaleres identificades.
+    correcta: D
+    explicacio: |-
+      Publicar una imatge d'una taula no substitueix una taula accessible. Una web estadística ha de tenir una estructura HTML semàntica, amb taules amb capçaleres identificades.
+
+      A més, la imatge impedeix reutilitzar les dades.
+    referencia: |-
+      Estàndards web per a la difusió
+    revisio: revisada
+
+  - id: E05-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      DCAT-AP
+    enunciat: |-
+      Per a què serveix descriure els catàlegs de dades amb DCAT-AP?
+    opcions:
+      - |-
+        Per publicar les dades en un format llegible per màquina, com CSV.
+      - |-
+        Perquè els portals de dades obertes puguin trobar i indexar els conjunts de dades.
+      - |-
+        Per intercanviar dades i metadades estadístiques entre organismes.
+      - |-
+        Per assignar identificadors persistents als conjunts de dades.
+    correcta: B
+    explicacio: |-
+      DCAT-AP és el perfil europeu de DCAT. Descriure els catàlegs amb DCAT-AP permet que els portals de dades obertes puguin trobar i indexar els conjunts. Intercanviar dades i metadades estadístiques és la funció d'SDMX.
+
+      La difusió web també ha d'oferir API estables i documentades (per exemple, basades en SDMX o JSON-stat) i identificadors persistents amb URL estables.
+    referencia: |-
+      DCAT-AP
+    revisio: revisada

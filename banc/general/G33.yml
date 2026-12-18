@@ -1,0 +1,227 @@
+# G33 · Drets i règim del personal públic · importat de preguntes_general_22_35.tex
+tema: 33
+part: general
+bloc: G6
+titol: |-
+  Drets i règim del personal públic
+preguntes:
+  - id: G33-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu33-ordres-superiors
+    enunciat: |-
+      D'acord amb el TREBEP, com ha d'actuar un empleat públic si rep una ordre professional que constitueix una infracció manifesta de l'ordenament jurídic?
+    opcions:
+      - |-
+        No ha de complir l'ordre i ho ha de comunicar immediatament als òrgans d'inspecció procedents.
+      - |-
+        Pot deixar de complir l'ordre sense comunicar-ho si considera que no ha causat cap perjudici.
+      - |-
+        Ha de complir l'ordre i, un cop executada, pot formular una queixa.
+      - |-
+        Ha de complir l'ordre si el superior la confirma per escrit.
+    correcta: A
+    explicacio: |-
+      El deure d'obediència cedeix davant una infracció manifesta de l'ordenament jurídic. L'art. 54.3 del TREBEP exigeix posar-ho immediatament en coneixement dels òrgans d'inspecció procedents.
+    revisio: pendent
+
+  - id: G33-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu33-ambit-incompatibilitats
+    enunciat: |-
+      D'acord amb l'article 1.2.e de la Llei 21/1987, quin percentatge del capital d'una empresa pública catalana ha d'estar constituït per ingressos procedents d'alguna administració pública perquè el seu personal quedi inclòs en l'àmbit d'aplicació de la llei per aquesta via?
+    opcions:
+      - |-
+        Com a mínim el 50%.
+      - |-
+        Més del 50%.
+      - |-
+        Com a mínim el 40%.
+      - |-
+        Qualsevol percentatge superior al 25%.
+    correcta: B
+    explicacio: |-
+      L'art. 1.2.e de la Llei 21/1987 exigeix que **més del 50%** del capital estigui constituït per ingressos procedents d'alguna administració pública. El 50% exacte queda per sota del llindar estricte exigit.
+    revisio: pendent
+
+  - id: G33-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu33-activitats-exceptuades
+    enunciat: |-
+      Quina de les activitats següents està exceptuada del règim d'incompatibilitats d'acord amb l'article 2 de la Llei 21/1987?
+    opcions:
+      - |-
+        La docència habitual en un centre oficial de formació de funcionaris, si no supera les 75 hores anuals.
+      - |-
+        La creació científica i la publicació dels resultats quan deriven d'un encàrrec de prestació de serveis.
+      - |-
+        La participació no habitual en cursos en centres oficials de formació de funcionaris, si no supera les 75 hores anuals.
+      - |-
+        Cap de les anteriors.
+    correcta: C
+    explicacio: |-
+      L'excepció de l'art. 2 de la Llei 21/1987 cobreix la formació en centres oficials de formació de funcionaris si la participació és ocasional i no supera les 75 hores anuals.
+    revisio: pendent
+
+  - id: G33-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu33-tipificacio-faltes
+    enunciat: |-
+      Quina afirmació és correcta sobre la tipificació de les faltes disciplinàries segons el TREBEP?
+    opcions:
+      - |-
+        El TREBEP tipifica faltes molt greus i una llei autonòmica en pot afegir d'altres.
+      - |-
+        El TREBEP tipifica les faltes molt greus i les lleis autonòmiques només poden tipificar faltes greus i lleus.
+      - |-
+        El TREBEP permet afegir faltes molt greus únicament mitjançant una llei estatal.
+      - |-
+        El TREBEP conté el catàleg complet de faltes molt greus, greus i lleus.
+    correcta: A
+    explicacio: |-
+      L'art. 95.2 del TREBEP tipifica faltes molt greus i permet ampliar-ne el catàleg per llei estatal o autonòmica. Per al personal laboral, també se'n poden tipificar per conveni col·lectiu.
+    revisio: pendent
+
+  - id: G33-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu33-materies-negociacio
+    enunciat: |-
+      Quina de les matèries següents queda exclosa de l'obligatorietat de la negociació col·lectiva segons l'article 37 del TREBEP?
+    opcions:
+      - |-
+        Els criteris generals d'acció social.
+      - |-
+        La determinació de les condicions de treball del personal directiu.
+      - |-
+        Els plans de previsió social complementària.
+      - |-
+        Els criteris i mecanismes generals en matèria d'avaluació de l'acompliment.
+    correcta: B
+    explicacio: |-
+      L'art. 37.2 del TREBEP exclou de la negociació obligatòria la determinació de les condicions de treball del personal directiu. Les altres matèries de la pregunta figuren entre les negociables.
+    revisio: pendent
+
+  - id: G33-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu33-limit-retributiu
+    enunciat: |-
+      D'acord amb la Llei 21/1987, en quin percentatge es pot incrementar la retribució del lloc principal d'una persona del subgrup A1, estimada en jornada ordinària, per determinar el límit percentual de la remuneració conjunta de dues activitats públiques autoritzades?
+    opcions:
+      - |-
+        Un 35%.
+      - |-
+        Un 40%.
+      - |-
+        Un 30%.
+      - |-
+        Un 25%.
+    correcta: C
+    explicacio: |-
+      El límit percentual de l'art. 5 de la Llei 21/1987 per al grup A de l'antiga classificació, equivalent a l'A1, és la retribució del lloc principal en jornada ordinària incrementada en un 30%. També cal respectar l'altre topall legal.
+    revisio: pendent
+
+  - id: G33-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu33-silenci-compatibilitat
+    enunciat: |-
+      Quin efecte té el silenci administratiu si venç el termini per resoldre i notificar una sol·licitud de compatibilitat per a una activitat privada subjecta a autorització?
+    opcions:
+      - |-
+        La sol·licitud s'entén estimada i el funcionari pot iniciar l'activitat.
+      - |-
+        La sol·licitud s'entén desestimada i el funcionari no pot iniciar l'activitat a l'empara del silenci.
+      - |-
+        La sol·licitud continua pendent de silenci, perquè el termini màxim és de sis mesos.
+      - |-
+        El procediment caduca i el funcionari ha de presentar una nova sol·licitud.
+    correcta: B
+    explicacio: |-
+      Vençut el termini sense que es dicti i notifiqui resolució, la sol·licitud s'entén desestimada. L'activitat subjecta al règim requereix autorització expressa i prèvia (art. 17 de la Llei 21/1987).
+    revisio: pendent
+
+  - id: G33-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu33-avaluacio-minims
+    enunciat: |-
+      En el model d'avaluació de la Generalitat, què passa si la puntuació total supera el llindar aplicable però la persona obté menys de 25 punts en el bloc de competències?
+    opcions:
+      - |-
+        Compleix els requisits si no exerceix funcions de comandament.
+      - |-
+        Compleix els requisits si obté almenys 25 punts en el bloc d'objectius.
+      - |-
+        Compleix els requisits, perquè només s'exigeix superar el llindar total.
+      - |-
+        No compleix els requisits, perquè cal obtenir almenys 25 punts en cadascun dels dos blocs.
+    correcta: D
+    explicacio: |-
+      El model de productivitat exigeix dos requisits acumulatius: assolir el llindar total aplicable i obtenir almenys 25 punts en cadascun dels blocs de competències i d'objectius.
+    revisio: pendent
+
+  - id: G33-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu33-procediment-prescripcio
+    enunciat: |-
+      L'Administració aprecia indicis d'una falta lleu comesa per un funcionari. Quin procediment correspon i quin és el termini de prescripció de la falta segons el TREBEP?
+    opcions:
+      - |-
+        Procediment sumari amb audiència i prescripció al cap d'un any.
+      - |-
+        Procediment sumari amb audiència i prescripció al cap de sis mesos.
+      - |-
+        Procediment sumari sense audiència i prescripció al cap de sis mesos.
+      - |-
+        Procediment ordinari amb audiència i prescripció al cap de sis mesos.
+    correcta: B
+    explicacio: |-
+      La falta lleu es tramita mitjançant un procediment sumari amb audiència a la persona interessada. Segons el TREBEP, la falta prescriu al cap de sis mesos i la sanció imposada per falta lleu, al cap d'un any (art. 97 i 98).
+    revisio: pendent
+
+  - id: G33-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu33-credit-horari
+    enunciat: |-
+      Quin crèdit horari mensual retribuït correspon a una persona membre d'una junta de personal en una unitat electoral de 251 a 500 funcionaris, d'acord amb l'article 41 del TREBEP?
+    opcions:
+      - |-
+        20 hores.
+      - |-
+        30 hores.
+      - |-
+        35 hores.
+      - |-
+        25 hores.
+    correcta: B
+    explicacio: |-
+      L'art. 41.1.d del TREBEP fixa 30 hores mensuals retribuïdes, dins de la jornada, per a una unitat electoral de 251 a 500 funcionaris.
+    revisio: pendent

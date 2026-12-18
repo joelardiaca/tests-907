@@ -1,0 +1,258 @@
+# E34 · Demografia · importat de preguntes_especific_34_50.tex
+tema: 34
+part: especific
+bloc: E3
+titol: |-
+  Demografia
+preguntes:
+  - id: E34-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Cohorts en el diagrama de Lexis
+    origen: |-
+      apunts: q:especifica34-lexis
+    enunciat: |-
+      En un diagrama de Lexis amb el temps a l'eix horitzontal i l'edat al vertical, què representa una franja diagonal entre dues línies de naixement?
+    opcions:
+      - |-
+        Els esdeveniments produïts en un mateix grup d'edat i any.
+      - |-
+        Persones d'una mateixa edat observades en períodes diferents.
+      - |-
+        Totes les persones observades durant un mateix any.
+      - |-
+        Una cohort de naixement que envelleix al llarg del temps.
+    correcta: D
+    explicacio: |-
+      Les persones d'una cohort de naixement envelleixen a mesura que avança el calendari. Per això ocupen una franja diagonal. Les franges verticals corresponen a períodes i les horitzontals a edats.
+    revisio: pendent
+
+  - id: E34-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Anàlisi longitudinal i transversal
+    origen: |-
+      apunts: q:especifica34-perspectives
+    enunciat: |-
+      Quina afirmació distingeix correctament l'anàlisi longitudinal de la transversal?
+    opcions:
+      - |-
+        La longitudinal utilitza necessàriament una enquesta de panel; la transversal, un cens.
+      - |-
+        La longitudinal estudia només naixements; la transversal estudia qualsevol fenomen demogràfic.
+      - |-
+        La longitudinal segueix una cohort; la transversal observa un moment o període que pot reunir cohorts diferents.
+      - |-
+        La longitudinal compara territoris; la transversal compara generacions.
+    correcta: C
+    explicacio: |-
+      L'anàlisi longitudinal segueix una cohort al llarg del temps. La transversal observa un moment o període i pot reunir persones de generacions diferents. L'anàlisi longitudinal també es pot construir amb històries retrospectives o registres, sense una enquesta de panel.
+    revisio: pendent
+
+  - id: E34-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Esperança de vida de període
+    origen: |-
+      apunts: q:especifica34-esperanca
+    enunciat: |-
+      Com s'interpreta l'esperança de vida al naixement d'un període?
+    opcions:
+      - |-
+        Com els anys que viuria, de mitjana, una cohort hipotètica sotmesa a les condicions de mortalitat del període.
+      - |-
+        Com l'edat mitjana de les persones que han mort durant aquell període.
+      - |-
+        Com els anys que viuran realment, de mitjana, tots els nadons nascuts aquell any.
+      - |-
+        Com l'edat mediana de la població resident al final del període.
+    correcta: A
+    explicacio: |-
+      L'esperança de vida de període resumeix les condicions de mortalitat observades mitjançant una cohort hipotètica. No és l'edat mitjana de les defuncions ni una predicció exacta dels anys que viuran els nadons actuals.
+    revisio: pendent
+
+  - id: E34-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Taxes i altres indicadors
+    origen: |-
+      apunts: q:especifica34-taxes
+    enunciat: |-
+      Quina afirmació sobre els indicadors demogràfics és correcta?
+    opcions:
+      - |-
+        Una taxa relaciona esdeveniments amb població o temps d'exposició i no és necessàriament una probabilitat.
+      - |-
+        El nombre de moviments migratoris equival sempre al nombre de persones que han migrat.
+      - |-
+        Una proporció i una raó tenen sempre una part del numerador inclosa en el denominador.
+      - |-
+        Una taxa expressada per mil és sempre una probabilitat.
+    correcta: A
+    explicacio: |-
+      Una taxa relaciona esdeveniments amb població o temps d'exposició. No és necessàriament una probabilitat, encara que s'expressi per mil. A més, una mateixa persona pot protagonitzar diversos moviments migratoris.
+    revisio: pendent
+
+  - id: E34-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Perspectiva interseccional
+    origen: |-
+      apunts: q:especifica34-interseccional
+    enunciat: |-
+      Què aporta la perspectiva interseccional a l'anàlisi demogràfica?
+    opcions:
+      - |-
+        Considera que les desigualtats de cada grup són iguals en qualsevol territori.
+      - |-
+        Analitza com es combinen diferents eixos de desigualtat i generen situacions específiques.
+      - |-
+        Exigeix estudiar cada característica per separat per evitar-ne les interaccions.
+      - |-
+        Substitueix l'anàlisi de gènere per una classificació exclusiva segons l'edat.
+    correcta: B
+    explicacio: |-
+      La perspectiva interseccional examina com es combinen eixos com gènere, edat, origen, classe social o territori. Les combinacions poden generar situacions que no es comprenen estudiant cada característica per separat.
+    revisio: pendent
+
+  - id: E34-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Equació compensadora
+    origen: |-
+      apunts: q:especifica34-balanc
+    enunciat: |-
+      Un municipi té inicialment 20.000 habitants. Durant l'any registra 150 naixements, 220 defuncions, 600 immigracions i 430 emigracions. Sense correcció estadística, quina és la població final?
+    opcions:
+      - |-
+        20.170 habitants.
+      - |-
+        20.100 habitants.
+      - |-
+        20.240 habitants.
+      - |-
+        19.930 habitants.
+    correcta: B
+    explicacio: |-
+      L'equació compensadora, sense correcció estadística, és:
+
+      \[ P_{t+1}=P_t+N-D+I-E. \]
+
+      Substituint:
+
+      \[ P_{t+1} =20.000+150-220+600-430 =20.100. \]
+
+      El saldo natural és $-70$ i el migratori és $170$. El creixement total és de 100 habitants.
+    revisio: pendent
+
+  - id: E34-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Índex de dependència global
+    origen: |-
+      apunts: q:especifica34-dependencia
+    enunciat: |-
+      Una població té 1.500 persones de 0 a 14 anys, 6.000 de 15 a 64 anys i 2.500 de 65 anys i més. Quin és l'índex de dependència global, aproximadament?
+    opcions:
+      - |-
+        41,7 persones en edats convencionalment dependents per cada 100 de 15 a 64 anys.
+      - |-
+        40 persones en edats convencionalment dependents per cada 100 de 15 a 64 anys.
+      - |-
+        166,7 persones en edats convencionalment dependents per cada 100 de 15 a 64 anys.
+      - |-
+        66,7 persones en edats convencionalment dependents per cada 100 de 15 a 64 anys.
+    correcta: D
+    explicacio: |-
+      L'índex de dependència global és:
+
+      \[ I_D= \frac{P_{0-14}+P_{65+}}{P_{15-64}}\cdot100 = \frac{1.500+2.500}{6.000}\cdot100 \simeq66,7. \]
+
+      És una relació entre grups d'edat, no una mesura directa de dependència econòmica.
+    revisio: pendent
+
+  - id: E34-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Edat complerta i generació
+    origen: |-
+      apunts: q:especifica34-generacions
+    enunciat: |-
+      Considerant tots els moments de l'any 2025, a quines generacions poden pertànyer les persones que hi tenen 30 anys complerts?
+    opcions:
+      - |-
+        A les nascudes el 1994 o el 1995.
+      - |-
+        Exclusivament a les nascudes el 1994.
+      - |-
+        A les nascudes el 1995 o el 1996.
+      - |-
+        Exclusivament a les nascudes el 1995.
+    correcta: A
+    explicacio: |-
+      Una persona nascuda el 1994 pot tenir 30 anys durant 2025 abans de celebrar el seu aniversari. Una persona nascuda el 1995 els té després de celebrar-lo. Per tant, l'any i l'edat complerta poden incloure dues generacions consecutives.
+    revisio: pendent
+
+  - id: E34-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Comparació de la mortalitat
+    origen: |-
+      apunts: q:especifica34-estandarditzacio
+    enunciat: |-
+      El territori A té una taxa bruta de mortalitat superior a la del territori B, però també una població molt més envellida. Què cal fer abans de concloure que A presenta condicions de mortalitat pitjors?
+    opcions:
+      - |-
+        Comparar només el nombre absolut de defuncions.
+      - |-
+        Dividir les dues taxes brutes pel nombre de naixements.
+      - |-
+        Comparar taxes específiques per edat o taxes estandarditzades amb una estructura comuna.
+      - |-
+        Excloure totes les persones de 65 anys i més de l'anàlisi.
+    correcta: C
+    explicacio: |-
+      La taxa bruta depèn tant de la mortalitat a cada edat com de l'estructura de la població. Comparar taxes específiques o aplicar una estructura estàndard comuna permet controlar aquest efecte de composició.
+    revisio: pendent
+
+  - id: E34-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Calendari de la fecunditat
+    origen: |-
+      apunts: q:especifica34-calendari
+    enunciat: |-
+      Durant uns anys, moltes dones ajornen la maternitat i disminueix l'indicador conjuntural de fecunditat. Quina interpretació és adequada?
+    opcions:
+      - |-
+        La disminució demostra que aquestes generacions tindran menys fills al final de la vida reproductiva.
+      - |-
+        Una part de la disminució pot respondre al canvi de calendari, sense implicar necessàriament menys fills finals per generació.
+      - |-
+        L'ajornament només afecta l'edat a la maternitat i no pot modificar un indicador de període.
+      - |-
+        L'indicador mesura directament el nombre final de fills de les dones nascudes aquell any.
+    correcta: B
+    explicacio: |-
+      L'ajornament dels naixements pot reduir la fecunditat observada en un període, encara que una part es recuperi posteriorment. Cal distingir calendari i intensitat: quan es tenen els fills i quants se'n tenen al final de la vida reproductiva.
+    revisio: pendent

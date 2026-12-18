@@ -1,0 +1,298 @@
+# E28 · Anàlisi factorial i discriminant · importat de preguntes_especific_17_33.tex
+tema: 28
+part: especific
+bloc: E2
+titol: |-
+  Anàlisi factorial i discriminant
+preguntes:
+  - id: E28-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Anàlisi factorial i ACP
+    origen: |-
+      apunts: q:especifica28-factorial-acp
+    enunciat: |-
+      Quina afirmació diferencia correctament el model factorial de l'ACP?
+    opcions:
+      - |-
+        El model factorial resumeix variància total i l'ACP només variància comuna.
+      - |-
+        El model factorial explica variància compartida amb factors latents; l'ACP resumeix variància total.
+      - |-
+        Tots dos procediments necessiten grups coneguts per començar.
+      - |-
+        Les components de l'ACP són variables latents independents de les dades observades.
+    correcta: B
+    explicacio: |-
+      El model factorial explica les relacions entre variables mitjançant factors comuns latents i separa variància comuna i específica. L'ACP construeix combinacions lineals de les variables observades per resumir la variància total.
+    revisio: pendent
+
+  - id: E28-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Mètode del factor principal
+    origen: |-
+      apunts: q:especifica28-factor-principal
+    enunciat: |-
+      En el mètode d'eixos principals aplicat a una matriu de correlacions, per què se substitueixen els uns de la diagonal per estimacions de les comunalitats?
+    opcions:
+      - |-
+        Per convertir les variables quantitatives en categories.
+      - |-
+        Per centrar l'extracció en la variància comuna en lloc de la total.
+      - |-
+        Per imposar que totes les variables siguin independents.
+      - |-
+        Per atribuir tota la variància als errors específics.
+    correcta: B
+    explicacio: |-
+      En una matriu de correlacions, els uns de la diagonal representen tota la variància de cada variable estandarditzada.
+
+      Substituir-los per comunalitats estimades permet extreure factors a partir de la part de variància atribuïble als factors comuns, en lloc de la total.
+    revisio: pendent
+
+  - id: E28-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estimació màxim versemblant
+    origen: |-
+      apunts: q:especifica28-versemblanca
+    enunciat: |-
+      Quina afirmació és correcta sobre l'estimació factorial per màxima versemblança en la seva formulació habitual?
+    opcions:
+      - |-
+        Assumeix normalitat multivariant i permet contrastar l'ajust sota condicions adequades.
+      - |-
+        Garanteix que un únic factor sempre és suficient.
+      - |-
+        Exigeix conèixer prèviament el valor dels factors de cada persona.
+      - |-
+        Produeix sempre exactament les mateixes càrregues que l'ACP.
+    correcta: A
+    explicacio: |-
+      La formulació habitual assumeix normalitat multivariant. Sota condicions adequades, permet estimar càrregues i unicitats, obtenir errors estàndard i contrastar si el model amb un nombre determinat de factors reprodueix adequadament les covariàncies observades.
+    revisio: pendent
+
+  - id: E28-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Rotació obliqua
+    origen: |-
+      apunts: q:especifica28-rotacio
+    enunciat: |-
+      S'estudien dos factors de confiança, política i interpersonal, que es considera que poden estar relacionats.
+
+      Quina rotació permet representar aquesta relació?
+    opcions:
+      - |-
+        Qualsevol rotació ortogonal, perquè sempre permet correlacions.
+      - |-
+        Una rotació ortogonal varimax.
+      - |-
+        Una rotació obliqua, com oblimin.
+      - |-
+        Cap rotació, perquè dos factors diferents han de ser independents.
+    correcta: C
+    explicacio: |-
+      Les rotacions obliqües, com oblimin, permeten correlació entre factors. Les rotacions ortogonals, com varimax, mantenen els factors incorrelacionats.
+
+      Dues dimensions conceptualment diferents poden estar relacionades sense ser una mateixa dimensió.
+    revisio: pendent
+
+  - id: E28-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Discriminant lineal i quadràtica
+    origen: |-
+      apunts: q:especifica28-lda-qda
+    enunciat: |-
+      En la classificació de poblacions normals multivariants, quina diferència hi ha entre LDA i QDA?
+    opcions:
+      - |-
+        LDA només admet dos grups; QDA només admet tres.
+      - |-
+        LDA exigeix mitjanes iguals; QDA permet mitjanes diferents.
+      - |-
+        LDA assumeix covariància comuna; QDA permet covariàncies diferents entre grups.
+      - |-
+        QDA necessita estimar menys paràmetres que LDA.
+    correcta: C
+    explicacio: |-
+      LDA assumeix una matriu de covariàncies comuna entre grups i genera fronteres lineals. QDA permet una matriu pròpia per a cada grup i fronteres quadràtiques.
+
+      QDA necessita estimar més paràmetres i disposar de prou dades en cada grup. Tots dos models permeten mitjanes diferents i es poden aplicar a més de dos grups.
+    revisio: pendent
+
+  - id: E28-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Comunalitat i unicitat
+    origen: |-
+      apunts: q:especifica28-comunalitat
+    enunciat: |-
+      Una variable estandarditzada té càrregues $0{,}8$ i $0{,}3$ en dos factors incorrelacionats de variància 1.
+
+      Quines són la seva comunalitat i la seva unicitat?
+    opcions:
+      - |-
+        Comunalitat $0{,}64$ i unicitat $0{,}36$.
+      - |-
+        Comunalitat $0{,}73$ i unicitat $0{,}27$.
+      - |-
+        Comunalitat $0{,}27$ i unicitat $0{,}73$.
+      - |-
+        Comunalitat $1{,}10$ i unicitat $-0{,}10$.
+    correcta: B
+    explicacio: |-
+      Amb factors incorrelacionats de variància 1, la comunalitat és la suma dels quadrats de les càrregues:
+
+      \[ h^2=0{,}8^2+0{,}3^2 =0{,}64+0{,}09 =0{,}73. \]
+
+      Com que la variable està estandarditzada, la unicitat és
+
+      \[ \psi=1-h^2=1-0{,}73=0{,}27. \]
+    revisio: pendent
+
+  - id: E28-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Anàlisi paral·lela
+    origen: |-
+      apunts: q:especifica28-parallela
+    enunciat: |-
+      Els quatre primers valors propis observats són
+
+      \[ 3{,}0;\quad 1{,}5;\quad 1{,}1;\quad 0{,}7. \]
+
+      Els llindars corresponents de l'anàlisi paral·lela són
+
+      \[ 1{,}4;\quad 1{,}3;\quad 1{,}2;\quad 1{,}1. \]
+
+      Quants factors suggereix retenir aquest criteri?
+    opcions:
+      - |-
+        Dos factors.
+      - |-
+        Tres factors.
+      - |-
+        Quatre factors.
+      - |-
+        Un factor.
+    correcta: A
+    explicacio: |-
+      Els dos primers valors observats superen els llindars corresponents:
+
+      \[ 3{,}0>1{,}4,\qquad 1{,}5>1{,}3. \]
+
+      El tercer i el quart no els superen:
+
+      \[ 1{,}1<1{,}2,\qquad 0{,}7<1{,}1. \]
+
+      El criteri suggereix retenir dos factors. Cal revisar també l'ajust i la interpretació substantiva.
+    revisio: pendent
+
+  - id: E28-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Classificació de dues poblacions
+    origen: |-
+      apunts: q:especifica28-classificacio
+    enunciat: |-
+      El pes de peces de les línies A i B segueix distribucions normals amb mitjanes de 10 i 14 grams, respectivament, i una mateixa desviació estàndard de 2 grams. Els grups són igualment probables i els errors tenen el mateix cost.
+
+      Com es classifica una peça de 13 grams?
+    opcions:
+      - |-
+        A la línia A, perquè el pes supera la mitjana d'A.
+      - |-
+        A totes dues línies amb la mateixa probabilitat.
+      - |-
+        A cap línia, perquè no coincideix amb cap mitjana.
+      - |-
+        A la línia B, perquè supera el llindar de 12 grams.
+    correcta: D
+    explicacio: |-
+      Amb variàncies iguals, probabilitats a priori iguals i costos iguals, el llindar és el punt mitjà:
+
+      \[ c=\frac{10+14}{2}=12. \]
+
+      Com que $13>12$, la peça s'assigna a B. Aquesta decisió no garanteix que provingui realment de B, perquè les distribucions se superposen.
+    revisio: pendent
+
+  - id: E28-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Probabilitats a priori
+    origen: |-
+      apunts: q:especifica28-priori
+    enunciat: |-
+      En el mateix exemple de dues línies amb mitjanes de 10 i 14 grams i variància comuna, ara A representa el 80% de les peces i B el 20%. Els costos continuen sent iguals.
+
+      Què passa amb el llindar per assignar una peça a B?
+    opcions:
+      - |-
+        Desapareix i totes les peces s'assignen a A.
+      - |-
+        Baixa per sota de 12 grams.
+      - |-
+        Es manté en 12 grams, perquè les mitjanes no canvien.
+      - |-
+        Augmenta per sobre de 12 grams.
+    correcta: D
+    explicacio: |-
+      A és ara més probable abans d'observar el pes. Per assignar una peça a B, cal més evidència a favor d'aquest grup: el llindar augmenta.
+
+      Amb dues normals de variància comuna i costos iguals, el llindar és
+
+      \[ c=\frac{\mu_A+\mu_B}{2} +\frac{\sigma^2}{\mu_B-\mu_A} \log\left(\frac{\pi_A}{\pi_B}\right). \]
+
+      Com que $\pi_A/\pi_B=4$, el terme afegit és positiu. Si $\sigma=2$, com en l'exemple anterior,
+
+      \[ c=12+\frac4{14-10}\log4 \simeq13{,}39\text{ grams}. \]
+    revisio: pendent
+
+  - id: E28-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Validació de la classificació
+    origen: |-
+      apunts: q:especifica28-validacio
+    enunciat: |-
+      En una mostra de validació independent, el 90% de les unitats són d'A i el 10% de B. Un classificador obté un 90% d'encert, però assigna totes les unitats a A.
+
+      Quina valoració és correcta?
+    opcions:
+      - |-
+        L'encert global amaga que no identifica cap cas de B.
+      - |-
+        El model supera necessàriament qualsevol regla senzilla.
+      - |-
+        El model identifica correctament el 90% dels casos de cada grup.
+      - |-
+        El model té només un 10% d'encert dins del grup B.
+    correcta: A
+    explicacio: |-
+      Assignar totes les unitats a A classifica correctament el 90% de la mostra perquè aquesta és la freqüència del grup majoritari.
+
+      Tanmateix, l'encert dins d'A és del 100% i dins de B és del 0%. El resultat iguala la regla senzilla d'assignar sempre el grup majoritari. Cal examinar la matriu de confusió i els errors per grup, no només l'encert global.
+    revisio: pendent

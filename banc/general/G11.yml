@@ -1,0 +1,227 @@
+# G11 · Sector públic instrumental de l'Administració de la Generalitat de Catalunya · importat de preguntes_general_1_12.tex
+tema: 11
+part: general
+bloc: G2
+titol: |-
+  Sector públic instrumental de l'Administració de la Generalitat de Catalunya
+preguntes:
+  - id: G11-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu11-descentralitzacio
+    enunciat: |-
+      Quina de les afirmacions següents caracteritza correctament les entitats del sector públic instrumental?
+    opcions:
+      - |-
+        Totes tenen personalitat jurídica privada i es regeixen exclusivament pel dret privat.
+      - |-
+        Són una manifestació del principi de desconcentració i no tenen personalitat jurídica pròpia.
+      - |-
+        Són una manifestació de la descentralització funcional i mantenen una relació de tutela amb l'Administració matriu.
+      - |-
+        Tenen personalitat jurídica pròpia i mantenen una relació jeràrquica amb l'Administració matriu.
+    correcta: C
+    explicacio: |-
+      Les entitats instrumentals són una manifestació de la descentralització funcional, ja que tenen personalitat jurídica pròpia i diferenciada. La seva relació amb l'Administració matriu és de dependència o tutela, no de jerarquia.
+    revisio: pendent
+
+  - id: G11-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu11-personalitat-juridica
+    enunciat: |-
+      Quina de les entitats següents té personalitat jurídica privada i no té la consideració d'Administració pública als efectes de l'article 2.3 de la Llei 40/2015?
+    opcions:
+      - |-
+        La Fundació TIC Salut Social.
+      - |-
+        L'Institut Català del Sòl.
+      - |-
+        Ferrocarrils de la Generalitat de Catalunya.
+      - |-
+        El Servei Català de Trànsit.
+    correcta: A
+    explicacio: |-
+      La Fundació TIC Salut Social és una entitat amb personalitat jurídica privada. L'INCASÒL, Ferrocarrils de la Generalitat i el Servei Català de Trànsit són entitats de dret públic, encara que algunes ajustin la seva activitat al dret privat.
+    revisio: pendent
+
+  - id: G11-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu11-inventari
+    enunciat: |-
+      Quin és l'àmbit subjectiu de l'Inventari d'entitats del sector públic institucional regulat a la Llei 40/2015?
+    opcions:
+      - |-
+        Les entitats del sector públic institucional estatal, autonòmic i local, amb independència de la seva naturalesa jurídica.
+      - |-
+        Les entitats estatals i autonòmiques, però no les locals.
+      - |-
+        Exclusivament les entitats del sector públic estatal.
+      - |-
+        Cap de les anteriors.
+    correcta: A
+    explicacio: |-
+      L'Inventari regulat als articles 82 i 83 de la Llei 40/2015 comprèn les entitats del sector públic institucional estatal, autonòmic i local, independentment de la seva naturalesa jurídica pública o privada.
+    revisio: pendent
+
+  - id: G11-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu11-empresa-generalitat
+    enunciat: |-
+      Quines entitats estan incloses en el concepte d'empresa de la Generalitat de l'article 1.b del Decret legislatiu 2/2002?
+    opcions:
+      - |-
+        Totes les entitats regulades pel Decret legislatiu 2/2002, incloses les entitats autònomes comercials, industrials o financeres.
+      - |-
+        Exclusivament les societats mercantils participades íntegrament per la Generalitat.
+      - |-
+        Les entitats de dret públic sotmeses al dret privat i les societats amb participació majoritària.
+      - |-
+        Les entitats autònomes administratives i les societats amb participació majoritària.
+    correcta: C
+    explicacio: |-
+      L'article 1.b del Decret legislatiu 2/2002 inclou dins del concepte d'empresa de la Generalitat les entitats de dret públic sotmeses al dret privat i les societats amb participació majoritària. Les entitats autònomes comercials, industrials o financeres estan regulades separadament a l'article 1.a.
+    revisio: pendent
+
+  - id: G11-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu11-creacio-entitats
+    enunciat: |-
+      Quina és la forma jurídica de creació de les entitats de dret públic sotmeses a l'ordenament jurídic privat i de constitució de les societats mercantils per l'Administració de la Generalitat, respectivament?
+    opcions:
+      - |-
+        Acord del Govern en ambdós casos.
+      - |-
+        Decret del Govern i llei del Parlament.
+      - |-
+        Llei del Parlament i acord del Govern, sens perjudici dels tràmits de constitució societària.
+      - |-
+        Llei del Parlament en ambdós casos.
+    correcta: C
+    explicacio: |-
+      L'article 21 del Decret legislatiu 2/2002 exigeix una llei per crear les entitats de dret públic sotmeses al dret privat. En canvi, l'article 35 atribueix al Govern la decisió de constituir societats civils i mercantils o participar-hi, mitjançant acord.
+    revisio: pendent
+
+  - id: G11-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu11-recursos
+    enunciat: |-
+      D'acord amb l'article 43 del Decret legislatiu 2/2002, davant de quin òrgan es pot interposar recurs administratiu contra els actes subjectes al dret administratiu d'una entitat de dret públic sotmesa al dret privat?
+    opcions:
+      - |-
+        Davant la persona titular del departament al qual està adscrita l'entitat.
+      - |-
+        Davant el Govern de la Generalitat.
+      - |-
+        Davant el departament competent en matèria de finances públiques, en tots els casos.
+      - |-
+        Davant el Parlament de Catalunya.
+    correcta: A
+    explicacio: |-
+      L'article 43 del Decret legislatiu 2/2002 permet interposar recurs administratiu contra els actes subjectes al dret administratiu d'aquestes entitats davant la persona titular del departament d'adscripció. La resolució del recurs exhaureix la via administrativa.
+    revisio: pendent
+
+  - id: G11-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu11-consorcis-adscripcio
+    enunciat: |-
+      Un consorci està integrat per dues administracions públiques. L'Administració A disposa de la majoria dels vots en els òrgans de govern, mentre que l'Administració B finança el 70% de l'activitat. D'acord amb l'article 120 de la Llei 40/2015, a quina Administració ha d'estar adscrit?
+    opcions:
+      - |-
+        Simultàniament a les dues administracions.
+      - |-
+        A l'Administració B, perquè aporta més del 50% del finançament.
+      - |-
+        A l'Administració A, perquè la majoria de vots és un criteri prioritari respecte del finançament.
+      - |-
+        A qualsevol de les dues, segons determini lliurement el consorci.
+    correcta: C
+    explicacio: |-
+      Els criteris d'adscripció de l'article 120 de la Llei 40/2015 estan ordenats per prioritat. Disposar de la majoria dels vots en els òrgans de govern preval sobre el criteri relatiu al percentatge de finançament.
+    revisio: pendent
+
+  - id: G11-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu11-consorcis-personal
+    enunciat: |-
+      En quines circumstàncies es pot autoritzar la contractació directa de personal per part d'un consorci?
+    opcions:
+      - |-
+        Únicament quan el consorci estigui integrat exclusivament per entitats privades.
+      - |-
+        Sempre que ho acordi el màxim òrgan de govern del consorci, sense necessitat d'autorització externa.
+      - |-
+        En cap cas, ja que la contractació directa està prohibida sense excepcions.
+      - |-
+        Quan no sigui possible disposar de personal de les administracions participants per la singularitat de les funcions o no s'hagi pogut cobrir el lloc mitjançant una convocatòria pública restringida, amb autorització de l'Administració d'adscripció.
+    correcta: D
+    explicacio: |-
+      L'article 121 de la Llei 40/2015 estableix que el personal ha de procedir, amb caràcter general, de les administracions participants. Excepcionalment, l'Administració d'adscripció pot autoritzar la contractació directa en els supòsits previstos legalment.
+    revisio: pendent
+
+  - id: G11-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu11-fundacions-personalitat
+    enunciat: |-
+      En quin moment adquireix personalitat jurídica definitiva una fundació, d'acord amb el Codi civil de Catalunya?
+    opcions:
+      - |-
+        Amb la inscripció de la carta fundacional en el Registre de Fundacions.
+      - |-
+        En el moment de l'aportació de la dotació inicial.
+      - |-
+        Amb la formalització de la carta fundacional en escriptura pública.
+      - |-
+        Amb l'acceptació del càrrec per part de la majoria dels patrons.
+    correcta: A
+    explicacio: |-
+      D'acord amb l'article 331-1 del Codi civil de Catalunya, les fundacions adquireixen personalitat jurídica definitiva amb la inscripció de la carta fundacional en el Registre de Fundacions, i no amb la mera formalització de l'escriptura pública.
+    revisio: pendent
+
+  - id: G11-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu11-fundacions-protectorat
+    enunciat: |-
+      Quina de les afirmacions següents sobre el patronat i el Protectorat de les fundacions és correcta?
+    opcions:
+      - |-
+        El patronat governa, administra i representa la fundació, mentre que el Protectorat vetlla pel compliment de la legalitat i les finalitats fundacionals.
+      - |-
+        El Protectorat pot substituir lliurement el patronat en les decisions ordinàries de gestió.
+      - |-
+        El Protectorat és l'òrgan de govern de la fundació i el patronat n'exerceix el control administratiu.
+      - |-
+        El patronat és un òrgan unipersonal i el Protectorat és un òrgan intern de la fundació.
+    correcta: A
+    explicacio: |-
+      El patronat és l'òrgan col·legiat de govern, administració i representació de la fundació. El Protectorat és l'òrgan administratiu que exerceix funcions d'assessorament, supervisió i registre, respectant l'autonomia de gestió de la fundació.
+    revisio: pendent

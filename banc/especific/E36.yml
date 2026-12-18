@@ -1,0 +1,280 @@
+# E36 · Estructura i projeccions de població · importat de preguntes_especific_34_50.tex
+tema: 36
+part: especific
+bloc: E3
+titol: |-
+  Estructura i projeccions de població
+preguntes:
+  - id: E36-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Padró i cens de població
+    origen: |-
+      apunts: q:especifica36-padro-cens
+    enunciat: |-
+      Quina diferència hi ha entre el padró municipal i el cens de població?
+    opcions:
+      - |-
+        El padró és una enquesta per mostreig i el cens és un registre administratiu.
+      - |-
+        El padró és un registre administratiu; el cens és una operació estadística que pot utilitzar-lo juntament amb altres fonts.
+      - |-
+        El padró i el cens tenen necessàriament els mateixos resultats perquè mesuren la mateixa població.
+      - |-
+        El cens només compta persones amb nacionalitat espanyola i el padró totes les residents.
+    correcta: B
+    explicacio: |-
+      El padró és un registre administratiu municipal. El cens és una operació estadística que pot combinar informació padronal amb altres registres i procediments. Les finalitats i els tractaments diferents poden donar lloc a xifres no coincidents.
+    revisio: pendent
+
+  - id: E36-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Llar, família i nucli
+    origen: |-
+      apunts: q:especifica36-llar-familia
+    enunciat: |-
+      Dos germans adults, sense parella ni fills, comparteixen un habitatge. Segons les definicions treballades, com es classifiquen?
+    opcions:
+      - |-
+        Formen dues llars perquè cadascun és una persona adulta.
+      - |-
+        Formen una llar no familiar perquè no són una parella.
+      - |-
+        Formen una llar amb un nucli monoparental.
+      - |-
+        Formen una llar familiar sense nucli familiar.
+    correcta: D
+    explicacio: |-
+      Els dos germans formen una llar perquè resideixen en el mateix habitatge. És familiar perquè hi ha parentiu, però no constitueixen un nucli: no són una parella ni una relació de progenitor amb fills.
+    revisio: pendent
+
+  - id: E36-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Escenaris de projecció
+    origen: |-
+      apunts: q:especifica36-escenaris
+    enunciat: |-
+      Quina interpretació és correcta dels escenaris alt i baix d'una projecció de població?
+    opcions:
+      - |-
+        Són resultats de combinacions alternatives d'hipòtesis sobre l'evolució demogràfica.
+      - |-
+        Són els límits d'un interval de confiança del 95%.
+      - |-
+        Són dues estimacions de la població ja observada, pendents de revisió.
+      - |-
+        Representen els valors màxim i mínim que la població no podrà superar.
+    correcta: A
+    explicacio: |-
+      Els escenaris resulten de combinacions d'hipòtesis sobre fecunditat, mortalitat i migracions. No són límits inevitables ni intervals de confiança amb una cobertura probabilística determinada.
+    revisio: pendent
+
+  - id: E36-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Funció logística
+    origen: |-
+      apunts: q:especifica36-logistica
+    enunciat: |-
+      En una funció logística de creixement amb població inicial inferior a $K$, què representa habitualment $K$?
+    opcions:
+      - |-
+        La taxa anual de migració neta.
+      - |-
+        El límit al qual tendeix la població segons el model.
+      - |-
+        L'increment absolut de població que es produeix cada any.
+      - |-
+        El nombre d'anys que triga la població a duplicar-se.
+    correcta: B
+    explicacio: |-
+      En el model logístic de creixement, $K$ és el límit asimptòtic al qual tendeix la població. És un supòsit del model, no una capacitat màxima immutable de qualsevol territori.
+    revisio: pendent
+
+  - id: E36-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Grau d'urbanització
+    origen: |-
+      apunts: q:especifica36-degurba
+    enunciat: |-
+      Per què DEGURBA parteix d'una quadrícula de població i no només de la densitat mitjana municipal?
+    opcions:
+      - |-
+        Perquè permet identificar concentracions de població que els límits i les mitjanes municipals poden ocultar.
+      - |-
+        Perquè tots els municipis tenen la mateixa superfície.
+      - |-
+        Perquè classifica els municipis exclusivament segons la superfície construïda.
+      - |-
+        Perquè el nombre total d'habitants no intervé en la classificació.
+    correcta: A
+    explicacio: |-
+      La quadrícula permet identificar concentracions de població independentment dels límits municipals. Una densitat mitjana baixa pot ocultar un nucli urbà concentrat dins d'un municipi extens.
+    revisio: pendent
+
+  - id: E36-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Taxa d'activitat
+    origen: |-
+      apunts: q:especifica36-activitat
+    enunciat: |-
+      En un territori hi ha 800 persones de 16 anys i més: 500 ocupades, 100 aturades i 200 inactives. Quina és la taxa d'activitat d'aquest grup?
+    opcions:
+      - |-
+        62,5%.
+      - |-
+        75%.
+      - |-
+        12,5%.
+      - |-
+        16,7%.
+    correcta: B
+    explicacio: |-
+      La població activa és la suma de persones ocupades i aturades:
+
+      \[ A=500+100=600. \]
+
+      La taxa d'activitat és:
+
+      \[ \frac{A}{P_{16+}}\cdot100 =\frac{600}{800}\cdot100 =75\%. \]
+
+      El denominador inclou tota la població del grup d'edat, també la inactiva.
+    revisio: pendent
+
+  - id: E36-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Població estacional ETCA
+    origen: |-
+      apunts: q:especifica36-etca
+    enunciat: |-
+      Un municipi té 10.000 residents, 1.500 persones no residents presents ETCA i 800 residents absents ETCA. Quines són, respectivament, la població estacional ETCA i la població total ETCA?
+    opcions:
+      - |-
+        2.300 i 12.300.
+      - |-
+        $-700$ i 9.300.
+      - |-
+        1.500 i 11.500.
+      - |-
+        700 i 10.700.
+    correcta: D
+    explicacio: |-
+      La població estacional ETCA és:
+
+      \[ S_{\mathrm{ETCA}}=1.500-800=700. \]
+
+      La població total ETCA és:
+
+      \[ P_{\mathrm{ETCA}}=10.000+700=10.700. \]
+
+      Cal sumar la presència de no residents i restar l'absència de residents.
+    revisio: pendent
+
+  - id: E36-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Nombre i grandària de les llars
+    origen: |-
+      apunts: q:especifica36-grandaria
+    enunciat: |-
+      Una població de 1.200 persones residents en llars manté el mateix nombre d'habitants. Si la grandària mitjana passa de 2,4 a 2 persones per llar, com varia el nombre de llars?
+    opcions:
+      - |-
+        Passa de 600 a 500.
+      - |-
+        Passa de 500 a 500.
+      - |-
+        Passa de 500 a 600.
+      - |-
+        Passa de 500 a 720.
+    correcta: C
+    explicacio: |-
+      El nombre inicial de llars és:
+
+      \[ H_0=\frac{1.200}{2,4}=500. \]
+
+      Amb una grandària mitjana de 2:
+
+      \[ H_1=\frac{1.200}{2}=600. \]
+
+      La disminució de la grandària mitjana genera més llars encara que la població es mantingui constant.
+    revisio: pendent
+
+  - id: E36-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Projecció per components
+    origen: |-
+      apunts: q:especifica36-components
+    enunciat: |-
+      En una projecció per components, hi ha 1.000 persones en un grup d'edat. El factor de supervivència fins a l'edat següent és 0,98 i l'aportació migratòria neta, ja expressada en efectius a la data final, és de 40 persones. Quantes persones hi haurà a l'edat següent?
+    opcions:
+      - |-
+        1.020.
+      - |-
+        1.040.
+      - |-
+        940.
+      - |-
+        980.
+    correcta: A
+    explicacio: |-
+      Primer s'aplica la supervivència i després s'afegeix l'aportació migratòria, ja expressada en efectius finals:
+
+      \[ P_{t+1}=1.000\cdot0,98+40 =980+40 =1.020. \]
+    revisio: pendent
+
+  - id: E36-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Extrapolació lineal i geomètrica
+    origen: |-
+      apunts: q:especifica36-extrapolacio
+    enunciat: |-
+      Dos models parteixen de 20.000 habitants. El primer afegeix 500 habitants cada any; el segon aplica un creixement anual acumulatiu del 2%. Quines poblacions projecten al cap de tres anys, arrodonides a habitants sencers?
+    opcions:
+      - |-
+        21.224 i 21.500, respectivament.
+      - |-
+        21.500 i 21.200, respectivament.
+      - |-
+        21.500 i 21.224, respectivament.
+      - |-
+        20.500 i 20.400, respectivament.
+    correcta: C
+    explicacio: |-
+      El model lineal manté un increment absolut constant:
+
+      \[ P_3=20.000+500\cdot3=21.500. \]
+
+      El model geomètric aplica el percentatge sobre la població actualitzada de cada any:
+
+      \[ P_3=20.000(1,02)^3 =21.224,16 \simeq21.224. \]
+
+      El resultat 21.200 correspondria a aplicar cada any el 2% sobre la població inicial, sense acumulació.
+    revisio: pendent

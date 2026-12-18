@@ -1,0 +1,1421 @@
+# E03 · Secret estadístic i control de la revelació · importat de preguntes_especific_01_16.tex
+tema: 3
+part: especific
+bloc: E1
+titol: |-
+  Secret estadístic i control de la revelació
+preguntes:
+  - id: E03-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Àmbit de protecció
+    origen: |-
+      apunts: q:especifica3-ambit
+    enunciat: |-
+      Quina afirmació diferencia adequadament el secret estadístic i la protecció de dades personals?
+    opcions:
+      - |-
+        Tots dos protegeixen exclusivament informació de persones físiques.
+      - |-
+        El secret estadístic també protegeix informació confidencial d'empreses.
+      - |-
+        El secret estadístic protegeix només dades de resposta obligatòria.
+      - |-
+        La finalitat estadística exclou l'aplicació de la protecció de dades personals.
+    correcta: B
+    explicacio: |-
+      El secret estadístic també protegeix informació confidencial de persones jurídiques, com la facturació d'una empresa. El RGPD protegeix les persones físiques.
+
+      La protecció estadística no es limita a dades de resposta obligatòria. Quan es tracten dades personals, la finalitat estadística no exclou l'aplicació de les garanties corresponents.
+    revisio: revisada
+
+  - id: E03-002
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Durada del deure de secret
+    origen: |-
+      apunts: q:especifica3-durada
+    enunciat: |-
+      Una persona deixa de treballar en un organisme del Sistema estadístic de Catalunya.
+
+      Què succeeix amb el seu deure de secret sobre la informació protegida a què ha tingut accés?
+    opcions:
+      - |-
+        Finalitza quan es cancel·len les seves credencials d'accés.
+      - |-
+        Es manté només si conserva còpies dels fitxers originals.
+      - |-
+        Finalitza quan l'organisme publica els resultats agregats.
+      - |-
+        Es manté després de finalitzar la vinculació professional.
+    correcta: D
+    explicacio: |-
+      La Llei 23/1998 estableix que el deure de secret es manté després de finalitzar l'activitat professional o la vinculació amb l'organisme.
+
+      Cancel·lar les credencials, deixar de conservar fitxers o publicar resultats agregats no extingeix aquesta obligació.
+    revisio: revisada
+
+  - id: E03-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Seguretat i control de la revelació
+    origen: |-
+      apunts: q:especifica3-seguretat
+    enunciat: |-
+      Quina afirmació descriu la relació entre el xifratge dels fitxers i el control estadístic de la revelació?
+    opcions:
+      - |-
+        La seguretat dels fitxers i la protecció de les sortides són complementàries.
+      - |-
+        El xifratge garanteix que qualsevol taula extreta del fitxer sigui segura.
+      - |-
+        El control de la revelació substitueix els permisos i els registres d'accés.
+      - |-
+        Els permisos d'accés eliminen la necessitat de revisar els resultats.
+    correcta: A
+    explicacio: |-
+      El xifratge, els permisos i els registres d'accés protegeixen davant accessos indeguts als fitxers.
+
+      El control estadístic de la revelació comprova que les sortides no permetin identificar unitats ni deduir informació confidencial.
+
+      Un usuari autoritzat pot generar una taula reveladora. Per això, la seguretat dels fitxers i la revisió dels resultats són garanties complementàries.
+    revisio: revisada
+
+  - id: E03-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Unicitat mostral
+    origen: |-
+      apunts: q:especifica3-unicitat
+    enunciat: |-
+      Una combinació de quasiidentificadors apareix una sola vegada en un fitxer mostral.
+
+      Què es pot concloure?
+    opcions:
+      - |-
+        La combinació també és necessàriament única a la població.
+      - |-
+        La combinació deixa de ser rellevant si s'ha eliminat el nom.
+      - |-
+        La persona queda identificada amb probabilitat igual a u.
+      - |-
+        És única a la mostra, però pot correspondre a diverses persones de la població.
+    correcta: D
+    explicacio: |-
+      Una combinació única a la mostra pot correspondre a diverses persones de la població, algunes de les quals no han estat mostrejades.
+
+      La unicitat mostral no implica unicitat poblacional ni identificació segura. El risc depèn també del disseny mostral, de la informació auxiliar i del coneixement sobre la participació.
+    revisio: revisada
+
+  - id: E03-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Dades sintètiques
+    origen: |-
+      apunts: q:especifica3-sintetiques
+    enunciat: |-
+      Quina afirmació sobre les dades sintètiques és adequada?
+    opcions:
+      - |-
+        Són anònimes per definició perquè els registres han estat generats.
+      - |-
+        Requereixen avaluar tant el risc de revelació com la utilitat analítica.
+      - |-
+        Satisfan privacitat diferencial sempre que incorporin aleatorietat.
+      - |-
+        Preserven necessàriament qualsevol relació present a les dades originals.
+    correcta: B
+    explicacio: |-
+      Les dades sintètiques s'obtenen mitjançant un model, però poden reproduir patrons singulars o retenir informació de registres originals.
+
+      Cal avaluar-ne tant la confidencialitat com la utilitat per als usos previstos. La incorporació d'aleatorietat no garanteix, per si sola, privacitat diferencial.
+    revisio: revisada
+
+  - id: E03-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Supressió complementària
+    origen: |-
+      apunts: q:especifica3-supressio
+    enunciat: |-
+      Una fila d'una taula té tres cel·les de valors 2, 8 i 10, i un total de 20. Es considera sensible la cel·la amb valor 2.
+
+      Si només se substitueix aquest valor per un símbol, què passa?
+    opcions:
+      - |-
+        La cel·la queda protegida perquè el valor ja no es mostra explícitament.
+      - |-
+        El risc desapareix si es publica també el percentatge de la cel·la.
+      - |-
+        El valor es recupera per diferència i cal ocultar informació addicional.
+      - |-
+        La cel·la queda protegida si el símbol utilitzat no representa un zero.
+    correcta: C
+    explicacio: |-
+      La cel·la suprimida es recupera a partir del total i les cel·les visibles:
+
+      \[ 20-8-10=2. \]
+
+      Cal aplicar supressió complementària o una altra protecció adequada. Per exemple, es pot ocultar una altra cel·la o el total, comprovant també les columnes i les altres taules publicades.
+
+      El símbol de supressió no representa un zero, però aquesta distinció no impedeix la recuperació per diferència.
+    revisio: revisada
+
+  - id: E03-007
+    tipus: practica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Dominància
+    origen: |-
+      apunts: q:especifica3-dominancia
+    enunciat: |-
+      Una cel·la de facturació agrega quatre empreses amb aportacions de 85, 5, 5 i 5 milions d'euros.
+
+      S'aplica una regla que considera sensible una cel·la quan l'empresa més gran aporta més del 80% del total.
+
+      Quin resultat correspon?
+    opcions:
+      - |-
+        És sensible perquè l'empresa més gran aporta el 85% del total.
+      - |-
+        No és sensible perquè el total supera els 80 milions.
+      - |-
+        No és sensible perquè hi contribueixen quatre empreses.
+      - |-
+        No és sensible perquè les tres empreses petites aporten conjuntament el 15%.
+    correcta: A
+    explicacio: |-
+      El total de la cel·la és:
+
+      \[ T=85+5+5+5=100. \]
+
+      La contribució de l'empresa més gran és:
+
+      \[ \frac{85}{100}=0{,}85=85\%. \]
+
+      Com que supera el llindar del 80%, la cel·la es considera sensible.
+
+      Tenir quatre contribuents no elimina la dominància. L'aportació conjunta del 15% de les empreses petites tampoc impedeix que la més gran superi el llindar.
+    revisio: revisada
+
+  - id: E03-008
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Revelació d'atributs
+    origen: |-
+      apunts: q:especifica3-atributs
+    enunciat: |-
+      Cinc registres comparteixen els quasiidentificadors publicats i tots cinc tenen el mateix diagnòstic. Un tercer sap que una persona concreta pertany a aquest grup.
+
+      Quina valoració és adequada?
+    opcions:
+      - |-
+        El diagnòstic queda protegit perquè hi ha cinc registres possibles.
+      - |-
+        La probabilitat de deduir el diagnòstic és necessàriament d'un cinquè.
+      - |-
+        El grup pot complir 5-anonimat i, alhora, revelar el diagnòstic.
+      - |-
+        El grup incompleix necessàriament el 5-anonimat perquè el diagnòstic es repeteix.
+    correcta: C
+    explicacio: |-
+      El grup pot complir 5-anonimat respecte dels quasiidentificadors publicats, perquè la mateixa combinació apareix en cinc registres.
+
+      Tanmateix, tots comparteixen el diagnòstic. Saber que una persona pertany al grup permet deduir-ne aquest atribut, sense identificar quin registre és el seu.
+
+      El $k$-anonimat no garanteix, per si sol, protecció davant la revelació d'atributs.
+    revisio: revisada
+
+  - id: E03-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Microagregació
+    origen: |-
+      apunts: q:especifica3-microagregacio
+    enunciat: |-
+      Tres valors individuals, 10, 12 i 14, se substitueixen per 12, 12 i 12.
+
+      Quina propietat es conserva i quina es modifica?
+    opcions:
+      - |-
+        Es conserva la variància, però la mitjana augmenta.
+      - |-
+        Es conserva la mitjana i desapareix la variabilitat dins del grup.
+      - |-
+        La mitjana disminueix i la variància augmenta.
+      - |-
+        Es conserven la mitjana i la variància dins del grup.
+    correcta: B
+    explicacio: |-
+      La mitjana original és:
+
+      \[ \bar{x}=\frac{10+12+14}{3}=12. \]
+
+      Després de la transformació:
+
+      \[ \bar{x}^{*}=\frac{12+12+12}{3}=12. \]
+
+      La mitjana es conserva, però tots els valors protegits coincideixen. Per tant, la variància dins del grup es redueix a zero.
+
+      L'exemple mostra que conservar la mitjana no implica conservar tota la informació estadística.
+    revisio: revisada
+
+  - id: E03-010
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Pèrdua d'informació
+    origen: |-
+      apunts: q:especifica3-perdua
+    enunciat: |-
+      Un fitxer protegit conserva exactament les mitjanes i les distribucions marginals de dues variables, però n'altera molt la correlació.
+
+      Es vol utilitzar per estimar una regressió entre aquestes variables.
+
+      Quina conclusió és adequada?
+    opcions:
+      - |-
+        Pot haver-hi una pèrdua important d'utilitat per a aquesta regressió.
+      - |-
+        La pèrdua d'informació és nul·la perquè les distribucions marginals coincideixen.
+      - |-
+        La regressió es conservarà perquè les mitjanes no han canviat.
+      - |-
+        El canvi només pot afectar l'error mostral i no l'estimació del coeficient.
+    correcta: A
+    explicacio: |-
+      La regressió depèn de la relació entre les variables, no només de les seves distribucions marginals.
+
+      En una regressió lineal simple amb intercept, el pendent estimat és:
+
+      \[ \hat{\beta}_1 = \frac{\operatorname{Cov}(X,Y)} {\operatorname{Var}(X)} = r_{XY}\frac{s_Y}{s_X}. \]
+
+      Si es conserven les distribucions marginals, es conserven $s_X$ i $s_Y$, però un canvi en $r_{XY}$ pot modificar el pendent.
+
+      Per tant, pot haver-hi una pèrdua important d'utilitat per a aquesta anàlisi. La distorsió introduïda per la protecció no s'ha de confondre amb l'error mostral.
+    revisio: revisada
+
+  - id: E03-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte de secret estadístic
+    enunciat: |-
+      Quines són les dues dimensions del secret estadístic?
+    opcions:
+      - |-
+        La limitació de l'ús de les dades a les finalitats autoritzades i la prevenció de la revelació d'informació individual.
+      - |-
+        La gratuïtat de la difusió i l'obligació de resposta.
+      - |-
+        La publicació de les microdades i el xifratge dels fitxers.
+      - |-
+        La periodicitat de les estadístiques i la comparabilitat dels resultats.
+    correcta: A
+    explicacio: |-
+      El secret estadístic té dues dimensions:
+
+      - **Limitació de l'ús:** les dades obtingudes amb finalitat estadística no es poden reutilitzar lliurement per prendre decisions administratives individuals.
+      - **Prevenció de la revelació:** no es poden comunicar dades protegides ni resultats que permetin deduir informació individual confidencial.
+    referencia: |-
+      Llei 23/1998, arts. 24–33
+    revisio: revisada
+
+  - id: E03-012
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Limitació de l'ús
+    enunciat: |-
+      Un servei d'inspecció demana a un òrgan estadístic el qüestionari que va respondre una empresa, per comprovar si va declarar correctament la seva plantilla. La resposta es va recollir exclusivament per elaborar una estadística.
+
+      Què ha de fer l'òrgan estadístic?
+    opcions:
+      - |-
+        Lliurar-lo, perquè la inspecció és una funció pública que preval sobre el secret estadístic.
+      - |-
+        Lliurar-lo si la inspecció es compromet a no difondre'l i a utilitzar-lo només en l'expedient.
+      - |-
+        No lliurar-lo: les dades recollides amb finalitat estadística no es poden usar per actuar contra l'informant.
+      - |-
+        Lliurar-ne només les dades de plantilla, perquè no són dades personals de cap treballador.
+    correcta: C
+    explicacio: |-
+      La limitació de l'ús és una de les dues dimensions del secret estadístic: una resposta recollida exclusivament per elaborar una estadística no es pot traslladar sense habilitació a un servei d'inspecció per actuar contra l'informant.
+
+      El secret també protegeix les dades d'empreses, encara que no siguin dades personals. Que el destinatari sigui públic o que es comprometi a no difondre-les no legitima la comunicació: el problema és la finalitat no estadística.
+    referencia: |-
+      Llei 23/1998, arts. 24–33
+    revisio: revisada
+
+  - id: E03-013
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Marc normatiu català
+    enunciat: |-
+      Quina norma catalana regula el Registre de fitxers estadístics i les cessions de dades sotmeses a secret estadístic?
+    opcions:
+      - |-
+        La Llei 5/2016.
+      - |-
+        El Decret 143/2010.
+      - |-
+        El Decret 8/2026.
+      - |-
+        El Decret 62/2026.
+    correcta: B
+    explicacio: |-
+      El Decret 143/2010 regula el Registre de fitxers estadístics i les cessions de dades sotmeses a secret estadístic. Complementa la Llei 23/1998, que regula el secret especialment als articles 24 a 33.
+
+      La Llei 5/2016 va aprovar el PEC 2017–2020, el Decret 8/2026 aprova el programa anual 2026 i el Decret 62/2026 regula l'Idescat.
+    referencia: |-
+      Decret 143/2010
+    revisio: revisada
+
+  - id: E03-014
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Marc normatiu europeu
+    enunciat: |-
+      Quina norma europea regula específicament l'accés a dades confidencials amb finalitats científiques?
+    opcions:
+      - |-
+        El Reglament (UE) 2016/679.
+      - |-
+        El Reglament (UE) 2022/868.
+      - |-
+        El Reglament (UE) 2023/2854.
+      - |-
+        El Reglament (UE) 557/2013.
+    correcta: D
+    explicacio: |-
+      El Reglament (UE) 557/2013 regula l'accés científic a dades confidencials. A escala europea, el secret estadístic es regula al Reglament (CE) 223/2009, especialment a l'article 19 i al capítol V.
+
+      El Reglament 2016/679 és el RGPD, el 2022/868 és el DGA i el 2023/2854 és el Data Act.
+    referencia: |-
+      Reglament (UE) 557/2013
+    revisio: revisada
+
+  - id: E03-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Codi de bones pràctiques
+    enunciat: |-
+      Quin principi del Codi de bones pràctiques de les estadístiques europees recull la confidencialitat estadística i la protecció de dades?
+    opcions:
+      - |-
+        El principi 5.
+      - |-
+        El principi 1 bis.
+      - |-
+        El principi 9.
+      - |-
+        El principi 13.
+    correcta: A
+    explicacio: |-
+      El principi 5 del Codi recull la confidencialitat estadística i la protecció de dades. Forma part del bloc de l'entorn institucional.
+
+      El principi 1 bis tracta la coordinació i la cooperació, el 9, la càrrega no excessiva per als informants, i el 13, la puntualitat.
+    referencia: |-
+      Codi de bones pràctiques de les estadístiques europees (2017), principi 5
+    revisio: revisada
+
+  - id: E03-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Informació protegida
+    enunciat: |-
+      Quina afirmació sobre la informació protegida pel secret estadístic és correcta?
+    opcions:
+      - |-
+        Protegeix la informació confidencial de persones i llars, però no la de les empreses.
+      - |-
+        Protegeix la informació obtinguda directament dels informants, però no la de registres administratius.
+      - |-
+        Pot afectar informació confidencial de persones, llars i empreses, obtinguda directament o d'altres fonts.
+      - |-
+        Protegeix les respostes de les estadístiques de resposta obligatòria, però no les de resposta voluntària.
+    correcta: C
+    explicacio: |-
+      La protecció no es limita als noms ni a les respostes a enquestes obligatòries. Pot afectar informació obtinguda directament, de registres administratius o d'altres fonts, i comprèn informació confidencial sobre persones, llars i empreses.
+
+      Per això, el secret estadístic i la protecció de dades personals no tenen un àmbit idèntic: el RGPD protegeix les persones físiques.
+    referencia: |-
+      Llei 23/1998, arts. 24–33
+    revisio: revisada
+
+  - id: E03-017
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fonts administratives i difusió
+    enunciat: |-
+      L'Idescat utilitza un registre administratiu d'un departament per elaborar una estadística. Un usuari demana a l'Idescat les dades individuals del registre i argumenta que, com que són dades administratives, són públiques.
+
+      Quina valoració és correcta?
+    opcions:
+      - |-
+        L'usuari té raó: en utilitzar-se per a una estadística oficial, les dades passen a ser de difusió lliure.
+      - |-
+        L'usuari no té raó perquè, en arribar a l'Idescat, el registre perd el seu règim propi i queda sotmès només al secret.
+      - |-
+        L'Idescat les pot lliurar si l'usuari les destina a recerca, sense necessitat de garanties addicionals.
+      - |-
+        L'usuari no té raó: el registre conserva el seu règim jurídic propi, i l'accés estadístic no autoritza a difondre'n les dades.
+    correcta: D
+    explicacio: |-
+      Cal distingir la font administrativa original de la seva utilització estadística: el registre conserva el seu règim jurídic propi (no el perd en arribar a l'Idescat), i l'accés estadístic no autoritza a difondre'n lliurement les dades.
+
+      La Llei 23/1998 remet les dades dels registres administratius al règim de confidencialitat i difusió que els sigui aplicable, però això no significa que totes les dades administratives siguin públiques. L'accés científic requereix justificació i garanties.
+    referencia: |-
+      Llei 23/1998, art. 28
+    revisio: revisada
+
+  - id: E03-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Obligacions de custòdia
+    enunciat: |-
+      Què exigeix la Llei 23/1998 respecte de les dades d'identificació immediata de les unitats informants?
+    opcions:
+      - |-
+        Conservar-les indefinidament, per si calen en futures estadístiques.
+      - |-
+        Destruir-les quan ja no siguin necessàries per a les estadístiques programades.
+      - |-
+        Publicar-les en un directori obert un cop acabada l'operació.
+      - |-
+        Transferir-les al Parlament quan finalitzi el Pla estadístic.
+    correcta: B
+    explicacio: |-
+      La Llei 23/1998 exigeix custodiar els fitxers de manera segura, restringir els accessos al personal autoritzat, destruir les dades d'identificació immediata quan ja no siguin necessàries per a les estadístiques programades, i evitar comunicacions no autoritzades i deduccions raonables d'informació individual.
+    referencia: |-
+      Llei 23/1998, arts. 24–33
+    revisio: revisada
+
+  - id: E03-019
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Excepcions al secret
+    enunciat: |-
+      Quin d'aquests supòsits recull l'article 28 de la Llei 23/1998 entre les excepcions al secret estadístic?
+    opcions:
+      - |-
+        Qualsevol dada que sol·liciti una administració pública per a les seves funcions.
+      - |-
+        Les dades individuals que tinguin més de cinc anys d'antiguitat.
+      - |-
+        La renúncia expressa i escrita de la persona interessada a aquesta protecció.
+      - |-
+        La renúncia verbal de la persona interessada comunicada a l'agent enquestador.
+    correcta: C
+    explicacio: |-
+      L'article 28 recull, entre altres supòsits, les dades de coneixement públic que no afecten la intimitat, determinats directoris de difusió general i la renúncia expressa i escrita de la persona interessada a aquesta protecció.
+
+      La renúncia ha de ser expressa i escrita. Que la sol·liciti una administració no legitima per si sol la comunicació, i l'antiguitat de les dades no és una excepció.
+    referencia: |-
+      Llei 23/1998, art. 28
+    revisio: revisada
+
+  - id: E03-020
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Accés científic
+    enunciat: |-
+      Un equip de recerca necessita microdades amb un detall que no es pot publicar en un fitxer d'ús públic, encara que s'hi hagin eliminat els identificadors directes.
+
+      Quina via és adequada?
+    opcions:
+      - |-
+        Un accés científic restringit, amb projecte justificat, compromisos de confidencialitat, entorn segur i revisió de resultats.
+      - |-
+        Un fitxer d'ús públic amb aquest detall, sempre que l'equip signi un compromís de no reidentificar ningú.
+      - |-
+        La cessió del fitxer complet a la universitat, perquè la recerca científica és una excepció general al secret.
+      - |-
+        Denegar l'accés: el secret estadístic només permet difondre resultats agregats, mai microdades.
+    correcta: A
+    explicacio: |-
+      L'accés científic restringit pot permetre treballar amb dades encara confidencials, sense identificadors directes, sota autorització i controls específics. Requereix justificar el projecte, les dades necessàries i les garanties de seguretat, i pot utilitzar compromisos de confidencialitat, entorns segurs i revisió dels resultats.
+
+      Un compromís de l'usuari no converteix un fitxer confidencial en un fitxer d'ús públic, i la recerca no és una excepció general que permeti cedir-lo sense condicions. El secret tampoc no és una prohibició absoluta de l'accés a microdades.
+    referencia: |-
+      Reglament (UE) 557/2013; Llei 23/1998
+    revisio: revisada
+
+  - id: E03-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Anonimització
+    enunciat: |-
+      Quan es poden considerar anonimitzades unes dades?
+    opcions:
+      - |-
+        Quan se n'han eliminat els noms, els documents identificatius i les adreces de les persones.
+      - |-
+        Quan els identificadors s'han substituït per codis i la taula de correspondències es guarda separada.
+      - |-
+        Quan les dades s'han xifrat i només hi accedeix personal sotmès al secret.
+      - |-
+        Quan la transformació impedeix identificar, amb els mitjans raonablement utilitzables, el context i les fonts externes.
+    correcta: D
+    explicacio: |-
+      L'anonimització ha d'impedir la identificació tenint en compte els mitjans raonablement utilitzables. La identificabilitat depèn també del context i de les fonts externes disponibles: eliminar identificadors directes no és suficient.
+
+      Substituir identificadors per codis amb una taula de correspondències és pseudonimització, i les dades continuen essent personals. El xifratge i el control d'accés protegeixen davant accessos indeguts, però no anonimitzen.
+    referencia: |-
+      RGPD, considerant 26
+    revisio: revisada
+
+  - id: E03-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Tipus de revelació
+    enunciat: |-
+      Com s'anomena la revelació que consisteix a deduir una característica confidencial d'una persona, encara que no s'identifiqui quin registre és el seu?
+    opcions:
+      - |-
+        Revelació d'identitat.
+      - |-
+        Revelació d'atribut.
+      - |-
+        Revelació de pertinença.
+      - |-
+        Revelació per diferència.
+    correcta: B
+    explicacio: |-
+      Es distingeixen tres tipus de revelació:
+
+      - **Identitat:** associar un registre o resultat a una persona o empresa concreta.
+      - **Atribut:** deduir una característica confidencial, encara que no s'identifiqui un registre concret.
+      - **Pertinença:** descobrir que una persona forma part d'un conjunt de dades quan aquesta pertinença és sensible.
+    referencia: |-
+      Control de la revelació
+    revisio: revisada
+
+  - id: E03-023
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Revelació de pertinença
+    enunciat: |-
+      Es difon un fitxer de persones ateses en un programa de tractament d'addiccions. Sense saber quin registre és el seu, un tercer pot comprovar que el seu veí hi apareix.
+
+      Quin tipus de revelació s'ha produït?
+    opcions:
+      - |-
+        Revelació de pertinença.
+      - |-
+        Revelació d'identitat.
+      - |-
+        Cap revelació, perquè no s'ha identificat cap registre.
+      - |-
+        Una revelació per arrodoniment.
+    correcta: A
+    explicacio: |-
+      La revelació de pertinença consisteix a descobrir que una persona forma part d'un conjunt de dades quan aquesta pertinença és sensible. Aquí, formar part del fitxer ja revela que la persona ha estat atesa en el programa.
+
+      No cal identificar el registre concret per haver vulnerat la confidencialitat.
+    referencia: |-
+      Control de la revelació
+    revisio: revisada
+
+  - id: E03-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Quasiidentificadors
+    enunciat: |-
+      Quina d'aquestes variables és un quasiidentificador, i no un identificador directe?
+    opcions:
+      - |-
+        El nom i els cognoms.
+      - |-
+        El número del document d'identitat.
+      - |-
+        L'edat.
+      - |-
+        L'adreça postal completa.
+    correcta: C
+    explicacio: |-
+      Els identificadors directes inclouen noms, documents identificatius o adreces completes.
+
+      Els quasiidentificadors són variables que poden identificar quan es combinen entre elles o amb informació externa: edat, municipi, professió, composició de la llar o trajectòria laboral. Una combinació pot ser molt poc freqüent encara que cada variable, per separat, sembli poc identificativa.
+    referencia: |-
+      Control de la revelació
+    revisio: revisada
+
+  - id: E03-025
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Enllaç de fonts
+    enunciat: |-
+      Un organisme disposa de dos fitxers poc detallats que, per separat, no permeten identificar ningú. Vol enllaçar-los per a una anàlisi.
+
+      Quina precaució és adequada?
+    opcions:
+      - |-
+        N'hi ha prou que cada fitxer, per separat, hagi superat l'avaluació de risc.
+      - |-
+        N'hi ha prou de xifrar el fitxer resultant i limitar-ne l'accés.
+      - |-
+        Cal revisar-lo només si algun dels fitxers originals tenia identificadors directes.
+      - |-
+        Reavaluar el risc, perquè l'enllaç pot augmentar la capacitat d'identificació.
+    correcta: D
+    explicacio: |-
+      L'enllaç de fonts pot augmentar la capacitat d'identificació, encara que cada fitxer inicial sembli poc detallat: combinar variables de dos fitxers pot generar combinacions poc freqüents. Per això cal reavaluar el risc del resultat, tingui o no identificadors directes.
+
+      El xifratge protegeix davant accessos indeguts, però no redueix el risc de revelació del contingut.
+    referencia: |-
+      Control de la revelació
+    revisio: revisada
+
+  - id: E03-026
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dades longitudinals
+    enunciat: |-
+      Una enquesta de panel publica cada any un fitxer de microdades, i cadascun, analitzat per separat, té un risc acceptable.
+
+      Quin risc addicional de revelació cal considerar?
+    opcions:
+      - |-
+        Cap d'addicional, sempre que cada fitxer anual compleixi el mateix llindar de freqüència mínima.
+      - |-
+        Que la successió de característiques d'una persona al llarg de les onades actuï com una empremta identificativa.
+      - |-
+        Que l'atrició de la mostra al llarg de les onades en redueixi la representativitat.
+      - |-
+        Que l'ús del mateix identificador de panel en totes les onades vulneri per si mateix el secret estadístic.
+    correcta: B
+    explicacio: |-
+      En dades longitudinals, la successió de característiques d'una persona pot actuar com una empremta identificativa. Cal considerar conjuntament les onades publicades: dues sortides segures per separat poden deixar de ser-ho quan es combinen.
+
+      L'atrició és un problema de qualitat, no de revelació. Mantenir un identificador entre onades és propi d'un panel i no vulnera per si mateix el secret, però fa necessari avaluar el risc del conjunt.
+    referencia: |-
+      Control de la revelació
+    revisio: revisada
+
+  - id: E03-027
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Revisió de la difusió
+    enunciat: |-
+      Abans de publicar, un organisme revisa la confidencialitat de les taules de recomptes absoluts, però no la dels percentatges, les mitjanes ni els mapes interactius.
+
+      Quina valoració és adequada?
+    opcions:
+      - |-
+        És insuficient: els percentatges, les mitjanes i les visualitzacions també poden revelar dades.
+      - |-
+        És suficient, perquè els percentatges es calculen a partir dels recomptes ja revisats.
+      - |-
+        És suficient, perquè els mapes interactius només mostren informació agregada per territori.
+      - |-
+        És suficient si totes les taules de recomptes superen la freqüència mínima.
+    correcta: A
+    explicacio: |-
+      Cal revisar taules, gràfics, mapes, microdades i resultats de models. Els percentatges, les mitjanes o les visualitzacions també poden revelar dades: un percentatge sobre una base petita o una mitjana d'una cel·la amb un sol contribuent en són exemples.
+
+      A més, el risc s'ha d'avaluar conjuntament amb les altres publicacions.
+    referencia: |-
+      Control de la revelació
+    revisio: revisada
+
+  - id: E03-028
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Avaluació contextual del risc
+    enunciat: |-
+      Quina afirmació sobre el risc de revelació d'un fitxer és correcta?
+    opcions:
+      - |-
+        És una propietat del fitxer que es calcula en el moment de publicar-lo i ja no canvia.
+      - |-
+        Depèn del nombre de registres i de variables del fitxer, però no de les fonts externes.
+      - |-
+        Pot augmentar amb noves publicacions i fonts auxiliars, i depèn del que coneix un intrús i de l'esforç necessari.
+      - |-
+        Es redueix a zero quan han passat els terminis de conservació de les dades originals.
+    correcta: C
+    explicacio: |-
+      L'avaluació ha de valorar què coneix un possible intrús, quines fonts pot enllaçar i quin esforç necessita per identificar.
+
+      El risc no és una propietat immutable del fitxer: pot augmentar amb noves publicacions i noves fonts auxiliars.
+    referencia: |-
+      Control de la revelació
+    revisio: revisada
+
+  - id: E03-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Tipus de taules
+    enunciat: |-
+      Una taula presenta la facturació total de les empreses per sector i comarca. De quin tipus de taula es tracta?
+    opcions:
+      - |-
+        D'una taula de freqüències.
+      - |-
+        D'una taula de microdades.
+      - |-
+        D'una taula de contingència de recomptes.
+      - |-
+        D'una taula de magnituds.
+    correcta: D
+    explicacio: |-
+      Les **taules de freqüències** compten unitats, com persones per edat i municipi o empreses per sector. Les **taules de magnituds** agreguen valors, com facturació, salaris o despesa.
+
+      En les taules de magnituds, una cel·la pot contenir moltes empreses i continuar essent sensible si una concentra gairebé tot el total.
+    referencia: |-
+      Control de la revelació en taules
+    revisio: revisada
+
+  - id: E03-030
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Taules ponderades
+    enunciat: |-
+      En una taula elaborada a partir d'una enquesta, una cel·la estima 1.200 persones, però prové de només dos informants.
+
+      Quina valoració és adequada?
+    opcions:
+      - |-
+        No és sensible, perquè l'estimació supera amplament qualsevol freqüència mínima.
+      - |-
+        Pot ser sensible: en taules ponderades cal considerar també el nombre real de contribuents.
+      - |-
+        No és sensible, perquè els factors d'elevació ja impedeixen conèixer els valors individuals.
+      - |-
+        És sensible només si els dos informants pertanyen al mateix municipi.
+    correcta: B
+    explicacio: |-
+      En taules ponderades, una estimació elevada de població pot provenir de molt pocs informants. Per això cal considerar també el nombre real de contribuents, i no només el valor estimat. Els factors d'elevació no amaguen les característiques dels dos informants.
+
+      A més, no hi ha cap llindar universal que garanteixi la confidencialitat: depèn de les variables, del context i de la informació externa.
+    referencia: |-
+      Control de la revelació en taules
+    revisio: revisada
+
+  - id: E03-031
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Regla de dominància
+    enunciat: |-
+      Una cel·la de facturació agrega quatre empreses amb aportacions de 60, 32, 5 i 3 milions d'euros. S'aplica una regla de dominància amb $r=2$ i $\tau=0{,}90$: la cel·la és sensible si les dues aportacions més grans superen el 90% del total.
+
+      Quin resultat correspon?
+    opcions:
+      - |-
+        És sensible, perquè les dues aportacions més grans sumen el 92% del total.
+      - |-
+        No és sensible, perquè l'empresa més gran només aporta el 60% del total.
+      - |-
+        No és sensible, perquè hi contribueixen quatre empreses.
+      - |-
+        No és sensible, perquè les dues empreses petites aporten el 8% del total.
+    correcta: A
+    explicacio: |-
+      El total de la cel·la és $T=60+32+5+3=100$. Les dues aportacions més grans representen:
+
+      \[ \frac{x_{(1)}+x_{(2)}}{T}=\frac{60+32}{100}=0{,}92>0{,}90. \]
+
+      Per tant, la cel·la és sensible. La regla mira les $r=2$ aportacions més grans conjuntament, no només la primera, i el nombre de contribuents no elimina la dominància.
+    referencia: |-
+      Regles de dominància
+    revisio: revisada
+
+  - id: E03-032
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Regla del p%
+    enunciat: |-
+      Una cel·la de magnituds té tres contribuents, amb aportacions de 50, 40 i 10 (total 100). El segon contribuent coneix el total i la seva aportació, i estima la del primer com $T-x_{(2)}$.
+
+      Si s'aplica la regla del $p\%$ amb $p=25$, quina conclusió és correcta?
+    opcions:
+      - |-
+        No és sensible: l'error relatiu de l'estimació del segon contribuent, el 20%, és inferior al 25%.
+      - |-
+        És sensible: el segon contribuent estima 60, amb un error relatiu del 10% sobre el total de la cel·la.
+      - |-
+        És sensible: el segon contribuent estima 60, amb un error relatiu del 20%, inferior al 25%.
+      - |-
+        És sensible, perquè el segon contribuent pot conèixer exactament l'aportació del primer.
+    correcta: C
+    explicacio: |-
+      El segon contribuent estima l'aportació del primer com:
+
+      \[ T-x_{(2)}=100-40=60. \]
+
+      L'error relatiu d'aquesta estimació es mesura respecte del valor real que s'estima (50), no del total:
+
+      \[ \frac{60-50}{50}=0{,}20=20\%. \]
+
+      Com que l'estimació queda dins del 25% del valor real, el contribuent pot estimar massa precisament l'aportació del més gran: la cel·la és **sensible** (un error inferior a $p$ indica sensibilitat, no protecció). No en coneix el valor exacte, perquè desconeix com es reparteix la resta entre el primer i el tercer. El 10% resultaria de dividir per $T=100$.
+    referencia: |-
+      Regla del p%
+    revisio: revisada
+
+  - id: E03-033
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Supressió primària
+    enunciat: |-
+      En una taula publicada, una cel·la sensible s'ha substituït per un símbol de supressió. Com s'ha d'interpretar?
+    opcions:
+      - |-
+        Com un zero.
+      - |-
+        Com una dada absent per manca de resposta.
+      - |-
+        Com un valor no aplicable.
+      - |-
+        Com un valor existent que no es publica per protegir-ne la confidencialitat.
+    correcta: D
+    explicacio: |-
+      La supressió primària consisteix a no publicar les cel·les identificades com a sensibles, substituint-les per un símbol.
+
+      La cel·la suprimida no és zero. També cal distingir-la d'una dada absent o d'un valor no aplicable, que solen tenir símbols propis.
+    referencia: |-
+      Control de la revelació en taules
+    revisio: revisada
+
+  - id: E03-034
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Supressió secundària
+    enunciat: |-
+      Una taula té dues files (A i B), tres columnes i els totals:
+
+      | | C1 | C2 | C3 | Total |
+      |---|---|---|---|---|
+      | A | 3 | 15 | 12 | 30 |
+      | B | 7 | 20 | 13 | 40 |
+      | Total | 10 | 35 | 25 | 70 |
+
+      La cel·la A-C1 (valor 3) és sensible. Es proposa suprimir-la juntament amb A-C2 i publicar la resta. Queda protegida?
+    opcions:
+      - |-
+        Sí: la fila A té dues supressions i, per tant, cap dels dos valors no es pot recuperar.
+      - |-
+        No: es recupera per la columna ($10-7=3$); cal suprimir també cel·les de la fila B, per exemple B-C1 i B-C2.
+      - |-
+        No: es recupera per la columna ($10-7=3$); n'hi ha prou de suprimir també el total de la columna C1.
+      - |-
+        No: es recupera per la columna ($10-7=3$); n'hi ha prou de suprimir també la cel·la B-C1.
+    correcta: B
+    explicacio: |-
+      La fila A ja té dues supressions, però la columna C1 només en té una: el total de la columna i la cel·la B-C1 permeten recuperar el valor, $10-7=3$.
+
+      Les dues solucions parcials tampoc no funcionen:
+
+      - Si només se suprimeix B-C1, es recupera per la fila B: $40-20-13=7$, i llavors $10-7=3$.
+      - Si només se suprimeix el total de C1, es recupera a partir del total general: $70-35-25=10$.
+
+      Si se suprimeixen A-C1, A-C2, B-C1 i B-C2, les equacions de files i columnes només determinen que $\text{A-C1}=a$, amb $0\leq a\leq 10$. Cal comprovar totes les equacions disponibles, incloses les columnes, els totals, les jerarquies i les taules relacionades.
+    referencia: |-
+      Supressió secundària
+    revisio: revisada
+
+  - id: E03-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Agregació i recodificació
+    enunciat: |-
+      Quin efecte té agrupar municipis, edats o sectors en una taula per protegir-ne la confidencialitat?
+    opcions:
+      - |-
+        Augmenta els contribuents per cel·la i conserva els totals de les agrupacions, però perd detall analític.
+      - |-
+        Conserva tot el detall analític, però modifica els totals de les agrupacions.
+      - |-
+        Redueix el nombre de contribuents per cel·la i, amb això, el risc de dominància.
+      - |-
+        Conserva el detall analític a canvi d'introduir soroll en els totals publicats.
+    correcta: A
+    explicacio: |-
+      Agrupar municipis, edats o sectors augmenta el nombre de contribuents per cel·la i pot reduir el risc. Conserva els totals de les agrupacions, però elimina detall analític, i no introdueix soroll.
+
+      Pot ser preferible a suprimir moltes cel·les d'una taula molt desagregada.
+    referencia: |-
+      Control de la revelació en taules
+    revisio: revisada
+
+  - id: E03-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Arrodoniment
+    enunciat: |-
+      En una taula de facturació, una cel·la està dominada per una empresa que aporta el 95% del total. Es proposa protegir-la publicant tots els valors arrodonits a múltiples de cinc milions.
+
+      Quina valoració és adequada?
+    opcions:
+      - |-
+        És suficient, perquè l'arrodoniment impedeix conèixer el valor exacte de l'empresa.
+      - |-
+        És suficient si l'arrodoniment és aleatori i no sistemàtic.
+      - |-
+        Pot ser insuficient: l'arrodoniment no garanteix, per si sol, la protecció d'una cel·la dominada.
+      - |-
+        És suficient si, a més, es publica el nombre d'empreses de la cel·la.
+    correcta: C
+    explicacio: |-
+      L'arrodoniment redueix la precisió, però no garanteix per si sol la protecció d'una cel·la dominada: el total arrodonit continua aproximant molt l'aportació de l'empresa dominant, sigui l'arrodoniment aleatori o no. No cal conèixer el valor exacte perquè hi hagi revelació.
+
+      Caldria una altra protecció, com la supressió amb les supressions secundàries corresponents o l'agregació.
+    referencia: |-
+      Control de la revelació en taules
+    revisio: revisada
+
+  - id: E03-037
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pertorbació en publicacions repetides
+    enunciat: |-
+      Per què cal coordinar les publicacions repetides quan es protegeixen resultats afegint-hi soroll?
+    opcions:
+      - |-
+        Perquè el soroll independent fa que les cel·les publicades deixin de sumar els totals.
+      - |-
+        Perquè la pertorbació s'ha d'aplicar amb la mateixa intensitat a totes les taules de l'any.
+      - |-
+        Perquè el soroll s'acumula i, després de moltes publicacions, les dades perden tota utilitat.
+      - |-
+        Perquè, si es publica moltes vegades el mateix valor amb soroll independent, la mitjana el redueix.
+    correcta: D
+    explicacio: |-
+      La pertorbació modifica els valors mitjançant soroll o ajustos controlats. Pot conservar més cel·les publicables que la supressió, però introdueix distorsió.
+
+      Si el mateix valor es publica moltes vegades amb soroll independent, fer la mitjana de les publicacions redueix el soroll i acosta el valor original. Per això, les publicacions repetides s'han de coordinar. El soroll no s'acumula: al contrari, es compensa.
+    referencia: |-
+      Control de la revelació en taules
+    revisio: revisada
+
+  - id: E03-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Revelació per diferència
+    enunciat: |-
+      Un visor publica que una comarca té 1.250 persones amb una determinada característica. En una altra taula, la suma dels municipis publicats de la comarca, que són tots menys un, és 1.247.
+
+      Quin problema hi ha?
+    opcions:
+      - |-
+        Cap, perquè cada taula, per separat, compleix les regles de freqüència mínima.
+      - |-
+        Es pot deduir que el municipi no publicat té 3 persones amb aquesta característica.
+      - |-
+        Les taules són incoherents: cal ajustar-les perquè els municipis sumin el total comarcal.
+      - |-
+        Només hi ha problema si el municipi no publicat té menys de 1.000 habitants.
+    correcta: B
+    explicacio: |-
+      Si es publica el total d'un territori i el de totes les seves parts menys una, la part restant es pot deduir per diferència:
+
+      \[ 1.250-1.247=3. \]
+
+      Les taules no són incoherents: precisament perquè són coherents, el valor es dedueix. La protecció s'ha d'aplicar al conjunt de la difusió, incloses les jerarquies territorials i les consultes d'un visor interactiu, no només a cada taula aïllada.
+    referencia: |-
+      Diferències i taules enllaçades
+    revisio: revisada
+
+  - id: E03-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      k-anonimat
+    enunciat: |-
+      En un fitxer de microdades, els quasiidentificadors seleccionats són el grup d'edat i la província. Les combinacions tenen aquestes freqüències:
+
+      | Combinació | Registres |
+      |---|---|
+      | 30–39 anys, Girona | 6 |
+      | 40–49 anys, Girona | 3 |
+      | 30–39 anys, Lleida | 5 |
+      | 40–49 anys, Lleida | 7 |
+
+      Quin és el valor més gran de $k$ per al qual el fitxer compleix $k$-anonimat?
+    opcions:
+      - |-
+        $k=3$.
+      - |-
+        $k=5$.
+      - |-
+        $k=6$.
+      - |-
+        $k=21$.
+    correcta: A
+    explicacio: |-
+      Un fitxer compleix $k$-anonimat respecte d'uns quasiidentificadors si cada combinació apareix en almenys $k$ registres.
+
+      La combinació menys freqüent té 3 registres. Per tant, el fitxer compleix 3-anonimat, però no 5-anonimat. El valor 21 és el total de registres.
+    referencia: |-
+      k-anonimat
+    revisio: revisada
+
+  - id: E03-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      l-diversitat i t-proximitat
+    enunciat: |-
+      Quina garantia exigeix diversitat de l'atribut sensible dins de cada grup de registres que comparteixen els quasiidentificadors?
+    opcions:
+      - |-
+        El $k$-anonimat.
+      - |-
+        La $t$-proximitat.
+      - |-
+        La $l$-diversitat.
+      - |-
+        La microagregació.
+    correcta: C
+    explicacio: |-
+      El $k$-anonimat no protegeix davant la revelació d'atributs: si tots els membres d'un grup tenen el mateix diagnòstic, saber que algú hi pertany revela aquest atribut.
+
+      La **$l$-diversitat** exigeix diversitat de l'atribut sensible dins del grup. La **$t$-proximitat** limita la diferència entre la distribució de l'atribut al grup i la distribució de referència. Són garanties diferents, condicionades pels supòsits i la informació auxiliar disponible.
+    referencia: |-
+      Limitacions del k-anonimat
+    revisio: revisada
+
+  - id: E03-041
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Abast del k-anonimat
+    enunciat: |-
+      Un fitxer compleix 5-anonimat. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Cada registre té una probabilitat d'identificació d'exactament $1/5$, sigui quina sigui la informació externa.
+      - |-
+        Cada combinació de totes les variables del fitxer apareix en almenys cinc registres.
+      - |-
+        Cada atribut sensible pren almenys cinc valors diferents dins de cada grup de registres.
+      - |-
+        Cada combinació dels quasiidentificadors seleccionats apareix en almenys cinc registres.
+    correcta: D
+    explicacio: |-
+      Si $k=5$, cada registre comparteix els quasiidentificadors seleccionats (no pas totes les variables) amb almenys quatre registres més. La garantia depèn de quines variables es consideren quasiidentificadores.
+
+      No equival automàticament a una probabilitat real d'identificació de $1/k$, ni protegeix, per si sola, davant la revelació d'atributs. Exigir diversitat de l'atribut sensible dins del grup és la idea de la $l$-diversitat.
+    referencia: |-
+      k-anonimat
+    revisio: revisada
+
+  - id: E03-042
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Supressió de variables i supressió local
+    enunciat: |-
+      Quina és la diferència entre la supressió de variables i la supressió local?
+    opcions:
+      - |-
+        No n'hi ha cap: són dos noms del mateix mètode.
+      - |-
+        La supressió de variables retira una característica completa; la supressió local oculta valors concrets dels registres més identificables.
+      - |-
+        La supressió de variables s'aplica a taules i la local, a gràfics.
+      - |-
+        La supressió local retira registres sencers; la de variables afegeix soroll.
+    correcta: B
+    explicacio: |-
+      La **supressió de variables** retira una característica completa del fitxer. La **supressió local** oculta valors concrets dels registres més identificables.
+
+      La supressió local conserva més informació, però pot afectar especialment determinats grups i alterar-ne l'anàlisi.
+    referencia: |-
+      Mètodes de protecció de microdades
+    revisio: revisada
+
+  - id: E03-043
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Truncament superior
+    enunciat: |-
+      En un fitxer de microdades d'ingressos, tots els valors superiors a 100.000 euros es publiquen com a "100.000 euros o més". Quin mètode s'ha aplicat i quina limitació té?
+    opcions:
+      - |-
+        Truncament superior (*top coding*): protegeix els valors extrems, però dificulta estudiar les cues de la distribució i la desigualtat.
+      - |-
+        Microagregació: conserva exactament la variància.
+      - |-
+        Intercanvi de valors: modifica les associacions entre registres.
+      - |-
+        Privacitat diferencial: no comporta cap pèrdua d'informació.
+    correcta: A
+    explicacio: |-
+      El *top coding* agrupa els valors superiors a un llindar, i el *bottom coding* fa el mateix amb els inferiors.
+
+      Protegeix els valors extrems, que solen ser identificatius, però dificulta estudiar les cues, la desigualtat o les grans empreses.
+    referencia: |-
+      Mètodes de protecció de microdades
+    revisio: revisada
+
+  - id: E03-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Addició de soroll
+    enunciat: |-
+      Una variable té $\operatorname{Var}(X)=400$. Es publica $X^*=X+\varepsilon$, amb un soroll de mitjana zero, independent de $X$ i amb $\operatorname{Var}(\varepsilon)=100$.
+
+      Quina afirmació és correcta?
+    opcions:
+      - |-
+        Es conserven en esperança tant la mitjana com la variància.
+      - |-
+        La variància es redueix a 300, perquè el soroll compensa la variabilitat original.
+      - |-
+        La mitjana es conserva en esperança, però $\operatorname{Var}(X^*)=500$.
+      - |-
+        La mitjana augmenta en 100 unitats.
+    correcta: C
+    explicacio: |-
+      Si el soroll té mitjana zero, la mitjana es conserva en esperança. Com que és independent de $X$:
+
+      \[ \operatorname{Var}(X^*)=\operatorname{Var}(X)+\operatorname{Var}(\varepsilon)=400+100=500. \]
+
+      Preservar la mitjana en esperança no significa preservar variàncies, correlacions ni resultats de regressió.
+    referencia: |-
+      Addició de soroll
+    revisio: revisada
+
+  - id: E03-045
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Intercanvi de valors
+    enunciat: |-
+      Quina característica té l'intercanvi de valors (*swapping*) com a mètode de protecció?
+    opcions:
+      - |-
+        Modifica probabilísticament les categories d'una variable segons una matriu de transició.
+      - |-
+        Substitueix els valors de cada grup de registres semblants pel valor mitjà del grup.
+      - |-
+        Agrupa els valors per sobre d'un llindar en una categoria superior oberta.
+      - |-
+        Intercanvia valors entre registres: pot preservar les marginals i modificar les associacions individuals.
+    correcta: D
+    explicacio: |-
+      El *swapping* intercanvia valors entre registres. Pot preservar les distribucions marginals mentre modifica les associacions individuals; per exemple, intercanviar ubicacions entre llars seleccionades pot dificultar la identificació territorial.
+
+      Les altres opcions descriuen el PRAM (matriu de transició), la microagregació (valor mitjà del grup) i la codificació superior (*top coding*).
+    referencia: |-
+      Mètodes de protecció de microdades
+    revisio: revisada
+
+  - id: E03-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      PRAM
+    enunciat: |-
+      Com funciona el mètode PRAM de protecció de microdades?
+    opcions:
+      - |-
+        Substitueix els valors de cada grup de registres similars pel centre del grup.
+      - |-
+        Modifica probabilísticament les categories d'una variable segons una matriu de transició.
+      - |-
+        Agrupa les categories rares en una categoria comuna a tot el fitxer.
+      - |-
+        Elimina els registres amb combinacions úniques.
+    correcta: B
+    explicacio: |-
+      El PRAM modifica probabilísticament les categories segons una matriu de transició: algunes persones poden passar d'una categoria a una altra en el fitxer protegit.
+
+      Es pot dissenyar per preservar determinades distribucions, però cal avaluar-ne els efectes sobre les taules i els models. Substituir valors pel centre del grup és microagregació, i agrupar categories és recodificació.
+    referencia: |-
+      Pertorbació de categories
+    revisio: revisada
+
+  - id: E03-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Privacitat diferencial
+    enunciat: |-
+      Quina afirmació sobre la privacitat diferencial és correcta?
+    opcions:
+      - |-
+        Un $\varepsilon$ menor implica més protecció, habitualment amb més pèrdua d'utilitat, i cal controlar l'efecte conjunt de les publicacions.
+      - |-
+        Un $\varepsilon$ menor implica més protecció, i el soroll es pot calibrar per a cada publicació sense considerar les altres.
+      - |-
+        Un $\varepsilon$ més gran implica més protecció, perquè el mecanisme afegeix més soroll als resultats.
+      - |-
+        Qualsevol mecanisme que afegeixi soroll aleatori de mitjana zero satisfà la privacitat diferencial.
+    correcta: A
+    explicacio: |-
+      La privacitat diferencial limita quant pot canviar la distribució d'una sortida quan canvia la contribució d'una persona, segons la definició de bases veïnes adoptada.
+
+      En condicions comparables, un $\varepsilon$ menor implica més soroll i més protecció, habitualment amb més cost d'utilitat. No consisteix a afegir qualsevol soroll: cal calibrar-lo i controlar l'efecte conjunt de les publicacions, perquè les pèrdues de privacitat s'acumulen.
+    referencia: |-
+      NIST SP 800-226
+    revisio: revisada
+
+  - id: E03-048
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mesures de pèrdua d'informació
+    enunciat: |-
+      Quatre valors originals d'una variable, 10, 20, 30 i 40, es publiquen protegits com a 12, 18, 33 i 40.
+
+      Quin és l'error quadràtic mitjà (MSE) entre els valors protegits i els originals?
+    opcions:
+      - |-
+        1,75.
+      - |-
+        3,00.
+      - |-
+        4,25.
+      - |-
+        17,00.
+    correcta: C
+    explicacio: |-
+      Les diferències són $2$, $-2$, $3$ i $0$, i els seus quadrats, $4$, $4$, $9$ i $0$:
+
+      \[ \operatorname{MSE}=\frac{1}{n}\sum_{i=1}^{n}(x_i^*-x_i)^2=\frac{4+4+9+0}{4}=4{,}25. \]
+
+      El valor 17 és la suma dels quadrats sense dividir per $n$. El MSE depèn de l'escala i no resumeix tota la utilitat; per comparar variables diferents pot caldre estandarditzar.
+    referencia: |-
+      Pèrdua d'informació
+    revisio: revisada
+
+  - id: E03-049
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Pèrdua selectiva
+    enunciat: |-
+      Per protegir un fitxer, totes les edats superiors a 65 anys s'agrupen en una sola categoria. Per a quina anàlisi pot ser més perjudicial aquesta protecció?
+    opcions:
+      - |-
+        Per estimar la proporció de persones de 65 anys o més.
+      - |-
+        Per estimar l'edat mitjana de les persones de menys de 30 anys.
+      - |-
+        Per estimar el total de la població.
+      - |-
+        Per comparar les persones de 65–74 anys amb les de 85 anys o més.
+    correcta: D
+    explicacio: |-
+      Agrupar totes les edats superiors a 65 anys pot tenir poc efecte sobre una estimació del conjunt de la població, però impedeix comparar persones de 65–74 anys amb persones de 85 anys o més.
+
+      La utilitat depèn de la pregunta analítica. També cal comprovar si la protecció afecta desproporcionadament grups petits o característiques rares.
+    referencia: |-
+      Pèrdua d'informació
+    revisio: revisada
+
+  - id: E03-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Incertesa addicional
+    enunciat: |-
+      Un investigador analitza un fitxer protegit amb addició de soroll com si fossin les observacions originals, i interpreta els errors estàndard que obté com a errors mostrals.
+
+      Quina valoració és adequada?
+    opcions:
+      - |-
+        És correcte, perquè el soroll té mitjana zero i no afecta la inferència.
+      - |-
+        Pot ser incorrecte: la pertorbació afegeix variabilitat o biaix que no és error mostral, i cal considerar-ne el mecanisme.
+      - |-
+        És correcte si el fitxer conserva les mitjanes i les distribucions marginals originals.
+      - |-
+        Només és incorrecte si el soroll està correlacionat amb les variables analitzades.
+    correcta: B
+    explicacio: |-
+      La pertorbació pot afegir variabilitat o biaix als resultats, i aquesta distorsió no s'ha de confondre amb l'error mostral. Encara que el soroll sigui independent i de mitjana zero, augmenta la variància observada.
+
+      Quan correspon, la inferència ha de considerar el mecanisme de protecció. Analitzar dades pertorbades com si fossin observacions originals pot produir errors estàndard o conclusions inadequats.
+    referencia: |-
+      Pèrdua d'informació
+    revisio: revisada

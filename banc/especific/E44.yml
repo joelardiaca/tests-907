@@ -1,0 +1,276 @@
+# E44 · Comptabilitat nacional i regional · importat de preguntes_especific_34_50.tex
+tema: 44
+part: especific
+bloc: E3
+titol: |-
+  Comptabilitat nacional i regional
+preguntes:
+  - id: E44-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      PIB des de l'òptica de l'oferta
+    origen: |-
+      apunts: q:especifica44-oferta
+    enunciat: |-
+      Per calcular el PIB des de l'òptica de l'oferta, quin ajust s'ha de fer a la suma dels VAB de les branques valorats a preus bàsics?
+    opcions:
+      - |-
+        Afegir els impostos sobre els productes i restar les subvencions sobre els productes.
+      - |-
+        Restar els salaris i afegir les cotitzacions socials.
+      - |-
+        Afegir tots els impostos i restar totes les transferències públiques.
+      - |-
+        Restar el consum de capital fix.
+    correcta: A
+    explicacio: |-
+      Per passar de la suma dels VAB a preus bàsics al PIB a preus de mercat cal afegir els impostos sobre els productes i restar les subvencions sobre aquests:
+
+      \[ PIB=\sum_j VAB_j+\text{Impostos sobre els productes} -\text{Subvencions sobre els productes}. \]
+    revisio: pendent
+
+  - id: E44-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Formació bruta de capital
+    origen: |-
+      apunts: q:especifica44-capital
+    enunciat: |-
+      Quina operació forma part de la formació bruta de capital?
+    opcions:
+      - |-
+        La compra d'accions ja existents per part d'una llar.
+      - |-
+        La compra de farina per elaborar pa durant el mateix període.
+      - |-
+        L'augment d'existències de productes fabricats i encara no venuts.
+      - |-
+        El pagament d'una pensió de jubilació.
+    correcta: C
+    explicacio: |-
+      L'augment d'existències forma part de la formació bruta de capital: és producció del període que encara no s'ha venut. La pensió és una transferència; la farina utilitzada per produir pa és consum intermedi, i la compra d'accions és una operació financera.
+    revisio: pendent
+
+  - id: E44-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Volums encadenats
+    origen: |-
+      apunts: q:especifica44-encadenats
+    enunciat: |-
+      Quina afirmació sobre els volums encadenats és correcta?
+    opcions:
+      - |-
+        Garanteixen que tots els components siguin additius en qualsevol any.
+      - |-
+        Mantenen fixos els preus de l'any de referència durant tota la sèrie.
+      - |-
+        Eliminen simultàniament els efectes dels preus i de l'estacionalitat.
+      - |-
+        Actualitzen les ponderacions i els seus components no sumen necessàriament el total.
+    correcta: D
+    explicacio: |-
+      Els volums encadenats actualitzen les ponderacions i enllacen les variacions obtingudes. Això evita mantenir estructures de preus antigues, però comporta que els components no siguin necessàriament additius. L'encadenament no elimina l'estacionalitat.
+    revisio: pendent
+
+  - id: E44-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Sectors institucionals i branques d'activitat
+    origen: |-
+      apunts: q:especifica44-sectors
+    enunciat: |-
+      Quina distinció entre sectors institucionals i branques d'activitat és correcta?
+    opcions:
+      - |-
+        Els sectors agrupen establiments segons l'activitat; les branques agrupen unitats segons la seva funció econòmica.
+      - |-
+        Els sectors agrupen unitats segons la seva funció i comportament; les branques agrupen unitats productores segons l'activitat.
+      - |-
+        Són dues denominacions de la mateixa classificació.
+      - |-
+        Les branques només s'utilitzen en comptes regionals i els sectors només en comptes nacionals.
+    correcta: B
+    explicacio: |-
+      Els sectors institucionals agrupen unitats segons la seva funció i comportament econòmic, i permeten analitzar rendes, estalvi i finançament. Les branques agrupen unitats productores segons l'activitat desenvolupada.
+    revisio: pendent
+
+  - id: E44-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Trimestralització i ajust estacional
+    origen: |-
+      apunts: q:especifica44-ajust
+    enunciat: |-
+      Quina afirmació diferencia correctament trimestralització i ajust estacional?
+    opcions:
+      - |-
+        L'ajust estacional obliga a assignar una quarta part del total anual a cada trimestre.
+      - |-
+        La trimestralització i l'ajust estacional són dues tècniques alternatives per calcular el PIB en volum.
+      - |-
+        La trimestralització estima valors trimestrals coherents amb les dades anuals; l'ajust estacional extreu patrons recurrents dins de l'any.
+      - |-
+        La trimestralització elimina els efectes dels preus; l'ajust estacional distribueix els totals anuals.
+    correcta: C
+    explicacio: |-
+      La trimestralització estima el perfil trimestral respectant les restriccions anuals. L'ajust estacional extreu patrons recurrents dins de l'any. Eliminar l'efecte dels preus és una operació diferent: la deflació.
+    revisio: pendent
+
+  - id: E44-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Càlcul del PIB a preus de mercat
+    origen: |-
+      apunts: q:especifica44-calculpib
+    enunciat: |-
+      Una economia presenta una producció de 500 milions, consums intermedis de 220 milions, impostos sobre els productes de 35 milions i subvencions sobre els productes de 5 milions. Quin és el PIB a preus de mercat?
+    opcions:
+      - |-
+        250 milions.
+      - |-
+        310 milions.
+      - |-
+        320 milions.
+      - |-
+        280 milions.
+    correcta: B
+    explicacio: |-
+      El valor afegit brut és:
+
+      \[ VAB=500-220=280\text{ milions}. \]
+
+      Afegint els impostos nets sobre els productes:
+
+      \[ PIB=280+35-5=310\text{ milions}. \]
+    revisio: pendent
+
+  - id: E44-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Creixement en volum i deflactor
+    origen: |-
+      apunts: q:especifica44-deflactor
+    enunciat: |-
+      Respecte d'un any de referència, el PIB a preus corrents passa de 200 a 242 milions. El PIB en volum, expressat en nivells monetaris coherents amb aquella referència, passa de 200 a 220 milions. Quina combinació és correcta per a l'últim any?
+    opcions:
+      - |-
+        Creixement en volum del 10% i deflactor igual a 110.
+      - |-
+        Creixement en volum del 10% i deflactor igual a 121.
+      - |-
+        Creixement en volum del 21% i deflactor igual a 110.
+      - |-
+        Creixement en volum de l'11% i deflactor igual a 110.
+    correcta: A
+    explicacio: |-
+      El creixement en volum és:
+
+      \[ g=\left(\frac{220}{200}-1\right)\cdot100=10\%. \]
+
+      El deflactor implícit és:
+
+      \[ D=\frac{242}{220}\cdot100=110. \]
+
+      El creixement nominal del 21% combina l'augment del volum i el dels preus.
+    revisio: pendent
+
+  - id: E44-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació del PIB municipal
+    origen: |-
+      apunts: q:especifica44-territorial
+    enunciat: |-
+      Un municipi té un PIB per habitant molt elevat i rep diàriament moltes persones que hi treballen però resideixen fora. Quina interpretació és adequada?
+    opcions:
+      - |-
+        La mobilitat laboral implica que el càlcul del PIB municipal és incorrecte.
+      - |-
+        El PIB per habitant pot ser elevat per la concentració de producció i no reflectir els recursos de les llars residents.
+      - |-
+        Els residents disposen necessàriament d'una renda igual al PIB per habitant.
+      - |-
+        El PIB municipal s'ha de traslladar íntegrament als municipis de residència dels treballadors.
+    correcta: B
+    explicacio: |-
+      El PIB s'atribueix al territori on es genera la producció. Si hi treballen moltes persones no residents, dividir aquesta producció entre la població resident pot donar un PIB per habitant elevat. Per estudiar els recursos de les llars residents és més adequada la seva renda disponible.
+    revisio: pendent
+
+  - id: E44-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Repartiment trimestral
+    origen: |-
+      apunts: q:especifica44-trimestralitzacio
+    enunciat: |-
+      Es vol distribuir un flux anual de 800 milions entre quatre trimestres. Un indicador suggereix pesos del 15%, 25%, 35% i 25%. Aplicant un repartiment proporcional simple, quins valors s'obtenen?
+    opcions:
+      - |-
+        120, 200, 280 i 200 milions.
+      - |-
+        120, 200, 240 i 240 milions.
+      - |-
+        200, 200, 200 i 200 milions.
+      - |-
+        150, 250, 350 i 250 milions.
+    correcta: A
+    explicacio: |-
+      Aplicant els pesos al total anual:
+
+      \[ \begin{aligned} T_1&=800\cdot0,15=120,\\ T_2&=800\cdot0,25=200,\\ T_3&=800\cdot0,35=280,\\ T_4&=800\cdot0,25=200. \end{aligned} \]
+
+      Es respecta el total:
+
+      \[ 120+200+280+200=800\text{ milions}. \]
+
+      El repartiment 120, 200, 240 i 240 també suma 800, però no respecta els pesos del tercer i quart trimestre.
+    revisio: pendent
+
+  - id: E44-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Taxes de variació trimestrals
+    origen: |-
+      apunts: q:especifica44-taxes
+    enunciat: |-
+      El PIB trimestral ajustat d'estacionalitat i calendari és de 105 en el trimestre actual, 104 en l'anterior i 100 en el mateix trimestre de l'any passat. Quines són, aproximadament, les taxes intertrimestral i interanual?
+    opcions:
+      - |-
+        Intertrimestral: 1%; interanual: 4%.
+      - |-
+        Intertrimestral: 5%; interanual: 0,96%.
+      - |-
+        Intertrimestral: 0,95%; interanual: 4,76%.
+      - |-
+        Intertrimestral: 0,96%; interanual: 5%.
+    correcta: D
+    explicacio: |-
+      La taxa intertrimestral compara amb el trimestre anterior:
+
+      \[ g_{\mathrm{intertrimestral}} =\left(\frac{105}{104}-1\right)\cdot100 \approx0,96\%. \]
+
+      La taxa interanual compara amb el mateix trimestre de l'any anterior:
+
+      \[ g_{\mathrm{interanual}} =\left(\frac{105}{100}-1\right)\cdot100 =5\%. \]
+    revisio: pendent

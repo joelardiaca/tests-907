@@ -1,0 +1,268 @@
+# E47 · Recerca, innovació i societat digital · importat de preguntes_especific_34_50.tex
+tema: 47
+part: especific
+bloc: E3
+titol: |-
+  Recerca, innovació i societat digital
+preguntes:
+  - id: E47-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Criteris d'R+D
+    origen: |-
+      apunts: q:especifica47-criteris
+    enunciat: |-
+      Quina activitat compleix millor els criteris per considerar-la R+D?
+    opcions:
+      - |-
+        Formar el personal en l'ús habitual d'un programa de comptabilitat.
+      - |-
+        Aplicar un control rutinari de qualitat amb un procediment conegut.
+      - |-
+        Desenvolupar i provar un material nou amb incertesa sobre el resultat, seguint un projecte documentat.
+      - |-
+        Substituir ordinadors antics per models comercials més ràpids.
+    correcta: C
+    explicacio: |-
+      El desenvolupament i la prova d'un material nou poden reunir novetat, creativitat, incertesa, sistematicitat i transferibilitat o reproductibilitat. Les compres ordinàries d'equipament, els controls rutinaris i la formació habitual no constitueixen R+D per si mateixos.
+    revisio: pendent
+
+  - id: E47-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Concepte d'innovació
+    origen: |-
+      apunts: q:especifica47-innovacio
+    enunciat: |-
+      Quina situació constitueix una innovació segons el Manual d'Oslo?
+    opcions:
+      - |-
+        Una empresa inicia una recerca que encara no ha generat cap canvi en productes o processos.
+      - |-
+        Una empresa implanta un procés significativament diferent del seu anterior, encara que altres empreses ja l'utilitzin.
+      - |-
+        Una empresa anuncia que estudiarà la possibilitat d'oferir un servei nou.
+      - |-
+        Una empresa dissenya un prototip nou, però encara no l'ha introduït al mercat ni l'utilitza.
+    correcta: B
+    explicacio: |-
+      La innovació requereix una diferència significativa respecte dels productes o processos anteriors de l'empresa i la seva introducció efectiva al mercat o posada en ús. Pot ser nova per a l'empresa sense ser una novetat mundial.
+    revisio: pendent
+
+  - id: E47-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Execució i finançament
+    origen: |-
+      apunts: q:especifica47-sectors
+    enunciat: |-
+      Una administració finança una recerca executada íntegrament per una universitat pública. Com es classifica?
+    opcions:
+      - |-
+        Execució empresarial, perquè hi ha una prestació de serveis.
+      - |-
+        Execució i finançament del sector Administració pública.
+      - |-
+        Execució d'ensenyament superior i finançament públic.
+      - |-
+        Execució del sector Administració pública i finançament d'ensenyament superior.
+    correcta: C
+    explicacio: |-
+      Cal separar qui executa l'activitat de qui la finança. Les universitats es classifiquen en ensenyament superior, també quan són públiques. L'Administració aporta el finançament, però no executa aquesta recerca.
+    revisio: pendent
+
+  - id: E47-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Classificació del Manual d'Oslo
+    origen: |-
+      apunts: q:especifica47-oslo
+    enunciat: |-
+      Quina afirmació distingeix correctament la classificació tradicional d'innovació i la del Manual d'Oslo 2018?
+    opcions:
+      - |-
+        El manual de 2018 exclou les innovacions organitzatives perquè no són tecnològiques.
+      - |-
+        La classificació tradicional ja utilitzava exclusivament les dues categories actuals.
+      - |-
+        El manual de 2018 considera innovació qualsevol compra de tecnologia, encara que no representi cap canvi significatiu.
+      - |-
+        El manual de 2018 agrupa la innovació empresarial en producte i processos de negoci, incorporant funcions organitzatives i comercials dins d'aquests processos.
+    correcta: D
+    explicacio: |-
+      El Manual d'Oslo 2018 distingeix innovacions de producte i de processos de negoci. Aquest segon grup incorpora funcions que la classificació anterior tractava separadament, com organització i comercialització. No s'exclouen pel fet de no ser estrictament tecnològiques.
+    revisio: pendent
+
+  - id: E47-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Comparabilitat dels indicadors TIC
+    origen: |-
+      apunts: q:especifica47-cobertura
+    enunciat: |-
+      Quina afirmació sobre les estadístiques TIC és correcta?
+    opcions:
+      - |-
+        Cal distingir unitats, grups d'edat i períodes de referència abans de comparar indicadors.
+      - |-
+        Tots els indicadors TIC d'una mateixa enquesta es refereixen necessàriament als darrers dotze mesos.
+      - |-
+        Un indicador referit a persones de 16 a 74 anys representa tota la població resident.
+      - |-
+        El percentatge de llars connectades coincideix amb el percentatge de persones usuàries d'internet.
+    correcta: A
+    explicacio: |-
+      Els indicadors poden referir-se a llars, persones o empreses, amb grups d'edat i períodes diferents. L'accés de la llar no implica ús de tots els membres, i les dades de persones de 16 a 74 anys no cobreixen automàticament tota la població.
+    revisio: pendent
+
+  - id: E47-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Despesa interna en R+D
+    origen: |-
+      apunts: q:especifica47-despesa
+    enunciat: |-
+      Una empresa executa R+D interna per 300.000 euros i paga 100.000 euros a una universitat del mateix territori perquè executi una recerca. La universitat dedica íntegrament aquests 100.000 euros a executar-la. Sense altres activitats, quina és la despesa interna total en R+D del territori?
+    opcions:
+      - |-
+        400.000 euros.
+      - |-
+        200.000 euros.
+      - |-
+        300.000 euros.
+      - |-
+        500.000 euros.
+    correcta: A
+    explicacio: |-
+      S'agrega la despesa interna de les unitats executores:
+
+      \[ 300.000+100.000=400.000\text{ euros}. \]
+
+      Els 100.000 euros pagats a la universitat són despesa externa per a l'empresa i financen l'execució de la universitat. Tornar-los a sumar duplicaria la mateixa activitat.
+    revisio: pendent
+
+  - id: E47-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Personal en equivalència a jornada completa
+    origen: |-
+      apunts: q:especifica47-ejc
+    enunciat: |-
+      Un centre té 8 persones dedicades exclusivament a R+D durant tot l'any i 6 persones més que hi dediquen cadascuna la meitat de la jornada anual. Quin personal d'R+D representa?
+    opcions:
+      - |-
+        8 persones físiques i 11 EJC.
+      - |-
+        14 persones físiques i 11 EJC.
+      - |-
+        11 persones físiques i 14 EJC.
+      - |-
+        14 persones físiques i 14 EJC.
+    correcta: B
+    explicacio: |-
+      El nombre de persones físiques és:
+
+      \[ 8+6=14. \]
+
+      El temps dedicat a R+D en equivalència a jornada completa és:
+
+      \[ EJC=8\cdot1+6\cdot0,5=11. \]
+    revisio: pendent
+
+  - id: E47-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Activitats i intensitat d'innovació
+    origen: |-
+      apunts: q:especifica47-intensitat
+    enunciat: |-
+      Dins de la població estudiada, una empresa presenta despeses en activitats innovadores de 200.000 euros i un volum de negoci de 5 milions. Ha dedicat recursos a un projecte, però encara no ha introduït cap producte ni procés significativament millorat durant el període. Quina interpretació és correcta?
+    opcions:
+      - |-
+        Té activitats innovadores i una intensitat d'innovació del 4%, però no es pot classificar com a innovadora només per aquest projecte.
+      - |-
+        Té activitats innovadores i una intensitat d'innovació del 25%.
+      - |-
+        És necessàriament innovadora i té una intensitat d'innovació del 4%.
+      - |-
+        No té activitats innovadores perquè encara no ha implementat cap resultat.
+    correcta: A
+    explicacio: |-
+      La intensitat d'innovació és:
+
+      \[ I=\frac{200.000}{5.000.000}\cdot100=4\%. \]
+
+      L'empresa ha fet activitats innovadores, però encara no ha implementat cap innovació. La despesa orientada a innovar no implica necessàriament haver obtingut una innovació durant el període.
+    revisio: pendent
+
+  - id: E47-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Indicadors de comerç electrònic
+    origen: |-
+      apunts: q:especifica47-comerc
+    enunciat: |-
+      En una població de 100 empreses, 20 venen electrònicament. El conjunt de les empreses factura 50 milions, dels quals 15 corresponen a vendes electròniques. Quins són el percentatge d'empreses amb vendes electròniques i el pes d'aquestes vendes en la facturació total?
+    opcions:
+      - |-
+        30% i 20%, respectivament.
+      - |-
+        30% i 30%, respectivament.
+      - |-
+        20% i 20%, respectivament.
+      - |-
+        20% i 30%, respectivament.
+    correcta: D
+    explicacio: |-
+      El percentatge d'empreses amb vendes electròniques és:
+
+      \[ \frac{20}{100}\cdot100=20\%. \]
+
+      El pes monetari de les vendes electròniques és:
+
+      \[ \frac{15}{50}\cdot100=30\%. \]
+
+      El primer indicador compta empreses; el segon relaciona imports de facturació.
+    revisio: pendent
+
+  - id: E47-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Administració digital
+    origen: |-
+      apunts: q:especifica47-administracio
+    enunciat: |-
+      Un ajuntament registra 10.000 tràmits electrònics durant un any, efectuats per 4.000 persones diferents. A més, el 90% dels procediments del seu catàleg es poden tramitar en línia. Quina conclusió és adequada?
+    opcions:
+      - |-
+        Hi ha 10.000 persones usuàries, perquè cada tràmit representa una persona.
+      - |-
+        Les dades mesuren dimensions diferents: volum de tràmits, persones usuàries i disponibilitat de procediments digitals.
+      - |-
+        El 10% restant dels procediments explica necessàriament tota la manca d'ús digital.
+      - |-
+        El 90% dels residents ha utilitzat l'administració electrònica.
+    correcta: B
+    explicacio: |-
+      Els 10.000 tràmits mesuren operacions; les 4.000 persones, usuaris diferents, i el 90%, disponibilitat de procediments digitals. No es pot deduir el percentatge de residents usuaris sense conèixer la població i la residència dels usuaris, ni atribuir tota la manca d'ús als procediments no digitalitzats.
+    revisio: pendent

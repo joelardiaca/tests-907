@@ -1,0 +1,227 @@
+# G06 · Institucions de control i de garantia · importat de preguntes_general_1_12.tex
+tema: 6
+part: general
+bloc: G1
+titol: |-
+  Institucions de control i de garantia
+preguntes:
+  - id: G06-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu6-mandats
+    enunciat: |-
+      Quina de les afirmacions següents sobre l'elecció i el mandat dels titulars de les institucions de control i de garantia és correcta?
+    opcions:
+      - |-
+        El director de l'OAC és elegit pel Parlament a proposta de la presidència de la Generalitat per un mandat de sis anys no renovable.
+      - |-
+        El director de l'APDCAT és elegit per un mandat de sis anys no renovable.
+      - |-
+        El síndic de greuges és elegit per majoria absoluta del Parlament per un mandat de sis anys.
+      - |-
+        Els titulars de les tres institucions poden ser elegits per majoria absoluta en segona votació.
+    correcta: A
+    explicacio: |-
+      El director de l'OAC és elegit pel Parlament a proposta de la presidència de la Generalitat, per majoria de 3/5 en primera votació o absoluta en segona, per un mandat de sis anys no renovable.
+    revisio: pendent
+
+  - id: G06-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu6-supervisio
+    enunciat: |-
+      Quina conseqüència va tenir la STC 31/2010 sobre les funcions del Síndic de Greuges?
+    opcions:
+      - |-
+        Va atribuir al Defensor del Poble la competència exclusiva per supervisar l'Administració de la Generalitat.
+      - |-
+        Va declarar inconstitucional l'existència del Síndic com a institució estatutària.
+      - |-
+        Va eliminar el caràcter exclusiu de la seva funció supervisora, atès que el Defensor del Poble també pot supervisar les administracions catalanes.
+      - |-
+        Va suprimir la seva competència per supervisar les administracions locals.
+    correcta: C
+    explicacio: |-
+      La STC 31/2010 va declarar inconstitucional el caràcter exclusiu de la funció supervisora del Síndic, ja que el Defensor del Poble també pot supervisar les administracions públiques catalanes.
+    revisio: pendent
+
+  - id: G06-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu6-legitimacio
+    enunciat: |-
+      Una associació detecta una possible vulneració dels drets estatutaris d'un col·lectiu, però no acredita cap dret o interès legítim propi respecte dels fets. Quina actuació pot emprendre davant el Síndic de Greuges?
+    opcions:
+      - |-
+        Interposar un recurs administratiu davant el Síndic.
+      - |-
+        Presentar necessàriament una queixa ordinària en nom propi.
+      - |-
+        Sol·licitar que el Síndic iniciï una actuació d'ofici en defensa del col·lectiu afectat.
+      - |-
+        Cap de les anteriors.
+    correcta: C
+    explicacio: |-
+      Les persones físiques i jurídiques poden sol·licitar una actuació d'ofici del Síndic en defensa de drets i llibertats de terceres persones o col·lectius, encara que no tinguin un dret o interès legítim propi.
+    revisio: pendent
+
+  - id: G06-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu6-resolucions
+    enunciat: |-
+      Una administració pública ha acceptat una recomanació del Síndic de Greuges, però posteriorment no l'ha complert. Quina de les actuacions següents no pot dur a terme el Síndic?
+    opcions:
+      - |-
+        Presentar un informe especial davant la Comissió del Síndic.
+      - |-
+        Anul·lar directament l'acte administratiu objecte de la recomanació.
+      - |-
+        Fer públic l'incompliment de la recomanació.
+      - |-
+        Requerir l'Administració perquè compleixi la resolució.
+    correcta: B
+    explicacio: |-
+      El Síndic no té potestat per anul·lar actes administratius. Les seves resolucions no són vinculants, però pot requerir-ne el compliment, donar publicitat als incompliments i presentar informes especials.
+    revisio: pendent
+
+  - id: G06-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu6-apdcat-ambit
+    enunciat: |-
+      Quin dels tractaments de dades personals següents correspon, amb caràcter general, a l'àmbit competencial de l'Agència Espanyola de Protecció de Dades i no al de l'APDCAT?
+    opcions:
+      - |-
+        El tractament de dades dels clients d'una empresa privada sense vinculació amb el sector públic.
+      - |-
+        El tractament de dades del personal d'una universitat privada integrada en el sistema universitari català.
+      - |-
+        El tractament de dades dels usuaris d'un servei municipal per part de l'empresa concessionària.
+      - |-
+        El tractament de dades de les persones que presenten queixes davant el Síndic de Greuges.
+    correcta: A
+    explicacio: |-
+      L'APDCAT no és competent respecte de tots els tractaments efectuats a Catalunya. Els tractaments ordinaris d'empreses privades sense vinculació amb el sector públic corresponen generalment a l'AEPD.
+    revisio: pendent
+
+  - id: G06-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu6-apdcat-personal
+    enunciat: |-
+      Quina afirmació és correcta respecte del règim del personal de l'Autoritat Catalana de Protecció de Dades?
+    opcions:
+      - |-
+        Tot el personal està sotmès exclusivament al règim laboral.
+      - |-
+        El personal inspector no està sotmès al deure de secret professional.
+      - |-
+        Els llocs amb funcions d'inspecció estan reservats al personal funcionari.
+      - |-
+        Els llocs amb funcions d'inspecció poden ser ocupats indistintament per personal funcionari i laboral.
+    correcta: C
+    explicacio: |-
+      Al personal de l'APDCAT li és aplicable, amb caràcter general, la normativa de personal de l'Administració de la Generalitat. Els llocs amb funcions d'inspecció estan reservats al personal funcionari.
+    revisio: pendent
+
+  - id: G06-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu6-apdcat-potestats
+    enunciat: |-
+      L'APDCAT constata que un ajuntament ha efectuat un tractament de dades personals contrari al RGPD. Quina actuació pot adoptar d'acord amb el règim sancionador aplicable?
+    opcions:
+      - |-
+        Amonestar l'ajuntament i ordenar l'adopció de mesures correctores.
+      - |-
+        Formular únicament una recomanació sense efectes jurídics obligatoris.
+      - |-
+        Imposar necessàriament una multa de fins a 20 milions d'euros.
+      - |-
+        Traslladar obligatòriament l'assumpte a l'AEPD perquè resolgui el procediment sancionador.
+    correcta: A
+    explicacio: |-
+      D'acord amb l'art. 77 LOPDGDD, les administracions públiques estan sotmeses a un règim específic d'amonestació i adopció de mesures correctores, sense imposició de multes econòmiques.
+    revisio: pendent
+
+  - id: G06-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu6-oac-ambit
+    enunciat: |-
+      Respecte de quina de les institucions següents l'Oficina Antifrau de Catalunya només pot exercir les seves funcions d'investigació a sol·licitud de la mateixa institució?
+    opcions:
+      - |-
+        Un ajuntament de Catalunya.
+      - |-
+        El Síndic de Greuges.
+      - |-
+        La Direcció General de la Policia.
+      - |-
+        L'Autoritat Catalana de Protecció de Dades.
+    correcta: B
+    explicacio: |-
+      L'OAC només pot exercir les seves funcions respecte de les institucions estatutàries a sol·licitud d'aquestes. El Síndic de Greuges és una institució estatutària, a diferència de l'APDCAT.
+    revisio: pendent
+
+  - id: G06-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu6-oac-terminis
+    enunciat: |-
+      Quina combinació de terminis és correcta en relació amb les actuacions d'investigació de l'Oficina Antifrau de Catalunya?
+    opcions:
+      - |-
+        Sis mesos d'investigació improrrogables i trenta dies perquè l'autoritat competent informi de les mesures adoptades.
+      - |-
+        Sis mesos d'investigació, ampliables en tres mesos, i trenta dies perquè l'autoritat competent informi de les mesures adoptades.
+      - |-
+        Dotze mesos d'investigació, ampliables en tres mesos, i dos mesos perquè l'autoritat competent informi de les mesures adoptades.
+      - |-
+        Tres mesos d'investigació, ampliables en sis mesos, i quinze dies perquè l'autoritat competent informi de les mesures adoptades.
+    correcta: B
+    explicacio: |-
+      Les investigacions de l'OAC tenen una durada màxima de sis mesos, ampliable en tres mesos per raó de complexitat. L'autoritat competent disposa de trenta dies per informar de les mesures adoptades o justificar la impossibilitat d'adoptar-les.
+    revisio: pendent
+
+  - id: G06-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu6-informants
+    enunciat: |-
+      En relació amb les funcions de protecció de les persones informants atribuïdes a l'Oficina Antifrau de Catalunya, quina afirmació és correcta?
+    opcions:
+      - |-
+        Només s'admeten comunicacions efectuades per empleats públics degudament identificats.
+      - |-
+        La protecció davant represàlies només és aplicable quan la comunicació dona lloc a una condemna penal.
+      - |-
+        És obligatori esgotar el canal intern d'informació abans d'adreçar-se al canal extern.
+      - |-
+        L'OAC exerceix les funcions d'Autoritat Independent de Protecció de l'Informant i pot rebre comunicacions anònimes.
+    correcta: D
+    explicacio: |-
+      En el marc de la Llei 2/2023, l'OAC exerceix les funcions d'Autoritat Independent de Protecció de l'Informant. El canal extern admet comunicacions anònimes i no exigeix haver utilitzat prèviament el canal intern.
+    revisio: pendent

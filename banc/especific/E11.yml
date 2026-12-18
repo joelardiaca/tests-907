@@ -1,0 +1,1293 @@
+# E11 · Metadades i estàndards estadístics · importat de preguntes_especific_01_16.tex
+tema: 11
+part: especific
+bloc: E1
+titol: |-
+  Metadades i estàndards estadístics
+preguntes:
+  - id: E11-001
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Metadades estructurals
+    origen: |-
+      apunts: q:especifica11-metadades-estructurals
+    enunciat: |-
+      Quina de les informacions següents constitueix principalment una metadada estructural?
+    opcions:
+      - |-
+        La llista de codis i categories admissibles d'una variable.
+      - |-
+        L'explicació d'una ruptura de sèrie causada per un canvi metodològic.
+      - |-
+        La valoració de l'adequació dels resultats a les necessitats dels usuaris.
+      - |-
+        El registre de les incidències produïdes durant una imputació.
+    correcta: A
+    explicacio: |-
+      Les llistes de codis defineixen les representacions admissibles i formen part de les metadades estructurals. Les explicacions metodològiques i de qualitat són metadades de referència; els registres d'execució són metadades de procés.
+    revisio: revisada
+
+  - id: E11-002
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Relació entre el GSBPM i el GSIM
+    origen: |-
+      apunts: q:especifica11-gsbpm-gsim
+    enunciat: |-
+      Quina afirmació descriu correctament la relació entre el GSBPM i el GSIM?
+    opcions:
+      - |-
+        El GSBPM especifica formats de missatges i el GSIM valida els valors observats.
+      - |-
+        El GSBPM s'aplica a enquestes i el GSIM exclusivament a registres administratius.
+      - |-
+        El GSBPM descriu activitats de producció i el GSIM els objectes d'informació que hi intervenen.
+      - |-
+        El GSBPM defineix estructures de dades i el GSIM estableix calendaris de publicació.
+    correcta: C
+    explicacio: |-
+      El GSBPM descriu les activitats de producció estadística. El GSIM descriu els objectes d'informació utilitzats o generats, com ara variables, estructures, conjunts de dades i especificacions del procés.
+    revisio: revisada
+
+  - id: E11-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Aplicació del GSBPM
+    origen: |-
+      apunts: q:especifica11-flexibilitat-gsbpm
+    enunciat: |-
+      Com s'ha d'interpretar l'organització de les fases i els subprocessos del GSBPM?
+    opcions:
+      - |-
+        Com una classificació d'unitats administratives amb responsabilitats exclusives.
+      - |-
+        Com un marc flexible que permet iteracions, activitats paral·leles i omissions justificades.
+      - |-
+        Com una seqüència obligatòria que s'ha de completar íntegrament en cada edició.
+      - |-
+        Com un procediment aplicable només quan hi ha recollida directa mitjançant qüestionaris.
+    correcta: B
+    explicacio: |-
+      El GSBPM admet activitats paral·leles, retorns a fases anteriors i subprocessos que no siguin pertinents en una operació determinada. No exigeix repetir tot el disseny i la construcció en cada edició.
+    revisio: revisada
+
+  - id: E11-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estructura de dades en SDMX
+    origen: |-
+      apunts: q:especifica11-dsd
+    enunciat: |-
+      Quina és la funció principal d'una *Data Structure Definition* (DSD) en SDMX?
+    opcions:
+      - |-
+        Establir les preguntes, els filtres i els recorreguts d'un instrument de recollida.
+      - |-
+        Definir les dimensions, les mesures, els atributs i les representacions d'una estructura de dades.
+      - |-
+        Descriure les dimensions de qualitat d'una operació mitjançant un informe metodològic.
+      - |-
+        Determinar el protocol de comunicació i les credencials d'accés d'un servei web.
+    correcta: B
+    explicacio: |-
+      La DSD especifica l'estructura de les dades: dimensions, mesures, atributs i representacions. Una MSD estructura metadades de referència, mentre que els protocols i les credencials pertanyen a altres aspectes de l'intercanvi.
+    revisio: revisada
+
+  - id: E11-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estàndards i formats d'intercanvi
+    origen: |-
+      apunts: q:especifica11-formats
+    enunciat: |-
+      Quina afirmació sobre els estàndards i els formats d'intercanvi és correcta?
+    opcions:
+      - |-
+        DDI i SDMX són especificacions diferents que comparteixen el mateix model d'informació.
+      - |-
+        SDMX només disposa de representació XML; JSON-stat n'és la variant en JSON.
+      - |-
+        JSON-stat i SDMX-JSON comparteixen la sintaxi JSON i, per tant, el model d'informació.
+      - |-
+        JSON-stat i SDMX-JSON són especificacions diferents que utilitzen la sintaxi JSON.
+    correcta: D
+    explicacio: |-
+      JSON-stat i SDMX-JSON comparteixen la sintaxi JSON, però defineixen estructures pròpies. Compartir sintaxi no implica compartir un model d'informació.
+
+      SDMX també disposa de representacions diferents d'XML (SDMX-JSON, SDMX-CSV), i JSON-stat no en forma part. DDI i SDMX responen a models diferents.
+    revisio: revisada
+
+  - id: E11-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Validació i imputació
+    origen: |-
+      apunts: q:especifica11-validacio-imputacio
+    enunciat: |-
+      Durant el tractament d'una enquesta, un programa marca els registres que presenten una edat negativa, però no modifica cap valor. Després, un segon programa substitueix alguns d'aquests valors mitjançant imputació. A quins subprocessos del GSBPM corresponen, respectivament?
+    opcions:
+      - |-
+        5.4, depurar i imputar; i 5.3, revisar i validar.
+      - |-
+        2.5, dissenyar el processament i l'anàlisi; i 5.6, calcular els pesos.
+      - |-
+        6.2, validar els resultats; i 5.5, derivar noves variables i unitats.
+      - |-
+        5.3, revisar i validar; i 5.4, depurar i imputar.
+    correcta: D
+    explicacio: |-
+      Detectar i marcar errors correspon a revisar i validar, subprocés 5.3. Modificar els valors mitjançant correcció o imputació correspon al subprocés 5.4.
+    revisio: revisada
+
+  - id: E11-007
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Variable representada
+    origen: |-
+      apunts: q:especifica11-variable-representada
+    enunciat: |-
+      Un institut defineix l'«edat de les persones expressada en anys complerts enters» i reutilitza aquesta definició en diverses operacions. Segons el GSIM, quin objecte descriu millor aquesta definició, abans de vincular-la a un conjunt de dades concret?
+    opcions:
+      - |-
+        Una variable representada.
+      - |-
+        Un registre d'execució del procés.
+      - |-
+        Una estructura de dades dimensionals.
+      - |-
+        Una variable d'instància.
+    correcta: A
+    explicacio: |-
+      La definició combina una característica conceptual —l'edat de les persones— amb una representació —anys complerts enters—. Per tant, és una variable representada. Quan s'utilitza en un conjunt de dades concret, dona lloc a una variable d'instància.
+    revisio: revisada
+
+  - id: E11-008
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Ordre dels valors en JSON-stat
+    origen: |-
+      apunts: q:especifica11-ordre-jsonstat
+    enunciat: |-
+      Un conjunt JSON-stat declara les dimensions en aquest ordre: territori, sexe i any. Hi ha dos territoris —A i B—, dues categories de sexe —dones i homes— i dos anys —2024 i 2025—, en els ordres indicats. Si `value` es representa com un array dens, a quina combinació correspon el tercer valor?
+    opcions:
+      - |-
+        Territori B, homes, 2025.
+      - |-
+        Territori B, dones, 2024.
+      - |-
+        Territori A, homes, 2024.
+      - |-
+        Territori A, dones, 2025.
+    correcta: C
+    explicacio: |-
+      L'última dimensió varia més ràpidament. Les primeres combinacions són:
+
+      1. Territori A, dones, 2024.
+      2. Territori A, dones, 2025.
+      3. Territori A, homes, 2024.
+      4. Territori A, homes, 2025.
+
+      Per tant, el tercer valor correspon al territori A, homes, any 2024.
+    revisio: revisada
+
+  - id: E11-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Documentació d'una enquesta longitudinal
+    origen: |-
+      apunts: q:especifica11-ddi-lifecycle
+    enunciat: |-
+      Un equip vol gestionar un banc reutilitzable de preguntes, relacionar-les amb variables i documentar els canvis entre onades d'una enquesta longitudinal. Quina opció s'ajusta millor a aquesta necessitat?
+    opcions:
+      - |-
+        Un XSD genèric, perquè la validació sintàctica ja descriu les relacions metodològiques.
+      - |-
+        DDI-Lifecycle, per gestionar metadades reutilitzables al llarg del cicle de vida.
+      - |-
+        JSON-stat, per representar el qüestionari com un cub de dades agregades.
+      - |-
+        Una DSD de SDMX, perquè els codis de les dimensions ja documenten els recorreguts del qüestionari.
+    correcta: B
+    explicacio: |-
+      DDI-Lifecycle permet documentar preguntes, variables i relacions entre objectes, reutilitzar metadades i gestionar-ne les versions entre estudis o onades. Aquestes funcionalitats s'ajusten a les necessitats d'una enquesta longitudinal.
+    revisio: revisada
+
+  - id: E11-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interoperabilitat semàntica
+    origen: |-
+      apunts: q:especifica11-interoperabilitat
+    enunciat: |-
+      Un organisme rep un fitxer XML que està ben format i compleix l'esquema XSD acordat. Tot i això, el proveïdor expressa els imports en milers d'euros i el receptor els interpreta com a euros. Quina conclusió és correcta?
+    opcions:
+      - |-
+        La conformitat sintàctica i estructural no garanteix una interpretació semàntica correcta.
+      - |-
+        La validació XSD demostra que la interpretació del receptor és correcta.
+      - |-
+        El problema implica que el document XML no està ben format.
+      - |-
+        La discrepància desapareixeria automàticament convertint el fitxer a JSON.
+    correcta: A
+    explicacio: |-
+      Un document pot complir la sintaxi i l'esquema i continuar sent interpretat incorrectament. Cal acordar i respectar el significat de les unitats i les escales. Convertir el fitxer a un altre format no resol per si mateix aquesta discrepància.
+    revisio: revisada
+
+  - id: E11-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte de metadades
+    enunciat: |-
+      Què descriuen les metadades?
+    opcions:
+      - |-
+        Les dades, els processos que les generen i les condicions per interpretar-les.
+      - |-
+        Només el format del fitxer on es desen les dades.
+      - |-
+        Només el calendari de publicació de les estadístiques.
+      - |-
+        Només les dades confidencials que no es publiquen.
+    correcta: A
+    explicacio: |-
+      Les metadades descriuen les dades, els processos que les generen i les condicions per interpretar-les. Una xifra com 12,5 només és interpretable si coneixem la variable, la unitat, la població, el territori i el període.
+
+      Les metadades també permeten automatitzar processos, intercanviar informació i documentar-ne la qualitat.
+    referencia: |-
+      Metadades estructurals, de procés i de referència
+    revisio: revisada
+
+  - id: E11-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Metadades de procés
+    enunciat: |-
+      Què descriuen les metadades de procés?
+    opcions:
+      - |-
+        Les variables, les dimensions i les llistes de codis d'un conjunt de dades.
+      - |-
+        Els objectius, la metodologia i la qualitat d'una operació, adreçats als usuaris.
+      - |-
+        Com s'obtenen, transformen, validen i difonen les dades: fonts, regles, programes, paràmetres, responsables, dates, incidències i sortides.
+      - |-
+        Només els drets d'accés dels usuaris als fitxers.
+    correcta: C
+    explicacio: |-
+      Les metadades de procés descriuen com s'obtenen, transformen, validen i difonen les dades: fonts d'entrada, regles, programes, paràmetres, responsables, dates d'execució, incidències i productes de sortida.
+
+      Les variables i llistes de codis són metadades estructurals; la metodologia i la qualitat, metadades de referència.
+    referencia: |-
+      Metadades de procés
+    revisio: revisada
+
+  - id: E11-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Metadades de referència
+    enunciat: |-
+      Una nota explica que un canvi de definició trenca una sèrie temporal. Quin tipus de metadada és?
+    opcions:
+      - |-
+        Estructural.
+      - |-
+        De referència.
+      - |-
+        Una paradada.
+      - |-
+        Un identificador.
+    correcta: B
+    explicacio: |-
+      Les metadades de referència descriuen contingut, metodologia, qualitat i context institucional: objectius, població, fonts, mostreig, tractaments, errors, comparabilitat, revisions, confidencialitat i condicions d'accés.
+
+      Una nota sobre una ruptura de sèrie ajuda l'usuari a interpretar-la: és informació de referència sobre comparabilitat.
+    referencia: |-
+      Metadades de referència
+    revisio: revisada
+
+  - id: E11-014
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Definició i execució d'una regla
+    enunciat: |-
+      Quin parell il·lustra la distinció entre la definició d'una regla i el registre de la seva execució?
+    opcions:
+      - |-
+        Definir la llista de codis de sexe, i assignar una etiqueta a cada codi.
+      - |-
+        Establir que l'edat és un enter, i documentar el tipus de dada de la variable.
+      - |-
+        Establir que es revisaran les edats negatives, i definir l'interval admissible d'edats.
+      - |-
+        Establir que es revisaran les edats negatives, i registrar quants casos s'han detectat i què s'hi ha fet.
+    correcta: D
+    explicacio: |-
+      Cal distingir la definició d'una regla del registre de la seva execució: establir que es revisaran edats negatives és diferent de registrar quants casos s'han detectat i què s'hi ha fet.
+
+      Definir l'interval admissible és una altra part de la definició de la regla, no el registre de la seva execució. Les altres parelles són metadades estructurals.
+    referencia: |-
+      Metadades de procés
+    revisio: revisada
+
+  - id: E11-015
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Paradades i llinatge
+    enunciat: |-
+      Quina parella de definicions és correcta?
+    opcions:
+      - |-
+        Paradades: informació sobre la recollida (intents de contacte, durades, canals); llinatge: origen i transformacions d'una dada fins al resultat.
+      - |-
+        Paradades: origen i transformacions d'una dada fins al resultat; llinatge: intents de contacte, durades i canals.
+      - |-
+        Paradades: metadades de referència sobre la qualitat; llinatge: origen i transformacions d'una dada fins al resultat.
+      - |-
+        Paradades: informació sobre la recollida (intents de contacte, durades, canals); llinatge: historial de versions d'una classificació.
+    correcta: A
+    explicacio: |-
+      Les paradades descriuen el desenvolupament de la recollida, com intents de contacte, durades, canals o marques temporals.
+
+      El llinatge o *data lineage* permet reconstruir l'origen i les transformacions d'una dada fins al resultat publicat; no és l'historial de versions d'una classificació.
+    referencia: |-
+      Metadades de procés
+    revisio: revisada
+
+  - id: E11-016
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Producció dirigida per metadades
+    enunciat: |-
+      Què caracteritza una producció estadística dirigida per metadades?
+    opcions:
+      - |-
+        Les metadades es documenten de manera centralitzada un cop acabada la producció, per a la difusió.
+      - |-
+        Cada operació manté les seves definicions de variables, vinculades a les dades però sense vocabularis compartits.
+      - |-
+        Una definició centralitzada de variable pot determinar camps del qüestionari, controls, etiquetes i taules de difusió.
+      - |-
+        Les metadades es gestionen en un repositori separat de les dades, que s'actualitza després de cada edició.
+    correcta: C
+    explicacio: |-
+      En una producció dirigida per metadades, una definició centralitzada de variable pot determinar camps del qüestionari, controls, etiquetes i taules de difusió. Les metadades no només expliquen el procés: també poden dirigir-ne el funcionament.
+
+      La gestió integrada exigeix identificar responsables, objectes, versions i dates de vigència, utilitzar vocabularis compartits, vincular les metadades a les dades i capturar-les quan es generen, no al final.
+    referencia: |-
+      Gestió integrada
+    revisio: revisada
+
+  - id: E11-017
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Un canvi, tres tipus de metadades
+    enunciat: |-
+      Una classificació canvia de versió. Quina assignació de tipus de metadades és correcta?
+    opcions:
+      - |-
+        Llista de codis: de referència; regla de conversió: estructural; explicació de la comparabilitat: de procés.
+      - |-
+        Llista de codis: estructural; regla de conversió: de procés; explicació de la comparabilitat: de referència.
+      - |-
+        Llista de codis: estructural; regla de conversió: estructural; explicació de la comparabilitat: de referència.
+      - |-
+        Llista de codis: estructural; regla de conversió: de referència; explicació de la comparabilitat: de procés.
+    correcta: B
+    explicacio: |-
+      La llista de codis d'una classificació és estructural; la regla de conversió entre versions és de procés; l'explicació de com afecta la comparabilitat és de referència.
+
+      La classificació de metadades depèn de la funció que compleixen.
+    referencia: |-
+      Un mateix canvi, tres tipus de metadades
+    revisio: revisada
+
+  - id: E11-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Abast del GSBPM
+    enunciat: |-
+      Quina afirmació sobre el GSBPM 5.2 és correcta?
+    opcions:
+      - |-
+        Comprèn nou fases i 44 subprocessos, la darrera de les quals és l'arxivament.
+      - |-
+        Comprèn vuit fases i 44 subprocessos, però només s'aplica a enquestes per mostreig.
+      - |-
+        Comprèn vuit fases i 44 subprocessos, que s'han d'executar en una seqüència fixa.
+      - |-
+        Comprèn vuit fases i 44 subprocessos, i s'aplica a enquestes, censos, registres i integració de fonts.
+    correcta: D
+    explicacio: |-
+      El GSBPM proporciona un llenguatge comú per descriure les activitats necessàries per produir estadístiques oficials. La versió 5.2 comprèn vuit fases i 44 subprocessos i s'aplica a enquestes, censos, registres i integració de fonts.
+
+      No és una seqüència rígida: les activitats es poden repetir, executar en paral·lel o ometre. No imposa un organigrama ni un programari, i l'arxivament no constitueix una novena fase en aquesta versió.
+    referencia: |-
+      Fases i subprocessos del GSBPM
+    revisio: revisada
+
+  - id: E11-019
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ordre de les fases del GSBPM
+    enunciat: |-
+      Quin és l'ordre de les vuit fases del GSBPM 5.2?
+    opcions:
+      - |-
+        Dissenyar, especificar les necessitats, recollir, construir, processar, analitzar, avaluar, difondre.
+      - |-
+        Especificar les necessitats, dissenyar, recollir, construir, analitzar, processar, difondre, avaluar.
+      - |-
+        Especificar les necessitats, dissenyar, construir, recollir, processar, analitzar, difondre, avaluar.
+      - |-
+        Especificar les necessitats, construir, dissenyar, recollir, processar, difondre, analitzar, avaluar.
+    correcta: C
+    explicacio: |-
+      Les fases són: 1 especificar les necessitats, 2 dissenyar, 3 construir, 4 recollir, 5 processar, 6 analitzar, 7 difondre i 8 avaluar.
+
+      No és una seqüència rígida: les activitats es poden repetir, executar en paral·lel o ometre quan no siguin pertinents.
+    referencia: |-
+      Fases i subprocessos del GSBPM
+    revisio: revisada
+
+  - id: E11-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Fase 1 del GSBPM
+    enunciat: |-
+      En quin subprocés de la fase 1 del GSBPM s'examinen les fonts existents, la seva qualitat, cobertura i possibilitats d'accés?
+    opcions:
+      - |-
+        1.5, comprovar la disponibilitat i adequació de les dades.
+      - |-
+        1.1, identificar necessitats.
+      - |-
+        1.4, identificar conceptes.
+      - |-
+        1.6, preparar i presentar la proposta de viabilitat.
+    correcta: A
+    explicacio: |-
+      El subprocés 1.5 examina fonts existents, qualitat, cobertura i possibilitats d'accés.
+
+      L'1.1 detecta demandes i mancances; l'1.4 precisa els fenòmens que es volen mesurar; i l'1.6 justifica alternatives, beneficis, costos, riscos i recursos.
+    referencia: |-
+      Fase 1. Especificar les necessitats
+    revisio: revisada
+
+  - id: E11-021
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dissenyar i construir
+    enunciat: |-
+      Un equip decideix quines regles de validació s'aplicaran a una enquesta i, després, les programa, les configura i les prova. A quines fases del GSBPM corresponen aquestes dues activitats?
+    opcions:
+      - |-
+        Decidir les regles, a la fase 2 (dissenyar); programar-les, configurar-les i provar-les, a la fase 5 (processar).
+      - |-
+        Decidir les regles, a la fase 2 (dissenyar); programar-les, configurar-les i provar-les, a la fase 3 (construir).
+      - |-
+        Decidir les regles, a la fase 1 (especificar); programar-les, configurar-les i provar-les, a la fase 3 (construir).
+      - |-
+        Totes dues a la fase 3 (construir), perquè formen part de la preparació dels components.
+    correcta: B
+    explicacio: |-
+      Decidir les regles de validació és dissenyar (2.5, dissenyar el processament i l'anàlisi); programar-les, configurar-les i provar-les és construir (3.2, reutilitzar o construir components de processament i anàlisi).
+
+      La seva aplicació a les dades d'una edició correspon al processament (5.3).
+    referencia: |-
+      Dissenyar i construir
+    revisio: revisada
+
+  - id: E11-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Proves a la fase 3
+    enunciat: |-
+      Quina diferència hi ha entre els subprocessos 3.5 i 3.6 del GSBPM?
+    opcions:
+      - |-
+        El 3.5 prova el procés estadístic complet, amb pilots; el 3.6 prova els components tècnics i les interaccions.
+      - |-
+        El 3.5 prova els sistemes de producció; el 3.6 completa la documentació, la formació i la preparació operativa.
+      - |-
+        El 3.5 configura els fluxos de treball; el 3.6 prova els sistemes de producció.
+      - |-
+        El 3.5 prova els sistemes de producció (components i interaccions); el 3.6, el procés complet, amb pilots.
+    correcta: D
+    explicacio: |-
+      El 3.5, provar els sistemes de producció, comprova components tècnics i interaccions. El 3.6, provar el procés estadístic, fa pilots o assajos del procés complet.
+
+      El 3.4 configura els fluxos de treball i el 3.7 finalitza els sistemes de producció (documentació, formació i preparació operativa).
+    referencia: |-
+      Fase 3. Construir
+    revisio: revisada
+
+  - id: E11-023
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Disseny i selecció de la mostra
+    enunciat: |-
+      Segons el GSBPM, on se situen la definició d'un mostreig estratificat i la selecció de la mostra d'una edició concreta?
+    opcions:
+      - |-
+        La definició del mostreig, al 2.4; la selecció de la mostra de l'edició, al 3.1 (instruments de recollida).
+      - |-
+        Totes dues al 4.1, crear el marc i seleccionar la mostra, perquè formen part de la recollida.
+      - |-
+        La definició del mostreig, al 2.4; la construcció del marc efectiu i la selecció de la mostra, al 4.1.
+      - |-
+        La definició del mostreig, a l'1.5; la construcció del marc i la selecció de la mostra, al 2.4.
+    correcta: C
+    explicacio: |-
+      Definir un mostreig estratificat correspon al 2.4, dissenyar el marc i la mostra. Construir el marc efectiu i seleccionar la mostra d'una edició correspon al 4.1, crear el marc i seleccionar la mostra.
+
+      L'1.5 comprova la disponibilitat i adequació de les dades, i el 3.1 prepara qüestionaris, aplicacions i rutines d'extracció.
+    referencia: |-
+      Fase 4. Recollir
+    revisio: revisada
+
+  - id: E11-024
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Control de la revelació
+    enunciat: |-
+      Quina afirmació sobre el subprocés 6.4 del GSBPM, aplicar el control de la revelació, és correcta?
+    opcions:
+      - |-
+        Comprova i protegeix les sortides davant revelacions, però la confidencialitat és una consideració transversal.
+      - |-
+        Comprova i protegeix les sortides, i és el moment del procés en què es considera la confidencialitat.
+      - |-
+        Forma part de la fase 7, difondre, i s'aplica als productes un cop publicats.
+      - |-
+        Forma part de la fase 5, processar, i consisteix a validar les dades individuals.
+    correcta: A
+    explicacio: |-
+      El 6.4 (fase 6, analitzar) comprova i protegeix les sortides davant revelacions confidencials, abans de la difusió. La seva existència no significa que la confidencialitat només es consideri al final: és transversal.
+
+      La validació de dades individuals és el 5.3.
+    referencia: |-
+      Fase 6. Analitzar
+    revisio: revisada
+
+  - id: E11-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Avaluació i aspectes transversals
+    enunciat: |-
+      Quina afirmació sobre la fase 8 i els aspectes transversals del GSBPM 5.2 és correcta?
+    opcions:
+      - |-
+        L'avaluació pot portar a revisar qualsevol fase; l'arxivament i la conservació constitueixen la novena fase.
+      - |-
+        L'avaluació revisa la fase de difusió; la qualitat, les metadades i la gestió de dades són transversals.
+      - |-
+        L'avaluació pot portar a revisar qualsevol fase; la qualitat i les metadades es gestionen a la fase 8.
+      - |-
+        L'avaluació pot portar a revisar qualsevol fase; la qualitat, les metadades i la gestió de dades són transversals.
+    correcta: D
+    explicacio: |-
+      La fase 8 valora una edició del procés i orienta les millores: 8.1 recollir els elements per a l'avaluació, 8.2 fer l'avaluació i 8.3 acordar un pla d'acció. L'avaluació pot portar a revisar qualsevol fase.
+
+      Qualitat, metadades i gestió de dades tenen caràcter transversal. L'arxivament i la conservació no constitueixen una novena fase en aquesta versió.
+    referencia: |-
+      Fase 8. Avaluar
+    revisio: revisada
+
+  - id: E11-026
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Grups d'informació del GSIM
+    enunciat: |-
+      Quins són els cinc grups d'informació del GSIM 2.0?
+    opcions:
+      - |-
+        Base, Business, Concept, Exchange i Process.
+      - |-
+        Base, Business, Concept, Exchange i Structure.
+      - |-
+        Business, Concept, Exchange, Structure i Quality.
+      - |-
+        Base, Business, Concept, Exchange i Metadata.
+    correcta: B
+    explicacio: |-
+      El GSIM 2.0 comprèn cinc grups: Base (identificació, documentació, agents i versions), Business (necessitats, programes, dissenys i processos), Concept (conceptes, poblacions, variables, categories i classificacions), Exchange (qüestionaris i instruments de difusió) i Structure (estructures i conjunts de dades).
+
+      Els processos s'inclouen dins de Business; no hi ha grups específics de qualitat ni de metadades.
+    referencia: |-
+      Grups d'informació
+    revisio: revisada
+
+  - id: E11-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Concepte, variable i representació
+    enunciat: |-
+      Segons el GSIM, quina afirmació és correcta?
+    opcions:
+      - |-
+        Una variable conceptual és una característica d'un tipus d'unitat (edat de les persones); una variable d'instància hi afegeix una representació (anys complerts).
+      - |-
+        Una variable representada és una característica d'un tipus d'unitat (edat de les persones); una variable conceptual hi afegeix una representació (anys complerts).
+      - |-
+        Una variable conceptual és una característica d'un tipus d'unitat (edat de les persones); una variable representada hi afegeix una representació (anys complerts).
+      - |-
+        Una variable conceptual és una característica d'un tipus d'unitat (edat de les persones); canviar-ne la representació en canvia el concepte.
+    correcta: C
+    explicacio: |-
+      Concepte: unitat de significat (edat). Variable conceptual: característica d'un tipus d'unitat (edat de les persones). Variable representada: variable conceptual amb una representació (anys complerts o intervals). Variable d'instància: ús concret en un conjunt de dades.
+
+      Una categoria expressa un significat; un codi el representa. Canviar la representació pot alterar el detall analític sense canviar el concepte general.
+    referencia: |-
+      Conceptes i representacions
+    revisio: revisada
+
+  - id: E11-028
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Naturalesa del GSIM
+    enunciat: |-
+      Què és el GSIM?
+    opcions:
+      - |-
+        Un model conceptual compartit dels objectes d'informació de la producció estadística i les seves relacions.
+      - |-
+        Un model de referència que descriu les fases i els subprocessos de la producció estadística.
+      - |-
+        Un estàndard tècnic per intercanviar dades i metadades agregades, en XML o JSON.
+      - |-
+        Un esquema físic de base de dades que els instituts han d'implementar.
+    correcta: A
+    explicacio: |-
+      El GSIM descriu els objectes d'informació utilitzats en la producció i les seves relacions. El GSBPM descriu activitats (fases i subprocessos); el GSIM, informació.
+
+      No és un estàndard d'intercanvi (com SDMX), un programa ni un esquema físic de base de dades: és un model conceptual compartit.
+    referencia: |-
+      Model d'informació GSIM
+    revisio: revisada
+
+  - id: E11-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Objectes SDMX
+    enunciat: |-
+      Quina afirmació sobre els objectes SDMX és correcta?
+    opcions:
+      - |-
+        La dimensió territori i la llista de codis de territoris són el mateix objecte, definit a la DSD.
+      - |-
+        La MSD defineix dimensions, mesures i atributs de les dades; la DSD, les metadades de referència.
+      - |-
+        Un dataflow identifica un flux publicat i el vincula amb una estructura, que només pot servir a aquell flux.
+      - |-
+        Un dataflow identifica un flux publicat i el vincula amb una estructura, que pot servir a diferents fluxos.
+    correcta: D
+    explicacio: |-
+      Un dataflow identifica un flux publicat o intercanviat i el vincula amb una estructura, que pot servir a diferents fluxos.
+
+      La DSD estructura dades (dimensions, mesures, atributs i representacions); la MSD, metadades de referència. Les llistes de codis proporcionen representacions admissibles: la dimensió territori no és el mateix que la llista de territoris.
+    referencia: |-
+      SDMX
+    revisio: revisada
+
+  - id: E11-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      DDI-Codebook i DDI-Lifecycle
+    enunciat: |-
+      Quina afirmació sobre DDI és correcta?
+    opcions:
+      - |-
+        DDI-Codebook abasta el cicle de vida, amb reutilització i versions; DDI-Lifecycle documenta conjunts de dades i variables.
+      - |-
+        DDI-Codebook documenta conjunts de dades i variables; DDI-Lifecycle abasta el cicle de vida, amb reutilització i versions.
+      - |-
+        DDI-Codebook 2.6 és la versió anterior de DDI-Lifecycle 3.3, que la substitueix en el mateix producte.
+      - |-
+        DDI s'orienta sobretot a intercanvis de dades agregades multidimensionals, com SDMX.
+    correcta: B
+    explicacio: |-
+      DDI documenta estudis, qüestionaris, preguntes, variables, metodologies, fitxers, procedència i condicions d'accés. DDI-Codebook s'orienta a documentar conjunts de dades i variables; DDI-Lifecycle abasta el cicle de vida, amb reutilització de metadades i gestió de versions.
+
+      Codebook 2.6 i Lifecycle 3.3 són productes diferents, no dues etapes d'una única successió de versions. DDI és especialment adequat per a estudis i microdades; SDMX, per a intercanvis multidimensionals.
+    referencia: |-
+      DDI
+    revisio: revisada
+
+  - id: E11-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dimensions i mesures
+    enunciat: |-
+      Una taula conté el nombre d'habitants per municipi, sexe i any. En termes de metadades estructurals, quin paper té el nombre d'habitants?
+    opcions:
+      - |-
+        És una dimensió.
+      - |-
+        És un identificador.
+      - |-
+        És la mesura.
+      - |-
+        És una llista de codis.
+    correcta: C
+    explicacio: |-
+      Municipi, sexe i any són dimensions que identifiquen una observació; el nombre d'habitants és la mesura.
+
+      Cal conèixer també les categories de cada dimensió i la unitat de mesura.
+    referencia: |-
+      Metadades estructurals
+    revisio: revisada
+
+  - id: E11-032
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Classificació de metadades
+    enunciat: |-
+      Un fitxer de registre indica que el programa d'imputació es va executar el 3 de març amb la versió 2.1 dels paràmetres i que va modificar 120 registres. Quin tipus de metadada és?
+    opcions:
+      - |-
+        De procés.
+      - |-
+        Estructural.
+      - |-
+        De referència.
+      - |-
+        Una llista de codis.
+    correcta: A
+    explicacio: |-
+      Les metadades de procés descriuen com s'obtenen, transformen, validen i difonen les dades, incloent-hi programes, paràmetres, dates d'execució, incidències i productes de sortida.
+
+      Aquest registre d'execució documenta què s'ha fet en una edició concreta.
+    referencia: |-
+      Metadades de procés
+    revisio: revisada
+
+  - id: E11-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Subprocés 1.2
+    enunciat: |-
+      Abans de dissenyar una nova estadística, l'equip es reuneix amb els principals usuaris per contrastar les necessitats detectades i precisar-ne els usos. En quina fase del GSBPM se situa aquesta activitat?
+    opcions:
+      - |-
+        Fase 7, difondre.
+      - |-
+        Fase 4, recollir.
+      - |-
+        Fase 8, avaluar.
+      - |-
+        Fase 1, especificar les necessitats (1.2, consultar i confirmar les necessitats).
+    correcta: D
+    explicacio: |-
+      El subprocés 1.2, consultar i confirmar les necessitats, contrasta les necessitats amb els usuaris i en precisa els usos. Forma part de la fase 1, especificar les necessitats.
+    referencia: |-
+      Fase 1. Especificar les necessitats
+    revisio: revisada
+
+  - id: E11-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Integració de fonts al GSBPM
+    enunciat: |-
+      En una operació, s'enllacen les respostes d'una enquesta amb un registre administratiu i es resolen els solapaments entre fonts. Quin subprocés del GSBPM és?
+    opcions:
+      - |-
+        4.3, executar la recollida.
+      - |-
+        5.1, integrar les dades.
+      - |-
+        2.3, dissenyar la recollida.
+      - |-
+        6.2, validar els resultats.
+    correcta: B
+    explicacio: |-
+      El 5.1, integrar les dades, combina fonts, enllaça registres i resol solapaments.
+
+      La recollida (4.3) obté les dades, inclosa l'adquisició de dades administratives; el disseny dels mètodes d'integració correspon al 2.5.
+    referencia: |-
+      Fase 5. Processar
+    revisio: revisada
+
+  - id: E11-035
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pesos i agregats
+    enunciat: |-
+      En una enquesta, primer s'ajusten els pesos per no-resposta i es calibren a totals poblacionals; després es calculen les estimacions i els seus errors mostrals. A quins subprocessos corresponen, respectivament?
+    opcions:
+      - |-
+        5.4, depurar i imputar; i 5.7, calcular els agregats.
+      - |-
+        5.6, calcular els pesos; i 6.1, preparar esborranys de resultats.
+      - |-
+        5.6, calcular els pesos; i 5.7, calcular els agregats.
+      - |-
+        5.5, derivar noves variables i unitats; i 5.6, calcular els pesos.
+    correcta: C
+    explicacio: |-
+      El 5.6, calcular els pesos, obté ponderacions i ajustos per no-resposta o calibratge. El 5.7, calcular els agregats, produeix estimacions i, quan correspongui, mesures d'error mostral.
+
+      El 5.4 depura i imputa; el 5.5 deriva noves variables i unitats; i el 6.1 elabora indicadors, sèries, taules i documentació preliminars a partir dels agregats.
+    referencia: |-
+      Fase 5. Processar
+    revisio: revisada
+
+  - id: E11-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Validar dades i validar resultats
+    enunciat: |-
+      Abans de publicar, l'equip compara les estimacions provisionals amb les del període anterior, amb altres fonts i amb el coneixement del fenomen. Quin subprocés del GSBPM és?
+    opcions:
+      - |-
+        6.2, validar els resultats.
+      - |-
+        5.3, revisar i validar.
+      - |-
+        8.2, fer l'avaluació.
+      - |-
+        3.6, provar el procés estadístic.
+    correcta: A
+    explicacio: |-
+      El 6.2, validar els resultats, els compara amb altres períodes, fonts i coneixement del fenomen.
+
+      Validar dades individuals al 5.3 no és el mateix que validar resultats al 6.2.
+    referencia: |-
+      Fase 6. Analitzar
+    revisio: revisada
+
+  - id: E11-037
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Disseny i aplicació de la protecció
+    enunciat: |-
+      En el disseny d'una operació es decideix que les cel·les amb menys de cinc unitats se suprimiran. En cada edició, abans de publicar, s'apliquen les supressions a les taules de sortida. A quins subprocessos corresponen?
+    opcions:
+      - |-
+        La decisió al 2.5 (dissenyar el processament i l'anàlisi) i l'aplicació al 7.2 (produir els productes de difusió).
+      - |-
+        Totes dues al 6.4, aplicar el control de la revelació, perquè la protecció es decideix en cada edició.
+      - |-
+        La decisió al 2.4 (dissenyar el marc i la mostra) i l'aplicació al 6.4 (aplicar el control de la revelació).
+      - |-
+        La decisió al 2.5 (dissenyar el processament i l'anàlisi) i l'aplicació al 6.4 (aplicar el control de la revelació).
+    correcta: D
+    explicacio: |-
+      El 2.5 estableix mètodes d'integració, depuració, imputació, estimació i protecció. El 6.4 comprova i protegeix les sortides davant revelacions confidencials en cada edició, abans de produir els productes de difusió (7.2).
+
+      La confidencialitat és transversal: es considera des del disseny, no només al final.
+    referencia: |-
+      Fase 2. Dissenyar; fase 6. Analitzar
+    revisio: revisada
+
+  - id: E11-038
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Suport als usuaris
+    enunciat: |-
+      Després de publicar una estadística, l'equip atén les consultes dels usuaris sobre com interpretar-la. En quina fase del GSBPM se situa aquesta activitat?
+    opcions:
+      - |-
+        Fase 1, especificar les necessitats.
+      - |-
+        Fase 7, difondre (7.5, donar suport als usuaris).
+      - |-
+        Fase 5, processar.
+      - |-
+        Fase 3, construir.
+    correcta: B
+    explicacio: |-
+      El 7.5, donar suport als usuaris, atén consultes i demandes de servei. Forma part de la fase 7, difondre.
+    referencia: |-
+      Fase 7. Difondre
+    revisio: revisada
+
+  - id: E11-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Actualització dels sistemes de difusió
+    enunciat: |-
+      L'equip carrega les dades i les metadades d'una nova edició al banc de dades de difusió i comprova que estiguin correctament vinculades. Quin subprocés és?
+    opcions:
+      - |-
+        7.1, actualitzar els sistemes de difusió.
+      - |-
+        7.4, promoure els productes de difusió.
+      - |-
+        3.3, reutilitzar o construir components de difusió.
+      - |-
+        5.8, finalitzar els fitxers de dades.
+    correcta: A
+    explicacio: |-
+      El 7.1, actualitzar els sistemes de difusió, carrega dades i metadades i en comprova la vinculació.
+
+      El 3.3 prepara (construeix) els generadors de taules, publicacions i serveis; el 7.4 dona a conèixer els productes; el 5.8 consolida els fitxers per a l'anàlisi.
+    referencia: |-
+      Fase 7. Difondre
+    revisio: revisada
+
+  - id: E11-040
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Prova pilot del procés
+    enunciat: |-
+      Abans de la primera edició d'una enquesta, es fa un assaig complet amb una mostra petita: recollida, processament i producció de taules. Quin subprocés del GSBPM és?
+    opcions:
+      - |-
+        3.5, provar els sistemes de producció.
+      - |-
+        2.3, dissenyar la recollida.
+      - |-
+        3.6, provar el procés estadístic.
+      - |-
+        4.2, preparar la recollida.
+    correcta: C
+    explicacio: |-
+      El 3.6, provar el procés estadístic, fa pilots o assajos del procés complet.
+
+      El 3.5 comprova components tècnics i interaccions, no el procés complet; el 2.3 determina fonts, canals i qüestionaris; i el 4.2 disposa personal, instruments, canals i accessos d'una edició.
+    referencia: |-
+      Fase 3. Construir
+    revisio: revisada
+
+  - id: E11-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Pla d'acció
+    enunciat: |-
+      Després d'una edició, l'equip prioritza les millores detectades i n'assigna responsables i terminis. Quin subprocés del GSBPM és?
+    opcions:
+      - |-
+        8.1, recollir els elements per a l'avaluació.
+      - |-
+        1.6, preparar i presentar la proposta de viabilitat.
+      - |-
+        8.2, fer l'avaluació.
+      - |-
+        8.3, acordar un pla d'acció.
+    correcta: D
+    explicacio: |-
+      El 8.3, acordar un pla d'acció, prioritza millores i assigna responsables i terminis.
+
+      El 8.1 reuneix indicadors, costos, incidències i valoracions, i el 8.2 compara el funcionament amb els objectius.
+    referencia: |-
+      Fase 8. Avaluar
+    revisio: revisada
+
+  - id: E11-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Derivació de variables i unitats
+    enunciat: |-
+      A partir de la data de naixement i la data d'entrevista es calcula l'edat, i a partir dels registres de persones es construeixen unitats llar. Quin subprocés del GSBPM és?
+    opcions:
+      - |-
+        5.2, classificar i codificar.
+      - |-
+        5.5, derivar noves variables i unitats.
+      - |-
+        5.4, depurar i imputar.
+      - |-
+        2.2, dissenyar les variables.
+    correcta: B
+    explicacio: |-
+      El 5.5 construeix variables calculades i, si cal, noves unitats estadístiques.
+
+      El 5.2 assigna categories i codis a la informació d'entrada; el 5.4 corregeix errors o substitueix valors absents; i el 2.2 defineix (dissenya) unitats, variables i categories.
+    referencia: |-
+      Fase 5. Processar
+    revisio: revisada
+
+  - id: E11-043
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mida d'un cub JSON-stat
+    enunciat: |-
+      Un conjunt JSON-stat té tres dimensions: territori (5 categories), sexe (2) i any (3). Quants valors ha de tenir `value` en la representació densa?
+    opcions:
+      - |-
+        30.
+      - |-
+        10.
+      - |-
+        15.
+      - |-
+        3.
+    correcta: A
+    explicacio: |-
+      El nombre de cel·les és el producte del nombre de categories de cada dimensió (`size`):
+
+      \[ 5\cdot2\cdot3=30. \]
+
+      Per exemple, un cub de dues dimensions amb 3 territoris i 4 anys té 12 cel·les.
+    referencia: |-
+      JSON i JSON-stat
+    revisio: revisada
+
+  - id: E11-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Posició d'un valor en JSON-stat
+    enunciat: |-
+      Un conjunt JSON-stat té les dimensions territori ($A$, $B$, $C$) i any (2023, 2024, 2025, 2026), en aquest ordre. En la representació densa de `value`, quina posició (començant per 1) ocupa el valor de $(B, 2025)$?
+    opcions:
+      - |-
+        5.
+      - |-
+        6.
+      - |-
+        7.
+      - |-
+        8.
+    correcta: C
+    explicacio: |-
+      L'última dimensió (any) varia més ràpidament. Els quatre primers valors són els del territori $A$; després venen els de $B$:
+
+      \[ (B,2023)=5,\quad (B,2024)=6,\quad (B,2025)=7,\quad (B,2026)=8. \]
+
+      En general, amb índexs que comencen per 0, la posició és $1\cdot4+2=6$, és a dir, la setena.
+    referencia: |-
+      JSON i JSON-stat
+    revisio: revisada
+
+  - id: E11-045
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Zero i valor absent
+    enunciat: |-
+      En un fitxer JSON-stat, una observació que no s'ha pogut obtenir per secret estadístic s'ha codificat com a 0 a `value`. Quina valoració és adequada?
+    opcions:
+      - |-
+        És correcte, perquè en la representació densa els valors absents es codifiquen com a 0.
+      - |-
+        És correcte si el motiu s'explica en una nota general del conjunt de dades.
+      - |-
+        Cal eliminar la cel·la de `value` i documentar-ne el motiu amb `status`.
+      - |-
+        És incorrecte: un zero no equival a `null`; cal representar l'absència i documentar-ne el motiu (per exemple, amb `status`).
+    correcta: D
+    explicacio: |-
+      Un zero no equival a `null`: qualsevol procés que llegeixi el fitxer el tractarà com un valor observat. Cal representar l'absència i documentar-ne el motiu; JSON-stat preveu `status` per a estats opcionals de les observacions.
+
+      Eliminar la cel·la alteraria l'ordre, que forma part de la interpretació en la representació densa.
+    referencia: |-
+      JSON i JSON-stat
+    revisio: revisada
+
+  - id: E11-046
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Atributs en una DSD
+    enunciat: |-
+      En una DSD de SDMX per a dades de població, el territori, el sexe i el temps són dimensions i la població és la mesura. Quin paper té la marca que indica que una dada és provisional?
+    opcions:
+      - |-
+        És una dimensió.
+      - |-
+        És un atribut.
+      - |-
+        És una llista de codis.
+      - |-
+        És un dataflow.
+    correcta: B
+    explicacio: |-
+      La DSD defineix dimensions, mesures, atributs i representacions. L'estat de l'observació, com el caràcter provisional d'una dada, és un atribut.
+    referencia: |-
+      SDMX
+    revisio: revisada
+
+  - id: E11-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      XML ben format i vàlid
+    enunciat: |-
+      Un document XML té totes les etiquetes correctament obertes, tancades i imbricades, però conté un element que l'esquema XSD acordat no declara. Quina afirmació és correcta?
+    opcions:
+      - |-
+        El document està ben format, però no és vàlid respecte de l'esquema.
+      - |-
+        El document no està ben format.
+      - |-
+        El document és vàlid, perquè totes les etiquetes estan tancades.
+      - |-
+        Si el document fos vàlid, quedaria garantida la correcció estadística del contingut.
+    correcta: A
+    explicacio: |-
+      Un document ben format respecta les regles sintàctiques, com el tancament i la imbricació d'etiquetes. La validació respecte d'un esquema comprova l'estructura i les restriccions declarades: l'element no declarat la fa fallar.
+
+      Cap d'aquestes comprovacions garanteix el significat ni la correcció estadística del contingut.
+    referencia: |-
+      XML
+    revisio: revisada
+
+  - id: E11-048
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tria d'estàndards
+    enunciat: |-
+      Un institut vol: (1) documentar els qüestionaris i les variables d'una enquesta de microdades, (2) enviar regularment indicadors multidimensionals a un organisme internacional i (3) alimentar les taules d'un visor web. Quina combinació és més adequada?
+    opcions:
+      - |-
+        (1) JSON-stat, (2) DDI, (3) SDMX.
+      - |-
+        (1) SDMX, (2) DCAT, (3) DDI.
+      - |-
+        (1) DDI, (2) SDMX, (3) JSON-stat.
+      - |-
+        XML genèric per a tot, perquè garanteix la interoperabilitat.
+    correcta: C
+    explicacio: |-
+      DDI documenta preguntes i variables i és especialment adequat per a estudis i microdades; SDMX pot estructurar l'intercanvi regular d'indicadors multidimensionals; i JSON-stat pot alimentar taules d'un visor.
+
+      Compartir XML o JSON no garanteix que dues fonts mesurin el mateix fenomen: la interoperabilitat exigeix compatibilitat de significats, estructures, sintaxi i regles d'accés.
+    referencia: |-
+      Estàndards complementaris i exemple integrat
+    revisio: revisada
+
+  - id: E11-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Preguntes i variables en DDI
+    enunciat: |-
+      Una pregunta del qüestionari recull l'edat de cada fill de la llar, i a partir de diverses preguntes es crea la variable «nombre de fills menors de 14 anys». Què convé documentar amb DDI?
+    opcions:
+      - |-
+        Les preguntes del qüestionari, perquè cada variable correspon a una sola pregunta.
+      - |-
+        Les variables finals, perquè la variable derivada substitueix les preguntes d'origen.
+      - |-
+        La relació entre preguntes i variables, tenint en compte que cada pregunta genera una sola variable.
+      - |-
+        La relació entre preguntes i variables: una pregunta pot generar diverses variables, i una derivada pot combinar-ne diverses.
+    correcta: D
+    explicacio: |-
+      Una pregunta pot generar diverses variables (l'edat de cada fill), i una variable derivada pot combinar diverses preguntes. Documentar aquesta relació evita confondre l'instrument amb les dades finals.
+
+      DDI documenta estudis, qüestionaris, preguntes, variables, metodologies, fitxers, procedència i condicions d'accés.
+    referencia: |-
+      DDI
+    revisio: revisada
+
+  - id: E11-050
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Descripció de catàlegs de dades
+    enunciat: |-
+      Un portal de dades obertes vol descriure el seu catàleg de conjunts de dades i les distribucions disponibles de cadascun (CSV, JSON…). Quin estàndard és el pertinent?
+    opcions:
+      - |-
+        El GSBPM.
+      - |-
+        DCAT.
+      - |-
+        Una DSD de SDMX.
+      - |-
+        JSON-stat.
+    correcta: B
+    explicacio: |-
+      DCAT descriu catàlegs i distribucions de dades. RDF representa relacions semàntiques, i CSV facilita intercanvis tabulars.
+
+      El GSBPM descriu activitats de producció; una DSD estructura dades multidimensionals; i JSON-stat representa dades estadístiques multidimensionals.
+    referencia: |-
+      Estàndards complementaris
+    revisio: revisada

@@ -1,0 +1,266 @@
+# E38 · Mercat de treball i salaris · importat de preguntes_especific_34_50.tex
+tema: 38
+part: especific
+bloc: E3
+titol: |-
+  Mercat de treball i salaris
+preguntes:
+  - id: E38-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Característiques de l'EPA
+    origen: |-
+      apunts: q:especifica38-epa
+    enunciat: |-
+      Quina afirmació sobre l'EPA és correcta?
+    opcions:
+      - |-
+        És un recompte administratiu de les persones inscrites a les oficines d'ocupació.
+      - |-
+        Mesura la situació laboral de tota la població exclusivament l'últim dia del trimestre.
+      - |-
+        És una enquesta contínua amb resultats trimestrals i una setmana de referència per a cada entrevista.
+      - |-
+        Només entrevista persones que han cotitzat a la Seguretat Social.
+    correcta: C
+    explicacio: |-
+      L'EPA és una enquesta contínua amb entrevistes distribuïdes al llarg del trimestre. La situació laboral es refereix principalment a la setmana anterior a cada entrevista. El resultat trimestral no és un recompte de l'últim dia del trimestre.
+    revisio: pendent
+
+  - id: E38-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estudis i ocupació
+    origen: |-
+      apunts: q:especifica38-estudiant
+    enunciat: |-
+      Una persona estudia i ha treballat remuneradament quatre hores durant la setmana de referència. Com es classifica segons el criteri general d'ocupació de l'EPA?
+    opcions:
+      - |-
+        Com a inactiva, perquè els estudiants no poden formar part de la població activa.
+      - |-
+        Com a aturada, perquè no arriba a una jornada completa.
+      - |-
+        Com a ocupada només si també està inscrita com a demandant d'ocupació.
+      - |-
+        Com a ocupada, encara que la seva activitat principal sigui estudiar.
+    correcta: D
+    explicacio: |-
+      Haver treballat remuneradament almenys una hora durant la setmana de referència compleix el criteri general d'ocupació. Estudiar no impedeix estar ocupat i no cal estar inscrit com a demandant.
+    revisio: pendent
+
+  - id: E38-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Atur EPA i atur registrat
+    origen: |-
+      apunts: q:especifica38-atur-fonts
+    enunciat: |-
+      Quina afirmació distingeix correctament l'atur EPA de l'atur registrat?
+    opcions:
+      - |-
+        L'atur registrat inclou totes les persones que no treballen.
+      - |-
+        Una persona pot estar aturada segons l'EPA sense estar inscrita en una oficina d'ocupació.
+      - |-
+        Inscriure's com a demandant garanteix la classificació com a aturat a l'EPA.
+      - |-
+        L'atur EPA només inclou persones que cobren una prestació.
+    correcta: B
+    explicacio: |-
+      L'atur EPA es determina segons ocupació, cerca i disponibilitat, no segons la inscripció administrativa. Per tant, una persona pot estar aturada segons l'EPA sense constar a l'atur registrat.
+    revisio: pendent
+
+  - id: E38-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Taxa de temporalitat
+    origen: |-
+      apunts: q:especifica38-temporalitat
+    enunciat: |-
+      Quin és el denominador de la taxa de temporalitat treballada en el tema?
+    opcions:
+      - |-
+        La població activa.
+      - |-
+        El nombre de contractes registrats durant l'any.
+      - |-
+        La població assalariada.
+      - |-
+        Tota la població de 16 anys i més.
+    correcta: C
+    explicacio: |-
+      La taxa de temporalitat és:
+
+      \[ TT= \frac{\text{Persones assalariades temporals}} {\text{Total de persones assalariades}}\cdot100. \]
+
+      El denominador no inclou els treballadors per compte propi.
+    revisio: pendent
+
+  - id: E38-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Salaris i costos laborals
+    origen: |-
+      apunts: q:especifica38-cost-laboral
+    enunciat: |-
+      Quina afirmació sobre salaris i costos laborals és correcta?
+    opcions:
+      - |-
+        El salari brut és el que arriba al compte bancari després de totes les deduccions.
+      - |-
+        El cost laboral inclou el salari i altres costos assumits per l'ocupador.
+      - |-
+        El cost laboral equival sempre al salari brut menys les retencions fiscals.
+      - |-
+        Les cotitzacions empresarials formen part del salari net del treballador.
+    correcta: B
+    explicacio: |-
+      El cost laboral inclou el salari i altres costos de l'ocupador, com les cotitzacions empresarials. El salari net resulta de restar al brut les deduccions a càrrec del treballador.
+    revisio: pendent
+
+  - id: E38-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Càlcul de la taxa d'atur
+    origen: |-
+      apunts: q:especifica38-taxa-atur
+    enunciat: |-
+      En una població de 1.000 persones de 16 anys i més, hi ha 600 ocupades, 150 aturades i 250 inactives. Quina és la taxa d'atur?
+    opcions:
+      - |-
+        15%.
+      - |-
+        20%.
+      - |-
+        75%.
+      - |-
+        60%.
+    correcta: B
+    explicacio: |-
+      La població activa és:
+
+      \[ A=O+U=600+150=750. \]
+
+      La taxa d'atur és:
+
+      \[ TU=\frac{150}{750}\cdot100=20\%. \]
+
+      El 15% seria el percentatge d'aturats sobre tota la població de 16 anys i més, no la taxa d'atur.
+    revisio: pendent
+
+  - id: E38-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Desànim i inactivitat
+    origen: |-
+      apunts: q:especifica38-desanim
+    enunciat: |-
+      Una persona que no treballa voldria trobar feina, però ha deixat de buscar perquè pensa que no en trobarà. No té cap incorporació laboral prevista. Quina interpretació és adequada?
+    opcions:
+      - |-
+        Pot classificar-se com a inactiva i la seva sortida de l'atur pot reduir la taxa sense crear ocupació.
+      - |-
+        Es classifica sempre com a aturada perquè manifesta que voldria treballar.
+      - |-
+        Es classifica necessàriament com a ocupada perquè està disponible per treballar.
+      - |-
+        Deixar de buscar feina incrementa necessàriament la població activa.
+    correcta: A
+    explicacio: |-
+      Voler treballar no és suficient per complir el criteri general d'atur. Si no busca activament ni compleix un supòsit específic, pot quedar classificada com a inactiva. El pas de l'atur a la inactivitat pot reduir la taxa d'atur sense augmentar l'ocupació.
+    revisio: pendent
+
+  - id: E38-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Persones i afiliacions
+    origen: |-
+      apunts: q:especifica38-afiliacions
+    enunciat: |-
+      Una persona treballa per a dues empreses i genera dues afiliacions en alta. Què cal tenir present en comparar aquestes dades amb l'EPA?
+    opcions:
+      - |-
+        Una persona ocupada pot correspondre a més d'una afiliació en alta.
+      - |-
+        Les dues afiliacions demostren que hi ha dues persones ocupades.
+      - |-
+        L'EPA la compta dues vegades perquè té dues feines.
+      - |-
+        El nombre d'afiliacions equival sempre al nombre de contractes signats aquell mes.
+    correcta: A
+    explicacio: |-
+      L'EPA compta persones ocupades, mentre que les afiliacions en alta poden comptar diverses relacions d'una mateixa persona. Dues afiliacions no impliquen dues persones diferents.
+    revisio: pendent
+
+  - id: E38-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Salari net i cost empresarial
+    origen: |-
+      apunts: q:especifica38-brut-net
+    enunciat: |-
+      Un treballador té un salari brut mensual de 2.200 euros, deduccions de 440 euros i cotitzacions empresarials de 660 euros. Sense altres conceptes, quins són el salari net i el cost empresarial, respectivament?
+    opcions:
+      - |-
+        2.200 i 2.860 euros.
+      - |-
+        1.100 i 2.200 euros.
+      - |-
+        1.760 i 3.300 euros.
+      - |-
+        1.760 i 2.860 euros.
+    correcta: D
+    explicacio: |-
+      El salari net és:
+
+      \[ S_{\mathrm{net}}=2.200-440=1.760\text{ euros}. \]
+
+      El cost empresarial, sense altres conceptes, és:
+
+      \[ C=2.200+660=2.860\text{ euros}. \]
+
+      Les deduccions del treballador ja estan incloses en el salari brut i no s'han de sumar novament al cost.
+    revisio: pendent
+
+  - id: E38-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Efecte de composició salarial
+    origen: |-
+      apunts: q:especifica38-composicio
+    enunciat: |-
+      El salari mitjà augmenta després de desaparèixer molts llocs de treball de salaris baixos. Quina conclusió és correcta?
+    opcions:
+      - |-
+        La mitjana pot haver augmentat per un canvi de composició, sense increments salarials individuals.
+      - |-
+        La mediana i tots els percentils han d'haver augmentat en la mateixa proporció.
+      - |-
+        L'augment demostra una millora del poder adquisitiu de tota la població.
+      - |-
+        Tots els treballadors que conserven la feina han rebut necessàriament un augment.
+    correcta: A
+    explicacio: |-
+      La desaparició de llocs amb salaris baixos pot elevar la mitjana dels llocs restants sense que canviï cap salari individual. És un efecte de composició. No demostra una millora general del poder adquisitiu.
+    revisio: pendent

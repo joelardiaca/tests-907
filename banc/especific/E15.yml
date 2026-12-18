@@ -1,0 +1,1294 @@
+# E15 · Big data i processament de dades massives · importat de preguntes_especific_01_16.tex
+tema: 15
+part: especific
+bloc: E1
+titol: |-
+  Big data i processament de dades massives
+preguntes:
+  - id: E15-001
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Definició de big data
+    origen: |-
+      apunts: q:especifica15-definicio
+    enunciat: |-
+      Quina afirmació defineix millor el big data?
+    opcions:
+      - |-
+        Les dades que s'analitzen amb intel·ligència artificial.
+      - |-
+        Qualsevol conjunt amb més d'un milió de registres.
+      - |-
+        Dades que, per volum, velocitat o diversitat, requereixen solucions escalables.
+      - |-
+        Qualsevol informació obtinguda d'internet.
+    correcta: C
+    explicacio: |-
+      El big data es caracteritza per necessitats de tractament que requereixen solucions escalables, associades al volum, la velocitat o la diversitat de les dades. No hi ha un llindar universal de registres, ni és sinònim d'intel·ligència artificial.
+    revisio: revisada
+
+  - id: E15-002
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Varietat de les dades
+    origen: |-
+      apunts: q:especifica15-varietat
+    enunciat: |-
+      Què descriu la «varietat» en el context del big data?
+    opcions:
+      - |-
+        La quantitat d'ordinadors disponibles per processar-los.
+      - |-
+        La freqüència amb què arriben registres nous.
+      - |-
+        La fiabilitat dels valors observats.
+      - |-
+        La diversitat de formats i continguts de les dades.
+    correcta: D
+    explicacio: |-
+      La varietat fa referència a la diversitat de formats i continguts, com taules, textos, imatges o coordenades. La freqüència d'arribada correspon a la velocitat; la fiabilitat es relaciona amb la veracitat.
+    revisio: revisada
+
+  - id: E15-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Volum i representativitat
+    origen: |-
+      apunts: q:especifica15-representativitat
+    enunciat: |-
+      Quina afirmació sobre la representativitat és correcta?
+    opcions:
+      - |-
+        Un volum prou gran elimina els biaixos de cobertura.
+      - |-
+        Moltes observacions poden continuar excloent sistemàticament alguns grups.
+      - |-
+        Les dades d'una plataforma representen tota la població si no tenen duplicats.
+      - |-
+        Les dades generades contínuament equivalen a una mostra aleatòria.
+    correcta: B
+    explicacio: |-
+      Un gran volum no garanteix una cobertura adequada de la població objectiu. Una font pot excloure sistemàticament determinats grups encara que contingui milions de registres. Augmentar observacions no elimina aquest biaix.
+    revisio: revisada
+
+  - id: E15-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Processament paral·lel i distribuït
+    origen: |-
+      apunts: q:especifica15-parallel-distribuit
+    enunciat: |-
+      Quina diferència hi ha entre processament paral·lel i distribuït?
+    opcions:
+      - |-
+        El paral·lel executa tasques simultànies; el distribuït les reparteix entre equips connectats.
+      - |-
+        El paral·lel reparteix tasques entre equips connectats; el distribuït les executa simultàniament en un sol equip.
+      - |-
+        El paral·lel processa les dades per lots; el distribuït les processa en flux.
+      - |-
+        El paral·lel executa tasques simultànies; el distribuït les executa una darrere l'altra en equips diferents.
+    correcta: A
+    explicacio: |-
+      El processament paral·lel executa diverses tasques simultàniament, fins i tot dins d'un mateix ordinador. El distribuït reparteix dades i tasques entre equips connectats per una xarxa, que poden treballar alhora.
+
+      Tots dos enfocaments es poden combinar, i són independents de la distinció entre lots i flux.
+    revisio: revisada
+
+  - id: E15-005
+    tipus: teorica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Pseudonimització
+    origen: |-
+      apunts: q:especifica15-pseudonimitzacio
+    enunciat: |-
+      Què caracteritza la pseudonimització?
+    opcions:
+      - |-
+        Substitueix els identificadors per codis, i les dades resultants deixen de ser personals.
+      - |-
+        Substitueix els identificadors per codis i destrueix qualsevol taula de correspondència.
+      - |-
+        Xifra els fitxers durant la transmissió, de manera que només el destinatari els pot llegir.
+      - |-
+        Separa i protegeix la informació addicional per atribuir les dades a una persona, que continuen sent personals.
+    correcta: D
+    explicacio: |-
+      La pseudonimització impedeix atribuir les dades a una persona sense informació addicional, que es conserva separadament i amb protecció adequada (article 4.5 del RGPD). Les dades continuen sent personals.
+
+      No equival a anonimització, que exigeix que les persones no siguin identificables, ni al xifratge durant la transmissió.
+    revisio: revisada
+
+  - id: E15-006
+    tipus: practica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Normalització d'adreces
+    origen: |-
+      apunts: q:especifica15-normalitzacio
+    enunciat: |-
+      Dos fitxers escriuen la mateixa adreça com «Carrer Major, 5» i «C/ Major 5». Un equip unifica les abreviatures i els espais abans de comparar-les. Què està fent principalment?
+    opcions:
+      - |-
+        Normalització de formats i continguts.
+      - |-
+        Anonimització dels domicilis.
+      - |-
+        Fragmentació de les dades entre nodes.
+      - |-
+        Estandardització de variables amb mitjana i desviació estàndard.
+    correcta: A
+    explicacio: |-
+      Unificar abreviatures i espais estableix representacions coherents i facilita la comparació d'adreces. No transforma l'escala d'una variable numèrica ni impedeix identificar el domicili.
+    revisio: revisada
+
+  - id: E15-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Bloqueig en l'enllaç de registres
+    origen: |-
+      apunts: q:especifica15-bloqueig
+    enunciat: |-
+      Per trobar registres coincidents, es comparen només les persones que comparteixen codi postal. Quin és l'avantatge i el risc d'aquesta decisió?
+    opcions:
+      - |-
+        Evita normalitzar les adreces, però impedeix comparar noms.
+      - |-
+        Redueix les comparacions, però pot ometre coincidències si el codi postal és erroni.
+      - |-
+        Elimina els enllaços falsos, però augmenta el nombre de comparacions.
+      - |-
+        Garanteix totes les coincidències, però requereix més memòria.
+    correcta: B
+    explicacio: |-
+      El bloqueig restringeix les parelles candidates i redueix el nombre de comparacions. Si una mateixa persona té codis postals diferents per error o desactualització, els seus registres poden quedar en blocs diferents i no arribar a comparar-se.
+    revisio: revisada
+
+  - id: E15-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Fases de MapReduce
+    origen: |-
+      apunts: q:especifica15-shuffle
+    enunciat: |-
+      Es vol calcular el total de vendes de cada botiga amb MapReduce. Quina fase reagrupa els imports perquè els d'una mateixa botiga arribin al mateix procés?
+    opcions:
+      - |-
+        Replicació.
+      - |-
+        Shuffle.
+      - |-
+        Reduce.
+      - |-
+        Map.
+    correcta: B
+    explicacio: |-
+      La fase shuffle reagrupa els resultats intermedis segons la clau, en aquest cas la botiga. La fase map genera les parelles botiga–import i reduce combina els imports per obtenir-ne el total.
+    revisio: revisada
+
+  - id: E15-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Combinació de mitjanes
+    origen: |-
+      apunts: q:especifica15-mitjana
+    enunciat: |-
+      Una partició conté 4 observacions amb mitjana 10 i una altra conté 6 observacions amb mitjana 20. Quina és la mitjana global de les 10 observacions?
+    opcions:
+      - |-
+        15.
+      - |-
+        30.
+      - |-
+        16.
+      - |-
+        18.
+    correcta: C
+    explicacio: |-
+      Cal ponderar cada mitjana pel nombre d'observacions de la partició:
+
+      \[ \bar{x} =\frac{n_1\bar{x}_1+n_2\bar{x}_2}{n_1+n_2} =\frac{4\cdot10+6\cdot20}{4+6} =\frac{160}{10} =16. \]
+
+      La mitjana simple de les dues mitjanes donaria 15, però seria incorrecta perquè les particions tenen dimensions diferents.
+    revisio: revisada
+
+  - id: E15-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Processament de sensors
+    origen: |-
+      apunts: q:especifica15-streaming
+    enunciat: |-
+      Un sistema ha d'actualitzar un indicador a mesura que arriben lectures de sensors, algunes de les quals poden arribar tard o repetides. Quin enfocament encaixa millor?
+    opcions:
+      - |-
+        Processament en flux, amb controls sobre retards i duplicats.
+      - |-
+        Replicació dels registres, perquè cada còpia representi una lectura nova.
+      - |-
+        Normalització d'escales, perquè elimina els retards de transmissió.
+      - |-
+        Processament exclusivament per lots anuals, per evitar gestionar l'arribada.
+    correcta: A
+    explicacio: |-
+      El processament en flux tracta dades a mesura que arriben i permet actualitzar indicadors contínuament. Ha de gestionar lectures duplicades i retards, distingint quan s'ha produït l'esdeveniment i quan s'ha rebut.
+    revisio: revisada
+
+  - id: E15-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Què és i què no és el big data
+    enunciat: |-
+      Quina afirmació sobre el big data és correcta?
+    opcions:
+      - |-
+        És un programa informàtic concret.
+      - |-
+        No hi ha un nombre fix de registres a partir del qual unes dades es converteixin en big data: depèn de les seves característiques i dels recursos necessaris per tractar-les.
+      - |-
+        És sinònim d'intel·ligència artificial.
+      - |-
+        Comença a partir d'un terabyte de dades.
+    correcta: B
+    explicacio: |-
+      El big data fa referència a dades que, pel volum, la velocitat o la diversitat, requereixen solucions escalables. No hi ha un llindar fix de registres; depèn de les característiques de les dades i dels recursos necessaris per tractar-les.
+
+      Big data no és un programa concret ni és sinònim d'intel·ligència artificial.
+    referencia: |-
+      Què és el big data?
+    revisio: revisada
+
+  - id: E15-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Velocitat
+    enunciat: |-
+      En el context del big data, què designa la «velocitat»?
+    opcions:
+      - |-
+        La generació i l'arribada ràpida de dades, amb necessitat de tractar-les oportunament.
+      - |-
+        La potència del processador de l'ordinador.
+      - |-
+        La diversitat de formats de les dades.
+      - |-
+        La capacitat de convertir les dades en informació útil.
+    correcta: A
+    explicacio: |-
+      La velocitat és la generació i l'arribada ràpida de dades, amb necessitat de tractar-les oportunament (per exemple, lectures contínues de sensors).
+
+      La diversitat de formats és la varietat, i la capacitat de convertir-les en informació útil, el valor.
+    referencia: |-
+      Característiques principals
+    revisio: revisada
+
+  - id: E15-013
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Veracitat, valor i variabilitat
+    enunciat: |-
+      Quina característica del big data descriu els canvis en els fluxos, les estructures o el significat de les dades?
+    opcions:
+      - |-
+        La veracitat.
+      - |-
+        El valor.
+      - |-
+        La variabilitat.
+      - |-
+        El volum.
+    correcta: C
+    explicacio: |-
+      Sovint s'afegeixen a les tres V:
+
+      - la **veracitat**: fiabilitat i qualitat (errors, duplicats, informació incompleta o contingut manipulat);
+      - el **valor**: capacitat de convertir les dades en informació útil;
+      - la **variabilitat**: canvis en els fluxos, les estructures o el significat de les dades.
+    referencia: |-
+      Característiques principals
+    revisio: revisada
+
+  - id: E15-014
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Naturalesa de les «V»
+    enunciat: |-
+      Quina afirmació sobre les llistes de «V» que descriuen el big data (volum, velocitat, varietat, veracitat, valor, variabilitat…) és correcta?
+    opcions:
+      - |-
+        Són una classificació tancada de sis característiques, fixada per Eurostat.
+      - |-
+        Són esquemes explicatius, però una font només és big data si compleix totes les V.
+      - |-
+        Són esquemes explicatius, i la veracitat és la característica que defineix el big data.
+      - |-
+        Són esquemes explicatius: no constitueixen una classificació única i tancada.
+    correcta: D
+    explicacio: |-
+      És habitual descriure el big data amb les tres V (volum, velocitat i varietat), i sovint s'hi afegeixen la veracitat, el valor i la variabilitat. Aquestes llistes són esquemes explicatius: no constitueixen una classificació única i tancada.
+
+      La definició depèn de si les dades requereixen solucions escalables pel volum, la velocitat **o** la diversitat, no de complir totes les V.
+    referencia: |-
+      Característiques principals
+    revisio: revisada
+
+  - id: E15-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dades semiestructurades
+    enunciat: |-
+      Com es classifiquen habitualment els documents JSON?
+    opcions:
+      - |-
+        Com a dades estructurades, perquè sempre tenen els mateixos camps.
+      - |-
+        Com a dades semiestructurades: tenen una organització identificable, però poden contenir camps diferents entre registres.
+      - |-
+        Com a dades no estructurades, igual que l'àudio.
+      - |-
+        Com a metadades d'imatges.
+    correcta: B
+    explicacio: |-
+      Les dades estructurades segueixen un esquema explícit (una taula amb data, producte i preu). Les semiestructurades, com els documents JSON, tenen una organització identificable però poden contenir camps diferents entre registres. Les no estructurades, com textos lliures, imatges o àudio, no es presenten directament en una estructura tabular.
+    referencia: |-
+      Tipus de dades
+    revisio: revisada
+
+  - id: E15-016
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Context europeu
+    enunciat: |-
+      Quina correspondència sobre el treball del Sistema Estadístic Europeu amb noves fonts és correcta?
+    opcions:
+      - |-
+        *Trusted Smart Statistics*: processar les dades a prop de la font amb garanties de privacitat; Web Intelligence Hub: protecció de taules.
+      - |-
+        *Trusted Smart Statistics*: centralitzar les dades privades a Eurostat; Web Intelligence Hub: recollir i tractar dades web.
+      - |-
+        *Trusted Smart Statistics*: processar les dades a prop de la font amb garanties de privacitat; Web Intelligence Hub: recollir i tractar dades web, com anuncis d'ocupació.
+      - |-
+        ESSnet Big Data: reglament que obliga els operadors a cedir dades; Web Intelligence Hub: recollir i tractar dades web.
+    correcta: C
+    explicacio: |-
+      El Sistema Estadístic Europeu ha treballat les noves fonts amb projectes col·laboratius (ESSnet Big Data, no un reglament) i amb la iniciativa *Trusted Smart Statistics*, que planteja processar les dades a prop de la font i amb garanties de privacitat, en lloc de centralitzar-les.
+
+      El Web Intelligence Hub d'Eurostat ofereix infraestructura comuna per recollir i tractar dades web, com anuncis d'ocupació.
+    referencia: |-
+      Aplicacions en estadística oficial: context europeu
+    revisio: revisada
+
+  - id: E15-017
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Origen i finalitat de les dades
+    enunciat: |-
+      Quina afirmació sobre l'origen de les fonts de big data és correcta?
+    opcions:
+      - |-
+        Moltes es generen per altres finalitats i cal adaptar-les a l'estadística; tampoc els registres administratius es generen amb aquesta finalitat.
+      - |-
+        Moltes es generen per altres finalitats i cal adaptar-les; els registres administratius, en canvi, es generen amb finalitat estadística.
+      - |-
+        Es generen, com les enquestes, a partir d'una població i unes variables definides prèviament.
+      - |-
+        Moltes es generen per altres finalitats, però això no afecta la cobertura ni la qualitat per a l'ús estadístic.
+    correcta: A
+    explicacio: |-
+      Les enquestes es dissenyen per respondre preguntes concretes, amb població, variables i procediments de recollida definits. Moltes fonts de big data es generen per altres finalitats (vendre, prestar un servei, registrar el funcionament d'una màquina), i cal adaptar dades ja existents a una finalitat estadística, amb conseqüències per a la cobertura i la qualitat.
+
+      La distinció no és absoluta: també els registres administratius es generen habitualment per finalitats no estadístiques.
+    referencia: |-
+      Origen i finalitat
+    revisio: revisada
+
+  - id: E15-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Enllaç determinista i probabilístic
+    enunciat: |-
+      Quina diferència hi ha entre l'enllaç de registres determinista i el probabilístic?
+    opcions:
+      - |-
+        El determinista valora conjuntament coincidències i discrepàncies; el probabilístic aplica regles explícites.
+      - |-
+        El determinista aplica regles explícites; el probabilístic exigeix un identificador comú fiable.
+      - |-
+        El determinista aplica regles explícites; el probabilístic tria a l'atzar una de les parelles candidates.
+      - |-
+        El determinista aplica regles explícites; el probabilístic valora conjuntament coincidències i discrepàncies per estimar l'evidència.
+    correcta: D
+    explicacio: |-
+      L'enllaç determinista aplica regles explícites, com la coincidència d'un identificador o d'una combinació de camps.
+
+      El probabilístic valora conjuntament coincidències i discrepàncies per estimar l'evidència que dos registres corresponen a la mateixa entitat; és útil precisament quan no hi ha un identificador comú fiable.
+    referencia: |-
+      Acarament i enllaç de registres
+    revisio: revisada
+
+  - id: E15-019
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sentits de «normalitzar»
+    enunciat: |-
+      Quina afirmació sobre el terme «normalitzar» és correcta?
+    opcions:
+      - |-
+        Pot designar coses diferents, però en preparació de dades vol dir transformar una variable perquè tingui distribució normal.
+      - |-
+        Pot designar coses diferents: representacions coherents de formats, transformar l'escala de variables o normalitzar taules relacionals.
+      - |-
+        Pot designar coses diferents, però normalitzar formats i estandarditzar variables són la mateixa operació.
+      - |-
+        En preparació de dades vol dir unificar formats, i dues adreces normalitzades iguals corresponen a la mateixa entitat.
+    correcta: B
+    explicacio: |-
+      En la preparació de dades, normalitzar significa establir representacions coherents per facilitar comparacions. En anàlisi numèrica, també pot significar transformar l'escala de les variables, per exemple estandarditzar:
+
+      \[
+      z_i=\frac{x_i-\bar{x}}{s}.
+      \]
+
+      No s'ha de confondre cap d'aquestes operacions amb la normalització de taules d'una base de dades relacional, ni amb transformar una variable perquè sigui normal. A més, normalitzar adreces facilita detectar coincidències, però no demostra per si sol que dos registres siguin la mateixa entitat.
+    referencia: |-
+      Normalització de formats; normalització d'escales
+    revisio: revisada
+
+  - id: E15-020
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Escalabilitat
+    enunciat: |-
+      Què és l'escalabilitat horitzontal?
+    opcions:
+      - |-
+        Augmentar la memòria d'un sol equip.
+      - |-
+        Reduir el volum de dades eliminant registres.
+      - |-
+        Afegir equips i repartir-hi el treball.
+      - |-
+        Substituir el processador per un de més potent.
+    correcta: C
+    explicacio: |-
+      L'escalabilitat vertical consisteix a augmentar la capacitat d'un equip (més memòria o més potència de càlcul). L'horitzontal consisteix a afegir equips i repartir-hi el treball.
+    referencia: |-
+      Particions i escalabilitat
+    revisio: revisada
+
+  - id: E15-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Cost del reagrupament
+    enunciat: |-
+      Quina fase de MapReduce és una font important de cost perquè pot requerir transferir moltes dades entre nodes?
+    opcions:
+      - |-
+        Shuffle.
+      - |-
+        Map.
+      - |-
+        Reduce.
+      - |-
+        Cap: MapReduce no transfereix dades entre nodes.
+    correcta: A
+    explicacio: |-
+      La fase map genera resultats intermedis associats a una clau; la fase shuffle els reagrupa perquè els que comparteixen clau arribin al mateix procés; i la fase reduce combina els resultats de cada clau.
+
+      El reagrupament pot requerir transferir moltes dades entre nodes i és una font important de cost.
+    referencia: |-
+      MapReduce
+    revisio: revisada
+
+  - id: E15-022
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Hadoop i Spark
+    enunciat: |-
+      Quina afirmació sobre Hadoop i Apache Spark és correcta?
+    opcions:
+      - |-
+        HDFS reparteix blocs i en manté rèpliques; Spark exigeix que tot el conjunt de dades càpiga alhora en memòria.
+      - |-
+        HDFS és el motor de consultes de Spark; Spark pot reutilitzar dades en memòria en processos repetitius.
+      - |-
+        HDFS reparteix blocs de dades, però no en pot mantenir rèpliques; Spark pot reutilitzar dades en memòria.
+      - |-
+        HDFS reparteix blocs i pot mantenir-ne rèpliques; Spark pot reutilitzar dades en memòria sense exigir que hi càpiguen totes.
+    correcta: D
+    explicacio: |-
+      Hadoop és un ecosistema que inclou emmagatzematge distribuït, gestió de recursos i processament MapReduce. El seu sistema de fitxers distribuït, HDFS, reparteix blocs de dades i pot mantenir-ne rèpliques; no és un motor de consultes.
+
+      Apache Spark és un motor de processament distribuït que pot reutilitzar dades en memòria, cosa útil en processos repetitius, però no exigeix que tot el conjunt de dades càpiga simultàniament en memòria.
+    referencia: |-
+      Hadoop i Spark
+    revisio: revisada
+
+  - id: E15-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tolerància a fallades
+    enunciat: |-
+      Quina afirmació sobre la tolerància a fallades en sistemes distribuïts és correcta?
+    opcions:
+      - |-
+        Distribuir el treball entre nodes elimina les fallades, perquè cap node és imprescindible.
+      - |-
+        Els sistemes poden recuperar dades o recalcular tasques quan falla un node, però això requereix mecanismes específics.
+      - |-
+        Quan falla un node, el sistema el substitueix sense mecanismes específics, perquè les dades ja estan distribuïdes.
+      - |-
+        Quan falla un node, cal repetir tot el procés des del principi en tots els nodes.
+    correcta: B
+    explicacio: |-
+      Els sistemes distribuïts poden recuperar dades o recalcular tasques quan falla un node (per exemple, gràcies a les rèpliques), sense repetir necessàriament tot el procés.
+
+      Això requereix mecanismes específics: distribuir el treball no elimina les fallades.
+    referencia: |-
+      Tolerància a fallades
+    revisio: revisada
+
+  - id: E15-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Processament en flux
+    enunciat: |-
+      Què cal considerar específicament en el processament en flux (*streaming*)?
+    opcions:
+      - |-
+        La mida dels lots acumulats i l'hora d'execució del procés nocturn.
+      - |-
+        Que les dades s'ordenen per moment d'arribada, que coincideix amb el de l'esdeveniment.
+      - |-
+        Els retards, els duplicats i la diferència entre el moment de l'esdeveniment i el moment en què arriba al sistema.
+      - |-
+        Que no hi pot haver duplicats, perquè cada esdeveniment s'envia una sola vegada.
+    correcta: C
+    explicacio: |-
+      El processament per lots tracta un conjunt acumulat de dades (per exemple, les vendes del dia durant la nit). El processament en flux tracta les dades a mesura que arriben (per exemple, lectures de sensors).
+
+      En flux cal considerar retards, duplicats i diferències entre el moment de l'esdeveniment i el moment en què arriba al sistema: no coincideixen necessàriament.
+    referencia: |-
+      Processament per lots i en flux
+    revisio: revisada
+
+  - id: E15-025
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Seguretat i privacitat
+    enunciat: |-
+      Quina afirmació sobre seguretat i privacitat és correcta?
+    opcions:
+      - |-
+        La seguretat protegeix la confidencialitat, la integritat i la disponibilitat; la privacitat també exigeix valorar dades i finalitat.
+      - |-
+        La seguretat protegeix la confidencialitat, la integritat i la disponibilitat; la privacitat equival a la confidencialitat.
+      - |-
+        La seguretat protegeix només la confidencialitat; la privacitat exigeix valorar quines dades es tracten i per a què.
+      - |-
+        La seguretat protegeix la confidencialitat, la integritat i la disponibilitat; amb xifratge, no cal valorar la finalitat.
+    correcta: A
+    explicacio: |-
+      La seguretat protegeix confidencialitat, integritat i disponibilitat. La privacitat també exigeix valorar quines dades es tracten i amb quina finalitat.
+
+      Una mesura tècnica com el xifratge no resol per si sola la legitimitat del tractament.
+    referencia: |-
+      Mesures tècniques i organitzatives
+    revisio: revisada
+
+  - id: E15-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Articles del RGPD
+    enunciat: |-
+      Quina correspondència entre articles del Reglament (UE) 2016/679 (RGPD) i continguts és correcta?
+    opcions:
+      - |-
+        Art. 25: avaluació d'impacte; art. 32: seguretat adequada al risc; art. 35: protecció des del disseny; art. 89: garanties estadístiques.
+      - |-
+        Art. 25: protecció des del disseny; art. 32: avaluació d'impacte; art. 35: seguretat adequada al risc; art. 89: garanties estadístiques.
+      - |-
+        Art. 25: protecció des del disseny; art. 32: seguretat adequada al risc; art. 35: avaluació d'impacte; art. 89: exempció estadística general.
+      - |-
+        Art. 25: protecció des del disseny; art. 32: seguretat adequada al risc; art. 35: avaluació d'impacte; art. 89: garanties estadístiques.
+    correcta: D
+    explicacio: |-
+      L'article 5 recull els principis (licitud, transparència, limitació de finalitat, minimització, exactitud, limitació de conservació i seguretat, amb responsabilitat proactiva). L'article 25 estableix la protecció des del disseny i per defecte; el 32, la seguretat adequada al risc; el 35, l'avaluació d'impacte prèvia quan hi pot haver un alt risc.
+
+      La finalitat estadística no és una exempció general: l'article 89 exigeix garanties adequades.
+    referencia: |-
+      Protecció de dades personals
+    revisio: revisada
+
+  - id: E15-027
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Anonimització
+    enunciat: |-
+      Quan es poden considerar anonimitzades unes dades?
+    opcions:
+      - |-
+        Quan s'han eliminat els noms i cognoms.
+      - |-
+        Quan les persones no són identificables tenint en compte els mitjans raonablement utilitzables.
+      - |-
+        Quan s'han substituït els identificadors per codis, encara que es conservi la taula de correspondència.
+      - |-
+        Quan s'han xifrat durant la transmissió.
+    correcta: B
+    explicacio: |-
+      L'anonimització exigeix que les persones no siguin identificables tenint en compte els mitjans raonablement utilitzables. Eliminar noms no és suficient.
+
+      Substituir identificadors i conservar separadament la informació que permet atribuir-los és pseudonimització: les dades continuen sent personals.
+    referencia: |-
+      Pseudonimització i anonimització
+    revisio: revisada
+
+  - id: E15-028
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Aprenentatge federat
+    enunciat: |-
+      Què caracteritza l'aprenentatge federat com a tecnologia de millora de la privacitat (PET)?
+    opcions:
+      - |-
+        Afegeix soroll calibrat als resultats publicats.
+      - |-
+        Permet fer càlculs directament sobre dades xifrades.
+      - |-
+        El model s'entrena on són les dades i només se'n comparteixen els paràmetres.
+      - |-
+        Centralitza totes les dades en un únic servidor.
+    correcta: C
+    explicacio: |-
+      En l'aprenentatge federat el model s'entrena on són les dades i només se'n comparteixen els paràmetres.
+
+      Afegir soroll calibrat correspon a la privacitat diferencial, i calcular sobre dades xifrades, al xifratge homomòrfic.
+    referencia: |-
+      Tecnologies de millora de la privacitat
+    revisio: revisada
+
+  - id: E15-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Abast de les PET
+    enunciat: |-
+      Quina afirmació sobre les tecnologies de millora de la privacitat (PET) és correcta?
+    opcions:
+      - |-
+        Redueixen riscos, però no substitueixen la base jurídica, la minimització ni el control de la revelació dels resultats.
+      - |-
+        Redueixen riscos i, quan s'apliquen, fan innecessari disposar d'una base jurídica.
+      - |-
+        Redueixen riscos i fan innecessari el control de la revelació dels resultats publicats.
+      - |-
+        Redueixen riscos, però es limiten al xifratge de les dades durant la transmissió.
+    correcta: A
+    explicacio: |-
+      Les PET (computació multipart segura, aprenentatge federat, xifratge homomòrfic, entorns d'execució de confiança, privacitat diferencial) permeten calcular amb dades sensibles sense exposar-les completament.
+
+      Redueixen riscos, però no substitueixen la base jurídica, la minimització ni el control de la revelació dels resultats.
+    referencia: |-
+      Tecnologies de millora de la privacitat
+    revisio: revisada
+
+  - id: E15-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Esquema Nacional de Seguretat
+    enunciat: |-
+      Segons el temari (situació a novembre de 2026), quina afirmació sobre l'Esquema Nacional de Seguretat és correcta?
+    opcions:
+      - |-
+        El Reial decret 3/2010 n'estableix els principis i les mesures, i continua vigent.
+      - |-
+        El Reial decret 311/2022 n'estableix les mesures, aplicables només a les empreses privades.
+      - |-
+        El Reial decret 311/2022 n'estableix les mesures i substitueix el RGPD en el sector públic.
+      - |-
+        El Reial decret 311/2022 n'estableix els principis i les mesures per als sistemes del sector públic, segons la categoria del sistema.
+    correcta: D
+    explicacio: |-
+      L'Esquema Nacional de Seguretat (Reial decret 311/2022, que va substituir el Reial decret 3/2010) estableix els principis i les mesures de seguretat que han d'aplicar els sistemes d'informació del sector públic, segons la categoria del sistema. També s'aplica als entorns de big data que gestionen les administracions.
+
+      Coexisteix amb el RGPD; no el substitueix.
+    referencia: |-
+      Seguretat a l'Administració
+    revisio: revisada
+
+  - id: E15-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Identificar la característica dominant
+    enunciat: |-
+      Una xarxa de sensors de qualitat de l'aire envia lectures cada segon i cal actualitzar un indicador en temps gairebé real. Quina característica del big data hi és més rellevant?
+    opcions:
+      - |-
+        La varietat.
+      - |-
+        El valor.
+      - |-
+        La velocitat.
+      - |-
+        La variabilitat.
+    correcta: C
+    explicacio: |-
+      La velocitat fa referència a la generació i l'arribada ràpida de dades, amb necessitat de tractar-les oportunament. Les lectures contínues de sensors en són l'exemple típic.
+    referencia: |-
+      Característiques principals
+    revisio: revisada
+
+  - id: E15-032
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Classificar fonts per tipus de dades
+    enunciat: |-
+      Un projecte combina (1) una taula de transaccions amb data, producte i preu; (2) missatges en format JSON amb camps que varien entre registres; (3) imatges de satèl·lit. Com es classifiquen?
+    opcions:
+      - |-
+        (1) estructurades; (2) semiestructurades; (3) no estructurades (encara que puguin tenir metadades estructurades).
+      - |-
+        (1) estructurades; (2) estructurades; (3) no estructurades.
+      - |-
+        (1) estructurades; (2) no estructurades; (3) semiestructurades, per les metadades.
+      - |-
+        (1) semiestructurades; (2) semiestructurades; (3) no estructurades.
+    correcta: A
+    explicacio: |-
+      La taula segueix un esquema explícit (estructurada). El JSON té una organització identificable però camps diferents entre registres (semiestructurat). El contingut d'una imatge no es presenta en una estructura tabular (no estructurat).
+
+      Una imatge pot tenir metadades estructurades, com la data i la ubicació, encara que el contingut visual requereixi un tractament diferent.
+    referencia: |-
+      Tipus de dades
+    revisio: revisada
+
+  - id: E15-033
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cobertura de dades de telefonia
+    enunciat: |-
+      Per estimar visitants d'una comarca, un servei d'estadística disposa de milions de registres d'un únic operador de telefonia mòbil, amb un 40% de quota de mercat. Quina valoració és adequada?
+    opcions:
+      - |-
+        Amb milions de registres, el biaix de cobertura és negligible i la variabilitat, mínima.
+      - |-
+        N'hi ha prou de multiplicar els comptatges per 2,5, la inversa de la quota de mercat.
+      - |-
+        Cal estudiar qui queda exclòs i els dispositius múltiples; la cobertura es pot considerar estable en el temps.
+      - |-
+        Cal estudiar qui queda exclòs, quantes vegades apareix cada unitat, la relació amb la població objectiu i l'evolució de la cobertura.
+    correcta: D
+    explicacio: |-
+      Tenir moltes observacions no garanteix representar tota la població. Cal estudiar qui queda inclòs i qui queda exclòs (clients d'altres operadors, persones sense mòbil), quantes vegades apareix cada unitat (persones amb diversos dispositius), com es relacionen els registres amb la població objectiu i si la cobertura canvia al llarg del temps.
+
+      Un gran volum pot reduir la variabilitat, però no elimina un biaix sistemàtic de cobertura o selecció: multiplicar per 2,5 suposa que els clients de l'operador representen tota la població. Les fonts tradicionals poden aportar totals de referència per ajustar-les.
+    referencia: |-
+      Cobertura i representativitat
+    revisio: revisada
+
+  - id: E15-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Canvis en la font
+    enunciat: |-
+      Les visites registrades a una plataforma web augmenten un 30% d'un mes a l'altre. Després se sap que la plataforma ha canviat la manera de comptar les visites. Quina conclusió és adequada?
+    opcions:
+      - |-
+        L'activitat real ha augmentat un 30%, perquè el volum de dades és molt gran.
+      - |-
+        L'augment observat pot reflectir el canvi de registre i no un augment real; cal tractar la ruptura per mantenir sèries comparables.
+      - |-
+        L'augment és real, però cal corregir-lo per l'estacionalitat abans de publicar-lo.
+      - |-
+        Cal eliminar les dades anteriors al canvi i començar una sèrie nova sense cap enllaç.
+    correcta: B
+    explicacio: |-
+      Les fonts massives poden presentar canvis de format o de funcionament, dependència d'un proveïdor i dificultats per mantenir sèries comparables.
+
+      Si la plataforma canvia com registra les visites, l'augment observat pot reflectir aquest canvi i no un augment real de l'activitat: cal tractar la ruptura, no ignorar-la ni descartar la sèrie anterior.
+    referencia: |-
+      Oportunitat, detall i dependència
+    revisio: revisada
+
+  - id: E15-035
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Aplicacions en estadística oficial
+    enunciat: |-
+      Un servei d'estadística vol seguir la demanda de perfils professionals amb informació freqüent. Quina font de big data és la més adequada?
+    opcions:
+      - |-
+        Els anuncis d'ocupació publicats a internet.
+      - |-
+        Les imatges de satèl·lit.
+      - |-
+        Els registres de comptadors intel·ligents d'electricitat.
+      - |-
+        Les dades de caixa dels supermercats.
+    correcta: A
+    explicacio: |-
+      Aplicacions habituals: preus i consum (dades de caixa i preus de webs), mobilitat i turisme (telefonia mòbil), mercat de treball (anuncis d'ocupació a internet), agricultura i medi ambient (imatges de satèl·lit i sensors) i energia (comptadors intel·ligents).
+    referencia: |-
+      Aplicacions en estadística oficial
+    revisio: revisada
+
+  - id: E15-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Normalització de dates
+    enunciat: |-
+      La font A escriu les dates com a dia/mes/any i la font B, com a mes/dia/any. Totes dues contenen el valor «05/04/2026». Un cop normalitzades al format any-mes-dia, quines dates s'obtenen?
+    opcions:
+      - |-
+        A: 2026-05-04; B: 2026-05-04.
+      - |-
+        A: 2026-05-04; B: 2026-04-05.
+      - |-
+        A: 2026-04-05; B: 2026-05-04.
+      - |-
+        A: 2026-04-05; B: 2026-04-05.
+    correcta: C
+    explicacio: |-
+      A (dia/mes/any): 5 d'abril → 2026-04-05. B (mes/dia/any): 4 de maig → 2026-05-04.
+
+      Normalitzar és expressar totes les dates en el mateix format, però abans cal conèixer la convenció de cada font: un mateix text pot representar dates diferents.
+    referencia: |-
+      Normalització de formats i continguts
+    revisio: revisada
+
+  - id: E15-037
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Harmonització conceptual
+    enunciat: |-
+      Dues fonts tenen una variable «municipi» amb els mateixos codis oficials. En una indica el lloc de residència i en l'altra, el lloc de treball. Un analista les vol combinar per comptar persones per municipi. Què cal fer primer?
+    opcions:
+      - |-
+        Res: si comparteixen els codis oficials, les variables són equivalents.
+      - |-
+        Estandarditzar els codis amb la mitjana i la desviació estàndard.
+      - |-
+        Normalitzar les majúscules i els accents dels noms de municipi.
+      - |-
+        Comprovar què representa realment cada variable: compartir format no implica compartir significat.
+    correcta: D
+    explicacio: |-
+      Harmonització conceptual: compartir format no implica compartir significat. Una font pot registrar el lloc de residència i una altra el lloc de treball.
+
+      Abans de combinar-les cal comprovar què representa realment cada variable; normalitzar formats o noms no resol una diferència de concepte.
+    referencia: |-
+      Harmonització conceptual
+    revisio: revisada
+
+  - id: E15-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Unificar unitats
+    enunciat: |-
+      La font A dona el volum de negoci d'una empresa en milers d'euros (1.250) i la font B, en euros (1.180.000). Un cop unificades les unitats, quina és la diferència entre les dues fonts?
+    opcions:
+      - |-
+        B supera A en 1.178.750 euros.
+      - |-
+        A supera B en 70.000 euros.
+      - |-
+        A supera B en 70 euros.
+      - |-
+        Les dues fonts coincideixen.
+    correcta: B
+    explicacio: |-
+      $1.250$ milers d'euros són $1.250.000$ euros:
+
+      \[ 1.250.000-1.180.000=70.000 \text{ euros}. \]
+
+      Sense convertir les unitats, s'arribaria a la conclusió errònia que B és molt superior. Normalitzar inclou convertir imports a una mateixa moneda i escala.
+    referencia: |-
+      Normalització de formats i continguts
+    revisio: revisada
+
+  - id: E15-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estandardització
+    enunciat: |-
+      Una variable té mitjana 50 i desviació estàndard 8. Quin és el valor estandarditzat $z$ d'una observació igual a 70?
+    opcions:
+      - |-
+        20.
+      - |-
+        0,4.
+      - |-
+        2,5.
+      - |-
+        −2,5.
+    correcta: C
+    explicacio: |-
+      \[ z=\frac{x-\bar{x}}{s}=\frac{70-50}{8}=2{,}5. \]
+
+      L'estandardització evita que una variable domini una distància només per la seva escala (per exemple, ingressos davant d'edat). No s'ha de confondre amb la normalització de formats ni amb la de taules d'una base de dades.
+    referencia: |-
+      Normalització d'escales
+    revisio: revisada
+
+  - id: E15-040
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Evidència en l'enllaç probabilístic
+    enunciat: |-
+      La parella 1 de registres coincideix només en el nom «Maria Garcia», molt freqüent. La parella 2 té noms semblants, la mateixa data de naixement i la mateixa adreça. Quina valoració és adequada en un enllaç probabilístic?
+    opcions:
+      - |-
+        La parella 2 aporta més evidència: la combinació de coincidències pesa més que un nom freqüent coincident.
+      - |-
+        La parella 1 aporta més evidència, perquè la coincidència exacta pesa més que les semblances.
+      - |-
+        Totes dues aporten la mateixa evidència, perquè en totes dues coincideix el nom.
+      - |-
+        La parella 2 aporta més evidència, però només si els noms coincideixen exactament.
+    correcta: A
+    explicacio: |-
+      L'enllaç probabilístic valora conjuntament coincidències i discrepàncies. Diversos camps coincidents (data de naixement, adreça i noms semblants) aporten més evidència que coincidir només en un nom freqüent, que comparteixen moltes persones diferents.
+
+      Les coincidències parcials, com noms semblants, també poden aportar evidència.
+    referencia: |-
+      Acarament i enllaç de registres
+    revisio: revisada
+
+  - id: E15-041
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Bloqueig: nombre de comparacions
+    enunciat: |-
+      Es vol enllaçar un fitxer de 20.000 registres amb un altre de 30.000. Si es bloqueja per codi postal i hi ha 200 codis, cadascun amb 100 registres del primer fitxer i 150 del segon, quantes parelles cal comparar?
+    opcions:
+      - |-
+        $6\cdot10^8$.
+      - |-
+        $50.000$.
+      - |-
+        $3\cdot10^4$.
+      - |-
+        $3\cdot10^6$.
+    correcta: D
+    explicacio: |-
+      Sense bloqueig: $20.000\cdot30.000=6\cdot10^8$ parelles. Amb bloqueig:
+
+      \[ 200\cdot(100\cdot150)=3\cdot10^6. \]
+
+      Les comparacions es redueixen 200 vegades, però si el codi postal conté errors es poden perdre coincidències (enllaços omesos).
+    referencia: |-
+      Bloqueig
+    revisio: revisada
+
+  - id: E15-042
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Sumes parcials
+    enunciat: |-
+      Per sumar milions de vendes, els registres es divideixen en quatre grups. Cada treballador obté una suma parcial: 120, 80, 150 i 50 (milions d'euros). Quin és el total?
+    opcions:
+      - |-
+        100 milions.
+      - |-
+        400 milions.
+      - |-
+        150 milions.
+      - |-
+        4 milions.
+    correcta: B
+    explicacio: |-
+      Les sumes parcials es combinen sumant-les: $120+80+150+50=400$ milions d'euros. Cada treballador processa una partició i després es combinen els resultats.
+    referencia: |-
+      Processament en paral·lel i distribuït: idea bàsica
+    revisio: revisada
+
+  - id: E15-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mitjana global amb valors absents
+    enunciat: |-
+      La partició 1 té 4 valors vàlids que sumen 40. La partició 2 té 10 registres, 4 dels quals amb el valor absent; els 6 vàlids sumen 150. Quina és la mitjana global dels valors vàlids?
+    opcions:
+      - |-
+        17,5.
+      - |-
+        13,6 (aproximadament).
+      - |-
+        19.
+      - |-
+        25.
+    correcta: C
+    explicacio: |-
+      Cal combinar sumes i recomptes de valors vàlids:
+
+      \[ \bar{x}=\frac{\sum_j S_j}{\sum_j n_j}=\frac{40+150}{4+6}=19. \]
+
+      17,5 és la mitjana simple de les mitjanes de les particions (10 i 25); 13,6 resulta de dividir pels 14 registres, incloent-hi els absents.
+    referencia: |-
+      Combinar correctament els resultats
+    revisio: revisada
+
+  - id: E15-044
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Resultat de la fase shuffle
+    enunciat: |-
+      La fase map genera les parelles (botiga, import): (A, 10), (B, 5), (A, 7), (C, 3), (B, 2). Què produeix la fase shuffle?
+    opcions:
+      - |-
+        A: [10, 7]; B: [5, 2]; C: [3].
+      - |-
+        A: 17; B: 7; C: 3.
+      - |-
+        Un total de 27.
+      - |-
+        (A, 10), (A, 7), (B, 5), (B, 2), (C, 3), repartides a l'atzar entre nodes.
+    correcta: A
+    explicacio: |-
+      Shuffle reagrupa els resultats intermedis perquè els que comparteixen clau arribin al mateix procés: A: [10, 7]; B: [5, 2]; C: [3]. Després, reduce combina els valors de cada clau: A 17, B 7, C 3.
+    referencia: |-
+      MapReduce
+    revisio: revisada
+
+  - id: E15-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Particions desequilibrades
+    enunciat: |-
+      Un procés amb 100 milions de registres es reparteix entre 4 treballadors en particions de 70, 10, 10 i 10 milions. Si el temps és proporcional a la partició més gran i s'ignoren els costos de comunicació, quantes vegades més ràpid és que un sol treballador?
+    opcions:
+      - |-
+        4 vegades.
+      - |-
+        Cap millora.
+      - |-
+        7 vegades.
+      - |-
+        Aproximadament 1,4 vegades.
+    correcta: D
+    explicacio: |-
+      El procés acaba quan acaba el treballador amb més dades:
+
+      \[ \frac{100}{70}\approx1{,}43. \]
+
+      Amb particions equilibrades (25 milions cadascuna) seria 4 vegades més ràpid. Si una partició concentra gairebé totes les dades, un treballador queda saturat mentre els altres esperen; a més, hi ha costos de comunicació i coordinació. Afegir nodes no garanteix una millora proporcional.
+    referencia: |-
+      Particions i escalabilitat
+    revisio: revisada
+
+  - id: E15-046
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Moment de l'esdeveniment i d'arribada
+    enunciat: |-
+      Un sensor registra una lectura a les 23:59 del 3 de març, però arriba al sistema a les 00:02 del 4 de març. L'indicador és diari i ha de descriure el que passa cada dia. A quin dia s'ha d'assignar la lectura?
+    opcions:
+      - |-
+        Al 4 de març, perquè és quan arriba.
+      - |-
+        Al 3 de març, que és quan es produeix l'esdeveniment.
+      - |-
+        S'ha de descartar, perquè ha arribat tard.
+      - |-
+        A tots dos dies, per no perdre-la.
+    correcta: B
+    explicacio: |-
+      En el processament en flux cal considerar retards, duplicats i la diferència entre el moment de l'esdeveniment i el moment en què arriba al sistema. Si l'indicador descriu el que passa cada dia, la lectura correspon al dia de l'esdeveniment. Comptar-la als dos dies la duplicaria.
+    referencia: |-
+      Processament per lots i en flux
+    revisio: revisada
+
+  - id: E15-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Identificació indirecta
+    enunciat: |-
+      Un fitxer de mobilitat substitueix el nom de cada persona per un codi, però conserva la seqüència completa de localitzacions de cada codi. Quina valoració és adequada?
+    opcions:
+      - |-
+        Les dades són anònimes, perquè no contenen noms ni cap identificador directe.
+      - |-
+        Són pseudonimitzades i, si es destrueix la correspondència entre nom i codi, passen a ser anònimes.
+      - |-
+        La seqüència de localitzacions pot revelar domicili i lloc de treball: les persones poden ser identificables i les dades no són anònimes.
+      - |-
+        Les dades són personals, però el risc desapareix si el fitxer s'emmagatzema xifrat.
+    correcta: C
+    explicacio: |-
+      Una seqüència de localitzacions pot revelar el domicili i el lloc de treball d'una persona sense contenir-ne el nom. L'anonimització exigeix que les persones no siguin identificables tenint en compte els mitjans raonablement utilitzables: eliminar noms o destruir la taula de correspondència no és suficient si la trajectòria identifica.
+
+      El xifratge protegeix l'emmagatzematge, però no canvia el contingut identificador de les dades.
+    referencia: |-
+      Riscos principals; pseudonimització i anonimització
+    revisio: revisada
+
+  - id: E15-048
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Minimització
+    enunciat: |-
+      Un projecte proposa conservar indefinidament tots els camps disponibles d'una font massiva «per si en el futur són útils», tot i que l'estadística prevista només en necessita tres. Quin principi no respecta?
+    opcions:
+      - |-
+        El d'exactitud, perquè els camps no utilitzats es poden desactualitzar.
+      - |-
+        El de transparència, perquè no s'informa de quins camps es conserven.
+      - |-
+        Cap, perquè la finalitat estadística permet conservar les dades indefinidament.
+      - |-
+        Els de minimització i limitació de conservació: cal limitar contingut, detall, accés i conservació a la finalitat.
+    correcta: D
+    explicacio: |-
+      Poder conservar moltes dades no justifica recollir-les totes. Cal limitar contingut, detall, accés i conservació a la finalitat legítima (article 5 del RGPD: minimització i limitació de conservació).
+
+      La finalitat estadística exigeix garanties adequades (article 89), no autoritza a conservar-ho tot «per si de cas».
+    referencia: |-
+      Minimització
+    revisio: revisada
+
+  - id: E15-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Avaluació d'impacte
+    enunciat: |-
+      Un servei d'estadística vol tractar a gran escala dades de localització de telèfons mòbils per elaborar estadístiques de mobilitat. Quina actuació és exigible abans de començar?
+    opcions:
+      - |-
+        Si pot comportar un alt risc, una avaluació d'impacte prèvia (art. 35 RGPD), a més de base jurídica i garanties (art. 89).
+      - |-
+        Cap actuació específica, perquè la finalitat estadística és una exempció general del RGPD.
+      - |-
+        Una avaluació d'impacte prèvia (art. 35 RGPD), que substitueix la necessitat d'una base jurídica.
+      - |-
+        Xifrar les dades durant la transmissió, cosa que fa innecessària l'avaluació d'impacte.
+    correcta: A
+    explicacio: |-
+      El RGPD exigeix una base jurídica adequada i el respecte dels principis de l'article 5. Si el tractament pot comportar un alt risc, l'article 35 exigeix una avaluació d'impacte prèvia, que no substitueix la base jurídica.
+
+      La finalitat estadística no és una exempció general: l'article 89 exigeix garanties adequades. Les mesures de seguretat no eximeixen de l'avaluació d'impacte.
+    referencia: |-
+      Protecció de dades personals
+    revisio: revisada
+
+  - id: E15-050
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Computació multipart segura
+    enunciat: |-
+      Tres hospitals volen calcular la taxa conjunta d'una complicació sense que cap no vegi les dades individuals dels altres. Quina tecnologia de millora de la privacitat hi encaixa?
+    opcions:
+      - |-
+        La pseudonimització.
+      - |-
+        La computació multipart segura.
+      - |-
+        La normalització d'escales.
+      - |-
+        La replicació HDFS.
+    correcta: B
+    explicacio: |-
+      La computació multipart segura permet que diverses entitats calculin un resultat conjunt sense compartir les seves dades individuals.
+
+      Les PET redueixen riscos, però no substitueixen la base jurídica, la minimització ni el control de la revelació dels resultats.
+    referencia: |-
+      Tecnologies de millora de la privacitat
+    revisio: revisada

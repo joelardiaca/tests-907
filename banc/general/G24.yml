@@ -1,0 +1,227 @@
+# G24 · Contractació pública · importat de preguntes_general_22_35.tex
+tema: 24
+part: general
+bloc: G5
+titol: |-
+  Contractació pública
+preguntes:
+  - id: G24-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu24-directives
+    enunciat: |-
+      Quines directives europees transposa la Llei 9/2017, de contractes del sector públic?
+    opcions:
+      - |-
+        Les directives 2014/23/UE, 2014/24/UE i 2014/25/UE.
+      - |-
+        La Directiva 2014/23/UE, sobre l'adjudicació de contractes de concessió, i la Directiva 2014/25/UE, sobre la contractació en determinats sectors.
+      - |-
+        La Directiva 2014/23/UE, sobre l'adjudicació de contractes de concessió, i la Directiva 2014/24/UE, sobre contractació pública.
+      - |-
+        La Directiva 2014/24/UE, sobre contractació pública, i la Directiva 2014/25/UE, sobre la contractació en determinats sectors.
+    correcta: C
+    explicacio: |-
+      La Llei 9/2017 transposa la Directiva **2014/23/UE**, relativa a l'adjudicació de contractes de concessió, i la Directiva **2014/24/UE**, sobre contractació pública. La Directiva 2014/25/UE, relativa a la contractació en determinats sectors, es transposa mitjançant el Reial decret llei 3/2020.
+    revisio: pendent
+
+  - id: G24-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu24-criteris-socials-ambientals
+    enunciat: |-
+      D'acord amb l'article 1.3 de la Llei 9/2017, com s'han d'incorporar els criteris socials i mediambientals a la contractació pública?
+    opcions:
+      - |-
+        De manera transversal i preceptiva sempre que estiguin vinculats a l'objecte del contracte.
+      - |-
+        De manera potestativa, fins i tot quan estiguin vinculats a l'objecte del contracte.
+      - |-
+        De manera preceptiva només en els contractes subjectes a regulació harmonitzada.
+      - |-
+        De manera preceptiva encara que no tinguin relació amb l'objecte del contracte.
+    correcta: A
+    explicacio: |-
+      L'art. 1.3 de la LCSP estableix que els criteris socials i mediambientals s'han d'incorporar de manera **transversal i preceptiva** sempre que estiguin vinculats a l'objecte del contracte. La regla també s'aplica als contractes que no estan subjectes a regulació harmonitzada.
+    revisio: pendent
+
+  - id: G24-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu24-programari
+    enunciat: |-
+      Un departament de la Generalitat adquireix llicències d'ús d'un programa estàndard. En un altre expedient, contracta el desenvolupament d'una aplicació feta a mida. Com es qualifiquen els dos contractes, respectivament?
+    opcions:
+      - |-
+        Contracte de subministrament i contracte de serveis.
+      - |-
+        Contracte de serveis i contracte de subministrament.
+      - |-
+        Tots dos són contractes de subministrament.
+      - |-
+        Cap de les anteriors.
+    correcta: A
+    explicacio: |-
+      La cessió del dret d'ús de programari estàndard s'inclou en el contracte de **subministrament**. L'adquisició de programari desenvolupat a mida es qualifica com a contracte de **serveis** (art. 16.2.b de la LCSP).
+    revisio: pendent
+
+  - id: G24-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu24-llindar-sara
+    enunciat: |-
+      D'acord amb els llindars aplicables des de l'1 de gener de 2026, a partir de quin valor estimat queda subjecte a regulació harmonitzada un contracte ordinari de subministrament adjudicat per l'Administració de la Generalitat?
+    opcions:
+      - |-
+        A partir de 140.000 euros, IVA exclòs.
+      - |-
+        A partir de 216.000 euros, IVA exclòs.
+      - |-
+        A partir de 216.000 euros, IVA inclòs.
+      - |-
+        A partir de 221.000 euros, IVA exclòs.
+    correcta: B
+    explicacio: |-
+      Per als subministraments ordinaris adjudicats per l'Administració de la Generalitat, el llindar és un valor estimat **igual o superior a 216.000 euros, IVA exclòs** (art. 21.1.b de la LCSP i Ordre HAC/1517/2025). Els 221.000 euros corresponen al llindar anterior.
+    revisio: pendent
+
+  - id: G24-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu24-jurisdiccio-contractes-privats
+    enunciat: |-
+      Com a regla general, quin ordre jurisdiccional coneix de les controvèrsies sobre la preparació i l'adjudicació dels contractes privats de les administracions públiques?
+    opcions:
+      - |-
+        L'ordre civil, perquè el contracte té naturalesa privada.
+      - |-
+        L'ordre civil en els contractes que no estan subjectes a regulació harmonitzada i el contenciós administratiu en la resta.
+      - |-
+        L'ordre contenciós administratiu per a la preparació i el civil per a l'adjudicació.
+      - |-
+        L'ordre contenciós administratiu, perquè la controvèrsia afecta la fase de preparació o d'adjudicació.
+    correcta: D
+    explicacio: |-
+      La preparació i l'adjudicació dels contractes privats de les administracions públiques corresponen a l'ordre **contenciós administratiu**. Les controvèrsies entre les parts sobre els efectes i l'extinció corresponen, com a regla general, a l'ordre civil (art. 27 de la LCSP).
+    revisio: pendent
+
+  - id: G24-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu24-pluralitat-criteris
+    enunciat: |-
+      En quin dels supòsits següents es pot utilitzar el preu com a únic factor d'adjudicació, d'acord amb l'article 145.3 de la Llei 9/2017?
+    opcions:
+      - |-
+        En una concessió de serveis amb tarifes aprovades per l'Administració.
+      - |-
+        En un contracte l'execució del qual és particularment complexa.
+      - |-
+        En un contracte de subministrament amb els productes perfectament definits, sense possibilitat de variar els terminis de lliurament ni d'introduir modificacions de cap classe.
+      - |-
+        En un contracte per redactar un projecte arquitectònic.
+    correcta: C
+    explicacio: |-
+      El preu pot ser l'únic factor en un subministrament amb els productes perfectament definits, quan no es poden variar els terminis de lliurament ni introduir modificacions. En canvi, la pluralitat de criteris és obligatòria en les concessions, les prestacions intel·lectuals i els contractes d'execució particularment complexa (art. 145.3 de la LCSP).
+    revisio: pendent
+
+  - id: G24-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu24-procediment-restringit
+    enunciat: |-
+      Quina afirmació caracteritza el procediment restringit d'adjudicació?
+    opcions:
+      - |-
+        Només les empreses convidades poden sol·licitar participar-hi, i les seleccionades negocien els termes de la seva oferta.
+      - |-
+        Qualsevol empresa interessada pot presentar directament una oferta, i l'òrgan de contractació en pot negociar els termes.
+      - |-
+        Qualsevol empresa interessada pot presentar directament una oferta, sense negociació.
+      - |-
+        Qualsevol empresa interessada pot sol·licitar participar-hi, però només les empreses seleccionades i convidades poden presentar oferta, sense negociació.
+    correcta: D
+    explicacio: |-
+      En el procediment restringit, qualsevol empresa interessada pot demanar participar-hi. La presentació d'ofertes queda reservada a les empreses que l'òrgan de contractació ha seleccionat i convidat segons els criteris de solvència. Els termes del contracte no es negocien (art. 160 de la LCSP).
+    revisio: pendent
+
+  - id: G24-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu24-prerrogativa-modificacio
+    enunciat: |-
+      En quines condicions pot l'òrgan de contractació exercir la prerrogativa de modificar un contracte administratiu?
+    opcions:
+      - |-
+        Només si el plec preveu la modificació, fins i tot quan concorre algun dels supòsits legals de modificació no prevista.
+      - |-
+        Sempre que l'Administració i el contractista hi estiguin d'acord, encara que la modificació no encaixi en cap supòsit legal.
+      - |-
+        Sempre que l'increment de preu no superi el 20%, encara que no es compleixin els altres requisits legals.
+      - |-
+        Per raons d'interès públic i en els supòsits i amb els límits establerts a la llei.
+    correcta: D
+    explicacio: |-
+      La modificació només es pot acordar per **raons d'interès públic** i en els supòsits i amb els límits previstos legalment. La LCSP regula tant les modificacions previstes al plec com les no previstes que compleixen els requisits legals (art. 203 a 205).
+    revisio: pendent
+
+  - id: G24-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu24-termini-pagament
+    enunciat: |-
+      D'acord amb l'article 198.4 de la Llei 9/2017, quin és el termini general de pagament del preu un cop aprovada la certificació d'obra o el document de conformitat amb la prestació?
+    opcions:
+      - |-
+        Trenta dies des de la formalització del contracte.
+      - |-
+        Trenta dies des de l'aprovació de la certificació o del document de conformitat.
+      - |-
+        Trenta dies des de l'entrega efectiva del bé o la prestació del servei, amb independència de la data d'aprovació.
+      - |-
+        Seixanta dies des de l'aprovació de la certificació o del document de conformitat.
+    correcta: B
+    explicacio: |-
+      L'art. 198.4 de la LCSP fixa, com a regla general, **trenta dies des de l'aprovació** de la certificació d'obra o del document de conformitat. L'entrega del bé o la prestació del servei marca el còmput del termini d'aprovació, que és diferent del de pagament.
+    revisio: pendent
+
+  - id: G24-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu24-perfil-pscp
+    enunciat: |-
+      On s'ha de publicar, com a regla general, l'anunci de licitació d'un contracte de la Generalitat, sens perjudici de les altres publicacions que siguin preceptives?
+    opcions:
+      - |-
+        A l'aplicació Sobre digital, que substitueix la publicació en el perfil de contractant.
+      - |-
+        Al Registre d'empreses licitadores i classificades de Catalunya, on es publiquen els plecs.
+      - |-
+        Al perfil de contractant de l'òrgan de contractació, allotjat a la Plataforma de serveis de contractació pública.
+      - |-
+        Al Registre públic de contractes, que dona publicitat a les convocatòries.
+    correcta: C
+    explicacio: |-
+      L'anunci es publica al **perfil de contractant** de l'òrgan de contractació, allotjat a la **Plataforma de serveis de contractació pública**. En els supòsits en què la llei també exigeix la publicació al DOUE, aquesta s'afegeix a la publicació en el perfil (art. 135 de la LCSP).
+    revisio: pendent

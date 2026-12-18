@@ -1,0 +1,227 @@
+# G28 · Responsabilitat patrimonial · importat de preguntes_general_22_35.tex
+tema: 28
+part: general
+bloc: G5
+titol: |-
+  Responsabilitat patrimonial
+preguntes:
+  - id: G28-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu28-lesio-antijuridica
+    enunciat: |-
+      Què determina que una lesió sigui antijurídica als efectes de la responsabilitat patrimonial de l'Administració?
+    opcions:
+      - |-
+        Que es pugui acreditar una negligència greu del personal al servei de l'Administració.
+      - |-
+        Que el servei públic hagi funcionat de manera anormal.
+      - |-
+        Que l'acte administratiu que la causa hagi estat anul·lat per sentència ferma.
+      - |-
+        Que la persona perjudicada no tingui el deure jurídic de suportar-la.
+    correcta: D
+    explicacio: |-
+      La lesió és antijurídica quan la persona perjudicada **no té el deure jurídic de suportar-la**. Pot derivar del funcionament normal o anormal del servei públic. L'anul·lació d'un acte, per si sola, és insuficient per reconèixer una indemnització (art. 32.1 i 34.1 de la Llei 40/2015).
+    revisio: pendent
+
+  - id: G28-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu28-compensacio-especie
+    enunciat: |-
+      En quines condicions es pot substituir la indemnització dinerària per una compensació en espècie, d'acord amb l'article 34.4 de la Llei 40/2015?
+    opcions:
+      - |-
+        Quan és més adequada per reparar el dany, convé a l'interès públic i hi ha acord amb la persona interessada.
+      - |-
+        Quan la compensació és més adequada per reparar el dany, sempre que la reclamació s'hagi iniciat d'ofici.
+      - |-
+        Quan l'Administració considera que convé a l'interès públic, encara que la persona interessada s'hi oposi.
+      - |-
+        Quan la persona interessada ho demana, encara que aquesta modalitat no convingui a l'interès públic.
+    correcta: A
+    explicacio: |-
+      L'art. 34.4 de la Llei 40/2015 exigeix tres condicions acumulatives. La compensació ha de ser més adequada per reparar el dany, ha de convenir a l'interès públic i hi ha d'haver **acord amb la persona interessada**. La mateixa regla s'aplica als pagaments periòdics.
+    revisio: pendent
+
+  - id: G28-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu28-concurrencia
+    enunciat: |-
+      Dues administracions causen una lesió indemnitzable en la gestió d'un servei mitjançant una fórmula conjunta d'actuació. Com responen davant la persona perjudicada?
+    opcions:
+      - |-
+        Proporcionalment a la seva aportació al finançament del servei.
+      - |-
+        Solidàriament, sens perjudici de la distribució interna que pugui establir l'instrument regulador.
+      - |-
+        Subsidiàriament, de manera que la persona perjudicada ha de reclamar primer a l'administració que té atribuïda la tramitació.
+      - |-
+        Cap de les anteriors.
+    correcta: B
+    explicacio: |-
+      Quan la responsabilitat deriva d'una fórmula conjunta d'actuació, les administracions participants responen **solidàriament** davant la persona perjudicada. L'instrument regulador pot distribuir la responsabilitat entre les administracions participants (art. 33.1 de la Llei 40/2015).
+    revisio: pendent
+
+  - id: G28-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu28-prescripcio-sequeles
+    enunciat: |-
+      En una reclamació per danys físics o psíquics a una persona, a partir de quin moment es computa el termini d'un any per reclamar?
+    opcions:
+      - |-
+        Des del dia en què es va produir el fet causant, amb independència de l'evolució de les lesions.
+      - |-
+        Des del dia en què es va emetre el primer diagnòstic de les lesions.
+      - |-
+        Des del dia en què es va poder quantificar definitivament la indemnització.
+      - |-
+        Des de la curació o la determinació de l'abast de les seqüeles.
+    correcta: D
+    explicacio: |-
+      En els danys físics o psíquics a les persones, el termini d'**un any** es compta des de la curació o des de la determinació de l'abast de les seqüeles (art. 67.1 de la Llei 39/2015).
+    revisio: pendent
+
+  - id: G28-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu28-iniciacio-ofici
+    enunciat: |-
+      En un procediment de responsabilitat patrimonial iniciat d'ofici, què passa si les persones presumptament lesionades no es personen dins del termini de deu dies concedit amb la notificació de l'acord d'iniciació?
+    opcions:
+      - |-
+        El procediment queda suspès fins que alguna de les persones lesionades hi comparegui.
+      - |-
+        El procediment continua encara que no s'hi hagin personat.
+      - |-
+        El procediment passa a tramitar-se com si s'hagués iniciat a sol·licitud de part.
+      - |-
+        L'Administració ha d'arxivar les actuacions per desistiment de les persones lesionades.
+    correcta: B
+    explicacio: |-
+      L'acord d'iniciació d'ofici es notifica a les persones presumptament lesionades, que disposen de **deu dies** per presentar al·legacions i documents i proposar prova. El procediment continua encara que no s'hi personin (art. 65.2 de la Llei 39/2015).
+    revisio: pendent
+
+  - id: G28-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu28-dictamen-cja
+    enunciat: |-
+      En una reclamació de responsabilitat patrimonial davant la Generalitat es demanen 60.000 euros. L'òrgan instructor proposa reconèixer una indemnització de 20.000 euros. Cal sol·licitar dictamen de la Comissió Jurídica Assessora?
+    opcions:
+      - |-
+        No, perquè el llindar s'aplica a la diferència entre la quantia reclamada i la proposada.
+      - |-
+        Sí, però només si la persona interessada ho demana en el tràmit d'audiència.
+      - |-
+        Sí, perquè la quantia reclamada és igual o superior a 50.000 euros.
+      - |-
+        No, perquè la indemnització proposada és inferior a 50.000 euros.
+    correcta: C
+    explicacio: |-
+      El llindar de 50.000 euros es calcula sobre la **quantia reclamada**. Com que la persona interessada reclama 60.000 euros, el dictamen de la Comissió Jurídica Assessora és preceptiu encara que l'òrgan instructor proposi una indemnització de 20.000 euros (art. 8.3.a de la Llei 5/2005).
+    revisio: pendent
+
+  - id: G28-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu28-silenci-via-administrativa
+    enunciat: |-
+      En un procediment iniciat per reclamació de la persona interessada, quin efecte té el venciment del termini màxim sense resolució notificada ni acord indemnitzatori formalitzat?
+    opcions:
+      - |-
+        La reclamació es pot entendre desestimada i l'Administració manté el deure de resoldre.
+      - |-
+        El termini queda prorrogat automàticament fins que es notifiqui la resolució expressa.
+      - |-
+        El procediment caduca i s'ha de presentar una nova reclamació.
+      - |-
+        La reclamació s'entén estimada si s'hi havia indicat la quantia de la indemnització.
+    correcta: A
+    explicacio: |-
+      El termini general és de **sis mesos**. Si venç sense resolució expressa notificada ni acord formalitzat, la persona reclamant pot entendre desestimada la pretensió indemnitzatòria. L'Administració manté l'obligació de resoldre expressament (art. 21 i 91.3 de la Llei 39/2015).
+    revisio: pendent
+
+  - id: G28-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu28-tramitacio-simplificada
+    enunciat: |-
+      Si són inequívocs el nexe causal, la valoració del dany i el càlcul de la indemnització, quina afirmació és correcta sobre el pas a la tramitació simplificada?
+    opcions:
+      - |-
+        Es pot acordar d'ofici i s'ha de mantenir encara que una persona interessada s'hi oposi expressament.
+      - |-
+        Es pot acordar d'ofici si la persona interessada hi dona la conformitat expressa.
+      - |-
+        Es pot acordar d'ofici. Si una persona interessada s'hi oposa expressament, cal continuar per la via ordinària.
+      - |-
+        Només es pot acordar a petició de la persona interessada.
+    correcta: C
+    explicacio: |-
+      La tramitació simplificada es pot acordar d'ofici quan són inequívocs el nexe causal, la valoració del dany i el càlcul de la indemnització. Si una persona interessada s'hi oposa expressament, el procediment ha de continuar per la via ordinària (art. 96.2 i 96.4 de la Llei 39/2015).
+    revisio: pendent
+
+  - id: G28-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu28-organs-generalitat
+    enunciat: |-
+      D'acord amb l'article 83 de la Llei 26/2010, a qui correspon iniciar i instruir un procediment de responsabilitat patrimonial en l'àmbit departamental de l'Administració de la Generalitat, i a qui correspon resoldre'l?
+    opcions:
+      - |-
+        La persona titular del departament ha d'iniciar, instruir i resoldre el procediment.
+      - |-
+        Inicien i instrueixen els òrgans que determinin els reglaments organitzatius, i resol l'òrgan instructor quan no cal dictamen de la Comissió Jurídica Assessora.
+      - |-
+        Inicien i instrueixen els òrgans que determinin els reglaments organitzatius o, si no ho preveuen, els que designi la persona titular del departament, a qui correspon resoldre.
+      - |-
+        L'òrgan responsable del servei ha d'iniciar i instruir el procediment, i la Comissió Jurídica Assessora l'ha de resoldre.
+    correcta: C
+    explicacio: |-
+      Els reglaments organitzatius determinen els òrgans competents per iniciar i instruir el procediment. A manca de previsió, els designa la persona titular del departament. A aquesta li correspon resoldre o aprovar l'acord indemnitzatori (art. 83.1 de la Llei 26/2010).
+    revisio: pendent
+
+  - id: G28-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu28-accio-retorn
+    enunciat: |-
+      Un cop ha indemnitzat una persona perjudicada, quan ha d'exigir l'Administració d'ofici la responsabilitat a l'autoritat o al personal que ha causat el dany?
+    opcions:
+      - |-
+        Sempre que s'hagi acreditat el nexe causal, amb independència de la culpabilitat.
+      - |-
+        Només si la conducta és dolosa i ha estat declarada delictiva per sentència ferma.
+      - |-
+        Quan la conducta sigui dolosa o hi concorri culpa o negligència greu, amb la instrucció prèvia del procediment corresponent.
+      - |-
+        Quan la persona perjudicada ho hagi sol·licitat expressament en la reclamació inicial.
+    correcta: C
+    explicacio: |-
+      Un cop indemnitzada la persona perjudicada, l'Administració ha d'exercir d'ofici l'**acció de retorn** si l'autoritat o el personal han actuat amb dol, culpa greu o negligència greu. Per exigir aquesta responsabilitat cal instruir prèviament el procediment corresponent (art. 36.2 de la Llei 40/2015).
+    revisio: pendent

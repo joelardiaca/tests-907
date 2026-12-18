@@ -1,0 +1,258 @@
+# E37 · Condicions de vida i protecció social · importat de preguntes_especific_34_50.tex
+tema: 37
+part: especific
+bloc: E3
+titol: |-
+  Condicions de vida i protecció social
+preguntes:
+  - id: E37-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Índex d'igualtat de gènere
+    origen: |-
+      apunts: q:especifica37-iig
+    enunciat: |-
+      Quina afirmació sobre l'índex d'igualtat de gènere és correcta?
+    opcions:
+      - |-
+        És el percentatge de dones sobre el total de persones ocupades.
+      - |-
+        Combina dimensions com treball, diners, coneixement, temps, poder i salut.
+      - |-
+        Mesura exclusivament la diferència salarial entre dones i homes.
+      - |-
+        Un valor de 80 significa que el 80% de les dones no pateixen discriminació.
+    correcta: B
+    explicacio: |-
+      L'índex d'igualtat de gènere combina les dimensions de treball, diners, coneixement, temps, poder i salut. És un indicador compost: la puntuació no és el percentatge de dones que no pateixen discriminació.
+    revisio: pendent
+
+  - id: E37-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació de l'IST
+    origen: |-
+      apunts: q:especifica37-ist
+    enunciat: |-
+      Un territori té un índex socioeconòmic territorial de 120, amb Catalunya = 100. Què significa?
+    opcions:
+      - |-
+        El 20% de la seva població té estudis superiors.
+      - |-
+        La seva situació socioeconòmica ha millorat un 20% respecte de l'any anterior.
+      - |-
+        La renda de cadascun dels seus residents és un 20% superior a la mitjana catalana.
+      - |-
+        Presenta una situació socioeconòmica relativa més favorable segons el conjunt de variables de l'índex.
+    correcta: D
+    explicacio: |-
+      L'IST resumeix diverses característiques socioeconòmiques del territori amb referència Catalunya = 100. Un valor de 120 indica una situació relativa més favorable segons l'índex. No equival a una renda un 20% superior ni descriu individualment tots els residents.
+    revisio: pendent
+
+  - id: E37-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Despesa i preus de consum
+    origen: |-
+      apunts: q:especifica37-epf-ipc
+    enunciat: |-
+      Quina afirmació diferencia correctament l'EPF de l'IPC?
+    opcions:
+      - |-
+        Tots dos mesuren el mateix fenomen, però l'EPF és anual i l'IPC mensual.
+      - |-
+        L'EPF estudia la despesa de consum de les llars i l'IPC l'evolució dels preus de consum.
+      - |-
+        L'EPF mesura preus i l'IPC mesura ingressos.
+      - |-
+        L'EPF només recull pagaments monetaris i l'IPC també les hores de treball no remunerat.
+    correcta: B
+    explicacio: |-
+      L'EPF estudia la quantitat i la distribució de la despesa de consum de les llars, incloent determinats consums no monetaris. L'IPC mesura l'evolució dels preus. Són fenòmens relacionats, però diferents.
+    revisio: pendent
+
+  - id: E37-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Protecció social
+    origen: |-
+      apunts: q:especifica37-proteccio
+    enunciat: |-
+      Quina afirmació descriu correctament la protecció social?
+    opcions:
+      - |-
+        Exclou les pensions perquè són transferències monetàries.
+      - |-
+        Inclou únicament els serveis socials municipals.
+      - |-
+        Només inclou actuacions adreçades a persones amb dependència reconeguda.
+      - |-
+        Comprèn prestacions monetàries i en espècie davant de riscos o necessitats, com vellesa, atur o malaltia.
+    correcta: D
+    explicacio: |-
+      La protecció social inclou prestacions monetàries i en espècie davant de riscos o necessitats com malaltia, discapacitat, vellesa, atur o exclusió social. És més àmplia que els serveis socials i inclou les pensions.
+    revisio: pendent
+
+  - id: E37-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Registres administratius
+    origen: |-
+      apunts: q:especifica37-registres
+    enunciat: |-
+      Quina precaució és adequada quan s'utilitzen registres de discapacitat o dependència?
+    opcions:
+      - |-
+        Interpretar el nombre de prestacions com si fos sempre el nombre de persones beneficiàries.
+      - |-
+        Considerar que totes les persones amb necessitat de suport hi consten necessàriament.
+      - |-
+        Distingir les necessitats de la població dels reconeixements i les atencions registrades administrativament.
+      - |-
+        Classificar totes les persones de 65 anys i més com a dependents.
+    correcta: C
+    explicacio: |-
+      Els registres descriuen principalment sol·licituds, reconeixements i atencions gestionades administrativament. No totes les necessitats generen un expedient o un reconeixement. Tampoc el nombre de prestacions equival necessàriament al de persones.
+    revisio: pendent
+
+  - id: E37-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Renda equivalent
+    origen: |-
+      apunts: q:especifica37-renda-equivalent
+    enunciat: |-
+      Una llar formada per dos adults i un infant de 8 anys té una renda disponible anual de 36.000 euros. Amb l'escala de l'OCDE modificada, quina renda equivalent s'assigna a cada membre?
+    opcions:
+      - |-
+        20.000 euros.
+      - |-
+        12.000 euros.
+      - |-
+        24.000 euros.
+      - |-
+        18.000 euros.
+    correcta: A
+    explicacio: |-
+      Les unitats de consum de la llar són:
+
+      \[ 1+0,5+0,3=1,8. \]
+
+      La renda equivalent és:
+
+      \[ y^{\mathrm{eq}}=\frac{36.000}{1,8}=20.000\text{ euros}, \]
+
+      i s'assigna a cadascun dels tres membres. Dividir entre tres persones (12.000 euros) ignora les economies d'escala; 18.000 euros resultaria de ponderar l'infant amb 0,5, i 24.000 euros, d'ignorar-lo.
+    revisio: pendent
+
+  - id: E37-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Temps social
+    origen: |-
+      apunts: q:especifica37-temps
+    enunciat: |-
+      En una enquesta d'usos del temps, el 40% de la població fa una activitat i hi dedica una mitjana de cinc hores entre les persones participants. Quin és el temps social mitjà?
+    opcions:
+      - |-
+        Vuit hores per persona.
+      - |-
+        Dues hores per persona.
+      - |-
+        Dotze hores i mitja per persona.
+      - |-
+        Cinc hores per persona.
+    correcta: B
+    explicacio: |-
+      El temps social inclou tota la població, també les persones que no fan l'activitat:
+
+      \[ \text{Temps social} =0,40\cdot5 =2\text{ hores per persona}. \]
+
+      Les cinc hores corresponen només a les persones participants.
+    revisio: pendent
+
+  - id: E37-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Prestacions i beneficiaris
+    origen: |-
+      apunts: q:especifica37-beneficiaris
+    enunciat: |-
+      Un sistema registra 1.200 prestacions actives que arriben a 1.000 persones. Quina conclusió és adequada?
+    opcions:
+      - |-
+        Hi ha 1.200 persones beneficiàries i 1.000 sol·licituds.
+      - |-
+        Hi ha necessàriament 200 prestacions duplicades per error.
+      - |-
+        Algunes persones reben més d'una prestació; cal comptar persones diferents per mesurar beneficiaris.
+      - |-
+        El sistema cobreix el 120% de la població que necessita suport.
+    correcta: C
+    explicacio: |-
+      Una persona pot rebre diverses prestacions. Per això, les 1.200 prestacions poden correspondre a 1.000 beneficiaris sense que hi hagi errors de duplicació. No es pot calcular la cobertura de les necessitats sense conèixer la població que necessita suport.
+    revisio: pendent
+
+  - id: E37-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Components de l'AROPE
+    origen: |-
+      apunts: q:especifica37-arope
+    enunciat: |-
+      Un territori té una taxa de risc de pobresa del 18%, una privació material i social severa del 7% i una baixa intensitat de treball del 6%. Podem afirmar que l'AROPE és del 31%?
+    opcions:
+      - |-
+        No, perquè hi pot haver persones que compleixin diverses condicions i cal evitar comptar-les més d'una vegada.
+      - |-
+        Sí, perquè l'AROPE és sempre la suma dels tres percentatges.
+      - |-
+        Sí, sempre que els percentatges corresponguin al mateix any.
+      - |-
+        No, perquè l'AROPE només considera les persones que compleixen simultàniament les tres condicions.
+    correcta: A
+    explicacio: |-
+      L'AROPE considera les persones que compleixen almenys una de les condicions. És la unió dels tres grups, no la suma directa dels percentatges. Cal tenir en compte els solapaments per no comptar una persona més d'una vegada.
+    revisio: pendent
+
+  - id: E37-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Places i persones ateses
+    origen: |-
+      apunts: q:especifica37-places
+    enunciat: |-
+      Un centre de dia té 40 places i atén 65 persones diferents al llarg de l'any. Quina interpretació és correcta?
+    opcions:
+      - |-
+        Una mateixa plaça pot ser utilitzada successivament per persones diferents; places i persones ateses són mesures diferents.
+      - |-
+        Les dades són incompatibles perquè mai no es poden atendre més persones que places.
+      - |-
+        El centre disposa realment de 65 places, encara que només en declari 40.
+      - |-
+        El centre ha tingut necessàriament una ocupació simultània del 162,5%.
+    correcta: A
+    explicacio: |-
+      Les places mesuren capacitat, mentre que les persones diferents ateses mesuren usuaris durant un període. Una plaça pot ser utilitzada successivament per diverses persones al llarg de l'any. El quocient entre usuaris anuals i places no és una taxa d'ocupació simultània.
+    revisio: pendent

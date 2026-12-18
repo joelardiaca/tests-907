@@ -1,0 +1,282 @@
+# E33 · Inferència causal i experiments · importat de preguntes_especific_17_33.tex
+tema: 33
+part: especific
+bloc: E2
+titol: |-
+  Inferència causal i experiments
+preguntes:
+  - id: E33-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Resultats potencials
+    origen: |-
+      apunts: q:especifica33-potencials
+    enunciat: |-
+      Quin és el problema fonamental de la inferència causal?
+    opcions:
+      - |-
+        Per a cada unitat, només observem un dels dos resultats potencials.
+      - |-
+        No podem observar el resultat de les persones del grup de control.
+      - |-
+        Els efectes causals individuals sempre són iguals entre persones.
+      - |-
+        Una assignació aleatòria impedeix calcular les mitjanes dels grups.
+    correcta: A
+    explicacio: |-
+      Per a cada unitat només observem el resultat sota la condició rebuda. No observem simultàniament $Y_i(1)$ i $Y_i(0)$, de manera que l'efecte individual
+
+      \[ \tau_i=Y_i(1)-Y_i(0) \]
+
+      no és directament observable.
+    revisio: pendent
+
+  - id: E33-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Paper de l'assignació aleatòria
+    origen: |-
+      apunts: q:especifica33-aleatoritzacio
+    enunciat: |-
+      Quin és el principal paper de l'assignació aleatòria en un experiment?
+    opcions:
+      - |-
+        Garantir que totes les persones compleixin el tractament assignat.
+      - |-
+        Fer comparables els grups en expectativa, també en característiques no observades.
+      - |-
+        Garantir que la mostra representi tota la població objectiu.
+      - |-
+        Garantir que els grups tinguin exactament les mateixes característiques en cada mostra.
+    correcta: B
+    explicacio: |-
+      L'assignació aleatòria fa comparables els grups en expectativa, tant en característiques observades com no observades. Poden existir desequilibris per atzar en una mostra concreta.
+
+      No garanteix compliment del tractament ni representativitat de la població.
+    revisio: pendent
+
+  - id: E33-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Grup de control
+    origen: |-
+      apunts: q:especifica33-control
+    enunciat: |-
+      Quina afirmació sobre el grup de control és correcta?
+    opcions:
+      - |-
+        Permet observar els dos resultats potencials de cada persona tractada.
+      - |-
+        Ha de quedar sempre sense cap servei ni intervenció.
+      - |-
+        Proporciona la comparació i pot rebre el servei habitual o una alternativa.
+      - |-
+        Ha d'estar format per persones que rebutgen voluntàriament el tractament.
+    correcta: C
+    explicacio: |-
+      El control proporciona la condició de comparació: pot rebre el servei habitual, cap intervenció addicional o una alternativa. L'efecte estimat és relatiu a aquesta condició.
+
+      No permet observar el contrafactual individual de cada persona tractada.
+    revisio: pendent
+
+  - id: E33-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Factors de confusió
+    origen: |-
+      apunts: q:especifica33-confusio
+    enunciat: |-
+      Què caracteritza un factor de confusió en l'avaluació d'una intervenció?
+    opcions:
+      - |-
+        Influeix tant en la recepció del tractament com en el resultat.
+      - |-
+        És una variable que només modifica el resultat, sense relacionar-se amb la recepció del tractament.
+      - |-
+        És una característica que l'assignació aleatòria iguala exactament entre grups.
+      - |-
+        És qualsevol variable que es mesura després de la intervenció.
+    correcta: A
+    explicacio: |-
+      Un factor de confusió influeix tant en la recepció del tractament com en el resultat. Per exemple, la motivació pot afavorir participar en un curs i trobar feina.
+
+      Una comparació entre participants i no participants pot atribuir al curs diferències que ja existien.
+    revisio: pendent
+
+  - id: E33-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Validesa interna i externa
+    origen: |-
+      apunts: q:especifica33-validesa
+    enunciat: |-
+      Quina afirmació distingeix adequadament la validesa interna de l'externa?
+    opcions:
+      - |-
+        La interna i l'externa queden garantides sempre que s'aleatoritzi el tractament.
+      - |-
+        La interna depèn només de la grandària mostral; l'externa, només de la significació estadística.
+      - |-
+        La interna tracta l'atribució causal; l'externa, la generalització a altres poblacions o contextos.
+      - |-
+        La interna exigeix representativitat; l'externa exigeix que els grups tinguin la mateixa grandària.
+    correcta: C
+    explicacio: |-
+      La validesa interna es refereix a la possibilitat d'atribuir les diferències a la intervenció. La validesa externa tracta la generalització a altres poblacions, contextos, moments o formes d'implementació.
+
+      Una bona identificació causal dins de l'estudi no garanteix aquesta generalització.
+    revisio: pendent
+
+  - id: E33-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estimació de l'efecte causal
+    origen: |-
+      apunts: q:especifica33-efecte
+    enunciat: |-
+      En un experiment aleatoritzat amb compliment complet, seguiment de totes les unitats i absència d'interferència, la taxa d'ocupació és del 60% en el grup tractat i del 50% en el control.
+
+      Quina és l'estimació de l'efecte sobre la probabilitat d'ocupació, expressada en punts percentuals?
+    opcions:
+      - |-
+        Un augment de 10 punts percentuals.
+      - |-
+        Un augment de 20 punts percentuals.
+      - |-
+        Un augment de 50 punts percentuals.
+      - |-
+        Un augment de 60 punts percentuals.
+    correcta: A
+    explicacio: |-
+      La diferència entre les taxes és
+
+      \[ \hat{\tau}=0{,}60-0{,}50=0{,}10, \]
+
+      és a dir, 10 punts percentuals.
+
+      L'augment relatiu respecte del control és del 20%, però aquesta no és la unitat demanada.
+    revisio: pendent
+
+  - id: E33-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Intenció de tractar
+    origen: |-
+      apunts: q:especifica33-itt
+    enunciat: |-
+      S'assignen aleatòriament 200 persones a l'oferta d'un curs i 200 al servei habitual. Només 120 de les primeres accepten el curs. Es disposa del resultat final de totes les persones.
+
+      Quina comparació estima l'efecte per intenció de tractar?
+    opcions:
+      - |-
+        Les 120 persones que accepten el curs contra les 200 del servei habitual.
+      - |-
+        Les 200 persones assignades a l'oferta contra les 200 assignades al servei habitual.
+      - |-
+        Les 120 persones que accepten contra totes les 280 que no reben el curs.
+      - |-
+        Les 120 persones que accepten contra les 80 que rebutgen el curs.
+    correcta: B
+    explicacio: |-
+      L'efecte per intenció de tractar compara els grups d'assignació originals, independentment de si les persones accepten el curs.
+
+      Comparar només els qui l'accepten pot reintroduir selecció per motivació o altres característiques. L'ITT estima l'efecte d'oferir el curs.
+    revisio: pendent
+
+  - id: E33-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Pèrdua de seguiment
+    origen: |-
+      apunts: q:especifica33-atricio
+    enunciat: |-
+      En un experiment aleatoritzat falta el resultat final del 30% del grup tractat i del 5% del control. Hi ha indicis que les persones amb pitjors resultats abandonen més.
+
+      Quina valoració és adequada?
+    opcions:
+      - |-
+        N'hi ha prou d'augmentar la mostra perquè desaparegui el possible biaix.
+      - |-
+        El problema afecta només la validesa externa, perquè el tractament s'ha aleatoritzat.
+      - |-
+        L'aleatorització inicial garanteix que l'anàlisi dels casos complets sigui insesgada.
+      - |-
+        L'atrició relacionada amb el grup i el resultat pot comprometre la validesa interna.
+    correcta: D
+    explicacio: |-
+      La pèrdua selectiva de resultats pot alterar la comparabilitat creada per l'aleatorització. Si el seguiment depèn del grup i del resultat, comparar només casos complets pot produir biaix.
+
+      Augmentar la mostra no elimina automàticament aquest problema.
+    revisio: pendent
+
+  - id: E33-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Experiment per conglomerats
+    origen: |-
+      apunts: q:especifica33-conglomerats
+    enunciat: |-
+      S'assigna aleatòriament una intervenció educativa a escoles senceres i es mesura el resultat de l'alumnat.
+
+      Quina anàlisi de la incertesa és adequada?
+    opcions:
+      - |-
+        Eliminar la meitat dels alumnes de cada escola per garantir independència.
+      - |-
+        Calcular els errors estàndard només segons el nombre total d'alumnes.
+      - |-
+        Tractar tot l'alumnat com a observacions independents, perquè el tractament és aleatori.
+      - |-
+        Utilitzar un procediment que tingui en compte l'assignació per escola i la dependència dins de les escoles.
+    correcta: D
+    explicacio: |-
+      L'escola és la unitat d'assignació. Els alumnes d'una mateixa escola comparteixen tractament i context, i els seus resultats poden estar correlacionats.
+
+      La inferència ha de respectar aquesta estructura, mitjançant una anàlisi adequada per conglomerats.
+    revisio: pendent
+
+  - id: E33-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Generalització d'un programa pilot
+    origen: |-
+      apunts: q:especifica33-generalitzacio
+    enunciat: |-
+      Un experiment ben executat identifica un efecte positiu d'un programa entre persones voluntàries d'un municipi. Es proposa aplicar-lo a tot Catalunya.
+
+      Quina conclusió és més adequada?
+    opcions:
+      - |-
+        L'efecte no té valor causal perquè els participants eren voluntaris.
+      - |-
+        Cal valorar la validesa externa i els possibles canvis d'efecte quan s'amplia el programa.
+      - |-
+        La generalització queda garantida si el valor p és inferior a $0{,}05$.
+      - |-
+        L'efecte serà necessàriament igual a tot Catalunya perquè el pilot era aleatoritzat.
+    correcta: B
+    explicacio: |-
+      L'efecte pot variar segons la població, el territori i la implementació. La selecció de voluntaris pot limitar la generalització sense invalidar necessàriament la comparació causal dins del pilot.
+
+      L'aleatorització i la significació estadística no garanteixen que l'efecte es mantingui quan el programa s'aplica a gran escala.
+    revisio: pendent

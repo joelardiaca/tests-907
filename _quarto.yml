@@ -1,0 +1,54 @@
+project:
+  type: website
+  output-dir: docs
+  # Abans de renderitzar es valida el banc i es regeneren dades/banc.js i _generat/*.md
+  pre-render: scripts/construir_banc.R
+  render:
+    - index.qmd
+    - test.qmd
+    - simulacre.qmd
+    - temari.qmd
+    - com-funciona.qmd
+  resources:
+    - dades/banc.js
+    - assets/app/
+    - assets/vendor/
+    # GitHub Pages: publica docs/ tal com és, sense processar-lo amb Jekyll
+    - .nojekyll
+
+lang: ca
+
+website:
+  title: "Tests oposició 907"
+  description: "Banc de preguntes i tests interactius per preparar l'oposició a l'escala d'estadística i d'anàlisi (A1) de la Generalitat de Catalunya (convocatòria 907)."
+  page-navigation: false
+  navbar:
+    background: light
+    left:
+      - href: index.qmd
+        text: Inici
+      - href: test.qmd
+        text: Fes un test
+      - href: simulacre.qmd
+        text: Simulacre
+      - href: temari.qmd
+        text: Temari
+      - href: com-funciona.qmd
+        text: Com funciona
+  page-footer:
+    left: "Joel Ardiaca · Preparació de l'oposició 907 · 2026"
+    right: "Ús personal d'estudi"
+
+format:
+  html:
+    theme: [cosmo, assets/estil.scss]
+    toc: false
+    # Web no llistada: que els cercadors no la indexin ni en segueixin els enllaços
+    include-in-header:
+      text: '<meta name="robots" content="noindex, nofollow">'
+    # Fórmules amb KaTeX local (també funciona sense connexió).
+    # Les pàgines de l'aplicació el carreguen elles mateixes (vegeu test.qmd).
+    html-math-method:
+      method: katex
+      url: "assets/vendor/katex/"
+

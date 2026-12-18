@@ -1,0 +1,258 @@
+# E39 · Salut i sanitat · importat de preguntes_especific_34_50.tex
+tema: 39
+part: especific
+bloc: E3
+titol: |-
+  Salut i sanitat
+preguntes:
+  - id: E39-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Enquestes i registres assistencials
+    origen: |-
+      apunts: q:especifica39-enquesta
+    enunciat: |-
+      Quin avantatge aporta una enquesta de salut respecte d'un registre de consultes sanitàries?
+    opcions:
+      - |-
+        Proporciona un recompte exhaustiu de tots els diagnòstics de la població.
+      - |-
+        Permet estudiar també persones que no han utilitzat serveis i necessitats no ateses.
+      - |-
+        Mesura únicament l'activitat dels centres públics.
+      - |-
+        Elimina els errors de memòria perquè totes les respostes es verifiquen clínicament.
+    correcta: B
+    explicacio: |-
+      Una enquesta de salut pot recollir informació de persones que no han utilitzat serveis i detectar necessitats no ateses. Un registre de consultes descriu principalment l'atenció registrada. L'enquesta, però, també pot presentar errors de memòria o de declaració.
+    revisio: pendent
+
+  - id: E39-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Incidència i prevalença
+    origen: |-
+      apunts: q:especifica39-incidencia-prevalenca
+    enunciat: |-
+      Quina diferència hi ha entre incidència i prevalença?
+    opcions:
+      - |-
+        La incidència mesura l'aparició de casos nous i la prevalença els casos existents en una població.
+      - |-
+        La incidència es calcula només amb dades hospitalàries i la prevalença amb enquestes.
+      - |-
+        Totes dues mesuren casos nous, però utilitzen escales diferents.
+      - |-
+        La incidència mesura casos existents i la prevalença només defuncions.
+    correcta: A
+    explicacio: |-
+      La incidència mesura l'aparició de casos nous durant un període. La prevalença descriu els casos existents en una població en un moment o període definit. Una prevalença elevada pot reflectir tant incidència com durada de la malaltia.
+    revisio: pendent
+
+  - id: E39-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Causa bàsica de defunció
+    origen: |-
+      apunts: q:especifica39-causa-basica
+    enunciat: |-
+      Què és la causa bàsica de defunció?
+    opcions:
+      - |-
+        El mecanisme final de la mort, independentment de què l'hagi provocat.
+      - |-
+        La malaltia o lesió que inicia la cadena que condueix a la mort, o la circumstància que origina la lesió fatal.
+      - |-
+        El diagnòstic que ha generat més despesa sanitària durant l'últim any.
+      - |-
+        Qualsevol malaltia que la persona hagi tingut al llarg de la vida.
+    correcta: B
+    explicacio: |-
+      La causa bàsica inicia la cadena que condueix a la defunció, o és la circumstància que origina la lesió fatal. No s'ha de confondre amb el mecanisme final ni amb qualsevol altra malaltia present en la persona.
+    revisio: pendent
+
+  - id: E39-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Morbiditat hospitalària
+    origen: |-
+      apunts: q:especifica39-morbiditat
+    enunciat: |-
+      Quina afirmació sobre la morbiditat hospitalària és correcta?
+    opcions:
+      - |-
+        El diagnòstic principal recull obligatòriament totes les malalties del pacient.
+      - |-
+        Una alta hospitalària significa sempre que el pacient s'ha curat.
+      - |-
+        Els episodis d'alta no equivalen necessàriament a persones diferents ni descriuen tota la morbiditat poblacional.
+      - |-
+        Cada persona només pot generar una alta hospitalària durant l'any.
+    correcta: C
+    explicacio: |-
+      Una persona pot generar diverses altes. A més, els problemes que no comporten internament no queden representats com a episodis d'hospitalització. Una alta pot produir-se per millora, trasllat, defunció o altres circumstàncies.
+    revisio: pendent
+
+  - id: E39-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Finançament de la despesa sanitària
+    origen: |-
+      apunts: q:especifica39-despesa-publica
+    enunciat: |-
+      Quin criteri determina que una despesa sanitària sigui pública?
+    opcions:
+      - |-
+        Que el professional que presta el servei sigui funcionari.
+      - |-
+        Que el pacient no tingui cap assegurança privada.
+      - |-
+        Que l'atenció es presti necessàriament en un edifici de titularitat pública.
+      - |-
+        Que estigui finançada amb recursos públics dins del perímetre de l'operació estadística.
+    correcta: D
+    explicacio: |-
+      El caràcter públic de la despesa depèn del finançament i del perímetre de l'operació estadística. Pot incloure assistència prestada per centres privats mitjançant concerts o contractes finançats públicament.
+    revisio: pendent
+
+  - id: E39-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Càlcul de la incidència acumulada
+    origen: |-
+      apunts: q:especifica39-calcul-incidencia
+    enunciat: |-
+      A l'inici d'un estudi hi ha 1.000 persones, 100 de les quals ja tenen una malaltia. Entre les 900 inicialment lliures de la malaltia apareixen 27 casos nous durant l'any. Amb seguiment complet, quina és la incidència acumulada?
+    opcions:
+      - |-
+        3%.
+      - |-
+        27%.
+      - |-
+        2,7%.
+      - |-
+        12,7%.
+    correcta: A
+    explicacio: |-
+      El denominador correspon a les persones inicialment lliures de la malaltia i exposades a convertir-se en casos:
+
+      \[ IA=\frac{27}{900}\cdot100=3\%. \]
+
+      Les 100 persones que ja tenien la malaltia no formen part d'aquest denominador.
+    revisio: pendent
+
+  - id: E39-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estada mitjana hospitalària
+    origen: |-
+      apunts: q:especifica39-estada
+    enunciat: |-
+      Un hospital registra 800 altes corresponents a episodis que acumulen 4.800 dies d'estada. Quina és l'estada mitjana?
+    opcions:
+      - |-
+        Sis dies per episodi d'alta.
+      - |-
+        600 dies per pacient.
+      - |-
+        Vuit dies per persona resident.
+      - |-
+        16,7 dies per episodi d'alta.
+    correcta: A
+    explicacio: |-
+      L'estada mitjana és:
+
+      \[ EM= \frac{\text{Dies d'estada dels episodis}} {\text{Altes corresponents}} = \frac{4.800}{800} =6\text{ dies per episodi d'alta}. \]
+
+      No és una mitjana per habitant ni necessàriament per persona diferent.
+    revisio: pendent
+
+  - id: E39-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Comparació entre hospitals
+    origen: |-
+      apunts: q:especifica39-ajust-risc
+    enunciat: |-
+      L'hospital A té una mortalitat bruta superior a la de B, però tracta pacients de més edat i gravetat. Com s'hauria d'abordar la comparació?
+    opcions:
+      - |-
+        Excloent totes les defuncions dels dos hospitals.
+      - |-
+        Ajustant pels factors de risc rellevants i examinant la comparabilitat dels casos.
+      - |-
+        Concloent que B té necessàriament més qualitat perquè registra menys mortalitat.
+      - |-
+        Comparant només el nombre absolut de defuncions.
+    correcta: B
+    explicacio: |-
+      La mortalitat bruta depèn de les característiques dels pacients. Ajustar per edat, gravetat i altres factors rellevants millora la comparabilitat. No elimina totes les diferències, però evita atribuir directament la composició dels casos a la qualitat assistencial.
+    revisio: pendent
+
+  - id: E39-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Mortalitat proporcional
+    origen: |-
+      apunts: q:especifica39-mortalitat-proporcional
+    enunciat: |-
+      En un territori disminueixen molt les morts per altres causes. Les defuncions per una causa concreta es mantenen constants i la població també. Què pot passar amb la mortalitat proporcional d'aquesta causa?
+    opcions:
+      - |-
+        Ha de mantenir-se perquè el seu nombre de defuncions no ha canviat.
+      - |-
+        Es converteix en una mesura de letalitat.
+      - |-
+        Ha de disminuir perquè no hi ha casos nous de defunció per aquella causa.
+      - |-
+        Pot augmentar, encara que la taxa de mortalitat per aquella causa es mantingui.
+    correcta: D
+    explicacio: |-
+      La mortalitat proporcional és:
+
+      \[ MP_c=\frac{D_c}{D_{\mathrm{total}}}\cdot100. \]
+
+      Si $D_c$ es manté i disminueix el total de defuncions, la proporció augmenta. En canvi, amb població constant, la taxa $D_c/\bar{P}$ es manté.
+    revisio: pendent
+
+  - id: E39-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Consolidació de la despesa
+    origen: |-
+      apunts: q:especifica39-consolidacio
+    enunciat: |-
+      Una administració transfereix 10 milions d'euros a una altra, que els utilitza íntegrament per pagar serveis sanitaris. En calcular la despesa pública conjunta, què cal fer?
+    opcions:
+      - |-
+        Excloure totes dues operacions perquè els diners circulen dins del sector públic.
+      - |-
+        Sumar transferència i pagament final per obtenir 20 milions de despesa sanitària.
+      - |-
+        Consolidar les operacions per evitar comptar dues vegades els mateixos recursos.
+      - |-
+        Excloure el pagament final perquè només són despesa les transferències.
+    correcta: C
+    explicacio: |-
+      La transferència i el pagament final formen part del mateix circuit de finançament. La consolidació elimina la duplicació interna i conserva la despesa final de 10 milions d'euros, no una despesa de 20 milions.
+    revisio: pendent

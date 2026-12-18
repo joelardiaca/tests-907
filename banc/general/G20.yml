@@ -1,0 +1,227 @@
+# G20 · Revisió en via administrativa i recursos administratius · importat de preguntes_general_13_21.tex
+tema: 20
+part: general
+bloc: G4
+titol: |-
+  Revisió en via administrativa i recursos administratius
+preguntes:
+  - id: G20-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu20-dictamen-revisio-ofici
+    enunciat: |-
+      Quin dictamen cal per declarar nul de ple dret un acte en revisió d'ofici a la Generalitat?
+    opcions:
+      - |-
+        Previ i favorable de l'Assessoria Jurídica del departament.
+      - |-
+        Preceptiu de la Comissió Jurídica Assessora, sigui quin sigui el sentit.
+      - |-
+        Previ i favorable de la Comissió Jurídica Assessora.
+      - |-
+        Facultatiu de la Comissió Jurídica Assessora.
+    correcta: C
+    explicacio: |-
+      L'art. 106.1 requereix dictamen favorable de l'òrgan consultiu superior corresponent, que a Catalunya és la CJA.
+    revisio: pendent
+
+  - id: G20-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu20-termini-lesivitat
+    enunciat: |-
+      En quin termini s'ha d'adoptar, com a màxim des que es va dictar l'acte, la declaració de lesivitat?
+    opcions:
+      - |-
+        Quatre anys.
+      - |-
+        Un any.
+      - |-
+        Sis mesos.
+      - |-
+        Dos mesos.
+    correcta: A
+    explicacio: |-
+      L'art. 107.2 fixa el límit de quatre anys per declarar la lesivitat. Els sis mesos corresponen a la caducitat del procediment iniciat.
+    revisio: pendent
+
+  - id: G20-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu20-rectificacio-errors
+    enunciat: |-
+      Quina afirmació és correcta sobre la rectificació d'errors?
+    opcions:
+      - |-
+        Es pot fer en qualsevol moment si és un error material, de fet o aritmètic.
+      - |-
+        Permet canviar el criteri jurídic de la resolució quan hi ha una interpretació millor.
+      - |-
+        Només es pot fer a instància de part.
+      - |-
+        Cap de les anteriors.
+    correcta: A
+    explicacio: |-
+      L'art. 109.2 permet la rectificació en qualsevol moment a iniciativa pròpia o de l'interessat, amb l'abast limitat als errors indicats.
+    revisio: pendent
+
+  - id: G20-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu20-terminis-alcada-reposicio
+    enunciat: |-
+      Quin termini màxim té l'Administració per resoldre i notificar una alçada i una reposició, respectivament?
+    opcions:
+      - |-
+        Un mes i un mes.
+      - |-
+        Tres mesos i un mes.
+      - |-
+        Tres mesos i tres mesos.
+      - |-
+        Un mes i tres mesos.
+    correcta: B
+    explicacio: |-
+      El termini d'alçada és de tres mesos (art. 122.2) i el de reposició, d'un mes (art. 124.2). Contra actes expressos, el termini d'interposició és d'un mes per a tots dos.
+    revisio: pendent
+
+  - id: G20-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu20-suspensio-recurs
+    enunciat: |-
+      Quin és el règim general de la interposició d'un recurs administratiu respecte de l'execució?
+    opcions:
+      - |-
+        Suspèn l'execució de qualsevol acte recurrible.
+      - |-
+        La suspèn només si el recurs és d'alçada.
+      - |-
+        Només una sentència judicial permet acordar la suspensió.
+      - |-
+        L'acte es manté executable llevat de previsió o acord de suspensió aplicable.
+    correcta: D
+    explicacio: |-
+      L'art. 117.1 estableix la regla de no suspensió automàtica. Els apartats següents regulen quan es pot acordar.
+    revisio: pendent
+
+  - id: G20-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu20-lesivitat-acte-favorable
+    enunciat: |-
+      Una administració detecta que va concedir un ajut favorable amb un vici d'anul·labilitat. Ha passat un any i l'acte és ferm. Quin mecanisme li permet obtenir-ne l'anul·lació?
+    opcions:
+      - |-
+        Revocar-lo directament com a acte desfavorable.
+      - |-
+        Convalidar-lo mitjançant una rectificació del criteri d'elegibilitat.
+      - |-
+        Declarar-lo nul en revisió d'ofici per qualsevol infracció.
+      - |-
+        Declarar-ne la lesivitat, amb audiència, i impugnar-lo davant el contenciós.
+    correcta: D
+    explicacio: |-
+      La lesivitat és la via de l'art. 107 per als actes favorables anul·lables. L'anul·lació correspon a l'òrgan judicial.
+    revisio: pendent
+
+  - id: G20-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu20-silenci-revisio
+    enunciat: |-
+      Una interessada insta revisió d'un acte ferm invocant una causa de nul·litat. Han transcorregut sis mesos sense resolució. Quin és l'efecte?
+    opcions:
+      - |-
+        Pot entendre desestimada la seva sol·licitud.
+      - |-
+        Caduca el procediment, com si l'hagués iniciat d'ofici l'Administració.
+      - |-
+        Es produeix la declaració presumpta de lesivitat.
+      - |-
+        Es produeix la nul·litat presumpta de l'acte.
+    correcta: A
+    explicacio: |-
+      En revisió a sol·licitud de l'interessat, l'art. 106.5 estableix silenci negatiu. La caducitat s'aplica a la iniciada d'ofici.
+    revisio: pendent
+
+  - id: G20-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu20-reposicio-potestativa
+    enunciat: |-
+      Una resolució expressa posa fi a la via administrativa. L'interessat vol que el mateix òrgan reconsideri la decisió abans d'anar als tribunals. Quina via pot utilitzar?
+    opcions:
+      - |-
+        Recurs extraordinari de revisió en qualsevol cas.
+      - |-
+        Revisió d'ofici per qualsevol error jurídic.
+      - |-
+        Alçada preceptiva en un mes.
+      - |-
+        Reposició potestativa davant l'òrgan autor en un mes.
+    correcta: D
+    explicacio: |-
+      Els arts. 123–124 preveuen la reposició potestativa davant l'òrgan autor. Si es presenta, cal esperar la resolució expressa o presumpta per acudir al contenciós.
+    revisio: pendent
+
+  - id: G20-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu20-silenci-suspensio
+    enunciat: |-
+      Una recurrent demana suspensió en interposar un recurs. Ha passat un mes des de l'entrada de la petició al registre electrònic competent i no s'ha dictat i notificat resolució. Quin és l'efecte?
+    opcions:
+      - |-
+        Només queda suspès si el dany ja s'ha produït.
+      - |-
+        L'execució de l'acte s'entén suspesa.
+      - |-
+        El recurs s'entén estimat.
+      - |-
+        L'acte esdevé ferm.
+    correcta: B
+    explicacio: |-
+      L'art. 117.3 dona aquest efecte al mes de silenci sobre la petició de suspensió. El recurs principal segueix el seu règim.
+    revisio: pendent
+
+  - id: G20-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu20-revisio-extraordinaria
+    enunciat: |-
+      Una resolució ferma es basa en un document essencial declarat fals per sentència ferma. Quin termini té el recurs extraordinari de revisió per aquesta causa?
+    opcions:
+      - |-
+        Sis mesos des de la declaració administrativa de falsedat.
+      - |-
+        Tres mesos des que la sentència és ferma.
+      - |-
+        Quatre anys des de la notificació de l'acte.
+      - |-
+        Un mes des de la notificació de l'acte.
+    correcta: B
+    explicacio: |-
+      L'art. 125.2 reserva els quatre anys a l'error de fet que resulta dels documents de l'expedient. La falsedat judicialment declarada té el termini de tres mesos.
+    revisio: pendent

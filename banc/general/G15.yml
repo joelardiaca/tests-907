@@ -1,0 +1,227 @@
+# G15 · El reglament · importat de preguntes_general_13_21.tex
+tema: 15
+part: general
+bloc: G3
+titol: |-
+  El reglament
+preguntes:
+  - id: G15-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu15-naturalesa-reglament
+    enunciat: |-
+      Quin tret permet distingir un reglament d'un acte administratiu amb molts destinataris?
+    opcions:
+      - |-
+        L'ús de la forma escrita.
+      - |-
+        La necessitat que l'adopti un òrgan administratiu competent.
+      - |-
+        La incorporació d'una regla general a l'ordenament, aplicable successivament.
+      - |-
+        La possibilitat de publicar-lo al diari oficial.
+    correcta: C
+    explicacio: |-
+      El reglament innova l'ordenament i té vocació d'aplicació successiva. Un acte plural aplica el dret a una situació.
+    revisio: pendent
+
+  - id: G15-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu15-forma-ordre
+    enunciat: |-
+      Quina forma adopta una disposició reglamentària dictada vàlidament per la persona titular d'un departament?
+    opcions:
+      - |-
+        Ordre.
+      - |-
+        Resolució.
+      - |-
+        Acord del Govern.
+      - |-
+        Decret.
+    correcta: A
+    explicacio: |-
+      L'art. 40 de la Llei 13/2008 atribueix forma d'ordre als reglaments dels consellers i de decret als del Govern i de la presidència.
+    revisio: pendent
+
+  - id: G15-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu15-consulta-publica
+    enunciat: |-
+      Quin tràmit precedeix l'elaboració del text reglamentari segons la Llei 26/2010, llevat d'excepció justificada?
+    opcions:
+      - |-
+        Audiència a les persones afectades durant deu dies.
+      - |-
+        Informació pública del projecte durant vint dies.
+      - |-
+        Consulta al Portal de la Transparència durant almenys un mes.
+      - |-
+        Cap de les anteriors.
+    correcta: C
+    explicacio: |-
+      L'art. 66 bis situa la consulta abans del text i hi exigeix almenys un mes.
+    revisio: pendent
+
+  - id: G15-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu15-memoria-impacte
+    enunciat: |-
+      Quin document ha d'incloure l'avaluació de càrregues administratives i l'impacte de gènere?
+    opcions:
+      - |-
+        El dictamen final de la Comissió Jurídica Assessora.
+      - |-
+        La memòria d'avaluació de l'impacte de les mesures proposades.
+      - |-
+        La memòria d'observacions i al·legacions.
+      - |-
+        La memòria general.
+    correcta: B
+    explicacio: |-
+      L'art. 64 de la Llei 26/2010 integra l'impacte normatiu i el de gènere dins la memòria d'avaluació.
+    revisio: pendent
+
+  - id: G15-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu15-recurs-indirecte
+    enunciat: |-
+      Quina relació hi ha entre el recurs directe contra un reglament i el recurs indirecte?
+    opcions:
+      - |-
+        El recurs indirecte només és possible si abans s'ha recorregut directament.
+      - |-
+        La desestimació del recurs directe impedeix en tot cas el recurs indirecte.
+      - |-
+        El recurs indirecte s'ha de presentar sempre dins el termini comptat des de la publicació del reglament.
+      - |-
+        Es pot impugnar l'acte d'aplicació al·legant la il·legalitat del reglament encara que no s'hagi interposat recurs directe.
+    correcta: D
+    explicacio: |-
+      L'art. 26 LJCA permet el recurs indirecte amb independència de la interposició o desestimació del directe.
+    revisio: pendent
+
+  - id: G15-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu15-dictamen-cja
+    enunciat: |-
+      El Govern aprova un reglament de desplegament d'una llei. Quin és el règim ordinari del dictamen de la Comissió Jurídica Assessora?
+    opcions:
+      - |-
+        Facultatiu i no vinculant.
+      - |-
+        Preceptiu i, en general, no vinculant.
+      - |-
+        Facultatiu i vinculant.
+      - |-
+        Preceptiu i necessàriament favorable.
+    correcta: B
+    explicacio: |-
+      La Llei 5/2005 exigeix dictamen sobre els projectes de desplegament. El dictamen favorable és una exigència pròpia d'altres supòsits, com la revisió d'ofici per nul·litat.
+    revisio: pendent
+
+  - id: G15-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu15-reserva-llei-sancionadora
+    enunciat: |-
+      Un reglament afegeix una sanció de suspensió d'activitat a una llei que per a aquella infracció només preveu multes. Quina valoració és correcta?
+    opcions:
+      - |-
+        El reglament pot fer-ho si motiva la proporcionalitat.
+      - |-
+        La disposició és aplicable si hi ha hagut consulta pública prèvia.
+      - |-
+        La disposició excedeix la potestat reglamentària perquè crea una sanció nova.
+      - |-
+        La disposició és vàlida si la suspensió és inferior a sis mesos.
+    correcta: C
+    explicacio: |-
+      L'art. 27.3 de la Llei 40/2015 permet precisar o graduar el quadre legal amb respecte a la naturalesa i als límits de les sancions.
+    revisio: pendent
+
+  - id: G15-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu15-inderogabilitat-singular
+    enunciat: |-
+      Un òrgan de rang superior al que va aprovar una disposició n'exceptua un interessat mitjançant resolució, sense habilitació normativa. Quin principi vulnera?
+    opcions:
+      - |-
+        La prohibició de retroactivitat sancionadora.
+      - |-
+        La supletorietat del procediment comú.
+      - |-
+        La inderogabilitat singular dels reglaments.
+      - |-
+        L'autotutela executiva.
+    correcta: C
+    explicacio: |-
+      L'art. 37 de la Llei 39/2015 obliga a respectar el reglament en la resolució particular amb independència del rang dels òrgans.
+    revisio: pendent
+
+  - id: G15-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu15-recurs-acte-aplicacio
+    enunciat: |-
+      El recurs contra una liquidació es fonamenta exclusivament en la nul·litat de l'ordre que aplica. Què permet l'article 112.3 de la Llei 39/2015?
+    opcions:
+      - |-
+        Demanar al superior de l'autor de l'ordre que plantegi qüestió d'il·legalitat.
+      - |-
+        Interposar reposició directament contra l'ordre.
+      - |-
+        Substituir el recurs contra l'acte per una alçada davant l'òrgan que va dictar l'ordre.
+      - |-
+        Presentar el recurs contra la liquidació directament davant l'òrgan que va dictar l'ordre.
+    correcta: D
+    explicacio: |-
+      La regla especial identifica un òrgan davant el qual es pot presentar el recurs contra l'acte d'aplicació. L'objecte segueix essent la liquidació.
+    revisio: pendent
+
+  - id: G15-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu15-questio-illegalitat
+    enunciat: |-
+      Una secció judicial anul·la per sentència ferma un acte perquè el precepte reglamentari aplicat és il·legal, però no és competent per al recurs directe. Què pertoca?
+    opcions:
+      - |-
+        Ha de remetre la qüestió al Tribunal Constitucional.
+      - |-
+        Ha de derogar el precepte amb un acord posterior.
+      - |-
+        Ha de suspendre l'execució de la sentència fins que l'Administració revisi el reglament.
+      - |-
+        Ha de plantejar qüestió d'il·legalitat davant l'òrgan judicial competent per al recurs directe.
+    correcta: D
+    explicacio: |-
+      L'art. 27.1 LJCA articula la qüestió per depurar la disposició després de la sentència ferma del recurs indirecte.
+    revisio: pendent

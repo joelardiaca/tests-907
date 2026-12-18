@@ -1,0 +1,304 @@
+# E19 · Estimació estadística · importat de preguntes_especific_17_33.tex
+tema: 19
+part: especific
+bloc: E2
+titol: |-
+  Estimació estadística
+preguntes:
+  - id: E19-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estimador i estimació
+    origen: |-
+      apunts: q:especifica19-estimador
+    enunciat: |-
+      Quina afirmació distingeix correctament un estimador d'una estimació?
+    opcions:
+      - |-
+        L'estimador és una funció de la mostra; l'estimació és el seu valor amb les dades observades.
+      - |-
+        L'estimador descriu la població; l'estimació descriu exclusivament la dispersió mostral.
+      - |-
+        L'estimador sempre és insesgat; l'estimació pot presentar biaix.
+      - |-
+        L'estimador és el paràmetre poblacional; l'estimació és la regla que permet calcular-lo.
+    correcta: A
+    explicacio: |-
+      L'estimador és una funció de la mostra i, abans d'observar les dades, és una variable aleatòria. L'estimació és el valor que s'obté en aplicar aquesta funció a les dades observades. El paràmetre és la característica que es vol estimar.
+    revisio: pendent
+
+  - id: E19-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Insesgament i consistència
+    origen: |-
+      apunts: q:especifica19-consistencia
+    enunciat: |-
+      Quina afirmació sobre l'insesgament i la consistència és correcta?
+    opcions:
+      - |-
+        Un estimador consistent coincideix exactament amb el paràmetre en qualsevol mostra.
+      - |-
+        Qualsevol estimador consistent és insesgat per a tota grandària mostral.
+      - |-
+        Qualsevol estimador insesgat és necessàriament consistent.
+      - |-
+        L'insesgament i la consistència són propietats diferents i cap no implica, per si sola, l'altra.
+    correcta: D
+    explicacio: |-
+      L'insesgament significa que l'esperança de l'estimador coincideix amb el paràmetre per a cada grandària mostral. La consistència significa que l'estimador convergeix en probabilitat al paràmetre quan $n$ creix.
+
+      L'insesgament no garanteix que la dispersió disminueixi, i un estimador consistent pot tenir biaix en mostres finites.
+    revisio: pendent
+
+  - id: E19-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Suficiència
+    origen: |-
+      apunts: q:especifica19-suficiencia
+    enunciat: |-
+      Què significa que un estadístic $T$ sigui suficient per a un paràmetre $\theta$?
+    opcions:
+      - |-
+        $T$ és necessàriament l'estimador insesgat de menor variància.
+      - |-
+        $T$ coincideix amb $\theta$ amb probabilitat 1.
+      - |-
+        La distribució de $T$ no depèn de $\theta$.
+      - |-
+        La distribució de la mostra condicionada a $T$ no depèn de $\theta$.
+    correcta: D
+    explicacio: |-
+      Un estadístic és suficient si la distribució de la mostra, condicionada al seu valor, no depèn del paràmetre. Dins del model, conserva tota la informació mostral sobre aquest paràmetre.
+
+      La suficiència no implica, per si sola, insesgament ni variància mínima.
+    revisio: pendent
+
+  - id: E19-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Mínims quadrats i màxima versemblança
+    origen: |-
+      apunts: q:especifica19-metodes
+    enunciat: |-
+      Quina afirmació sobre els mínims quadrats i la màxima versemblança és correcta?
+    opcions:
+      - |-
+        Amb errors normals independents de variància constant, els dos mètodes coincideixen per als coeficients de regressió.
+      - |-
+        Els dos mètodes donen estimadors diferents en qualsevol model.
+      - |-
+        La màxima versemblança minimitza sempre la suma de residus absoluts.
+      - |-
+        Els mínims quadrats exigeixen sempre una distribució normal dels errors.
+    correcta: A
+    explicacio: |-
+      En un model de regressió amb errors normals independents de variància constant, la log-versemblança, per a una variància fixada, es pot expressar com:
+
+      \[ \ell(\beta,\sigma^2) =C-\frac{1}{2\sigma^2} \sum_{i=1}^n(y_i-x_i^{\mathsf T}\beta)^2, \]
+
+      on $C$ no depèn de $\beta$.
+
+      Maximitzar-la respecte de $\beta$ equival a minimitzar la suma de residus quadràtics.
+    revisio: pendent
+
+  - id: E19-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Asimptòtica de la màxima versemblança
+    origen: |-
+      apunts: q:especifica19-asimptotica
+    enunciat: |-
+      Quina afirmació sobre un estimador de màxima versemblança és adequada?
+    opcions:
+      - |-
+        Sota condicions de regularitat, és consistent i asimptòticament normal.
+      - |-
+        És consistent en qualsevol model, encara que el paràmetre no sigui identificable.
+      - |-
+        És insesgat i exactament normal per a qualsevol grandària mostral.
+      - |-
+        La seva variància exacta sempre és l'invers de la informació de Fisher de la mostra.
+    correcta: A
+    explicacio: |-
+      Sota condicions de regularitat, la màxima versemblança és consistent i asimptòticament normal:
+
+      \[ \sqrt n(\hat{\theta}_{MV}-\theta_0) \xrightarrow{d} N\left(0,I_1(\theta_0)^{-1}\right). \]
+
+      Això no garanteix insesgament, normalitat exacta ni una variància exactament igual a l'invers de la informació en mostres finites.
+    revisio: pendent
+
+  - id: E19-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Comparació de l'error quadràtic mitjà
+    origen: |-
+      apunts: q:especifica19-eqm
+    enunciat: |-
+      Dos estimadors d'un mateix paràmetre tenen aquestes propietats: A té biaix 0 i variància 9; B té biaix 2 i variància 3.
+
+      Quin té menor error quadràtic mitjà?
+    opcions:
+      - |-
+        A, perquè el seu EQM és 0.
+      - |-
+        A, perquè qualsevol estimador insesgat té menys EQM.
+      - |-
+        B, perquè el seu EQM és 7, mentre que el d'A és 9.
+      - |-
+        B, perquè el seu EQM és 5.
+    correcta: C
+    explicacio: |-
+      L'EQM és la variància més el quadrat del biaix:
+
+      \[ \operatorname{EQM}(A)=9+0^2=9, \qquad \operatorname{EQM}(B)=3+2^2=7. \]
+
+      B té menor EQM: la seva menor variància compensa el biaix que introdueix.
+    revisio: pendent
+
+  - id: E19-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estimació pel mètode dels moments
+    origen: |-
+      apunts: q:especifica19-moments
+    enunciat: |-
+      Una variable segueix una distribució exponencial de taxa $\lambda$, amb esperança $1/\lambda$. En una mostra, la mitjana observada és 4.
+
+      Quina és l'estimació de $\lambda$ pel mètode dels moments?
+    opcions:
+      - |-
+        $4$.
+      - |-
+        $\displaystyle \frac14$.
+      - |-
+        $\displaystyle \frac1{16}$.
+      - |-
+        $2$.
+    correcta: B
+    explicacio: |-
+      El mètode dels moments iguala l'esperança teòrica amb la mitjana observada:
+
+      \[ \frac1{\hat{\lambda}}=\bar x=4. \]
+
+      Per tant,
+
+      \[ \hat{\lambda}=\frac14. \]
+
+      El valor 4 estima l'esperança o l'escala, no la taxa.
+    revisio: pendent
+
+  - id: E19-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Màxima versemblança en una mostra Bernoulli
+    origen: |-
+      apunts: q:especifica19-mv
+    enunciat: |-
+      En 20 assaigs Bernoulli independents amb la mateixa probabilitat d'èxit $p$, s'observen 7 èxits.
+
+      Quina és l'estimació de màxima versemblança de $p$?
+    opcions:
+      - |-
+        $\displaystyle \frac{13}{20}$.
+      - |-
+        $\displaystyle \frac7{20}$.
+      - |-
+        $\displaystyle \frac7{13}$.
+      - |-
+        $\displaystyle \frac7{19}$.
+    correcta: B
+    explicacio: |-
+      Amb 7 èxits i 13 fracassos, la versemblança és:
+
+      \[ L(p)=p^7(1-p)^{13}. \]
+
+      La màxima versemblança estima $p$ amb la proporció d'èxits:
+
+      \[ \hat p_{MV}=\frac7{20}=0{,}35. \]
+    revisio: pendent
+
+  - id: E19-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Distribució mostral de la mitjana
+    origen: |-
+      apunts: q:especifica19-mitjana
+    enunciat: |-
+      Una mostra i.i.d. de grandària 25 prové d'una població normal amb mitjana 10 i variància 100.
+
+      Quina és la distribució de la mitjana mostral? En les opcions, el segon paràmetre de $N$ és la variància.
+    opcions:
+      - |-
+        $N(0,1)$.
+      - |-
+        $N(10,2)$.
+      - |-
+        $N(10,4)$.
+      - |-
+        $N(10,100)$.
+    correcta: C
+    explicacio: |-
+      La mitjana d'una mostra i.i.d. normal segueix exactament:
+
+      \[ \bar X\sim N\left(\mu,\frac{\sigma^2}{n}\right). \]
+
+      Substituint els valors,
+
+      \[ \bar X\sim N\left(10,\frac{100}{25}\right)=N(10,4). \]
+
+      La variància és 4 i l'error estàndard és $\sqrt4=2$.
+    revisio: pendent
+
+  - id: E19-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estimació bayesiana d'una proporció
+    origen: |-
+      apunts: q:especifica19-bayes
+    enunciat: |-
+      La probabilitat d'èxit $p$ té una distribució inicial $\operatorname{Beta}(2,2)$. S'observen 6 èxits en 10 assaigs Bernoulli independents.
+
+      Quina és l'estimació bayesiana de $p$ sota pèrdua quadràtica?
+    opcions:
+      - |-
+        $\displaystyle \frac7{12}$.
+      - |-
+        $\displaystyle \frac47$.
+      - |-
+        $\displaystyle \frac12$.
+      - |-
+        $\displaystyle \frac35$.
+    correcta: B
+    explicacio: |-
+      La distribució posterior incorpora els 6 èxits i els 4 fracassos:
+
+      \[ p\mid\mathbf{x} \sim\operatorname{Beta}(2+6,2+4) =\operatorname{Beta}(8,6). \]
+
+      Sota pèrdua quadràtica, l'estimador és la mitjana posterior:
+
+      \[ \hat p_B=\frac8{8+6}=\frac47. \]
+
+      La proporció mostral és $3/5$, mentre que $7/12$ és el MAP d'aquesta posterior; són criteris diferents.
+    revisio: pendent

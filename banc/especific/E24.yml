@@ -1,0 +1,282 @@
+# E24 · Estimació assistida i integració de dades · importat de preguntes_especific_17_33.tex
+tema: 24
+part: especific
+bloc: E2
+titol: |-
+  Estimació assistida i integració de dades
+preguntes:
+  - id: E24-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estimador de raó
+    origen: |-
+      apunts: q:especifica24-rao
+    enunciat: |-
+      En quina situació és especialment raonable utilitzar un estimador de raó per estimar el total de $Y$ a partir del total conegut de $X$?
+    opcions:
+      - |-
+        $Y$ és aproximadament proporcional a $X$.
+      - |-
+        $Y$ i $X$ tenen necessàriament la mateixa mitjana.
+      - |-
+        $Y$ i $X$ són aproximadament independents.
+      - |-
+        $Y$ és constant, independentment del valor de $X$.
+    correcta: A
+    explicacio: |-
+      L'estimador de raó és especialment adequat quan la relació entre $Y$ i $X$ és aproximadament proporcional, és a dir, s'aproxima a una recta que passa per l'origen. Estima la raó entre les variables i l'aplica al total auxiliar conegut.
+    revisio: pendent
+
+  - id: E24-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estimador de regressió
+    origen: |-
+      apunts: q:especifica24-regressio
+    enunciat: |-
+      Quina és la idea bàsica de l'estimador de regressió d'un total?
+    opcions:
+      - |-
+        Substituir el total de la variable d'interès pel total auxiliar conegut.
+      - |-
+        Multiplicar sempre el total inicial per la raó entre el total auxiliar conegut i l'estimat.
+      - |-
+        Corregir el total inicial segons la discrepància auxiliar i el pendent estimat.
+      - |-
+        Eliminar les observacions que no segueixen exactament la recta ajustada.
+    correcta: C
+    explicacio: |-
+      L'estimador de regressió corregeix el total inicial segons la discrepància entre el total auxiliar conegut i l'estimat:
+
+      \[ \hat T_{\mathrm{reg}} =\hat T_y+\hat B(T_x-\hat T_x). \]
+
+      El pendent $\hat B$ tradueix aquesta discrepància auxiliar en una correcció de la variable d'interès.
+    revisio: pendent
+
+  - id: E24-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Postestratificació i raking
+    origen: |-
+      apunts: q:especifica24-postestratificacio
+    enunciat: |-
+      Quina afirmació distingeix correctament la postestratificació i el raking?
+    opcions:
+      - |-
+        La postestratificació es fa abans del mostreig; el raking es fa després.
+      - |-
+        La postestratificació ajusta totals de grups conjunts; el raking pot ajustar només marginals.
+      - |-
+        El raking garanteix reproduir totes les interaccions entre les variables auxiliars.
+      - |-
+        El raking exigeix conèixer totes les combinacions; la postestratificació només els marginals.
+    correcta: B
+    explicacio: |-
+      La postestratificació ajusta els totals dels grups definits, com ara cada combinació de sexe i edat. El raking pot ajustar els totals marginals de sexe i d'edat sense conèixer la taula conjunta completa. Ajustar marginals no garanteix reproduir totes les interaccions entre variables.
+    revisio: pendent
+
+  - id: E24-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Abast del calibratge
+    origen: |-
+      apunts: q:especifica24-calibratge
+    enunciat: |-
+      Una mostra calibrada reprodueix exactament els totals poblacionals d'edat i sexe. Què podem concloure?
+    opcions:
+      - |-
+        Tots els pesos finals són necessàriament iguals.
+      - |-
+        Es compleixen aquelles restriccions, però pot persistir biaix en altres variables.
+      - |-
+        La variància de qualsevol estimador ha disminuït.
+      - |-
+        Totes les estimacions de la mostra són insesgades.
+    correcta: B
+    explicacio: |-
+      El calibratge garanteix el compliment de les restriccions especificades, però no l'absència de biaix en qualsevol variable. Poden persistir diferències entre participants i no participants dins de les categories d'edat i sexe. Tampoc garanteix una reducció de la variància en tots els casos.
+    revisio: pendent
+
+  - id: E24-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Fusió de dades
+    origen: |-
+      apunts: q:especifica24-fusio
+    enunciat: |-
+      Una font observa ingressos i edat; una altra observa salut i edat. No hi ha persones comunes ni cap font addicional.
+
+      Quin és el problema principal per estimar la relació entre ingressos i salut?
+    opcions:
+      - |-
+        Compartir l'edat garanteix que ingressos i salut són independents.
+      - |-
+        No es coneix necessàriament el nombre total de registres de cada font.
+      - |-
+        La relació conjunta no queda identificada sense supòsits o informació addicional.
+      - |-
+        Cal trobar obligatòriament un identificador personal comú per fer qualsevol fusió.
+    correcta: C
+    explicacio: |-
+      Les fonts permeten estudiar ingressos i salut en relació amb l'edat, però no observar ingressos i salut conjuntament. La seva relació no queda identificada sense informació addicional o supòsits, com la independència condicional donada l'edat. Aquest supòsit no es dedueix del simple fet de compartir una variable.
+    revisio: pendent
+
+  - id: E24-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Càlcul de l'estimador de raó
+    origen: |-
+      apunts: q:especifica24-rao-calcul
+    enunciat: |-
+      Els totals estimats amb els pesos de disseny són 600 treballadors i 24 milions d'euros de facturació. El total poblacional conegut és de 900 treballadors.
+
+      Quin total de facturació dona l'estimador de raó?
+    opcions:
+      - |-
+        24 milions d'euros.
+      - |-
+        30 milions d'euros.
+      - |-
+        16 milions d'euros.
+      - |-
+        36 milions d'euros.
+    correcta: D
+    explicacio: |-
+      L'estimador de raó aplica la facturació estimada per treballador al total poblacional conegut:
+
+      \[ \hat T_R =T_x\frac{\hat T_y}{\hat T_x} =900\cdot\frac{24}{600} =36\text{ milions d'euros}. \]
+
+      Equivalentment, multiplica el total inicial pel factor $900/600=1{,}5$.
+    revisio: pendent
+
+  - id: E24-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Càlcul de l'estimador de regressió
+    origen: |-
+      apunts: q:especifica24-regressio-calcul
+    enunciat: |-
+      El total inicial de facturació és de 24 milions d'euros. La mostra estima 600 treballadors, però el total conegut és de 900. El pendent estimat de la regressió és de $20\,000$ euros per treballador.
+
+      Quin total dona l'estimador de regressió?
+    opcions:
+      - |-
+        18 milions d'euros.
+      - |-
+        30 milions d'euros.
+      - |-
+        36 milions d'euros.
+      - |-
+        6 milions d'euros.
+    correcta: B
+    explicacio: |-
+      La discrepància auxiliar és de $900-600=300$ treballadors. La correcció és
+
+      \[ 20\,000\cdot300=6\,000\,000\text{ euros}. \]
+
+      Per tant,
+
+      \[ \hat T_{\mathrm{reg}} =24\,000\,000+6\,000\,000 =30\,000\,000\text{ euros}. \]
+
+      Els 6 milions són la correcció, no el total final.
+    revisio: pendent
+
+  - id: E24-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Pesos de postestratificació
+    origen: |-
+      apunts: q:especifica24-pesos
+    enunciat: |-
+      Un postestrat té 1200 persones a la població. La mostra conté 80 persones d'aquest grup, cadascuna amb pes inicial 10.
+
+      Quin pes tindrà cadascuna després de postestratificar?
+    opcions:
+      - |-
+        15.
+      - |-
+        $1{,}5$.
+      - |-
+        10.
+      - |-
+        150.
+    correcta: A
+    explicacio: |-
+      El total inicial ponderat del postestrat és $80\cdot10=800$. El factor d'ajust és
+
+      \[ g_h=\frac{1200}{800}=1{,}5. \]
+
+      El pes final de cada persona és
+
+      \[ w_i=10\cdot1{,}5=15. \]
+
+      Així, el total ajustat coincideix amb el poblacional: $80\cdot15=1200$.
+    revisio: pendent
+
+  - id: E24-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Iteracions del raking
+    origen: |-
+      apunts: q:especifica24-raking
+    enunciat: |-
+      Després d'ajustar els pesos pel sexe, els totals de sexe coincideixen amb els poblacionals. En ajustar després per l'edat, els totals de sexe tornen a diferir lleugerament.
+
+      Quina actuació correspon al raking?
+    opcions:
+      - |-
+        Repetir els ajustos fins que tots els marginals compleixin la tolerància establerta.
+      - |-
+        Fixar un mateix pes per a totes les persones de la mostra.
+      - |-
+        Aturar-se perquè l'última variable ajustada és l'única que ha de coincidir.
+      - |-
+        Tornar als pesos inicials i eliminar l'edat del procediment.
+    correcta: A
+    explicacio: |-
+      Ajustar una variable pot modificar els totals d'una altra. Per això, el raking alterna els ajustos fins que tots els marginals especificats compleixen la tolerància establerta. Una sola passada no garanteix satisfer-los simultàniament.
+    revisio: pendent
+
+  - id: E24-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Errors d'acarament de registres
+    origen: |-
+      apunts: q:especifica24-acarament
+    enunciat: |-
+      En vincular una enquesta amb un registre administratiu, un algoritme uneix dues persones diferents perquè comparteixen nom i data de naixement.
+
+      Com es classifica aquest resultat?
+    opcions:
+      - |-
+        No-resposta d'ítem.
+      - |-
+        Fusió estadística correcta.
+      - |-
+        Enllaç omès.
+      - |-
+        Fals enllaç.
+    correcta: D
+    explicacio: |-
+      Un fals enllaç uneix registres de persones diferents com si corresponguessin a la mateixa unitat. Un enllaç omès és el cas contrari: no vincular registres que sí que corresponen a la mateixa persona.
+    revisio: pendent

@@ -1,0 +1,227 @@
+# G32 · Ocupació pública i gestió del personal · importat de preguntes_general_22_35.tex
+tema: 32
+part: general
+bloc: G6
+titol: |-
+  Ocupació pública i gestió del personal
+preguntes:
+  - id: G32-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu32-plantilla
+    enunciat: |-
+      Com s'anomena el conjunt de places dotades en els pressupostos de la Generalitat, tant si estan ocupades com si són vacants?
+    opcions:
+      - |-
+        Relació de llocs de treball.
+      - |-
+        Plantilla de personal.
+      - |-
+        Oferta d'ocupació pública.
+      - |-
+        Descripció de llocs de treball.
+    correcta: B
+    explicacio: |-
+      La plantilla de personal recull les places dotades pressupostàriament, tant les ocupades com les vacants. La relació de llocs de treball ordena els llocs i n'identifica les característiques.
+    revisio: pendent
+
+  - id: G32-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu32-llocs-personal-laboral
+    enunciat: |-
+      D'acord amb el Decret legislatiu 1/1997, quin dels llocs següents queda fora dels supòsits previstos perquè l'ocupi personal laboral?
+    opcions:
+      - |-
+        Un lloc d'investigació.
+      - |-
+        Un lloc que requereix coneixements tècnics especialitzats per als quals ja existeix un cos o escala amb la preparació adequada.
+      - |-
+        Un lloc docent que, per la seva especificitat, no pot ocupar personal dels cossos o escales docents.
+      - |-
+        Un lloc en què es desenvolupen activitats pròpies d'un ofici.
+    correcta: B
+    explicacio: |-
+      El Decret legislatiu 1/1997 preveu llocs de caràcter laboral que requereixen coneixements tècnics especialitzats quan no hi ha cap cos o escala amb la preparació adequada. L'opció D planteja que aquest cos o escala ja existeix.
+    revisio: pendent
+
+  - id: G32-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu32-oep
+    enunciat: |-
+      Quina afirmació és correcta en relació amb l'oferta d'ocupació pública?
+    opcions:
+      - |-
+        Recull les necessitats de personal amb assignació pressupostària que s'han de cobrir amb personal de nou ingrés i s'ha d'executar en un termini improrrogable de tres anys.
+      - |-
+        Determina el nivell i el sistema de provisió de cada lloc de treball i s'aprova anualment.
+      - |-
+        Recull totes les places dotades pressupostàriament, incloses les ocupades, i s'ha d'executar en un termini de tres anys.
+      - |-
+        Cap de les anteriors.
+    correcta: A
+    explicacio: |-
+      L'oferta d'ocupació pública recull les necessitats de personal amb assignació pressupostària que s'han de cobrir amb personal de nou ingrés. L'art. 70.1 del TREBEP fixa un termini improrrogable de tres anys per executar-la.
+    revisio: pendent
+
+  - id: G32-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu32-principis-seleccio
+    enunciat: |-
+      Quin dels següents **no** és un principi rector dels processos selectius recollit a l'article 55.2 del TREBEP?
+    opcions:
+      - |-
+        L'eficàcia i l'eficiència, sens perjudici de l'objectivitat.
+      - |-
+        La imparcialitat i la professionalitat dels membres dels òrgans de selecció.
+      - |-
+        La publicitat de les convocatòries i de les seves bases.
+      - |-
+        L'adequació entre el contingut del procés selectiu i les funcions o tasques que cal desenvolupar.
+    correcta: A
+    explicacio: |-
+      L'art. 55.2 del TREBEP recull la publicitat, la imparcialitat i la professionalitat dels òrgans de selecció, i l'adequació de les proves a les funcions. La formulació del precepte és *agilitat, sens perjudici de l'objectivitat*.
+    revisio: pendent
+
+  - id: G32-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu32-reserva-discapacitat
+    enunciat: |-
+      Com es distribueix la reserva de places per a persones amb discapacitat segons l'article 59.1 del TREBEP?
+    opcions:
+      - |-
+        Com a mínim, es reserva el 7% de les vacants i el 2% del total de places ofertes correspon a persones amb discapacitat intel·lectual.
+      - |-
+        Com a mínim, es reserva el 7% de les vacants i el 2% de les places reservades correspon a persones amb discapacitat intel·lectual.
+      - |-
+        Es reserva el 7% de les vacants per a discapacitats diferents de la intel·lectual i, addicionalment, el 2% del total per a discapacitat intel·lectual.
+      - |-
+        Com a mínim, es reserva el 5% de les vacants i el 2% del total de places ofertes correspon a persones amb discapacitat intel·lectual.
+    correcta: A
+    explicacio: |-
+      L'art. 59.1 del TREBEP fixa una reserva mínima del 7% de les vacants. Dins d'aquesta reserva, almenys el 2% del total de places ofertes correspon a persones amb discapacitat intel·lectual.
+    revisio: pendent
+
+  - id: G32-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu32-interinatge-tasques
+    enunciat: |-
+      Quin és el termini màxim de nomenament de personal funcionari interí per excés o acumulació de tasques, d'acord amb el TREBEP?
+    opcions:
+      - |-
+        Dotze mesos dins d'un període de divuit mesos.
+      - |-
+        Vuit mesos dins d'un període de dotze mesos.
+      - |-
+        Nou mesos dins d'un període de divuit mesos.
+      - |-
+        Sis mesos dins d'un període de dotze mesos.
+    correcta: C
+    explicacio: |-
+      Per excés o acumulació de tasques, l'art. 10.1.d del TREBEP permet el nomenament interí durant un màxim de nou mesos dins d'un període de divuit mesos.
+    revisio: pendent
+
+  - id: G32-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu32-renuncia-destinacio
+    enunciat: |-
+      En relació amb una destinació adjudicada definitivament en un concurs general, es pot renunciar a la destinació si se n'obté una altra en una convocatòria pública realitzada en el mateix període?
+    opcions:
+      - |-
+        Sí, però només si els dos llocs tenen el mateix nivell de destinació.
+      - |-
+        Sí, perquè disposa d'un termini general de quinze dies per renunciar a qualsevol destinació adjudicada.
+      - |-
+        No, perquè la destinació adjudicada és irrenunciable en tots els casos.
+      - |-
+        Sí, perquè obtenir una altra destinació per convocatòria pública en el mateix període és una excepció a la regla general.
+    correcta: D
+    explicacio: |-
+      La destinació definitiva adjudicada en concurs és, com a regla general, irrenunciable. L'art. 73 del Decret 123/1997 admet la renúncia si s'obté una altra destinació en una convocatòria pública realitzada en el mateix període.
+    revisio: pendent
+
+  - id: G32-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu32-servei-altres-administracions
+    enunciat: |-
+      Un funcionari de carrera de la Generalitat obté una destinació definitiva en un ajuntament mitjançant un concurs de provisió obert a personal d'altres administracions. En quina situació queda respecte de la Generalitat?
+    opcions:
+      - |-
+        Servei en altres administracions públiques.
+      - |-
+        Excedència voluntària per incompatibilitats.
+      - |-
+        Serveis especials.
+      - |-
+        Excedència voluntària per interès particular.
+    correcta: A
+    explicacio: |-
+      El funcionari que obté la destinació en una altra administració per un procediment de provisió queda en situació de servei en altres administracions públiques respecte de l'administració d'origen (art. 88 del TREBEP).
+    revisio: pendent
+
+  - id: G32-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu32-interi-incompatibilitats
+    enunciat: |-
+      Una funcionària de carrera del cos auxiliar accepta un nou nomenament com a funcionària interina del cos administratiu. D'acord amb el Decret legislatiu 1/1997, quin efecte té aquest nomenament en relació amb l'excedència per incompatibilitats en el cos d'origen?
+    opcions:
+      - |-
+        Determina el pas a la situació de serveis especials durant la vigència del nomenament.
+      - |-
+        Dona dret a l'excedència per incompatibilitats si el nomenament interí és per vacant.
+      - |-
+        Dona dret a l'excedència per incompatibilitats si acredita cinc anys de serveis efectius.
+      - |-
+        No habilita per passar a l'excedència per incompatibilitats i cal examinar si compleix els requisits d'una altra situació, com l'excedència per interès particular.
+    correcta: D
+    explicacio: |-
+      Un nomenament interí en un altre cos no habilita per passar a l'excedència voluntària per incompatibilitats en el cos d'origen. Cal comprovar si la persona compleix els requisits d'una altra situació, com l'excedència per interès particular.
+    revisio: pendent
+
+  - id: G32-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu32-grau-promocio-interna
+    enunciat: |-
+      Una funcionària del cos de gestió té consolidat el grau personal 22 i accedeix al cos superior per **promoció interna**. El grau 22 està inclòs en l'interval de nivells del nou cos. Què passa amb el grau que ja tenia consolidat?
+    opcions:
+      - |-
+        Se substitueix automàticament pel nivell mínim del cos superior.
+      - |-
+        Es consolida automàticament el nivell del lloc adjudicat en el nou cos.
+      - |-
+        Es conserva el grau personal 22.
+      - |-
+        S'ha de tornar a consolidar el grau 22 després de dos anys de servei al nou cos.
+    correcta: C
+    explicacio: |-
+      En la promoció interna es pot conservar el grau personal ja consolidat quan està inclòs en l'interval de nivells del cos al qual s'accedeix. En el supòsit plantejat es conserva el grau 22.
+    revisio: pendent

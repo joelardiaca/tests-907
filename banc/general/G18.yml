@@ -1,0 +1,227 @@
+# G18 · Accés electrònic, atenció ciutadana i registre · importat de preguntes_general_13_21.tex
+tema: 18
+part: general
+bloc: G4
+titol: |-
+  Accés electrònic, atenció ciutadana i registre
+preguntes:
+  - id: G18-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu18-obligatorietat-electronica
+    enunciat: |-
+      Quin subjecte està obligat a relacionar-se electrònicament per les regles generals de l'article 14.2?
+    opcions:
+      - |-
+        Qualsevol professional en qualsevol actuació particular.
+      - |-
+        Una associació amb personalitat jurídica.
+      - |-
+        Una persona física que consulta les dades d'un tràmit propi.
+      - |-
+        Una persona que representa un ciutadà no obligat, només pel fet de ser-ne representant.
+    correcta: B
+    explicacio: |-
+      Totes les persones jurídiques estan obligades. Les categories de professionals i representants tenen les condicions específiques de l'art. 14.2.
+    revisio: pendent
+
+  - id: G18-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu18-actes-signatura
+    enunciat: |-
+      En quin tràmit exigeix signatura l'article 11 de la Llei 39/2015?
+    opcions:
+      - |-
+        Interposar un recurs administratiu.
+      - |-
+        Consultar la fase de tramitació a l'àrea privada.
+      - |-
+        Descarregar el calendari oficial de dies inhàbils.
+      - |-
+        Llegir els requisits d'un tràmit a la seu.
+    correcta: A
+    explicacio: |-
+      L'art. 11.2 inclou expressament els recursos entre les actuacions per a les quals cal signatura.
+    revisio: pendent
+
+  - id: G18-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu18-signatura-qualificada
+    enunciat: |-
+      Quina signatura té efecte jurídic equivalent a la manuscrita segons eIDAS?
+    opcions:
+      - |-
+        Una signatura avançada, sempre que es creï amb un certificat no qualificat.
+      - |-
+        Qualsevol dada electrònica que permeti identificar el signant.
+      - |-
+        La signatura electrònica qualificada.
+      - |-
+        Cap de les anteriors.
+    correcta: C
+    explicacio: |-
+      L'art. 25.2 d'eIDAS reconeix l'equivalència a la qualificada, que combina signatura avançada, dispositiu qualificat i certificat qualificat.
+    revisio: pendent
+
+  - id: G18-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu18-fue
+    enunciat: |-
+      Quina afirmació descriu el paper de la Finestreta Única Empresarial?
+    opcions:
+      - |-
+        Només permet consultar factures emeses a la Generalitat.
+      - |-
+        Centralitza la competència per resoldre tots els expedients empresarials en un únic òrgan.
+      - |-
+        Substitueix qualsevol identificació electrònica per un número d'establiment.
+      - |-
+        Ofereix accés unificat a informació, tràmits i serveis empresarials de diverses administracions.
+    correcta: D
+    explicacio: |-
+      La Llei 18/2020 articula la FUE com a punt d'accés als serveis d'activitat econòmica. La decisió continua corresponent a l'administració competent.
+    revisio: pendent
+
+  - id: G18-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu18-rebut-registre
+    enunciat: |-
+      Quin element ha de contenir el rebut de registre electrònic?
+    opcions:
+      - |-
+        La data, l'hora, el número d'entrada i la constància dels documents annexos.
+      - |-
+        L'acceptació de la pretensió formulada, amb indicació de recursos.
+      - |-
+        La qualificació definitiva de la sol·licitud com a completa.
+      - |-
+        La resolució expressa sobre l'admissibilitat.
+    correcta: A
+    explicacio: |-
+      L'art. 16.3 exigeix una còpia autenticada i rebut acreditatiu dels annexos amb les garanties corresponents.
+    revisio: pendent
+
+  - id: G18-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu18-funcionari-habilitat
+    enunciat: |-
+      Una persona no obligada vol presentar una sol·licitud electrònica i no disposa dels mitjans per signar. Què pot fer a l'oficina d'assistència?
+    opcions:
+      - |-
+        Pot cedir les credencials personals a qualsevol empleat.
+      - |-
+        Pot identificar-se davant un funcionari habilitat i consentir expressament perquè signi amb el seu sistema.
+      - |-
+        Pot substituir la signatura per una trucada al servei d'informació.
+      - |-
+        Només pot lliurar un document en paper, sense opció d'assistència a la signatura.
+    correcta: B
+    explicacio: |-
+      L'art. 12.2 admet aquesta assistència amb identificació prèvia, consentiment exprés i constància.
+    revisio: pendent
+
+  - id: G18-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu18-esmena-electronica
+    enunciat: |-
+      Una empresa obligada a relacionar-se electrònicament presenta en paper el darrer dia de termini. A requeriment, presenta electrònicament l'endemà. Quina data compta?
+    opcions:
+      - |-
+        La data de presentació electrònica en resposta al requeriment.
+      - |-
+        La data de presentació inicial en paper.
+      - |-
+        La data en què s'envia el requeriment d'esmena.
+      - |-
+        La data en què algú obre l'expedient administratiu.
+    correcta: A
+    explicacio: |-
+      L'art. 68.4 estableix expressament que la data rellevant és la de l'esmena electrònica.
+    revisio: pendent
+
+  - id: G18-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu18-funcio-registre
+    enunciat: |-
+      L'oficina rep una al·legació de la qual, aparentment, ja ha vençut el termini. Què ha de fer en l'exercici de la funció registral ordinària?
+    opcions:
+      - |-
+        Admetre-la definitivament perquè es presenta en una oficina habilitada.
+      - |-
+        Incorporar-hi d'ofici una sol·licitud d'ampliació de termini.
+      - |-
+        Registrar-la i trametre-la perquè l'òrgan competent valori la tempestivitat.
+      - |-
+        Rebutjar-la verbalment si el termini era de dies hàbils.
+    correcta: C
+    explicacio: |-
+      El registre deixa constància de la presentació. L'òrgan responsable de l'expedient valora si s'ha fet dins de termini.
+    revisio: pendent
+
+  - id: G18-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu18-registre-dia-inhabil
+    enunciat: |-
+      Una sol·licitud es presenta en dissabte per registre electrònic. A l'efecte d'un termini en dies hàbils de la persona interessada, què s'aplica si no hi ha una norma especial?
+    opcions:
+      - |-
+        Es considera presentada a la primera hora del primer dia hàbil següent.
+      - |-
+        Compta el dissabte perquè el registre està obert.
+      - |-
+        La presentació queda pendent que la persona la validi un dia hàbil.
+      - |-
+        Es considera presentada el diumenge a les 00.00 h.
+    correcta: A
+    explicacio: |-
+      L'art. 31.2.b distingeix disponibilitat del registre i còmput dels terminis dels interessats.
+    revisio: pendent
+
+  - id: G18-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu18-digitalitzacio-document
+    enunciat: |-
+      Una persona presenta l'original en paper a l'oficina per incorporar-lo a un expedient electrònic. Quina és la regla general?
+    opcions:
+      - |-
+        Es lliura el rebut i l'original queda custodiat sempre.
+      - |-
+        Es conserva l'original al registre fins que finalitzi el termini de recurs.
+      - |-
+        S'exigeix a la persona que l'escanegi i el torni a presentar per Internet.
+      - |-
+        L'oficina digitalitza el document i retorna l'original, llevat de les excepcions legals.
+    correcta: D
+    explicacio: |-
+      L'art. 16.5 preveu digitalització i retorn, amb excepcions de custòdia o quan es tracta d'objectes o suports no digitalitzables.
+    revisio: pendent

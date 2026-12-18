@@ -1,0 +1,1392 @@
+# E08 · Fonts administratives i integració · importat de preguntes_especific_01_16.tex
+tema: 8
+part: especific
+bloc: E1
+titol: |-
+  Fonts administratives i integració
+preguntes:
+  - id: E08-001
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Aprofitament estadístic de registres
+    origen: |-
+      apunts: q:especifica8-registres
+    enunciat: |-
+      Quina afirmació sobre l'aprofitament estadístic de registres administratius és correcta?
+    opcions:
+      - |-
+        Un canvi en el nombre de registres reflecteix sempre un canvi real del fenomen.
+      - |-
+        Cal comprovar l'adequació de les unitats, els conceptes i les referències temporals.
+      - |-
+        La cobertura administrativa coincideix necessàriament amb la població estadística.
+      - |-
+        La informació administrativa no requereix depuració perquè ja ha estat validada.
+    correcta: B
+    explicacio: |-
+      La font administrativa s'ha d'avaluar segons les necessitats estadístiques: unitats, conceptes, cobertura i referències temporals.
+
+      Un registre pot contenir duplicacions, retards o errors. Els canvis administratius també poden modificar el nombre de registres sense un canvi equivalent del fenomen real.
+    revisio: revisada
+
+  - id: E08-002
+    tipus: teorica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Enllaç probabilístic
+    origen: |-
+      apunts: q:especifica8-fellegi
+    enunciat: |-
+      En l'enllaç probabilístic de Fellegi–Sunter, què expressa la ràtio
+
+      \[ \frac{P(\gamma\mid M)}{P(\gamma\mid U)}, \]
+
+      on $\gamma$ és el patró de comparació, $M$ indica coincidència real i $U$, unitats diferents?
+    opcions:
+      - |-
+        La probabilitat que dos registres comparteixin algun identificador directe.
+      - |-
+        L'evidència del patró de comparació a favor que els registres corresponguin a la mateixa unitat.
+      - |-
+        La proporció de registres que s'han pogut enllaçar entre totes dues fonts.
+      - |-
+        La probabilitat posterior exacta que els registres corresponguin a la mateixa unitat.
+    correcta: B
+    explicacio: |-
+      La ràtio compara la probabilitat d'observar el patró $\gamma$ entre coincidències reals amb la probabilitat d'observar-lo entre unitats diferents.
+
+      Valors elevats aporten evidència a favor de l'enllaç. No és directament una probabilitat posterior: per obtenir-la cal incorporar informació prèvia i els supòsits pertinents.
+    revisio: revisada
+
+  - id: E08-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Bloqueig
+    origen: |-
+      apunts: q:especifica8-bloqueig
+    enunciat: |-
+      Quin risc específic introdueix el bloqueig en l'enllaç de fitxers?
+    opcions:
+      - |-
+        Impedeix combinar diverses variables en la comparació posterior de parelles.
+      - |-
+        Augmenta el nombre de parelles que cal comparar dins de cada bloc.
+      - |-
+        Fa que totes les parelles d'un mateix bloc es considerin enllaços.
+      - |-
+        Pot excloure parelles correctes si hi ha errors en les variables de bloqueig.
+    correcta: D
+    explicacio: |-
+      El bloqueig redueix el nombre de parelles que es comparen; dins de cada bloc, la comparació pot utilitzar diverses variables.
+
+      Si una variable de bloqueig conté errors, dos registres de la mateixa unitat poden quedar en blocs diferents i no arribar a comparar-se. Diverses passades de bloqueig poden ajudar a recuperar coincidències, però cal avaluar-ne la qualitat.
+    revisio: revisada
+
+  - id: E08-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Ignorabilitat de la participació
+    origen: |-
+      apunts: q:especifica8-ignorabilitat
+    enunciat: |-
+      En combinar una mostra probabilística de referència i una mostra no probabilística, què significa habitualment la ignorabilitat de la participació?
+    opcions:
+      - |-
+        Que totes les persones tenen la mateixa probabilitat de participar.
+      - |-
+        Que, condicionant per les auxiliars $X$, la participació no depèn addicionalment de $Y$.
+      - |-
+        Que les auxiliars $X$ són independents de la variable d'interès $Y$.
+      - |-
+        Que la mostra no probabilística té probabilitats d'inclusió conegudes pel disseny.
+    correcta: B
+    explicacio: |-
+      La ignorabilitat es pot expressar com:
+
+      \[ R_B\perp Y\mid X, \]
+
+      on $R_B$ indica participació en la mostra no probabilística.
+
+      Condicionant per les auxiliars $X$, la participació no depèn addicionalment del resultat $Y$.
+
+      No exigeix probabilitats iguals per a totes les persones, ni converteix aquestes probabilitats en conegudes pel disseny.
+    revisio: revisada
+
+  - id: E08-005
+    tipus: teorica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Doble robustesa
+    origen: |-
+      apunts: q:especifica8-dr
+    enunciat: |-
+      Quina afirmació sobre un estimador doblement robust és adequada?
+    opcions:
+      - |-
+        És consistent sempre que tots dos models tinguin una elevada capacitat predictiva a la mostra.
+      - |-
+        Elimina la necessitat de solapament entre els perfils de les fonts.
+      - |-
+        Garanteix absència de biaix encara que la participació depengui de factors no observats relacionats amb $Y$.
+      - |-
+        Pot ser consistent si un dels dos models pertinents és correcte, sota els altres supòsits i condicions necessaris.
+    correcta: D
+    explicacio: |-
+      Un estimador doblement robust combina un model de participació i un model del resultat.
+
+      Sota els supòsits d'identificació i les condicions de regularitat, pot ser consistent si és correcte almenys un dels dos models pertinents.
+
+      Aquesta propietat no elimina la necessitat de positivitat, compatibilitat de les mesures o supòsits sobre la selecció.
+
+      Una bona predicció dins de la mostra no demostra que aquests supòsits es compleixin.
+    revisio: revisada
+
+  - id: E08-006
+    tipus: practica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Unitats i multiplicitat
+    origen: |-
+      apunts: q:especifica8-expedients
+    enunciat: |-
+      Un registre conté 15.000 expedients de prestacions corresponents a 10.000 persones. Es vol estimar quantes persones han rebut alguna prestació durant l'any.
+
+      Quin procediment és adequat?
+    opcions:
+      - |-
+        Identificar les persones i comptar una sola vegada cadascuna de les que compleixen la condició temporal.
+      - |-
+        Comptar els 15.000 expedients perquè cada registre és una unitat estadística independent.
+      - |-
+        Seleccionar un expedient qualsevol i multiplicar-ne el pes per 15.000.
+      - |-
+        Dividir els expedients pel nombre de mesos de l'any.
+    correcta: A
+    explicacio: |-
+      La unitat d'interès és la persona, mentre que el registre conté expedients.
+
+      Cal identificar les persones i comptar cadascuna una sola vegada, sempre que hagi rebut alguna prestació dins del període de referència.
+
+      Comptar expedients com si fossin persones sobrerepresentaria qui té més d'un expedient.
+    revisio: revisada
+
+  - id: E08-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Qualitat de l'enllaç
+    origen: |-
+      apunts: q:especifica8-qualitat
+    enunciat: |-
+      Un procediment accepta 900 enllaços, dels quals 810 són correctes.
+
+      Una validació determina que existien 1.000 coincidències reals.
+
+      Quines són la precisió i la sensibilitat de l'enllaç?
+    opcions:
+      - |-
+        Precisió del 81% i sensibilitat del 81%.
+      - |-
+        Precisió del 90% i sensibilitat del 90%.
+      - |-
+        Precisió del 90% i sensibilitat del 81%.
+      - |-
+        Precisió del 81% i sensibilitat del 90%.
+    correcta: C
+    explicacio: |-
+      La precisió és la proporció d'enllaços acceptats que són correctes:
+
+      \[ \operatorname{Precisió} = \frac{810}{900} = 0{,}90 = 90\%. \]
+
+      La sensibilitat és la proporció de coincidències reals recuperades:
+
+      \[ \operatorname{Sensibilitat} = \frac{810}{1.000} = 0{,}81 = 81\%. \]
+
+      S'han acceptat 90 falsos enllaços i s'han deixat de recuperar 190 coincidències reals.
+    revisio: revisada
+
+  - id: E08-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Cobertura i positivitat
+    origen: |-
+      apunts: q:especifica8-positivitat
+    enunciat: |-
+      Una mostra voluntària no conté cap persona de 80 anys o més, tot i que aquest grup representa el 8% de la població.
+
+      Què implica per a l'ajust mitjançant pesos?
+    opcions:
+      - |-
+        No es pot representar directament aquest grup amb pesos finits; cal una altra font o extrapolació explícita.
+      - |-
+        N'hi ha prou amb augmentar els pesos de les persones més joves fins a assolir el total poblacional.
+      - |-
+        El calibratge per sexe garanteix corregir també aquesta manca de cobertura per edat.
+      - |-
+        El problema desapareix si la mostra té més de 10.000 observacions.
+    correcta: A
+    explicacio: |-
+      Un pes finit aplicat a un conjunt buit d'observacions no pot generar informació del grup absent.
+
+      Cal incorporar una altra font, ampliar la recollida o fer una extrapolació amb supòsits explícits.
+
+      L'absència observada del grup pot ser un problema de suport mostral; si deriva d'una impossibilitat de participar, també viola la positivitat poblacional.
+
+      Augmentar la grandària en altres grups o calibrar només per sexe no resol aquesta manca.
+    revisio: revisada
+
+  - id: E08-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Ponderació inversa
+    origen: |-
+      apunts: q:especifica8-ipw
+    enunciat: |-
+      Per il·lustrar un estimador normalitzat de ponderació inversa, es consideren dos registres amb
+
+      \[ Y_1=10,\qquad Y_2=30, \]
+
+      i propensions estimades de participació de $0{,}5$ i $0{,}25$, respectivament.
+
+      Quin resultat s'obté?
+    opcions:
+      - |-
+        140.
+      - |-
+        17,5.
+      - |-
+        23,33.
+      - |-
+        20.
+    correcta: C
+    explicacio: |-
+      Els pesos inversos són:
+
+      \[ w_1=\frac{1}{0{,}5}=2, \qquad w_2=\frac{1}{0{,}25}=4. \]
+
+      L'estimador normalitzat és:
+
+      \[ \hat{\mu}_{IPW} = \frac{2\cdot10+4\cdot30}{2+4} = \frac{140}{6} = \frac{70}{3} \approx23{,}33. \]
+
+      El registre amb menor propensió rep més pes. El valor 140 és el numerador, no la mitjana normalitzada, i 20 és la mitjana sense ponderar.
+    revisio: revisada
+
+  - id: E08-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Calibratge i validació
+    origen: |-
+      apunts: q:especifica8-calibratge
+    enunciat: |-
+      Una mostra no probabilística es calibra perquè reprodueixi exactament els totals de sexe, edat i educació.
+
+      Després es presenta aquesta coincidència com a prova que les estimacions d'opinió política no tenen biaix.
+
+      Quina valoració és adequada?
+    opcions:
+      - |-
+        La coincidència és una propietat imposada pel calibratge i no constitueix una validació independent de les opinions estimades.
+      - |-
+        La coincidència converteix els pesos estimats en probabilitats d'inclusió conegudes pel disseny.
+      - |-
+        La coincidència garanteix absència de selecció per interès polític dins de cada perfil demogràfic.
+      - |-
+        La coincidència garanteix que qualsevol interval calculat amb aquests pesos tingui cobertura nominal.
+    correcta: A
+    explicacio: |-
+      El calibratge imposa l'equilibri en les variables i els totals seleccionats. Reproduir-los és una propietat del procediment, no una validació independent.
+
+      Pot continuar existint selecció per interès polític dins dels perfils demogràfics.
+
+      Cal contrastar altres variables, examinar els pesos i valorar la sensibilitat als supòsits i als models.
+
+      Els pesos estimats no es converteixen en probabilitats d'inclusió conegudes pel disseny, ni garanteixen per si sols la cobertura dels intervals.
+    revisio: revisada
+
+  - id: E08-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Fonts administratives
+    enunciat: |-
+      Quina és la finalitat inicial de les fonts administratives?
+    opcions:
+      - |-
+        Produir estadístiques oficials amb conceptes harmonitzats.
+      - |-
+        Substituir les enquestes per reduir la càrrega dels informants.
+      - |-
+        Gestionar drets, obligacions, prestacions o serveis.
+      - |-
+        Construir marcs mostrals per a les oficines estadístiques.
+    correcta: C
+    explicacio: |-
+      Les fonts administratives recullen informació per gestionar drets, obligacions, prestacions o serveis. La seva finalitat inicial no és necessàriament estadística.
+
+      L'aprofitament estadístic consisteix a transformar aquesta informació en dades adequades per descriure una població i estimar-ne característiques.
+    referencia: |-
+      Fonts administratives i ús estadístic
+    revisio: revisada
+
+  - id: E08-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Avantatges de les fonts administratives
+    enunciat: |-
+      Quina afirmació sobre els avantatges de les fonts administratives és correcta?
+    opcions:
+      - |-
+        Poden reduir la càrrega dels informants i facilitar seguiments longitudinals.
+      - |-
+        Eliminen tots els costos, perquè la informació ja està recollida.
+      - |-
+        Garanteixen que els conceptes coincideixin amb els estadístics.
+      - |-
+        Fan innecessaris els controls de qualitat de la informació rebuda.
+    correcta: A
+    explicacio: |-
+      Les fonts administratives poden reduir la càrrega dels informants, evitar recollides duplicades, proporcionar informació detallada territorialment i temporalment, facilitar seguiments longitudinals i millorar marcs, estratificació, estimació i validació d'enquestes.
+
+      Tanmateix, l'estalvi en recollida no elimina els costos d'accés, preparació, integració i manteniment, i les regles administratives poden no coincidir amb els conceptes estadístics.
+    referencia: |-
+      Avantatges
+    revisio: revisada
+
+  - id: E08-013
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Limitacions de les fonts administratives
+    enunciat: |-
+      Quina afirmació il·lustra una limitació de les fonts administratives per a l'ús estadístic?
+    opcions:
+      - |-
+        Proporcionen informació amb un detall territorial que les enquestes no assoleixen.
+      - |-
+        Eviten recollir de nou dades que l'Administració ja té.
+      - |-
+        Permeten millorar l'estratificació i el calibratge de les enquestes.
+      - |-
+        La inscripció com a demandant d'ocupació no equival a la definició estadística d'atur.
+    correcta: D
+    explicacio: |-
+      La informació administrativa respon a regles administratives que poden no coincidir amb els conceptes estadístics. La inscripció com a demandant d'ocupació n'és un exemple.
+
+      També hi pot haver unitats no registrades o registrades amb retard, duplicacions, baixes no actualitzades, errors, canvis de definició i incentius per declarar de manera incompleta o estratègica. Les altres opcions són avantatges de les fonts administratives, no limitacions.
+    referencia: |-
+      Limitacions
+    revisio: revisada
+
+  - id: E08-014
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Referències temporals dels registres
+    enunciat: |-
+      Dues extraccions del mateix registre, fetes en dates diferents, donen recomptes diferents per al mateix període estadístic. Quina explicació és coherent amb el temari?
+    opcions:
+      - |-
+        Una de les dues extraccions és errònia, perquè el període estadístic és el mateix.
+      - |-
+        Cal distingir la data del fet, la de registre, la d'actualització i la d'extracció.
+      - |-
+        La data d'extracció determina el període estadístic al qual s'assigna cada fet.
+      - |-
+        Les diferències indiquen duplicacions al registre que cal eliminar.
+    correcta: B
+    explicacio: |-
+      Cal distingir la data en què es produeix el fet, la de declaració o registre, la d'actualització i la d'extracció. El període estadístic depèn de la data del fet, no de la d'extracció.
+
+      Una fotografia del registre pot diferir segons el moment d'extracció, encara que es refereixi al mateix període estadístic: per exemple, per declaracions tardanes o actualitzacions posteriors.
+    referencia: |-
+      Unitats i referències
+    revisio: revisada
+
+  - id: E08-015
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Normalització de la captura
+    enunciat: |-
+      En la captura normalitzada de registres, quina pràctica és adequada?
+    opcions:
+      - |-
+        Utilitzar un únic codi per a zero, desconegut i no aplicable.
+      - |-
+        Obligar a introduir un valor qualsevol perquè cap camp obligatori quedi buit.
+      - |-
+        Distingir zero, desconegut, no aplicable i informació no recollida.
+      - |-
+        Acceptar qualsevol format de data per facilitar l'entrada.
+    correcta: C
+    explicacio: |-
+      Cal distingir zero, desconegut, no aplicable i informació no recollida: un únic codi per a totes aquestes situacions dificulta la interpretació posterior.
+
+      Els controls d'entrada poden impedir valors impossibles o demanar confirmar valors improbables, però no han de forçar dades fictícies per completar camps obligatoris. La normalització també fixa formats comuns de dates i identificadors.
+    referencia: |-
+      Normalització de la captura
+    revisio: revisada
+
+  - id: E08-016
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Acords amb el productor de la font
+    enunciat: |-
+      Quina afirmació sobre la relació amb el responsable d'una font administrativa és correcta?
+    opcions:
+      - |-
+        Un cop rebudes les dades, l'oficina estadística no necessita comunicar incidències al productor.
+      - |-
+        L'accés estadístic justifica rebre totes les variables disponibles, encara que no siguin necessàries.
+      - |-
+        L'oficina estadística no ha d'intervenir en el disseny ni en la modificació del registre.
+      - |-
+        Cal acordar contingut, periodicitat, formats, canals segurs, versions, controls i comunicació d'incidències.
+    correcta: D
+    explicacio: |-
+      L'ús estadístic requereix una relació estable amb el responsable de la font, amb acords sobre contingut, periodicitat, formats, canals segurs, versions, controls i comunicació d'incidències.
+
+      Quan sigui possible, convé participar en el disseny o modificació del registre per preservar-ne la utilitat estadística. L'accés ha de respectar la base jurídica, la finalitat autoritzada, la minimització i la confidencialitat.
+    referencia: |-
+      Acords amb el productor
+    revisio: revisada
+
+  - id: E08-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Controls de recepció
+    enunciat: |-
+      Quin conjunt de controls s'ha d'aplicar a cada lliurament d'una font administrativa?
+    opcions:
+      - |-
+        Estructura i formats, cobertura, unicitat de claus, integritat entre taules, absents i canvis respecte del lliurament anterior.
+      - |-
+        El nombre de registres i la cobertura, perquè la resta ja l'ha validat el productor.
+      - |-
+        Els valors absents i les incoherències, que s'han d'imputar abans d'emmagatzemar el lliurament.
+      - |-
+        L'estructura i els formats, i substituir les dades originals per la versió depurada.
+    correcta: A
+    explicacio: |-
+      Cada lliurament ha de passar controls d'estructura i formats, nombre de registres i cobertura, unicitat de claus, integritat entre taules relacionades, valors absents i incoherències, i canvis respecte de lliuraments anteriors.
+
+      Cal conservar la traçabilitat (font, data, versió, transformacions i correccions) i distingir les dades originals de les versions depurades i integrades: no s'han de sobreescriure.
+    referencia: |-
+      Controls de recepció
+    revisio: revisada
+
+  - id: E08-018
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sistema de registres estadístics
+    enunciat: |-
+      Quina afirmació sobre el sistema de registres estadístics és correcta?
+    opcions:
+      - |-
+        Els registres base s'organitzen al voltant de les variables d'interès, no de les unitats.
+      - |-
+        A Catalunya, el padró municipal és la font bàsica del Registre de població de Catalunya, que gestiona l'Idescat.
+      - |-
+        Un cens basat en registres s'ha de completar amb una recollida directa exhaustiva.
+      - |-
+        A Catalunya, el Registre de població el gestiona cada ajuntament a partir del seu padró.
+    correcta: B
+    explicacio: |-
+      Moltes oficines estadístiques organitzen les fonts al voltant de registres base de les unitats principals: població, empreses o establiments i edificis o habitatges. A Catalunya, el padró municipal és la font bàsica del Registre de població de Catalunya, gestionat per l'Idescat (no pels ajuntaments) amb finalitats estadístiques.
+
+      Els registres base proporcionen identificadors i marcs als quals s'enllacen altres fonts. Quan el sistema és prou complet, es pot elaborar un cens basat en registres, amb poca o cap recollida directa.
+    referencia: |-
+      Sistema de registres estadístics
+    revisio: revisada
+
+  - id: E08-019
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Enllaç de registres i fusió estadística
+    enunciat: |-
+      Quina diferència hi ha entre l'enllaç de registres i la fusió estadística?
+    opcions:
+      - |-
+        L'enllaç associa casos similars; la fusió busca les mateixes unitats.
+      - |-
+        L'enllaç només es pot fer amb enquestes; la fusió, només amb registres administratius.
+      - |-
+        No hi ha cap diferència: són dos noms del mateix procediment.
+      - |-
+        L'enllaç busca les mateixes unitats en diverses fonts; la fusió associa informació de casos similars.
+    correcta: D
+    explicacio: |-
+      L'enllaç de registres busca les mateixes unitats en fonts diferents. La fusió estadística associa informació de casos similars quan les fonts no comparteixen unitats, però sí variables comunes.
+    referencia: |-
+      Integració de fonts
+    revisio: revisada
+
+  - id: E08-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Harmonització prèvia
+    enunciat: |-
+      Abans d'enllaçar dues fonts, quina afirmació sobre la harmonització és correcta?
+    opcions:
+      - |-
+        Canviar el nom d'una variable perquè coincideixi en les dues fonts n'harmonitza el significat.
+      - |-
+        Les taules de correspondència entre classificacions són sempre unívoques i sense pèrdua de detall.
+      - |-
+        Cal fer compatibles poblacions, unitats, definicions, classificacions, unitats de mesura, períodes i àmbits territorials.
+      - |-
+        La renda bruta i la renda disponible es poden tractar com a equivalents.
+    correcta: C
+    explicacio: |-
+      Abans d'enllaçar cal fer compatibles poblacions i unitats estadístiques, definicions de variables, classificacions i codificacions, unitats monetàries o de mesura, i períodes i àmbits territorials.
+
+      Canviar el nom d'una variable no harmonitza el seu significat: la renda bruta i la renda disponible no són equivalents. Una correspondència entre classificacions pot no ser unívoca i comportar pèrdua de detall.
+    referencia: |-
+      Harmonització prèvia
+    revisio: revisada
+
+  - id: E08-021
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pseudonimització i enllaç
+    enunciat: |-
+      Per enllaçar dues fonts, es substitueix el número d'identificació de cada persona pel seu resum criptogràfic (hash). Quina afirmació és correcta?
+    opcions:
+      - |-
+        Permet l'enllaç sense compartir l'identificador, però no anonimitza; si l'identificador és previsible, el simple resum és insuficient.
+      - |-
+        Les dades queden anonimitzades, perquè un resum criptogràfic no es pot invertir matemàticament.
+      - |-
+        Permet l'enllaç i anonimitza les dades, sempre que s'utilitzi una funció de resum robusta.
+      - |-
+        Impedeix enllaçar les fonts, perquè el resum canvia encara que l'identificador coincideixi.
+    correcta: A
+    explicacio: |-
+      Un pseudònim pot permetre l'enllaç sense compartir l'identificador original (el mateix identificador dona el mateix resum), però no implica anonimització.
+
+      El simple resum criptogràfic d'un identificador previsible no garanteix una protecció suficient, per robusta que sigui la funció: es poden calcular els resums de tots els identificadors possibles i comparar-los.
+    referencia: |-
+      Identificadors
+    revisio: revisada
+
+  - id: E08-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Enllaç determinista
+    enunciat: |-
+      Quina afirmació sobre l'enllaç determinista és correcta?
+    opcions:
+      - |-
+        Valora l'evidència de cada parella mitjançant una ràtio de versemblances.
+      - |-
+        És transparent i eficient, però una regla estricta pot perdre coincidències amb errors o dades incompletes.
+      - |-
+        Només admet un identificador comú; no pot combinar camps com el nom i la data.
+      - |-
+        Accepta parelles amb discrepàncies menors si la probabilitat d'enllaç és prou alta.
+    correcta: B
+    explicacio: |-
+      L'enllaç determinista aplica regles explícites, com la coincidència exacta d'un identificador comú, o combina camps com la data de naixement, el nom normalitzat i l'adreça. És transparent i eficient, però una regla estricta pot perdre coincidències reals amb errors o dades incompletes.
+
+      La ràtio de versemblances i les probabilitats d'enllaç són pròpies de l'enllaç probabilístic.
+    referencia: |-
+      Enllaç determinista
+    revisio: revisada
+
+  - id: E08-023
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Informativitat dels acords
+    enunciat: |-
+      En l'enllaç probabilístic, per què coincidir en un cognom molt rar pot aportar més evidència que coincidir en un cognom molt freqüent?
+    opcions:
+      - |-
+        Perquè els cognoms rars tenen menys errors d'escriptura.
+      - |-
+        Perquè la ràtio de Fellegi–Sunter només utilitza la probabilitat d'acord entre coincidències reals.
+      - |-
+        Perquè un acord és més informatiu com menys probable és entre unitats diferents.
+      - |-
+        Perquè els cognoms freqüents s'exclouen del bloqueig.
+    correcta: C
+    explicacio: |-
+      La ràtio
+
+      \[ \Lambda(\gamma)=\frac{P(\gamma\mid M)}{P(\gamma\mid U)} \]
+
+      creix quan el denominador és petit. Un acord és més informatiu si és poc probable entre unitats diferents ($U$): dues persones diferents rarament comparteixen un cognom rar, però sovint comparteixen un cognom freqüent.
+    referencia: |-
+      Enllaç probabilístic
+    revisio: revisada
+
+  - id: E08-024
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tipus de relació en l'enllaç
+    enunciat: |-
+      Es vol enllaçar un fitxer de persones amb un fitxer d'episodis laborals. Quin tipus de relació s'espera?
+    opcions:
+      - |-
+        Un-a-un, com en l'enllaç de dos registres de persones.
+      - |-
+        Cap relació, perquè les unitats són diferents.
+      - |-
+        Molts-a-un: diverses persones per a cada episodi.
+      - |-
+        Un-a-molts: cada persona pot tenir diversos episodis.
+    correcta: D
+    explicacio: |-
+      Cal definir si la relació esperada és un-a-un, un-a-molts o molts-a-molts. Una persona pot tenir diversos episodis laborals, de manera que la relació és un-a-molts.
+
+      Enllaçar persones amb episodis laborals no és el mateix que enllaçar dos registres de persones, on s'espera una relació un-a-un.
+    referencia: |-
+      Bloqueig i restriccions
+    revisio: revisada
+
+  - id: E08-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Errors d'enllaç
+    enunciat: |-
+      Quina afirmació sobre els errors d'enllaç és correcta?
+    opcions:
+      - |-
+        Una taxa d'enllaç elevada garanteix pocs falsos enllaços si els criteris són estrictes.
+      - |-
+        Els enllaços perduts poden generar selecció, i els falsos enllaços poden atribuir característiques incorrectes.
+      - |-
+        Els enllaços perduts només redueixen la mida de la mostra enllaçada, sense introduir selecció.
+      - |-
+        Els falsos enllaços redueixen la mida de la mostra enllaçada, però no n'esbiaixen els resultats.
+    correcta: B
+    explicacio: |-
+      Un fals enllaç uneix registres de dues unitats diferents i pot atribuir característiques incorrectes. Un enllaç perdut deixa sense unir registres de la mateixa unitat i pot generar selecció entre els casos analitzables, perquè la qualitat de l'enllaç pot variar per origen, edat, mobilitat residencial o altres característiques.
+
+      Una taxa elevada d'enllaç no garanteix una taxa baixa de falsos enllaços.
+    referencia: |-
+      Errors d'enllaç
+    revisio: revisada
+
+  - id: E08-026
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Resolució de discrepàncies
+    enunciat: |-
+      Dues fonts enllaçades donen valors diferents per a una mateixa variable. Com s'ha de resoldre?
+    opcions:
+      - |-
+        Amb una regla documentada (qualitat, proximitat temporal o adequació conceptual), conservant la procedència.
+      - |-
+        Escollint el valor més recent, perquè reflecteix la situació actual de la unitat.
+      - |-
+        Donant prioritat a la font amb més registres, per a totes les variables.
+      - |-
+        Calculant la mitjana dels dos valors, perquè redueix l'error de mesura.
+    correcta: A
+    explicacio: |-
+      Quan dues fonts discrepen, cal una regla documentada: prioritat segons qualitat, proximitat temporal o adequació conceptual, que pot ser diferent per a cada variable. No sempre és correcte escollir el valor més recent ni donar prioritat a la mateixa font.
+
+      Cal conservar la procedència i distingir valors observats, derivats i imputats.
+    referencia: |-
+      Resolució de discrepàncies
+    revisio: revisada
+
+  - id: E08-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fusió estadística i independència condicional
+    enunciat: |-
+      Una font observa $(X,Y)$ i una altra $(X,Z)$, sense unitats comunes. Quina afirmació sobre la fusió estadística és correcta?
+    opcions:
+      - |-
+        La distribució conjunta de $(Y,Z)$ queda identificada automàticament per les variables comunes $X$.
+      - |-
+        La independència condicional $Y\perp Z\mid X$ es pot contrastar sempre amb aquestes dues fonts.
+      - |-
+        Supòsits com $Y\perp Z\mid X$ poden permetre la fusió, però són forts i no sempre contrastables.
+      - |-
+        La fusió és vàlida si les variables comunes $X$ tenen la mateixa distribució en les dues fonts.
+    correcta: C
+    explicacio: |-
+      Si una font observa $(X,Y)$ i una altra $(X,Z)$, la distribució conjunta de $(Y,Z)$ no queda identificada automàticament. Que $X$ es distribueixi igual en les dues fonts és convenient, però no hi afegeix informació sobre la relació entre $Y$ i $Z$.
+
+      Supòsits com la independència condicional $Y\perp Z\mid X$ poden permetre la fusió, però són forts i no sempre contrastables, perquè cap font observa $Y$ i $Z$ conjuntament.
+    referencia: |-
+      Fusió estadística
+    revisio: revisada
+
+  - id: E08-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Mostra probabilística i no probabilística
+    enunciat: |-
+      Què caracteritza una mostra probabilística?
+    opcions:
+      - |-
+        Que té un nombre molt gran d'observacions.
+      - |-
+        Que les persones participen voluntàriament a través d'una plataforma.
+      - |-
+        Que es construeix per quotes d'edat i sexe.
+      - |-
+        Que la selecció segueix un disseny amb probabilitats d'inclusió conegudes i positives per a les unitats de la població coberta.
+    correcta: D
+    explicacio: |-
+      En una mostra probabilística, la selecció segueix un disseny amb probabilitats d'inclusió conegudes i positives per a les unitats de la població coberta.
+
+      En una mostra no probabilística, el mecanisme de participació no és conegut pel disseny: voluntariat, quotes, plataformes o registres digitals. Tenir moltes observacions no resol automàticament el biaix de selecció.
+    referencia: |-
+      Diferència fonamental
+    revisio: revisada
+
+  - id: E08-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ponderació per propensió
+    enunciat: |-
+      Es concatenen una mostra probabilística $A$ i una mostra no probabilística $B$ i s'estima, en el fitxer $A+B$, la probabilitat de pertànyer a $B$. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Equival a la probabilitat poblacional de participació en $B$, perquè $A$ és probabilística.
+      - |-
+        Cal tenir en compte el disseny de $A$; els pesos són estimats i les propensions petites poden generar pesos extrems.
+      - |-
+        Els pesos resultants són probabilitats d'inclusió conegudes, com en un disseny probabilístic.
+      - |-
+        Com més petita és la propensió estimada, menys pes rep el perfil en l'estimació.
+    correcta: B
+    explicacio: |-
+      La ponderació per propensió dona més pes als perfils menys propensos a aparèixer a $B$. La probabilitat de pertànyer a $B$ dins del fitxer concatenat no equival automàticament a la probabilitat poblacional de participació: cal tenir en compte el disseny de $A$.
+
+      Els pesos continuen essent estimats, no probabilitats conegudes pel disseny, i les propensions molt petites poden generar pesos extrems i estimacions inestables.
+    referencia: |-
+      Ponderació per propensió
+    revisio: revisada
+
+  - id: E08-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Imputació massiva
+    enunciat: |-
+      En la imputació massiva per combinar una mostra probabilística $A$ i una mostra no probabilística $B$, quin paper té cada mostra?
+    opcions:
+      - |-
+        $B$ aporta la relació entre auxiliars i resultat; $A$, la distribució de referència i els pesos per agregar.
+      - |-
+        $A$ aporta la relació entre auxiliars i resultat; $B$, la distribució de referència i els pesos.
+      - |-
+        Totes dues aporten el resultat $Y$, i se'n fa la mitjana ponderada per la mida de cada mostra.
+      - |-
+        $B$ aporta les prediccions, que s'agreguen amb pesos de propensió estimats en $A+B$.
+    correcta: A
+    explicacio: |-
+      La imputació massiva aprèn en $B$ una relació entre les auxiliars i el resultat (A no observa $Y$), en prediu el valor per a les unitats de $A$ i agrega les prediccions amb els pesos de disseny de $A$. Els pesos de propensió pertanyen a un altre mètode.
+
+      Cal que aquesta relació es pugui transportar a la població, amb suport suficient i un model adequat.
+    referencia: |-
+      Imputació massiva
+    revisio: revisada
+
+  - id: E08-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Conceptes administratius i estadístics
+    enunciat: |-
+      Un informe utilitza el nombre de persones inscrites com a demandants d'ocupació com a xifra d'atur, sense cap ajust. Quin problema principal té aquest ús?
+    opcions:
+      - |-
+        Un error de mostreig, perquè el registre no és una mostra.
+      - |-
+        La definició administrativa no coincideix necessàriament amb la definició estadística d'atur.
+      - |-
+        Un problema de bloqueig en l'enllaç de fitxers.
+      - |-
+        Cap problema, perquè les dues xifres mesuren el mateix concepte.
+    correcta: B
+    explicacio: |-
+      La informació administrativa respon a regles administratives que poden no coincidir amb els conceptes estadístics. Estar inscrit en un registre de demandants d'ocupació no equival necessàriament a complir la definició estadística d'atur.
+
+      Un registre administratiu no és automàticament un registre estadístic: cal adaptar unitats, conceptes, referències temporals i controls de qualitat.
+    referencia: |-
+      Limitacions
+    revisio: revisada
+
+  - id: E08-032
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Canvis normatius i registres
+    enunciat: |-
+      Una modificació legal amplia els requisits d'accés a una prestació. L'any següent, el nombre de persones beneficiàries registrades augmenta un 30%.
+
+      Quina interpretació és més prudent?
+    opcions:
+      - |-
+        El fenomen que la prestació vol atendre ha augmentat un 30%.
+      - |-
+        L'augment es deu a duplicacions al registre, que cal depurar abans d'interpretar-lo.
+      - |-
+        Cal tractar-ho com una ruptura de sèrie i deixar d'utilitzar el registre.
+      - |-
+        Part de l'augment pot respondre al canvi normatiu, no a un augment equivalent del fenomen.
+    correcta: D
+    explicacio: |-
+      Una modificació legal pot augmentar el nombre de persones registrades sense que augmenti en la mateixa mesura el fenomen real.
+
+      Els canvis de definició o procediment són una limitació de les fonts administratives. Cal documentar-los i tenir-los en compte en interpretar les sèries, no necessàriament descartar la font ni atribuir-ho a duplicacions.
+    referencia: |-
+      Limitacions
+    revisio: revisada
+
+  - id: E08-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Codificació de valors absents
+    enunciat: |-
+      En un registre, el camp d'ingressos té el valor 0 tant per a les persones sense ingressos com per a aquelles de qui es desconeixen. Quina mesura és adequada?
+    opcions:
+      - |-
+        Utilitzar codis diferents per a zero, desconegut, no aplicable i no recollit.
+      - |-
+        Imputar per la mitjana tots els valors 0.
+      - |-
+        Eliminar el camp d'ingressos del registre.
+      - |-
+        Mantenir el codi únic, perquè simplifica la captura.
+    correcta: A
+    explicacio: |-
+      Cal distingir zero, desconegut, no aplicable i informació no recollida. Un únic codi per a totes aquestes situacions dificulta la interpretació posterior: no es pot saber quines persones no tenen ingressos i quines tenen un valor desconegut.
+    referencia: |-
+      Normalització de la captura
+    revisio: revisada
+
+  - id: E08-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Controls de recepció
+    enunciat: |-
+      Un lliurament mensual d'una font administrativa conté un 20% menys de registres que el mes anterior, sense cap canvi normatiu conegut.
+
+      Quina actuació és adequada?
+    opcions:
+      - |-
+        Publicar els resultats, perquè el productor ja ha validat les dades.
+      - |-
+        Multiplicar els registres per 1,25 per recuperar el nivell anterior.
+      - |-
+        Investigar la causa amb el productor abans d'utilitzar el lliurament, i documentar-ho.
+      - |-
+        Substituir el lliurament pel del mes anterior sense indicar-ho.
+    correcta: C
+    explicacio: |-
+      Els controls de recepció inclouen el nombre de registres i la cobertura i els canvis respecte de lliuraments anteriors. Una caiguda inesperada pot indicar un problema d'extracció, de cobertura o de procediment.
+
+      La relació estable amb el productor inclou la comunicació d'incidències, i cal conservar la traçabilitat de qualsevol correcció.
+    referencia: |-
+      Controls de recepció
+    revisio: revisada
+
+  - id: E08-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Unicitat de claus
+    enunciat: |-
+      Un fitxer de persones té 12.000 registres, però només 11.700 identificadors diferents. Què indica el control d'unicitat de claus?
+    opcions:
+      - |-
+        Que falten 300 persones de la població objectiu al fitxer.
+      - |-
+        Que hi ha 300 registres més que identificadors, que cal investigar abans de comptar persones.
+      - |-
+        Que s'han d'eliminar els 300 registres repetits més antics.
+      - |-
+        Que hi ha 300 identificadors absents que cal imputar.
+    correcta: B
+    explicacio: |-
+      Hi ha $12000-11700=300$ registres més que identificadors diferents. Poden ser duplicacions, diversos expedients d'una mateixa persona o errors d'identificador.
+
+      Cal investigar-ne la causa: comptar registres com si fossin persones produeix errors de multiplicitat, però eliminar-los amb una regla fixa (per exemple, els més antics) sense investigar també pot ser un error.
+    referencia: |-
+      Controls de recepció
+    revisio: revisada
+
+  - id: E08-036
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Falsos enllaços i enllaços perduts
+    enunciat: |-
+      Un procediment d'enllaç accepta 1.200 parelles, de les quals 1.080 són correctes. Una validació indica que hi havia 1.350 coincidències reals.
+
+      Quants falsos enllaços s'han acceptat i quantes coincidències reals s'han perdut?
+    opcions:
+      - |-
+        120 falsos enllaços i 270 enllaços perduts.
+      - |-
+        270 falsos enllaços i 120 enllaços perduts.
+      - |-
+        120 falsos enllaços i 150 enllaços perduts.
+      - |-
+        150 falsos enllaços i 270 enllaços perduts.
+    correcta: A
+    explicacio: |-
+      \[ \text{falsos enllaços}=1200-1080=120, \qquad \text{enllaços perduts}=1350-1080=270. \]
+
+      La precisió és $1080/1200=90\%$ i la sensibilitat, $1080/1350=80\%$. La diferència $1350-1200=150$ no compta els enllaços perduts, perquè entre els acceptats hi ha falsos enllaços.
+    referencia: |-
+      Avaluació de l'enllaç
+    revisio: revisada
+
+  - id: E08-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ràtio de Fellegi–Sunter
+    enunciat: |-
+      Per al camp cognom, la probabilitat d'acord és 0,95 entre coincidències reals i 0,01 entre unitats diferents. Per al camp sexe, és 0,98 i 0,50, respectivament.
+
+      Quina és la ràtio $P(\gamma\mid M)/P(\gamma\mid U)$ d'un acord en el cognom, i quin camp aporta més evidència quan hi ha acord?
+    opcions:
+      - |-
+        0,0105; el sexe.
+      - |-
+        1,96; el sexe.
+      - |-
+        0,94; el cognom.
+      - |-
+        95; el cognom.
+    correcta: D
+    explicacio: |-
+      \[ \Lambda_{\text{cognom}}=\frac{0{,}95}{0{,}01}=95, \qquad \Lambda_{\text{sexe}}=\frac{0{,}98}{0{,}50}=1{,}96. \]
+
+      L'acord en el cognom aporta molta més evidència, perquè és poc probable entre unitats diferents. L'acord en el sexe és molt freqüent fins i tot entre persones diferents.
+    referencia: |-
+      Enllaç probabilístic
+    revisio: revisada
+
+  - id: E08-038
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ràtio conjunta de diversos camps
+    enunciat: |-
+      Dos registres coincideixen en la data de naixement i en el municipi. Per a la data, $P(\text{acord}\mid M)=0{,}9$ i $P(\text{acord}\mid U)=0{,}05$; per al municipi, $0{,}8$ i $0{,}1$.
+
+      Suposant independència condicional dels camps (supòsit habitual del model de Fellegi–Sunter), quina és la ràtio del patró conjunt?
+    opcions:
+      - |-
+        26.
+      - |-
+        0,72.
+      - |-
+        144.
+      - |-
+        9.
+    correcta: C
+    explicacio: |-
+      Amb independència condicional, les probabilitats del patró es multipliquen en el numerador i en el denominador:
+
+      \[ \Lambda=\frac{0{,}9\cdot0{,}8}{0{,}05\cdot0{,}1}=\frac{0{,}72}{0{,}005}=18\cdot8=144. \]
+
+      Sumar les ràtios (18 + 8 = 26) és incorrecte; en escala logarítmica sí que se sumen els pesos de cada camp. 0,72 és només $P(\gamma\mid M)$.
+    referencia: |-
+      Enllaç probabilístic
+    revisio: revisada
+
+  - id: E08-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Bloqueig i nombre de comparacions
+    enunciat: |-
+      Es volen enllaçar dos fitxers de 10.000 registres cadascun. Es bloqueja per any de naixement, cosa que forma 50 blocs de 200 registres de cada fitxer.
+
+      Quantes parelles cal comparar amb el bloqueig?
+    opcions:
+      - |-
+        100.000.000.
+      - |-
+        2.000.000.
+      - |-
+        40.000.
+      - |-
+        20.000.
+    correcta: B
+    explicacio: |-
+      Sense bloqueig caldria comparar $10000\cdot10000=10^8$ parelles. Amb el bloqueig només es comparen les parelles del mateix bloc:
+
+      \[ 50\cdot(200\cdot200)=2000000. \]
+
+      El cost es redueix a una cinquantena part, però un error en l'any de naixement pot excloure l'enllaç correcte. Es poden fer diverses passades amb variables de bloqueig diferents.
+    referencia: |-
+      Bloqueig i restriccions
+    revisio: revisada
+
+  - id: E08-040
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fusió estadística aplicada
+    enunciat: |-
+      Una enquesta recull ingressos i edat; una altra, de persones diferents, recull despesa en cultura i edat. Es combinen assignant a cada persona de la primera la despesa d'una persona de la segona amb la mateixa edat.
+
+      Quin supòsit fa implícitament aquest procediment?
+    opcions:
+      - |-
+        Que les dues enquestes tenen les mateixes persones.
+      - |-
+        Que els ingressos i la despesa en cultura són independents de l'edat.
+      - |-
+        Que l'edat no està relacionada amb la despesa en cultura.
+      - |-
+        Que, a igual edat, els ingressos i la despesa en cultura són independents.
+    correcta: D
+    explicacio: |-
+      És una fusió estadística: les fonts no comparteixen unitats, però sí la variable comuna edat ($X$). La relació conjunta entre ingressos ($Y$) i despesa ($Z$) no queda identificada automàticament.
+
+      Assignar donants només per edat suposa $Y\perp Z\mid X$. Aquest supòsit és fort i no es pot contrastar amb aquestes dues fonts, perquè cap no observa ingressos i despesa conjuntament.
+    referencia: |-
+      Fusió estadística
+    revisio: revisada
+
+  - id: E08-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Totals de referència i incertesa
+    enunciat: |-
+      Una mostra no probabilística es calibra amb totals per edat estimats a partir d'una enquesta probabilística, i no amb totals censals.
+
+      Què cal tenir en compte en calcular la incertesa de les estimacions?
+    opcions:
+      - |-
+        Que els totals de referència tenen error mostral, i aquesta incertesa s'ha de considerar.
+      - |-
+        Que els totals estimats es poden tractar com a coneguts sense error.
+      - |-
+        Que el calibratge elimina tota la incertesa de les estimacions.
+      - |-
+        Que n'hi ha prou amb l'error estàndard convencional de la mostra no probabilística.
+    correcta: A
+    explicacio: |-
+      Cal distingir totals coneguts de manera pràcticament exhaustiva de totals estimats amb error mostral. La inferència ha de considerar, segons el procediment, la incertesa de les referències auxiliars, a més del disseny, l'estimació de models, la imputació i els errors d'enllaç.
+
+      Tractar pesos i prediccions estimats com si fossin coneguts pot infravalorar la incertesa.
+    referencia: |-
+      Informació extramostral; incertesa i sensibilitat
+    revisio: revisada
+
+  - id: E08-042
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ajust d'una mostra no probabilística
+    enunciat: |-
+      Segons una mostra probabilística de referència, el 30% de la població és jove i el 70% no ho és. En una mostra voluntària, el 60% són joves, amb una mitjana de 40 en la variable d'interès, i el 40% no ho són, amb una mitjana de 20.
+
+      Quina estimació s'obté en postestratificar la mostra voluntària per edat?
+    opcions:
+      - |-
+        32.
+      - |-
+        30.
+      - |-
+        26.
+      - |-
+        34.
+    correcta: C
+    explicacio: |-
+      Sense ajustar, $0{,}6\cdot40+0{,}4\cdot20=32$. Amb la composició de referència:
+
+      \[ 0{,}3\cdot40+0{,}7\cdot20=26. \]
+
+      L'ajust corregeix el desequilibri per edat, però no la selecció dins de cada grup d'edat (per exemple, per interès o competència digital).
+    referencia: |-
+      Calibratge i postestratificació
+    revisio: revisada
+
+  - id: E08-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Imputació massiva: càlcul
+    enunciat: |-
+      En una mostra no probabilística s'estima el model $\hat Y=10+2X$. La mostra probabilística $A$ té tres unitats, amb $X=1,2,4$ i pesos de disseny 100, 200 i 100.
+
+      Quina és l'estimació de la mitjana poblacional de $Y$ per imputació massiva?
+    opcions:
+      - |-
+        14,67.
+      - |-
+        14,5.
+      - |-
+        5.800.
+      - |-
+        15.
+    correcta: B
+    explicacio: |-
+      Les prediccions per a les unitats de $A$ són 12, 14 i 18. S'agreguen amb els pesos de $A$:
+
+      \[ \hat{\bar Y}=\frac{100\cdot12+200\cdot14+100\cdot18}{100+200+100}=\frac{5800}{400}=14{,}5. \]
+
+      14,67 és la mitjana no ponderada de les prediccions, i 5.800 és el total estimat, no la mitjana.
+    referencia: |-
+      Imputació massiva
+    revisio: revisada
+
+  - id: E08-044
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Grandària efectiva
+    enunciat: |-
+      Cinc observacions tenen pesos 1, 1, 1, 1 i 4. La grandària efectiva orientativa és
+
+      \[ n_{\mathrm{ef}}=\frac{\left(\sum_i w_i\right)^2}{\sum_i w_i^2}. \]
+
+      Quin valor pren en aquest cas?
+    opcions:
+      - |-
+        5.
+      - |-
+        8.
+      - |-
+        0,31.
+      - |-
+        3,2.
+    correcta: D
+    explicacio: |-
+      \[ \sum_i w_i=8, \qquad \sum_i w_i^2=4\cdot1+16=20, \qquad n_{\mathrm{ef}}=\frac{64}{20}=3{,}2. \]
+
+      La desigualtat dels pesos redueix la grandària efectiva per sota de les 5 observacions. Aquesta mesura no incorpora tots els efectes del disseny ni mesura el biaix de selecció.
+    referencia: |-
+      Pesos extrems i estabilització
+    revisio: revisada
+
+  - id: E08-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interpretació de la grandària efectiva
+    enunciat: |-
+      Després d'ajustar una mostra voluntària de 1.000 persones, la grandària efectiva $n_{\mathrm{ef}}$ és 400. Quina interpretació és correcta?
+    opcions:
+      - |-
+        Els pesos són molt desiguals i redueixen la precisió; $n_{\mathrm{ef}}$ no informa del biaix de selecció restant.
+      - |-
+        L'ajust ha reduït el biaix de selecció en un 60%, i la precisió equival a la de 400 persones.
+      - |-
+        600 persones han quedat excloses de l'estimació perquè han rebut pes nul.
+      - |-
+        Cal retallar els pesos, cosa que redueix la variància sense cap cost en biaix.
+    correcta: A
+    explicacio: |-
+      $n_{\mathrm{ef}}$ resumeix la desigualtat dels pesos: com més desiguals, menor és respecte de $n$, i menor és la precisió. No incorpora tots els efectes del disseny ni mesura el biaix de selecció.
+
+      Les restriccions o el retall de pesos poden reduir la variància, però introduir biaix o alterar les propietats del calibratge. Cap persona s'exclou: totes conserven el seu pes.
+    referencia: |-
+      Pesos extrems i estabilització
+    revisio: revisada
+
+  - id: E08-046
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Diagnòstics de l'ajust
+    enunciat: |-
+      Una mostra voluntària es calibra per edat, sexe i territori. Quin diagnòstic aporta una validació independent de l'ajust?
+    opcions:
+      - |-
+        Comprovar que els totals ponderats d'edat, sexe i territori coincideixen amb els imposats.
+      - |-
+        Comprovar que la suma de pesos és igual a la població.
+      - |-
+        Comparar amb una referència externa una variable que no s'ha utilitzat en el calibratge.
+      - |-
+        Comprovar que tots els pesos són positius.
+    correcta: C
+    explicacio: |-
+      És especialment útil validar amb variables no utilitzades en l'ajust i comparar amb referències externes.
+
+      Reproduir exactament els totals imposats pel calibratge és una propietat del procediment, no una validació independent.
+    referencia: |-
+      Diagnòstics
+    revisio: revisada
+
+  - id: E08-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Incertesa dels pesos estimats
+    enunciat: |-
+      Una analista calcula els errors estàndard d'una mostra ponderada per propensió tractant els pesos com si fossin probabilitats d'inclusió conegudes. Quina valoració és adequada?
+    opcions:
+      - |-
+        És correcte, perquè els pesos s'han calculat amb una mostra probabilística de referència.
+      - |-
+        És correcte, perquè els errors estàndard convencionals ja recullen el biaix per supòsits incorrectes.
+      - |-
+        Només cal corregir-ho si alguna propensió estimada és inferior a 0,01.
+      - |-
+        Pot infravalorar la incertesa: cal incorporar l'estimació de les propensions i fer anàlisis de sensibilitat.
+    correcta: D
+    explicacio: |-
+      Tractar pesos i prediccions estimats com si fossin coneguts pot infravalorar la incertesa. La inferència ha de considerar el disseny de la mostra probabilística i l'estimació de propensions i models, amb linealització, replicació, bootstrap o procediments basats en models.
+
+      Els errors estàndard convencionals no recullen necessàriament el biaix per supòsits incorrectes: cal complementar-los amb anàlisis de sensibilitat.
+    referencia: |-
+      Incertesa i sensibilitat
+    revisio: revisada
+
+  - id: E08-048
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Biaix de selecció en una enquesta digital
+    enunciat: |-
+      Una enquesta digital sobre serveis públics sobrerepresenta persones amb més competència digital. S'ajusta per edat. Quin efecte cal esperar?
+    opcions:
+      - |-
+        L'ajust per edat corregeix completament el biaix.
+      - |-
+        Pot reduir una part del desequilibri, però no les diferències de competència digital dins de cada grup d'edat.
+      - |-
+        L'ajust per edat augmenta necessàriament el biaix.
+      - |-
+        L'ajust és innecessari si la mostra és molt gran.
+    correcta: B
+    explicacio: |-
+      Ajustar per edat pot reduir una part del desequilibri, però no corregir diferències d'experiència digital dins de cada grup d'edat.
+
+      Una mostra molt gran pot tenir poca variància i mantenir un biaix important.
+    referencia: |-
+      Biaixos de selecció i cobertura
+    revisio: revisada
+
+  - id: E08-049
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concatenació de fitxers
+    enunciat: |-
+      Un equip concatena una mostra probabilística de 1.000 persones i una mostra voluntària de 20.000, i calcula la mitjana simple de totes les respostes. Quina valoració és adequada?
+    opcions:
+      - |-
+        No és una integració vàlida: ignora els pesos, la selecció i els possibles solapaments entre fonts.
+      - |-
+        És vàlida, perquè la mostra resultant és més gran.
+      - |-
+        És vàlida si les dues mostres mesuren la mateixa variable.
+      - |-
+        És vàlida perquè la mostra probabilística compensa la voluntària.
+    correcta: A
+    explicacio: |-
+      Concatenar fitxers i calcular una mitjana simple no constitueix una integració vàlida. La mostra voluntària dominaria el resultat i no es corregiria la selecció.
+
+      Si totes dues mostres observen $Y$, es poden construir estimadors compostos, i una unitat present en dues fonts no s'ha de comptar dues vegades sense una regla d'estimació justificada.
+    referencia: |-
+      Altres formes de combinació
+    revisio: revisada
+
+  - id: E08-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Selecció de variables auxiliars
+    enunciat: |-
+      Per ajustar una mostra voluntària de 800 persones, es proposa postestratificar creuant sis variables demogràfiques, cosa que genera 400 cel·les. La participació sembla dependre sobretot de l'interès pel tema.
+
+      Quina valoració és adequada?
+    opcions:
+      - |-
+        És adequat, perquè com més variables auxiliars s'incorporen, menys biaix queda.
+      - |-
+        Elimina el biaix de selecció si les variables demogràfiques són completes i fiables.
+      - |-
+        És adequat si després es retallen els pesos extrems que generin les cel·les petites.
+      - |-
+        Pot generar cel·les buides i pesos extrems, i les auxiliars demogràfiques poden no captar una selecció per interès.
+    correcta: C
+    explicacio: |-
+      No sempre ajuda incorporar moltes variables: pot generar cel·les buides, pesos extrems i models inestables. Amb 800 persones i 400 cel·les, moltes cel·les tindran molt poques observacions o cap; retallar pesos no ho resol.
+
+      Les auxiliars merament demogràfiques poden ser insuficients si la selecció depèn d'actituds o conductes no observades. Les auxiliars han d'estar relacionades amb la participació i/o amb el resultat.
+    referencia: |-
+      Selecció de variables auxiliars
+    revisio: revisada

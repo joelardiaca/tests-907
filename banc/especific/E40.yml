@@ -1,0 +1,270 @@
+# E40 · Educació, cultura i llengua · importat de preguntes_especific_34_50.tex
+tema: 40
+part: especific
+bloc: E3
+titol: |-
+  Educació, cultura i llengua
+preguntes:
+  - id: E40-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Nivell d'estudis assolit
+    origen: |-
+      apunts: q:especifica40-nivell
+    enunciat: |-
+      Una persona ha acabat el batxillerat i actualment cursa segon d'un grau universitari. Com s'ha de classificar el seu nivell d'estudis assolit?
+    opcions:
+      - |-
+        Educació universitària, perquè ja ha superat el primer curs.
+      - |-
+        Educació secundària postobligatòria, perquè encara no ha completat el grau.
+      - |-
+        Depèn del nombre de crèdits matriculats durant el curs.
+      - |-
+        Educació secundària obligatòria, fins que obtingui una titulació professional.
+    correcta: B
+    explicacio: |-
+      El nivell assolit correspon als estudis completats satisfactòriament. Cursar un grau universitari no implica haver assolit aquest nivell; en aquest cas, el nivell completat és el batxillerat.
+    revisio: pendent
+
+  - id: E40-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Finançament de l'ensenyament privat
+    origen: |-
+      apunts: q:especifica40-financament
+    enunciat: |-
+      Quina afirmació sobre l'Enquesta del finançament i la despesa de l'ensenyament privat és correcta?
+    opcions:
+      - |-
+        Estudia exclusivament els centres universitaris privats.
+      - |-
+        Permet estudiar els ingressos i les despeses dels centres, inclosos els recursos públics que reben.
+      - |-
+        La despesa per alumne equival a la quota mitjana pagada per les famílies.
+      - |-
+        Exclou els centres privats que reben finançament públic.
+    correcta: B
+    explicacio: |-
+      L'enquesta estudia el finançament i la despesa dels centres privats. La titularitat privada és compatible amb rebre recursos públics. La despesa per alumne no equival necessàriament a la quota pagada per les famílies.
+    revisio: pendent
+
+  - id: E40-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Èxit i rendiment universitari
+    origen: |-
+      apunts: q:especifica40-rendiment
+    enunciat: |-
+      Quina afirmació distingeix correctament la taxa d'èxit i la taxa de rendiment universitari?
+    opcions:
+      - |-
+        L'èxit relaciona els crèdits superats amb els presentats a avaluació; el rendiment, amb els matriculats.
+      - |-
+        L'èxit relaciona els crèdits presentats amb els matriculats; el rendiment, amb els superats.
+      - |-
+        L'èxit relaciona els titulats amb els matriculats; el rendiment, amb els estudiants de nou ingrés.
+      - |-
+        Totes dues tenen el mateix denominador i només difereixen en el període de referència.
+    correcta: A
+    explicacio: |-
+      Les dues taxes comparteixen el numerador, però tenen denominadors diferents:
+
+      \[ \text{Èxit} =\frac{\text{Crèdits superats}}{\text{Crèdits presentats}}\cdot100, \qquad \text{Rendiment} =\frac{\text{Crèdits superats}}{\text{Crèdits matriculats}}\cdot100. \]
+    revisio: pendent
+
+  - id: E40-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Cobertura de la inserció laboral
+    origen: |-
+      apunts: q:especifica40-insercio
+    enunciat: |-
+      En analitzar les dades d'inserció laboral basades en afiliacions a la Seguretat Social a Catalunya, què es pot afirmar sobre un graduat sense afiliació observada?
+    opcions:
+      - |-
+        Que encara no ha tingut cap feina des de la titulació.
+      - |-
+        Que no se'n pot determinar la situació laboral només amb aquesta absència, perquè podria treballar fora de l'àmbit cobert.
+      - |-
+        Que és inactiu, perquè no consta cap relació laboral.
+      - |-
+        Que està aturat, sempre que no continuï estudiant.
+    correcta: B
+    explicacio: |-
+      L'absència d'afiliació observada no permet classificar automàticament la persona com a aturada o inactiva. Pot treballar fora del territori o de la cobertura de la font.
+    revisio: pendent
+
+  - id: E40-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Coneixement i ús lingüístic
+    origen: |-
+      apunts: q:especifica40-llengua
+    enunciat: |-
+      Una persona declara que entén i parla català, però que utilitza més sovint el castellà. Quina interpretació és correcta?
+    opcions:
+      - |-
+        El català és necessàriament la seva llengua inicial.
+      - |-
+        El castellà és necessàriament la seva llengua d'identificació.
+      - |-
+        La informació és inconsistent: parlar una llengua implica utilitzar-la habitualment.
+      - |-
+        El coneixement d'una llengua i el seu ús habitual són dimensions diferents.
+    correcta: D
+    explicacio: |-
+      El coneixement mesura competències lingüístiques i l'ús habitual mesura la llengua emprada més sovint. Cap d'aquestes dues dades determina necessàriament la llengua inicial o d'identificació.
+    revisio: pendent
+
+  - id: E40-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Taxes d'escolarització
+    origen: |-
+      apunts: q:especifica40-escolaritzacio
+    enunciat: |-
+      Un nivell educatiu té 1.200 alumnes matriculats, dels quals 960 tenen l'edat teòrica corresponent. La població d'aquest grup d'edat és de 1.000 persones. Suposant una cobertura territorial coherent, quines són les taxes neta i bruta?
+    opcions:
+      - |-
+        Neta: 96%; bruta: 120%.
+      - |-
+        Neta: 120%; bruta: 96%.
+      - |-
+        Neta: 80%; bruta: 120%.
+      - |-
+        Neta: 96%; bruta: 125%.
+    correcta: A
+    explicacio: |-
+      La taxa neta inclou només l'alumnat amb l'edat teòrica corresponent; la bruta inclou tot l'alumnat del nivell:
+
+      \[ T_{\mathrm{neta}}=\frac{960}{1.000}\cdot100=96\%, \qquad T_{\mathrm{bruta}}=\frac{1.200}{1.000}\cdot100=120\%. \]
+
+      La taxa bruta pot superar el 100% perquè inclou alumnat d'altres edats.
+    revisio: pendent
+
+  - id: E40-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Abandonament prematur dels estudis
+    origen: |-
+      apunts: q:especifica40-abandonament
+    enunciat: |-
+      Un municipi té 500 residents de 18 a 24 anys. D'aquests, 80 tenen com a màxim l'ESO i no han seguit educació ni formació durant les quatre setmanes anteriors. Dins d'aquest grup, 50 treballen i 30 estan aturats. Quina és la taxa d'abandonament prematur dels estudis?
+    opcions:
+      - |-
+        10%.
+      - |-
+        6%.
+      - |-
+        16%.
+      - |-
+        37,5%.
+    correcta: C
+    explicacio: |-
+      Les 80 persones compleixen les condicions d'edat, nivell educatiu i absència de formació:
+
+      \[ A=\frac{80}{500}\cdot100=16\%. \]
+
+      La situació laboral no és un criteri d'exclusió: també s'hi compten les persones que treballen.
+    revisio: pendent
+
+  - id: E40-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Professorat equivalent a temps complet
+    origen: |-
+      apunts: q:especifica40-professorat
+    enunciat: |-
+      Una escola té 240 alumnes i 20 docents: 10 a jornada completa i 10 a mitja jornada. Quina és la ràtio d'alumnes per docent equivalent a temps complet?
+    opcions:
+      - |-
+        16 alumnes.
+      - |-
+        18 alumnes.
+      - |-
+        24 alumnes.
+      - |-
+        12 alumnes.
+    correcta: A
+    explicacio: |-
+      El professorat equivalent a temps complet és:
+
+      \[ 10+10\cdot0,5=15. \]
+
+      Per tant, la ràtio és:
+
+      \[ R=\frac{240}{15}=16, \]
+
+      és a dir, 16 alumnes per docent equivalent a temps complet.
+    revisio: pendent
+
+  - id: E40-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Participació cultural
+    origen: |-
+      apunts: q:especifica40-cultura
+    enunciat: |-
+      En una enquesta representativa de 1.000 persones, amb el mateix pes mostral, 600 han llegit llibres i 450 han anat al cinema durant l'últim any. D'aquestes persones, 300 han fet totes dues activitats. Quin percentatge ha fet almenys una de les dues activitats?
+    opcions:
+      - |-
+        45%.
+      - |-
+        105%.
+      - |-
+        30%.
+      - |-
+        75%.
+    correcta: D
+    explicacio: |-
+      Cal restar les persones que han fet totes dues activitats per evitar comptar-les dues vegades:
+
+      \[ n(L\cup C)=600+450-300=750. \]
+
+      Amb pesos iguals, el percentatge és:
+
+      \[ \frac{750}{1.000}\cdot100=75\%. \]
+    revisio: pendent
+
+  - id: E40-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Llicències i pràctica esportiva
+    origen: |-
+      apunts: q:especifica40-esport
+    enunciat: |-
+      En un territori hi ha 8.000 llicències federatives i 6.500 persones amb almenys una llicència. Una enquesta estima que 20.000 residents practiquen esport habitualment. Quina conclusió és correcta?
+    opcions:
+      - |-
+        Les 6.500 persones federades representen necessàriament tota la pràctica esportiva habitual.
+      - |-
+        Les dades són incompatibles, perquè el nombre de practicants hauria de coincidir amb el de llicències.
+      - |-
+        Les llicències poden incloure diverses inscripcions d'una mateixa persona i no cobreixen tota la pràctica esportiva.
+      - |-
+        La diferència entre 8.000 i 6.500 indica que hi ha exactament 1.500 persones amb dues llicències.
+    correcta: C
+    explicacio: |-
+      Una persona pot tenir diverses llicències i es pot practicar esport sense estar federat. Les 1.500 llicències addicionals no impliquen exactament 1.500 persones amb dues llicències, perquè algunes en podrien tenir tres o més.
+    revisio: pendent

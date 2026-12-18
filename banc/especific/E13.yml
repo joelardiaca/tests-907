@@ -1,0 +1,1477 @@
+# E13 · Programació orientada a objectes · importat de preguntes_especific_01_16.tex
+tema: 13
+part: especific
+bloc: E1
+titol: |-
+  Programació orientada a objectes
+preguntes:
+  - id: E13-001
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Classes i objectes
+    origen: |-
+      apunts: q:especifica13-basic-classe
+    enunciat: |-
+      Quina diferència hi ha entre una classe i un objecte?
+    opcions:
+      - |-
+        La classe existeix només quan l'objecte ja s'ha eliminat.
+      - |-
+        La classe conté dades i l'objecte només conté accions.
+      - |-
+        La classe representa un exemplar i l'objecte agrupa els models.
+      - |-
+        La classe defineix un model i l'objecte n'és un exemplar concret.
+    correcta: D
+    explicacio: |-
+      La classe defineix un model general. L'objecte és un exemplar concret d'aquest model. Per exemple, `Gos` és una classe i en Roc és un objecte d'aquesta classe.
+    revisio: revisada
+
+  - id: E13-002
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Atributs i mètodes
+    origen: |-
+      apunts: q:especifica13-basic-atributs
+    enunciat: |-
+      En un objecte que representa un gos, quina parella correspon, respectivament, a un atribut i un mètode?
+    opcions:
+      - |-
+        Fer anys i pes.
+      - |-
+        Edat i bordar.
+      - |-
+        Bordar i menjar.
+      - |-
+        Nom i edat.
+    correcta: B
+    explicacio: |-
+      L'edat és una dada que descriu l'estat de l'objecte: és un atribut. Bordar és una acció que l'objecte pot executar: és un mètode.
+    revisio: revisada
+
+  - id: E13-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Visibilitat privada
+    origen: |-
+      apunts: q:especifica13-basic-privat
+    enunciat: |-
+      Per què pot ser convenient fer privat un atribut?
+    opcions:
+      - |-
+        Perquè les classes derivades i el codi extern el puguin modificar lliurement.
+      - |-
+        Per impedir que el modifiquin els mètodes de la mateixa classe.
+      - |-
+        Per controlar com es consulta o modifica mitjançant les operacions de la classe.
+      - |-
+        Perquè el seu valor sigui compartit per tots els objectes de la classe.
+    correcta: C
+    explicacio: |-
+      Fer privat un atribut restringeix l'accés directe des de fora de la classe. Les operacions de la classe poden controlar-ne la consulta i la modificació, per exemple impedint que s'assigni una edat negativa.
+
+      La visibilitat no determina si un valor és compartit per tots els objectes.
+    revisio: revisada
+
+  - id: E13-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Classes abstractes
+    origen: |-
+      apunts: q:especifica13-basic-abstracta
+    enunciat: |-
+      Què caracteritza una classe abstracta?
+    opcions:
+      - |-
+        Serveix de base, però només se'n pot crear un objecte.
+      - |-
+        Serveix de base, però no pot contenir dades ni operacions implementades.
+      - |-
+        No pot tenir classes derivades ni redefinir mètodes.
+      - |-
+        Serveix de base, però no se'n poden crear objectes directament.
+    correcta: D
+    explicacio: |-
+      Una classe abstracta serveix de base per a altres classes, però no es pot instanciar directament. Pot contenir dades i operacions implementades.
+
+      Per exemple, podem definir `Animal` com a abstracta i crear objectes concrets de tipus `Gos` o `Gat`.
+    revisio: revisada
+
+  - id: E13-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Plantilles
+    origen: |-
+      apunts: q:especifica13-basic-plantilla
+    enunciat: |-
+      Quina idea descriu millor una plantilla de programació?
+    opcions:
+      - |-
+        Una classe que obliga totes les derivades a compartir els mateixos valors.
+      - |-
+        Una solució general que es pot adaptar a diferents tipus de dades.
+      - |-
+        Una llista dels objectes creats durant l'execució.
+      - |-
+        Una operació que comprova el tipus real d'un objecte.
+    correcta: B
+    explicacio: |-
+      Una plantilla defineix una solució general adaptable a diferents tipus. Per exemple, una mateixa estructura de caixa es pot adaptar per contenir nombres, textos o objectes.
+    revisio: revisada
+
+  - id: E13-006
+    tipus: practica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Especialització d'una classe
+    origen: |-
+      apunts: q:especifica13-basic-herencia
+    enunciat: |-
+      Una classe `Gos` es defineix com una especialització de la classe `Animal`. Quin concepte s'està aplicant?
+    opcions:
+      - |-
+        Herència.
+      - |-
+        Encapsulació.
+      - |-
+        Composició.
+      - |-
+        Sobrecàrrega.
+    correcta: A
+    explicacio: |-
+      Un gos és un animal: és una relació d'herència. La composició expressa una relació diferent: un objecte conté o té altres objectes. Per exemple, un gos té un collar.
+    revisio: revisada
+
+  - id: E13-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Una operació, diversos comportaments
+    origen: |-
+      apunts: q:especifica13-basic-polimorfisme
+    enunciat: |-
+      El programa demana «emetre un so» a diversos animals. El gos borda i el gat miola, sense que el programa hagi de donar una ordre específica a cadascun. Quin concepte il·lustra?
+    opcions:
+      - |-
+        Polimorfisme.
+      - |-
+        Identificació explícita del tipus.
+      - |-
+        Construcció d'objectes.
+      - |-
+        Ocultació d'informació.
+    correcta: A
+    explicacio: |-
+      La mateixa operació produeix comportaments diferents segons el tipus d'animal. El programa utilitza una operació comuna i cada objecte executa la seva versió: el gos borda i el gat miola.
+    revisio: revisada
+
+  - id: E13-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Diverses classes base
+    origen: |-
+      apunts: q:especifica13-basic-multiple
+    enunciat: |-
+      Una classe `Anec` hereta directament de dues classes: `Nedador` i `Volador`. Què exemplifica?
+    opcions:
+      - |-
+        Una plantilla.
+      - |-
+        Herència múltiple.
+      - |-
+        Sobrecàrrega de mètodes.
+      - |-
+        Una classe abstracta.
+    correcta: B
+    explicacio: |-
+      La classe `Anec` té dues classes base directes. Això és herència múltiple: combina característiques o capacitats procedents de més d'una classe.
+    revisio: revisada
+
+  - id: E13-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Comprovació del tipus real
+    origen: |-
+      apunts: q:especifica13-basic-rtti
+    enunciat: |-
+      Un programa coneix un objecte com a «animal», però vol comprovar si realment és un gos. Quin mecanisme necessita?
+    opcions:
+      - |-
+        Un constructor que li assigni un nom.
+      - |-
+        Una plantilla que emmagatzemi animals de qualsevol tipus.
+      - |-
+        Identificació de tipus en temps d'execució.
+      - |-
+        Una operació per convertir tots els seus atributs en públics.
+    correcta: C
+    explicacio: |-
+      La identificació de tipus en temps d'execució permet comprovar el tipus real d'un objecte. Aquí es vol saber si l'animal és un gos, no demanar-li una acció comuna com emetre un so.
+    revisio: revisada
+
+  - id: E13-010
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Localització del mètode
+    origen: |-
+      apunts: q:especifica13-basic-taula
+    enunciat: |-
+      Quan es crida un mètode virtual, el sistema necessita localitzar la versió corresponent al tipus real de l'objecte. Quina és la funció de la taula virtual en una implementació habitual?
+    opcions:
+      - |-
+        Actuar com un directori de les implementacions dels mètodes virtuals.
+      - |-
+        Emmagatzemar els valors dels atributs públics.
+      - |-
+        Crear una classe nova cada vegada que es crida un mètode.
+      - |-
+        Comprovar que tots els objectes tenen el mateix estat.
+    correcta: A
+    explicacio: |-
+      La taula virtual actua com un directori que permet localitzar les implementacions dels mètodes virtuals.
+
+      Així, una petició comuna com `emetreSo()` pot dirigir-se a la versió del gos o a la del gat, segons el tipus real de l'objecte.
+    revisio: revisada
+
+  - id: E13-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Abstracció
+    enunciat: |-
+      En programació orientada a objectes, què significa abstreure?
+    opcions:
+      - |-
+        Reproduir tota la complexitat de l'element real.
+      - |-
+        Amagar tots els mètodes d'una classe.
+      - |-
+        Quedar-se amb els aspectes rellevants per al programa.
+      - |-
+        Crear una classe de la qual no es poden fer objectes.
+    correcta: C
+    explicacio: |-
+      Abstreure significa quedar-se amb els aspectes rellevants per al programa. Per representar animals en un joc, pot ser suficient conèixer-ne el nom, la posició i el so, sense reproduir tota la complexitat d'un animal real.
+
+      Una classe no instanciable és una classe abstracta, que és un concepte diferent.
+    referencia: |-
+      Abstracció
+    revisio: revisada
+
+  - id: E13-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Constructor i destructor
+    enunciat: |-
+      Quina és la funció d'un constructor?
+    opcions:
+      - |-
+        Preparar l'objecte quan es crea, per exemple assignant-li els valors inicials.
+      - |-
+        Alliberar els recursos quan l'objecte es destrueix.
+      - |-
+        Comprovar el tipus real d'un objecte en execució.
+      - |-
+        Crear una classe derivada a partir d'una de base.
+    correcta: A
+    explicacio: |-
+      Un constructor prepara l'objecte quan es crea: per exemple, li assigna el nom i l'edat inicials. En alguns llenguatges, un destructor executa tasques de neteja quan l'objecte es destrueix, com alliberar recursos.
+    referencia: |-
+      Construcció i destrucció
+    revisio: revisada
+
+  - id: E13-013
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estat d'un objecte
+    enunciat: |-
+      Què constitueix l'estat d'un objecte?
+    opcions:
+      - |-
+        La llista de mètodes de la seva classe.
+      - |-
+        El nom de la seva classe base.
+      - |-
+        El nombre d'objectes creats de la mateixa classe.
+      - |-
+        La combinació dels valors dels seus atributs.
+    correcta: D
+    explicacio: |-
+      Els atributs són les dades que descriuen un objecte, i la combinació dels seus valors constitueix l'estat de l'objecte. Per exemple, en Roc: nom Roc, edat 3 anys i pes 12 kg.
+
+      Els mètodes poden consultar l'estat, modificar-lo o produir un resultat.
+    referencia: |-
+      Atributs: què té o com és
+    revisio: revisada
+
+  - id: E13-014
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Encapsulació i ocultació
+    enunciat: |-
+      Quina distinció entre encapsulació i ocultació d'informació és correcta?
+    opcions:
+      - |-
+        Encapsular restringeix què es pot veure des de fora; ocultar agrupa dades i operacions en una mateixa peça.
+      - |-
+        Encapsular agrupa dades i operacions en una mateixa peça; ocultar restringeix què es pot veure o modificar des de fora.
+      - |-
+        Són sinònims: totes dues consisteixen a fer privats els atributs d'una classe.
+      - |-
+        Encapsular agrupa dades i operacions; ocultar consisteix a eliminar els atributs que no s'utilitzen.
+    correcta: B
+    explicacio: |-
+      L'encapsulació consisteix a reunir en una mateixa peça les dades i les operacions que les gestionen. L'ocultació d'informació consisteix a exposar les operacions necessàries i amagar els detalls interns, cosa que facilita canviar la implementació sense canviar la manera d'utilitzar l'objecte.
+
+      Estan relacionades, però no són sinònims: encapsular agrupa; ocultar restringeix.
+    referencia: |-
+      Visibilitat i ocultació d'informació
+    revisio: revisada
+
+  - id: E13-015
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Invariant
+    enunciat: |-
+      Què és un invariant d'una classe?
+    opcions:
+      - |-
+        Un atribut que té el mateix valor en tots els objectes de la classe.
+      - |-
+        Un mètode que no es pot redefinir en les classes derivades.
+      - |-
+        Una condició que s'ha de mantenir en els estats vàlids de l'objecte, com tenir una edat no negativa.
+      - |-
+        Una condició que s'ha de complir abans de cridar un mètode concret.
+    correcta: C
+    explicacio: |-
+      Un invariant és una condició que s'ha de mantenir en els estats vàlids de l'objecte, com tenir una edat no negativa. Una condició exigida abans de cridar un mètode concret és una precondició d'aquell mètode.
+
+      Si l'edat només es modifica mitjançant una operació que comprova el valor, es pot impedir que s'hi assigni, per exemple, $-5$.
+    referencia: |-
+      Encapsulació
+    revisio: revisada
+
+  - id: E13-016
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Nivells de visibilitat en C++
+    enunciat: |-
+      En C++, quina descripció dels nivells de visibilitat és correcta?
+    opcions:
+      - |-
+        `public`: des del codi que utilitza l'objecte; `private`: des de la mateixa classe; `protected`: la classe i les derivades.
+      - |-
+        `public`: des del codi que utilitza l'objecte; `private`: la classe i les derivades; `protected`: des de la mateixa classe.
+      - |-
+        `public`: des del codi que utilitza l'objecte; `private`: des de la mateixa classe; `protected`: des del mateix paquet.
+      - |-
+        `public`: la classe i les derivades; `private`: des de la mateixa classe; `protected`: des del codi que utilitza l'objecte.
+    correcta: A
+    explicacio: |-
+      Públic: accessible des del codi que utilitza l'objecte. Privat: accessible des de la mateixa classe, amb les excepcions previstes pel llenguatge. Protegit: accessible des de la mateixa classe i les classes que en deriven, segons les regles del llenguatge.
+
+      Java hi afegeix la visibilitat de paquet; Python utilitza la convenció del guió baix.
+    referencia: |-
+      Nivells de visibilitat
+    revisio: revisada
+
+  - id: E13-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Herència i composició
+    enunciat: |-
+      Quina relació s'ha de modelitzar amb composició i no amb herència?
+    opcions:
+      - |-
+        Un gos és un animal.
+      - |-
+        Un gat és un animal.
+      - |-
+        Un ànec és un animal.
+      - |-
+        Un gos té un collar.
+    correcta: D
+    explicacio: |-
+      L'herència expressa una especialització («és un»): un gos és un animal. La composició expressa que un objecte conté altres objectes («té un»): un gos pot tenir un collar, però un collar no és un animal.
+
+      Un principi de disseny habitual és preferir la composició quan la relació és «té un» i reservar l'herència per a les relacions «és un».
+    referencia: |-
+      Relació «és un»
+    revisio: revisada
+
+  - id: E13-018
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Substitució
+    enunciat: |-
+      Quina idea central de l'herència expressa la substitució?
+    opcions:
+      - |-
+        Que una classe derivada pot redefinir els mètodes de la base sense respectar el comportament promès.
+      - |-
+        Que una operació que accepta animals hauria de poder treballar amb gossos i gats, respectant allò que promet la classe general.
+      - |-
+        Que una operació que accepta gossos hauria de poder treballar amb qualsevol animal, perquè comparteixen la base.
+      - |-
+        Que una classe base es pot substituir per una plantilla que accepti qualsevol tipus d'animal.
+    correcta: B
+    explicacio: |-
+      Si una operació accepta animals, hauria de poder treballar amb gossos i gats respectant allò que promet la classe general. Aquesta possibilitat de substituir un tipus general per un d'específic és una idea central de l'herència.
+
+      La substitució va del general a l'específic: una operació pensada per a gossos no ha de poder rebre qualsevol animal. Les derivades han de respectar allò que promet la base.
+    referencia: |-
+      Substitució
+    revisio: revisada
+
+  - id: E13-019
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Problema del diamant
+    enunciat: |-
+      `Nedador` i `Volador` hereten d'`Animal`, i `Anec` hereta de totes dues. Quina afirmació és correcta en C++?
+    opcions:
+      - |-
+        Amb herència no virtual hi pot haver dues còpies de la part `Animal`; declarar virtuals els mètodes d'`Animal` permet compartir-ne una.
+      - |-
+        Amb herència no virtual hi ha una sola part `Animal`; l'herència virtual en crea una còpia per a cada camí.
+      - |-
+        Amb herència no virtual hi pot haver dues còpies de la part `Animal`; l'herència virtual permet compartir-ne una única.
+      - |-
+        Amb herència no virtual hi pot haver dues còpies de la part `Animal`; C++ ho resol automàticament amb l'MRO.
+    correcta: C
+    explicacio: |-
+      `Anec` arriba a `Animal` per dos camins. En C++, amb herència no virtual, això pot generar dues còpies de la part `Animal` (per exemple, dos atributs de nom, i ambigüitat). L'herència virtual permet compartir una única part de la base comuna.
+
+      Cal distingir l'herència virtual dels mètodes virtuals. És Python el que resol el diamant amb l'ordre de resolució de mètodes (MRO).
+    referencia: |-
+      Problema del diamant
+    revisio: revisada
+
+  - id: E13-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sobrecàrrega i redefinició
+    enunciat: |-
+      Quina diferència hi ha entre sobrecàrrega i redefinició?
+    opcions:
+      - |-
+        Sobrecàrrega: mateix nom amb paràmetres diferents; redefinició: una classe derivada proporciona una versió pròpia d'un mètode heretat.
+      - |-
+        Sobrecàrrega: una derivada substitueix un mètode heretat; redefinició: mateix nom amb paràmetres diferents.
+      - |-
+        Sobrecàrrega: mateix nom amb paràmetres diferents; redefinició: canviar el nom d'un mètode heretat.
+      - |-
+        Sobrecàrrega: mateix nom amb paràmetres diferents; redefinició: només es pot fer en classes abstractes.
+    correcta: A
+    explicacio: |-
+      Sobrecàrrega: mateix nom, diferents paràmetres (per exemple, alimentar indicant només el menjar, o el menjar i la quantitat).
+
+      Redefinició (*overriding*): una classe derivada proporciona una versió pròpia d'un mètode heretat, amb el mateix nom; no cal que la base sigui abstracta.
+    referencia: |-
+      Sobrecàrrega
+    revisio: revisada
+
+  - id: E13-021
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tipus estàtic i dinàmic
+    enunciat: |-
+      Una referència declarada com a `Animal` apunta a un objecte `Gos`. Quina afirmació és correcta?
+    opcions:
+      - |-
+        El tipus estàtic és `Animal` i el dinàmic és `Gos`, però una crida virtual executa la versió d'`Animal`.
+      - |-
+        El tipus estàtic és `Gos` i el dinàmic és `Animal`, i una crida virtual executa la versió de `Gos`.
+      - |-
+        El tipus estàtic i el dinàmic són tots dos `Animal`, perquè l'objecte es converteix en assignar-lo.
+      - |-
+        El tipus estàtic és `Animal`; el dinàmic és `Gos`, i una crida virtual executa la versió de `Gos`.
+    correcta: D
+    explicacio: |-
+      El tipus estàtic és el que el programa coneix a partir de la declaració (`Animal`); el tipus dinàmic és el tipus real de l'objecte durant l'execució (`Gos`).
+
+      Amb una crida virtual, el comportament es decideix segons el tipus real, encara que la referència sigui del tipus general. L'objecte no deixa de ser un `Gos`.
+    referencia: |-
+      Mètodes virtuals i redefinició
+    revisio: revisada
+
+  - id: E13-022
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Enllaç estàtic i dinàmic
+    enunciat: |-
+      Quina afirmació sobre l'enllaç de les crides és correcta?
+    opcions:
+      - |-
+        L'enllaç estàtic selecciona la implementació segons l'objecte real; el dinàmic, segons la declaració en compilació.
+      - |-
+        L'enllaç estàtic resol la crida en compilació; el dinàmic permet seleccionar la implementació segons l'objecte real en execució.
+      - |-
+        L'enllaç estàtic resol la crida en compilació; el dinàmic és el mecanisme que resol la sobrecàrrega.
+      - |-
+        L'enllaç estàtic resol la crida en compilació; el dinàmic consisteix a consultar explícitament el tipus amb RTTI.
+    correcta: B
+    explicacio: |-
+      L'enllaç estàtic resol la crida amb la informació disponible en compilació. L'enllaç dinàmic permet seleccionar la implementació segons l'objecte real en execució: és el mecanisme que fa possible el polimorfisme amb mètodes virtuals.
+
+      La sobrecàrrega es resol habitualment en compilació, segons els paràmetres. Consultar explícitament el tipus seria una operació de RTTI, no el mecanisme d'una crida polimòrfica.
+    referencia: |-
+      Enllaç estàtic i dinàmic
+    revisio: revisada
+
+  - id: E13-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Plantilles i herència
+    enunciat: |-
+      Quina diferència hi ha entre l'herència i les plantilles?
+    opcions:
+      - |-
+        Amb plantilles, tots els tipus han de derivar d'una mateixa classe base, com amb l'herència.
+      - |-
+        Amb herència, una estructura s'adapta a tipus sense base comuna; amb plantilles, els tipus comparteixen un tipus general.
+      - |-
+        Amb herència, gos i gat comparteixen el tipus general animal; amb plantilles, una estructura s'adapta a tipus sense base comuna.
+      - |-
+        Amb herència es fa polimorfisme paramètric; amb plantilles, polimorfisme dinàmic amb mètodes virtuals.
+    correcta: C
+    explicacio: |-
+      Amb herència, gos i gat comparteixen el tipus general animal. Amb plantilles, una mateixa estructura pot adaptar-se a tipus que no comparteixen cap classe base (nombres, textos o objectes gos).
+
+      Aquesta idea de les plantilles rep el nom de programació genèrica o polimorfisme paramètric.
+    referencia: |-
+      Plantilles
+    revisio: revisada
+
+  - id: E13-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mètodes abstractes
+    enunciat: |-
+      Quina afirmació sobre classes i mètodes abstractes és correcta?
+    opcions:
+      - |-
+        Una classe derivada que no concreta totes les operacions abstractes pendents continua sent abstracta.
+      - |-
+        Una classe derivada deixa de ser abstracta si concreta almenys una de les operacions abstractes pendents.
+      - |-
+        Una classe abstracta no pot tenir atributs ni operacions ja implementades, només operacions pendents.
+      - |-
+        En C++, un mètode abstracte s'anomena mètode virtual i té una implementació per defecte a la base.
+    correcta: A
+    explicacio: |-
+      Un mètode abstracte és una operació que la classe base exigeix però deixa pendent de concretar; en C++ es parla de mètode virtual pur. Una derivada que manté alguna operació abstracta pendent continua sent abstracta.
+
+      Una classe abstracta pot tenir dades i operacions ja implementades.
+    referencia: |-
+      Classes abstractes
+    revisio: revisada
+
+  - id: E13-025
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interfícies
+    enunciat: |-
+      Quina afirmació sobre les interfícies és correcta?
+    opcions:
+      - |-
+        Defineix un contracte d'operacions, que només poden complir objectes d'una mateixa jerarquia.
+      - |-
+        Defineix l'estat i la implementació compartida dels objectes que la compleixen.
+      - |-
+        Defineix un contracte d'operacions, però en C++ no es pot representar.
+      - |-
+        Defineix un contracte d'operacions; la poden complir objectes molt diferents, com un ocell i un avió amb `volar()`.
+    correcta: D
+    explicacio: |-
+      Una interfície defineix un contracte: quines operacions ha d'oferir un objecte i què se'n pot esperar. La interfície `Volador` pot exigir `volar()`, i la poden complir un ocell i un avió.
+
+      La classe abstracta pot combinar el contracte amb estat i implementació compartida. En C++ és habitual representar una interfície amb una classe abstracta formada principalment per operacions virtuals pures.
+    referencia: |-
+      Interfícies
+    revisio: revisada
+
+  - id: E13-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Taula de mètodes virtuals
+    enunciat: |-
+      Quina afirmació sobre la taula de mètodes virtuals (*vtable*) és correcta?
+    opcions:
+      - |-
+        És un mecanisme habitual del polimorfisme dinàmic, i cada objecte conté una còpia del codi dels seus mètodes virtuals.
+      - |-
+        És un mecanisme habitual del polimorfisme dinàmic; l'objecte permet localitzar la taula, que conté referències a implementacions.
+      - |-
+        És el mecanisme que tots els llenguatges orientats a objectes utilitzen exactament igual per al polimorfisme.
+      - |-
+        És un mecanisme habitual de l'enllaç estàtic: el compilador hi fixa la implementació segons el tipus declarat.
+    correcta: B
+    explicacio: |-
+      La taula de mètodes virtuals és un mecanisme habitual per implementar el polimorfisme dinàmic: l'objecte permet localitzar la taula pertinent, la taula conté referències a implementacions i la crida es dirigeix a la implementació adequada.
+
+      No cal que cada objecte contingui una còpia del codi. Els detalls depenen del compilador, i no tots els llenguatges utilitzen el mateix mecanisme.
+    referencia: |-
+      Taula de mètodes virtuals
+    revisio: revisada
+
+  - id: E13-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      RTTI i polimorfisme
+    enunciat: |-
+      Quina diferència hi ha entre utilitzar polimorfisme i utilitzar RTTI?
+    opcions:
+      - |-
+        Amb polimorfisme es consulta el tipus de l'objecte; amb RTTI es demana una acció i l'objecte executa la seva versió.
+      - |-
+        Amb polimorfisme es demana una acció i l'objecte executa la seva versió; RTTI és necessari per fer aquesta crida virtual.
+      - |-
+        Amb polimorfisme es demana una acció i l'objecte executa la seva versió; amb RTTI es consulta de quin tipus és l'objecte.
+      - |-
+        Són el mateix mecanisme: RTTI és el nom que rep el polimorfisme quan actua en temps d'execució.
+    correcta: C
+    explicacio: |-
+      Amb polimorfisme, es demana una acció i l'objecte executa la seva versió. Amb RTTI, es consulta o comprova de quin tipus és l'objecte. Una crida virtual no requereix RTTI.
+
+      Si només volem que cada animal emeti el seu so, podem utilitzar el mètode comú, sense preguntar successivament si és gos, gat o ànec. La identificació explícita del tipus és útil quan realment necessitem aquesta informació.
+    referencia: |-
+      Identificació de tipus en temps d'execució
+    revisio: revisada
+
+  - id: E13-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Conversions comprovades en C++
+    enunciat: |-
+      En C++, què passa si una conversió comprovada amb `dynamic_cast` falla?
+    opcions:
+      - |-
+        Tant si és a punter com a referència, es produeix una excepció.
+      - |-
+        Si és a punter, es produeix una excepció; si és a referència, retorna una referència nul·la.
+      - |-
+        Tant si és a punter com a referència, retorna `nullptr`.
+      - |-
+        Si és a punter, retorna `nullptr`; si és a referència, es produeix una excepció.
+    correcta: D
+    explicacio: |-
+      Tractar un animal com un gos requereix precaució: podria ser un gat. La conversió comprovada permet detectar-ho.
+
+      En C++, si una conversió comprovada a punter falla, retorna `nullptr` (cap objecte); si falla una conversió a referència, es produeix una excepció, perquè no existeixen referències nul·les.
+    referencia: |-
+      Mecanismes principals en C++
+    revisio: revisada
+
+  - id: E13-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Java i Python
+    enunciat: |-
+      Quina afirmació sobre Java i Python és correcta?
+    opcions:
+      - |-
+        Java no permet que una classe hereti de dues classes, però sí que implementi diverses interfícies; en Python és habitual el *duck typing*.
+      - |-
+        Java admet herència múltiple de classes i resol el diamant amb l'MRO; en Python és habitual el *duck typing*.
+      - |-
+        Java permet implementar una sola interfície per classe; Python no admet herència múltiple de classes.
+      - |-
+        Java no permet heretar de dues classes, però sí implementar diverses interfícies; Python exigeix declarar `virtual` els mètodes.
+    correcta: A
+    explicacio: |-
+      Java no permet que una classe hereti de dues classes, però sí que implementi diverses interfícies; així evita el problema del diamant. Python admet herència múltiple i el resol amb l'ordre de resolució de mètodes (MRO).
+
+      En Python és habitual el *duck typing*, i totes les crides a mètodes funcionen com les crides virtuals de C++, sense declarar-les `virtual`.
+    referencia: |-
+      Diferències entre llenguatges
+    revisio: revisada
+
+  - id: E13-030
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Orientació a objectes en R
+    enunciat: |-
+      En el sistema S3 de R, què fa una funció genèrica com `summary()`?
+    opcions:
+      - |-
+        Executa sempre el mateix codi, sigui quin sigui l'objecte.
+      - |-
+        Executa una versió diferent segons la classe de l'objecte, cosa que és polimorfisme.
+      - |-
+        Comprova si l'objecte té atributs privats.
+      - |-
+        Crea una classe nova cada vegada que es crida.
+    correcta: B
+    explicacio: |-
+      En S3, una mateixa funció genèrica, com `summary()` o `plot()`, executa una versió diferent segons la classe de l'objecte: `summary()` d'un model de regressió mostra coeficients; d'un vector numèric, quantils. És polimorfisme.
+
+      S4 i R6 ofereixen definicions de classes més formals.
+    referencia: |-
+      R
+    revisio: revisada
+
+  - id: E13-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Objectes amb estat propi
+    enunciat: |-
+      Considereu aquest codi en Python:
+
+      ```
+      class Gos:
+          def __init__(self, nom, edat):
+              self.nom = nom
+              self.edat = edat
+
+          def fer_anys(self):
+              self.edat += 1
+
+      roc = Gos("Roc", 3)
+      lluna = Gos("Lluna", 5)
+      roc.fer_anys()
+      ```
+
+      Quins valors tenen `roc.edat` i `lluna.edat` al final?
+    opcions:
+      - |-
+        4 i 5.
+      - |-
+        4 i 6.
+      - |-
+        3 i 5.
+      - |-
+        4 i 4.
+    correcta: A
+    explicacio: |-
+      `roc` i `lluna` són objectes diferents de la classe `Gos`, cadascun amb el seu estat. `self` representa l'objecte concret sobre el qual s'executa el mètode: `roc.fer_anys()` incrementa l'edat d'en Roc (de 3 a 4), però no la de la Lluna, que continua sent 5.
+    referencia: |-
+      Els conceptes en codi: exemple en Python
+    revisio: revisada
+
+  - id: E13-032
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Identificació de conceptes en el codi
+    enunciat: |-
+      En el codi següent, quin paper tenen `__init__`, `self.nom` i `bordar`?
+
+      ```
+      class Gos:
+          def __init__(self, nom):
+              self.nom = nom
+
+          def bordar(self):
+              return "bup"
+      ```
+    opcions:
+      - |-
+        Classe, objecte i atribut.
+      - |-
+        Destructor, mètode i atribut.
+      - |-
+        Constructor, atribut i mètode.
+      - |-
+        Mètode abstracte, classe i interfície.
+    correcta: C
+    explicacio: |-
+      `__init__` és el constructor, que prepara l'objecte quan es crea; `self.nom` és un atribut, una dada de l'estat de l'objecte; i `bordar` és un mètode, una operació associada a la classe.
+    referencia: |-
+      Els conceptes en codi: exemple en Python
+    revisio: revisada
+
+  - id: E13-033
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Encapsulació i invariant en codi
+    enunciat: |-
+      Considereu aquest codi en Python:
+
+      ```
+      class Gos:
+          def __init__(self, nom, edat):
+              self.nom = nom
+              self._edat = edat
+
+          def canviar_edat(self, nova):
+              if nova < 0:
+                  raise ValueError("L'edat no pot ser negativa")
+              self._edat = nova
+
+      roc = Gos("Roc", 3)
+      roc.canviar_edat(-2)
+      ```
+
+      Què passa en executar l'última línia?
+    opcions:
+      - |-
+        L'edat d'en Roc passa a ser $-2$, perquè l'atribut `_edat` no és realment privat.
+      - |-
+        L'edat d'en Roc passa a ser 0, perquè el mètode corregeix els valors negatius.
+      - |-
+        Es produeix un error (`ValueError`), però l'edat ja s'ha modificat a $-2$.
+      - |-
+        Es produeix un error (`ValueError`) i l'edat no es modifica, cosa que preserva l'invariant.
+    correcta: D
+    explicacio: |-
+      L'edat només es modifica mitjançant una operació que comprova el valor. Com que $-2<0$, es llança `ValueError` abans de l'assignació, i `_edat` continua valent 3.
+
+      El guió baix és una convenció: no impediria un accés directe a `_edat`, però aquí la modificació es fa mitjançant `canviar_edat`. Així es manté l'invariant «edat no negativa».
+    referencia: |-
+      Encapsulació i invariant
+    revisio: revisada
+
+  - id: E13-034
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Visibilitat en Python
+    enunciat: |-
+      En Python, un atribut es diu `_edat`, amb un guió baix inicial. Què indica?
+    opcions:
+      - |-
+        Que el llenguatge en prohibeix l'accés des de fora de la classe, com `private` en C++.
+      - |-
+        Que, per convenció, l'atribut és intern.
+      - |-
+        Que l'atribut és abstracte.
+      - |-
+        Que l'atribut és compartit per totes les instàncies.
+    correcta: B
+    explicacio: |-
+      Python no té `private` com C++ o Java: el guió baix inicial indica, per convenció, que l'atribut és intern. És una diferència de llenguatge; la idea d'ocultació d'informació és la mateixa.
+    referencia: |-
+      Encapsulació i invariant
+    revisio: revisada
+
+  - id: E13-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Instanciar una classe abstracta
+    enunciat: |-
+      Considereu aquest codi en Python:
+
+      ```
+      from abc import ABC, abstractmethod
+
+      class Animal(ABC):
+          def __init__(self, nom):
+              self.nom = nom
+
+          @abstractmethod
+          def emetre_so(self):
+              pass
+
+      a = Animal("X")
+      ```
+
+      Què passa en executar l'última línia?
+    opcions:
+      - |-
+        Es produeix un error, perquè `Animal` és abstracta i té un mètode abstracte pendent.
+      - |-
+        Es crea un animal genèric, i l'error només apareix si es crida `a.emetre_so()`.
+      - |-
+        Es crea l'objecte, perquè `Animal` defineix el seu propi constructor.
+      - |-
+        Es produeix un error, perquè falta passar el paràmetre `self` al constructor.
+    correcta: A
+    explicacio: |-
+      `Animal("X")` produeix un error en crear l'objecte, perquè la classe és abstracta i té un mètode abstracte pendent (`emetre_so`). No es pot crear directament un objecte d'una classe abstracta, encara que tingui constructor.
+
+      El paràmetre `self` el passa Python automàticament.
+    referencia: |-
+      Herència, classe abstracta i polimorfisme
+    revisio: revisada
+
+  - id: E13-036
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Derivada que no completa el contracte
+    enunciat: |-
+      Una classe abstracta `Animal(ABC)` té el constructor `__init__(self, nom)` i el mètode abstracte `emetre_so`. Es defineix:
+
+      ```
+      class Gat(Animal):
+          def menjar(self):
+              return "menja"
+
+      g = Gat("Mixo")
+      ```
+
+      Què passa en executar l'última línia?
+    opcions:
+      - |-
+        Es crea el gat i `emetre_so()` hereta la implementació buida (`pass`) d'`Animal`.
+      - |-
+        Es crea el gat, i l'error només apareix quan es crida `g.emetre_so()`.
+      - |-
+        Es produeix un error: `Gat` no concreta `emetre_so` i continua sent abstracta.
+      - |-
+        Es produeix un error, perquè `Gat` no defineix el seu propi `__init__`.
+    correcta: C
+    explicacio: |-
+      Si una derivada no concreta totes les operacions abstractes pendents, continua essent abstracta. `Gat` defineix `menjar`, però no `emetre_so`; per tant, no se'n poden crear objectes, i l'error es produeix en crear-lo.
+
+      `Gat` pot heretar el constructor d'`Animal`: no li cal definir-ne un de propi.
+    referencia: |-
+      Crear objectes i completar el contracte
+    revisio: revisada
+
+  - id: E13-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Polimorfisme en un bucle
+    enunciat: |-
+      Una classe abstracta `Animal(ABC)` té el constructor `__init__(self, nom)` i el mètode abstracte `emetre_so`. Considereu aquest codi en Python:
+
+      ```
+      class Gos(Animal):
+          def emetre_so(self):
+              return "bup"
+
+      class Gat(Animal):
+          def emetre_so(self):
+              return "meu"
+
+      animals = [Gos("Roc"), Gat("Mixo"), Gos("Lluna")]
+      for a in animals:
+          print(a.emetre_so())
+      ```
+
+      Què s'imprimeix?
+    opcions:
+      - |-
+        `bup`, `bup` i `bup`.
+      - |-
+        Un error, perquè la llista conté objectes de classes diferents.
+      - |-
+        `meu`, `bup` i `bup`.
+      - |-
+        `bup`, `meu` i `bup`.
+    correcta: D
+    explicacio: |-
+      El bucle demana la mateixa operació a tots els animals i cadascun respon segons el seu tipus real: `Gos` → `bup`, `Gat` → `meu`, `Gos` → `bup`. És polimorfisme.
+
+      En Python, totes les crides a mètodes funcionen com les crides virtuals de C++.
+    referencia: |-
+      Herència, classe abstracta i polimorfisme
+    revisio: revisada
+
+  - id: E13-038
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ordre de resolució de mètodes
+    enunciat: |-
+      Considereu aquest codi en Python:
+
+      ```
+      class Animal:
+          pass
+
+      class Nedador(Animal):
+          def moure(self):
+              return "nedar"
+
+      class Volador(Animal):
+          def moure(self):
+              return "volar"
+
+      class Anec(Nedador, Volador):
+          pass
+
+      print(Anec().moure())
+      ```
+
+      Què s'imprimeix?
+    opcions:
+      - |-
+        `volar`, perquè l'última classe base té prioritat en l'MRO.
+      - |-
+        `nedar`, perquè `Nedador` precedeix `Volador` en l'ordre de resolució de mètodes.
+      - |-
+        Un error per ambigüitat, perquè `moure` es defineix en dues classes base.
+      - |-
+        `nedar`, perquè `Nedador` és la classe que defineix `moure` primer en el codi font.
+    correcta: B
+    explicacio: |-
+      Python resol el diamant amb l'ordre de resolució de mètodes (MRO): `Anec → Nedador → Volador → Animal → object`. L'ordre el determina la llista de bases de `class Anec(Nedador, Volador)`, no l'ordre en què es defineixen les classes al codi.
+
+      El mètode `moure` es busca primer a `Anec` (no hi és) i després a `Nedador`, que el defineix. `Animal` apareix una sola vegada a l'MRO.
+    referencia: |-
+      Herència múltiple i ordre de resolució
+    revisio: revisada
+
+  - id: E13-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      isinstance i type
+    enunciat: |-
+      Si `Gos` hereta d'`Animal` i `roc = Gos("Roc")`, quins valors retornen `isinstance(roc, Animal)` i `type(roc).__name__`?
+    opcions:
+      - |-
+        `True` i `'Gos'`.
+      - |-
+        `False` i `'Gos'`.
+      - |-
+        `True` i `'Animal'`.
+      - |-
+        `False` i `'Animal'`.
+    correcta: A
+    explicacio: |-
+      Un gos també és un animal: `isinstance(roc, Animal)` retorna `True`. `type(roc).__name__` retorna el nom del tipus real, `'Gos'`.
+
+      `isinstance` fa en Python el paper que fa `dynamic_cast` en C++: comprova el tipus real en temps d'execució.
+    referencia: |-
+      Identificació del tipus
+    revisio: revisada
+
+  - id: E13-040
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mètode no virtual en C++
+    enunciat: |-
+      Considereu aquest codi en C++:
+
+      ```
+      class Animal {
+      public:
+          std::string emetreSo() { return "so genèric"; }
+      };
+
+      class Gos : public Animal {
+      public:
+          std::string emetreSo() { return "bup"; }
+      };
+
+      Animal* a = new Gos();
+      std::cout << a->emetreSo();
+      ```
+
+      Què s'imprimeix?
+    opcions:
+      - |-
+        `bup`, perquè l'objecte real és un `Gos` i la crida es resol en execució.
+      - |-
+        Un error de compilació, perquè `Gos` redefineix un mètode no virtual.
+      - |-
+        `so genèric`, perquè el mètode no és virtual i la crida es resol amb el tipus estàtic (`Animal*`).
+      - |-
+        `so genèric`, perquè `Gos` no ha marcat el seu `emetreSo` amb `override`.
+    correcta: C
+    explicacio: |-
+      Com que `emetreSo()` no és virtual, la crida es resol per enllaç estàtic, amb el tipus estàtic del punter (`Animal*`): s'executa la versió d'`Animal`. Ocultar un mètode no virtual no és un error de compilació.
+
+      `override` no fa virtual un mètode: només demana comprovar que redefineix un mètode virtual. Si `Animal` declarés `virtual std::string emetreSo()`, l'enllaç dinàmic executaria la versió de `Gos` i s'imprimiria `bup`.
+    referencia: |-
+      Mètodes virtuals; enllaç estàtic i dinàmic
+    revisio: revisada
+
+  - id: E13-041
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      dynamic_cast que falla
+    enunciat: |-
+      Considereu aquest codi en C++, on `Animal` té almenys un mètode virtual i `Gos` i `Gat` en deriven:
+
+      ```
+      Animal* a = new Gat();
+      Gos* g = dynamic_cast<Gos*>(a);
+      ```
+
+      Quin valor té `g`?
+    opcions:
+      - |-
+        Un punter al mateix objecte, convertit en `Gos` sense cap comprovació.
+      - |-
+        Es produeix una excepció `std::bad_cast`, perquè la conversió falla.
+      - |-
+        Un error de compilació, perquè `Gat` i `Gos` no tenen relació d'herència directa.
+      - |-
+        `nullptr`, perquè l'objecte real és un `Gat` i la conversió comprovada a punter falla.
+    correcta: D
+    explicacio: |-
+      Tractar un animal com un gos requereix precaució: podria ser un gat. `dynamic_cast` comprova la conversió en temps d'execució.
+
+      Si una conversió comprovada a punter falla, retorna `nullptr`; si fos a referència, es produiria una excepció (`std::bad_cast`). El codi compila, perquè la conversió d'`Animal*` a `Gos*` és vàlida en una jerarquia polimòrfica.
+    referencia: |-
+      Mecanismes principals en C++
+    revisio: revisada
+
+  - id: E13-042
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sobrecàrrega en codi
+    enunciat: |-
+      Una classe C++ té aquests dos mètodes:
+
+      ```
+      void alimentar(std::string menjar);
+      void alimentar(std::string menjar, int grams);
+      ```
+
+      Quin concepte il·lustren?
+    opcions:
+      - |-
+        Redefinició: una derivada en proporciona una versió pròpia.
+      - |-
+        Sobrecàrrega: mateix nom, paràmetres diferents.
+      - |-
+        Polimorfisme dinàmic: la versió es tria en execució.
+      - |-
+        Plantilles: el tipus del paràmetre es fixa en instanciar-les.
+    correcta: B
+    explicacio: |-
+      La sobrecàrrega consisteix a utilitzar el mateix nom per a operacions amb paràmetres diferents: alimentar indicant només el menjar, o el menjar i la quantitat. Es resol en compilació, segons els arguments.
+
+      La redefinició és quan una classe derivada proporciona una versió pròpia d'un mètode heretat.
+    referencia: |-
+      Sobrecàrrega
+    revisio: revisada
+
+  - id: E13-043
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Composició en un disseny estadístic
+    enunciat: |-
+      Es dissenya una classe `Informe` que treballa amb un conjunt de dades i un model estadístic. Quin disseny és més adequat?
+    opcions:
+      - |-
+        Composició: l'informe té un conjunt de dades i un model com a atributs.
+      - |-
+        Fer que `Informe` hereti de la classe del model.
+      - |-
+        Fer que `Informe` hereti del conjunt de dades i del model.
+      - |-
+        Fer que el model hereti d'`Informe`.
+    correcta: A
+    explicacio: |-
+      Un informe estadístic té un conjunt de dades i un model: no és un model. Es prefereix la composició quan la relació és «té un» i es reserva l'herència per a les relacions «és un».
+    referencia: |-
+      Composició i herència
+    revisio: revisada
+
+  - id: E13-044
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interfície comuna a scikit-learn
+    enunciat: |-
+      En aquest codi es pot substituir `LinearRegression()` per `RandomForestRegressor()` sense canviar cap altra línia:
+
+      ```
+      model = LinearRegression()
+      model.fit(X_entrenament, y_entrenament)
+      prediccions = model.predict(X_nou)
+      ```
+
+      Quin principi ho fa possible?
+    opcions:
+      - |-
+        La sobrecàrrega de `fit` segons el tipus de model.
+      - |-
+        L'herència múltiple dels models de scikit-learn.
+      - |-
+        Una interfície comuna (`fit` i `predict`) i el polimorfisme.
+      - |-
+        La identificació del tipus del model en temps d'execució.
+    correcta: C
+    explicacio: |-
+      Tots els models de scikit-learn ofereixen les mateixes operacions: `fit` i `predict`. Es pot canviar el model sense canviar la resta del programa, perquè tots compleixen el mateix contracte. És un exemple pràctic d'interfície comuna i polimorfisme.
+    referencia: |-
+      Exemple estadístic: una interfície comuna
+    revisio: revisada
+
+  - id: E13-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Diamant no virtual en C++
+    enunciat: |-
+      Considereu aquest codi en C++:
+
+      ```
+      struct Animal { std::string nom; };
+      struct Nedador : Animal {};
+      struct Volador : Animal {};
+      struct Anec : Nedador, Volador {};
+
+      Anec a;
+      a.nom = "Donald";
+      ```
+
+      Què passa i com es pot evitar?
+    opcions:
+      - |-
+        Funciona: `Anec` conté una sola part `Animal`, perquè C++ resol el diamant automàticament.
+      - |-
+        `Anec` conté dues parts `Animal` i `a.nom` és ambigu; cal declarar virtual algun mètode d'`Animal`.
+      - |-
+        `Anec` conté dues parts `Animal`, però `a.nom` accedeix a la de `Nedador`, la primera base declarada.
+      - |-
+        `Anec` conté dues parts `Animal` i `a.nom` és ambigu; l'herència virtual (`: virtual Animal`) permet compartir-ne una.
+    correcta: D
+    explicacio: |-
+      `Anec` arriba a `Animal` per dos camins. Amb herència no virtual hi ha dues còpies de la part `Animal` (dos atributs `nom`), i `a.nom` és ambigu: C++ no tria la primera base.
+
+      Si `Nedador` i `Volador` hereten amb `virtual Animal`, `Anec` comparteix una única part `Animal`. Cal no confondre l'herència virtual amb els mètodes virtuals.
+    referencia: |-
+      Problema del diamant
+    revisio: revisada
+
+  - id: E13-046
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Cadenes de comprovació de tipus
+    enunciat: |-
+      Un programa fa sonar cada animal així:
+
+      ```
+      for a in animals:
+          if type(a) == Gos:
+              print("bup")
+          elif type(a) == Gat:
+              print("meu")
+      ```
+
+      Quina millora és més adequada?
+    opcions:
+      - |-
+        Afegir una comprovació `elif` per a cada espècie nova que s'incorpori.
+      - |-
+        Definir `emetre_so()` a cada classe i cridar `a.emetre_so()`, sense consultar el tipus.
+      - |-
+        Substituir `type` per `isinstance` i mantenir la cadena de comprovacions.
+      - |-
+        Convertir tots els animals en objectes `Gos` abans del bucle.
+    correcta: B
+    explicacio: |-
+      Si només volem que cada animal emeti el seu so, podem utilitzar el mètode comú. No cal preguntar successivament si és gos, gat o ànec: el polimorfisme permet treballar amb una llista d'animals sense escriure una instrucció diferent per a cada espècie.
+
+      Canviar `type` per `isinstance` continua consultant el tipus. La identificació explícita del tipus (RTTI) és útil quan realment necessitem aquesta informació.
+    referencia: |-
+      Ús adequat
+    revisio: revisada
+
+  - id: E13-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Plantilles en C++
+    enunciat: |-
+      Considereu aquest codi en C++:
+
+      ```
+      template <typename T>
+      class Caixa {
+          std::vector<T> elements;
+      public:
+          void afegir(const T& x) { elements.push_back(x); }
+      };
+
+      Caixa<int> c1;
+      Caixa<std::string> c2;
+      ```
+
+      Quina afirmació és correcta?
+    opcions:
+      - |-
+        Programació genèrica: `T` es determina en instanciar la plantilla, habitualment en compilació, sense exigir una base comuna.
+      - |-
+        Programació genèrica: `T` es determina en instanciar la plantilla, però `int` i `std::string` han de derivar d'una base comuna.
+      - |-
+        Programació genèrica: `T` es determina en execució, amb RTTI, segons el tipus de l'element afegit.
+      - |-
+        Polimorfisme dinàmic: `Caixa<int>` i `Caixa<std::string>` comparteixen una taula de mètodes virtuals.
+    correcta: A
+    explicacio: |-
+      Les plantilles permeten escriure una solució general que s'adapta a diferents tipus (programació genèrica o polimorfisme paramètric). En C++, el tipus concret es determina en instanciar la plantilla, habitualment durant la compilació, i els tipus no han de compartir cap classe base.
+
+      Una operació genèrica pot exigir condicions: si la caixa ordenés els elements, `T` hauria de tenir un criteri de comparació.
+    referencia: |-
+      Plantilles
+    revisio: revisada
+
+  - id: E13-048
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Funcions genèriques en R
+    enunciat: |-
+      En R, `summary(model)` (amb `model <- lm(y ~ x)`) mostra coeficients, i `summary(c(1, 5, 9))` mostra quantils. Per què?
+    opcions:
+      - |-
+        Perquè `summary` es redefineix cada vegada que s'executa amb un objecte nou.
+      - |-
+        Perquè `summary` és una funció sobrecarregada segons el nombre d'arguments.
+      - |-
+        Perquè `summary` és una funció genèrica S3 que executa una versió diferent segons la classe de l'objecte.
+      - |-
+        Perquè `summary` consulta el tipus amb RTTI i converteix l'objecte abans de resumir-lo.
+    correcta: C
+    explicacio: |-
+      En S3, una mateixa funció genèrica executa una versió diferent segons la classe de l'objecte: per a un objecte de classe `lm` mostra coeficients; per a un vector numèric, quantils. És polimorfisme.
+
+      Les dues crides tenen el mateix nombre d'arguments: la diferència és la classe de l'objecte, no els paràmetres.
+    referencia: |-
+      R
+    revisio: revisada
+
+  - id: E13-049
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Duck typing
+    enunciat: |-
+      En Python, una funció crida `obj.fit(X, y)`. Se li passa un objecte d'una classe pròpia que no hereta de cap classe de scikit-learn ni declara cap interfície, però té un mètode `fit(X, y)`. Funcionarà la crida?
+    opcions:
+      - |-
+        No: cal que la classe hereti d'una classe de scikit-learn.
+      - |-
+        No: Python exigeix declarar la interfície explícitament.
+      - |-
+        Només si s'utilitza una plantilla.
+      - |-
+        Sí: és *duck typing*; si l'objecte té el mètode necessari, es pot utilitzar.
+    correcta: D
+    explicacio: |-
+      En Python és habitual el *duck typing*: si un objecte té el mètode que es necessita, es pot utilitzar, encara que no declari cap interfície. «Si camina com un ànec i fa quac, el tractem com un ànec.»
+    referencia: |-
+      Diferències entre llenguatges
+    revisio: revisada
+
+  - id: E13-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Visibilitat protegida en C++
+    enunciat: |-
+      Considereu aquest codi en C++:
+
+      ```
+      class Animal {
+      protected:
+          int edat = 0;
+      };
+
+      class Gos : public Animal {
+      public:
+          void ferAnys() { edat++; }   // línia 1
+      };
+
+      int main() {
+          Gos g;
+          g.ferAnys();                 // línia 2
+          g.edat = 3;                  // línia 3
+      }
+      ```
+
+      Quina línia provoca un error de compilació?
+    opcions:
+      - |-
+        La línia 1, perquè `edat` és protegit i `Gos` no hi pot accedir.
+      - |-
+        La línia 3, perquè `edat` és protegit i no és accessible des de fora de la classe i les derivades.
+      - |-
+        Les línies 1 i 3, perquè un membre protegit només és accessible des de la mateixa classe.
+      - |-
+        Cap, perquè `Gos` hereta públicament d'`Animal` i, per tant, `edat` passa a ser públic.
+    correcta: B
+    explicacio: |-
+      Un membre protegit és accessible des de la mateixa classe i les classes que en deriven: el mètode `ferAnys()` de `Gos` hi pot accedir (línia 1), i `ferAnys()` és públic (línia 2).
+
+      L'herència pública manté els membres protegits com a protegits, no els fa públics. Des de `main`, que és codi extern que utilitza l'objecte, no es pot accedir a `edat` (línia 3).
+    referencia: |-
+      Nivells de visibilitat
+    revisio: revisada

@@ -1,0 +1,42 @@
+---
+title: "Tests per a l'oposició 907"
+subtitle: "Escala d'estadística i d'anàlisi (A1) · Generalitat de Catalunya"
+---
+
+Banc de preguntes tipus test per preparar l'oposició, amb tests a mida i simulacres
+amb el format de l'examen. Cada pregunta té quatre opcions, una sola de correcta, i
+una explicació de la solució.
+
+::: {.callout-note appearance="simple" icon=false}
+**[Fes un test](test.qmd)**: tria temari, blocs o temes concrets, el tipus de pregunta,
+la dificultat i el nombre de preguntes. Correcció pregunta a pregunta o al final.
+
+**[Simulacre](simulacre.qmd)**: 25 preguntes de la part comuna, 30 de la part específica
+i 45 de supòsits pràctics, qualificades amb la fórmula de la convocatòria.
+
+**[Temari](temari.qmd)**: els 85 temes, agrupats per blocs, amb el nombre de preguntes
+de cada tema.
+:::
+
+## Contingut del banc
+
+{{< include _generat/resum.md >}}
+
+El banc creix tema a tema. L'objectiu inicial és d'unes 50 preguntes per tema.
+
+## L'examen
+
+L'exercici de la convocatòria 907 (torn de lliure accés) té tres parts, amb preguntes
+de quatre respostes alternatives i una de correcta:
+
+| Part | Preguntes | Punts | Mínim |
+|---|---:|---:|---:|
+| Part comuna del temari | 25 (+3 de reserva) | 10 | 5 |
+| Part específica del temari | 30 (+4 de reserva) | 18 | 9 |
+| Supòsits o preguntes pràctiques de la part específica | 45 (+5 de reserva) | 32 | 16 |
+
+: {.striped}
+
+Es disposa de 4 hores i 15 minuts. Cada resposta errònia descompta una quarta part
+del valor d'una de correcta, i cal un mínim de 30 punts sobre 60. Els detalls de la
+puntuació són a [Com funciona](com-funciona.qmd).

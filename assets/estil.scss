@@ -1,0 +1,46 @@
+/*-- scss:defaults --*/
+
+// Mateixa paleta que el curs «Introducció a l'estadística amb R».
+
+$bordeus:        #6D071A;
+$primary:        $bordeus;
+$link-color:     $bordeus;
+$headings-color: $bordeus;
+$code-color:     $bordeus;
+$font-family-sans-serif: unquote('"Source Sans 3", "Segoe UI", Helvetica, Arial, sans-serif');
+
+
+/*-- scss:rules --*/
+
+h1.title { color: $bordeus; }
+h2 { border-bottom: 2px solid $bordeus; padding-bottom: 0.2em; }
+
+code, pre {
+  font-variant-ligatures: none;
+}
+
+kbd {
+  background: #EEE;
+  color: #222;
+  border: 1px solid #BBB;
+  border-radius: 4px;
+  padding: 0.05em 0.35em;
+  box-shadow: none;
+}
+
+// Taula del temari: el títol oficial, petit i en gris
+.taula-temari .oficial { color: #666; font-size: 0.85em; }
+.taula-temari td:first-child { white-space: nowrap; }
+
+/* Mòbil: les taules amples es desplacen horitzontalment dins del seu espai, en lloc
+   d'eixamplar la pàgina (cosa que obliga el navegador del mòbil a allunyar el zoom). */
+@media (max-width: 767.98px) {
+  main table, #quarto-document-content table {
+    display: block; max-width: 100%; overflow-x: auto; font-size: 0.875rem;
+  }
+  .taula-temari td, .taula-temari th { padding-left: 0.35rem; padding-right: 0.35rem; }
+}
+
+/* Fórmules en bloc més amples que la pantalla (mòbil): es desplacen dins del seu espai.
+   El farciment vertical evita retallar els signes alts (arrels, fraccions, matrius). */
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.2em 0; }

@@ -1,0 +1,292 @@
+# E27 · Reducció de dimensionalitat i agrupament · importat de preguntes_especific_17_33.tex
+tema: 27
+part: especific
+bloc: E2
+titol: |-
+  Reducció de dimensionalitat i agrupament
+preguntes:
+  - id: E27-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Primera component principal
+    origen: |-
+      apunts: q:especifica27-primera
+    enunciat: |-
+      Quin criteri defineix la primera component principal d'un conjunt de variables quantitatives centrades?
+    opcions:
+      - |-
+        És la variable original amb la mitjana més elevada.
+      - |-
+        És la combinació lineal de màxima variància amb vector de coeficients de longitud 1.
+      - |-
+        És la combinació que assigna el mateix coeficient a totes les variables.
+      - |-
+        És la combinació que millor prediu una resposta externa.
+    correcta: B
+    explicacio: |-
+      La primera component maximitza la variància de la combinació lineal amb la restricció que el vector de coeficients tingui longitud 1. Sense aquesta restricció, es podria augmentar arbitràriament la variància multiplicant tots els coeficients per una constant.
+
+      L'ACP no necessita una variable resposta externa.
+    revisio: pendent
+
+  - id: E27-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Propietats de les components principals
+    origen: |-
+      apunts: q:especifica27-propietats
+    enunciat: |-
+      Quina afirmació és correcta sobre les components principals?
+    opcions:
+      - |-
+        Són sempre independents entre si.
+      - |-
+        Totes expliquen la mateixa proporció de variància.
+      - |-
+        Invertir el signe d'una component modifica la informació que conté.
+      - |-
+        Estan incorrelacionades, però no necessàriament són independents.
+    correcta: D
+    explicacio: |-
+      Les components principals tenen covariàncies nul·les entre si. Això no implica independència en general.
+
+      Les seves variàncies són els valors propis i no han de ser iguals. Invertir el signe d'una component només canvia l'orientació de l'eix, sense modificar la informació ni les distàncies.
+    revisio: pendent
+
+  - id: E27-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Perfils en correspondències
+    origen: |-
+      apunts: q:especifica27-perfils
+    enunciat: |-
+      En una anàlisi de correspondències, dos grups d'edat tenen perfils de fila molt semblants. Què significa?
+    opcions:
+      - |-
+        Els dos grups tenen les mateixes persones.
+      - |-
+        Les proporcions entre les categories de columna són molt semblants.
+      - |-
+        Les dues variables de la taula són necessàriament independents.
+      - |-
+        Els dos grups tenen necessàriament el mateix nombre de persones.
+    correcta: B
+    explicacio: |-
+      Un perfil de fila divideix cada freqüència pel total de la fila. Dos perfils semblants indiquen distribucions relatives semblants entre les categories de columna.
+
+      Els grups poden tenir grandàries diferents. La semblança de dos perfils tampoc garanteix la independència de tota la taula.
+    revisio: pendent
+
+  - id: E27-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Agrupament jeràrquic aglomeratiu
+    origen: |-
+      apunts: q:especifica27-jerarquic
+    enunciat: |-
+      Què caracteritza un mètode jeràrquic aglomeratiu habitual?
+    opcions:
+      - |-
+        Exigeix fixar el nombre final de grups abans de construir la jerarquia.
+      - |-
+        Reassigna totes les observacions després de cada fusió.
+      - |-
+        Comença amb una observació per grup i fusiona grups successivament.
+      - |-
+        Comença amb un sol grup i el divideix successivament.
+    correcta: C
+    explicacio: |-
+      El mètode aglomeratiu comença amb una observació per grup i fusiona grups successivament. Les fusions es representen en un dendrograma i, en els procediments habituals, no es desfan.
+
+      El nombre de grups es pot decidir després, escollint on tallar el dendrograma.
+    revisio: pendent
+
+  - id: E27-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Agrupament de variables i ACP
+    origen: |-
+      apunts: q:especifica27-variables
+    enunciat: |-
+      Què diferencia l'agrupament de variables de l'ACP?
+    opcions:
+      - |-
+        L'agrupament identifica blocs de variables semblants; l'ACP construeix combinacions lineals.
+      - |-
+        L'agrupament sempre genera components ortogonals.
+      - |-
+        L'ACP només pot analitzar dues variables alhora.
+      - |-
+        L'agrupament garanteix que cada bloc correspon a un concepte latent real.
+    correcta: A
+    explicacio: |-
+      L'agrupament de variables identifica blocs de variables semblants segons una dissemblança determinada. No genera automàticament una puntuació que resumeixi cada bloc.
+
+      L'ACP construeix noves variables com a combinacions lineals de les originals. La interpretació substantiva dels grups o components requereix validació.
+    revisio: pendent
+
+  - id: E27-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Variància explicada
+    origen: |-
+      apunts: q:especifica27-variancia
+    enunciat: |-
+      Una ACP sobre quatre variables estandarditzades té valors propis
+
+      \[ 2{,}4;\quad 1{,}0;\quad 0{,}4;\quad 0{,}2. \]
+
+      Quin percentatge de variància expliquen conjuntament les dues primeres components?
+    opcions:
+      - |-
+        25%.
+      - |-
+        95%.
+      - |-
+        85%.
+      - |-
+        60%.
+    correcta: C
+    explicacio: |-
+      La suma dels valors propis és
+
+      \[ 2{,}4+1{,}0+0{,}4+0{,}2=4. \]
+
+      Les dues primeres components expliquen
+
+      \[ \frac{2{,}4+1{,}0}{4} =\frac{3{,}4}{4} =0{,}85, \]
+
+      és a dir, el 85% de la variància total.
+    revisio: pendent
+
+  - id: E27-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Preparació de les marques del decatló
+    origen: |-
+      apunts: q:especifica27-decatlo
+    enunciat: |-
+      Es fa una ACP de les deu marques del decatló, algunes en segons i altres en metres. Es vol donar el mateix pes inicial de variància a cada prova i facilitar que valors alts signifiquin millor rendiment.
+
+      Quina preparació és adequada?
+    opcions:
+      - |-
+        Estandarditzar totes les marques i invertir el sentit de les variables de temps.
+      - |-
+        Estandarditzar només les proves mesurades en metres.
+      - |-
+        Sumar directament segons i metres abans de fer l'ACP.
+      - |-
+        Centrar les marques sense modificar-ne l'escala ni el sentit.
+    correcta: A
+    explicacio: |-
+      Estandarditzar totes les marques dona variància inicial igual a 1 a cada prova i evita que les escales en segons i metres dominin el resultat.
+
+      Invertir el sentit dels temps facilita que valors alts representin millor rendiment en totes les proves. Aquesta inversió facilita la interpretació, però no és necessària per calcular l'ACP.
+    revisio: pendent
+
+  - id: E27-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Freqüències esperades sota independència
+    origen: |-
+      apunts: q:especifica27-esperades
+    enunciat: |-
+      En una taula d'edat i mitjà d'informació hi ha 300 persones. La fila de joves suma 100 i la columna de xarxes socials suma 120.
+
+      Quantes persones esperaríem a la cel·la joves–xarxes sota independència?
+    opcions:
+      - |-
+        40.
+      - |-
+        120.
+      - |-
+        80.
+      - |-
+        100.
+    correcta: A
+    explicacio: |-
+      Sota independència, la freqüència esperada és
+
+      \[ m_{ab} =\frac{n_{a+}n_{+b}}{n} =\frac{100\cdot120}{300} =40. \]
+
+      La proporció global que prefereix xarxes és $120/300=0{,}40$; sota independència, aquesta mateixa proporció s'aplica als 100 joves.
+    revisio: pendent
+
+  - id: E27-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Inèrcia de correspondències
+    origen: |-
+      apunts: q:especifica27-inercia
+    enunciat: |-
+      Una taula de contingència té 200 observacions i un estadístic khi-quadrat de Pearson igual a 50.
+
+      Quina és la inèrcia total de l'anàlisi de correspondències?
+    opcions:
+      - |-
+        50.
+      - |-
+        $0{,}25$.
+      - |-
+        $0{,}50$.
+      - |-
+        4.
+    correcta: B
+    explicacio: |-
+      La inèrcia total és l'estadístic khi-quadrat de Pearson dividit pel nombre d'observacions:
+
+      \[ \text{Inèrcia} =\frac{\chi^2}{n} =\frac{50}{200} =0{,}25. \]
+
+      Resumeix l'allunyament de la taula respecte de la independència.
+    revisio: pendent
+
+  - id: E27-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Assignació en k-means
+    origen: |-
+      apunts: q:especifica27-kmeans
+    enunciat: |-
+      En una iteració de k-means amb distància euclidiana, els centres de dos grups són $A=(0,0)$ i $B=(4,0)$. Es vol assignar l'observació $P=(3,1)$.
+
+      A quin grup s'assigna en aquest pas?
+    opcions:
+      - |-
+        Als dos grups, perquè k-means permet assignacions múltiples.
+      - |-
+        A cap grup, perquè no coincideix amb cap centre.
+      - |-
+        Al grup A, perquè el seu centre és l'origen.
+      - |-
+        Al grup B, perquè la distància al quadrat és 2, davant de 10 per a A.
+    correcta: D
+    explicacio: |-
+      Les distàncies euclidianes al quadrat són
+
+      \[ d^2(P,A)=(3-0)^2+(1-0)^2=10, \]
+
+      \[ d^2(P,B)=(3-4)^2+(1-0)^2=2. \]
+
+      Com que $2<10$, l'observació s'assigna al grup B. En aquest pas, k-means assigna cada observació al centre més proper.
+    revisio: pendent

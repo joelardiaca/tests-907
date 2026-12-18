@@ -1,0 +1,306 @@
+# E21 · Contrastos d'hipòtesis · importat de preguntes_especific_17_33.tex
+tema: 21
+part: especific
+bloc: E2
+titol: |-
+  Contrastos d'hipòtesis
+preguntes:
+  - id: E21-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació del valor p
+    origen: |-
+      apunts: q:especifica21-valorp
+    enunciat: |-
+      Un contrast dona un valor p de $0{,}03$. Quina interpretació és correcta?
+    opcions:
+      - |-
+        La probabilitat que la hipòtesi nul·la sigui certa és del 3%.
+      - |-
+        Sota la hipòtesi nul·la, la probabilitat d'un resultat tan extrem o més és del 3%.
+      - |-
+        La probabilitat que l'efecte tingui importància pràctica és del 97%.
+      - |-
+        La probabilitat que el resultat es reprodueixi en una nova mostra és del 97%.
+    correcta: B
+    explicacio: |-
+      El valor p es calcula sota $H_0$ i expressa la probabilitat d'un resultat tan extrem o més que l'observat, segons l'estadístic i l'alternativa. No és la probabilitat que $H_0$ sigui certa ni una mesura de la importància pràctica de l'efecte.
+    revisio: pendent
+
+  - id: E21-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Error de tipus II i potència
+    origen: |-
+      apunts: q:especifica21-potencia
+    enunciat: |-
+      Per a un valor concret del paràmetre sota l'alternativa, la probabilitat d'error de tipus II és $0{,}20$.
+
+      Quina és la potència del contrast en aquest valor?
+    opcions:
+      - |-
+        $0{,}05$.
+      - |-
+        $0{,}95$.
+      - |-
+        $0{,}80$.
+      - |-
+        $0{,}20$.
+    correcta: C
+    explicacio: |-
+      La potència és el complement de la probabilitat d'error de tipus II en el valor considerat:
+
+      \[ \pi(\theta)=1-\beta(\theta) =1-0{,}20=0{,}80. \]
+    revisio: pendent
+
+  - id: E21-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Lema de Neyman–Pearson
+    origen: |-
+      apunts: q:especifica21-neyman
+    enunciat: |-
+      Quin resultat estableix el lema de Neyman–Pearson?
+    opcions:
+      - |-
+        Qualsevol contrast de nivell $\alpha$ té una potència igual a $1-\alpha$.
+      - |-
+        Per a una nul·la simple contra una alternativa simple, el contrast de raó de versemblances adequat és el més potent de nivell $\alpha$.
+      - |-
+        El contrast més potent és el que rebutja sempre la hipòtesi nul·la.
+      - |-
+        Per a qualsevol alternativa composta, existeix un contrast uniformement més potent.
+    correcta: B
+    explicacio: |-
+      El lema estableix el contrast més potent de nivell $\alpha$ per a una nul·la simple contra una alternativa simple. Rebutja per valors grans de
+
+      \[ \frac{L(\theta_1;\mathbf x)}{L(\theta_0;\mathbf x)}, \]
+
+      amb el llindar adequat i, si cal, aleatorització a la frontera. No garanteix un contrast uniformement més potent per a qualsevol alternativa composta.
+    revisio: pendent
+
+  - id: E21-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació del contrast global d'ANOVA
+    origen: |-
+      apunts: q:especifica21-anova
+    enunciat: |-
+      Un ANOVA d'un factor rebutja la igualtat de mitjanes de quatre grups.
+
+      Quina conclusió permet obtenir el contrast global?
+    opcions:
+      - |-
+        Hi ha evidència que no totes les mitjanes poblacionals són iguals.
+      - |-
+        Les variàncies poblacionals dels quatre grups són diferents.
+      - |-
+        El grup amb la mitjana mostral més alta difereix de tots els altres.
+      - |-
+        Totes les parelles de grups tenen mitjanes diferents.
+    correcta: A
+    explicacio: |-
+      L'ANOVA contrasta
+
+      \[ H_0:\mu_1=\mu_2=\mu_3=\mu_4. \]
+
+      Rebutjar indica que no totes les mitjanes són iguals, però no identifica les parelles que difereixen. Calen comparacions posteriors amb control de multiplicitat.
+    revisio: pendent
+
+  - id: E21-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Prova dels signes i Wilcoxon
+    origen: |-
+      apunts: q:especifica21-signes-wilcoxon
+    enunciat: |-
+      Quina afirmació distingeix adequadament la prova dels signes del Wilcoxon de rangs amb signe?
+    opcions:
+      - |-
+        Totes dues proves requereixen normalitat de les diferències.
+      - |-
+        Wilcoxon contrasta qualsevol mediana sense supòsits sobre la forma de la distribució.
+      - |-
+        La prova dels signes utilitza les magnituds; Wilcoxon utilitza només si les diferències són positives o negatives.
+      - |-
+        Els signes utilitzen només la direcció; Wilcoxon incorpora rangs i requereix simetria per interpretar-lo com a contrast de centre.
+    correcta: D
+    explicacio: |-
+      La prova dels signes utilitza només si les diferències són positives o negatives. Wilcoxon incorpora els rangs dels seus valors absoluts.
+
+      Per interpretar el Wilcoxon de rangs amb signe com un contrast d'un centre de posició, cal simetria. Sense aquesta condició, no és un contrast general de la mediana.
+    revisio: pendent
+
+  - id: E21-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Contrast d'una mitjana amb variància coneguda
+    origen: |-
+      apunts: q:especifica21-mitjana
+    enunciat: |-
+      Una mostra i.i.d. de grandària 25 prové d'una població normal amb desviació estàndard coneguda $\sigma=10$. La mitjana observada és 105.
+
+      Es contrasta $H_0:\mu=100$ contra $H_1:\mu\neq100$ al nivell del 5%, amb valor crític $1{,}96$.
+
+      Quina decisió correspon?
+    opcions:
+      - |-
+        Rebutjar $H_0$, perquè $Z=2{,}5$.
+      - |-
+        No rebutjar $H_0$, perquè $Z=0{,}5$.
+      - |-
+        Rebutjar $H_0$, perquè $Z=12{,}5$.
+      - |-
+        No rebutjar $H_0$, perquè $Z=2{,}5$.
+    correcta: A
+    explicacio: |-
+      L'error estàndard és
+
+      \[ \frac{\sigma}{\sqrt n}=\frac{10}{\sqrt{25}}=2. \]
+
+      Per tant,
+
+      \[ Z=\frac{105-100}{2}=2{,}5. \]
+
+      Com que $|Z|>1{,}96$, es rebutja $H_0$ en el contrast bilateral del 5%.
+    revisio: pendent
+
+  - id: E21-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Contrast d'ajustament khi-quadrat
+    origen: |-
+      apunts: q:especifica21-ajustament
+    enunciat: |-
+      En 100 observacions independents es registren 60 casos de la categoria A i 40 de B. Es contrasta que les dues categories tenen probabilitat $0{,}5$.
+
+      El valor crític khi-quadrat amb un grau de llibertat al 5% és $3{,}841$.
+
+      Quin resultat correspon?
+    opcions:
+      - |-
+        $Q=4$; es rebutja $H_0$.
+      - |-
+        $Q=2$; no es rebutja $H_0$.
+      - |-
+        $Q=0$; no es rebutja $H_0$.
+      - |-
+        $Q=4$; no es rebutja $H_0$.
+    correcta: A
+    explicacio: |-
+      Sota $H_0$, les freqüències esperades són 50 i 50:
+
+      \[ Q=\frac{(60-50)^2}{50} +\frac{(40-50)^2}{50} =2+2=4. \]
+
+      Hi ha $2-1=1$ grau de llibertat. Com que $4>3{,}841$, es rebutja $H_0$ al nivell del 5%.
+    revisio: pendent
+
+  - id: E21-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Recompte de ratxes
+    origen: |-
+      apunts: q:especifica21-ratxes
+    enunciat: |-
+      En la successió
+
+      \[ +\quad+\quad-\quad-\quad-\quad+\quad+\quad- \]
+
+      quantes ratxes hi ha?
+    opcions:
+      - |-
+        3.
+      - |-
+        2.
+      - |-
+        8.
+      - |-
+        4.
+    correcta: D
+    explicacio: |-
+      Una ratxa és un bloc consecutiu de la mateixa categoria. Els blocs de la successió són
+
+      \[ (++),\qquad(---),\qquad(++),\qquad(-). \]
+
+      Per tant, hi ha quatre ratxes: tres canvis de signe més la ratxa inicial.
+    revisio: pendent
+
+  - id: E21-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Elecció d'una prova per rangs
+    origen: |-
+      apunts: q:especifica21-kruskal
+    enunciat: |-
+      Es comparen tres grups independents amb una variable quantitativa molt asimètrica. Es vol contrastar globalment la igualtat de distribucions mitjançant rangs, sense assumir normalitat.
+
+      Quina prova és adequada?
+    opcions:
+      - |-
+        Wilcoxon de rangs amb signe.
+      - |-
+        Prova de ratxes.
+      - |-
+        Kruskal–Wallis.
+      - |-
+        Mann–Whitney.
+    correcta: C
+    explicacio: |-
+      Kruskal–Wallis compara globalment els rangs de diversos grups independents. Mann–Whitney compara dos grups; Wilcoxon de rangs amb signe estudia una mostra o diferències aparellades; la prova de ratxes estudia l'ordenació d'una successió.
+    revisio: pendent
+
+  - id: E21-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Contrast de raó de versemblances
+    origen: |-
+      apunts: q:especifica21-rao
+    enunciat: |-
+      Un model general té tres paràmetres lliures i el model sota $H_0$ en té dos. S'obté
+
+      \[ -2\log\Lambda=5. \]
+
+      Sota les condicions de Wilks, el valor crític khi-quadrat amb un grau de llibertat al 5% és $3{,}841$.
+
+      Quina decisió correspon?
+    opcions:
+      - |-
+        No rebutjar, perquè la raó de versemblances es contrasta sempre per valors petits de $-2\log\Lambda$.
+      - |-
+        Rebutjar, perquè 5 supera $3{,}841$ amb un grau de llibertat.
+      - |-
+        No rebutjar, perquè cal utilitzar tres graus de llibertat.
+      - |-
+        Rebutjar, utilitzant dos graus de llibertat.
+    correcta: B
+    explicacio: |-
+      Sota les condicions de Wilks, els graus de llibertat són la diferència de dimensions:
+
+      \[ q=3-2=1. \]
+
+      Es rebutja per valors grans de $-2\log\Lambda$. Com que
+
+      \[ 5>3{,}841, \]
+
+      es rebutja $H_0$ al nivell aproximat del 5%.
+    revisio: pendent

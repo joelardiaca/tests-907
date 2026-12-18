@@ -1,0 +1,227 @@
+# G09 · Organització institucional de Catalunya · importat de preguntes_general_1_12.tex
+tema: 9
+part: general
+bloc: G2
+titol: |-
+  Organització institucional de Catalunya
+preguntes:
+  - id: G09-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu9-majories
+    enunciat: |-
+      Quina majoria exigeix l'Estatut d'autonomia de Catalunya per aprovar la llei electoral catalana en una votació final sobre el conjunt del text?
+    opcions:
+      - |-
+        Majoria de tres cinquenes parts dels diputats.
+      - |-
+        Majoria de dos terços dels diputats.
+      - |-
+        Majoria absoluta dels diputats.
+      - |-
+        Majoria simple dels diputats presents.
+    correcta: B
+    explicacio: |-
+      L'article 56.2 EAC exigeix una majoria de dos terços dels diputats en una votació final sobre el conjunt del text de la llei electoral catalana. Es tracta d'una excepció a la majoria absoluta exigida amb caràcter general per a les lleis de desenvolupament bàsic de l'Estatut.
+    revisio: pendent
+
+  - id: G09-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu9-diputacio-permanent
+    enunciat: |-
+      Quina de les afirmacions següents sobre la Diputació Permanent del Parlament de Catalunya és correcta?
+    opcions:
+      - |-
+        El seu mandat finalitza automàticament amb la dissolució del Parlament.
+      - |-
+        Està integrada per 25 membres, inclosos necessàriament els diputats que formen part del Govern.
+      - |-
+        Els seus membres mantenen la condició de diputats fins a la constitució del nou Parlament en cas de dissolució de la cambra.
+      - |-
+        No pot exercir funcions de control sobre els decrets llei un cop expirat el mandat parlamentari.
+    correcta: C
+    explicacio: |-
+      La Diputació Permanent garanteix la continuïtat dels poders parlamentaris. Està integrada per 23 membres, que mantenen la condició de diputats fins a la constitució del nou Parlament en cas de dissolució o expiració del mandat. Els membres del Govern no en poden formar part.
+    revisio: pendent
+
+  - id: G09-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu9-delegacio-legislativa
+    enunciat: |-
+      En relació amb la delegació de la potestat legislativa del Parlament en el Govern, quina afirmació és correcta?
+    opcions:
+      - |-
+        El pressupost de la Generalitat pot ser objecte de delegació legislativa si aquesta s'aprova per majoria absoluta.
+      - |-
+        La reforma de l'Estatut pot ser objecte de delegació mitjançant una llei de bases.
+      - |-
+        Les lleis de desenvolupament bàsic de l'Estatut poden ser objecte de delegació quan aquesta consisteixi a elaborar un text refós.
+      - |-
+        Cap de les anteriors.
+    correcta: C
+    explicacio: |-
+      L'article 63 EAC exclou les lleis de desenvolupament bàsic de la delegació legislativa al Govern, excepte quan aquesta consisteixi a elaborar un text refós. La reforma de l'Estatut i el pressupost de la Generalitat no poden ser objecte de delegació legislativa.
+    revisio: pendent
+
+  - id: G09-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu9-composicio-govern
+    enunciat: |-
+      Quina de les afirmacions següents sobre la composició del Govern de la Generalitat és correcta?
+    opcions:
+      - |-
+        El Govern ha de disposar obligatòriament d'un conseller primer o d'un vicepresident.
+      - |-
+        Tots els membres del Govern han de tenir la condició de diputats al Parlament.
+      - |-
+        El conseller primer ha de ser necessàriament titular d'un departament.
+      - |-
+        El vicepresident és titular d'un departament i el seu nomenament exclou l'existència d'un conseller primer.
+    correcta: D
+    explicacio: |-
+      La vicepresidència i la conselleria primera són figures opcionals i mútuament excloents. El vicepresident és titular d'un departament, mentre que el conseller primer no ho és. Només el president de la Generalitat ha de tenir necessàriament la condició de diputat.
+    revisio: pendent
+
+  - id: G09-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu9-decret-llei
+    enunciat: |-
+      Què succeeix si un decret llei de la Generalitat no és validat expressament pel Parlament dins dels trenta dies següents a la seva promulgació?
+    opcions:
+      - |-
+        Continua vigent fins que el Parlament n'acordi expressament la derogació.
+      - |-
+        El Govern pot prorrogar-ne la vigència durant trenta dies addicionals.
+      - |-
+        Es converteix automàticament en una llei ordinària.
+      - |-
+        Queda derogat.
+    correcta: D
+    explicacio: |-
+      D'acord amb l'article 64.2 EAC, els decrets llei queden derogats si no són validats expressament pel Parlament en el termini improrrogable de trenta dies següents a la promulgació.
+    revisio: pendent
+
+  - id: G09-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu9-investidura
+    enunciat: |-
+      Si cap candidat a la Presidència de la Generalitat no obté la confiança del Parlament, en quin moment es produeix la dissolució automàtica de la cambra?
+    opcions:
+      - |-
+        Quan transcorren dos mesos des de la primera votació d'investidura.
+      - |-
+        Quan transcorren trenta dies des de la primera votació d'investidura.
+      - |-
+        Quan transcorren dos mesos des de la constitució del Parlament.
+      - |-
+        Quan transcorren dos mesos des de la darrera votació d'investidura.
+    correcta: A
+    explicacio: |-
+      L'article 67.3 EAC estableix que, si transcorren dos mesos des de la primera votació d'investidura sense que cap candidat sigui elegit, el Parlament es dissol automàticament i es convoquen noves eleccions.
+    revisio: pendent
+
+  - id: G09-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu9-mocio-censura
+    enunciat: |-
+      Quina afirmació és correcta en relació amb la moció de censura contra el president de la Generalitat?
+    opcions:
+      - |-
+        No és necessari que inclogui un candidat alternatiu a la Presidència.
+      - |-
+        Pot ser proposada per dos grups parlamentaris i requereix majoria absoluta per ser aprovada.
+      - |-
+        Pot ser presentada per una desena part dels diputats i s'aprova per majoria simple.
+      - |-
+        La seva aprovació comporta necessàriament la dissolució del Parlament i la convocatòria de noves eleccions.
+    correcta: B
+    explicacio: |-
+      La moció de censura pot ser proposada per una cinquena part dels diputats o per dos grups parlamentaris. Té caràcter constructiu i requereix majoria absoluta. Si s'aprova, el candidat alternatiu s'entén investit president de la Generalitat.
+    revisio: pendent
+
+  - id: G09-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu9-atribucions-president
+    enunciat: |-
+      Quina de les funcions següents correspon al president de la Generalitat en exercici de la representació ordinària de l'Estat a Catalunya?
+    opcions:
+      - |-
+        Nomenar els membres del Consell de Garanties Estatutàries.
+      - |-
+        Promulgar en nom del rei les lleis de Catalunya.
+      - |-
+        Resoldre els conflictes d'atribucions entre consellers.
+      - |-
+        Convocar les eleccions al Parlament de Catalunya.
+    correcta: B
+    explicacio: |-
+      La promulgació de les lleis en nom del rei és una atribució del president com a representant ordinari de l'Estat a Catalunya, d'acord amb l'article 11 de la Llei 13/2008. La convocatòria d'eleccions i el nomenament dels membres del CGE corresponen a la representació de la Generalitat, i la resolució de conflictes d'atribucions correspon a la direcció de l'acció de govern.
+    revisio: pendent
+
+  - id: G09-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu9-dictamens-cge
+    enunciat: |-
+      Quin caràcter té el dictamen del Consell de Garanties Estatutàries previ a la interposició d'un recurs d'inconstitucionalitat pel Govern de la Generalitat?
+    opcions:
+      - |-
+        Preceptiu i no vinculant.
+      - |-
+        Facultatiu i vinculant.
+      - |-
+        Facultatiu i no vinculant.
+      - |-
+        Preceptiu i vinculant.
+    correcta: A
+    explicacio: |-
+      Els dictàmens del CGE previs a la interposició d'un recurs d'inconstitucionalitat tenen caràcter preceptiu. Tanmateix, tots els dictàmens del CGE són no vinculants: és obligatori sol·licitar-los en els supòsits previstos, però no seguir-ne les conclusions.
+    revisio: pendent
+
+  - id: G09-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu9-composicio-cge
+    enunciat: |-
+      Quina de les afirmacions següents sobre els membres del Consell de Garanties Estatutàries és correcta?
+    opcions:
+      - |-
+        Sis membres són proposats pel Parlament per majoria de tres cinquenes parts i tres són proposats pel Govern.
+      - |-
+        Els seus membres tenen un mandat de sis anys, renovable una sola vegada.
+      - |-
+        Els membres proposats pel Govern són nomenats directament pel Govern, sense intervenció del president de la Generalitat.
+      - |-
+        Està integrat per nou membres, sis dels quals són elegits pel Parlament per majoria absoluta.
+    correcta: A
+    explicacio: |-
+      El CGE està integrat per nou membres nomenats pel president de la Generalitat. Sis són proposats pel Parlament per majoria de tres cinquenes parts i tres pel Govern, un dels quals a proposta del Consell de Governs Locals. El mandat és de sis anys i no és renovable.
+    revisio: pendent

@@ -1,0 +1,19 @@
+---
+title: "Simulacre d'examen"
+description: "Simulacre amb el format i la qualificació de l'exercici de la convocatòria 907."
+---
+
+Un examen complet amb les tres parts de l'exercici, o una versió reduïda que en manté
+les proporcions. La correcció es fa al final i cada part es qualifica per separat.
+
+```{=html}
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/app/quiz.css">
+<div id="quiz-app" data-mode="simulacre"><p>Carregant el banc de preguntes…</p></div>
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/auto-render.min.js"></script>
+<script src="assets/app/formules.js"></script>
+<script src="dades/banc.js"></script>
+<script src="assets/app/quiz-core.js"></script>
+<script src="assets/app/quiz-ui.js"></script>
+```

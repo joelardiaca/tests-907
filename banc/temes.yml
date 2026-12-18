@@ -1,0 +1,824 @@
+# Temes i blocs del temari 907.
+# Generat una vegada per scripts/crear_temes.R; ara és font: es pot editar a mà.
+
+blocs:
+  - id: G1
+    part: general
+    nom: Bon govern, transparència i protecció de dades
+  - id: G2
+    part: general
+    nom: Marc constitucional, estatutari i institucional
+  - id: G3
+    part: general
+    nom: Organització, potestats i procediment administratiu
+  - id: G4
+    part: general
+    nom: Administració electrònica, revisió i control jurisdiccional
+  - id: G5
+    part: general
+    nom: Polítiques públiques i actuació administrativa
+  - id: G6
+    part: general
+    nom: Finances, personal i responsabilitat penal
+  - id: E1
+    part: especific
+    nom: Marc institucional, producció estadística i gestió de dades
+    nom_oficial: Governança, cicle de la producció estadística i processament de dades
+  - id: E2
+    part: especific
+    nom: Fonaments i mètodes estadístics
+    nom_oficial: Inferència, modelització i anàlisi estadística
+  - id: E3
+    part: especific
+    nom: Estadístiques demogràfiques, socials i econòmiques
+    nom_oficial: Principals conceptes i fonts de dades per a l’anàlisi
+temes:
+  - id: G01
+    part: general
+    numero: 1
+    bloc: G1
+    titol: Bon govern i govern obert
+    oficial: Bon govern. Principis ètics i de conducta dels empleats i empleades públics.
+      El dret a una bona administració i a serveis públics de qualitat. Les cartes
+      de serveis i l'avaluació permanent dels serveis públics. Govern obert. Dades
+      obertes.
+  - id: G02
+    part: general
+    numero: 2
+    bloc: G1
+    titol: Governança de dades i administració digital
+    oficial: Governança de les dades a l'administració digital. Característiques de
+      les dades. L'administració digital. Model d'administració digital a Catalunya
+      i principals actors en el desenvolupament de l'administració digital. Règim
+      jurídic de l'administració digital i de l'ús de mitjans electrònics.
+  - id: G03
+    part: general
+    numero: 3
+    bloc: G1
+    titol: Transparència i accés a la informació pública
+    oficial: 'Transparència i accés a la informació pública: principis generals. Regulació
+      de la transparència en l''activitat pública. El portal de la transparència.
+      Accés a la informació pública.'
+  - id: G04
+    part: general
+    numero: 4
+    bloc: G1
+    titol: Garanties de la transparència i dret d'accés
+    oficial: Sistema de garanties de la transparència. Dret d'accés a la informació
+      pública. La Comissió de Garantia del Dret d'Accés a la Informació Pública.
+  - id: G05
+    part: general
+    numero: 5
+    bloc: G1
+    titol: Protecció de dades de caràcter personal
+    oficial: Protecció de dades de caràcter personal. Normativa de protecció de dades.
+      La conservació i l'eliminació de les dades personals a l'Administració. El delegat
+      de protecció de dades. L'anàlisi de riscos i l'aplicació de mesures de seguretat.
+      Infraccions i sancions.
+  - id: G06
+    part: general
+    numero: 6
+    bloc: G1
+    titol: Institucions de control i de garantia
+    oficial: 'Institucions de control i de garantia: el Síndic de Greuges, l''Autoritat
+      Catalana de Protecció de Dades i l''Oficina Antifrau de Catalunya.'
+  - id: G07
+    part: general
+    numero: 7
+    bloc: G2
+    titol: Marc constitucional
+    oficial: Marc constitucional. Principis. Drets i deures fonamentals de les persones.
+      Garanties. Organització institucional. El poder judicial.
+  - id: G08
+    part: general
+    numero: 8
+    bloc: G2
+    titol: Marc estatutari
+    oficial: 'Marc estatutari. L''Estatut d''autonomia de Catalunya: naturalesa jurídica,
+      estructura, principis rectors, drets i deures, i competències.'
+  - id: G09
+    part: general
+    numero: 9
+    bloc: G2
+    titol: Organització institucional de Catalunya
+    oficial: 'Organització institucional de Catalunya: el Parlament, el Govern i el
+      president o presidenta de la Generalitat. El Consell de Garanties Estatutàries.'
+  - id: G10
+    part: general
+    numero: 10
+    bloc: G2
+    titol: Organització de l'Administració de la Generalitat de Catalunya
+    oficial: 'Organització de l''Administració de la Generalitat de Catalunya: òrgans
+      superiors i alts càrrecs. Departaments: estructura i tipologia d''òrgans.'
+  - id: G11
+    part: general
+    numero: 11
+    bloc: G2
+    titol: Sector públic instrumental de l'Administració de la Generalitat de Catalunya
+    oficial: Sector públic instrumental de l'Administració de la Generalitat de Catalunya.
+      Organismes autònoms, entitats de dret públic sotmeses a l'ordenament jurídic
+      privat, consorcis, societats mercantils i fundacions.
+  - id: G12
+    part: general
+    numero: 12
+    bloc: G2
+    titol: La Unió Europea
+    oficial: 'La Unió europea: fundació i evolució. Àmbits d''actuació. Institucions
+      de la Unió Europea: el Parlament Europeu, el Consell Europeu, el Consell de
+      la Unió Europea, la Comissió Europea, el Tribunal de Justícia de la Unió Europea.'
+  - id: G13
+    part: general
+    numero: 13
+    bloc: G3
+    titol: Administració pública i potestats administratives
+    oficial: 'El concepte d''Administració pública. El principi de legalitat. Les
+      potestats administratives: formes d''atribució i classes. Les potestats reglades
+      i les discrecionals. Els drets i deures de les persones en les seves relacions
+      amb l''Administració pública. Els òrgans col·legiats de les administracions
+      públiques.'
+  - id: G14
+    part: general
+    numero: 14
+    bloc: G3
+    titol: La competència administrativa
+    oficial: 'La competència administrativa: concepte, classes i naturalesa. Els criteris
+      de delimitació i formes d''atribució. Les relacions interorgàniques. La jerarquia
+      administrativa. La delegació, l''avocació i la substitució. La coordinació administrativa.'
+  - id: G15
+    part: general
+    numero: 15
+    bloc: G3
+    titol: El reglament
+    oficial: 'El reglament: concepte i fonament. Les classes de reglaments. El procediment
+      d''elaboració dels reglaments. El principi d''inderogabilitat singular dels
+      reglaments. El règim d''impugnació dels reglaments. La qüestió d''il·legalitat.'
+  - id: G16
+    part: general
+    numero: 16
+    bloc: G3
+    titol: L'acte administratiu
+    oficial: 'L''acte administratiu: concepte i classes. Els elements de l''acte administratiu.
+      La motivació i la forma de l''acte administratiu. El silenci administratiu.
+      L''eficàcia de l''acte administratiu: principis generals. L''executivitat de
+      l''acte administratiu. La notificació i publicació de l''acte administratiu.
+      La invalidesa dels actes administratius. La convalidació.'
+  - id: G17
+    part: general
+    numero: 17
+    bloc: G3
+    titol: El procediment administratiu
+    oficial: 'Les persones interessades en el procediment. El procediment administratiu:
+      concepte i principis. El procediment administratiu comú. El procediment administratiu
+      derivat de l''organització pròpia de la Generalitat de Catalunya.'
+  - id: G18
+    part: general
+    numero: 18
+    bloc: G4
+    titol: Accés electrònic, atenció ciutadana i registre
+    oficial: L'accés electrònic del ciutadà a l'Administració. L'atenció multicanal.
+      La identificació i la signatura electrònica. L'espai digital del ciutadà i de
+      l'empresa. El registre electrònic. Les oficines d'assistència en matèria de
+      registre.
+  - id: G19
+    part: general
+    numero: 19
+    bloc: G4
+    titol: Tramitació electrònica i interoperabilitat
+    oficial: Les eines de tramitació electrònica a Catalunya. La interoperabilitat.
+      Les comunicacions i les notificacions electròniques. La seu electrònica i el
+      tauler electrònic. L'extranet de les administracions públiques catalanes.
+  - id: G20
+    part: general
+    numero: 20
+    bloc: G4
+    titol: Revisió en via administrativa i recursos administratius
+    oficial: 'La revisió dels actes en via administrativa: la revisió d''ofici. La
+      revocació dels actes administratius. Els recursos administratius: objecte i
+      classes.'
+  - id: G21
+    part: general
+    numero: 21
+    bloc: G4
+    titol: Control jurisdiccional de l'Administració
+    oficial: 'El control jurisdiccional de l''Administració pública: contenciós, laboral,
+      civil i penal. La jurisdicció contenciosa administrativa: concepte, naturalesa,
+      extensió i límits. Els actes impugnables. La sentència en el procediment contenciós:
+      execució i revisió. El recurs contenciós especial dels drets i llibertats fonamentals.'
+  - id: G22
+    part: general
+    numero: 22
+    bloc: G5
+    titol: Avaluació i control de les polítiques públiques
+    oficial: Avaluació de les polítiques públiques. Control de les polítiques públiques.
+  - id: G23
+    part: general
+    numero: 23
+    bloc: G5
+    titol: L'avaluació econòmica de les polítiques públiques
+    oficial: L'avaluació econòmica de les polítiques públiques. L'informe d'impacte
+      econòmic i social. Els processos de revisió de la despesa.
+  - id: G24
+    part: general
+    numero: 24
+    bloc: G5
+    titol: Contractació pública
+    oficial: La contractació pública. La classificació dels contractes. Les formes
+      d'adjudicació. Els drets i les obligacions del contractista i de l'Administració.
+      La contractació electrònica.
+  - id: G25
+    part: general
+    numero: 25
+    bloc: G5
+    titol: Gestió dels serveis públics, foment i subvencions
+    oficial: Formes de gestió dels serveis públics. La concessió. L'activitat administrativa
+      de promoció o foment. Subvencions i ajuts.
+  - id: G26
+    part: general
+    numero: 26
+    bloc: G5
+    titol: Patrimoni públic i expropiació
+    oficial: 'El patrimoni públic: el domini públic i sistemes d''ús. Els béns patrimonials.
+      L''expropiació forçosa. El procediment expropiatori. Les expropiacions especials.'
+  - id: G27
+    part: general
+    numero: 27
+    bloc: G5
+    titol: Inspecció i potestat sancionadora
+    oficial: Potestat inspectora de les administracions públiques. Plans d'inspecció.
+      Drets i deures dels subjectes intervinents. Potestat sancionadora de les administracions
+      públiques. Procediment sancionador.
+  - id: G28
+    part: general
+    numero: 28
+    bloc: G5
+    titol: Responsabilitat patrimonial
+    oficial: Responsabilitat patrimonial de les administracions públiques. Àmbits
+      de responsabilitat patrimonial. Acció de responsabilitat. Procediment. Òrgans
+      competents. Responsabilitat de les autoritats i del personal al servei de les
+      administracions públiques.
+  - id: G29
+    part: general
+    numero: 29
+    bloc: G6
+    titol: Pressupostos de la Generalitat
+    oficial: Els pressupostos de la Generalitat de Catalunya. La Llei de finances
+      públiques de Catalunya. Les lleis de pressupostos anuals. Les estructures pressupostàries
+      per programes, econòmica i orgànica. El contingut dels pressupostos. El cicle
+      pressupostari. La transparència pressupostària. Els pressupostos participatius.
+  - id: G30
+    part: general
+    numero: 30
+    bloc: G6
+    titol: Gestió i control pressupostari
+    oficial: La gestió pressupostària. L'execució de les despeses del pressupost.
+      Les modificacions pressupostàries. Els compromisos de despesa a càrrec d'exercicis
+      futurs. El control, supervisió i fiscalització de les finances de la Generalitat
+      de Catalunya. La Intervenció General. La Sindicatura de Comptes de Catalunya.
+      El Tribunal de Comptes.
+  - id: G31
+    part: general
+    numero: 31
+    bloc: G6
+    titol: Ingressos, despesa i finançament
+    oficial: 'Els ingressos i les despeses de la Generalitat de Catalunya: evolució
+      i composició. El model de finançament. Les finances de la Generalitat de Catalunya:
+      evolució i situació del dèficit no financer en termes del Sistema Europeu de
+      Comptes (SEC) i de l''endeutament.'
+  - id: G32
+    part: general
+    numero: 32
+    bloc: G6
+    titol: Ocupació pública i gestió del personal
+    oficial: 'Classes de personal. Ordenació dels cossos i categories professionals.
+      Oferta d''ocupació pública. Accés a l''ocupació pública. Reserva per a persones
+      amb discapacitat. La gestió de recursos humans: ordenació dels llocs de treball,
+      selecció de personal, i provisió de llocs de treball. Situacions administratives.
+      Grau personal.'
+  - id: G33
+    part: general
+    numero: 33
+    bloc: G6
+    titol: Drets i règim del personal públic
+    oficial: Drets i deures del personal. Incompatibilitats. Avaluació de l'acompliment.
+      Règim disciplinari. Les relacions laborals i els sistemes de representació a
+      l'Administració pública.
+  - id: G34
+    part: general
+    numero: 34
+    bloc: G6
+    titol: Igualtat i no-discriminació
+    oficial: Polítiques públiques per reduir les desigualtats i prevenir la discriminació.
+      El Pla d'igualtat d'oportunitats entre dones i homes de l'Administració de la
+      Generalitat de Catalunya. Accions per a la millora de les condicions de les
+      persones amb discapacitat a la funció pública.
+  - id: G35
+    part: general
+    numero: 35
+    bloc: G6
+    titol: Delictes contra l'Administració pública
+    oficial: 'Conceptes generals dels delictes contra l''Administració pública: prevaricació
+      dels funcionaris públics i altres comportaments injustos, abandó de destinació
+      i omissió del deure de perseguir delictes. Desobediència i denegació d''auxili,
+      infidelitat en la custòdia de documents, violació de secrets, suborn, tràfic
+      d''influències i malversació de cabals públics, fraus i exaccions il·legals,
+      negociacions i activitats prohibides als funcionaris i funcionàries públics
+      i abusos en l''exercici de la seva funció. Delicte de falsedat.'
+  - id: E01
+    part: especific
+    numero: 1
+    bloc: E1
+    titol: Governança de l'estadística catalana
+    oficial: L’activitat estadística en la legislació catalana. Estadístiques d’interès
+      de la Generalitat. La Llei d’estadística de Catalunya. Concepte, composició
+      i coordinació del Sistema estadístic de Catalunya. Obligatorietat de subministrar
+      informació. La Llei del Pla estadístic de Catalunya i els programes anuals d’actuació
+      estadística. La qualitat a l’estadística oficial i el Codi de bones pràctiques
+      de les estadístiques europees.
+  - id: E02
+    part: especific
+    numero: 2
+    bloc: E1
+    titol: Sistemes estadístics estatal i europeu
+    oficial: El sistema estadístic estatal. Organització i marc legal del sistema
+      estadístic europeu. La planificació estadística estatal i europea. Relació i
+      cooperació entre les diferents administracions estadístiques. L’estratègia europea
+      de dades i la governança de la dada.
+  - id: E03
+    part: especific
+    numero: 3
+    bloc: E1
+    titol: Secret estadístic i control de la revelació
+    oficial: 'El secret estadístic: marc legislatiu i àmbit d’aplicació. El risc de
+      revelació estadística en la recollida, tractament, emmagatzematge i difusió
+      d’informació. Mètodes de preservació del secret estadístic en la difusió de
+      taules de freqüències, taules de magnituds i de microdades: el risc d’identificació
+      i la pèrdua d’informació.'
+  - id: E04
+    part: especific
+    numero: 4
+    bloc: E1
+    titol: Avaluació de polítiques públiques
+    oficial: 'Avaluació de polítiques públiques: tipologia d''avaluacions. Avaluació
+      ex ante, intermèdia i ex post. L’efecte causal i els models d’avaluació d’impacte.
+      Metodologia qualitativa en l''avaluació de les polítiques públiques.'
+  - id: E05
+    part: especific
+    numero: 5
+    bloc: E1
+    titol: Difusió i visualització de la informació estadística
+    oficial: 'La difusió en l’àmbit de l’activitat estadística: canals principals
+      de difusió dels resultats estadístics. Informació i meta informació estadística.
+      Tècniques i eines de visualització de dades: gràfics, diagrames, mapes, infografies
+      i visualitzacions interactives. Estils de visualització per a dades temporals,
+      geogràfiques i de xarxes. La reutilització de la informació estadística i dades
+      obertes. Estàndards en el disseny web per a la difusió de dades.'
+  - id: E06
+    part: especific
+    numero: 6
+    bloc: E1
+    titol: Recollida de dades i gestió del treball de camp
+    oficial: Recollida o captura de dades. Tècniques d’interrogació i de disseny del
+      qüestionari. Monitorització del procés de producció d’una enquesta. Recollida
+      de dades assistida per ordinador i altres canals. Gestió activa del treball
+      de camp i monitorització de la qualitat de la resposta. Mètodes qualitatius.
+      Dinàmica del grup de discussió. Entrevistes qualitatives. La tècnica Delphi.
+  - id: E07
+    part: especific
+    numero: 7
+    bloc: E1
+    titol: Error total d'enquesta
+    oficial: 'Concepte d’error total d’enquesta. Fonts d’error en les enquestes i
+      efecte sobre la validesa i la fiabilitat dels estimadors. Classificació dels
+      errors d’enquesta: els errors d’observació o mesura (errors de validesa, mesura
+      i processament de dades) i els errors de no-observació o representació (errors
+      de cobertura, mostreig, i no-resposta). Impacte de l''error total sobre les
+      inferències poblacionals i el compromís entre costos i qualitat de les dades.
+      Estratègies per minimitzar els errors d’enquesta: millora de qüestionaris, treball
+      de camp, marcs mostrals, depuració i imputació de dades, ponderació, calibratge.'
+  - id: E08
+    part: especific
+    numero: 8
+    bloc: E1
+    titol: Fonts administratives i integració
+    oficial: 'Utilització de fonts administratives per a fins estadístics. Recollida
+      normalitzada de dades en registres, fonts i sistemes d’informació. Integració
+      de fonts per a la generació d’informació estadística: homogeneïtzació, identificadors
+      i enllaç de fitxers. Combinació de mostres probabilístiques i no probabilístiques:
+      biaixos (selecció i cobertura). Tractaments de la informació extra mostral.'
+  - id: E09
+    part: especific
+    numero: 9
+    bloc: E1
+    titol: Classificacions i nomenclatures
+    oficial: 'Nomenclatures i classificacions: harmonització i normalització. Descripció
+      i estructura de les principals classificacions: activitats econòmiques, productes,
+      ocupacions, educació i altres classificacions bàsiques. Nomenclatures territorials
+      i administratives.'
+  - id: E10
+    part: especific
+    numero: 10
+    bloc: E1
+    titol: Informació geogràfica
+    oficial: Conceptes de projeccions cartogràfiques. Tractament i integració de la
+      informació espacial. Sistemes d’informació geogràfica.
+  - id: E11
+    part: especific
+    numero: 11
+    bloc: E1
+    titol: Metadades i estàndards estadístics
+    oficial: 'Metadades estructurals, metadades de procés i metadades de referència.
+      El model GSBPM: descripció de fases i subprocessos. El model GSIM. Estàndards
+      d’intercanvi de dades i metadades: SDMX, DDI, XML, JSON-stat i altres estàndards.'
+  - id: E12
+    part: especific
+    numero: 12
+    bloc: E1
+    titol: Bases de dades i sistemes de gestió
+    oficial: Bases de dades. Base de dades distribuïdes. Programes d’aplicació i components
+      d’un sistema de gestió de bases de dades. Gestors de bases de dades relacionals
+      i no relacionals.
+  - id: E13
+    part: especific
+    numero: 13
+    bloc: E1
+    titol: Programació orientada a objectes
+    oficial: 'Programació orientada a objectes. El model d‘objecte: classes, visibilitat
+      i ocultació d’informació, herència, herència múltiple, polimorfisme, plantilles,
+      classes abstractes, interfícies, taula del mètode virtual, identificació de
+      tipus en temps d’execució.'
+  - id: E14
+    part: especific
+    numero: 14
+    bloc: E1
+    titol: Programari per a la producció i l'anàlisi estadística
+    oficial: 'Programari per a la producció i anàlisi estadística: característiques
+      dels paquets estàndards amb interfície gràfica d’usuari i llenguatge de macros
+      SAS i SPSS. Característiques dels llenguatges i entorns script R i Python. Programari
+      oficial europeu per al tractament i modelització de sèries temporals: JDemetra+.
+      Altres eines recomanades en l’estadística oficial europea: paquets per al control
+      de la revelació estadística, per a la integració de dades, per al mostreig i
+      el calibratge.'
+  - id: E15
+    part: especific
+    numero: 15
+    bloc: E1
+    titol: Big data i processament de dades massives
+    oficial: 'Big data: definició, característiques principals i exemples d’aplicació.
+      Diferències entre big data i dades tradicionals. Tècniques d''acarament i normalització
+      de dades. Algoritmes de processament en paral·lel i distribuït. Aspectes de
+      seguretat i privacitat en entorns de big data.'
+  - id: E16
+    part: especific
+    numero: 16
+    bloc: E1
+    titol: Intel·ligència artificial i aprenentatge automàtic
+    oficial: 'Intel·ligència artificial (IA) i aprenentatge automàtic: definició,
+      tipus i exemples d’aplicació. Algoritmes bàsics de l’aprenentatge automàtic.
+      Xarxes neuronals i aprenentatge profund: definició, algoritmes d''entrenament
+      i aplicacions. Impacte social i ètic de la IA. Biaixos i equitat en els models
+      d''IA. Normatives sobre l''ús d''IA.'
+  - id: E17
+    part: especific
+    numero: 17
+    bloc: E2
+    titol: Probabilitat
+    oficial: 'Fenòmens aleatoris. Àlgebra d’esdeveniments. Espais de probabilitat:
+      definició axiomàtica i propietats. Regla de Laplace i càlcul de probabilitats.
+      Probabilitat condicionada. Independència. Teorema de la probabilitat total.
+      Teorema de Bayes.'
+  - id: E18
+    part: especific
+    numero: 18
+    bloc: E2
+    titol: Distribucions de probabilitat
+    oficial: 'Funcions de distribució discretes i contínues. Les distribucions de
+      Bernoulli, binomial, Poisson i geomètrica. Distribucions uniforme i exponencial.
+      La distribució normal: definicions i característiques. La desigualtat de Txebixov.
+      El teorema central del límit. Distribucions teòriques contínues: Khi-quadrat,
+      t de Student i F de Snedecor.'
+  - id: E19
+    part: especific
+    numero: 19
+    bloc: E2
+    titol: Estimació estadística
+    oficial: 'Inferència estadística: mostres aleatòries, paràmetres i estadístics.
+      Distribució dels estadístics en el mostreig. Estimadors i les seves propietats:
+      biaix, eficiència, consistència, suficiència i robustesa. Estimació puntual:
+      mètode dels moments, dels mínims quadrats i de màxima versemblança. Distribució
+      asimptòtica i propietats dels estimadors de màxima versemblança. Estimadors
+      bayesians.'
+  - id: E20
+    part: especific
+    numero: 20
+    bloc: E2
+    titol: Intervals de confiança
+    oficial: Intervals de confiança i mètodes generals per a la seva construcció.
+      Determinació de la grandària de la mostra. Intervals de confiança per a la mitjana
+      i per a la variància d’una població normal. Regions de confiança.
+  - id: E21
+    part: especific
+    numero: 21
+    bloc: E2
+    titol: Contrastos d'hipòtesis
+    oficial: 'Contrastos d’hipòtesis paramètriques. Potència d’un contrast. Hipòtesis
+      simples i compostes. Lema de Neyman-Pearson. Contrast general de la raó de versemblances.
+      Contrastos en poblacions normals. Test ANOVA. Contrastos no paramètrics: tests
+      d’ajustament, homogeneïtat i aleatorietat. Proves no paramètriques de posició:
+      Wilcoxon, signes, Mann-Whitney i Kruskal-Wallis.'
+  - id: E22
+    part: especific
+    numero: 22
+    bloc: E2
+    titol: Mostreig d'unitats elementals
+    oficial: 'Mostreig amb unitats elementals en poblacions finites: població, marc
+      i mostra. Tipus de mostreig. Probabilitats d’inclusió. Concepte d''estimador
+      i propietats principals. L’estimador de Horvitz-Thompson. Errors de mostreig.
+      Mostreig aleatori simple: estimadors del total, de la mitjana i la proporció
+      i els seus errors de mostreig. Grandària de la mostra. Mostreig amb probabilitats
+      desiguals. Mostreig amb probabilitats proporcionals a la grandària. Mostreig
+      sistemàtic. Mostreig estratificat: conceptes, estimadors i eficiència de les
+      afixacions.'
+  - id: E23
+    part: especific
+    numero: 23
+    bloc: E2
+    titol: Conglomerats, etapes i panells
+    oficial: 'Mostreig per conglomerats i per etapes: conceptes, estimadors, eficiència
+      i raons principals per a la seva aplicació. Elaboració de dissenys mostrals
+      autoponderats. Enquestes panel. Anàlisis longitudinals i transversals. Dissenys
+      longitudinals i panells amb rotació. Tècniques alternatives de càlcul d’errors
+      de mostreig: mètodes Jackknife i Bootstrap.'
+  - id: E24
+    part: especific
+    numero: 24
+    bloc: E2
+    titol: Estimació assistida i integració de dades
+    oficial: 'Estimadors de raó i regressió. Postestratificació i ajustament iteratiu
+      proporcional (raking). Definició, objectius i mètodes del calibratge d’enquestes.
+      Tècniques d’integració de dades: fusió de dades i acarament de registres.'
+  - id: E25
+    part: especific
+    numero: 25
+    bloc: E2
+    titol: Regressió lineal
+    oficial: 'Anàlisi de correlació i regressió. El model de regressió lineal simple
+      i múltiple. Hipòtesis bàsiques del model. Estimació per mínims quadrats ordinaris.
+      Bondat de l’ajust. Intervals de confiança i contrast t i F sobre la significació
+      dels paràmetres. L’incompliment de les hipòtesis bàsiques: autocorrelació, heteroscedasticitat,
+      multicol·linealitat i regressors estocàstics. Contrastos no paramètrics d’independència
+      i d’associació o concordança. Errors d’especificació. Contrast de canvi estructural:
+      test de Chow. Estimació sota restriccions. Predicció en el model lineal.'
+  - id: E26
+    part: especific
+    numero: 26
+    bloc: E2
+    titol: Models per a variables qualitatives
+    oficial: 'Regressió amb variables qualitatives. El concepte de variable fictícia.
+      Interacció entre atributs. Interacció entre atributs i regressors. Predictors
+      lineals associats a l’anàlisi de la variància (ANOVA) i de la covariància (ANCOVA).
+      Models de regressió amb resposta binària: lògit i pròbit. Models de resposta
+      multinomial. Models log-lineals. Anàlisi de supervivència.'
+  - id: E27
+    part: especific
+    numero: 27
+    bloc: E2
+    titol: Reducció de dimensionalitat i agrupament
+    oficial: 'Anàlisis de components principals: càlcul, propietats i interpretació
+      de les components. Anàlisis de correspondències: càlcul, assignació de puntuacions
+      i interpretació. Anàlisi de conglomerats: mètodes clàssics, mètodes jeràrquics
+      i conglomerats per variables.'
+  - id: E28
+    part: especific
+    numero: 28
+    bloc: E2
+    titol: Anàlisi factorial i discriminant
+    oficial: 'El model factorial: el mètode del factor principal, estimació màxim
+      versemblant, determinació del nombre de factors i rotació dels factors. Anàlisi
+      discriminant: classificació entre dues poblacions i generalització per a diverses
+      poblacions normals.'
+  - id: E29
+    part: especific
+    numero: 29
+    bloc: E2
+    titol: Nombres índexs
+    oficial: 'Taxes de variació. Nombres índexs simples i compostos: Laspeyres, Paasche
+      i Fisher. Propietats. Índexs de preu i de quantitat. Problemes associats a l’elecció
+      del període base. Deflació. Enllaç de sèries.'
+  - id: E30
+    part: especific
+    numero: 30
+    bloc: E2
+    titol: Models de sèries temporals
+    oficial: 'Sèries temporals univariants. Mitjanes, variàncies i autocovariàncies
+      dels processos estocàstics estacionaris, ergodicitat. Identificació, estimació
+      i predicció de models ARMA, ARIMA i SARIMA. Models amb tendències. Arrels unitàries
+      i contrastos de detecció. Canvi estructural. Models de sèries temporals multivariants.
+      Anàlisi, estimació i identificació VAR. Funció impuls-resposta. VAR estructural.
+      Models de cointegració i de correcció de l’error. Tests de cointegració: Engle
+      i Granger, i Johansen.'
+  - id: E31
+    part: especific
+    numero: 31
+    bloc: E2
+    titol: Ajust estacional i intervencions
+    oficial: 'Modelització d’efectes de calendari, valors atípics i altres efectes
+      deterministes amb regARIMA. Anàlisi d’intervenció i funcions de transferència.
+      Mètodes d’ajustament estacional: mètodes clàssics, mètodes basats en filtres
+      (X-13), descomposició canònica i filtre de Wienner-Kolmogorov (SEATS). Orientacions
+      europees sobre l’ajust estacional d’indicadors.'
+  - id: E32
+    part: especific
+    numero: 32
+    bloc: E2
+    titol: Models de dades de panell
+    oficial: 'Anàlisi d’efectes fixos i aleatoris. Característiques de les dades panel:
+      observacions repetides d''unitats al llarg del temps. Model d''efectes fixos:
+      especificació i supòsits, ajustament per variació intraindividual i control
+      de variables no observades que varien entre unitats però no en el temps. Model
+      d’efectes aleatoris: especificació i supòsits, modelització de variacions aleatòries
+      entre grups o clústers. Comparació amb els models d''efectes fixos. Aplicacions
+      a l''anàlisi de dades.'
+  - id: E33
+    part: especific
+    numero: 33
+    bloc: E2
+    titol: Inferència causal i experiments
+    oficial: 'Inferència causal i experiments. Els experiments controlats aleatoritzats
+      (RTC). Disseny experimental per a la causalitat: assignació aleatòria i control
+      de factors de confusió. Diferència entre grup de tractament i grup de control.
+      Validesa interna i externa. Aplicacions a l’avaluació de polítiques públiques.'
+  - id: E34
+    part: especific
+    numero: 34
+    bloc: E3
+    titol: Demografia
+    oficial: La demografia. Anàlisi demogràfica i diagrama de Lexis. Anàlisis longitudinals
+      i anàlisis transversals. Indicadors demogràfics. L’adopció de la perspectiva
+      de gènere i la perspectiva interseccional.
+  - id: E35
+    part: especific
+    numero: 35
+    bloc: E3
+    titol: Moviment natural i migracions
+    oficial: 'El moviment natural de la població: característiques principals. Estadística
+      de naixements. Tractament estadístic dels conceptes de part, naixement i mort
+      fetal tardana. Indicadors de fecunditat. L’estadística de matrimonis. Indicadors
+      de nupcialitat. L’estadística de defuncions. Indicadors de mortalitat. Taules
+      de vida. Estadística de migracions: índexs i models migratoris. Tipologia de
+      migracions i de mobilitat espacial. Fonts estadístiques i administratives sobre
+      migracions.'
+  - id: E36
+    part: especific
+    numero: 36
+    bloc: E3
+    titol: Estructura i projeccions de població
+    oficial: 'Estadístiques d’estructura de la població: característiques principals.
+      Els censos de població i habitatge i els padrons municipals d’habitants. L’estadística
+      de llars i famílies: tipologia, estructura, composició i grandària. Altres característiques
+      demogràfiques: nivell d’estudis i relació amb l’activitat. El grau d’urbanització
+      a Catalunya. Estimacions de població. Estimació de la població estacional. Projeccions
+      de població. Projeccions de llars i famílies. Procediments matemàtics: mètodes
+      d’extrapolació, funció logística. Mètode de les components: projecció de les
+      components.'
+  - id: E37
+    part: especific
+    numero: 37
+    bloc: E3
+    titol: Condicions de vida i protecció social
+    oficial: 'Estadístiques sobre condicions de vida i benestar de la població: característiques
+      principals. Índex d’igualtat de gènere. Índex socioeconòmic territorial. Enquesta
+      de pressupostos familiars. Índex de preus de consum. Enquestes d’usos del temps.
+      Estadístiques de protecció social. Estadística econòmica dels serveis socials.
+      Estadístiques sobre persones amb discapacitat i d’atenció a la dependència.
+      Estadístiques d’atenció a la gent gran, la infància i altres col·lectius.'
+  - id: E38
+    part: especific
+    numero: 38
+    bloc: E3
+    titol: Mercat de treball i salaris
+    oficial: 'Estadístiques del mercat de treball, costos laborals i salaris, i condicions
+      laborals: característiques principals. Fonts estadístiques i administratives
+      de l’ocupació i l’atur. L’enquesta de població activa. Població activa, ocupada,
+      assalariada, inactiva, aturada i taxes relacionades. Estadístiques salarials
+      i de costos laborals. Estadístiques de qualitat i condicions de treball i sobre
+      relacions laborals.'
+  - id: E39
+    part: especific
+    numero: 39
+    bloc: E3
+    titol: Salut i sanitat
+    oficial: 'Estadístiques sanitàries: característiques principals. Enquesta de salut
+      de la població. Estadístiques de morbiditat. Estadística de causes de mort.
+      Indicadors del sistema de salut. Despesa sanitària pública.'
+  - id: E40
+    part: especific
+    numero: 40
+    bloc: E3
+    titol: Educació, cultura i llengua
+    oficial: 'Estadístiques d’educació: característiques principals. L’estadística
+      dels estudis de la població. Estadística d’alumnat i professorat. Enquesta del
+      finançament i la despesa de l’ensenyament privat. Estadística de l’ensenyament
+      universitari. Estadística de la inserció laboral dels graduats universitaris.
+      Indicadors estadístics del sistema educatiu. Estadístiques culturals i lingüístiques.
+      Enquesta de consum i pràctiques culturals. Estadístiques de coneixement i usos
+      lingüístics. Estadístiques sobre l’esport.'
+  - id: E41
+    part: especific
+    numero: 41
+    bloc: E3
+    titol: Medi ambient i sector agrari
+    oficial: Estadístiques del medi ambient, sostenibilitat i sector agrari; característiques
+      principals. Comptes ambientals monetaris i comptes ambientals físics. Estadístiques
+      de residus. Estadístiques de l’energia. Indicadors d’economia circular. Indicadors
+      dels objectius de desenvolupament sostenible de l’Agenda 2030. Estadístiques
+      del sector agrari. El cens agrari. Estadística de l’estructura d’explotacions
+      agràries. Comptes econòmics del sector agrari. Estadística de l’economia blava.
+  - id: E42
+    part: especific
+    numero: 42
+    bloc: E3
+    titol: Estadístiques electorals i opinió pública
+    oficial: 'Estadístiques electorals: característiques principals. Enquestes i estudis
+      d’opinió. Les enquestes electorals: intenció i record de vot, participació,
+      matriu de transvasament de vot (intenció per record de vot). Factors explicatius
+      del comportament electoral (posició social, ideologies polítiques i context
+      electoral). El concepte d’opinió pública. Els baròmetres d’opinió política.
+      Les enquestes sociopolítiques i els sondeigs d’opinió. Les enquestes òmnibus.
+      Altres enquestes sobre valors i percepcions. El Registre d’Estudis d’Opinió.'
+  - id: E43
+    part: especific
+    numero: 43
+    bloc: E3
+    titol: Macroeconomia i sector públic
+    oficial: 'El creixement econòmic, la inflació i l’ocupació: conceptes principals.
+      El sector exterior i la balança de pagaments segons el manual de l’FMI. La política
+      monetària, els tipus d’interès i el tipus de canvi. La política monetària de
+      la Unió Europea i el Banc Central Europeu. La política fiscal, els pressupostos
+      públics i els ingressos i despeses del sector públic. Les estadístiques tributàries.'
+  - id: E44
+    part: especific
+    numero: 44
+    bloc: E3
+    titol: Comptabilitat nacional i regional
+    oficial: 'El sistema de comptabilitat nacional: conceptes principals. El producte
+      interior brut segons les òptiques de la demanda, l’oferta i de les rendes. Aproximació
+      a les variables en nivells, en taxes de variació a preus corrents i en volum.
+      Els deflactors. El sistema europeu de comptes (SEC). La comptabilitat econòmica
+      de Catalunya: fonts i mètodes. Comptabilitat anual, trimestral i territorial.
+      Tècniques de trimestralització i d’ajust estacional.'
+  - id: E45
+    part: especific
+    numero: 45
+    bloc: E3
+    titol: Marc input-output
+    oficial: 'El Marc input-output: taules d’origen i de destinació, i taula input-output.
+      Inputs primaris, demanda final i demanda intermèdia. Usos i aplicacions per
+      a l’anàlisi d’impactes econòmics. Els comptes satèl·lit i les seves aplicacions.'
+  - id: E46
+    part: especific
+    numero: 46
+    bloc: E3
+    titol: Estadístiques estructurals d'empreses
+    oficial: 'Directoris i estadístiques estructurals d’empreses: característiques
+      principals. Estadística de les empreses i els establiments i demografia empresarial.
+      Estadístiques estructurals d’empreses del sector de la indústria, construcció,
+      comerç i altres serveis. Estadística de productes industrials.'
+  - id: E47
+    part: especific
+    numero: 47
+    bloc: E3
+    titol: Recerca, innovació i societat digital
+    oficial: 'Estadístiques de recerca, desenvolupament, innovació i societat de la
+      informació: característiques principals. Estadístiques d’R+D. Estadístiques
+      d’innovació tecnològica. Estadístiques sobre equipament i ús de les TIC a les
+      llars, empreses i administració.'
+  - id: E48
+    part: especific
+    numero: 48
+    bloc: E3
+    titol: Indicadors conjunturals i habitatge
+    oficial: 'Estadístiques i indicadors empresarials conjunturals d’empreses i sectors
+      productius: característiques principals. Índex de producció industrial. Índex
+      de preus industrials. Estadístiques conjunturals del sector serveis, del comerç
+      al detall i a l’engròs i del transport. Estadística conjuntural del sector de
+      la construcció. Estadístiques sobre l’habitatge. Estadístiques sobre expectatives
+      empresarials.'
+  - id: E49
+    part: especific
+    numero: 49
+    bloc: E3
+    titol: Inversió i comerç exterior
+    oficial: 'Estadístiques d’inversió i comerç exterior: característiques principals.
+      El comerç amb l’estranger i amb la resta de l’Estat: principals variables i
+      nomenclatures implicades. Estadístiques d’expectatives exportadores. Estadístiques
+      de la inversió estrangera i a l’estranger.'
+  - id: E50
+    part: especific
+    numero: 50
+    bloc: E3
+    titol: Turisme
+    oficial: 'Estadístiques del turisme: característiques principals. Estadístiques
+      sobre allotjaments turístics i la seva activitat. Estadístiques sobre la demanda
+      turística: turisme intern, turisme receptor i turisme emissor. Estadístiques
+      sobre la despesa turística.'
+

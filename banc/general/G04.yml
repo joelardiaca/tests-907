@@ -1,0 +1,227 @@
+# G04 · Garanties de la transparència i dret d'accés · importat de preguntes_general_1_12.tex
+tema: 4
+part: general
+bloc: G1
+titol: |-
+  Garanties de la transparència i dret d'accés
+preguntes:
+  - id: G04-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu4-garanties
+    enunciat: |-
+      Quina afirmació és correcta respecte del sistema de garanties de la publicitat activa de l'LTC?
+    opcions:
+      - |-
+        El Síndic de Greuges és l'òrgan competent per imposar totes les sancions previstes a l'LTC.
+      - |-
+        El sistema comprèn recursos i reclamacions, un règim sancionador i mecanismes de control extern.
+      - |-
+        El sistema de garanties es limita al règim de recursos administratius i judicials.
+      - |-
+        La GAIP és l'òrgan competent per resoldre les reclamacions per incompliment de les obligacions de publicitat activa.
+    correcta: B
+    explicacio: |-
+      El títol VII de l'LTC estableix un sistema de recursos i reclamacions, un règim sancionador i la intervenció d'institucions externes. La GAIP garanteix el dret d'accés, però no el compliment de les obligacions de publicitat activa.
+    revisio: pendent
+
+  - id: G04-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu4-alcada
+    enunciat: |-
+      Un òrgan de l'Administració de la Generalitat que no exhaureix la via administrativa incompleix una obligació de publicitat activa. Davant de qui s'ha d'interposar el recurs d'alçada corresponent?
+    opcions:
+      - |-
+        Davant la GAIP.
+      - |-
+        Davant el superior jeràrquic immediat de l'òrgan responsable, en tot cas.
+      - |-
+        Davant el Síndic de Greuges.
+      - |-
+        Davant la persona titular del departament competent en matèria d'Administració pública.
+    correcta: D
+    explicacio: |-
+      L'article 71 de l'LTC estableix que, en aquest supòsit, el recurs d'alçada s'interposa davant la persona titular del departament competent en Administració pública. Es tracta d'un recurs d'alçada impropi.
+    revisio: pendent
+
+  - id: G04-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu4-sancions
+    enunciat: |-
+      Quina de les sancions següents no es pot imposar a un alt càrrec electe en aplicació de l'article 81 de l'LTC?
+    opcions:
+      - |-
+        Una multa de 8.000 euros.
+      - |-
+        La inhabilitació per ocupar un alt càrrec.
+      - |-
+        Una declaració d'incompliment amb publicitat.
+      - |-
+        Cap de les anteriors.
+    correcta: B
+    explicacio: |-
+      L'article 81.3 de l'LTC exclou expressament la possibilitat d'imposar les sancions de destitució, inhabilitació i suspensió als alts càrrecs electes.
+    revisio: pendent
+
+  - id: G04-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu4-incoacio
+    enunciat: |-
+      L'Oficina Antifrau de Catalunya insta l'òrgan competent a iniciar un procediment sancionador per uns fets que poden constituir una infracció greu de l'LTC. Què succeeix si l'òrgan decideix no incoar el procediment?
+    opcions:
+      - |-
+        Ha de traslladar necessàriament les actuacions a la GAIP.
+      - |-
+        Pot arxivar les actuacions sense dictar cap resolució.
+      - |-
+        No pot adoptar aquesta decisió, ja que està obligat a incoar el procediment en tot cas.
+      - |-
+        Ha de dictar una resolució expressa i motivada.
+    correcta: D
+    explicacio: |-
+      Segons l'article 87 de l'LTC, si l'òrgan competent decideix no incoar el procediment sancionador instat pel Síndic de Greuges, la Sindicatura de Comptes o l'Oficina Antifrau, ha de dictar una resolució expressa i motivada.
+    revisio: pendent
+
+  - id: G04-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu4-limits
+    enunciat: |-
+      Quin dels supòsits següents no figura expressament entre els límits enumerats a l'article 21.1 de l'LTC?
+    opcions:
+      - |-
+        El secret professional.
+      - |-
+        La seguretat pública.
+      - |-
+        Els drets dels menors d'edat.
+      - |-
+        La política econòmica i monetària.
+    correcta: D
+    explicacio: |-
+      La política econòmica i monetària figura entre els límits de la legislació estatal de transparència, però no està expressament enumerada a l'article 21.1 de l'LTC. Les altres tres opcions sí que hi figuren.
+    revisio: pendent
+
+  - id: G04-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu4-dades-personals
+    enunciat: |-
+      Una sol·licitud d'accés a informació pública conté dades personals merament identificatives directament relacionades amb l'activitat pública de l'Administració. Quin règim és aplicable?
+    opcions:
+      - |-
+        Cal anonimitzar necessàriament totes les dades personals abans de facilitar la informació.
+      - |-
+        Cal denegar-hi l'accés, llevat que es disposi del consentiment exprés de les persones afectades.
+      - |-
+        Cal donar-hi accés, llevat que en el cas concret prevalgui la protecció de dades personals o altres drets constitucionalment protegits.
+      - |-
+        Cal donar-hi accés en tot cas, sense possibilitat d'aplicar cap excepció.
+    correcta: C
+    explicacio: |-
+      L'article 24.1 de l'LTC estableix una regla general d'accés a les dades merament identificatives relacionades amb l'activitat pública, llevat que en el cas concret prevalgui la protecció de dades o altres drets constitucionalment protegits.
+    revisio: pendent
+
+  - id: G04-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu4-inadmissio
+    enunciat: |-
+      Quina de les circumstàncies següents constitueix una causa d'inadmissió d'una sol·licitud d'accés, d'acord amb l'article 29 de l'LTC?
+    opcions:
+      - |-
+        Que la persona sol·licitant no acrediti un interès legítim.
+      - |-
+        Que la informació contingui dades personals merament identificatives.
+      - |-
+        Que l'obtenció de la informació requereixi una tasca complexa d'elaboració o reelaboració.
+      - |-
+        Que la informació no estigui publicada al Portal de la Transparència.
+    correcta: C
+    explicacio: |-
+      L'article 29.1.b de l'LTC permet inadmetre les sol·licituds que requereixen una tasca complexa d'elaboració o reelaboració. La manca de publicació prèvia o d'interès legítim no constitueix una causa d'inadmissió.
+    revisio: pendent
+
+  - id: G04-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu4-silenci
+    enunciat: |-
+      Quina afirmació és correcta respecte del silenci administratiu en les sol·licituds d'accés a informació pública i les reclamacions davant la GAIP, segons el règim establert per l'LTC?
+    opcions:
+      - |-
+        El silenci és desestimatori en les sol·licituds d'accés i estimatori en les reclamacions davant la GAIP.
+      - |-
+        El silenci és estimatori en ambdós procediments, sense excepcions.
+      - |-
+        El silenci és desestimatori en ambdós procediments.
+      - |-
+        El silenci és estimatori, amb excepcions, en les sol·licituds d'accés, i desestimatori en les reclamacions davant la GAIP.
+    correcta: D
+    explicacio: |-
+      L'article 35 de l'LTC estableix el silenci estimatori en les sol·licituds d'accés, amb les excepcions legalment previstes. En canvi, l'article 42 estableix el silenci desestimatori en les reclamacions davant la GAIP.
+    revisio: pendent
+
+  - id: G04-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu4-composicio-gaip
+    enunciat: |-
+      Quina és la composició de la GAIP prevista a l'article 40 de l'LTC?
+    opcions:
+      - |-
+        Entre tres i cinc membres, designats per majoria absoluta del Parlament.
+      - |-
+        Entre cinc i set membres, designats per majoria de tres cinquenes parts del Parlament.
+      - |-
+        Entre tres i cinc membres, designats pel Govern de la Generalitat.
+      - |-
+        Entre tres i cinc membres, designats per majoria de tres cinquenes parts del Parlament.
+    correcta: D
+    explicacio: |-
+      L'article 40 de l'LTC estableix que la GAIP està integrada per un mínim de tres membres i un màxim de cinc, designats per majoria de tres cinquenes parts dels diputats del Parlament de Catalunya.
+    revisio: pendent
+
+  - id: G04-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu4-termini-gaip
+    enunciat: |-
+      En la tramitació d'una reclamació davant la GAIP, la denegació de l'accés s'havia fonamentat en la protecció de dades personals. Quina afirmació és correcta?
+    opcions:
+      - |-
+        La GAIP pot sol·licitar facultativament un informe a l'APDCAT, que disposa d'un mes.
+      - |-
+        La GAIP ha de sol·licitar un informe a l'APDCAT, que s'ha d'emetre en 15 dies.
+      - |-
+        La GAIP ha de traslladar la reclamació a l'APDCAT perquè aquesta la resolgui.
+      - |-
+        La GAIP ha de sol·licitar un informe a l'APDCAT, que s'ha d'emetre en dos mesos.
+    correcta: B
+    explicacio: |-
+      Segons l'article 42 de l'LTC, quan la denegació de l'accés es fonamenta en la protecció de dades personals, la GAIP ha de demanar un informe a l'APDCAT, que s'ha d'emetre en el termini de 15 dies.
+    revisio: pendent

@@ -1,0 +1,227 @@
+# G25 · Gestió dels serveis públics, foment i subvencions · importat de preguntes_general_22_35.tex
+tema: 25
+part: general
+bloc: G5
+titol: |-
+  Gestió dels serveis públics, foment i subvencions
+preguntes:
+  - id: G25-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu25-continuitat
+    enunciat: |-
+      En cas de vaga del personal d'una empresa concessionària que presta un servei essencial per a la comunitat, de quin principi és una manifestació l'establiment de serveis mínims?
+    opcions:
+      - |-
+        Del principi de mutabilitat del servei.
+      - |-
+        Del principi de continuïtat del servei.
+      - |-
+        Del principi d'equilibri econòmic de la concessió.
+      - |-
+        Del principi d'igualtat en l'accés al servei.
+    correcta: B
+    explicacio: |-
+      Els serveis mínims són una manifestació del **principi de continuïtat**. En cas de vaga, l'autoritat competent pot establir les garanties necessàries per mantenir els serveis essencials de la comunitat, encara que els presti una empresa concessionària (art. 28.2 de la Constitució).
+    revisio: pendent
+
+  - id: G25-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu25-gestio-directa
+    enunciat: |-
+      D'acord amb l'article 85.2 de la Llei 7/1985, quina de les formes següents és de gestió directa d'un servei públic local?
+    opcions:
+      - |-
+        La gestió mitjançant una empresa privada adjudicatària d'un contracte de serveis.
+      - |-
+        La gestió mitjançant una societat mercantil local de capital íntegrament públic.
+      - |-
+        La gestió mitjançant una empresa adjudicatària d'una concessió de serveis.
+      - |-
+        La gestió mitjançant una societat d'economia mixta amb participació pública majoritària.
+    correcta: B
+    explicacio: |-
+      L'art. 85.2.A de la Llei 7/1985 inclou entre les formes de gestió directa la societat mercantil local de **capital íntegrament públic**. La participació pública majoritària en una societat d'economia mixta és insuficient per encaixar en aquesta modalitat.
+    revisio: pendent
+
+  - id: G25-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu25-risc-operacional
+    enunciat: |-
+      L'Administració encomana a una empresa l'explotació d'un servei de la seva titularitat. L'Administració paga en funció de l'ús efectiu del servei i l'empresa assumeix el risc real de no recuperar les inversions o de no cobrir els costos. De quin contracte es tracta?
+    opcions:
+      - |-
+        D'una concessió de serveis, perquè s'atribueix a l'empresa el dret d'explotació del servei i se li transfereix el risc operacional.
+      - |-
+        D'un contracte de serveis, perquè la retribució prové exclusivament de l'Administració.
+      - |-
+        D'un contracte de serveis, perquè les persones usuàries no abonen cap tarifa a l'empresa.
+      - |-
+        Cap de les anteriors.
+    correcta: A
+    explicacio: |-
+      L'empresa obté el **dret d'explotar el servei** i assumeix el **risc operacional**, perquè pot no recuperar les inversions o no cobrir els costos. El pagament per l'Administració és compatible amb una concessió de serveis mentre subsisteixi aquesta exposició real al risc (art. 15 i 289 de la Llei 9/2017).
+    revisio: pendent
+
+  - id: G25-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu25-obligacions-concessionari
+    enunciat: |-
+      Quina afirmació és correcta sobre les obligacions del concessionari d'un servei públic, d'acord amb l'article 288 de la Llei 9/2017?
+    opcions:
+      - |-
+        Ha d'indemnitzar els danys a tercers derivats del servei, fins i tot si són imputables a l'Administració.
+      - |-
+        Ha de prestar el servei amb la continuïtat convinguda i garantir que les persones usuàries el puguin utilitzar en les condicions establertes.
+      - |-
+        Ha de mantenir el bon ordre del servei, però la facultat de dictar instruccions correspon exclusivament a l'Administració.
+      - |-
+        Pot modificar unilateralment les tarifes aprovades si disminueix la demanda del servei.
+    correcta: B
+    explicacio: |-
+      El concessionari ha de prestar el servei amb la **continuïtat convinguda** i garantir que les persones usuàries hi accedeixin en les condicions establertes. Pot dictar instruccions per mantenir el bon ordre del servei. La seva obligació d'indemnitzar els danys a tercers exclou els imputables a l'Administració (art. 288 de la Llei 9/2017).
+    revisio: pendent
+
+  - id: G25-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu25-concessio-obres
+    enunciat: |-
+      En el contracte de concessió d'obres, en què consisteix la contraprestació a favor del concessionari?
+    opcions:
+      - |-
+        Sempre en el dret d'explotar l'obra i en el dret de percebre, a més, un preu.
+      - |-
+        En el dret d'explotar l'obra, sol o acompanyat del dret de percebre un preu.
+      - |-
+        Sempre en un preu abonat per l'Administració en funció del cost de l'obra.
+      - |-
+        En el dret d'explotar l'obra amb la garantia de recuperar la inversió i cobrir tots els costos.
+    correcta: B
+    explicacio: |-
+      La contraprestació consisteix en el **dret d'explotar l'obra**, sol o acompanyat del dret de percebre un preu. L'explotació ha de comportar la transferència del risc operacional al concessionari (art. 14 de la Llei 9/2017).
+    revisio: pendent
+
+  - id: G25-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu25-foment-economic
+    enunciat: |-
+      Quina de les actuacions següents és una mesura de foment econòmic que redueix els ingressos públics sense comportar un desemborsament immediat?
+    opcions:
+      - |-
+        L'atorgament d'una distinció honorífica per una actuació de rehabilitació.
+      - |-
+        L'atorgament d'una subvenció per finançar la rehabilitació d'un immoble.
+      - |-
+        La concessió d'un préstec públic a un tipus d'interès inferior al de mercat.
+      - |-
+        L'aplicació d'una bonificació fiscal per incentivar la rehabilitació d'immobles.
+    correcta: D
+    explicacio: |-
+      La bonificació fiscal redueix l'import del tribut que s'ha de pagar i, per tant, els ingressos públics. La subvenció i el préstec públic comporten una sortida de fons. La distinció de l'enunciat és una mesura honorífica.
+    revisio: pendent
+
+  - id: G25-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu25-concepte-subvencio
+    enunciat: |-
+      Quin dels elements següents **no** és un requisit perquè una disposició dinerària tingui la consideració de subvenció segons l'article 2 de la Llei 38/2003?
+    opcions:
+      - |-
+        Que la persona o entitat beneficiària sigui necessàriament de dret privat.
+      - |-
+        Que la mesura fomenti una activitat d'utilitat pública o interès social, o promogui una finalitat pública.
+      - |-
+        Que el lliurament estigui vinculat a un objectiu, una activitat, una conducta o una situació determinada.
+      - |-
+        Que el lliurament es faci sense contraprestació directa de la persona beneficiària.
+    correcta: A
+    explicacio: |-
+      L'art. 2.1 de la Llei 38/2003 admet disposicions dineràries a favor de **persones públiques o privades**. Exigeix que el lliurament es faci sense contraprestació directa, que estigui vinculat a les condicions establertes i que persegueixi una finalitat pública.
+    revisio: pendent
+
+  - id: G25-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu25-competencia-executiva
+    enunciat: |-
+      D'acord amb l'article 114 de l'Estatut d'autonomia, què correspon a la Generalitat respecte de les subvencions estatals i europees territorialitzables en matèries de competència executiva?
+    opcions:
+      - |-
+        Gestionar-les i precisar normativament els objectius als quals es destinen.
+      - |-
+        Gestionar-les, incloses la tramitació i la concessió.
+      - |-
+        Fixar els objectius i regular les condicions d'atorgament, mentre que l'Estat les tramita i concedeix.
+      - |-
+        Tramitar les sol·licituds i elevar una proposta a l'Estat, que n'acorda la concessió.
+    correcta: B
+    explicacio: |-
+      En matèries de competència executiva, l'art. 114.4 de l'Estatut atribueix a la Generalitat la **gestió** de les subvencions estatals i europees territorialitzables, incloses la **tramitació i la concessió**. La facultat de precisar normativament els objectius figura en el règim de competències compartides de l'art. 114.3.
+    revisio: pendent
+
+  - id: G25-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu25-concessio-successiva
+    enunciat: |-
+      En la concurrència no competitiva amb concessió successiva de l'article 94 del text refós de la Llei de finances públiques de Catalunya, com es resolen les sol·licituds?
+    opcions:
+      - |-
+        Es resolen segons el moment en què cada expedient està complet, fins a esgotar el crèdit disponible.
+      - |-
+        Es comparen segons els criteris de valoració de les bases i es resolen per ordre de puntuació.
+      - |-
+        S'ordenen segons la data de presentació i es resolen conjuntament en acabar el termini.
+      - |-
+        Es resolen per ordre de presentació, encara que l'expedient estigui pendent d'esmena.
+    correcta: A
+    explicacio: |-
+      En la concessió successiva, les sol·licituds es resolen segons el moment en què **cada expedient està complet**, fins a esgotar el crèdit. La data de presentació és el criteri de prelació de la concurrència no competitiva simple (art. 94.1 del text refós de la Llei de finances públiques de Catalunya).
+    revisio: pendent
+
+  - id: G25-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu25-reintegrament-sancio
+    enunciat: |-
+      Una entitat ha cobrat una subvenció i es constata que no ha destinat els fons a la finalitat que en justificava la concessió. Quina afirmació és correcta sobre el reintegrament dels fons?
+    opcions:
+      - |-
+        Té caràcter restitutori i la seva exigència impedeix imposar una sanció pels mateixos fets.
+      - |-
+        Només és procedent si l'entitat beneficiària ha actuat amb dol.
+      - |-
+        Té caràcter sancionador i requereix que l'incompliment estigui tipificat com a infracció administrativa.
+      - |-
+        Té caràcter restitutori i és compatible amb una sanció si concorren els requisits legals per imposar-la.
+    correcta: D
+    explicacio: |-
+      El reintegrament té finalitat **restitutòria**: recuperar els fons percebuts que no s'han aplicat a la finalitat subvencionada. Si la conducta també constitueix una infracció tipificada i es compleixen els requisits legals, es pot imposar una sanció mitjançant el procediment corresponent (art. 37 i títol IV de la Llei 38/2003).
+    revisio: pendent

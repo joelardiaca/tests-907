@@ -1,0 +1,232 @@
+# G23 · L'avaluació econòmica de les polítiques públiques · importat de preguntes_general_22_35.tex
+tema: 23
+part: general
+bloc: G5
+titol: |-
+  L'avaluació econòmica de les polítiques públiques
+preguntes:
+  - id: G23-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu23-perspectiva
+    enunciat: |-
+      Quina de les afirmacions següents descriu correctament la perspectiva social en l'avaluació econòmica de les polítiques públiques?
+    opcions:
+      - |-
+        Considera exclusivament els ingressos i les despeses de l'Administració responsable de la intervenció.
+      - |-
+        Considera únicament els costos i beneficis que disposen d'un preu de mercat observable.
+      - |-
+        Exclou els efectes sobre les persones que no són destinatàries directes de la intervenció.
+      - |-
+        Incorpora els efectes de la intervenció sobre el conjunt dels agents afectats, incloses les administracions, les empreses i les persones.
+    correcta: D
+    explicacio: |-
+      La perspectiva social incorpora els costos i beneficis de la intervenció sobre el conjunt dels agents afectats, incloses les administracions públiques, les empreses i les persones. No es limita als efectes pressupostaris ni als destinataris directes.
+    revisio: pendent
+
+  - id: G23-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu23-oportunitat
+    enunciat: |-
+      En el context de l'avaluació econòmica de les polítiques públiques, què s'entén per cost d'oportunitat?
+    opcions:
+      - |-
+        El valor dels recursos ja consumits que no es poden recuperar.
+      - |-
+        La diferència entre el pressupost inicial i el pressupost definitiu.
+      - |-
+        El valor de la millor alternativa a la qual es renuncia quan s'assignen els recursos a una determinada intervenció.
+      - |-
+        El conjunt de despeses pressupostàries executades durant la intervenció.
+    correcta: C
+    explicacio: |-
+      El cost d'oportunitat és el valor de la millor alternativa no escollida. Atès que els recursos públics són limitats, assignar-los a una determinada intervenció implica renunciar als beneficis que podrien generar en altres usos.
+    revisio: pendent
+
+  - id: G23-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu23-metodes
+    enunciat: |-
+      Una Administració pública vol comparar diferents programes de reducció de les emissions contaminants mitjançant el cost monetari per tona de CO$_2$ evitada. Quin mètode d'avaluació econòmica està utilitzant?
+    opcions:
+      - |-
+        L'anàlisi cost-efectivitat.
+      - |-
+        L'anàlisi cost-minimització.
+      - |-
+        L'anàlisi cost-benefici.
+      - |-
+        Cap de les anteriors.
+    correcta: A
+    explicacio: |-
+      L'anàlisi cost-efectivitat relaciona els costos expressats en unitats monetàries amb els resultats expressats en unitats físiques o naturals, com ara les tones de CO$_2$ evitades. No exigeix monetitzar els beneficis.
+    revisio: pendent
+
+  - id: G23-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu23-van
+    enunciat: |-
+      Dues alternatives d'intervenció pública, mútuament excloents, presenten els valors actuals següents:
+
+      - Alternativa A: beneficis de 150 milions d'euros i costos de 100 milions d'euros.
+      - Alternativa B: beneficis de 60 milions d'euros i costos de 30 milions d'euros.
+
+      Quina de les afirmacions següents és correcta?
+    opcions:
+      - |-
+        L'alternativa B presenta un VAN i una ràtio benefici-cost superiors als de l'alternativa A.
+      - |-
+        L'alternativa A presenta un VAN i una ràtio benefici-cost superiors als de l'alternativa B.
+      - |-
+        Ambdues alternatives presenten el mateix VAN, però diferents ràtios benefici-cost.
+      - |-
+        L'alternativa A presenta un VAN superior, mentre que l'alternativa B presenta una ràtio benefici-cost superior.
+    correcta: D
+    explicacio: |-
+      L'alternativa A presenta un VAN de $150-100=50$ milions d'euros i una ràtio benefici-cost de $150/100=1,5$. L'alternativa B presenta un VAN de $60-30=30$ milions d'euros i una ràtio benefici-cost de $60/30=2$. Per tant, A genera un benefici social net superior, mentre que B presenta una ràtio benefici-cost més elevada.
+    revisio: pendent
+
+  - id: G23-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu23-descompte
+    enunciat: |-
+      Mantenint constants la resta de variables, quin efecte produeix un increment de la taxa de descompte social?
+    opcions:
+      - |-
+        Modifica exclusivament els costos futurs, però no els beneficis.
+      - |-
+        Incrementa el valor actual dels beneficis i costos futurs.
+      - |-
+        Redueix el valor actual dels beneficis i costos futurs.
+      - |-
+        Incrementa necessàriament el valor actual net de qualsevol intervenció pública.
+    correcta: C
+    explicacio: |-
+      La taxa de descompte social permet actualitzar els costos i beneficis futurs mitjançant l'expressió $VA=V_t/(1+r)^t$. Un increment de la taxa de descompte redueix el valor actual dels fluxos futurs, sens perjudici que l'efecte sobre el VAN depengui de la distribució temporal dels costos i beneficis.
+    revisio: pendent
+
+  - id: G23-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu23-utilitat
+    enunciat: |-
+      Quina de les afirmacions següents sobre l'anàlisi cost-utilitat és correcta?
+    opcions:
+      - |-
+        Presenta necessàriament tots els resultats separadament, sense utilitzar cap unitat comuna de mesura.
+      - |-
+        Exigeix expressar tots els beneficis socials en unitats monetàries.
+      - |-
+        Només es pot aplicar quan les alternatives presenten resultats equivalents.
+      - |-
+        Pot utilitzar els anys de vida ajustats per qualitat com a unitat de mesura dels resultats.
+    correcta: D
+    explicacio: |-
+      L'anàlisi cost-utilitat relaciona els costos monetaris amb resultats expressats en unitats d'utilitat. En l'àmbit sanitari s'utilitzen habitualment els anys de vida ajustats per qualitat (AVAQ), que combinen la durada i la qualitat de vida.
+    revisio: pendent
+
+  - id: G23-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu23-iies
+    enunciat: |-
+      Quina de les afirmacions següents descriu correctament la finalitat de l'Informe d'Impacte Econòmic i Social?
+    opcions:
+      - |-
+        Analitzar exclusivament els resultats de les intervencions públiques que ja han finalitzat.
+      - |-
+        Fiscalitzar exclusivament la legalitat dels documents comptables de la despesa.
+      - |-
+        Avaluar els costos i beneficis de les alternatives d'intervenció pública per als destinataris i per al conjunt de la societat, abans de decidir-ne la implementació.
+      - |-
+        Determinar únicament les necessitats de finançament pressupostari de la iniciativa.
+    correcta: C
+    explicacio: |-
+      L'Informe d'Impacte Econòmic i Social és un instrument d'avaluació ex ante que permet identificar i comparar els costos i beneficis socials de les alternatives d'intervenció abans de decidir-ne la implementació. No es limita a l'impacte pressupostari.
+    revisio: pendent
+
+  - id: G23-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu23-sensibilitat
+    enunciat: |-
+      Quina és la finalitat principal de l'anàlisi de sensibilitat en una avaluació econòmica?
+    opcions:
+      - |-
+        Analitzar com es modifiquen els resultats de l'avaluació quan varien els supòsits o paràmetres utilitzats.
+      - |-
+        Substituir les estimacions d'impacte per valoracions qualitatives.
+      - |-
+        Eliminar la necessitat de definir un horitzó temporal per a l'avaluació.
+      - |-
+        Determinar exclusivament el grau de satisfacció de les persones beneficiàries.
+    correcta: A
+    explicacio: |-
+      L'anàlisi de sensibilitat permet determinar com afecten les variacions dels supòsits i paràmetres als resultats de l'avaluació econòmica. La seva finalitat és valorar la robustesa de les conclusions davant els riscos i les incerteses.
+    revisio: pendent
+
+  - id: G23-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu23-revisio-tipologies
+    enunciat: |-
+      Quina és la diferència fonamental entre les revisions d'eficiència i les revisions estratègiques de la despesa pública?
+    opcions:
+      - |-
+        Les revisions d'eficiència tenen caràcter exclusivament comptable, mentre que les estratègiques tenen caràcter exclusivament jurídic.
+      - |-
+        Les revisions d'eficiència s'apliquen exclusivament a noves intervencions, mentre que les estratègiques s'apliquen a programes existents.
+      - |-
+        Les revisions estratègiques no poden comportar modificacions en els programes pressupostaris.
+      - |-
+        Les revisions d'eficiència pretenen obtenir estalvis mitjançant una millor utilització dels recursos, mentre que les estratègiques els obtenen mitjançant la repriorització de la despesa.
+    correcta: D
+    explicacio: |-
+      Les revisions d'eficiència busquen generar estalvis mitjançant una millor utilització dels recursos, mentre que les revisions estratègiques busquen generar-los mitjançant la repriorització de les polítiques i programes de despesa.
+    revisio: pendent
+
+  - id: G23-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu23-model-generalitat
+    enunciat: |-
+      Quina de les característiques següents és pròpia del model inicial de revisió de la despesa de la Generalitat de Catalunya, implementat a partir de l'any 2017?
+    opcions:
+      - |-
+        La combinació de revisions estratègiques i d'eficiència, de caràcter anual i selectiu, amb els programes pressupostaris com a principal objecte de revisió.
+      - |-
+        La realització dels treballs exclusivament per òrgans externs a la Generalitat.
+      - |-
+        La revisió obligatòria de tots els programes pressupostaris cada exercici.
+      - |-
+        L'aplicació exclusiva de revisions estratègiques, sense analitzar l'eficiència.
+    correcta: A
+    explicacio: |-
+      El model inicial de la Generalitat combina revisions d'eficiència i estratègiques, amb caràcter anual i selectiu. Els programes pressupostaris constitueixen el principal objecte de revisió i els treballs es desenvolupen de manera compartida entre els òrgans de finances i els departaments gestors.
+    revisio: pendent

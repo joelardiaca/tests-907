@@ -1,0 +1,304 @@
+# E29 · Nombres índexs · importat de preguntes_especific_17_33.tex
+tema: 29
+part: especific
+bloc: E2
+titol: |-
+  Nombres índexs
+preguntes:
+  - id: E29-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Índex de preus de Laspeyres
+    origen: |-
+      apunts: q:especifica29-laspeyres
+    enunciat: |-
+      Quina pregunta respon l'índex de preus de Laspeyres?
+    opcions:
+      - |-
+        Quant han canviat les quantitats valorades als preus inicials?
+      - |-
+        Quant ha canviat la despesa, incorporant alhora preus i quantitats de cada període?
+      - |-
+        Quant ha canviat el cost de comprar la cistella del període inicial?
+      - |-
+        Quant ha canviat el cost de comprar la cistella del període actual?
+    correcta: C
+    explicacio: |-
+      Laspeyres manté fixes les quantitats inicials i compara el cost d'aquesta cistella amb preus actuals i inicials:
+
+      \[ P_L =100\frac{\sum_i p_{it}q_{i0}} {\sum_i p_{i0}q_{i0}}. \]
+
+      Així aïlla el canvi de preus per a la cistella del període inicial.
+    revisio: pendent
+
+  - id: E29-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Substitució i ponderacions
+    origen: |-
+      apunts: q:especifica29-substitucio
+    enunciat: |-
+      Un producte s'encareix i les persones en redueixen el consum, substituint-lo per un altre de preu estable.
+
+      Per què Laspeyres pot indicar un augment de preus més gran que Paasche?
+    opcions:
+      - |-
+        Perquè Laspeyres conserva la cistella inicial i Paasche incorpora la reducció del producte encarit.
+      - |-
+        Perquè Laspeyres utilitza només els preus inicials.
+      - |-
+        Perquè Laspeyres i Paasche mesuren magnituds diferents: preus i quantitats, respectivament.
+      - |-
+        Perquè Paasche ignora tots els productes que s'encareixen.
+    correcta: A
+    explicacio: |-
+      Laspeyres conserva les quantitats inicials, mentre que Paasche utilitza les actuals. Si es redueix el consum del producte encarit, aquest té menys presència en la cistella utilitzada per Paasche.
+
+      Això pot fer que Laspeyres indiqui més creixement de preus, però no és una desigualtat universal per a qualsevol conjunt de dades.
+    revisio: pendent
+
+  - id: E29-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Canvi de referència
+    origen: |-
+      apunts: q:especifica29-referencia
+    enunciat: |-
+      Es reescala una sèrie d'índexs perquè un altre període tingui valor 100, sense modificar ponderacions ni metodologia.
+
+      Què passa?
+    opcions:
+      - |-
+        Canvien els nivells de l'índex, però es conserven les taxes de variació.
+      - |-
+        Tots els períodes passen a tenir índex 100.
+      - |-
+        S'actualitza automàticament la cistella de productes.
+      - |-
+        Canvien necessàriament les taxes de variació entre períodes.
+    correcta: A
+    explicacio: |-
+      El canvi de referència multiplica tots els valors per una mateixa constant:
+
+      \[ I_{bt}=100\frac{I_{0t}}{I_{0b}}. \]
+
+      En calcular quocients entre períodes, aquesta constant es cancel·la. Per tant, es conserven les taxes de variació.
+
+      El canvi numèric no actualitza les ponderacions ni la cistella de productes.
+    revisio: pendent
+
+  - id: E29-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Preus, quantitats i valor
+    origen: |-
+      apunts: q:especifica29-valor
+    enunciat: |-
+      La despesa total en diversos productes augmenta un 8%. Sense més informació, què podem afirmar?
+    opcions:
+      - |-
+        L'índex de Fisher de preus val necessàriament 108.
+      - |-
+        L'augment pot combinar canvis de preus i de quantitats.
+      - |-
+        Els preus han augmentat exactament un 8%.
+      - |-
+        Les quantitats han augmentat exactament un 8%.
+    correcta: B
+    explicacio: |-
+      La despesa total és
+
+      \[ V_t=\sum_i p_{it}q_{it}. \]
+
+      La seva variació pot provenir dels preus, de les quantitats o de tots dos components. Un augment del 8% determina un índex de valor de 108, però no un índex de preus concret.
+    revisio: pendent
+
+  - id: E29-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Enllaç de sèries
+    origen: |-
+      apunts: q:especifica29-enllac
+    enunciat: |-
+      S'enllacen proporcionalment dues sèries utilitzant un període comú, però s'han produït canvis importants de metodologia.
+
+      Quina afirmació és correcta?
+    opcions:
+      - |-
+        L'enllaç obliga a substituir tots els valors pel del període comú.
+      - |-
+        L'enllaç alinea les escales, però no elimina les diferències metodològiques.
+      - |-
+        L'enllaç garanteix que les dues sèries mesuren exactament el mateix.
+      - |-
+        L'enllaç proporcional modifica totes les taxes internes del tram reescalat.
+    correcta: B
+    explicacio: |-
+      L'enllaç proporcional posa els trams en una escala comuna utilitzant un factor calculat en el període compartit.
+
+      Conserva les taxes internes del tram reescalat, però no elimina canvis de definició, cobertura o metodologia. La comparabilitat s'ha de valorar i documentar.
+    revisio: pendent
+
+  - id: E29-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Variació entre índexs
+    origen: |-
+      apunts: q:especifica29-variacio
+    enunciat: |-
+      Un índex passa de 120 a 126 entre dos anys consecutius.
+
+      Quina és la taxa de variació?
+    opcions:
+      - |-
+        6%.
+      - |-
+        26%.
+      - |-
+        20%.
+      - |-
+        5%.
+    correcta: D
+    explicacio: |-
+      La taxa de variació és
+
+      \[ r=\frac{126}{120}-1 =\frac6{120} =0{,}05. \]
+
+      L'augment és del 5%. La diferència de 6 correspon a punts d'índex, no a un augment del 6%.
+    revisio: pendent
+
+  - id: E29-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Taxes successives
+    origen: |-
+      apunts: q:especifica29-successives
+    enunciat: |-
+      Un preu inicial de 100 euros augmenta un 10% i després disminueix un 10%.
+
+      Quina és la variació acumulada respecte del preu inicial?
+    opcions:
+      - |-
+        0%.
+      - |-
+        $+1\%$.
+      - |-
+        $-10\%$.
+      - |-
+        $-1\%$.
+    correcta: D
+    explicacio: |-
+      Les variacions successives es componen multiplicant els factors:
+
+      \[ 100\cdot1{,}10\cdot0{,}90=99. \]
+
+      Per tant,
+
+      \[ r=\frac{99}{100}-1=-0{,}01, \]
+
+      és a dir, una disminució acumulada de l'1%. La baixada del 10% s'aplica sobre 110 euros, no sobre els 100 inicials.
+    revisio: pendent
+
+  - id: E29-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Càlcul de Laspeyres
+    origen: |-
+      apunts: q:especifica29-laspeyres-calcul
+    enunciat: |-
+      La cistella inicial costava 50 euros amb els preus inicials. Comprar exactament aquella mateixa cistella amb els preus actuals costa 60 euros.
+
+      Quin és l'índex de preus de Laspeyres, en base 100?
+    opcions:
+      - |-
+        120.
+      - |-
+        20.
+      - |-
+        10.
+      - |-
+        110.
+    correcta: A
+    explicacio: |-
+      Es compara el cost de la mateixa cistella:
+
+      \[ P_L=100\frac{60}{50}=120. \]
+
+      L'índex 120 indica un augment del 20% respecte del període inicial. Els 10 euros de diferència no són el valor de l'índex.
+    revisio: pendent
+
+  - id: E29-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Índex de Fisher
+    origen: |-
+      apunts: q:especifica29-fisher
+    enunciat: |-
+      Els índexs de preus de Laspeyres i Paasche són 100 i 121, respectivament, tots dos en base 100.
+
+      Quin és l'índex de Fisher?
+    opcions:
+      - |-
+        21.
+      - |-
+        110.
+      - |-
+        $110{,}5$.
+      - |-
+        121.
+    correcta: B
+    explicacio: |-
+      Fisher és la mitjana geomètrica de Laspeyres i Paasche:
+
+      \[ P_F=\sqrt{P_LP_P} =\sqrt{100\cdot121} =\sqrt{12100} =110. \]
+
+      El valor $110{,}5$ correspondria a la mitjana aritmètica.
+    revisio: pendent
+
+  - id: E29-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Deflació d'un salari
+    origen: |-
+      apunts: q:especifica29-deflacio
+    enunciat: |-
+      Un salari mensual nominal és de 2420 euros. L'índex de preus adequat és 121, amb valor 100 en el període de referència.
+
+      Quin és el salari real en poder adquisitiu del període de referència?
+    opcions:
+      - |-
+        2299 euros.
+      - |-
+        $2928{,}20$ euros.
+      - |-
+        2000 euros.
+      - |-
+        20 euros.
+    correcta: C
+    explicacio: |-
+      Cal dividir el salari nominal pel factor de preus, expressant l'índex en tant per u:
+
+      \[ \text{Salari real} =\frac{2420}{121/100} =\frac{2420}{1{,}21} =2000\text{ euros}. \]
+
+      El resultat s'expressa en poder adquisitiu del període de referència.
+    revisio: pendent

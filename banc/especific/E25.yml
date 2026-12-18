@@ -1,0 +1,282 @@
+# E25 · Regressió lineal · importat de preguntes_especific_17_33.tex
+tema: 25
+part: especific
+bloc: E2
+titol: |-
+  Regressió lineal
+preguntes:
+  - id: E25-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Correlació nul·la
+    origen: |-
+      apunts: q:especifica25-correlacio
+    enunciat: |-
+      Dues variables tenen correlació de Pearson igual a zero. Quina afirmació és necessàriament certa, si les seves variàncies són positives i finites?
+    opcions:
+      - |-
+        Les variables tenen la mateixa mitjana.
+      - |-
+        No existeix cap relació no lineal entre elles.
+      - |-
+        La covariància entre les variables és zero.
+      - |-
+        Les variables són independents.
+    correcta: C
+    explicacio: |-
+      La correlació de Pearson és
+
+      \[ \rho_{XY} =\frac{\operatorname{Cov}(X,Y)}{\sigma_X\sigma_Y}. \]
+
+      Si les variàncies són positives i finites, el denominador és positiu. Per tant, correlació zero implica covariància zero, però no necessàriament independència: poden existir relacions no lineals.
+    revisio: pendent
+
+  - id: E25-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Regressors estocàstics
+    origen: |-
+      apunts: q:especifica25-regressors
+    enunciat: |-
+      En una regressió, els regressors són aleatoris. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Els MQO són necessàriament esbiaixats.
+      - |-
+        Poden complir els supòsits dels MQO si són exògens.
+      - |-
+        Els regressors han de seguir una distribució normal.
+      - |-
+        Els errors estàndard robustos garanteixen l'exogeneïtat.
+    correcta: B
+    explicacio: |-
+      L'aleatorietat dels regressors no invalida els MQO. Les propietats es poden estudiar condicionant als seus valors. La qüestió essencial és l'exogeneïtat, $E(\varepsilon\mid X)=0$, juntament amb els altres supòsits corresponents. Els errors estàndard robustos no corregeixen l'endogeneïtat.
+    revisio: pendent
+
+  - id: E25-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Heteroscedasticitat
+    origen: |-
+      apunts: q:especifica25-heteroscedasticitat
+    enunciat: |-
+      En un model ben especificat, amb exogeneïtat i sense multicol·linealitat perfecta, els errors són heteroscedàstics. Quina conseqüència és correcta?
+    opcions:
+      - |-
+        Els coeficients dels MQO són necessàriament esbiaixats.
+      - |-
+        Els MQO continuen sent insesgats, però els errors estàndard clàssics poden ser incorrectes.
+      - |-
+        Els MQO conserven necessàriament l'eficiència de Gauss–Markov.
+      - |-
+        Els coeficients no es poden identificar de manera única.
+    correcta: B
+    explicacio: |-
+      Amb exogeneïtat i rang complet, l'heteroscedasticitat no provoca per si sola biaix dels coeficients dels MQO. Tanmateix, els errors estàndard clàssics poden ser incorrectes i es perd la garantia d'eficiència de Gauss–Markov. Es poden utilitzar errors estàndard robustos sota condicions adequades.
+    revisio: pendent
+
+  - id: E25-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Test de Chow
+    origen: |-
+      apunts: q:especifica25-chow
+    enunciat: |-
+      Què contrasta la versió clàssica del test de Chow amb una separació coneguda entre dos períodes?
+    opcions:
+      - |-
+        Que les variàncies dels errors són iguals en els dos períodes.
+      - |-
+        Que els errors segueixen una distribució normal.
+      - |-
+        Que els regressors no presenten multicol·linealitat.
+      - |-
+        Que els coeficients són iguals en els dos períodes.
+    correcta: D
+    explicacio: |-
+      El test de Chow contrasta la igualtat dels coeficients entre dos grups o períodes amb una separació coneguda. Compara un model amb coeficients comuns amb models separats. La normalitat i la variància comuna dels errors són supòsits de la versió clàssica, no la hipòtesi principal que es contrasta.
+    revisio: pendent
+
+  - id: E25-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interval de predicció
+    origen: |-
+      apunts: q:especifica25-prediccio
+    enunciat: |-
+      Per als mateixos valors dels regressors i el mateix nivell de confiança, per què l'interval de predicció d'una nova observació és més ample que l'interval de confiança de la resposta mitjana?
+    opcions:
+      - |-
+        Perquè incorpora també la variabilitat individual de la nova observació.
+      - |-
+        Perquè torna a estimar els coeficients amb una mostra més petita.
+      - |-
+        Perquè utilitza necessàriament un nivell de confiança superior.
+      - |-
+        Perquè elimina la incertesa associada als coeficients estimats.
+    correcta: A
+    explicacio: |-
+      L'interval de confiança de la resposta mitjana reflecteix la incertesa dels coeficients estimats. L'interval de predicció individual incorpora, a més, la variabilitat de l'error de la nova observació. Per això és més ample al mateix nivell de confiança.
+    revisio: pendent
+
+  - id: E25-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació dels coeficients
+    origen: |-
+      apunts: q:especifica25-coeficients
+    enunciat: |-
+      El salari mensual estimat, en euros, és
+
+      \[ \widehat{\text{salari}} =1200+80\,\text{experiència}+150\,\text{formació}, \]
+
+      on l'experiència i la formació es mesuren en anys.
+
+      Segons el model, quina diferència salarial s'estima entre dues persones amb la mateixa formació si una té 3 anys més d'experiència?
+    opcions:
+      - |-
+        450 euros mensuals.
+      - |-
+        1440 euros mensuals.
+      - |-
+        240 euros mensuals.
+      - |-
+        80 euros mensuals.
+    correcta: C
+    explicacio: |-
+      Mantenint constant la formació, la diferència estimada és
+
+      \[ \Delta\widehat{\text{salari}}=80\cdot3=240 \text{ euros mensuals}. \]
+
+      El terme independent i el terme de formació es cancel·len en calcular la diferència. Aquesta associació no té necessàriament una interpretació causal.
+    revisio: pendent
+
+  - id: E25-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Contrast t
+    origen: |-
+      apunts: q:especifica25-t
+    enunciat: |-
+      Un coeficient estimat és $0{,}60$ i el seu error estàndard és $0{,}20$. Per contrastar bilateralment que el coeficient és zero, el valor crític és $2{,}05$.
+
+      Quin és l'estadístic t i quina decisió correspon?
+    opcions:
+      - |-
+        $t=3$; no es rebutja la hipòtesi nul·la.
+      - |-
+        $t=0{,}40$; no es rebutja la hipòtesi nul·la.
+      - |-
+        $t=0{,}12$; es rebutja la hipòtesi nul·la.
+      - |-
+        $t=3$; es rebutja la hipòtesi nul·la.
+    correcta: D
+    explicacio: |-
+      L'estadístic és
+
+      \[ t=\frac{0{,}60-0}{0{,}20}=3. \]
+
+      Com que $|t|=3>2{,}05$, es rebutja la hipòtesi nul·la en el contrast bilateral indicat.
+    revisio: pendent
+
+  - id: E25-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Bondat de l'ajust
+    origen: |-
+      apunts: q:especifica25-rquadrat
+    enunciat: |-
+      En una regressió amb terme independent, la suma de quadrats dels residus és 40 i la suma total de quadrats respecte de la mitjana és 100.
+
+      Quin és el $R^2$?
+    opcions:
+      - |-
+        $0{,}40$.
+      - |-
+        $0{,}60$.
+      - |-
+        $2{,}50$.
+      - |-
+        $0{,}04$.
+    correcta: B
+    explicacio: |-
+      En el model amb terme independent,
+
+      \[ R^2 =1-\frac{\mathrm{SCR}}{\mathrm{SCT}} =1-\frac{40}{100} =0{,}60. \]
+
+      El model explica el 60% de la variabilitat mostral de la resposta. Això no garanteix causalitat ni bona predicció fora de la mostra.
+    revisio: pendent
+
+  - id: E25-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Restriccions i contrast F
+    origen: |-
+      apunts: q:especifica25-f
+    enunciat: |-
+      Dos models imbricats s'estimen amb les mateixes 50 observacions. El model no restringit té 5 coeficients, inclòs el terme independent, i suma de quadrats residuals 90. El model restringit imposa 2 restriccions i té suma de quadrats residuals 110.
+
+      Quin és l'estadístic F clàssic?
+    opcions:
+      - |-
+        5.
+      - |-
+        2.
+      - |-
+        $0{,}20$.
+      - |-
+        10.
+    correcta: A
+    explicacio: |-
+      Hi ha $q=2$ restriccions i el model no restringit té $n-k=50-5=45$ graus de llibertat residuals:
+
+      \[ F =\frac{(110-90)/2}{90/(50-5)} =\frac{10}{2} =5. \]
+
+      El numerador mesura l'increment de la suma residual per restricció; el denominador estima la variància de l'error amb el model no restringit.
+    revisio: pendent
+
+  - id: E25-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Associació no paramètrica
+    origen: |-
+      apunts: q:especifica25-spearman
+    enunciat: |-
+      Es vol estudiar si, en una mostra de persones, més satisfacció laboral tendeix a associar-se amb més satisfacció vital. Les dues variables són ordinals i tenen 7 categories. Interessa una associació monòtona sense assumir normalitat bivariant.
+
+      Quin procediment és especialment adequat?
+    opcions:
+      - |-
+        Correlació de Spearman.
+      - |-
+        Contrast de Breusch–Pagan.
+      - |-
+        Test de Chow.
+      - |-
+        Coeficient W de Kendall.
+    correcta: A
+    explicacio: |-
+      La correlació de Spearman utilitza rangs i mesura associació monòtona, sense exigir normalitat bivariant. És adequada per a aquestes dues variables ordinals.
+
+      El coeficient W de Kendall mesura concordança entre diversos ordenaments; Chow contrasta estabilitat dels coeficients i Breusch–Pagan, heteroscedasticitat.
+    revisio: pendent

@@ -1,0 +1,268 @@
+# E35 · Moviment natural i migracions · importat de preguntes_especific_34_50.tex
+tema: 35
+part: especific
+bloc: E3
+titol: |-
+  Moviment natural i migracions
+preguntes:
+  - id: E35-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Assignació territorial dels naixements
+    origen: |-
+      apunts: q:especifica35-residencia
+    enunciat: |-
+      Per calcular una taxa de natalitat municipal coherent amb la població resident, quin criteri és adequat?
+    opcions:
+      - |-
+        Assignar els naixements segons el lloc de treball de la mare.
+      - |-
+        Comptar només els infants nascuts i inscrits al mateix municipi.
+      - |-
+        Assignar tots els naixements al municipi on es troba l'hospital.
+      - |-
+        Assignar els naixements segons la residència de la mare, encara que el part es produeixi en un altre municipi.
+    correcta: D
+    explicacio: |-
+      Per calcular una taxa referida a la població resident, cal assignar els naixements segons la residència de la mare. El municipi on es troba l'hospital pot ser diferent i no proporciona un numerador coherent amb aquella població.
+    revisio: pendent
+
+  - id: E35-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Indicadors de nupcialitat
+    origen: |-
+      apunts: q:especifica35-nupcialitat
+    enunciat: |-
+      Quina afirmació sobre la nupcialitat és correcta?
+    opcions:
+      - |-
+        La ràtio de divorcis i matrimonis d'un any és la probabilitat que els matrimonis d'aquell any acabin en divorci.
+      - |-
+        Les taxes de primera nupcialitat poden tenir denominadors diferents segons si consideren tota la població o només les persones que no s'han casat.
+      - |-
+        La taxa bruta de nupcialitat descriu totes les formes de convivència en parella.
+      - |-
+        Un matrimoni es comptabilitza com dos matrimonis perquè hi participen dos cònjuges.
+    correcta: B
+    explicacio: |-
+      Les taxes de primera nupcialitat poden relacionar les persones que es casen per primera vegada amb tota la població del mateix sexe i edat o només amb les persones que encara no s'han casat. El segon denominador identifica la població exposada al primer matrimoni.
+    revisio: pendent
+
+  - id: E35-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Taxa i probabilitat de mortalitat
+    origen: |-
+      apunts: q:especifica35-taxa-probabilitat
+    enunciat: |-
+      Quina diferència hi ha entre $m_x$ i $q_x$ en l'anàlisi de la mortalitat?
+    opcions:
+      - |-
+        Tots dos indicadors són equivalents i només canvia la notació.
+      - |-
+        $m_x$ relaciona defuncions amb exposició; $q_x$ és una probabilitat de morir condicionada a haver arribat viu a una edat.
+      - |-
+        $m_x$ compta supervivents i $q_x$ compta defuncions.
+      - |-
+        $m_x$ és sempre una probabilitat i $q_x$ una taxa per mil habitants.
+    correcta: B
+    explicacio: |-
+      $m_x$ és una taxa que relaciona defuncions amb temps d'exposició. $q_x$ és la probabilitat de morir dins de l'interval d'edat, condicionada a haver arribat viu al seu inici. No són magnituds equivalents.
+    revisio: pendent
+
+  - id: E35-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Fonts i moviments migratoris
+    origen: |-
+      apunts: q:especifica35-fonts-migratories
+    enunciat: |-
+      Quina afirmació sobre les fonts migratòries és correcta?
+    opcions:
+      - |-
+        El nombre de moviments pot superar el de persones que migren, perquè una persona pot efectuar diversos moviments.
+      - |-
+        Les autoritzacions de residència cobreixen tots els moviments migratoris.
+      - |-
+        Comparar la residència inicial i final permet identificar tots els desplaçaments intermedis.
+      - |-
+        La diferència entre dos estocs de població nascuda a l'estranger proporciona directament les immigracions del període.
+    correcta: A
+    explicacio: |-
+      Una persona pot protagonitzar diversos moviments durant el mateix període. Comparar residències inicials i finals no identifica necessàriament els moviments intermedis, i una diferència d'estocs no equival al flux d'immigració.
+    revisio: pendent
+
+  - id: E35-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Indicador conjuntural de fecunditat
+    origen: |-
+      apunts: q:especifica35-interpretacio-icf
+    enunciat: |-
+      Quina és la interpretació de l'indicador conjuntural de fecunditat?
+    opcions:
+      - |-
+        Els naixements del període per cada mil habitants.
+      - |-
+        Els fills que tindria una dona hipotètica sotmesa durant la vida reproductiva a les taxes per edat del període.
+      - |-
+        El nombre final de fills observat en una generació real que ha completat la vida reproductiva.
+      - |-
+        Els fills que ja han tingut, de mitjana, totes les dones residents, sigui quina sigui la seva edat.
+    correcta: B
+    explicacio: |-
+      L'ICF combina les taxes de fecunditat per edat d'un període i les aplica a una dona hipotètica durant tota la vida reproductiva. La descendència final, en canvi, correspon a l'experiència d'una generació real.
+    revisio: pendent
+
+  - id: E35-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Part, naixement i mort fetal
+    origen: |-
+      apunts: q:especifica35-part-bessons
+    enunciat: |-
+      En un part de bessons, un infant neix sense signes de vida i compleix els criteris de mort fetal tardana. L'altre neix viu i mor dos dies després. Com es comptabilitza?
+    opcions:
+      - |-
+        Un part, dos naixements vius i dues defuncions.
+      - |-
+        Dos parts, dos naixements vius i dues defuncions.
+      - |-
+        Un part, un naixement viu, una mort fetal tardana i una defunció.
+      - |-
+        Un part, cap naixement viu i dues morts fetals tardanes.
+    correcta: C
+    explicacio: |-
+      Hi ha un únic part amb dos productes. Un es comptabilitza com a mort fetal tardana. L'altre presenta signes de vida: és un naixement viu i, en morir dos dies després, també genera una defunció. Aquesta defunció és neonatal precoç.
+    revisio: pendent
+
+  - id: E35-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Defuncions i supervivents
+    origen: |-
+      apunts: q:especifica35-supervivents
+    enunciat: |-
+      En una taula de vida, $l_{60}=60.000$ i $q_{60}=0,025$. Quantes defuncions es produeixen entre les edats exactes 60 i 61, i quants supervivents arriben als 61 anys?
+    opcions:
+      - |-
+        2.500 defuncions i 57.500 supervivents.
+      - |-
+        150 defuncions i 59.850 supervivents.
+      - |-
+        1.500 defuncions i 60.000 supervivents.
+      - |-
+        1.500 defuncions i 58.500 supervivents.
+    correcta: D
+    explicacio: |-
+      Les defuncions de la cohort són:
+
+      \[ d_{60}=l_{60}q_{60} =60.000\cdot0,025 =1.500. \]
+
+      Els supervivents a l'edat exacta de 61 anys són:
+
+      \[ l_{61}=l_{60}-d_{60} =60.000-1.500 =58.500. \]
+    revisio: pendent
+
+  - id: E35-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Esperança de vida
+    origen: |-
+      apunts: q:especifica35-esperanca
+    enunciat: |-
+      En una taula de vida, els 60.000 supervivents a l'edat exacta de 50 anys acumulen 1.800.000 persones-any de vida futura. Quina és l'esperança de vida als 50 anys?
+    opcions:
+      - |-
+        80 anys addicionals.
+      - |-
+        50 anys addicionals.
+      - |-
+        30 anys addicionals.
+      - |-
+        30 anys d'edat en morir.
+    correcta: C
+    explicacio: |-
+      L'esperança de vida és:
+
+      \[ e_{50}=\frac{T_{50}}{l_{50}} =\frac{1.800.000}{60.000} =30\text{ anys}. \]
+
+      Són anys addicionals a partir dels 50. L'edat mitjana de defunció implícita en aquestes condicions seria de 80 anys, però l'esperança de vida als 50 és de 30.
+    revisio: pendent
+
+  - id: E35-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Càlcul de la fecunditat sintètica
+    origen: |-
+      apunts: q:especifica35-calcul-icf
+    enunciat: |-
+      Les taxes anuals de fecunditat dels set grups quinquennals entre 15 i 49 anys són, respectivament, 10, 50, 90, 100, 60, 20 i 0 naixements per cada 1.000 dones. Quin és l'indicador conjuntural de fecunditat?
+    opcions:
+      - |-
+        1,65 fills per dona.
+      - |-
+        3,30 fills per dona.
+      - |-
+        16,50 fills per dona.
+      - |-
+        0,33 fills per dona.
+    correcta: A
+    explicacio: |-
+      Les taxes estan expressades per mil i corresponen a intervals de cinc anys:
+
+      \[ ICF= \frac{5(10+50+90+100+60+20+0)}{1.000} =\frac{5\cdot330}{1.000} =1,65\text{ fills per dona}. \]
+
+      El resultat 0,33 omet l'amplada dels intervals quinquennals.
+    revisio: pendent
+
+  - id: E35-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Efectivitat migratòria
+    origen: |-
+      apunts: q:especifica35-efectivitat
+    enunciat: |-
+      Un territori registra 600 immigracions i 400 emigracions. Definim l'índex d'efectivitat migratòria com:
+
+      \[ IE=\frac{I-E}{I+E}\cdot100. \]
+
+      Quin és el resultat i la seva interpretació?
+    opcions:
+      - |-
+        20%: el saldo positiu representa el 20% del volum total de moviments.
+      - |-
+        200%: hi ha dues immigracions per cada emigració.
+      - |-
+        50%: el saldo representa la meitat del volum total de moviments.
+      - |-
+        60%: el saldo representa el 60% del volum total de moviments.
+    correcta: A
+    explicacio: |-
+      El saldo és $600-400=200$ i el volum total és $600+400=1.000$:
+
+      \[ IE=\frac{200}{1.000}\cdot100=20\%. \]
+
+      El saldo positiu representa el 20% del volum d'entrades i sortides. L'indicador mesura el desequilibri dels intercanvis, no una taxa respecte de la població resident.
+    revisio: pendent

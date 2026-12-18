@@ -1,0 +1,19 @@
+---
+title: "Fes un test"
+description: "Test a mida: temari, blocs, temes, tipus, dificultat i nombre de preguntes."
+---
+
+Tria què vols repassar i com vols el test. Per defecte, cada error resta 0,25 punts,
+com a l'examen.
+
+```{=html}
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/app/quiz.css">
+<div id="quiz-app" data-mode="test"><p>Carregant el banc de preguntes…</p></div>
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/auto-render.min.js"></script>
+<script src="assets/app/formules.js"></script>
+<script src="dades/banc.js"></script>
+<script src="assets/app/quiz-core.js"></script>
+<script src="assets/app/quiz-ui.js"></script>
+```

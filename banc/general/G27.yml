@@ -1,0 +1,227 @@
+# G27 · Inspecció i potestat sancionadora · importat de preguntes_general_22_35.tex
+tema: 27
+part: general
+bloc: G5
+titol: |-
+  Inspecció i potestat sancionadora
+preguntes:
+  - id: G27-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu27-marc-inspeccio
+    enunciat: |-
+      Quina afirmació és correcta sobre la potestat d'inspecció i control de les administracions públiques de Catalunya?
+    opcions:
+      - |-
+        Es regeix exclusivament per la Llei 26/2010, amb independència de la matèria inspeccionada.
+      - |-
+        Es regeix exclusivament per la Llei 39/2015, que determina les facultats inspectores en cada sector.
+      - |-
+        Només es pot exercir d'ofici, encara que la normativa sectorial prevegi actuacions a instància de part.
+      - |-
+        La Llei 26/2010 n'estableix el règim general, que s'aplica juntament amb la normativa sectorial corresponent.
+    correcta: D
+    explicacio: |-
+      Els art. 88 i següents de la Llei 26/2010 estableixen el règim general. La normativa sectorial concreta les facultats i les condicions d'actuació en cada matèria. L'art. 89.1 preveu que les funcions d'inspecció i control es puguin exercir d'ofici o a instància de part, en els termes de la normativa aplicable.
+    revisio: pendent
+
+  - id: G27-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu27-plans-inspeccio
+    enunciat: |-
+      D'acord amb l'article 44 de la Llei 18/2020, què han de fer les administracions públiques respecte dels plans d'inspecció i control de les activitats subjectes al règim de control posterior?
+    opcions:
+      - |-
+        Aprovar-los anualment i publicar-los als webs respectius i al portal únic per a les activitats econòmiques, fent-hi constar els recursos humans i materials destinats a executar-los.
+      - |-
+        Aprovar-los anualment i publicar-los només al web de l'administració que els aprova.
+      - |-
+        Aprovar-los cada dos anys i publicar-los als webs respectius i al portal únic per a les activitats econòmiques.
+      - |-
+        Aprovar-los anualment i publicar-los només al portal únic per a les activitats econòmiques.
+    correcta: A
+    explicacio: |-
+      L'art. 44 de la Llei 18/2020 exigeix l'aprovació **anual** dels plans en l'àmbit del control posterior. S'han de publicar tant als webs respectius com al portal únic per a les activitats econòmiques, amb indicació dels recursos humans i materials destinats a executar-los.
+    revisio: pendent
+
+  - id: G27-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu27-personal-inspector
+    enunciat: |-
+      D'acord amb l'article 89.2 de la Llei 26/2010, quina afirmació és correcta sobre el personal de l'Administració encarregat de les funcions públiques d'inspecció i control?
+    opcions:
+      - |-
+        Té la consideració d'autoritat i només s'ha d'identificar si la persona inspeccionada ho demana.
+      - |-
+        Té la consideració d'autoritat només quan l'actuació deriva en un procediment sancionador.
+      - |-
+        Té la consideració d'autoritat i, en exercir les seves funcions, ha d'identificar-se degudament i mantenir el secret professional.
+      - |-
+        Cap de les anteriors.
+    correcta: C
+    explicacio: |-
+      L'art. 89.2 de la Llei 26/2010 atribueix al personal inspector de l'Administració la **consideració d'autoritat** i li imposa els deures d'identificar-se degudament i mantenir el secret professional en l'exercici de les seves funcions.
+    revisio: pendent
+
+  - id: G27-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu27-valor-probatori
+    enunciat: |-
+      Quin abast té el valor probatori d'una acta d'inspecció formalitzada en document públic amb els requisits legals?
+    opcions:
+      - |-
+        Comprèn els fets constatats i la qualificació jurídica que els atribueix el personal inspector.
+      - |-
+        Comprèn els fets constatats directament i impedeix que es practiqui prova en contra sobre aquests mateixos fets.
+      - |-
+        Comprèn tots els fets recollits a l'acta, incloses les manifestacions de tercers, encara que el personal inspector no els hagi comprovat.
+      - |-
+        Comprèn els fets constatats directament pel personal inspector, sens perjudici de les proves que pugui aportar la persona interessada.
+    correcta: D
+    explicacio: |-
+      El valor probatori es limita als fets **constatats directament** pel personal inspector i documentats amb els requisits legals. La persona interessada pot aportar prova en contra. La qualificació jurídica dels fets correspon a l'òrgan competent (art. 90 de la Llei 26/2010 i art. 77.5 de la Llei 39/2015).
+    revisio: pendent
+
+  - id: G27-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu27-mesures-provisionals
+    enunciat: |-
+      Una mesura provisional s'adopta per urgència abans d'iniciar el procediment, d'acord amb l'article 56.2 de la Llei 39/2015. Què cal fer perquè la mesura continuï vigent?
+    opcions:
+      - |-
+        Notificar-la a la persona interessada dins dels quinze dies següents a la seva adopció.
+      - |-
+        Iniciar el procediment dins dels quinze dies següents, encara que l'acord d'iniciació no es pronunciï sobre la mesura.
+      - |-
+        Ratificar la mesura en la proposta de resolució, sempre que es mantinguin els motius d'urgència.
+      - |-
+        Iniciar el procediment dins dels quinze dies següents i confirmar o modificar expressament la mesura en l'acord d'iniciació.
+    correcta: D
+    explicacio: |-
+      El procediment s'ha d'iniciar dins dels **quinze dies** següents a l'adopció de la mesura. L'acord d'iniciació l'ha de confirmar, modificar o aixecar expressament. Si el procediment no s'inicia dins de termini o l'acord no s'hi pronuncia, la mesura queda sense efecte (art. 56.2 de la Llei 39/2015).
+    revisio: pendent
+
+  - id: G27-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu27-tipicitat-reglament
+    enunciat: |-
+      D'acord amb el principi de tipicitat, què pot fer un reglament de desplegament en matèria sancionadora?
+    opcions:
+      - |-
+        Crear infraccions lleus quan la llei hagi atribuït genèricament la potestat sancionadora.
+      - |-
+        Estendre per analogia els tipus legals a conductes que causin un perjudici equivalent.
+      - |-
+        Afegir sancions a infraccions ja tipificades per llei, sempre que siguin de caràcter pecuniari.
+      - |-
+        Introduir especificacions o graduacions en el quadre legal d'infraccions o sancions, dins dels límits fixats per la llei.
+    correcta: D
+    explicacio: |-
+      L'art. 27.3 de la Llei 40/2015 permet que el reglament especifiqui o graduï les infraccions i les sancions dins del marc legal. Aquesta concreció ha de respectar els tipus establerts i la naturalesa i els límits de les sancions previstes per la llei.
+    revisio: pendent
+
+  - id: G27-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu27-iniciacio-denuncia
+    enunciat: |-
+      Una persona particular denuncia uns fets que poden constituir una infracció administrativa. Quina afirmació és correcta sobre la iniciació del procediment sancionador?
+    opcions:
+      - |-
+        La denúncia inicia el procediment d'ofici des del moment en què entra al registre.
+      - |-
+        L'òrgan superior pot iniciar sempre el procediment, encara que la normativa atribueixi la competència a un altre òrgan.
+      - |-
+        La denúncia pot motivar la incoació, però el procediment s'inicia d'ofici per acord de l'òrgan competent.
+      - |-
+        La denúncia inicia el procediment a sol·licitud de part si identifica el presumpte responsable.
+    correcta: C
+    explicacio: |-
+      La denúncia posa els fets en coneixement de l'Administració i pot donar lloc a actuacions prèvies. La incoació del procediment sancionador requereix sempre un **acord d'ofici de l'òrgan competent** (art. 63.1 de la Llei 39/2015).
+    revisio: pendent
+
+  - id: G27-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu27-prescripcio-lleus
+    enunciat: |-
+      Si la legislació sectorial no fixa terminis específics, quan prescriuen una infracció lleu i la sanció imposada per una infracció lleu, respectivament?
+    opcions:
+      - |-
+        Al cap d'un any i al cap d'un any.
+      - |-
+        Al cap de sis mesos i al cap d'un any.
+      - |-
+        Al cap d'un any i al cap de sis mesos.
+      - |-
+        Al cap de sis mesos i al cap de sis mesos.
+    correcta: B
+    explicacio: |-
+      En defecte de termini específic, l'art. 30.1 de la Llei 40/2015 fixa **sis mesos** per a les infraccions lleus i **un any** per a les sancions imposades per infraccions lleus.
+    revisio: pendent
+
+  - id: G27-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu27-executivitat
+    enunciat: |-
+      D'acord amb els articles 90.3 i 98.1.b de la Llei 39/2015, quan esdevé executiva, com a regla general, una resolució sancionadora?
+    opcions:
+      - |-
+        Quan venç el termini per interposar recurs contenciós administratiu.
+      - |-
+        Quan es notifica, sempre que la sanció sigui exclusivament pecuniària.
+      - |-
+        Quan posa fi a la via administrativa, encara que es pugui interposar recurs potestatiu de reposició.
+      - |-
+        Quan ja no s'hi pot interposar cap recurs ordinari en via administrativa, inclòs el potestatiu de reposició.
+    correcta: D
+    explicacio: |-
+      L'executivitat arriba quan ja no és possible interposar cap recurs ordinari en via administrativa. A aquests efectes s'hi inclou el recurs potestatiu de reposició. Per tant, una resolució que posa fi a la via administrativa pot continuar pendent d'esdevenir executiva.
+    revisio: pendent
+
+  - id: G27-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu27-prescripcio-reposicio
+    enunciat: |-
+      S'interposa un recurs potestatiu de reposició contra una resolució sancionadora. Venç el termini legal per resoldre el recurs sense resolució expressa. Segons el criteri del Tribunal Suprem, quan comença a comptar el termini de prescripció de la sanció?
+    opcions:
+      - |-
+        L'endemà de la interposició del recurs de reposició.
+      - |-
+        L'endemà del venciment del termini legal per resoldre el recurs de reposició.
+      - |-
+        L'endemà de la notificació de la resolució sancionadora.
+      - |-
+        L'endemà que es notifiqui la resolució expressa del recurs, encara que arribi fora de termini.
+    correcta: B
+    explicacio: |-
+      El còmput comença **l'endemà del venciment del termini legal per resoldre la reposició**. L'art. 30.3 de la Llei 40/2015 estableix expressament aquesta regla per al recurs d'alçada desestimat presumptament. La STS 1627/2020, de 30 de novembre, aplica el mateix criteri al recurs de reposició.
+    revisio: pendent

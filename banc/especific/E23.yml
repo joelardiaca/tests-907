@@ -1,0 +1,278 @@
+# E23 · Conglomerats, etapes i panells · importat de preguntes_especific_17_33.tex
+tema: 23
+part: especific
+bloc: E2
+titol: |-
+  Conglomerats, etapes i panells
+preguntes:
+  - id: E23-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Conglomerats i estrats
+    origen: |-
+      apunts: q:especifica23-conglomerats
+    enunciat: |-
+      Quina afirmació diferencia correctament el mostreig per conglomerats del mostreig estratificat?
+    opcions:
+      - |-
+        En tots dos dissenys se seleccionen unitats de tots els grups de la població.
+      - |-
+        En el mostreig per conglomerats se seleccionen alguns grups; en l'estratificat se seleccionen unitats de tots els estrats.
+      - |-
+        El mostreig per conglomerats exigeix que tots els grups tinguin la mateixa grandària.
+      - |-
+        El mostreig estratificat exigeix observar totes les unitats dels estrats seleccionats.
+    correcta: B
+    explicacio: |-
+      En el mostreig per conglomerats se selecciona una part dels grups de la població. En el mostreig estratificat se seleccionen unitats de tots els estrats. Els conglomerats no han de tenir necessàriament la mateixa grandària.
+    revisio: pendent
+
+  - id: E23-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Disseny autoponderat
+    origen: |-
+      apunts: q:especifica23-autoponderat
+    enunciat: |-
+      Quan diem que un disseny mostral és autoponderat?
+    opcions:
+      - |-
+        Quan totes les unitats elementals tenen la mateixa probabilitat d'inclusió final.
+      - |-
+        Quan els pesos finals són iguals després de qualsevol ajust per no-resposta.
+      - |-
+        Quan totes les unitats seleccionades responen.
+      - |-
+        Quan els conglomerats tenen la mateixa grandària.
+    correcta: A
+    explicacio: |-
+      Un disseny autoponderat assigna la mateixa probabilitat d'inclusió final a totes les unitats elementals. Per tant, els pesos de disseny, inversos d'aquestes probabilitats, són iguals. Els ajustos posteriors per no-resposta o calibratge poden modificar aquesta igualtat.
+    revisio: pendent
+
+  - id: E23-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Panells i enquestes transversals repetides
+    origen: |-
+      apunts: q:especifica23-transicions
+    enunciat: |-
+      Quin avantatge específic ofereix un panel respecte d'unes enquestes transversals repetides amb mostres diferents?
+    opcions:
+      - |-
+        Elimina el biaix de no-resposta.
+      - |-
+        Garanteix que la mostra representa la població de cada onada sense ajustos.
+      - |-
+        Permet observar directament les transicions de les mateixes persones entre situacions.
+      - |-
+        Permet interpretar qualsevol canvi observat com un efecte causal.
+    correcta: C
+    explicacio: |-
+      Observar les mateixes persones en diverses onades permet identificar transicions individuals, com passar de l'ocupació a l'atur. Les enquestes transversals repetides permeten estudiar canvis agregats, però no observar directament aquestes transicions. El seguiment no elimina els biaixos ni garanteix una interpretació causal.
+    revisio: pendent
+
+  - id: E23-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Panel rotatori
+    origen: |-
+      apunts: q:especifica23-rotacio
+    enunciat: |-
+      Què caracteritza un panel amb rotació?
+    opcions:
+      - |-
+        Una part de la mostra es manté i una altra es substitueix segons un calendari.
+      - |-
+        Les mateixes unitats es mantenen indefinidament sense incorporacions.
+      - |-
+        Cada persona respon una única vegada, però a qüestionaris diferents.
+      - |-
+        Totes les unitats es substitueixen en cada onada.
+    correcta: A
+    explicacio: |-
+      Un panel rotatori manté una part de la mostra i en substitueix una altra segons un calendari. Combina continuïtat del seguiment amb renovació i limita el temps de participació de cada unitat.
+    revisio: pendent
+
+  - id: E23-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Jackknife i bootstrap
+    origen: |-
+      apunts: q:especifica23-replicacio
+    enunciat: |-
+      Quina afirmació és correcta sobre el jackknife i el bootstrap en enquestes complexes?
+    opcions:
+      - |-
+        Les rèpliques han de respectar el disseny mostral i incorporar els ajustos de pesos pertinents.
+      - |-
+        El jackknife elimina necessàriament una persona cada vegada, encara que hi hagi conglomerats.
+      - |-
+        Sempre s'han de tractar les persones com a observacions independents.
+      - |-
+        El bootstrap corregeix automàticament el biaix de cobertura.
+    correcta: A
+    explicacio: |-
+      Les rèpliques han de reflectir el disseny mostral i els ajustos de pesos rellevants. En presència de conglomerats, no és adequat tractar automàticament totes les persones com a independents. Aquests mètodes estimen la variància; no corregeixen per si sols el biaix de cobertura.
+    revisio: pendent
+
+  - id: E23-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estimació d'un total per conglomerats
+    origen: |-
+      apunts: q:especifica23-total
+    enunciat: |-
+      Una població està formada per 20 escoles. Se'n seleccionen 4 mitjançant mostreig aleatori simple i s'observen tots els alumnes d'aquestes escoles. Els nombres d'alumnes que compleixen una característica són 12, 18, 10 i 20.
+
+      Quina és l'estimació de Horvitz–Thompson del total d'alumnes amb aquesta característica en les 20 escoles?
+    opcions:
+      - |-
+        240.
+      - |-
+        1200.
+      - |-
+        60.
+      - |-
+        300.
+    correcta: D
+    explicacio: |-
+      Cada escola té probabilitat d'inclusió
+
+      \[ \pi_g=\frac{4}{20}=0{,}20. \]
+
+      Com que s'observen tots els alumnes de les escoles seleccionades, podem aplicar Horvitz–Thompson als totals escolars:
+
+      \[ \hat T =\frac{12+18+10+20}{0{,}20} =300. \]
+    revisio: pendent
+
+  - id: E23-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Probabilitats d'inclusió en dues etapes
+    origen: |-
+      apunts: q:especifica23-etapes
+    enunciat: |-
+      Un municipi de 200 llars té una probabilitat d'inclusió de $0{,}20$. Si és seleccionat, se n'escullen 10 llars mitjançant mostreig aleatori simple.
+
+      Quina és la probabilitat d'inclusió final d'una llar d'aquest municipi?
+    opcions:
+      - |-
+        $0{,}20$.
+      - |-
+        $0{,}01$.
+      - |-
+        $0{,}25$.
+      - |-
+        $0{,}05$.
+    correcta: B
+    explicacio: |-
+      La probabilitat final és el producte de la probabilitat de seleccionar el municipi i la probabilitat condicional de seleccionar la llar dins seu:
+
+      \[ \pi_i =\pi_g\,\pi_{i\mid g} =0{,}20\cdot\frac{10}{200} =0{,}01. \]
+
+      El valor $0{,}05$ correspon només a la selecció de segona etapa, condicionada al fet que el municipi hagi estat seleccionat.
+    revisio: pendent
+
+  - id: E23-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Conglomeració i eficiència
+    origen: |-
+      apunts: q:especifica23-deff
+    enunciat: |-
+      Una enquesta observa 10 persones per conglomerat. La correlació intraclasse de la variable estudiada és $0{,}10$.
+
+      Utilitzant l'aproximació
+
+      \[ \operatorname{DEFF}\simeq1+(b-1)\rho, \]
+
+      quin és l'efecte de disseny?
+    opcions:
+      - |-
+        $2{,}00$.
+      - |-
+        $1{,}10$.
+      - |-
+        $0{,}90$.
+      - |-
+        $1{,}90$.
+    correcta: D
+    explicacio: |-
+      Substituint $b=10$ i $\rho=0{,}10$,
+
+      \[ \operatorname{DEFF} \simeq1+(10-1)\cdot0{,}10 =1{,}90. \]
+
+      La variància és aproximadament $1{,}9$ vegades la del mostreig aleatori simple de la mateixa grandària, sota els supòsits d'aquesta aproximació.
+    revisio: pendent
+
+  - id: E23-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Precisió del canvi entre onades
+    origen: |-
+      apunts: q:especifica23-canvi
+    enunciat: |-
+      En un panel, les estimacions d'una mitjana en dues onades tenen variàncies de 4 i 9, respectivament. La covariància entre les dues estimacions és 3.
+
+      Quina és la variància de la diferència entre la segona estimació i la primera?
+    opcions:
+      - |-
+        13.
+      - |-
+        10.
+      - |-
+        7.
+      - |-
+        19.
+    correcta: C
+    explicacio: |-
+      La variància d'una diferència inclou dues vegades la covariància:
+
+      \[ \operatorname{Var}(\hat\theta_2-\hat\theta_1) = \operatorname{Var}(\hat\theta_2) +\operatorname{Var}(\hat\theta_1) -2\operatorname{Cov}(\hat\theta_1,\hat\theta_2) =9+4-2\cdot3 =7. \]
+
+      La covariància positiva redueix la variància del canvi respecte del cas d'estimacions independents amb les mateixes variàncies.
+    revisio: pendent
+
+  - id: E23-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Atrició del panel
+    origen: |-
+      apunts: q:especifica23-atricio
+    enunciat: |-
+      En un panel sobre ocupació, les persones que perden la feina tenen més probabilitat d'abandonar el seguiment. S'estima la proporció d'aturats utilitzant només les persones que continuen, sense cap ajust. Suposem que aquest és l'únic mecanisme de selecció rellevant.
+
+      Quina conseqüència és més esperable?
+    opcions:
+      - |-
+        La proporció d'aturats es manté necessàriament insesgada perquè la mostra inicial era probabilística.
+      - |-
+        La proporció d'aturats queda subestimada.
+      - |-
+        Només augmenta la variància, sense risc de biaix.
+      - |-
+        La proporció d'aturats queda sobreestimada.
+    correcta: B
+    explicacio: |-
+      Les persones que perden la feina queden menys representades entre les que continuen al panel. Sota el mecanisme descrit, s'espera una subestimació de la proporció d'aturats. És un exemple de biaix per atrició selectiva: una mostra inicial probabilística no garanteix l'absència de biaix en les onades posteriors.
+    revisio: pendent

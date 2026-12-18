@@ -1,0 +1,227 @@
+# G19 · Tramitació electrònica i interoperabilitat · importat de preguntes_general_13_21.tex
+tema: 19
+part: general
+bloc: G4
+titol: |-
+  Tramitació electrònica i interoperabilitat
+preguntes:
+  - id: G19-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu19-e-fact
+    enunciat: |-
+      Quina eina identifica el punt general d'entrada de factures electròniques de les administracions catalanes adherides?
+    opcions:
+      - |-
+        ERES.
+      - |-
+        e-FACT.
+      - |-
+        e-TRAM.
+      - |-
+        e-TAULER.
+    correcta: B
+    explicacio: |-
+      e-FACT és el servei de recepció de factures. ERES és un servei de registre i e-TRAM facilita tràmits amb la ciutadania.
+    revisio: pendent
+
+  - id: G19-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu19-pica
+    enunciat: |-
+      Quina és la plataforma corporativa de la Generalitat per integrar serveis i facilitar intercanvis amb sistemes interns i externs?
+    opcions:
+      - |-
+        SIR.
+      - |-
+        PCI.
+      - |-
+        EACAT.
+      - |-
+        PICA.
+    correcta: D
+    explicacio: |-
+      La Plataforma d'Integració i Col·laboració Administrativa és corporativa de la Generalitat. La PCI és la plataforma interadministrativa de l'AOC.
+    revisio: pendent
+
+  - id: G19-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu19-interoperabilitat-semantica
+    enunciat: |-
+      Què garanteix la dimensió semàntica de la interoperabilitat?
+    opcions:
+      - |-
+        Que els protocols de transport emprin la mateixa connexió física.
+      - |-
+        Que la informació intercanviada conservi el mateix significat als sistemes que la fan servir.
+      - |-
+        La classificació de les dades segons el temps de conservació.
+      - |-
+        Cap de les anteriors.
+    correcta: B
+    explicacio: |-
+      La dimensió semàntica tracta el significat i la interpretació compartida de la informació.
+    revisio: pendent
+
+  - id: G19-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu19-excepcio-notificacio-electronica
+    enunciat: |-
+      En quin cas exclou la via electrònica l'article 41.2 de la Llei 39/2015?
+    opcions:
+      - |-
+        Quan la notificació incorpora un xec a favor de l'interessat.
+      - |-
+        Quan cal justificar la data d'accés de la persona.
+      - |-
+        Quan la notificació s'adreça a una persona jurídica.
+      - |-
+        Quan la resolució inclou un peu de recurs.
+    correcta: A
+    explicacio: |-
+      Els mitjans de pagament a favor de l'interessat i els elements no convertibles a format electrònic en són supòsits expressos.
+    revisio: pendent
+
+  - id: G19-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu19-seu-tauler
+    enunciat: |-
+      Quina diferència funcional hi ha entre la Seu electrònica i el tauler electrònic?
+    opcions:
+      - |-
+        La Seu substitueix tots els diaris oficials. El tauler només serveix per a tràmits interns.
+      - |-
+        Ambdós practiquen per defecte notificacions individuals amb accés autenticat.
+      - |-
+        La Seu serveix exclusivament per publicar edictes. El tauler gestiona les signatures de sol·licituds.
+      - |-
+        La Seu garanteix l'accés oficial a serveis i tràmits. El tauler dona publicitat a anuncis i actes quan pertoca.
+    correcta: D
+    explicacio: |-
+      La Seu és l'adreça oficial de serveis amb les garanties de l'art. 38 de la Llei 40/2015. El tauler és un instrument de publicació.
+    revisio: pendent
+
+  - id: G19-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu19-via-oberta
+    enunciat: |-
+      Un ajuntament ha d'obtenir una dada de residència d'una altra administració i té habilitació per a la consulta. Quin servei de l'AOC correspon a aquesta necessitat?
+    opcions:
+      - |-
+        ERES.
+      - |-
+        e-Valisa.
+      - |-
+        e-NOTUM.
+      - |-
+        Via Oberta.
+    correcta: D
+    explicacio: |-
+      Via Oberta facilita l'intercanvi de dades i documents en consultes administratives amb finalitat habilitada.
+    revisio: pendent
+
+  - id: G19-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu19-e-valisa
+    enunciat: |-
+      Dues unitats d'un departament han d'enviar-se un informe intern amb justificant de recepció. Quin servei s'ajusta a aquesta funció?
+    opcions:
+      - |-
+        e-TAULER.
+      - |-
+        idCAT Mòbil.
+      - |-
+        e-Valisa.
+      - |-
+        e-FACT.
+    correcta: C
+    explicacio: |-
+      e-Valisa és la via de comunicació interna amb justificant de recepció. La publicació edictal i la facturació tenen serveis propis.
+    revisio: pendent
+
+  - id: G19-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu19-rebuig-notificacio
+    enunciat: |-
+      Una societat obligada rep una notificació a la seu. L'avís per correu no arriba i han transcorregut deu dies naturals sense que hi accedeixi. Quina és la regla general?
+    opcions:
+      - |-
+        Cal computar deu dies hàbils a partir d'un segon avís.
+      - |-
+        La notificació només produeix efecte amb l'accés efectiu.
+      - |-
+        La notificació es considera rebutjada i l'absència d'avís no la invalida.
+      - |-
+        L'avís defectuós obliga a notificar en paper.
+    correcta: C
+    explicacio: |-
+      Arts. 41.6 i 43.2. L'avís i la posada a disposició són actuacions diferents i el còmput parteix d'aquesta darrera.
+    revisio: pendent
+
+  - id: G19-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu19-eacat
+    enunciat: |-
+      Un ens local ha de presentar un tràmit adreçat a la Generalitat amb el formulari interadministratiu corresponent. Quin canal utilitza?
+    opcions:
+      - |-
+        e-TAULER.
+      - |-
+        e-FACT.
+      - |-
+        Àrea privada de Canal Empresa.
+      - |-
+        EACAT.
+    correcta: D
+    explicacio: |-
+      EACAT ofereix tramitació autenticada entre ens públics, amb permisos segons servei i organització.
+    revisio: pendent
+
+  - id: G19-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu19-primera-notificacio
+    enunciat: |-
+      Un acte s'ha notificat vàlidament en paper i, després, el representant accedeix al mateix acte a la seu. Quina data s'utilitza per comptar el termini d'impugnació?
+    opcions:
+      - |-
+        La data d'emissió del primer avís electrònic.
+      - |-
+        La data de la primera notificació vàlida, que en aquest cas és la de paper.
+      - |-
+        La data en què es va dictar l'acte.
+      - |-
+        La data del segon accés, perquè és electrònic.
+    correcta: B
+    explicacio: |-
+      Quan la notificació s'efectua per canals diferents, l'art. 41.7 remet a la primera que s'hagi produït.
+    revisio: pendent

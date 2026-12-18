@@ -1,0 +1,282 @@
+# E50 · Turisme · importat de preguntes_especific_34_50.tex
+tema: 50
+part: especific
+bloc: E3
+titol: |-
+  Turisme
+preguntes:
+  - id: E50-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Turisme per motius professionals
+    origen: |-
+      apunts: q:especifica50-turista
+    enunciat: |-
+      Una persona visita una destinació fora del seu entorn habitual per assistir a un congrés, hi passa dues nits i torna a casa. No treballa per a cap entitat resident a la destinació. Com es classifica?
+    opcions:
+      - |-
+        Com a turista només si paga personalment totes les despeses.
+      - |-
+        Com a excursionista, perquè no viatja per vacances.
+      - |-
+        Com a turista, encara que el motiu sigui professional.
+      - |-
+        Com a viatger no turístic, perquè assisteix a un congrés.
+    correcta: C
+    explicacio: |-
+      El turisme pot tenir motius professionals, com assistir a un congrés. Com que la persona visita una destinació fora del seu entorn habitual, hi pernocta i no es desplaça per ser empleada per una entitat resident a la destinació, es classifica com a turista. No cal que pagui personalment totes les despeses.
+    revisio: pendent
+
+  - id: E50-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Fonts d'oferta i de demanda
+    origen: |-
+      apunts: q:especifica50-fonts
+    enunciat: |-
+      Quina afirmació distingeix correctament les enquestes d'allotjaments i les de demanda turística?
+    opcions:
+      - |-
+        Les d'allotjaments cobreixen tots els turistes, independentment d'on dormin.
+      - |-
+        Totes dues compten necessàriament les mateixes unitats i durant el mateix període.
+      - |-
+        Les de demanda només estudien persones allotjades en hotels.
+      - |-
+        Les de demanda poden incloure viatges amb allotjament en cases de familiars o segones residències que no cobreixen les enquestes hoteleres.
+    correcta: D
+    explicacio: |-
+      Les enquestes d'allotjaments estudien l'activitat dels establiments inclosos en la seva cobertura. Les de demanda poden captar també viatges amb allotjament no de mercat, com cases de familiars o segones residències. Per això els recomptes no han de coincidir.
+    revisio: pendent
+
+  - id: E50-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Turisme interior
+    origen: |-
+      apunts: q:especifica50-interior
+    enunciat: |-
+      Prenent Catalunya com a territori de referència, què inclou el turisme interior?
+    opcions:
+      - |-
+        El turisme intern i el receptor.
+      - |-
+        Només les visites de residents a l'estranger.
+      - |-
+        Només els viatges dels residents de Catalunya dins de Catalunya.
+      - |-
+        El turisme intern i l'emissor.
+    correcta: A
+    explicacio: |-
+      El turisme interior comprèn el turisme intern i el receptor:
+
+      \[ \text{Interior}=\text{Intern}+\text{Receptor}. \]
+
+      Inclou l'activitat turística dins de Catalunya tant dels residents com dels no residents. Intern i interior no són sinònims.
+    revisio: pendent
+
+  - id: E50-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Cobertura de FRONTUR i EGATUR
+    origen: |-
+      apunts: q:especifica50-frontur
+    enunciat: |-
+      Quina afirmació sobre FRONTUR i EGATUR és correcta?
+    opcions:
+      - |-
+        Permeten estudiar el turisme de residents a l'estranger, però no cobreixen per si soles tot el receptor català.
+      - |-
+        Cobreixen tot el turisme receptor català, inclosos els residents de la resta d'Espanya.
+      - |-
+        Substitueixen les enquestes d'ocupació i mesuren tota la capacitat hotelera.
+      - |-
+        Estudien exclusivament els viatges dels residents de Catalunya a l'estranger.
+    correcta: A
+    explicacio: |-
+      FRONTUR i EGATUR permeten estudiar els visitants residents a l'estranger i la seva despesa. El turisme receptor català també inclou residents de la resta d'Espanya, que aquestes fonts no cobreixen per si soles.
+    revisio: pendent
+
+  - id: E50-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Despesa dels paquets turístics
+    origen: |-
+      apunts: q:especifica50-paquet
+    enunciat: |-
+      Un turista compra al país d'origen un paquet que inclou un vol d'una companyia estrangera i una estada en un hotel català. Quina afirmació és correcta?
+    opcions:
+      - |-
+        La despesa pagada abans del viatge queda exclosa de la despesa turística.
+      - |-
+        La despesa total del paquet no equival automàticament als ingressos generats en empreses catalanes.
+      - |-
+        El paquet s'ha de comptar íntegrament i després sumar-hi de nou el vol i l'hotel.
+      - |-
+        Tot l'import és producció catalana perquè Catalunya és la destinació.
+    correcta: B
+    explicacio: |-
+      El paquet pot incloure serveis prestats per empreses residents en economies diferents. Cal identificar-ne els components per atribuir correctament els ingressos. Sumar el preu del paquet i, de nou, els serveis que ja inclou duplicaria despesa.
+    revisio: pendent
+
+  - id: E50-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estada mitjana
+    origen: |-
+      apunts: q:especifica50-estada
+    enunciat: |-
+      Un hotel registra 120 viatgers i 480 pernoctacions durant un mes. Quina és l'estada mitjana i què representa?
+    opcions:
+      - |-
+        4 nits a l'establiment, que no han de coincidir amb la durada total dels viatges.
+      - |-
+        0,25 nits, que és la durada mitjana del viatge complet.
+      - |-
+        4 nits, que és necessàriament la durada total dels viatges dels clients.
+      - |-
+        360 nits, després de descomptar una nit inicial per viatger.
+    correcta: A
+    explicacio: |-
+      L'estada mitjana és:
+
+      \[ EM=\frac{\text{Pernoctacions}}{\text{Viatgers}} =\frac{480}{120}=4\text{ nits}. \]
+
+      Mesura l'estada a l'establiment. El viatge complet pot incloure altres allotjaments i tenir una durada superior.
+    revisio: pendent
+
+  - id: E50-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Ocupació per habitacions i places
+    origen: |-
+      apunts: q:especifica50-ocupacio
+    enunciat: |-
+      Un hotel té 50 habitacions dobles, totes obertes durant 30 dies. Registra 1.200 habitacions-nit ocupades i 1.800 pernoctacions. Sense llits supletoris ni altres ajustos, quins són els graus d'ocupació per habitacions i per places?
+    opcions:
+      - |-
+        Habitacions: 80%; places: 120%.
+      - |-
+        Habitacions: 40%; places: 60%.
+      - |-
+        Habitacions: 60%; places: 80%.
+      - |-
+        Habitacions: 80%; places: 60%.
+    correcta: D
+    explicacio: |-
+      Les habitacions-nit disponibles són:
+
+      \[ 50\cdot30=1.500. \]
+
+      El grau d'ocupació per habitacions és:
+
+      \[ GO_{\mathrm{habitacions}} =\frac{1.200}{1.500}\cdot100=80\%. \]
+
+      Com que cada habitació té dues places, les places-nit disponibles són:
+
+      \[ 50\cdot2\cdot30=3.000. \]
+
+      El grau d'ocupació per places és:
+
+      \[ GO_{\mathrm{places}} =\frac{1.800}{3.000}\cdot100=60\%. \]
+    revisio: pendent
+
+  - id: E50-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Ingressos per habitació disponible
+    origen: |-
+      apunts: q:especifica50-revpar
+    enunciat: |-
+      Un hotel té un ADR de 90 euros i una ocupació per habitacions del 60%. Amb cobertura coherent, quin RevPAR li correspon aproximadament?
+    opcions:
+      - |-
+        36 euros.
+      - |-
+        54 euros.
+      - |-
+        150 euros.
+      - |-
+        90 euros.
+    correcta: B
+    explicacio: |-
+      Amb cobertura coherent:
+
+      \[ RevPAR\approx ADR\cdot GO_{\mathrm{habitacions}} =90\cdot0,60=54\text{ euros}. \]
+
+      L'ocupació s'expressa com una proporció. El RevPAR es refereix a habitacions disponibles, mentre que l'ADR es refereix a habitacions ocupades.
+    revisio: pendent
+
+  - id: E50-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Territori de referència
+    origen: |-
+      apunts: q:especifica50-territori
+    enunciat: |-
+      Una persona resident a Madrid passa tres nits a Barcelona. Com es classifica aquest viatge segons el territori de referència?
+    opcions:
+      - |-
+        Intern per a Catalunya i receptor per a Espanya.
+      - |-
+        Receptor per a Catalunya i intern per a Espanya.
+      - |-
+        Emissor per a Catalunya i intern per a Espanya.
+      - |-
+        Receptor tant per a Catalunya com per a Espanya.
+    correcta: B
+    explicacio: |-
+      Per a Catalunya, el visitant resideix fora del territori i fa turisme receptor. Per a Espanya, és un resident que viatja dins del país i fa turisme intern. La classificació depèn del territori de referència.
+    revisio: pendent
+
+  - id: E50-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Despesa mitjana
+    origen: |-
+      apunts: q:especifica50-despesa
+    enunciat: |-
+      Una estadística registra 40 viatges-persona amb pernoctació, 200 pernoctacions i una despesa total de 20.000 euros. Utilitzant les pernoctacions com a denominador de la despesa diària, quins són els imports mitjans?
+    opcions:
+      - |-
+        500 euros per viatge-persona i 125 euros per persona i dia.
+      - |-
+        100 euros per viatge-persona i 500 euros per persona i dia.
+      - |-
+        500 euros per viatge-persona i 100 euros per persona i dia.
+      - |-
+        400 euros per viatge-persona i 100 euros per persona i dia.
+    correcta: C
+    explicacio: |-
+      La despesa mitjana per viatge-persona és:
+
+      \[ \overline{D}_{\mathrm{viatge}} =\frac{20.000}{40}=500\text{ euros}. \]
+
+      La despesa mitjana diària, amb el denominador indicat, és:
+
+      \[ \overline{D}_{\mathrm{diària}} =\frac{20.000}{200}=100\text{ euros}. \]
+
+      L'estada mitjana és de \(200/40=5\) nits, coherent amb:
+
+      \[ 500=100\cdot5. \]
+    revisio: pendent

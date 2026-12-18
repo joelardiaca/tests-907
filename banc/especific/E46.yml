@@ -1,0 +1,274 @@
+# E46 · Estadístiques estructurals d'empreses · importat de preguntes_especific_34_50.tex
+tema: 46
+part: especific
+bloc: E3
+titol: |-
+  Estadístiques estructurals d'empreses
+preguntes:
+  - id: E46-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Empresa estadística i unitats legals
+    origen: |-
+      apunts: q:especifica46-unitats
+    enunciat: |-
+      Una organització té dues societats que funcionen conjuntament com una unitat productiva amb autonomia de decisió, i disposa de quatre locals. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Pot constituir una empresa estadística formada per dues unitats legals i diversos establiments.
+      - |-
+        Ha de comptar com quatre empreses perquè té quatre locals.
+      - |-
+        Ha de comptar com dues empreses estadístiques perquè té dos NIF.
+      - |-
+        Només pot constituir una empresa estadística si totes les activitats es desenvolupen al mateix local.
+    correcta: A
+    explicacio: |-
+      Una empresa estadística pot estar formada per diverses unitats legals i desenvolupar l'activitat en diversos establiments. El nombre de NIF o de locals no determina directament el nombre d'empreses estadístiques.
+    revisio: pendent
+
+  - id: E46-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Funcions del DIRCE
+    origen: |-
+      apunts: q:especifica46-dirce
+    enunciat: |-
+      Quina és una funció del DIRCE?
+    opcions:
+      - |-
+        Mesurar mensualment la producció física de tots els productes industrials.
+      - |-
+        Substituir les enquestes estructurals perquè conté tots els costos i ingressos detallats.
+      - |-
+        Proporcionar un marc per seleccionar les mostres de les enquestes econòmiques.
+      - |-
+        Registrar exclusivament societats mercantils amb assalariats.
+    correcta: C
+    explicacio: |-
+      El DIRCE identifica i caracteritza empreses i unitats locals, proporciona recomptes del teixit empresarial i serveix de marc de mostreig per a les enquestes econòmiques. No conté necessàriament tota la informació econòmica detallada que recullen aquestes enquestes.
+    revisio: pendent
+
+  - id: E46-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Naixements empresarials
+    origen: |-
+      apunts: q:especifica46-naixements
+    enunciat: |-
+      Quin esdeveniment s'ha d'excloure com a naixement empresarial si només representa una reorganització d'activitats existents?
+    opcions:
+      - |-
+        L'aparició d'una nova unitat jurídica derivada d'una fusió sense creació d'activitat empresarial nova.
+      - |-
+        La creació d'una empresa amb una nova combinació de factors productius.
+      - |-
+        L'obertura d'una empresa que desenvolupa una activitat ja present al mercat.
+      - |-
+        L'inici d'activitat d'un autònom sense assalariats.
+    correcta: A
+    explicacio: |-
+      Una nova unitat jurídica sorgida d'una fusió no representa necessàriament una nova activitat empresarial. La demografia harmonitzada exclou els falsos naixements derivats de reorganitzacions. Una empresa nova pot desenvolupar una activitat ja existent al mercat: no cal que sigui innovadora.
+    revisio: pendent
+
+  - id: E46-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Activitats i productes
+    origen: |-
+      apunts: q:especifica46-productes
+    enunciat: |-
+      Quina afirmació distingeix correctament les estadístiques estructurals per activitat i l'Enquesta industrial de productes?
+    opcions:
+      - |-
+        Totes dues classifiquen necessàriament cada empresa en una categoria diferent per cadascun dels seus productes.
+      - |-
+        Les primeres només recullen quantitats físiques; la segona, exclusivament beneficis.
+      - |-
+        Les primeres classifiquen les empreses per activitat principal; la segona detalla els productes fabricats pels establiments inclosos en la seva cobertura.
+      - |-
+        La segona només estudia empreses que fabriquen un únic producte.
+    correcta: C
+    explicacio: |-
+      Les estadístiques estructurals classifiquen les empreses segons l'activitat principal. L'Enquesta industrial de productes identifica els productes de la producció industrial dels establiments inclosos en la seva cobertura. Una mateixa empresa pot fabricar diversos productes.
+    revisio: pendent
+
+  - id: E46-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Empreses sense assalariats
+    origen: |-
+      apunts: q:especifica46-assalariats
+    enunciat: |-
+      Quina afirmació sobre una empresa sense assalariats és correcta?
+    opcions:
+      - |-
+        És una empresa inactiva per definició.
+      - |-
+        Pot tenir activitat i personal ocupat no assalariat.
+      - |-
+        No pot generar volum de negoci, però sí inversió.
+      - |-
+        S'ha d'excloure de qualsevol directori empresarial.
+    correcta: B
+    explicacio: |-
+      Una empresa sense assalariats pot estar econòmicament activa i tenir persones ocupades no assalariades, com el titular autònom. L'absència d'assalariats no implica absència d'activitat ni de facturació.
+    revisio: pendent
+
+  - id: E46-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Supervivència empresarial
+    origen: |-
+      apunts: q:especifica46-supervivencia
+    enunciat: |-
+      De les 240 empreses nascudes en un any, 156 continuen actives al cap de tres anys. En aquest últim any hi ha 1.200 empreses actives en total. Quina és la taxa de supervivència a tres anys de la cohort?
+    opcions:
+      - |-
+        20%.
+      - |-
+        65%.
+      - |-
+        13%.
+      - |-
+        35%.
+    correcta: B
+    explicacio: |-
+      El denominador és la cohort inicial de naixements:
+
+      \[ S_3=\frac{156}{240}\cdot100=65\%. \]
+
+      Les 1.200 empreses actives al final del període no són el denominador de la taxa de supervivència.
+    revisio: pendent
+
+  - id: E46-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Valor afegit del comerç
+    origen: |-
+      apunts: q:especifica46-vab
+    enunciat: |-
+      Una botiga ven mercaderies per 300.000 euros que li han costat 210.000 euros. No hi ha variació d'existències. Consumeix altres béns i serveis per 30.000 euros. Sense altres ajustos, quin és el seu VAB?
+    opcions:
+      - |-
+        60.000 euros.
+      - |-
+        300.000 euros.
+      - |-
+        90.000 euros.
+      - |-
+        270.000 euros.
+    correcta: A
+    explicacio: |-
+      Sense variació d'existències, el marge comercial és:
+
+      \[ 300.000-210.000=90.000\text{ euros}. \]
+
+      Descomptant els altres consums intermedis:
+
+      \[ VAB=90.000-30.000=60.000\text{ euros}. \]
+
+      El volum de negoci, el marge comercial i el valor afegit són magnituds diferents.
+    revisio: pendent
+
+  - id: E46-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Productivitat i cost de personal
+    origen: |-
+      apunts: q:especifica46-indicadors
+    enunciat: |-
+      Una empresa presenta un VAB a cost dels factors de 500.000 euros, despeses de personal de 320.000 euros i 10 persones ocupades, de les quals 8 són assalariades. Quina combinació és correcta?
+    opcions:
+      - |-
+        Productivitat aparent: 62.500 euros per ocupat; cost mitjà de personal: 40.000 euros per assalariat.
+      - |-
+        Productivitat aparent: 40.000 euros per ocupat; cost mitjà de personal: 50.000 euros per assalariat.
+      - |-
+        Productivitat aparent: 50.000 euros per ocupat; cost mitjà de personal: 32.000 euros per assalariat.
+      - |-
+        Productivitat aparent: 50.000 euros per ocupat; cost mitjà de personal: 40.000 euros per assalariat.
+    correcta: D
+    explicacio: |-
+      La productivitat aparent utilitza el conjunt del personal ocupat:
+
+      \[ \frac{VAB}{\text{Personal ocupat}} =\frac{500.000}{10} =50.000\text{ euros per ocupat}. \]
+
+      El cost mitjà de personal utilitza el personal assalariat:
+
+      \[ \frac{\text{Despeses de personal}}{\text{Personal assalariat}} =\frac{320.000}{8} =40.000\text{ euros per assalariat}. \]
+    revisio: pendent
+
+  - id: E46-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Atribució territorial de l'activitat
+    origen: |-
+      apunts: q:especifica46-territori
+    enunciat: |-
+      Una empresa té la seu social a Madrid, una fàbrica a Girona i una altra a Saragossa. Es vol mesurar l'activitat industrial efectivament desenvolupada a Catalunya. Quin criteri és adequat?
+    opcions:
+      - |-
+        Repartir sempre tota l'activitat a parts iguals entre els tres municipis.
+      - |-
+        Excloure tota l'empresa perquè la seu és fora de Catalunya.
+      - |-
+        Atribuir a Catalunya tota l'activitat de l'empresa perquè hi té una fàbrica.
+      - |-
+        Atribuir a Catalunya l'activitat de l'establiment de Girona.
+    correcta: D
+    explicacio: |-
+      Per mesurar l'activitat efectivament desenvolupada a Catalunya s'ha de considerar l'establiment de Girona. El domicili social no permet atribuir correctament tota l'activitat territorial d'una empresa amb establiments en diferents comunitats.
+    revisio: pendent
+
+  - id: E46-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Valor unitari dels productes
+    origen: |-
+      apunts: q:especifica46-valorunitari
+    enunciat: |-
+      Una fàbrica ven 1.000 cadires per 80.000 euros un any i 1.000 cadires per 100.000 euros l'any següent. No es disposa de detall sobre els models venuts. Què es pot concloure?
+    opcions:
+      - |-
+        La quantitat venuda ha augmentat un 25%.
+      - |-
+        El valor unitari mitjà ha augmentat un 25%, però podria haver canviat la composició dels models venuts.
+      - |-
+        El preu de cada model de cadira ha augmentat exactament un 25%.
+      - |-
+        La productivitat del treball ha augmentat un 25%.
+    correcta: B
+    explicacio: |-
+      Els valors unitaris són:
+
+      \[ VU_0=\frac{80.000}{1.000}=80\text{ euros per cadira}, \]
+
+      \[ VU_1=\frac{100.000}{1.000}=100\text{ euros per cadira}. \]
+
+      La variació és:
+
+      \[ \left(\frac{100}{80}-1\right)\cdot100=25\%. \]
+
+      L'augment pot reflectir canvis de preus, però també una proporció superior de models cars. La quantitat venuda no canvia i no es disposa d'informació per calcular la productivitat del treball.
+    revisio: pendent

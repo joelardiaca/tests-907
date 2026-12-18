@@ -1,0 +1,83 @@
+---
+title: "Com funciona"
+toc: true
+toc-title: Continguts
+---
+
+## Fer un test
+
+1. A [Fes un test](test.qmd), tria l'abast: tot el temari, la part general o la part
+   específica. Pots marcar blocs sencers o obrir-los i triar temes concrets.
+2. Filtra per tipus de pregunta (només a la part específica) i per dificultat.
+3. Tria el nombre de preguntes, la correcció i la penalització.
+4. En acabar, tens la nota, el desglossament per bloc, tema, dificultat i tipus, i la
+   revisió de cada pregunta amb l'explicació. Pots repetir només els errors i els blancs.
+
+Quan es demanen preguntes de diversos temes, es reparteixen tan igual com es pot entre
+els temes triats, perquè no dominin els que en tenen més.
+
+**Correcció immediata.** Després de cada resposta veus si és correcta i l'explicació.
+**Correcció al final.** Pots anar endavant i enrere, canviar respostes i marcar preguntes
+per revisar-les, com a l'examen.
+
+Dreceres de teclat durant el test: <kbd>A</kbd>–<kbd>D</kbd> o <kbd>1</kbd>–<kbd>4</kbd>
+per triar una opció, <kbd>Enter</kbd> per comprovar o passar a la següent, i
+<kbd>←</kbd> <kbd>→</kbd> per moure't entre preguntes.
+
+## Puntuació
+
+En un test a mida, amb $A$ encerts, $E$ errors i $N$ preguntes, i una
+penalització $p$ per error (0,25 per defecte):
+
+$$
+\text{neta} = A - p\,E, \qquad \text{nota} = 10 \cdot \frac{\text{neta}}{N}.
+$$
+
+Les preguntes en blanc no sumen ni resten. Per exemple, amb 10 preguntes, 7 encerts,
+2 errors i 1 blanc: neta $= 7 - 0{,}25 \cdot 2 = 6{,}5$ i nota 6,50.
+
+Al simulacre, cada part es qualifica com a la convocatòria:
+
+$$
+Q = \frac{(A - E/4)\, P}{N},
+$$
+
+on $P$ és la puntuació màxima de la part (10, 18 o 32) i $N$ el nombre de
+preguntes de la part. Per ser apte cal arribar al mínim de cada part (5, 9 i 16) i a
+30 punts sobre 60 en total. La versió reduïda del simulacre (10 + 12 + 18 preguntes)
+fa servir la mateixa fórmula i els mateixos mínims.
+
+## Dificultat
+
+| Nivell | Què vol dir |
+|---|---|
+| **Baixa** | Un concepte central, una definició o una idea bàsica. Els distractors són clarament erronis per a qui ha estudiat el tema. |
+| **Mitjana** | Cal un coneixement precís: distingir conceptes propers, recordar un terme exacte, o fer un càlcul d'un pas. |
+| **Alta** | Detall fi (terminis, majories, articles, excepcions), distractors molt plausibles, casos que combinen diverses normes o càlculs de diversos passos. És el nivell dels tests de 2024. |
+
+: {.striped}
+
+La classificació de les preguntes importades dels apunts és provisional (mitjana) fins
+que es revisa cada tema.
+
+## Tipus de pregunta
+
+A la part específica, les preguntes **teòriques** corresponen a la segona part de
+l'exercici i les **pràctiques** (supòsits, casos i càlculs) a la tercera. La part
+general només té preguntes teòriques.
+
+## D'on surten les preguntes
+
+- **Apunts**: les preguntes de preparació dels apunts del temari (part comuna: Joel
+  Ardiaca i Xavier Roura; part específica: Joel Ardiaca).
+- **Tests de 2024**: preguntes dels qüestionaris de la part comuna de 2024,
+  reformulades, verificades amb la normativa vigent i amb explicació nova.
+- **Noves**: preguntes elaborades a partir dels apunts per completar cada tema.
+
+Les preguntes poden contenir errors. En cas de dubte, preval la normativa vigent.
+
+## Dades
+
+La web no desa res entre visites ni envia dades enlloc. Només es guarda el test en
+curs a la pestanya del navegador, perquè no es perdi si es recarrega la pàgina;
+s'esborra en tancar la pestanya.

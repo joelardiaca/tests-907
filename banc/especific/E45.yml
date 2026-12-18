@@ -1,0 +1,282 @@
+# E45 · Marc input-output · importat de preguntes_especific_34_50.tex
+tema: 45
+part: especific
+bloc: E3
+titol: |-
+  Marc input-output
+preguntes:
+  - id: E45-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Taules d'origen i destinació
+    origen: |-
+      apunts: q:especifica45-taules
+    enunciat: |-
+      Quina diferència hi ha entre la taula d'origen i la de destinació?
+    opcions:
+      - |-
+        La d'origen està expressada en quantitats físiques; la de destinació, en euros.
+      - |-
+        La d'origen recull només importacions; la de destinació, només exportacions.
+      - |-
+        La d'origen identifica qui produeix els productes i les importacions; la de destinació mostra els usos intermedis i finals.
+      - |-
+        La d'origen mostra exclusivament empreses; la de destinació, establiments.
+    correcta: C
+    explicacio: |-
+      La taula d'origen mostra l'oferta de productes procedent de la producció interior i les importacions. La de destinació mostra com s'utilitzen aquests productes en consums intermedis i usos finals.
+    revisio: pendent
+
+  - id: E45-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Significat de taula simètrica
+    origen: |-
+      apunts: q:especifica45-simetrica
+    enunciat: |-
+      Què significa que una taula input-output sigui «simètrica»?
+    opcions:
+      - |-
+        Que el bloc intermedi és quadrat i utilitza les mateixes categories en files i columnes.
+      - |-
+        Que cada sector compra a un altre exactament el mateix valor que li ven.
+      - |-
+        Que les demandes intermèdia i final tenen el mateix import.
+      - |-
+        Que tots els sectors tenen el mateix valor afegit.
+    correcta: A
+    explicacio: |-
+      El bloc intermedi és quadrat i utilitza les mateixes categories en files i columnes: productes per productes o branques per branques. Això no implica que les transaccions siguin simètriques en sentit matemàtic: en general, \(z_{ij}\) pot ser diferent de \(z_{ji}\).
+    revisio: pendent
+
+  - id: E45-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Inputs primaris
+    origen: |-
+      apunts: q:especifica45-primaris
+    enunciat: |-
+      Quin dels conceptes següents és un input primari?
+    opcions:
+      - |-
+        La remuneració dels assalariats.
+      - |-
+        L'electricitat consumida per una fàbrica.
+      - |-
+        Un servei de transport contractat per un fabricant.
+      - |-
+        La farina utilitzada per una fleca.
+    correcta: A
+    explicacio: |-
+      La remuneració dels assalariats forma part del valor afegit i és un input primari. L'electricitat, la farina i el transport contractat són consums intermedis quan s'utilitzen en la producció.
+    revisio: pendent
+
+  - id: E45-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Efectes induïts
+    origen: |-
+      apunts: q:especifica45-induits
+    enunciat: |-
+      Quin efecte requereix ampliar el model obert bàsic de Leontief incorporant el comportament de les llars?
+    opcions:
+      - |-
+        Les compres dels proveïdors als seus propis proveïdors.
+      - |-
+        L'activitat generada pel consum finançat amb les rendes addicionals.
+      - |-
+        La producció necessària per satisfer la demanda final inicial.
+      - |-
+        La producció dels proveïdors immediats.
+    correcta: B
+    explicacio: |-
+      L'efecte induït prové del consum finançat amb les rendes addicionals generades. El model obert bàsic calcula efectes directes i indirectes, però no incorpora automàticament aquesta resposta del consum de les llars.
+    revisio: pendent
+
+  - id: E45-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Comptes satèl·lit
+    origen: |-
+      apunts: q:especifica45-satellit
+    enunciat: |-
+      Quina afirmació sobre els comptes satèl·lit és correcta?
+    opcions:
+      - |-
+        Només poden incloure activitats que constitueixen una única branca productiva.
+      - |-
+        Són models que calculen necessàriament efectes directes, indirectes i induïts.
+      - |-
+        Amplien la informació d'un àmbit mantenint la connexió amb la comptabilitat nacional i poden superposar-se entre si.
+      - |-
+        El seu valor afegit s'ha de sumar sempre al PIB publicat.
+    correcta: C
+    explicacio: |-
+      Els comptes satèl·lit amplien la descripció d'un àmbit mantenint-ne la connexió amb els comptes nacionals. Poden travessar diverses branques i superposar-se: una visita turística a un museu pot tenir dimensió turística i cultural. Els seus resultats no s'han de sumar automàticament entre si ni al PIB.
+    revisio: pendent
+
+  - id: E45-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Coeficient tècnic
+    origen: |-
+      apunts: q:especifica45-coeficient
+    enunciat: |-
+      El sector A ven inputs al sector B per valor de 30 milions. La producció total d'A és de 150 milions i la de B, de 100 milions. Si \(a_{AB}\) expressa els inputs d'A necessaris per unitat de producció de B, quin valor té?
+    opcions:
+      - |-
+        0,15.
+      - |-
+        0,30.
+      - |-
+        0,20.
+      - |-
+        0,50.
+    correcta: B
+    explicacio: |-
+      El denominador és la producció del sector comprador:
+
+      \[ a_{AB}=\frac{z_{AB}}{x_B} =\frac{30}{100}=0,30. \]
+
+      B necessita 0,30 euros d'inputs d'A per cada euro de producció.
+    revisio: pendent
+
+  - id: E45-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Encadenaments cap enrere
+    origen: |-
+      apunts: q:especifica45-encadenaments
+    enunciat: |-
+      Per a dos sectors, la inversa de Leontief és:
+
+      \[ L= \begin{pmatrix} 1,2 & 0,4\\ 0,3 & 1,5 \end{pmatrix}. \]
+
+      Quin sector té un encadenament cap enrere superior a la mitjana i quin és el seu multiplicador de producció?
+    opcions:
+      - |-
+        El sector 2, amb un multiplicador d'1,9.
+      - |-
+        El sector 1, amb un multiplicador d'1,5.
+      - |-
+        El sector 1, amb un multiplicador d'1,6.
+      - |-
+        El sector 2, amb un multiplicador d'1,8.
+    correcta: A
+    explicacio: |-
+      Els multiplicadors de producció són les sumes de columna de \(L\):
+
+      \[ m_1=1,2+0,3=1,5, \qquad m_2=0,4+1,5=1,9. \]
+
+      La mitjana és \((1,5+1,9)/2=1,7\). Per tant:
+
+      \[ BL_1=\frac{1,5}{1,7}\approx0,88, \qquad BL_2=\frac{1,9}{1,7}\approx1,12. \]
+
+      El sector 2 té l'encadenament cap enrere superior a la mitjana. Els valors 1,6 i 1,8 són sumes de fila, que s'associen als encadenaments cap endavant.
+    revisio: pendent
+
+  - id: E45-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Aplicació de la inversa de Leontief
+    origen: |-
+      apunts: q:especifica45-leontief
+    enunciat: |-
+      Per a dos sectors, la inversa de Leontief és:
+
+      \[ L= \begin{pmatrix} 1,2 & 0,4\\ 0,3 & 1,5 \end{pmatrix}. \]
+
+      Si la demanda final del segon sector augmenta en 10 milions i la del primer no canvia, quina és la variació de la producció?
+    opcions:
+      - |-
+        Primer sector: 12 milions; segon sector: 3 milions.
+      - |-
+        Primer sector: 3 milions; segon sector: 15 milions.
+      - |-
+        Primer sector: 4 milions; segon sector: 10 milions.
+      - |-
+        Primer sector: 4 milions; segon sector: 15 milions.
+    correcta: D
+    explicacio: |-
+      El vector de variació de demanda final és:
+
+      \[ \Delta y= \begin{pmatrix} 0\\10 \end{pmatrix}. \]
+
+      Aplicant la inversa:
+
+      \[ \Delta x=L\Delta y = \begin{pmatrix} 1,2 & 0,4\\ 0,3 & 1,5 \end{pmatrix} \begin{pmatrix} 0\\10 \end{pmatrix} = \begin{pmatrix} 4\\15 \end{pmatrix}. \]
+
+      Com que només augmenta la demanda final del segon sector, es multiplica la segona columna per 10.
+    revisio: pendent
+
+  - id: E45-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Multiplicador de producció
+    origen: |-
+      apunts: q:especifica45-multiplicador
+    enunciat: |-
+      Un estudi estima que una demanda final addicional de 20 milions genera 32 milions de producció total, incloent-hi l'efecte directe, en un model obert sense efectes induïts. Quina interpretació és correcta?
+    opcions:
+      - |-
+        L'efecte indirecte és de 32 milions i el multiplicador és 2,6.
+      - |-
+        L'augment del PIB és necessàriament de 32 milions.
+      - |-
+        L'efecte induït és de 12 milions i el multiplicador és 1,6.
+      - |-
+        L'efecte indirecte és de 12 milions i el multiplicador de producció és 1,6.
+    correcta: D
+    explicacio: |-
+      La producció total inclou l'efecte directe:
+
+      \[ \text{Efecte indirecte}=32-20=12\text{ milions}. \]
+
+      El multiplicador de producció és:
+
+      \[ m=\frac{32}{20}=1,6. \]
+
+      No és un multiplicador del PIB: per estimar l'efecte sobre el valor afegit cal aplicar els coeficients de VAB corresponents.
+    revisio: pendent
+
+  - id: E45-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Delimitació de l'impacte territorial
+    origen: |-
+      apunts: q:especifica45-impacte
+    enunciat: |-
+      Es vol estimar l'impacte sobre la producció catalana d'un programa de compres d'equipament. Una part dels equips s'importarà i una altra substituirà compres que les empreses ja tenien previst fer. Quin procediment és adequat?
+    opcions:
+      - |-
+        Restar les importacions de l'impacte final després d'aplicar un multiplicador de qualsevol economia.
+      - |-
+        Delimitar la demanda realment addicional, separar el component importat i aplicar coeficients representatius de l'economia catalana.
+      - |-
+        Considerar tota la despesa com a demanda addicional, però utilitzar només els coeficients de salaris.
+      - |-
+        Aplicar el multiplicador a tota la despesa anunciada, perquè el lloc de compra no afecta l'impacte.
+    correcta: B
+    explicacio: |-
+      Cal identificar la demanda addicional respecte de la situació sense programa i separar les importacions. Per estimar els efectes interiors s'han d'utilitzar relacions productives representatives de Catalunya, distingint els inputs interiors dels importats. Aplicar un multiplicador a tota la despesa anunciada pot sobreestimar l'impacte.
+    revisio: pendent

@@ -1,0 +1,227 @@
+# G34 · Igualtat i no-discriminació · importat de preguntes_general_22_35.tex
+tema: 34
+part: general
+bloc: G6
+titol: |-
+  Igualtat i no-discriminació
+preguntes:
+  - id: G34-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu34-interseccionalitat
+    enunciat: |-
+      Quan es produeix una discriminació interseccional?
+    opcions:
+      - |-
+        Quan una persona rep un tracte desfavorable per la seva relació amb una persona d'un grup protegit.
+      - |-
+        Quan una persona rep un tracte desfavorable perquè se li atribueix erròniament una característica protegida.
+      - |-
+        Quan dos o més motius de discriminació interactuen i generen una forma específica de desavantatge.
+      - |-
+        Quan una persona pateix represàlies per haver denunciat una situació discriminatòria.
+    correcta: C
+    explicacio: |-
+      La discriminació interseccional es produeix quan dos o més motius de discriminació interactuen i generen una forma específica de desavantatge.
+    revisio: pendent
+
+  - id: G34-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu34-competencia-genere
+    enunciat: |-
+      Com qualifica l'article 153 de l'Estatut d'autonomia la competència de la Generalitat en matèria de polítiques de gènere?
+    opcions:
+      - |-
+        Exclusiva.
+      - |-
+        Compartida.
+      - |-
+        De coordinació amb l'Estat.
+      - |-
+        Executiva.
+    correcta: A
+    explicacio: |-
+      L'art. 153 de l'Estatut atribueix a la Generalitat la competència exclusiva en matèria de polítiques de gènere, amb el contingut i l'abast que determina el mateix article.
+    revisio: pendent
+
+  - id: G34-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu34-observatori-violencia
+    enunciat: |-
+      Quin òrgan tècnic té encomanada específicament l'anàlisi de la violència masclista des de l'àmbit de la justícia?
+    opcions:
+      - |-
+        L'Institut Català de les Dones.
+      - |-
+        L'Observatori Català de la Justícia en Violència Masclista.
+      - |-
+        L'Oficina d'Igualtat de Tracte i No-discriminació.
+      - |-
+        Cap de les anteriors.
+    correcta: B
+    explicacio: |-
+      L'Observatori Català de la Justícia en Violència Masclista és l'òrgan tècnic que analitza aquesta violència des de l'àmbit de la justícia.
+    revisio: pendent
+
+  - id: G34-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu34-ratificacio-vigencia
+    enunciat: |-
+      Quan va ratificar el Govern el II Pla d'Igualtat de Gènere de l'Administració de la Generalitat i quina vigència inicial té el Pla?
+    opcions:
+      - |-
+        El 31 d'octubre de 2023, amb una vigència quadriennal.
+      - |-
+        L'11 d'octubre de 2023, amb una vigència quadriennal.
+      - |-
+        L'11 d'octubre de 2023, amb una vigència biennal.
+      - |-
+        El 31 d'octubre de 2023, amb una vigència biennal.
+    correcta: A
+    explicacio: |-
+      La Mesa General de Negociació va aprovar el Pla l'11 d'octubre de 2023. El Govern va ratificar l'acord el 31 d'octubre de 2023. La vigència inicial del Pla és de quatre anys.
+    revisio: pendent
+
+  - id: G34-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu34-ambits-pla
+    enunciat: |-
+      Quina de les opcions següents correspon a un dels set àmbits d'intervenció del II Pla d'Igualtat de Gènere 2023–2027?
+    opcions:
+      - |-
+        Salut integral i garantia dels drets sexuals i reproductius.
+      - |-
+        Coeducació i transformació educativa amb perspectiva de gènere.
+      - |-
+        Condicions laborals i salut per a l'equitat.
+      - |-
+        Participació social i política i visibilització de les dones.
+    correcta: C
+    explicacio: |-
+      *Condicions laborals i salut per a l'equitat* és un dels set àmbits d'intervenció del II Pla d'Igualtat de Gènere de l'Administració de la Generalitat 2023–2027.
+    revisio: pendent
+
+  - id: G34-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu34-discriminacio-indirecta
+    enunciat: |-
+      Un departament exigeix disponibilitat al vespre per accedir a una formació necessària per promocionar. El requisit s'aplica a tot el personal, però s'acredita que perjudica especialment les dones per la distribució desigual de les cures. El departament no justifica la necessitat d'aquest horari. De quin supòsit es tracta?
+    opcions:
+      - |-
+        Discriminació directa.
+      - |-
+        Assetjament discriminatori.
+      - |-
+        Discriminació indirecta.
+      - |-
+        Discriminació per associació.
+    correcta: C
+    explicacio: |-
+      El requisit horari és aparentment neutre, però causa un desavantatge particular a les dones. Com que en el supòsit no queda justificat, constitueix discriminació indirecta.
+    revisio: pendent
+
+  - id: G34-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu34-representacio-paritaria
+    enunciat: |-
+      Quin criteri de representació paritària estableix la Llei 17/2015?
+    opcions:
+      - |-
+        La composició ha de ser del 60% d'un sexe i del 40% de l'altre.
+      - |-
+        La presència ha de ser exactament del 50% per a cadascun dels sexes.
+      - |-
+        Cap sexe no pot superar el 60% ni quedar per sota del 40%, i s'ha de procurar arribar al 50% per a cadascun.
+      - |-
+        Cap sexe no pot baixar del 30% i s'ha de procurar arribar al 50%.
+    correcta: C
+    explicacio: |-
+      La Llei 17/2015 situa la representació de cada sexe entre el 40% i el 60%, amb l'objectiu d'arribar al 50% per a cadascun.
+    revisio: pendent
+
+  - id: G34-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu34-ajustos-raonables
+    enunciat: |-
+      En un procés selectiu, una aspirant amb discapacitat demana una adaptació de temps i de mitjans que no altera el contingut essencial de la prova. Quina actuació és conforme a la igualtat efectiva?
+    opcions:
+      - |-
+        Denegar l'adaptació perquè totes les persones aspirants han de fer la prova amb els mateixos mitjans materials.
+      - |-
+        Valorar i adoptar l'ajust raonable necessari per garantir la participació en condicions d'igualtat, si no imposa una càrrega desproporcionada.
+      - |-
+        Reservar la petició fins després de la qualificació, ja que les adaptacions només es poden acordar en fase de nomenament.
+      - |-
+        Exigir que l'aspirant renunciï a l'adaptació per poder participar en el torn general.
+    correcta: B
+    explicacio: |-
+      La igualtat efectiva exigeix eliminar barreres mitjançant ajustos raonables quan siguin necessaris i no comportin una càrrega desproporcionada. L'adaptació de temps o de mitjans no altera necessàriament el nivell exigit; permet avaluar-lo en condicions d'igualtat. La reserva de places del TREBEP es tracta al tema 32.
+    revisio: pendent
+
+  - id: G34-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu34-programa-dil
+    enunciat: |-
+      Quin grau mínim de discapacitat derivada exclusivament del funcionament intel·lectual exigeix el Programa DIL i a quin tipus de places dona accés?
+    opcions:
+      - |-
+        Un 25%, per a places de personal funcionari de carrera.
+      - |-
+        Un 25%, per a places de personal laboral temporal.
+      - |-
+        Un 25%, per a places de personal laboral fix.
+      - |-
+        Un 33%, per a places de personal laboral fix.
+    correcta: C
+    explicacio: |-
+      El Programa DIL exigeix un grau mínim del 25% de discapacitat derivada exclusivament del funcionament intel·lectual i dona accés a places de personal laboral fix. El 33% correspon al llindar ordinari de la via general de reserva.
+    revisio: pendent
+
+  - id: G34-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu34-fundacio-sindrome-down
+    enunciat: |-
+      En el projecte de col·laboració amb la Fundació Catalana Síndrome de Down, quina durada tenia l'estada formativa i què es preveia en cas de valoració favorable?
+    opcions:
+      - |-
+        Un any de pràctiques i la formalització d'un contracte laboral temporal.
+      - |-
+        Sis mesos de pràctiques i la possibilitat d'un conveni individual sense vinculació laboral.
+      - |-
+        Sis mesos de pràctiques i la formalització d'un contracte laboral fix.
+      - |-
+        Tres mesos de pràctiques i la possibilitat d'un conveni individual sense vinculació laboral.
+    correcta: B
+    explicacio: |-
+      En el projecte de col·laboració amb la Fundació, l'estada consistia en sis mesos de pràctiques. Amb una valoració favorable es preveia un conveni individual entre el departament i la Fundació, sense vinculació laboral.
+    revisio: pendent

@@ -1,0 +1,272 @@
+# E42 · Estadístiques electorals i opinió pública · importat de preguntes_especific_34_50.tex
+tema: 42
+part: especific
+bloc: E3
+titol: |-
+  Estadístiques electorals i opinió pública
+preguntes:
+  - id: E42-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Concepte d'opinió pública
+    origen: |-
+      apunts: q:especifica42-opinio
+    enunciat: |-
+      Quina afirmació descriu millor què mesuren les enquestes d'opinió?
+    opcions:
+      - |-
+        Comportaments efectius, equivalents a les preferències que es declaren.
+      - |-
+        Opinions i actituds expressades davant unes preguntes en un moment concret.
+      - |-
+        Valors personals estables, independents de la situació de l'entrevista.
+      - |-
+        Una opinió col·lectiva homogènia, compartida per tota la població.
+    correcta: B
+    explicacio: |-
+      Les enquestes recullen opinions i actituds expressades davant un qüestionari en un moment concret. Les respostes poden dependre de la formulació, les opcions de resposta i el context. No pressuposen una opinió homogènia ni equivalen necessàriament a comportaments efectius.
+    revisio: pendent
+
+  - id: E42-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Intenció directa i estimació de vot
+    origen: |-
+      apunts: q:especifica42-estimacio
+    enunciat: |-
+      Quina és la distinció principal entre la intenció directa de vot i una estimació de vot?
+    opcions:
+      - |-
+        La intenció directa inclou error mostral; l'estimació elimina aquest error mitjançant ponderacions.
+      - |-
+        La intenció directa mesura el vot passat; l'estimació mesura el vot declarat per al futur.
+      - |-
+        La intenció directa correspon als votants; l'estimació correspon sempre al conjunt dels electors.
+      - |-
+        La intenció directa resumeix les respostes; l'estimació pot incorporar ajustos i models addicionals.
+    correcta: D
+    explicacio: |-
+      La intenció directa resumeix les respostes sobre el vot futur. L'estimació de vot pot incorporar ajustos i models de participació o d'assignació dels indecisos. Aquests procediments no eliminen automàticament els errors de l'enquesta.
+    revisio: pendent
+
+  - id: E42-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Baròmetre i Òmnibus del CEO
+    origen: |-
+      apunts: q:especifica42-colleccions
+    enunciat: |-
+      Quina afirmació distingeix adequadament el Baròmetre d'Opinió Política de l'Òmnibus de la Generalitat?
+    opcions:
+      - |-
+        El BOP registra resultats electorals oficials; l'Òmnibus recull opinions sobre polítiques públiques.
+      - |-
+        El BOP entrevista sempre les mateixes persones; l'Òmnibus entrevista una mostra diferent cada vegada.
+      - |-
+        El BOP recull exclusivament intenció de vot; l'Òmnibus recull exclusivament valoracions de serveis.
+      - |-
+        El BOP segueix opinions polítiques amb preguntes recurrents; l'Òmnibus agrupa preguntes de diversos àmbits de gestió.
+    correcta: D
+    explicacio: |-
+      El BOP permet seguir l'evolució de les opinions polítiques i socials mitjançant preguntes recurrents. L'Òmnibus permet incorporar blocs de preguntes de diversos àmbits de gestió en una mateixa operació de recollida. Un baròmetre no és necessàriament un panel.
+    revisio: pendent
+
+  - id: E42-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Registre d'Estudis d'Opinió
+    origen: |-
+      apunts: q:especifica42-reo
+    enunciat: |-
+      Quina afirmació sobre el Registre d'Estudis d'Opinió de la Generalitat de Catalunya és adequada?
+    opcions:
+      - |-
+        És un registre públic que facilita consultar estudis, sense substituir-ne l'avaluació metodològica.
+      - |-
+        És un arxiu intern que permet consultar únicament els estudis elaborats directament pel CEO.
+      - |-
+        És un registre que permet accedir a les respostes identificades de les persones entrevistades.
+      - |-
+        És una certificació que garanteix la representativitat de qualsevol estudi que s'hi inscriu.
+    correcta: A
+    explicacio: |-
+      El REO és un registre administratiu públic que facilita la consulta i la transparència dels estudis. La inscripció no garanteix per si mateixa la representativitat: cal examinar la metodologia de cada estudi. L'accés ha de respectar la confidencialitat i la protecció de dades.
+    revisio: pendent
+
+  - id: E42-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Factors socials i fal·làcia ecològica
+    origen: |-
+      apunts: q:especifica42-ecologica
+    enunciat: |-
+      Una candidatura obté més suport als municipis amb renda mitjana elevada. Quina conclusió és defensable amb aquesta informació?
+    opcions:
+      - |-
+        La renda explica el vot amb independència de la composició social dels municipis.
+      - |-
+        Hi ha una associació territorial, però no podem deduir directament el comportament individual.
+      - |-
+        L'augment de la renda individual provoca un augment del suport a aquesta candidatura.
+      - |-
+        Les persones de renda alta tenen més probabilitat de votar aquesta candidatura.
+    correcta: B
+    explicacio: |-
+      La relació observada correspon a municipis, no directament a persones. Atribuir als individus l'associació territorial pot comportar una fal·làcia ecològica. Tampoc es pot deduir un efecte causal de la renda sobre el vot.
+    revisio: pendent
+
+  - id: E42-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Càlcul de la participació electoral
+    origen: |-
+      apunts: q:especifica42-participacio
+    enunciat: |-
+      En unes eleccions hi ha 12.000 electors censats i 9.000 votants. Dels vots emesos, 300 són nuls i 200 són en blanc.
+
+      Quina és la taxa de participació?
+    opcions:
+      - |-
+        25%.
+      - |-
+        75%.
+      - |-
+        72,5%.
+      - |-
+        70,83% aproximadament.
+    correcta: B
+    explicacio: |-
+      La participació inclou totes les persones que han votat, tant si han emès un vot a candidatura com en blanc o nul:
+
+      \[ \text{Participació} =\frac{9.000}{12.000}\cdot100 =75\%. \]
+    revisio: pendent
+
+  - id: E42-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Percentatge sobre els vots vàlids
+    origen: |-
+      apunts: q:especifica42-valids
+    enunciat: |-
+      En una circumscripció s'emeten 10.000 vots: 400 són nuls, 600 són en blanc i 9.000 són a candidatures. La candidatura A obté 2.400 vots.
+
+      Quin és el seu percentatge sobre els vots vàlids?
+    opcions:
+      - |-
+        25%.
+      - |-
+        40%.
+      - |-
+        26,67% aproximadament.
+      - |-
+        24%.
+    correcta: A
+    explicacio: |-
+      Els vots vàlids inclouen els vots a candidatures i els vots en blanc, però exclouen els nuls:
+
+      \[ V_{\text{vàlids}}=9.000+600=9.600. \]
+
+      Per tant,
+
+      \[ \text{Percentatge d'A} =\frac{2.400}{9.600}\cdot100 =25\%. \]
+    revisio: pendent
+
+  - id: E42-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació d'una matriu de transvasament
+    origen: |-
+      apunts: q:especifica42-transvasament
+    enunciat: |-
+      D'entre 200 persones que recorden haver votat A, 120 declaren intenció de votar A i 80, de votar B. En total, 300 persones de la mostra declaren intenció de votar B.
+
+      Sense ponderacions, quin percentatge dels qui ara declaren votar B prové del record de vot A?
+    opcions:
+      - |-
+        66,67% aproximadament.
+      - |-
+        40%.
+      - |-
+        26,67% aproximadament.
+      - |-
+        60%.
+    correcta: C
+    explicacio: |-
+      El denominador és el total de persones que ara declaren intenció de votar B:
+
+      \[ P(\text{record}=A\mid\text{intenció}=B) =\frac{80}{300} \approx 0{,}2667. \]
+
+      Per tant, el percentatge és aproximadament del 26,67%. En canvi, $80/200=40\%$ indica quina proporció dels antics votants d'A declara ara votar B.
+    revisio: pendent
+
+  - id: E42-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Assignació d'escons amb la fórmula D'Hondt
+    origen: |-
+      apunts: q:especifica42-dhondt
+    enunciat: |-
+      Una circumscripció reparteix 5 escons. Hi ha 10.000 vots vàlids: A 4.200, B 3.000, C 2.400, D 200 i 200 vots en blanc. S'aplica una barrera del 3% dels vots vàlids.
+
+      Quina distribució d'escons s'obté?
+    opcions:
+      - |-
+        A 2, B 2, C 0 i D 1.
+      - |-
+        A 2, B 1, C 1 i D 1.
+      - |-
+        A 2, B 2, C 1 i D 0.
+      - |-
+        A 3, B 1, C 1 i D 0.
+    correcta: C
+    explicacio: |-
+      La barrera és el 3% de 10.000, és a dir, 300 vots: D, amb 200, queda exclosa. Els vots en blanc compten en el denominador. Els quocients més grans són:
+
+      \[ 4.200\,(A),\; 3.000\,(B),\; 2.400\,(C),\; 2.100\,(A),\; 1.500\,(B). \]
+
+      El següent seria 1.400 (A), que ja no obté escó. Per tant, A 2, B 2 i C 1.
+    revisio: pendent
+
+  - id: E42-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estabilitat agregada i canvi individual
+    origen: |-
+      apunts: q:especifica42-panel
+    enunciat: |-
+      En dues onades amb mostres diferents, el suport a A és del 30% en totes dues. Un investigador conclou que cap persona ha canviat de preferència.
+
+      Com s'ha de valorar aquesta conclusió?
+    opcions:
+      - |-
+        No es pot deduir: l'estabilitat agregada pot amagar canvis individuals compensats.
+      - |-
+        No es pot deduir únicament perquè no s'ha publicat el record de vot.
+      - |-
+        És vàlida si les dues mostres representen adequadament la població.
+      - |-
+        És vàlida perquè els baròmetres observen les mateixes persones a cada onada.
+    correcta: A
+    explicacio: |-
+      Un suport agregat estable pot coexistir amb persones que abandonen A i altres que s'hi incorporen. Les mostres diferents no permeten observar directament aquestes trajectòries. Un panel permet estudiar canvis individuals, considerant els errors de mesura i l'atrició.
+    revisio: pendent

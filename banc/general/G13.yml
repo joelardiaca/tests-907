@@ -1,0 +1,228 @@
+# G13 · Administració pública i potestats administratives · importat de preguntes_general_13_21.tex
+tema: 13
+part: general
+bloc: G3
+titol: |-
+  Administració pública i potestats administratives
+preguntes:
+  - id: G13-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu13-administracio-publica
+    enunciat: |-
+      D'acord amb l'article 2.3 de la Llei 39/2015, quina de les entitats següents **no** té la consideració d'Administració pública?
+    opcions:
+      - |-
+        Un organisme autònom adscrit a un departament de la Generalitat.
+      - |-
+        Un ajuntament, com a entitat que integra l'Administració local.
+      - |-
+        Una entitat de dret públic vinculada a l'Administració de la Generalitat.
+      - |-
+        Una societat mercantil de capital íntegrament públic.
+    correcta: D
+    explicacio: |-
+      L'art. 2.3 de les lleis 39/2015 i 40/2015 considera administracions públiques l'Administració de l'Estat, les de les comunitats autònomes, les entitats locals i els organismes públics i entitats de dret públic que en depenen. Les societats mercantils públiques formen part del sector públic institucional, però com a entitats de dret privat no són Administració pública.
+    revisio: pendent
+
+  - id: G13-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu13-llei-i-dret
+    enunciat: |-
+      L'article 103.1 de la Constitució sotmet l'Administració a la llei i al dret. Què s'inclou en la referència al «dret»?
+    opcions:
+      - |-
+        Els principis generals del dret, com la interdicció de l'arbitrarietat.
+      - |-
+        Les instruccions i circulars internes que dicten els òrgans superiors de cada departament.
+      - |-
+        Els criteris d'oportunitat política que el Govern fixa al començament de cada legislatura.
+      - |-
+        Només les normes amb rang de llei aprovades per les Corts Generals o pel Parlament.
+    correcta: A
+    explicacio: |-
+      El principi de legalitat vincula l'Administració a tot l'ordenament i també als principis generals del dret: interdicció de l'arbitrarietat, bona fe, igualtat, proporcionalitat o confiança legítima. Les instruccions internes no tenen caràcter normatiu, i les lleis no esgoten el concepte de «dret».
+    revisio: pendent
+
+  - id: G13-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu13-supremacia-especial
+    enunciat: |-
+      Quina de les potestats següents s'exerceix en el marc d'una relació de supremacia especial?
+    opcions:
+      - |-
+        La potestat d'inspecció de salut pública sobre els establiments.
+      - |-
+        La potestat sancionadora en matèria de trànsit sobre els conductors.
+      - |-
+        La potestat disciplinària sobre el personal funcionari.
+      - |-
+        La potestat tributària exercida sobre el conjunt de contribuents.
+    correcta: C
+    explicacio: |-
+      Les potestats de supremacia especial deriven d'una relació particular amb l'Administració, com la relació de servei del personal funcionari o la de l'alumnat d'un centre públic. La sanció de trànsit, els tributs i la inspecció sanitària s'exerceixen sobre la ciutadania en general (supremacia general).
+    revisio: pendent
+
+  - id: G13-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu13-caracters-potestat
+    enunciat: |-
+      Quina de les característiques següents **no** correspon a les potestats administratives?
+    opcions:
+      - |-
+        El titular hi pot renunciar quan no les exerceix durant un temps.
+      - |-
+        Són funcionals, perquè s'han d'exercir en interès públic i per al fi previst.
+      - |-
+        Són inalienables i intransmissibles, tot i que se'n pot delegar l'exercici.
+      - |-
+        Són imprescriptibles i no es perden per la manca d'exercici.
+    correcta: A
+    explicacio: |-
+      Les potestats provenen directament de l'ordenament i són inalienables, intransmissibles, imprescriptibles i funcionals. Com que s'atribueixen per servir l'interès general, el titular no hi pot renunciar: la competència és irrenunciable (art. 8.1 Llei 40/2015).
+    revisio: pendent
+
+  - id: G13-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu13-control-discrecionalitat
+    enunciat: |-
+      Quines tècniques permeten als tribunals controlar l'exercici de les potestats discrecionals?
+    opcions:
+      - |-
+        El control dels elements reglats, com la competència, el procediment o el fi.
+      - |-
+        El control per mitjà dels principis generals del dret, com la proporcionalitat.
+      - |-
+        El control dels fets determinants en què es basa la decisió.
+      - |-
+        Totes les anteriors.
+    correcta: D
+    explicacio: |-
+      Tota potestat discrecional té elements reglats (existència, competència, procediment i fi). A més, els tribunals poden comprovar els fets determinants i aplicar els principis generals del dret. La motivació, exigida per l'art. 35.1.i de la Llei 39/2015, també facilita aquest control.
+    revisio: pendent
+
+  - id: G13-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu13-desviacio-poder
+    enunciat: |-
+      Una norma permet a l'Administració escollir entre dues mesures per protegir un bé públic, i l'òrgan n'adopta una per pressionar una empresa en un assumpte aliè. Quin vici s'aprecia?
+    opcions:
+      - |-
+        Incompetència manifesta per raó de la matèria.
+      - |-
+        Desviació de poder.
+      - |-
+        Arbitrarietat per manca de motivació suficient.
+      - |-
+        Cap de les anteriors.
+    correcta: B
+    explicacio: |-
+      Utilitzar una potestat per a un fi diferent del que fixa l'ordenament és desviació de poder (arts. 48.1 de la Llei 39/2015 i 70.2 LJCA). L'òrgan és competent i la decisió pot estar motivada formalment; el vici és el fi perseguit.
+    revisio: pendent
+
+  - id: G13-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu13-concepte-indeterminat
+    enunciat: |-
+      Quina afirmació sobre els conceptes jurídics indeterminats, com «urgència» o «risc greu», és correcta?
+    opcions:
+      - |-
+        Són una manifestació de la discrecionalitat tècnica dels tribunals de selecció.
+      - |-
+        En cada cas només admeten una solució justa, que el tribunal pot revisar.
+      - |-
+        Queden exclosos del control judicial quan els aprecia un òrgan tècnic especialitzat.
+      - |-
+        Permeten a l'Administració escollir lliurement entre diverses solucions igualment vàlides.
+    correcta: B
+    explicacio: |-
+      El concepte jurídic indeterminat no atorga marge d'elecció: en cada cas hi ha una sola solució justa, i l'apreciació administrativa es pot revisar judicialment. Es diferencia de la discrecionalitat, que permet escollir entre solucions vàlides, i de la discrecionalitat tècnica dels òrgans especialitzats.
+    revisio: pendent
+
+  - id: G13-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu13-comparexenca
+    enunciat: |-
+      La compareixença de les persones davant les oficines públiques només és obligatòria quan:
+    opcions:
+      - |-
+        Ho preveu una norma amb rang de llei.
+      - |-
+        Ho estableix una ordre del conseller competent per raó de la matèria.
+      - |-
+        L'òrgan instructor ho acorda motivadament en una instrucció interna.
+      - |-
+        Ho exigeix la convocatòria publicada al diari oficial corresponent.
+    correcta: A
+    explicacio: |-
+      L'art. 19 de la Llei 39/2015 reserva a una norma amb rang de llei la imposició de la compareixença, presencial o electrònica. La citació ha d'indicar el lloc, la data, l'hora, el mitjà, l'objecte i les conseqüències de no atendre-la. Una instrucció, una ordre o una convocatòria no n'hi ha prou.
+    revisio: pendent
+
+  - id: G13-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu13-suplencia-presidencia
+    enunciat: |-
+      D'acord amb la Llei 26/2010, si un òrgan col·legiat no té vicepresidència, qui substitueix la presidència en cas d'absència?
+    opcions:
+      - |-
+        El vocal que designi la persona titular del departament d'adscripció.
+      - |-
+        La persona que exerceix la secretaria, que adquireix vot durant la suplència.
+      - |-
+        El vocal més jove de l'òrgan, que assumeix també el vot de qualitat.
+      - |-
+        El vocal de més antiguitat i, en igualtat, el de més edat.
+    correcta: D
+    explicacio: |-
+      L'art. 16.3 de la Llei 26/2010 preveu que la presidència la supleixi la vicepresidència i, si no n'hi ha, el vocal de més antiguitat i, en igualtat, el de més edat. El vocal més jove és qui supleix la secretaria (art. 16.4).
+    revisio: pendent
+
+  - id: G13-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu13-collegiats-funcionament
+    enunciat: |-
+      Sobre el funcionament dels òrgans col·legiats, quina afirmació **no** és correcta?
+    opcions:
+      - |-
+        Els membres discrepants poden formular vot particular per escrit en el termini de 72 hores.
+      - |-
+        En segona convocatòria sense quòrum propi n'hi ha prou amb un terç dels membres, amb un mínim de tres.
+      - |-
+        Un assumpte fora de l'ordre del dia exigeix tots els membres presents i la urgència declarada per majoria.
+      - |-
+        La convocatòria s'ha de notificar amb una antelació mínima de 24 hores.
+    correcta: D
+    explicacio: |-
+      La Llei 26/2010 exigeix una antelació mínima de 48 hores, llevat d'urgència apreciada per la presidència (art. 17.1). El vot particular en 72 hores (art. 20.2), la regla de l'art. 17.4 de la Llei 40/2015 i el quòrum supletori d'un terç amb un mínim de tres (art. 17.6 Llei 26/2010) són correctes.
+    revisio: pendent

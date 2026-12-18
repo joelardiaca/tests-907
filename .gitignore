@@ -1,0 +1,7 @@
+/.quarto/
+.Rhistory
+.RData
+.Rproj.user/
+banc/_staging/
+
+**/*.quarto_ipynb

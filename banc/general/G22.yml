@@ -1,0 +1,227 @@
+# G22 · Avaluació i control de les polítiques públiques · importat de preguntes_general_22_35.tex
+tema: 22
+part: general
+bloc: G5
+titol: |-
+  Avaluació i control de les polítiques públiques
+preguntes:
+  - id: G22-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu22-normativa
+    enunciat: |-
+      D'acord amb el Decret legislatiu 3/2002, pel qual s'aprova el Text refós de la Llei de finances públiques de Catalunya, quin dels elements següents no constitueix un criteri expressament establert a l'article 111 per fonamentar les accions d'avaluació de polítiques públiques?
+    opcions:
+      - |-
+        La magnitud dels recursos públics que es dediquen a la intervenció.
+      - |-
+        La capacitat efectiva de transformació i millorament dels resultats.
+      - |-
+        La prioritat estratègica de l'actuació o la problemàtica que cal mitigar.
+      - |-
+        La finalització efectiva de la intervenció pública que es pretén avaluar.
+    correcta: D
+    explicacio: |-
+      L'article 111 del Decret legislatiu 3/2002 estableix com a criteris la prioritat estratègica, la magnitud dels recursos públics, la capacitat efectiva de transformació i millorament dels resultats i els altres criteris que defineixi el Govern. No exigeix que la intervenció hagi finalitzat.
+    revisio: pendent
+
+  - id: G22-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu22-tipologies
+    enunciat: |-
+      Una avaluació que analitza si les persones beneficiàries d'un programa es corresponen amb la població objectiu i si els recursos i les activitats s'ajusten a les previsions inicials constitueix principalment:
+    opcions:
+      - |-
+        Una avaluació de necessitats.
+      - |-
+        Una avaluació de la implementació.
+      - |-
+        Una avaluació del cost-efectivitat.
+      - |-
+        Una avaluació d'impacte.
+    correcta: B
+    explicacio: |-
+      L'avaluació de la implementació analitza què fa realment el programa, com ho fa i en quina mesura la seva execució s'ajusta al disseny inicial, incloent-hi la cobertura de la població objectiu i l'adequació dels recursos.
+    revisio: pendent
+
+  - id: G22-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu22-expost
+    enunciat: |-
+      Quina de les afirmacions següents sobre l'avaluació ex post és correcta?
+    opcions:
+      - |-
+        Només es pot dur a terme quan la intervenció ha finalitzat definitivament.
+      - |-
+        Es pot dur a terme sobre una intervenció que continua activa, sempre que sigui prou madura i estable.
+      - |-
+        S'ha de limitar necessàriament a l'anàlisi dels impactes de la intervenció.
+      - |-
+        Té com a objectiu principal determinar prospectivament la viabilitat d'una intervenció encara no implementada.
+    correcta: B
+    explicacio: |-
+      L'avaluació ex post té caràcter retrospectiu i es pot desenvolupar sobre intervencions que continuen actives, sempre que siguin prou madures i estables. Pot analitzar la implementació, els impactes o l'eficiència de la intervenció.
+    revisio: pendent
+
+  - id: G22-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu22-qualitativa
+    enunciat: |-
+      Quina de les característiques següents no és pròpia, amb caràcter general, de l'avaluació qualitativa?
+    opcions:
+      - |-
+        L'estudi dels fenòmens socials en el seu context natural.
+      - |-
+        La flexibilitat del disseny de la recerca.
+      - |-
+        La combinació de diferents tècniques de recollida d'informació.
+      - |-
+        L'exigència de representativitat estadística de la mostra d'informants.
+    correcta: D
+    explicacio: |-
+      La metodologia qualitativa no exigeix representativitat estadística de la mostra, sinó que acostuma a seleccionar els informants segons la seva capacitat per aportar informació rellevant per als objectius de la recerca.
+    revisio: pendent
+
+  - id: G22-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu22-impacte
+    enunciat: |-
+      En el context de l'avaluació d'impacte d'una política pública, què s'entén per contrafactual?
+    opcions:
+      - |-
+        El resultat que s'hauria produït en absència de la intervenció pública.
+      - |-
+        La diferència entre el pressupost inicial i la despesa efectivament executada.
+      - |-
+        El resultat observat en la població beneficiària després de la intervenció.
+      - |-
+        El conjunt d'impactes no previstos que genera la intervenció.
+    correcta: A
+    explicacio: |-
+      El contrafactual és el resultat que s'hauria produït en absència de la intervenció. La comparació entre el resultat sota la intervenció i el contrafactual permet definir l'impacte causal.
+    revisio: pendent
+
+  - id: G22-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu22-ivalua
+    enunciat: |-
+      Quina és la naturalesa jurídica de l'Institut Català d'Avaluació de Polítiques Públiques (Ivàlua)?
+    opcions:
+      - |-
+        Una entitat autònoma de caràcter administratiu adscrita al departament competent en matèria de finances públiques.
+      - |-
+        Un organisme de fiscalització externa dependent del Parlament de Catalunya.
+      - |-
+        Un consorci públic constituït per la Generalitat de Catalunya, la Diputació de Barcelona i la Universitat Pompeu Fabra.
+      - |-
+        Una autoritat administrativa independent amb potestats sancionadores.
+    correcta: C
+    explicacio: |-
+      Ivàlua és un consorci públic constituït per la Generalitat de Catalunya, la Diputació de Barcelona i la Universitat Pompeu Fabra, adscrit a la Generalitat mitjançant el departament competent en matèria d'economia i finances.
+    revisio: pendent
+
+  - id: G22-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu22-control-estrategic
+    enunciat: |-
+      En distingir el control estratègic del control de gestió d'una política pública, quines afirmacions són correctes?
+    opcions:
+      - |-
+        Les dues perspectives poden aportar informació per millorar la intervenció pública.
+      - |-
+        El control de gestió es fixa especialment en els recursos, les activitats i els productes immediats.
+      - |-
+        El control estratègic analitza l'assoliment de les finalitats i dels objectius a mitjà i llarg termini.
+      - |-
+        Totes les anteriors.
+    correcta: D
+    explicacio: |-
+      El tema distingeix el control estratègic, orientat a finalitats i resultats, del control de gestió, centrat en l'execució operativa. Són perspectives complementàries: la primera no es limita a la legalitat i la segona no substitueix l'avaluació de resultats. Per tant, totes tres afirmacions són compatibles.
+    revisio: pendent
+
+  - id: G22-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu22-indicadors
+    enunciat: |-
+      En un programa públic d'inserció laboral, quin dels indicadors següents constitueix un indicador de producte (output)?
+    opcions:
+      - |-
+        El percentatge de participants que troben feina després del programa.
+      - |-
+        El pressupost assignat al programa.
+      - |-
+        El temps mitjà d'espera per accedir a les activitats formatives.
+      - |-
+        El nombre de participants que han completat les activitats formatives.
+    correcta: D
+    explicacio: |-
+      El nombre de participants que han completat les activitats formatives mesura un producte directe del programa. El pressupost és un input, el temps d'espera és un indicador de procés i la inserció laboral constitueix un resultat final.
+    revisio: pendent
+
+  - id: G22-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu22-publicitat
+    enunciat: |-
+      D'acord amb l'article 115 del Decret legislatiu 3/2002, les avaluacions de polítiques públiques de l'Administració de la Generalitat i les entitats del seu sector públic:
+    opcions:
+      - |-
+        Només s'han de publicar quan es refereixen a polítiques incloses en el pla pluriennal aprovat pel Govern.
+      - |-
+        Tenen caràcter intern, llevat que el departament responsable n'autoritzi expressament la publicació.
+      - |-
+        Només s'han de publicar quan la intervenció pública ha finalitzat.
+      - |-
+        S'han de publicar en la forma i pels canals establerts per la normativa de transparència.
+    correcta: D
+    explicacio: |-
+      L'article 115 del Decret legislatiu 3/2002 estableix que les avaluacions de polítiques públiques s'han de publicar en la forma i pels canals establerts per la normativa de transparència.
+    revisio: pendent
+
+  - id: G22-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu22-eficiencia
+    enunciat: |-
+      Una intervenció pública assoleix íntegrament els objectius previstos, però utilitza una quantitat de recursos considerablement superior a la d'una intervenció alternativa que permetria obtenir els mateixos resultats. Quina de les afirmacions següents és correcta?
+    opcions:
+      - |-
+        La intervenció és necessàriament ineficaç perquè presenta un cost elevat.
+      - |-
+        La intervenció és necessàriament eficient perquè ha assolit els objectius.
+      - |-
+        No és possible analitzar l'eficiència si la intervenció assoleix tots els objectius previstos.
+      - |-
+        La intervenció pot ser eficaç però presentar una eficiència inferior a la de l'alternativa.
+    correcta: D
+    explicacio: |-
+      L'eficàcia mesura el grau d'assoliment dels objectius, mentre que l'eficiència relaciona els resultats obtinguts amb els recursos utilitzats. Una intervenció pot assolir els objectius i, alhora, ser menys eficient que una alternativa.
+    revisio: pendent

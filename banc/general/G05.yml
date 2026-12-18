@@ -1,0 +1,227 @@
+# G05 · Protecció de dades de caràcter personal · importat de preguntes_general_1_12.tex
+tema: 5
+part: general
+bloc: G1
+titol: |-
+  Protecció de dades de caràcter personal
+preguntes:
+  - id: G05-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu5-pseudonimitzacio
+    enunciat: |-
+      Quina afirmació és correcta en relació amb les dades personals pseudonimitzades?
+    opcions:
+      - |-
+        Continuen essent dades personals, atès que es poden atribuir a una persona mitjançant informació addicional.
+      - |-
+        Queden excloses de l'àmbit d'aplicació del RGPD sempre que no continguin el nom de la persona interessada.
+      - |-
+        Només estan subjectes al RGPD quan pertanyen a categories especials de dades.
+      - |-
+        Tenen la mateixa consideració jurídica que les dades completament anonimitzades.
+    correcta: A
+    explicacio: |-
+      Segons l'article 4.5 del RGPD, les dades pseudonimitzades es poden atribuir a una persona mitjançant informació addicional. Per tant, continuen essent dades personals, a diferència de les dades efectivament anonimitzades.
+    revisio: pendent
+
+  - id: G05-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu5-licitud
+    enunciat: |-
+      Quina de les bases jurídiques següents no és aplicable als tractaments efectuats per les autoritats públiques en l'exercici de les seves funcions?
+    opcions:
+      - |-
+        El compliment d'una missió d'interès públic.
+      - |-
+        La satisfacció d'interessos legítims del responsable o d'un tercer.
+      - |-
+        El compliment d'una obligació legal.
+      - |-
+        La protecció dels interessos vitals d'una persona física.
+    correcta: B
+    explicacio: |-
+      L'article 6.1.f del RGPD exclou expressament l'aplicació de la base jurídica de l'interès legítim als tractaments efectuats per les autoritats públiques en l'exercici de les seves funcions.
+    revisio: pendent
+
+  - id: G05-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu5-publicacio
+    enunciat: |-
+      D'acord amb la disposició addicional setena de l'LOPDGDD, com s'ha d'identificar una persona que disposa de DNI en una notificació mitjançant anuncis?
+    opcions:
+      - |-
+        Mitjançant el nom i els cognoms i quatre xifres del DNI.
+      - |-
+        Mitjançant el nom i els cognoms i el número complet del DNI.
+      - |-
+        Exclusivament mitjançant el número complet del DNI.
+      - |-
+        Cap de les anteriors.
+    correcta: C
+    explicacio: |-
+      La disposició addicional setena de l'LOPDGDD estableix que en les notificacions mitjançant anuncis s'ha d'identificar la persona exclusivament amb el número complet del document identificatiu. En la publicació d'actes administratius, en canvi, s'utilitzen el nom i els cognoms i quatre xifres del document.
+    revisio: pendent
+
+  - id: G05-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu5-portabilitat
+    enunciat: |-
+      En quin dels supòsits següents concorren les condicions necessàries per exercir el dret a la portabilitat de les dades?
+    opcions:
+      - |-
+        Tractament automatitzat necessari per complir una obligació legal.
+      - |-
+        Tractament no automatitzat basat en el consentiment.
+      - |-
+        Tractament automatitzat necessari per exercir poders públics.
+      - |-
+        Tractament automatitzat basat en l'execució d'un contracte.
+    correcta: D
+    explicacio: |-
+      L'article 20 del RGPD exigeix que el tractament es basi en el consentiment o en un contracte i que s'efectuï per mitjans automatitzats. L'opció C és l'única que compleix simultàniament les dues condicions.
+    revisio: pendent
+
+  - id: G05-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu5-termini-drets
+    enunciat: |-
+      Un responsable rep una sol·licitud d'exercici d'un dret de protecció de dades especialment complexa. Quin és el termini màxim de resposta si aplica la pròrroga prevista a l'article 12 del RGPD?
+    opcions:
+      - |-
+        Tres mesos, sempre que comuniqui la pròrroga i els seus motius dins del primer mes.
+      - |-
+        Dos mesos, sempre que comuniqui la pròrroga abans de finalitzar aquest termini.
+      - |-
+        Sis mesos, sempre que la complexitat de la sol·licitud ho justifiqui.
+      - |-
+        Tres mesos, sense necessitat de comunicar la pròrroga a la persona interessada.
+    correcta: A
+    explicacio: |-
+      L'article 12.3 del RGPD estableix un termini general d'un mes, ampliable fins a dos mesos addicionals segons la complexitat i el nombre de sol·licituds. La pròrroga i els seus motius s'han de comunicar dins del primer mes.
+    revisio: pendent
+
+  - id: G05-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu5-bloqueig
+    enunciat: |-
+      Quina és la finalitat principal del bloqueig de dades regulat a l'article 32 de l'LOPDGDD?
+    opcions:
+      - |-
+        Substituir l'avaluació documental en els arxius de les administracions públiques.
+      - |-
+        Permetre la utilització de les dades rectificades per a noves finalitats compatibles.
+      - |-
+        Conservar les dades indefinidament per garantir el dret d'accés de la persona.
+      - |-
+        Reservar les dades per a l'exigència de possibles responsabilitats durant el termini de prescripció corresponent.
+    correcta: D
+    explicacio: |-
+      L'article 32 de l'LOPDGDD estableix que les dades bloquejades només es poden posar a disposició de les autoritats competents per exigir possibles responsabilitats derivades del tractament, durant el termini de prescripció corresponent.
+    revisio: pendent
+
+  - id: G05-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu5-dpd
+    enunciat: |-
+      Quina afirmació és correcta respecte de la posició del delegat de protecció de dades?
+    opcions:
+      - |-
+        Ha de retre comptes directament al nivell jeràrquic més alt de l'organització.
+      - |-
+        Ha de disposar obligatòriament d'una titulació universitària en dret.
+      - |-
+        Ha de determinar les finalitats i els mitjans dels tractaments que supervisa.
+      - |-
+        Ha de formar part necessàriament de la plantilla del responsable del tractament.
+    correcta: A
+    explicacio: |-
+      L'article 38 del RGPD estableix que el DPD ha de retre comptes directament al nivell jeràrquic més alt de l'organització. Pot ser intern o extern i ha d'exercir les seves funcions amb independència.
+    revisio: pendent
+
+  - id: G05-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu5-aipd
+    enunciat: |-
+      En quin dels supòsits següents l'article 35.3 del RGPD exigeix específicament una avaluació d'impacte relativa a la protecció de dades?
+    opcions:
+      - |-
+        Qualsevol comunicació de dades entre dues administracions públiques.
+      - |-
+        Qualsevol tractament basat en el consentiment de la persona interessada.
+      - |-
+        Qualsevol tractament automatitzat de dades identificatives.
+      - |-
+        L'observació sistemàtica a gran escala d'una zona d'accés públic.
+    correcta: D
+    explicacio: |-
+      L'article 35.3.c del RGPD exigeix expressament una avaluació d'impacte quan es realitza una observació sistemàtica a gran escala d'una zona d'accés públic.
+    revisio: pendent
+
+  - id: G05-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu5-violacions
+    enunciat: |-
+      Una violació de seguretat comporta un risc per als drets i llibertats de les persones, però no és probable que aquest risc sigui alt. Quina actuació correspon, com a regla general?
+    opcions:
+      - |-
+        Notificar-la a l'autoritat de control sense dilació indeguda i, si és possible, dins de les 72 hores, sense obligació de comunicar-la individualment als afectats.
+      - |-
+        Comunicar-la únicament a les persones afectades dins de les 72 hores.
+      - |-
+        Notificar-la a l'autoritat de control i comunicar-la obligatòriament a tots els afectats dins de les 72 hores.
+      - |-
+        Documentar-la internament, sense notificar-la a l'autoritat de control.
+    correcta: A
+    explicacio: |-
+      Els articles 33 i 34 del RGPD diferencien el risc, que determina l'obligació de notificar a l'autoritat de control, del risc alt, que determina també l'obligació de comunicar la violació a les persones afectades, llevat de les excepcions legalment previstes.
+    revisio: pendent
+
+  - id: G05-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu5-sancions
+    enunciat: |-
+      Quin és el termini de prescripció d'una sanció econòmica de 150.000 euros imposada en aplicació del RGPD?
+    opcions:
+      - |-
+        Tres anys.
+      - |-
+        Un any.
+      - |-
+        Depèn exclusivament de la gravetat de la infracció comesa.
+      - |-
+        Dos anys.
+    correcta: D
+    explicacio: |-
+      Segons l'article 78 de l'LOPDGDD, les sancions d'entre 40.001 i 300.000 euros prescriuen al cap de dos anys. La prescripció de les sancions depèn de la quantia imposada i no de la classificació de la infracció.
+    revisio: pendent

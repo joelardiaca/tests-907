@@ -1,0 +1,1314 @@
+# E14 · Programari per a la producció i l'anàlisi estadística · importat de preguntes_especific_01_16.tex
+tema: 14
+part: especific
+bloc: E1
+titol: |-
+  Programari per a la producció i l'anàlisi estadística
+preguntes:
+  - id: E14-001
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Scripts i reproduïbilitat
+    origen: |-
+      apunts: q:especifica14-script
+    enunciat: |-
+      Quin és l'avantatge principal de conservar una anàlisi en un script?
+    opcions:
+      - |-
+        Evita haver de revisar la qualitat de les dades.
+      - |-
+        Garanteix que funcionarà igual amb qualsevol versió del programari.
+      - |-
+        Fa innecessari conservar les dades d'entrada.
+      - |-
+        Permet repetir i documentar les instruccions executades.
+    correcta: D
+    explicacio: |-
+      Un script conserva les instruccions i permet repetir-les. La reproduïbilitat també requereix identificar les dades, els paràmetres i les versions del programari. L'script no substitueix els controls de qualitat.
+    revisio: revisada
+
+  - id: E14-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Passos DATA i PROC de SAS
+    origen: |-
+      apunts: q:especifica14-sas
+    enunciat: |-
+      En SAS, quina distinció és correcta?
+    opcions:
+      - |-
+        Els passos DATA només es poden executar des dels menús.
+      - |-
+        Els passos DATA serveixen per als gràfics i els PROC per importar dades.
+      - |-
+        Els passos PROC són macros que substitueixen els passos DATA.
+      - |-
+        Els passos DATA preparen i transformen dades; els PROC executen procediments.
+    correcta: D
+    explicacio: |-
+      Els passos DATA s'utilitzen habitualment per preparar i transformar dades. Els passos PROC executen procediments, com calcular estadístics, ajustar models o generar informes.
+    revisio: revisada
+
+  - id: E14-003
+    tipus: teorica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Macros de SAS i SPSS
+    origen: |-
+      apunts: q:especifica14-macros
+    enunciat: |-
+      Quina afirmació descriu correctament les macros de SAS i SPSS?
+    opcions:
+      - |-
+        Són imprescindibles per automatitzar qualsevol anàlisi amb fitxers de sintaxi.
+      - |-
+        Permeten desar en un fitxer de sintaxi les instruccions generades des dels menús.
+      - |-
+        Permeten reutilitzar o generar instruccions adaptades mitjançant paràmetres.
+      - |-
+        Permeten executar la sintaxi en mode de lots, sense obrir la interfície gràfica.
+    correcta: C
+    explicacio: |-
+      Les macros permeten reutilitzar o generar instruccions mitjançant paràmetres. Per exemple, poden repetir una anàlisi per a diferents territoris canviant el territori seleccionat.
+
+      No cal crear macros per executar o automatitzar sintaxi: enganxar la sintaxi des dels menús o executar-la en lots són funcions diferents.
+    revisio: revisada
+
+  - id: E14-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Llenguatges i entorns
+    origen: |-
+      apunts: q:especifica14-r-rstudio
+    enunciat: |-
+      Quina afirmació sobre R, RStudio i Python és correcta?
+    opcions:
+      - |-
+        RStudio és el llenguatge i R és el seu editor de codi.
+      - |-
+        R és un llenguatge i entorn estadístic; RStudio en facilita l'ús.
+      - |-
+        R i Python només es poden utilitzar mitjançant quaderns interactius.
+      - |-
+        Python és una biblioteca estadística que s'executa dins de R.
+    correcta: B
+    explicacio: |-
+      R és el llenguatge i l'entorn de càlcul estadístic. RStudio és un entorn de desenvolupament que en facilita l'ús amb un editor, una consola i altres eines. Python és un llenguatge de propòsit general.
+    revisio: revisada
+
+  - id: E14-005
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Finalitat de JDemetra+
+    origen: |-
+      apunts: q:especifica14-jdemetra
+    enunciat: |-
+      Quina és la finalitat principal de JDemetra+ en l'estadística oficial?
+    opcions:
+      - |-
+        Ajustar sèries temporals per estacionalitat i efectes de calendari.
+      - |-
+        Identificar persones coincidents en registres diferents.
+      - |-
+        Seleccionar mostres i calcular probabilitats d'inclusió.
+      - |-
+        Protegir microdades abans de publicar-les.
+    correcta: A
+    explicacio: |-
+      JDemetra+ està especialitzat en desestacionalització i anàlisi de sèries temporals. Permet tractar patrons estacionals i efectes de calendari, i examinar models, diagnòstics i revisions.
+    revisio: revisada
+
+  - id: E14-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Automatització de la producció
+    origen: |-
+      apunts: q:especifica14-automatitzacio
+    enunciat: |-
+      Un equip rep cada mes un fitxer nou i ha de repetir els mateixos filtres, càlculs i taules. Quina opció facilita més una producció repetible?
+    opcions:
+      - |-
+        Preparar un script i identificar les dades, els paràmetres i les versions utilitzades.
+      - |-
+        Copiar els resultats del mes anterior i substituir-ne les xifres.
+      - |-
+        Fer servir els menús i anotar únicament el nom del fitxer.
+      - |-
+        Repetir els passos manualment i conservar només les taules finals.
+    correcta: A
+    explicacio: |-
+      Un script permet aplicar les mateixes instruccions als nous fitxers mensuals. Identificar dades, paràmetres i versions facilita reproduir el procés i investigar discrepàncies.
+    revisio: revisada
+
+  - id: E14-007
+    tipus: practica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Patró estacional
+    origen: |-
+      apunts: q:especifica14-estacionalitat
+    enunciat: |-
+      Les vendes augmenten cada desembre per Nadal. Es vol valorar si aquest desembre ha anat millor del que seria habitual. Quin tractament ajuda a separar aquest patró recurrent?
+    opcions:
+      - |-
+        El control de la revelació estadística.
+      - |-
+        El calibratge dels pesos.
+      - |-
+        La desestacionalització.
+      - |-
+        L'enllaç probabilístic de registres.
+    correcta: C
+    explicacio: |-
+      L'augment recurrent de vendes per Nadal és un patró estacional. La desestacionalització ajuda a separar aquest component per interpretar l'evolució més enllà del patró habitual. No elimina necessàriament totes les fluctuacions irregulars.
+    revisio: revisada
+
+  - id: E14-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Protecció de taules
+    origen: |-
+      apunts: q:especifica14-tauargus
+    enunciat: |-
+      Abans de publicar una taula d'empreses, es detecta una cel·la que pot revelar informació d'una única empresa. Quina eina està orientada a protegir aquest tipus de resultat?
+    opcions:
+      - |-
+        RELAIS.
+      - |-
+        tau-ARGUS.
+      - |-
+        sampling.
+      - |-
+        JDemetra+.
+    correcta: B
+    explicacio: |-
+      tau-ARGUS està orientat a protegir dades tabulars. La protecció ha de considerar tant les cel·les sensibles com la possibilitat de deduir-ne els valors a partir d'altres cel·les o totals.
+    revisio: revisada
+
+  - id: E14-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Enllaç de registres
+    origen: |-
+      apunts: q:especifica14-relais
+    enunciat: |-
+      Dos fitxers contenen informació de persones, però no comparteixen un identificador fiable i alguns noms estan escrits de manera diferent. Quina eina i tasca encaixen millor amb aquesta necessitat?
+    opcions:
+      - |-
+        survey, per ajustar els pesos de les persones enllaçades.
+      - |-
+        RELAIS, per enllaçar registres que poden correspondre a la mateixa persona.
+      - |-
+        sdcMicro, per detectar registres que identifiquen la mateixa persona.
+      - |-
+        validate, per comprovar que els noms compleixen les regles d'escriptura.
+    correcta: B
+    explicacio: |-
+      RELAIS proporciona tècniques per enllaçar registres, també quan els identificadors no són fiables o hi ha discrepàncies entre camps. Cal controlar els enllaços falsos i els enllaços omesos.
+
+      sdcMicro avalua riscos de revelació, no enllaça fitxers; survey analitza mostres complexes; validate comprova regles.
+    revisio: revisada
+
+  - id: E14-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Ajust dels pesos
+    origen: |-
+      apunts: q:especifica14-calibratge
+    enunciat: |-
+      Una mostra ja està seleccionada. Ara es volen ajustar els pesos perquè els totals ponderats per grup d'edat coincideixin amb els totals poblacionals coneguts. Què s'ha de fer?
+    opcions:
+      - |-
+        Aplicar calibratge, per exemple amb funcions de sampling o survey.
+      - |-
+        Enllaçar els registres que tenen el mateix pes.
+      - |-
+        Desestacionalitzar els totals de cada grup d'edat.
+      - |-
+        Seleccionar una altra mostra amb probabilitats iguals.
+    correcta: A
+    explicacio: |-
+      El calibratge modifica els pesos perquè determinats totals ponderats coincideixin amb totals poblacionals coneguts. No selecciona una mostra nova. Els paquets sampling i survey inclouen funcions per aplicar aquest ajust.
+    revisio: revisada
+
+  - id: E14-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Interfície gràfica
+    enunciat: |-
+      Quina afirmació sobre la interfície gràfica del programari estadístic és correcta?
+    opcions:
+      - |-
+        És incompatible amb l'ús de sintaxi.
+      - |-
+        Facilita l'aprenentatge i les anàlisis puntuals, però repetir manualment molts passos pot ser lent i afavorir errors.
+      - |-
+        Garanteix la reproduïbilitat de qualsevol procés.
+      - |-
+        Només es pot utilitzar en programari lliure.
+    correcta: B
+    explicacio: |-
+      La interfície gràfica permet treballar amb menús, finestres i botons. Facilita l'aprenentatge i les anàlisis puntuals, però repetir manualment molts passos pot ser lent i afavorir errors.
+
+      Interfície gràfica i programació es poden combinar: no són opcions incompatibles.
+    referencia: |-
+      Maneres d'utilitzar el programari
+    revisio: revisada
+
+  - id: E14-012
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Macros
+    enunciat: |-
+      Quina afirmació sobre les macros és correcta?
+    opcions:
+      - |-
+        Una macro és un enregistrament dels clics fets als menús, que es pot tornar a executar.
+      - |-
+        Una macro agrupa instruccions reutilitzables, però no pot acceptar paràmetres.
+      - |-
+        Una macro agrupa o genera instruccions reutilitzables i pot acceptar paràmetres; en SAS i SPSS pot generar sintaxi.
+      - |-
+        Una macro agrupa instruccions reutilitzables, però en SAS i SPSS no pot generar sintaxi.
+    correcta: C
+    explicacio: |-
+      Una macro agrupa o genera instruccions reutilitzables i pot acceptar paràmetres per adaptar un mateix procediment (per exemple, generar el mateix informe per a cada territori).
+
+      No és necessàriament un enregistrament de clics: en SAS i SPSS pot generar sintaxi.
+    referencia: |-
+      Macro
+    revisio: revisada
+
+  - id: E14-013
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Requisits de reproduïbilitat
+    enunciat: |-
+      A més de conservar l'script, què cal identificar perquè un procés estadístic sigui reproduïble?
+    opcions:
+      - |-
+        Les dades d'entrada, les versions del programari, els paràmetres i, si hi ha aleatorietat, la llavor utilitzada.
+      - |-
+        Les dades d'entrada, els paràmetres i la llavor; les versions del programari no afecten els resultats.
+      - |-
+        Les versions del programari, els paràmetres i la llavor; les dades d'entrada ja queden implícites a l'script.
+      - |-
+        Els resultats obtinguts i la data d'execució, per poder-los comparar amb una nova execució.
+    correcta: A
+    explicacio: |-
+      Un procés és reproduïble quan es poden tornar a obtenir els resultats a partir de les dades, les instruccions i l'entorn adequats.
+
+      Conservar l'script és necessari, però també cal identificar les dades d'entrada, les versions del programari (un canvi de versió pot modificar resultats), els paràmetres i, si hi ha aleatorietat, la llavor.
+    referencia: |-
+      Reproduïbilitat
+    revisio: revisada
+
+  - id: E14-014
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Característiques de SAS
+    enunciat: |-
+      Quina afirmació sobre SAS és correcta?
+    opcions:
+      - |-
+        És programari lliure, amb un llenguatge propi i interfícies gràfiques opcionals.
+      - |-
+        És un sistema comercial amb interfície gràfica, sense llenguatge de programació propi.
+      - |-
+        És un sistema comercial amb llenguatge propi, i totes les funcionalitats s'inclouen en qualsevol llicència.
+      - |-
+        És un sistema comercial amb eines gràfiques i llenguatge propi; les funcionalitats depenen dels productes i les llicències contractats.
+    correcta: D
+    explicacio: |-
+      SAS és un sistema comercial de gestió, tractament i anàlisi de dades, amb eines gràfiques i un llenguatge propi que permet automatitzar processos extensos. Facilita processos estandarditzats, execucions automatitzades i registres d'execució.
+
+      Les funcionalitats disponibles depenen dels productes i les llicències contractats.
+    referencia: |-
+      SAS
+    revisio: revisada
+
+  - id: E14-015
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Variables de macro en SAS
+    enunciat: |-
+      En SAS, quina afirmació sobre les variables de macro és correcta?
+    opcions:
+      - |-
+        `%LET any=2026;` crea una columna `any` amb el valor 2026 a cada observació del pas DATA següent.
+      - |-
+        `%LET` assigna text a una variable de macro, referenciada amb `&nom`, que substitueix text; no crea columnes.
+      - |-
+        `%LET` assigna un valor numèric a una variable de macro, referenciada amb `%nom`, que només s'usa en passos PROC.
+      - |-
+        `%LET` defineix una macro, que es delimita amb `%MACRO` i `%MEND` i es referencia amb `&nom`.
+    correcta: B
+    explicacio: |-
+      `%LET` assigna text a una variable de macro, que es referencia amb `&nom`; `%MACRO` i `%MEND` delimiten una macro, que és una cosa diferent. `%LET any=2026;` permet utilitzar `&any` per generar noms de fitxers o filtres, però no crea una columna.
+
+      El processador de macros genera o substitueix text, tant en passos DATA com PROC; els passos executen les instruccions resultants.
+    referencia: |-
+      Reconèixer els dos nivells del programa
+    revisio: revisada
+
+  - id: E14-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      IBM SPSS Statistics
+    enunciat: |-
+      Quina afirmació sobre IBM SPSS Statistics és correcta?
+    opcions:
+      - |-
+        És un paquet comercial amb interfície gràfica per a dades tabulars, on habitualment les files són casos i les columnes, variables.
+      - |-
+        És un paquet comercial que només es pot utilitzar mitjançant sintaxi, sense interfície gràfica.
+      - |-
+        És un paquet comercial per a dades tabulars, on habitualment les files són variables i les columnes, casos.
+      - |-
+        És un paquet lliure orientat a dades tabulars, que no permet definir valors perduts.
+    correcta: A
+    explicacio: |-
+      IBM SPSS Statistics és un paquet comercial d'anàlisi estadística amb una interfície gràfica orientada al treball amb dades tabulars. Habitualment, les files representen casos i les columnes, variables.
+
+      Permet definir etiquetes, codis de resposta, valors perduts i altres propietats de les variables, i les operacions es poden executar des dels menús o amb sintaxi.
+    referencia: |-
+      SPSS
+    revisio: revisada
+
+  - id: E14-017
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sintaxi i macros en SPSS
+    enunciat: |-
+      En SPSS, quina afirmació és correcta?
+    opcions:
+      - |-
+        Per automatitzar una anàlisi amb sintaxi cal crear necessàriament una macro amb `DEFINE` … `!ENDDEFINE`.
+      - |-
+        Enganxar la sintaxi d'un menú conserva l'anàlisi, i les instruccions de macro són intercanviables amb les de SAS.
+      - |-
+        Enganxar la sintaxi d'un menú ja conserva l'anàlisi; una macro (`DEFINE` … `!ENDDEFINE`) hi afegeix parametrització.
+      - |-
+        Enganxar la sintaxi d'un menú ja conserva l'anàlisi; una macro es defineix amb `%MACRO` … `%MEND`.
+    correcta: C
+    explicacio: |-
+      Executar `FREQUENCIES` sobre una variable és sintaxi ordinària. Una macro definida amb `DEFINE` i `!ENDDEFINE` pot generar aquella instrucció amb variables diferents.
+
+      Una anàlisi pot automatitzar-se amb sintaxi sense crear cap macro. `%MACRO` i `%MEND` són de SAS: les instruccions concretes del llenguatge de macros no són intercanviables entre SAS i SPSS.
+    referencia: |-
+      Sintaxi ordinària i macro
+    revisio: revisada
+
+  - id: E14-018
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pesos i mostres complexes
+    enunciat: |-
+      Quina afirmació sobre l'anàlisi de mostres complexes amb SAS i SPSS és correcta?
+    opcions:
+      - |-
+        Un procediment ordinari amb variable de pes estima bé els errors estàndard si els pesos són de calibratge.
+      - |-
+        Cal usar procediments de mostres complexes, però n'hi ha prou d'indicar-hi els pesos, sense estrats ni conglomerats.
+      - |-
+        Cal usar `PROC SURVEYSELECT` (SAS) o el mòdul Complex Samples (SPSS) per estimar els errors estàndard.
+      - |-
+        Ponderar no equival a tenir en compte el disseny; cal usar `PROC SURVEYMEANS` (SAS) o Complex Samples (SPSS), amb estrats, conglomerats i pesos.
+    correcta: D
+    explicacio: |-
+      Per estimar correctament errors estàndard d'una mostra complexa cal considerar, quan pertoqui, estrats, conglomerats i altres característiques, no només els pesos. A SAS, `PROC SURVEYMEANS`, `PROC SURVEYFREQ` i `PROC SURVEYREG` incorporen estrats, conglomerats i pesos; a SPSS, el mòdul Complex Samples treballa a partir d'un pla de mostreig.
+
+      Els procediments ordinaris amb una variable de pes no són equivalents. `PROC SURVEYSELECT` selecciona mostres; no estima errors.
+    referencia: |-
+      Precaució amb els pesos
+    revisio: revisada
+
+  - id: E14-019
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      R i els seus paquets
+    enunciat: |-
+      Quina afirmació sobre R és correcta?
+    opcions:
+      - |-
+        És un llenguatge i entorn de programari lliure especialitzat en càlcul estadístic i gràfics, que s'amplia amb paquets distribuïts, entre d'altres, per CRAN.
+      - |-
+        És un programa comercial que només funciona amb llicència.
+      - |-
+        És el mateix que RStudio.
+      - |-
+        No admet paquets externs.
+    correcta: A
+    explicacio: |-
+      R és un llenguatge i un entorn de programari lliure especialitzat en càlcul estadístic i gràfics. Un paquet és un conjunt organitzat de funcions, documentació i altres recursos que amplia R; CRAN és un dels repositoris principals.
+
+      RStudio és un entorn que en facilita l'ús: R i RStudio no són el mateix.
+    referencia: |-
+      R
+    revisio: revisada
+
+  - id: E14-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Biblioteques de Python
+    enunciat: |-
+      Quina correspondència entre biblioteques de Python i usos és correcta?
+    opcions:
+      - |-
+        pandas: aprenentatge automàtic; statsmodels: models estadístics i inferència; Matplotlib: gràfics.
+      - |-
+        pandas: dades tabulars; statsmodels: models estadístics i inferència; Matplotlib: gràfics.
+      - |-
+        pandas: dades tabulars; statsmodels: gràfics; Matplotlib: models estadístics i inferència.
+      - |-
+        pandas: dades tabulars; statsmodels: models estadístics i inferència; Matplotlib: càlcul amb arrays.
+    correcta: B
+    explicacio: |-
+      NumPy: càlcul numèric i arrays. pandas: importació, transformació i combinació de dades tabulars. SciPy: algorismes científics i numèrics. statsmodels: models estadístics i eines d'inferència. scikit-learn: aprenentatge automàtic. Matplotlib: representació gràfica.
+    referencia: |-
+      Python
+    revisio: revisada
+
+  - id: E14-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Scripts i quaderns
+    enunciat: |-
+      Quina precaució cal tenir amb els quaderns, com els de Jupyter?
+    opcions:
+      - |-
+        Els resultats es recalculen automàticament cada vegada que s'obre el quadern.
+      - |-
+        No poden combinar codi amb explicacions de text i resultats.
+      - |-
+        Les cel·les s'executen sempre en l'ordre en què apareixen al document.
+      - |-
+        Executar cel·les fora d'ordre pot deixar resultats que no corresponen a les instruccions visibles.
+    correcta: D
+    explicacio: |-
+      Els quaderns combinen codi, explicacions i resultats i són útils per explorar dades i comunicar anàlisis.
+
+      Però l'usuari pot executar les cel·les en qualsevol ordre, i executar-les fora d'ordre pot deixar resultats que no corresponen a les instruccions visibles: cal comprovar que el quadern s'executa correctament des del principi.
+    referencia: |-
+      Scripts i quaderns
+    revisio: revisada
+
+  - id: E14-022
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Control de versions i entorns
+    enunciat: |-
+      Quina és la funció del control de versions (com git) i dels gestors d'entorns (com `renv` o `conda`)?
+    opcions:
+      - |-
+        Git registra les versions dels paquets utilitzats; els gestors d'entorns registren cada modificació del codi.
+      - |-
+        Git registra cada modificació del codi; els gestors d'entorns registren les dades d'entrada utilitzades.
+      - |-
+        Git registra cada modificació del codi, qui l'ha fet i quan; els gestors d'entorns registren les versions dels paquets.
+      - |-
+        Git registra cada modificació del codi; els gestors d'entorns fixen la llavor dels processos aleatoris.
+    correcta: C
+    explicacio: |-
+      Els sistemes de control de versions, com git, registren cada modificació del codi, qui l'ha fet i quan, i permeten recuperar una versió anterior. Els gestors d'entorns, com `renv` en R o els entorns virtuals i `conda` en Python, registren les versions dels paquets.
+
+      Junts permeten reproduir un resultat publicat temps després, però no substitueixen identificar les dades d'entrada ni fixar la llavor.
+    referencia: |-
+      Control de versions i entorns
+    revisio: revisada
+
+  - id: E14-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      JDemetra+
+    enunciat: |-
+      Quina afirmació sobre JDemetra+ és correcta?
+    opcions:
+      - |-
+        És programari lliure i de codi obert, recomanat per Eurostat per a l'ajust estacional i de calendari, que permet treballar amb TRAMO-SEATS i X-13ARIMA-SEATS.
+      - |-
+        És un paquet comercial de protecció de taules.
+      - |-
+        És una eina d'Istat per a l'enllaç de registres.
+      - |-
+        Només té interfície de línia d'ordres.
+    correcta: A
+    explicacio: |-
+      JDemetra+ és programari lliure i de codi obert especialitzat en desestacionalització i anàlisi de sèries temporals, recomanat per Eurostat per a l'ajust estacional i de calendari. Permet treballar amb TRAMO-SEATS i X-13ARIMA-SEATS, té interfície gràfica i es pot automatitzar i connectar amb R.
+    referencia: |-
+      JDemetra+ i tractament de sèries temporals
+    revisio: revisada
+
+  - id: E14-024
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estacionalitat i efectes de calendari
+    enunciat: |-
+      Quina diferència hi ha entre l'estacionalitat i els efectes de calendari?
+    opcions:
+      - |-
+        L'estacionalitat deriva dels dies laborables i les festes mòbils; els efectes de calendari, d'un patró anual repetit.
+      - |-
+        L'estacionalitat és un patró que es repeteix en períodes semblants de cada any; els efectes de calendari deriven dels dies laborables o de festes mòbils.
+      - |-
+        L'estacionalitat és un patró que es repeteix cada any; els efectes de calendari només afecten les sèries anuals.
+      - |-
+        L'estacionalitat és un patró que es repeteix cada any; els efectes de calendari són valors atípics aïllats.
+    correcta: B
+    explicacio: |-
+      L'estacionalitat és un patró que es repeteix en períodes semblants de cada any (per exemple, les vendes de desembre). Els efectes de calendari deriven del nombre de dies laborables o de la ubicació de festes mòbils com Setmana Santa.
+
+      L'ajust de calendari tracta efectes diferents de l'estacionalitat, encara que sovint s'apliqui conjuntament.
+    referencia: |-
+      Estacionalitat i efectes de calendari
+    revisio: revisada
+
+  - id: E14-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sèrie desestacionalitzada
+    enunciat: |-
+      Quina afirmació sobre la sèrie desestacionalitzada és correcta?
+    opcions:
+      - |-
+        S'obté aplicant una mitjana mòbil de dotze termes a la sèrie original, i no es revisa.
+      - |-
+        S'obté retirant el component estacional i l'irregular, de manera que només en queda la tendència.
+      - |-
+        S'obté retirant el component estacional, i les estimacions publicades no canvien en afegir observacions.
+      - |-
+        S'obté retirant el component estacional; no elimina l'irregular i pot revisar-se en afegir observacions, sobretot al final.
+    correcta: D
+    explicacio: |-
+      La desestacionalització estima i retira el component estacional per facilitar la interpretació de l'evolució. La sèrie ajustada no és simplement una mitjana mòbil ni elimina les fluctuacions irregulars: no és la tendència.
+
+      Quan s'afegeixen observacions, poden canviar les estimacions anteriors, especialment al final: cal una política de revisions.
+    referencia: |-
+      Desestacionalització; revisions
+    revisio: revisada
+
+  - id: E14-026
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Versions de JDemetra+
+    enunciat: |-
+      Quina afirmació sobre les versions de JDemetra+ és correcta?
+    opcions:
+      - |-
+        La versió 3 reorganitza el programari, però deixa de permetre utilitzar-lo des de R.
+      - |-
+        La versió 3 el connecta amb Python mitjançant paquets de la família `rjd3`.
+      - |-
+        La versió 3 reorganitza el programari i el connecta amb R mitjançant paquets `rjd3`, per integrar l'ajust en scripts reproduïbles.
+      - |-
+        La versió 2 el connecta amb R mitjançant paquets `rjd3`; la versió 3 només té interfície gràfica.
+    correcta: C
+    explicacio: |-
+      JDemetra+ ha tingut dues grans generacions: la versió 2, molt estesa en la producció oficial, i la versió 3, que reorganitza el programari i el connecta amb R mitjançant paquets `rjd3`.
+
+      Això permet integrar l'ajust estacional en scripts reproduïbles.
+    referencia: |-
+      Versions i ús des de R
+    revisio: revisada
+
+  - id: E14-027
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Eines de control de la revelació
+    enunciat: |-
+      Quina correspondència entre eines i finalitats és correcta?
+    opcions:
+      - |-
+        mu-ARGUS: microdades; tau-ARGUS: taules; sdcMicro: microdades (R); sdcTable: taules (R).
+      - |-
+        mu-ARGUS: taules; tau-ARGUS: microdades; sdcMicro: microdades (R); sdcTable: taules (R).
+      - |-
+        mu-ARGUS: microdades; tau-ARGUS: taules; sdcMicro: taules (R); sdcTable: microdades (R).
+      - |-
+        mu-ARGUS: microdades; tau-ARGUS: taules; sdcMicro: microdades (Python); sdcTable: taules (SAS).
+    correcta: A
+    explicacio: |-
+      mu-ARGUS protegeix microdades i tau-ARGUS, taules. sdcMicro és un paquet R per analitzar i reduir riscos de revelació en microdades, i sdcTable, un paquet R per protegir dades tabulars.
+
+      Utilitzar el programa no garanteix automàticament que qualsevol sortida sigui segura.
+    referencia: |-
+      Control de la revelació estadística
+    revisio: revisada
+
+  - id: E14-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      VTL
+    enunciat: |-
+      Què és VTL (*Validation and Transformation Language*)?
+    opcions:
+      - |-
+        Un paquet de R, vinculat a SDMX, per definir i comprovar regles de validació sobre taules de dades.
+      - |-
+        Un llenguatge propi de SAS per expressar regles de validació dins dels passos DATA.
+      - |-
+        Un estàndard de l'OGC per transformar dades geoespacials entre formats.
+      - |-
+        Un llenguatge estàndard, vinculat a SDMX, per expressar regles de validació i transformacions independentment del programari.
+    correcta: D
+    explicacio: |-
+      VTL és un llenguatge estàndard, vinculat a SDMX, per expressar regles de validació i transformacions de manera independent del programari: no és un paquet ni pertany a un programari concret.
+
+      En R, `validate` defineix i comprova regles; `errorlocate` localitza les variables a modificar (Fellegi–Holt); `simputation` i `VIM` imputen i examinen patrons d'absència.
+    referencia: |-
+      Validació i imputació
+    revisio: revisada
+
+  - id: E14-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Eines de calibratge
+    enunciat: |-
+      Quina afirmació sobre les eines de calibratge és correcta?
+    opcions:
+      - |-
+        ReGenesees és una eina d'Insee amb macros SAS, no mantinguda; CALMAR és un paquet R d'Istat amb manteniment.
+      - |-
+        ReGenesees és un paquet R d'Istat per a calibratge i errors de mostreig; CALMAR, una eina clàssica d'Insee amb macros SAS, no mantinguda.
+      - |-
+        ReGenesees és un paquet R d'Istat per a calibratge i errors de mostreig; CALMAR, una eina d'Istat per enllaçar registres.
+      - |-
+        ReGenesees és un paquet R d'Istat per seleccionar mostres equilibrades; CALMAR, una eina d'Insee de calibratge amb macros SAS.
+    correcta: B
+    explicacio: |-
+      ReGenesees és un paquet R d'Istat per a calibratge i estimació d'errors de mostreig en enquestes complexes. CALMAR és una eina clàssica d'Insee de calibratge sobre marges mitjançant macros SAS; Insee identifica les macros CALMAR i CUBE com a no mantingudes. `survey` analitza mostres complexes, estima variàncies i aplica calibratge.
+
+      El calibratge ajusta pesos després de la selecció; no selecciona persones noves. L'enllaç de registres correspon a eines com RELAIS.
+    referencia: |-
+      Calibratge i anàlisi d'enquestes
+    revisio: revisada
+
+  - id: E14-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Criteris d'elecció del programari
+    enunciat: |-
+      Quina afirmació sobre l'elecció d'eines en producció estadística és correcta?
+    opcions:
+      - |-
+        Cal triar una sola eina per a tot el procés, perquè així la qualitat queda garantida pel programari.
+      - |-
+        Cal considerar mètodes, reproduïbilitat i llicències, i la qualitat depèn sobretot del programari escollit.
+      - |-
+        Cal considerar mètodes, reproduïbilitat, validació, compatibilitat, manteniment, llicències i seguretat; la qualitat depèn també de la configuració i els controls.
+      - |-
+        Cal prioritzar el programari lliure, perquè és l'únic que permet processos reproduïbles.
+    correcta: C
+    explicacio: |-
+      L'elecció ha de considerar l'adequació dels mètodes, l'automatització i reproduïbilitat, la validació i els registres d'execució, la compatibilitat, la documentació, el manteniment i suport, i les llicències, costos i seguretat.
+
+      Un procés pot combinar diverses eines, i la qualitat depèn tant del programari com de les decisions metodològiques, la configuració i els controls aplicats. El programari comercial també permet processos reproduïbles.
+    referencia: |-
+      Criteris d'ús en producció estadística
+    revisio: revisada
+
+  - id: E14-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Del menú a la sintaxi en SPSS
+    enunciat: |-
+      Una analista fa una anàlisi en SPSS amb els menús i vol que quedi documentada i es pugui repetir el mes següent. Què li convé fer?
+    opcions:
+      - |-
+        Enganxar la sintaxi corresponent des dels diàlegs i desar-la en un fitxer.
+      - |-
+        Fer captures de pantalla de cada menú.
+      - |-
+        Repetir els clics de memòria cada mes.
+      - |-
+        Desar només les taules de resultats.
+    correcta: A
+    explicacio: |-
+      Molts diàlegs de SPSS permeten enganxar la sintaxi corresponent en un fitxer. Això ajuda a passar del treball manual a un procediment documentat i repetible.
+    referencia: |-
+      Menús i sintaxi
+    revisio: revisada
+
+  - id: E14-032
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Passos DATA i PROC
+    enunciat: |-
+      Considereu aquest codi SAS:
+
+      ```
+      data adults;
+        set persones;
+        if edat >= 18;
+      run;
+
+      proc means data=adults mean;
+        var edat;
+      run;
+      ```
+
+      Quina descripció és correcta?
+    opcions:
+      - |-
+        El pas DATA calcula l'edat mitjana i el pas PROC selecciona les persones de 18 anys o més.
+      - |-
+        El pas DATA crea `adults` amb les persones de més de 18 anys, sense les de 18; el PROC en calcula la mitjana.
+      - |-
+        El pas DATA crea `adults` amb les persones de 18 anys o més; el pas PROC en calcula la mediana.
+      - |-
+        El pas DATA crea `adults` amb les persones de 18 anys o més; el pas PROC en calcula l'edat mitjana.
+    correcta: D
+    explicacio: |-
+      La preparació de dades (seleccionar registres, calcular variables, combinar informació) correspon habitualment a un pas DATA; el càlcul d'estadístics, a un procediment PROC.
+
+      Aquí, el pas DATA crea `adults` (la condició `>= 18` inclou el 18) i `PROC MEANS` amb l'opció `mean` en calcula la mitjana d'edat.
+    referencia: |-
+      Passos DATA i PROC
+    revisio: revisada
+
+  - id: E14-033
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Substitució de text amb macros SAS
+    enunciat: |-
+      Considereu aquest codi SAS:
+
+      ```
+      %let any=2026;
+
+      data resum;
+        set vendes_&any;
+      run;
+      ```
+
+      Què fa `&any`?
+    opcions:
+      - |-
+        Crea una columna `any` amb el valor 2026 al fitxer `resum`.
+      - |-
+        El processador de macros substitueix `&any` pel text `2026`, de manera que es llegeix el fitxer `vendes_2026`.
+      - |-
+        El processador de macros substitueix `&any` per `2026` i, a més, filtra les observacions d'aquell any.
+      - |-
+        Provoca un error, perquè cal escriure `&any.`, amb punt, per enganxar la referència a un nom.
+    correcta: B
+    explicacio: |-
+      `%LET` assigna text a una variable de macro, que es referencia amb `&nom`. El processador de macros substitueix `&any` per `2026` abans d'executar el pas DATA, que llegeix `vendes_2026`.
+
+      No crea cap columna ni filtra observacions: les variables de macro substitueixen text o parametritzen instruccions. El punt final (`&any.`) només cal quan la referència va seguida de més text.
+    referencia: |-
+      Reconèixer els dos nivells del programa
+    revisio: revisada
+
+  - id: E14-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Automatitzar fitxers mensuals
+    enunciat: |-
+      Cal aplicar el mateix tractament SAS als dotze fitxers mensuals d'un any. Quina solució és més adequada?
+    opcions:
+      - |-
+        Copiar el codi dotze vegades i canviar a mà el nom del fitxer.
+      - |-
+        Fer el tractament amb els menús per a cada mes.
+      - |-
+        Definir una macro amb el mes com a paràmetre i executar-la per a cada fitxer.
+      - |-
+        Combinar tots els fitxers en un i desestacionalitzar-lo.
+    correcta: C
+    explicacio: |-
+      El llenguatge de macros permet parametritzar i generar codi SAS. És útil per repetir operacions sobre diverses variables, fitxers, períodes o territoris, com executar el mateix tractament sobre els dotze fitxers mensuals d'un any, sense copiar manualment tot el codi.
+    referencia: |-
+      Llenguatge de macros
+    revisio: revisada
+
+  - id: E14-035
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Un mateix càlcul en R i Python
+    enunciat: |-
+      Què fan aquests dos fragments?
+
+      ```
+      # R
+      dades <- read.csv("persones.csv")
+      mean(dades$edat[dades$edat >= 18])
+
+      # Python
+      import pandas as pd
+      dades = pd.read_csv("persones.csv")
+      dades.loc[dades["edat"] >= 18, "edat"].mean()
+      ```
+    opcions:
+      - |-
+        El fragment R calcula la mediana i el Python, la mitjana.
+      - |-
+        Tots dos ordenen les persones per edat.
+      - |-
+        Tots dos compten les persones menors d'edat.
+      - |-
+        Tots dos importen el fitxer, seleccionen les persones de 18 anys o més i en calculen l'edat mitjana.
+    correcta: D
+    explicacio: |-
+      La lògica és la mateixa: importar, filtrar i calcular. Canvia la sintaxi i les biblioteques utilitzades (R base i pandas).
+    referencia: |-
+      Un mateix càlcul en R i en Python
+    revisio: revisada
+
+  - id: E14-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Resultat d'un càlcul en R
+    enunciat: |-
+      Si la columna `edat` conté els valors 10, 20, 30 i 40, quin resultat dona `mean(dades$edat[dades$edat >= 18])`?
+    opcions:
+      - |-
+        30.
+      - |-
+        25.
+      - |-
+        35.
+      - |-
+        20.
+    correcta: A
+    explicacio: |-
+      El filtre conserva 20, 30 i 40:
+
+      \[ \frac{20+30+40}{3}=30. \]
+
+      25 seria la mitjana de tots els valors, sense filtrar.
+    referencia: |-
+      Un mateix càlcul en R i en Python
+    revisio: revisada
+
+  - id: E14-037
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Resultat d'un càlcul amb pandas
+    enunciat: |-
+      La columna `edat` conté 15, 18, 25 i 41. Quin resultat dona `dades.loc[dades["edat"] >= 18, "edat"].mean()`?
+    opcions:
+      - |-
+        33.
+      - |-
+        24,75.
+      - |-
+        28.
+      - |-
+        21,5.
+    correcta: C
+    explicacio: |-
+      La condició `>= 18` inclou el 18. Es conserven 18, 25 i 41:
+
+      \[ \frac{18+25+41}{3}=28. \]
+
+      33 resultaria d'excloure el 18 (`> 18`), i 24,75 és la mitjana dels quatre valors.
+    referencia: |-
+      Un mateix càlcul en R i en Python
+    revisio: revisada
+
+  - id: E14-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Execució de quaderns
+    enunciat: |-
+      Un quadern Jupyter mostra resultats correctes, però quan una companya l'executa des del principi, una cel·la falla perquè utilitza una variable que es crea més avall. Què ha passat?
+    opcions:
+      - |-
+        La companya té una versió diferent dels paquets, i per això la variable no es crea.
+      - |-
+        Les cel·les s'havien executat fora d'ordre i els resultats visibles no corresponien a l'ordre de les instruccions.
+      - |-
+        Jupyter executa les cel·les en ordre invers quan s'executa tot el quadern.
+      - |-
+        El quadern s'ha desat sense els resultats i cal tornar-lo a obrir.
+    correcta: B
+    explicacio: |-
+      Executar cel·les fora d'ordre pot deixar resultats que no corresponen a les instruccions visibles: la variable existia a la sessió perquè la cel·la de més avall s'havia executat abans.
+
+      Cal comprovar que el quadern s'executa correctament des del principi.
+    referencia: |-
+      Scripts i quaderns
+    revisio: revisada
+
+  - id: E14-039
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reproduir un resultat antic
+    enunciat: |-
+      Un equip conserva l'script R d'una estadística publicada fa dos anys, però en tornar-lo a executar obté resultats lleugerament diferents. L'script inclou un bootstrap. Quines mesures haurien evitat el problema?
+    opcions:
+      - |-
+        Fixar la llavor aleatòria: amb això el bootstrap dona el mateix resultat, sigui quina sigui la versió dels paquets.
+      - |-
+        Executar l'script amb la versió més recent de tots els paquets i conservar-ne els resultats.
+      - |-
+        Registrar les versions dels paquets amb `renv` i el codi amb git; la llavor no cal, perquè el bootstrap és determinista.
+      - |-
+        Registrar les versions dels paquets (per exemple, amb `renv`), usar git, identificar les dades d'entrada i fixar la llavor aleatòria.
+    correcta: D
+    explicacio: |-
+      Un canvi de versió dels paquets pot modificar funcions o resultats, i el bootstrap depèn de l'aleatorietat: cap de les dues mesures, per separat, és suficient.
+
+      Els gestors d'entorns (`renv`) registren les versions dels paquets; git registra les modificacions del codi; i fixar la llavor permet repetir els resultats aleatoris. Junts, amb la identificació de les dades d'entrada, permeten reproduir un resultat publicat temps després.
+    referencia: |-
+      Reproduïbilitat; control de versions i entorns
+    revisio: revisada
+
+  - id: E14-040
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Llavor aleatòria
+    enunciat: |-
+      Una simulació dona un resultat lleugerament diferent cada vegada que s'executa. Què cal fer perquè sigui reproduïble?
+    opcions:
+      - |-
+        Fixar i documentar la llavor (*seed*) del generador de nombres aleatoris.
+      - |-
+        Executar-la una sola vegada.
+      - |-
+        Arrodonir els resultats.
+      - |-
+        Canviar de programari.
+    correcta: A
+    explicacio: |-
+      Si hi ha aleatorietat, la reproduïbilitat exigeix identificar la llavor utilitzada, a més de les dades, les versions del programari i els paràmetres.
+    referencia: |-
+      Reproduïbilitat
+    revisio: revisada
+
+  - id: E14-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comparar mesos amb estacionalitat
+    enunciat: |-
+      Un informe destaca que les vendes de desembre han augmentat un 25% respecte de novembre i ho presenta com una millora excepcional. Quina valoració és adequada?
+    opcions:
+      - |-
+        És correcte: un augment del 25% en un sol mes indica una millora excepcional.
+      - |-
+        Cal comparar-ho amb la mitjana dels mesos anteriors, que elimina l'efecte de Nadal.
+      - |-
+        Pot ser un augment habitual de Nadal; cal utilitzar la sèrie desestacionalitzada (i ajustada de calendari) per valorar-ho.
+      - |-
+        Cal aplicar només l'ajust de calendari, que elimina l'efecte de Nadal de la sèrie.
+    correcta: C
+    explicacio: |-
+      Les vendes poden augmentar cada desembre per Nadal. Comparar desembre amb novembre sense considerar aquest patró pot confondre un augment habitual amb una millora excepcional.
+
+      Nadal és un patró estacional (cau cada any en el mateix mes), no un efecte de calendari com les festes mòbils. La desestacionalització estima i retira el component estacional per facilitar la interpretació.
+    referencia: |-
+      Estacionalitat i efectes de calendari
+    revisio: revisada
+
+  - id: E14-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Revisions de la sèrie ajustada
+    enunciat: |-
+      En afegir la dada de gener, canvien els valors desestacionalitzats ja publicats d'octubre, novembre i desembre. Un usuari creu que hi ha un error. Quina resposta és adequada?
+    opcions:
+      - |-
+        És un error: les dades desestacionalitzades ja publicades s'han de mantenir fixes.
+      - |-
+        És esperable: en afegir observacions poden canviar les estimacions anteriors, sobretot al final; cal una política de revisions.
+      - |-
+        És esperable, però les revisions només haurien d'afectar el mes de gener, no els anteriors.
+      - |-
+        Es deu a un canvi en el control de la revelació estadística aplicat a la sèrie.
+    correcta: B
+    explicacio: |-
+      Quan s'afegeixen observacions, poden canviar les estimacions dels components anteriors, especialment al final de la sèrie. Per això cal definir una política de revisions i documentar les especificacions.
+
+      Una configuració automàtica és un punt de partida, però no substitueix la revisió dels diagnòstics i el coneixement del fenomen.
+    referencia: |-
+      Revisions
+    revisio: revisada
+
+  - id: E14-043
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Efecte de Setmana Santa
+    enunciat: |-
+      Un any la Setmana Santa cau al març i l'any següent a l'abril. La producció industrial de març varia molt entre els dos anys. Quin tractament és el pertinent?
+    opcions:
+      - |-
+        La desestacionalització, perquè la Setmana Santa forma part del component estacional fix.
+      - |-
+        El tractament d'un valor atípic aïllat en el mes de març.
+      - |-
+        El calibratge dels pesos de la mostra d'empreses.
+      - |-
+        L'ajust d'efectes de calendari (festes mòbils i dies laborables).
+    correcta: D
+    explicacio: |-
+      Els efectes de calendari deriven del nombre de dies laborables o de la ubicació de festes mòbils com Setmana Santa, que no cau cada any en el mateix mes. L'ajust de calendari tracta aquests efectes, diferents de l'estacionalitat, encara que sovint s'apliqui conjuntament.
+
+      JDemetra+ permet tractar-los.
+    referencia: |-
+      Estacionalitat i efectes de calendari
+    revisio: revisada
+
+  - id: E14-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Revelació indirecta en taules
+    enunciat: |-
+      En una fila d'una taula de volum de negoci, el total és 500 i hi ha tres cel·les: 120, 200 i una cel·la amb una única empresa, que se suprimeix. El total de la fila es publica. Quina valoració és adequada?
+    opcions:
+      - |-
+        És insuficient: el valor es dedueix ($500-120-200=180$); cal considerar la revelació indirecta, per exemple amb supressió secundària.
+      - |-
+        És suficient, perquè la cel·la amb una única empresa no es mostra.
+      - |-
+        És insuficient, però n'hi ha prou d'arrodonir el total de la fila a la centena.
+      - |-
+        És suficient si l'empresa té un volum de negoci inferior al 50% del total de la fila.
+    correcta: A
+    explicacio: |-
+      Amagar la cel·la pot ser insuficient si se'n pot deduir el valor a partir dels totals: $500-120-200=180$. Arrodonir el total a la centena no canvia res (500), i la mida relativa de l'empresa no evita la deducció.
+
+      La protecció ha de considerar aquestes revelacions indirectes, equilibrant risc de revelació i utilitat de la informació. Eines com tau-ARGUS o sdcTable ajuden a aplicar el tractament previst.
+    referencia: |-
+      Control de la revelació estadística
+    revisio: revisada
+
+  - id: E14-045
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Enllaç probabilístic en R i Python
+    enunciat: |-
+      Un equip que treballa en Python vol fer enllaç probabilístic de registres segons el model de Fellegi–Sunter. Quina eina li és més adequada?
+    opcions:
+      - |-
+        sdcTable.
+      - |-
+        JDemetra+.
+      - |-
+        Splink.
+      - |-
+        CALMAR.
+    correcta: C
+    explicacio: |-
+      fastLink (R) i Splink (Python) implementen l'enllaç probabilístic de Fellegi–Sunter. RELAIS, d'Istat, és una altra eina per construir processos d'enllaç.
+
+      sdcTable protegeix taules, JDemetra+ desestacionalitza i CALMAR calibra.
+    referencia: |-
+      Integració i enllaç de dades
+    revisio: revisada
+
+  - id: E14-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cadena de validació i imputació en R
+    enunciat: |-
+      Una regla estableix que una persona de 10 anys no pot estar casada, i un registre l'incompleix. Quin és l'ordre i la funció adequats de les eines?
+    opcions:
+      - |-
+        `errorlocate` detecta el registre; `validate` indica quina variable modificar; una eina d'imputació en proposa un valor.
+      - |-
+        `validate` detecta el registre; `errorlocate` indica quina variable modificar (Fellegi–Holt); una eina d'imputació proposa un valor; es documenta.
+      - |-
+        `validate` detecta el registre; `errorlocate` imputa directament el valor més probable; i es documenta cada pas.
+      - |-
+        `validate` detecta el registre; `errorlocate` tria la variable a modificar maximitzant els camps canviats; es documenta.
+    correcta: B
+    explicacio: |-
+      `validate` defineix regles i comprova quins registres les incompleixen; `errorlocate` identifica quines variables convé modificar seguint el principi de Fellegi–Holt (canviar el mínim nombre de camps), però no imputa; `simputation` o `VIM` imputen valors i permeten examinar els patrons d'absència.
+
+      Cada pas s'ha de documentar.
+    referencia: |-
+      Validació i imputació
+    revisio: revisada
+
+  - id: E14-047
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Selecció de mostres
+    enunciat: |-
+      Es vol seleccionar una mostra d'empreses donant més probabilitat d'inclusió a les grans, segons un disseny definit. Quina eina és adequada i què cal decidir abans?
+    opcions:
+      - |-
+        sdcMicro; cal decidir abans els nivells de risc admissibles.
+      - |-
+        ReGenesees; cal decidir abans els totals de calibratge.
+      - |-
+        El paquet `survey` de R; cal decidir abans els estrats i els conglomerats.
+      - |-
+        El paquet `sampling` de R (o `PROC SURVEYSELECT`); cal decidir abans la població, el marc, les probabilitats i la precisió.
+    correcta: D
+    explicacio: |-
+      El paquet `sampling` inclou procediments de selecció amb diferents dissenys, incloent probabilitats desiguals i mostreig equilibrat; `PROC SURVEYSELECT` de SAS és una alternativa. `survey` i ReGenesees analitzen i calibren mostres ja seleccionades.
+
+      El programari executa el procediment, però cal decidir abans la població, el marc, les probabilitats i les necessitats de precisió.
+    referencia: |-
+      Mostreig
+    revisio: revisada
+
+  - id: E14-048
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Eina de calibratge d'Istat
+    enunciat: |-
+      Un equip busca un paquet R desenvolupat per Istat per calibrar pesos i estimar errors de mostreig en enquestes complexes. Quin és?
+    opcions:
+      - |-
+        ReGenesees.
+      - |-
+        RELAIS.
+      - |-
+        sdcMicro.
+      - |-
+        fastLink.
+    correcta: A
+    explicacio: |-
+      ReGenesees és un paquet R d'Istat per a calibratge i estimació d'errors de mostreig en enquestes complexes, molt utilitzat en l'estadística oficial europea.
+
+      RELAIS, també d'Istat, serveix per a l'enllaç de registres.
+    referencia: |-
+      Calibratge i anàlisi d'enquestes
+    revisio: revisada
+
+  - id: E14-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Eines per fases del GSBPM
+    enunciat: |-
+      Quina assignació d'eines a fases o subprocessos del GSBPM és correcta?
+    opcions:
+      - |-
+        5.1 integrar i enllaçar: RELAIS, Splink; 5.3–5.4 validar i imputar: VTL, validate; 6.4 control de la revelació: JDemetra+.
+      - |-
+        5.1 integrar i enllaçar: RELAIS, fastLink, Splink; 5.3–5.4 validar i imputar: VTL, validate, errorlocate; 6.4 control de la revelació: tau-ARGUS, sdcMicro.
+      - |-
+        5.1 integrar i enllaçar: sdcMicro, Splink; 5.3–5.4 validar i imputar: VTL, errorlocate; 6.4 control de la revelació: tau-ARGUS.
+      - |-
+        5.1 integrar i enllaçar: RELAIS, fastLink; 5.3–5.4 validar i imputar: ReGenesees, CALMAR; 6.4 control de la revelació: tau-ARGUS.
+    correcta: B
+    explicacio: |-
+      Assignació habitual: 2.4 i 4.1 (mostra): `sampling`, `PROC SURVEYSELECT`; 5.1 (integrar i enllaçar): RELAIS, fastLink, Splink; 5.3 i 5.4 (validar, depurar i imputar): VTL, validate, errorlocate, simputation, VIM; 5.6 i 5.7 (pesos, calibratge i errors): survey, ReGenesees, CALMAR; sèries i ajust estacional: JDemetra+; 6.4: tau-ARGUS, mu-ARGUS, sdcMicro, sdcTable.
+    referencia: |-
+      Quina eina per a cada fase del GSBPM
+    revisio: revisada
+
+  - id: E14-050
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Eines clàssiques i manteniment
+    enunciat: |-
+      Un projecte nou proposa utilitzar les macros SAS CALMAR i CUBE perquè «són les eines de referència». Quina consideració és pertinent?
+    opcions:
+      - |-
+        Són les eines de referència de calibratge, i Insee en garanteix el manteniment.
+      - |-
+        Són eines d'un altre institut europeu per a la protecció de microdades.
+      - |-
+        Són referències conegudes, però Insee les identifica com a no mantingudes; cal distingir eines clàssiques i programari mantingut.
+      - |-
+        Són paquets R mantinguts per Istat, que es poden utilitzar sense restriccions.
+    correcta: C
+    explicacio: |-
+      Les macros SAS històriques CALMAR i CUBE, d'Insee, continuen sent referències conegudes, però Insee les identifica com a no mantingudes. Cal distingir entre eines clàssiques, programari amb manteniment i recomanacions oficials específiques.
+
+      Alternatives amb manteniment són, per exemple, `survey`, `sampling` o ReGenesees en R.
+    referencia: |-
+      Calibratge i anàlisi d'enquestes
+    revisio: revisada

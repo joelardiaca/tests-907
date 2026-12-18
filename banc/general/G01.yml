@@ -1,0 +1,227 @@
+# G01 · Bon govern i govern obert · importat de preguntes_general_1_12.tex
+tema: 1
+part: general
+bloc: G1
+titol: |-
+  Bon govern i govern obert
+preguntes:
+  - id: G01-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu1-principis
+    enunciat: |-
+      D'acord amb l'article 26 de la Llei 19/2013, quin dels següents constitueix un principi general de bon govern, i no un principi d'actuació?
+    opcions:
+      - |-
+        Informar els òrgans competents de qualsevol actuació irregular de la qual es tingui coneixement.
+      - |-
+        Gestionar, protegir i conservar adequadament els recursos públics.
+      - |-
+        Assumir la responsabilitat de les decisions i actuacions pròpies i dels organismes que es dirigeixen.
+      - |-
+        Mantenir la deguda reserva sobre les informacions conegudes en exercici de les competències pròpies.
+    correcta: C
+    explicacio: |-
+      L'article 26 de la Llei 19/2013 distingeix set principis generals i nou principis d'actuació. L'assumpció de responsabilitats és un principi general, mentre que la reserva, la comunicació d'irregularitats i la gestió dels recursos públics són principis d'actuació.
+    revisio: pendent
+
+  - id: G01-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu1-titolV
+    enunciat: |-
+      Quina de les matèries següents no constitueix un dels tres capítols del títol V de la Llei 19/2014?
+    opcions:
+      - |-
+        La millora de la qualitat normativa.
+      - |-
+        El foment de la participació ciutadana en les polítiques públiques.
+      - |-
+        El codi de conducta dels alts càrrecs.
+      - |-
+        El dret a una bona administració i a uns serveis públics de qualitat.
+    correcta: B
+    explicacio: |-
+      El títol V de la Llei 19/2014 comprèn tres capítols: el codi de conducta dels alts càrrecs, el dret a una bona administració i a uns serveis públics de qualitat, i la millora de la qualitat normativa. La participació ciutadana es regula en el títol VI, relatiu al govern obert.
+    revisio: pendent
+
+  - id: G01-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu1-valors
+    enunciat: |-
+      Segons el Codi ètic del servei públic de Catalunya, quins són els tres grups de valors relacionats amb l'actuació dels servidors públics?
+    opcions:
+      - |-
+        Vocació de servei, professionalitat i confiança pública.
+      - |-
+        Confiança pública, eficiència i participació ciutadana.
+      - |-
+        Vocació de servei, imparcialitat i responsabilitat institucional.
+      - |-
+        Professionalitat, transparència i qualitat normativa.
+    correcta: A
+    explicacio: |-
+      El Codi ètic del servei públic de Catalunya agrupa els valors relacionats amb l'actuació dels servidors públics en tres categories: vocació de servei, professionalitat i confiança pública. Les altres alternatives no reprodueixen aquesta classificació.
+    revisio: pendent
+
+  - id: G01-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu1-obsequis
+    enunciat: |-
+      Un alt càrrec rep un obsequi de rellevància institucional que supera els usos habituals, socials o de cortesia. D'acord amb l'article 26 de la Llei 19/2013, com ha d'actuar?
+    opcions:
+      - |-
+        Pot conservar-lo si en declara públicament la procedència.
+      - |-
+        Pot conservar-lo si no existeix un conflicte d'interessos en el moment de rebre'l.
+      - |-
+        Ha d'incorporar-lo al patrimoni de l'Administració pública corresponent.
+      - |-
+        Ha de destinar-lo necessàriament a una entitat sense ànim de lucre.
+    correcta: C
+    explicacio: |-
+      L'article 26 de la Llei 19/2013 prohibeix acceptar a títol particular regals que superin els usos habituals, socials o de cortesia. Els obsequis de major rellevància institucional s'han d'incorporar al patrimoni de l'Administració pública corresponent.
+    revisio: pendent
+
+  - id: G01-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu1-bona-administracio
+    enunciat: |-
+      Quin article de la Carta dels Drets Fonamentals de la Unió Europea reconeix el dret a una bona administració?
+    opcions:
+      - |-
+        Article 41.
+      - |-
+        Article 45.
+      - |-
+        Article 42.
+      - |-
+        Article 30.
+    correcta: A
+    explicacio: |-
+      El dret a una bona administració es reconeix a l'article 41 de la Carta dels Drets Fonamentals de la Unió Europea. En l'àmbit català, també es recull a l'article 30 de l'Estatut d'autonomia i a l'article 22 de la Llei 26/2010.
+    revisio: pendent
+
+  - id: G01-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu1-periodicitat
+    enunciat: |-
+      D'acord amb l'article 23 de la Llei 26/2010, amb quina periodicitat s'han d'avaluar i actualitzar les cartes de serveis de l'Administració de la Generalitat?
+    opcions:
+      - |-
+        S'han d'avaluar cada tres anys i actualitzar, com a mínim, cada cinc anys.
+      - |-
+        S'han d'avaluar cada dos anys i actualitzar, com a mínim, cada cinc anys.
+      - |-
+        S'han d'avaluar anualment i actualitzar, com a mínim, cada tres anys.
+      - |-
+        S'han d'avaluar cada dos anys i actualitzar, com a mínim, cada quatre anys.
+    correcta: B
+    explicacio: |-
+      L'article 23 de la Llei 26/2010 estableix que les cartes de serveis s'han d'avaluar cada dos anys i actualitzar, com a mínim, cada cinc anys. Cal distingir entre els terminis d'avaluació i d'actualització.
+    revisio: pendent
+
+  - id: G01-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu1-cartes-serveis
+    enunciat: |-
+      Quina de les afirmacions següents sobre les cartes de serveis és correcta, d'acord amb la regulació de l'article 59 de la Llei 19/2014 posterior a la reforma introduïda per la Llei 5/2020?
+    opcions:
+      - |-
+        Tenen naturalesa reglamentària i són obligatòries per als serveis finalistes de gestió directa i indirecta.
+      - |-
+        Tenen naturalesa reglamentària i són obligatòries únicament per als serveis finalistes de gestió directa.
+      - |-
+        No tenen naturalesa reglamentària i la seva elaboració és sempre potestativa.
+      - |-
+        No tenen naturalesa reglamentària i són obligatòries per als serveis públics finalistes de gestió directa.
+    correcta: D
+    explicacio: |-
+      Des de la modificació de l'article 59 de la Llei 19/2014 per la Llei 5/2020, les cartes de serveis no tenen naturalesa reglamentària i són obligatòries per als serveis públics finalistes de gestió directa. En els de gestió indirecta, l'Administració ha de vetllar pel compliment dels estàndards de qualitat.
+    revisio: pendent
+
+  - id: G01-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu1-govern-obert
+    enunciat: |-
+      D'acord amb l'art. 65 de la Llei 19/2014, quines afirmacions sobre l'avaluació en el govern obert són correctes?
+    opcions:
+      - |-
+        L'avaluació de la gestió administrativa i dels processos participatius s'ha de fer amb indicadors objectius.
+      - |-
+        En establir els indicadors s'ha de garantir la participació d'experts independents i de la ciutadania.
+      - |-
+        Els mitjans electrònics s'empren preferentment, però no exclouen altres canals de relació amb la ciutadania.
+      - |-
+        Totes les anteriors.
+    correcta: D
+    explicacio: |-
+      L'art. 65 de la Llei 19/2014 exigeix una avaluació permanent mitjançant indicadors objectius i preveu la participació d'experts independents i de la ciutadania en establir-los. Els mitjans electrònics són preferents, no exclusius. Per això, les tres afirmacions descriuen conjuntament el règim de govern obert.
+    revisio: pendent
+
+  - id: G01-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu1-exclusivitat
+    enunciat: |-
+      Quina de les afirmacions següents és correcta en relació amb els acords exclusius de reutilització de la informació pública?
+    opcions:
+      - |-
+        Es poden establir quan siguin imprescindibles per prestar un servei d'interès públic i s'han de revisar periòdicament, en tot cas cada tres anys.
+      - |-
+        Es poden establir quan la reutilització tingui una finalitat comercial, amb una revisió obligatòria cada cinc anys.
+      - |-
+        Es poden establir quan siguin imprescindibles per prestar un servei d'interès públic i s'han de revisar cada cinc anys.
+      - |-
+        Es poden establir quan ho sol·liciti motivadament una empresa, amb una revisió obligatòria cada dos anys.
+    correcta: A
+    explicacio: |-
+      Els acords exclusius de reutilització només es justifiquen quan són imprescindibles per prestar un servei d'interès públic. S'han de revisar periòdicament, en tot cas cada tres anys, per comprovar si subsisteixen les causes que justifiquen l'exclusivitat.
+    revisio: pendent
+
+  - id: G01-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu1-certificat
+    enunciat: |-
+      Quin és el termini màxim per expedir un certificat de les condicions de reutilització aplicables a una informació pública en un moment determinat?
+    opcions:
+      - |-
+        10 dies hàbils.
+      - |-
+        20 dies hàbils.
+      - |-
+        15 dies naturals.
+      - |-
+        15 dies hàbils.
+    correcta: D
+    explicacio: |-
+      El termini màxim per expedir el certificat de les condicions de reutilització de la informació pública és de 15 dies hàbils, no naturals, a comptar de la recepció de la sol·licitud en el registre electrònic de l'Administració pública.
+    revisio: pendent

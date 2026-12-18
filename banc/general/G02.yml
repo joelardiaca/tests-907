@@ -1,0 +1,227 @@
+# G02 · Governança de dades i administració digital · importat de preguntes_general_1_12.tex
+tema: 2
+part: general
+bloc: G1
+titol: |-
+  Governança de dades i administració digital
+preguntes:
+  - id: G02-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu2-aprovacio-model
+    enunciat: |-
+      D'acord amb els articles 10 i 11 del Decret 76/2020, a qui correspon aprovar el model de govern de les dades i el Protocol de govern de les dades, respectivament?
+    opcions:
+      - |-
+        Al Consell Estratègic d'Administració Digital i al Govern de la Generalitat.
+      - |-
+        Al Govern de la Generalitat i a la persona titular del departament competent en matèria d'administració digital.
+      - |-
+        Al Govern de la Generalitat i al Consell Estratègic d'Administració Digital.
+      - |-
+        A la persona titular del departament competent en matèria d'administració digital i al Govern de la Generalitat.
+    correcta: B
+    explicacio: |-
+      L'article 10 del Decret 76/2020 atribueix l'aprovació del model de govern de les dades al Govern de la Generalitat, a proposta de la persona titular del departament competent en administració digital. En canvi, segons l'article 11, l'aprovació del Protocol correspon a la persona titular d'aquest departament.
+    revisio: pendent
+
+  - id: G02-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu2-dades-obertes
+    enunciat: |-
+      Una Administració publica les dades primàries i originals d'un conjunt de dades, sense processar, i informa sobre el procediment d'obtenció i la localització dels documents primaris. Quina característica de les dades obertes es manifesta específicament en aquesta actuació?
+    opcions:
+      - |-
+        L'actualització de les dades.
+      - |-
+        El caràcter detallat de les dades.
+      - |-
+        La interoperabilitat de les dades.
+      - |-
+        El caràcter automatitzat de les dades.
+    correcta: B
+    explicacio: |-
+      El caràcter detallat de les dades obertes implica publicar les dades primàries i originals, sense processar, i informar sobre com s'han obtingut i on es troben els documents primaris. El caràcter automatitzat fa referència, en canvi, a la possibilitat de processar les dades automàticament.
+    revisio: pendent
+
+  - id: G02-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu2-protocol
+    enunciat: |-
+      Quin dels elements següents no forma part del contingut mínim del Protocol de govern de les dades establert a l'article 11 del Decret 76/2020?
+    opcions:
+      - |-
+        La modelització i l'arquitectura de les dades.
+      - |-
+        Els sistemes d'avaluació i seguiment del model de govern de les dades.
+      - |-
+        El pla de capacitació dels empleats públics en competències digitals.
+      - |-
+        Cap de les anteriors.
+    correcta: C
+    explicacio: |-
+      L'article 11 del Decret 76/2020 inclou entre els nou elements del contingut mínim del Protocol els sistemes d'avaluació i seguiment, la modelització i arquitectura i el catàleg de dades. El pla de capacitació dels empleats públics es regula a l'article 8 i no forma part d'aquest contingut mínim.
+    revisio: pendent
+
+  - id: G02-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu2-model-2023
+    enunciat: |-
+      Segons el Model de govern de les dades aprovat per l'Acord GOV/158/2023, quin dels seus eixos té per objecte assegurar l'exactitud, la integritat, la completesa, la promptitud i l'adaptabilitat de les dades?
+    opcions:
+      - |-
+        Govern.
+      - |-
+        Infraestructura.
+      - |-
+        Explotació de dades.
+      - |-
+        Capacitats d'agregació.
+    correcta: D
+    explicacio: |-
+      L'Acord GOV/158/2023 estructura el model en quatre eixos: govern, infraestructura, capacitats d'agregació i explotació de dades. Les capacitats d'agregació tenen per objecte assegurar l'exactitud, la integritat, la completesa, la promptitud i l'adaptabilitat de les dades.
+    revisio: pendent
+
+  - id: G02-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu2-comissio-tecnica
+    enunciat: |-
+      D'acord amb el Decret 228/2019, quin òrgan té atribuïda la funció de decidir sobre els aspectes no estratègics necessaris per implantar l'Administració digital i exercir-ne la coordinació tàctica i operativa?
+    opcions:
+      - |-
+        La Comissió del Sector Públic Institucional.
+      - |-
+        La Comissió de Desplegament de l'Administració Digital.
+      - |-
+        La Comissió Tècnica del Consell Estratègic d'Administració Digital.
+      - |-
+        El Consell Estratègic d'Administració Digital.
+    correcta: C
+    explicacio: |-
+      L'article 7 del Decret 228/2019 atribueix a la Comissió Tècnica del CeAD la preparació de propostes, les decisions sobre aspectes no estratègics i la coordinació tàctica i operativa. El CeAD exerceix el lideratge estratègic, mentre que la CodAD coordina el desplegament digital en relació amb els serveis finalistes.
+    revisio: pendent
+
+  - id: G02-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu2-palanques
+    enunciat: |-
+      Quines són les tres palanques de canvi que impulsen la transformació digital en el model català d'Administració digital?
+    opcions:
+      - |-
+        El model de capacitació professional, el model de gestió i el model de ciberseguretat.
+      - |-
+        El model de relació, el model de gestió i el model d'innovació tecnològica.
+      - |-
+        El model d'innovació tecnològica, el model de govern de les dades i el model d'interoperabilitat.
+      - |-
+        El model de govern de les dades, el model de relació i el model de gestió.
+    correcta: B
+    explicacio: |-
+      Les tres palanques de canvi del model català són el model de relació, el model de gestió i el model d'innovació tecnològica. No s'han de confondre amb els quatre àmbits d'actuació de l'Administració digital, que són les persones, els processos, les dades i la tecnologia.
+    revisio: pendent
+
+  - id: G02-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu2-neutralitat
+    enunciat: |-
+      Quin dret reconegut en el títol X de la Llei orgànica 3/2018 implica que els proveïdors de serveis d'Internet han d'oferir els seus serveis de manera transparent i sense discriminacions per motius tècnics o econòmics?
+    opcions:
+      - |-
+        El dret a la seguretat digital, regulat a l'article 82.
+      - |-
+        El dret a la neutralitat d'Internet, regulat a l'article 80.
+      - |-
+        El dret d'accés universal a Internet, regulat a l'article 81.
+      - |-
+        El dret a l'educació digital, regulat a l'article 83.
+    correcta: B
+    explicacio: |-
+      L'article 80 de la LOPDGDD reconeix el dret a la neutralitat d'Internet i exigeix als proveïdors una oferta transparent de serveis sense discriminacions per motius tècnics o econòmics. El dret d'accés universal a Internet es regula separadament a l'article 81.
+    revisio: pendent
+
+  - id: G02-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu2-relacio-electronica
+    enunciat: |-
+      Una persona física que exerceix una activitat professional per a la qual es requereix col·legiació obligatòria presenta una sol·licitud administrativa de caràcter estrictament personal, desvinculada de la seva activitat professional. D'acord amb l'article 14 de la Llei 39/2015, quina afirmació és correcta, si no concorre cap altra causa d'obligació de relacionar-se electrònicament?
+    opcions:
+      - |-
+        Està obligada a relacionar-se electrònicament si la sol·licitud s'adreça a l'Administració de la Generalitat.
+      - |-
+        Pot escollir el mitjà de relació, perquè l'obligació derivada de la col·legiació es limita a les actuacions realitzades en exercici de l'activitat professional.
+      - |-
+        Està obligada a relacionar-se electrònicament en tots els procediments administratius per raó de la seva col·legiació.
+      - |-
+        Pot escollir inicialment el mitjà de relació, però no pot modificar-lo durant el procediment.
+    correcta: B
+    explicacio: |-
+      L'article 14.2.c de la Llei 39/2015 limita l'obligació de relacionar-se electrònicament dels professionals amb col·legiació obligatòria als tràmits i actuacions realitzats en exercici de la seva activitat professional. En una actuació estrictament personal, si no concorre cap altra causa d'obligació, poden escollir i modificar el mitjà de relació.
+    revisio: pendent
+
+  - id: G02-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu2-neutralitat-tecnologica
+    enunciat: |-
+      Segons l'article 4 de la Llei 29/2010, quin principi exigeix permetre l'ús dels mitjans electrònics independentment de les opcions tecnològiques escollides pels destinataris i promoure l'ús d'estàndards oberts?
+    opcions:
+      - |-
+        El principi d'accessibilitat.
+      - |-
+        El principi de proporcionalitat.
+      - |-
+        El principi de cooperació i col·laboració.
+      - |-
+        El principi de neutralitat tecnològica.
+    correcta: D
+    explicacio: |-
+      L'article 4 de la Llei 29/2010 estableix com a setè principi de l'Administració electrònica la neutralitat tecnològica, que implica respectar les opcions tecnològiques dels destinataris i promoure els estàndards oberts. No s'ha de confondre amb el principi d'accessibilitat ni amb el dret a la neutralitat d'Internet.
+    revisio: pendent
+
+  - id: G02-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu2-serveis-proactius
+    enunciat: |-
+      D'acord amb el Decret 76/2020, quina és la finalitat del Registre de consentiments?
+    opcions:
+      - |-
+        Recollir i centralitzar les dades relatives al consentiment de les persones destinatàries de serveis proactius i personalitzats.
+      - |-
+        Registrar els funcionaris que exerceixen funcions d'assistència en matèria de registre.
+      - |-
+        Inscriure els apoderaments atorgats per persones físiques i jurídiques per actuar davant l'Administració.
+      - |-
+        Centralitzar les autoritzacions dels empleats públics per accedir als sistemes d'informació corporatius.
+    correcta: A
+    explicacio: |-
+      El Registre de consentiments creat pel Decret 76/2020 recull i centralitza les dades relatives al consentiment de les persones destinatàries de serveis proactius i personalitzats. És diferent del registre electrònic de representació (REPRESENTA) i del Registre de funcionaris habilitats.
+    revisio: pendent

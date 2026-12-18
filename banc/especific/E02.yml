@@ -1,0 +1,1340 @@
+# E02 · Sistemes estadístics estatal i europeu · importat de preguntes_especific_01_16.tex
+tema: 2
+part: especific
+bloc: E1
+titol: |-
+  Sistemes estadístics estatal i europeu
+preguntes:
+  - id: E02-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Distribució competencial
+    origen: |-
+      apunts: q:especifica2-competencies
+    enunciat: |-
+      Quin criteri delimita la competència exclusiva de l'Estat sobre estadística segons l'article 149.1.31 de la Constitució?
+    opcions:
+      - |-
+        Que els resultats es publiquin amb desagregació provincial.
+      - |-
+        Que el productor utilitzi registres administratius estatals.
+      - |-
+        Que l'estadística es desenvolupi per a finalitats estatals.
+      - |-
+        Que la recollida de dades afecti més d'una comunitat autònoma.
+    correcta: C
+    explicacio: |-
+      L'article 149.1.31 de la Constitució atribueix a l'Estat competència exclusiva sobre estadística per a finalitats estatals.
+
+      El criteri determinant és la finalitat, no l'extensió territorial de la recollida, la titularitat dels registres o el nivell de desagregació. Una estadística estatal pot referir-se a un territori concret.
+    revisio: revisada
+
+  - id: E02-002
+    tipus: teorica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Òrgans estatals
+    origen: |-
+      apunts: q:especifica2-organs
+    enunciat: |-
+      Quina correspondència entre òrgan i funció és adequada?
+    opcions:
+      - |-
+        CSE: participació social; CIME: coordinació territorial; CITE: coordinació ministerial.
+      - |-
+        CSE: participació social; CIME: coordinació ministerial; CITE: coordinació territorial.
+      - |-
+        CSE: coordinació territorial; CIME: participació social; CITE: coordinació ministerial.
+      - |-
+        CSE: coordinació ministerial; CIME: coordinació territorial; CITE: participació social.
+    correcta: B
+    explicacio: |-
+      Les funcions principals són:
+
+      - **CSE:** assessorament i participació social d'informants, productors i usuaris.
+      - **CIME:** coordinació horitzontal dels serveis estadístics estatals, especialment els ministerials.
+      - **CITE:** coordinació i cooperació entre l'Estat i les comunitats autònomes.
+
+      Cal distingir la participació social, la coordinació ministerial i la cooperació territorial.
+    revisio: revisada
+
+  - id: E02-003
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Sistema Estadístic Europeu
+    origen: |-
+      apunts: q:especifica2-see
+    enunciat: |-
+      Quina afirmació descriu correctament el Sistema Estadístic Europeu (SEE)?
+    opcions:
+      - |-
+        Associa Eurostat, els instituts nacionals i altres autoritats nacionals productores d'estadístiques europees.
+      - |-
+        Agrupa exclusivament Eurostat i els departaments de la Comissió que elaboren estadístiques.
+      - |-
+        Substitueix els instituts nacionals per una autoritat europea que centralitza la recollida de dades.
+      - |-
+        Integra Eurostat i els bancs centrals, que assumeixen tota la producció estadística nacional.
+    correcta: A
+    explicacio: |-
+      El SEE associa Eurostat, els instituts nacionals d'estadística i les altres autoritats nacionals responsables de les estadístiques europees.
+
+      Eurostat coordina i promou l'harmonització, però no substitueix els productors nacionals. El Sistema Europeu de Bancs Centrals és un sistema diferent amb el qual coopera.
+    revisio: revisada
+
+  - id: E02-004
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Planificació estatal
+    origen: |-
+      apunts: q:especifica2-pen
+    enunciat: |-
+      Quina afirmació sobre el Pla estadístic nacional és adequada?
+    opcions:
+      - |-
+        L'aprova el Govern per reial decret i té una vigència de quatre anys.
+      - |-
+        L'aprova el Govern per reial decret i té una vigència d'un any.
+      - |-
+        L'aprova l'INE per resolució i té una vigència de quatre anys.
+      - |-
+        L'aproven les Corts per llei i té una vigència de set anys.
+    correcta: A
+    explicacio: |-
+      El PEN és el principal instrument d'ordenació de l'activitat estadística estatal. S'aprova per reial decret i té una vigència de quatre anys.
+
+      L'INE prepara l'avantprojecte amb els altres serveis estadístics. L'execució del Pla es concreta en programes anuals, també aprovats per reial decret.
+    revisio: revisada
+
+  - id: E02-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Normativa europea de dades
+    origen: |-
+      apunts: q:especifica2-dga-dataact
+    enunciat: |-
+      Quina distinció entre el *Data Governance Act* (DGA) i el *Data Act* és correcta?
+    opcions:
+      - |-
+        El DGA substitueix el RGPD; el Data Act substitueix la legislació estadística.
+      - |-
+        El DGA ordena la publicació de microdades; el Data Act regula la programació estadística europea.
+      - |-
+        El DGA facilita mecanismes fiables d'intercanvi; el Data Act regula l'accés i l'ús en situacions determinades.
+      - |-
+        El DGA regula només dades personals; el Data Act regula només dades anònimes.
+    correcta: C
+    explicacio: |-
+      El **DGA**, Reglament (UE) 2022/868, estableix mecanismes de confiança per compartir dades: reutilització de determinades dades protegides, intermediació i altruisme de dades.
+
+      El **Data Act**, Reglament (UE) 2023/2854, regula drets i obligacions d'accés i ús en situacions determinades, com les dades generades per productes connectats.
+
+      Cap dels dos substitueix el RGPD ni elimina el secret estadístic.
+    revisio: revisada
+
+  - id: E02-006
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Obligacions europees
+    origen: |-
+      apunts: q:especifica2-obligacio-europea
+    enunciat: |-
+      Una disposició europea exigeix elaborar una estadística que no figurava inicialment al Pla estadístic nacional.
+
+      Segons la Llei de la funció estadística pública, quina conseqüència té aquesta exigència?
+    opcions:
+      - |-
+        L'operació s'ha d'incorporar al PEN mitjançant una modificació aprovada per reial decret.
+      - |-
+        L'operació queda automàticament inclosa al PEN per l'exigència europea.
+      - |-
+        L'operació ha d'esperar a l'aprovació del següent pla quadriennal.
+      - |-
+        L'operació només s'incorpora si el CSE n'aprova definitivament la inclusió.
+    correcta: B
+    explicacio: |-
+      L'article 45.2 de la LFEP estableix que les estadístiques obligatòries per exigència de la normativa europea queden automàticament incloses al PEN. No cal cap reial decret de modificació ni esperar el següent pla quadriennal.
+
+      Aquesta inclusió s'ha d'acompanyar de l'organització dels treballs necessaris per complir l'obligació europea.
+    revisio: revisada
+
+  - id: E02-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Harmonització
+    origen: |-
+      apunts: q:especifica2-harmonitzacio
+    enunciat: |-
+      Dos països obtenen un indicador europeu: un utilitza una enquesta i l'altre un registre. Apliquen la mateixa definició, tenen cobertures compatibles i compleixen els requisits comuns de qualitat.
+
+      Quina conclusió és adequada?
+    opcions:
+      - |-
+        Les fonts diferents poden ser compatibles amb una producció harmonitzada.
+      - |-
+        L'harmonització exigeix que tots dos països utilitzin el mateix tipus de font.
+      - |-
+        Només són comparables si Eurostat n'ha validat prèviament el procediment de recollida.
+      - |-
+        L'indicador del registre s'ha de calibrar amb una enquesta per ser comparable.
+    correcta: A
+    explicacio: |-
+      L'harmonització no exigeix utilitzar una mateixa font o un procediment de recollida idèntic.
+
+      Es poden obtenir resultats comparables amb enquestes o registres si les definicions, la cobertura i els requisits de qualitat són compatibles. La diferència de font s'ha d'avaluar, però no impedeix la comparabilitat ni obliga a calibrar un indicador amb l'altre.
+    revisio: revisada
+
+  - id: E02-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Reutilització de dades protegides
+    origen: |-
+      apunts: q:especifica2-reutilitzacio
+    enunciat: |-
+      Una empresa demana reutilitzar dades d'un organisme públic protegides pel secret estadístic. Al·lega que el DGA obliga a lliurar-les perquè tenen valor econòmic.
+
+      Com s'ha de valorar aquesta petició?
+    opcions:
+      - |-
+        Cal lliurar-les si l'empresa signa qualsevol compromís de confidencialitat.
+      - |-
+        Cal examinar la base jurídica i les garanties; el DGA no imposa aquesta cessió general.
+      - |-
+        Cal considerar-les dades obertes des del moment en què es presenta la petició.
+      - |-
+        Cal lliurar-les perquè el valor econòmic preval sobre el secret estadístic.
+    correcta: B
+    explicacio: |-
+      El DGA regula condicions de reutilització de determinades dades protegides, però no estableix un dret general a obtenir qualsevol dada del sector públic.
+
+      Cal comprovar la base jurídica, les garanties i les limitacions aplicables. El valor econòmic de les dades o un compromís de confidencialitat no eliminen per si sols el secret estadístic.
+    revisio: revisada
+
+  - id: E02-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Governança i interoperabilitat
+    origen: |-
+      apunts: q:especifica2-interoperabilitat
+    enunciat: |-
+      Dues administracions poden intercanviar fitxers automàticament, però una variable anomenada “ocupat” utilitza definicions diferents. A més, no han acordat qui valida les dades ni qui autoritza els accessos.
+
+      Quin diagnòstic és més adequat?
+    opcions:
+      - |-
+        Hi ha un problema d'interoperabilitat tècnica: cal acordar un format de fitxer comú.
+      - |-
+        La interoperabilitat està resolta; només falta signar un conveni de cessió de dades.
+      - |-
+        Hi ha un problema de qualitat de les dades, que es resol amb validacions automàtiques.
+      - |-
+        Hi ha mancances d'interoperabilitat semàntica i de governança de les dades.
+    correcta: D
+    explicacio: |-
+      La transmissió automàtica ja resol la part tècnica de la interoperabilitat.
+
+      Les definicions diferents d'“ocupat” generen un problema d'**interoperabilitat semàntica**: les dades no tenen el mateix significat. Cap validació automàtica no ho resol.
+
+      La manca de responsables de validació i de regles d'autorització d'accessos és un problema de **governança**.
+    revisio: revisada
+
+  - id: E02-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Pseudonimització
+    origen: |-
+      apunts: q:especifica2-pseudonimitzacio
+    enunciat: |-
+      Un organisme substitueix els noms d'un fitxer per codis i conserva separadament una taula que permet vincular cada codi amb una persona.
+
+      Quina afirmació és adequada?
+    opcions:
+      - |-
+        Les dades són anònimes perquè els noms ja no apareixen al fitxer principal.
+      - |-
+        Les dades queden fora del RGPD si es destinen a elaborar estadístiques.
+      - |-
+        Les dades es poden publicar lliurement perquè la taula es guarda separada.
+      - |-
+        Les dades estan pseudonimitzades i continuen essent dades personals.
+    correcta: D
+    explicacio: |-
+      La taula de correspondències permet atribuir novament les dades a persones identificades. Per tant, les dades estan pseudonimitzades i continuen essent dades personals.
+
+      Guardar aquesta taula separadament és una garantia de seguretat, però no equival a anonimitzar. La finalitat estadística tampoc exclou l'aplicació del RGPD.
+    revisio: revisada
+
+  - id: E02-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Llei de la funció estadística pública
+    enunciat: |-
+      Quina és la norma central que regula l'estadística per a finalitats estatals?
+    opcions:
+      - |-
+        La Llei 23/1998, d'estadística de Catalunya.
+      - |-
+        El Reglament (CE) 223/2009, relatiu a l'estadística europea.
+      - |-
+        La Llei 12/1989, de 9 de maig, de la funció estadística pública.
+      - |-
+        El Reial decret 803/2022.
+    correcta: C
+    explicacio: |-
+      La Llei 12/1989, de 9 de maig, de la funció estadística pública (LFEP), és la norma central del sistema estadístic estatal. Regula la planificació i l'elaboració de les estadístiques per a finalitats estatals, l'organització dels serveis, l'obtenció de dades i el secret estadístic, la difusió, les relacions amb altres administracions i organismes, i el règim sancionador.
+
+      El RD 803/2022 aprova l'Estatut de l'INE. La Llei 23/1998 regula l'estadística d'interès de la Generalitat, i el Reglament 223/2009, l'estadística europea.
+    referencia: |-
+      Llei 12/1989
+    revisio: revisada
+
+  - id: E02-012
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Principis de la producció estadística estatal
+    enunciat: |-
+      Quin principi de la producció estadística estatal limita l'ús de les dades a les finalitats estadístiques que en justifiquen l'obtenció?
+    opcions:
+      - |-
+        La proporcionalitat.
+      - |-
+        L'especialitat.
+      - |-
+        La transparència.
+      - |-
+        La rendibilitat.
+    correcta: B
+    explicacio: |-
+      L'**especialitat** limita l'ús de les dades a les finalitats estadístiques que en justifiquen l'obtenció, amb les previsions legals sobre usos científics.
+
+      La **proporcionalitat** exigeix adequar la informació sol·licitada als resultats perseguits. La **transparència** obliga a informar sobre la finalitat de la recollida i la protecció de les dades.
+    referencia: |-
+      LFEP
+    revisio: revisada
+
+  - id: E02-013
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Principi de proporcionalitat
+    enunciat: |-
+      El qüestionari d'una estadística estatal demana a les empreses dues-centes variables, tot i que per obtenir els resultats previstos n'hi hauria prou amb una trentena.
+
+      Quin principi de la LFEP es veu afectat principalment?
+    opcions:
+      - |-
+        La proporcionalitat.
+      - |-
+        L'especialitat.
+      - |-
+        El secret estadístic.
+      - |-
+        La imparcialitat.
+    correcta: A
+    explicacio: |-
+      La proporcionalitat exigeix adequar la informació sol·licitada als resultats que es persegueixen. Demanar moltes més variables de les necessàries augmenta la càrrega dels informants sense justificació.
+
+      L'especialitat es refereix a l'ús que es fa de les dades, no a la quantitat que se'n demana. El secret i la imparcialitat no es veuen afectats directament.
+    referencia: |-
+      LFEP
+    revisio: revisada
+
+  - id: E02-014
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Distribució de competències
+    enunciat: |-
+      L'INE vol elaborar una estadística per a finalitats estatals amb dades recollides només a Catalunya. La Generalitat al·lega que, com que té competència exclusiva sobre l'estadística del seu interès, l'Estat no hi pot actuar.
+
+      Quina valoració és correcta?
+    opcions:
+      - |-
+        L'al·legació és correcta: l'Estat només pot elaborar estadístiques que abastin més d'una comunitat autònoma.
+      - |-
+        L'al·legació és correcta en part: l'INE hi pot actuar, però el treball de camp l'ha de fer l'Idescat.
+      - |-
+        L'al·legació no és correcta: el criteri és la finalitat estatal, no el territori on es recullen les dades.
+      - |-
+        L'al·legació no és correcta, però l'INE necessita un conveni previ amb la Generalitat per recollir-hi dades.
+    correcta: C
+    explicacio: |-
+      L'article 149.1.31 de la Constitució atribueix a l'Estat la competència exclusiva sobre l'estadística per a finalitats estatals. El criteri determinant és la finalitat, no el territori on es recullen les dades.
+
+      Una estadística estatal pot referir-se exclusivament a un territori concret. L'INE no necessita el consentiment ni un conveni previ de la comunitat autònoma; els convenis són instruments de cooperació voluntaris (per exemple, perquè l'Idescat faci el treball de camp), no un requisit.
+    referencia: |-
+      Constitució, art. 149.1.31
+    revisio: revisada
+
+  - id: E02-015
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contingut de la LFEP
+    enunciat: |-
+      Quina d'aquestes matèries NO regula la Llei 12/1989, de la funció estadística pública?
+    opcions:
+      - |-
+        L'organització dels serveis estadístics estatals.
+      - |-
+        El règim d'infraccions i sancions.
+      - |-
+        Les relacions amb les comunitats autònomes i amb els organismes europeus i internacionals.
+      - |-
+        L'organització del sistema estadístic propi de cada comunitat autònoma.
+    correcta: D
+    explicacio: |-
+      La LFEP regula la planificació i l'elaboració de les estadístiques per a finalitats estatals, l'organització dels serveis estatals, l'obtenció de dades i el secret estadístic, la difusió, les relacions amb les comunitats autònomes, les entitats locals i els organismes europeus i internacionals, i les infraccions i sancions.
+
+      Els sistemes estadístics autonòmics es regulen per la normativa de cada comunitat. A Catalunya, per la Llei 23/1998.
+    referencia: |-
+      LFEP
+    revisio: revisada
+
+  - id: E02-016
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Producció descentralitzada
+    enunciat: |-
+      A més de l'INE i dels serveis estadístics dels ministeris, quin organisme produeix estadístiques estatals, especialment financeres i del sector exterior?
+    opcions:
+      - |-
+        El Consell Superior d'Estadística.
+      - |-
+        El Banc d'Espanya.
+      - |-
+        El Comitè Interterritorial d'Estadística.
+      - |-
+        Eurostat.
+    correcta: B
+    explicacio: |-
+      El sistema estatal no es redueix a l'INE: hi intervenen els serveis estadístics dels ministeris i altres productors amb funcions específiques, com el Banc d'Espanya, especialment en estadístiques financeres i del sector exterior.
+
+      El CSE i el CITE són òrgans col·legiats, de participació social i de cooperació territorial. Eurostat és l'oficina estadística de la Unió Europea.
+    referencia: |-
+      LFEP
+    revisio: revisada
+
+  - id: E02-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Naturalesa de l'INE
+    enunciat: |-
+      Quina és la naturalesa jurídica de l'Institut Nacional d'Estadística?
+    opcions:
+      - |-
+        Organisme autònom amb personalitat jurídica i patrimoni propis, adscrit al ministeri competent en economia.
+      - |-
+        Òrgan sense personalitat jurídica integrat a la Presidència del Govern.
+      - |-
+        Autoritat administrativa independent vinculada a les Corts Generals.
+      - |-
+        Entitat pública empresarial sotmesa al dret privat.
+    correcta: A
+    explicacio: |-
+      L'INE és un organisme autònom, amb personalitat jurídica i patrimoni propis, adscrit al ministeri competent en economia.
+
+      Aquesta adscripció administrativa ha de ser compatible amb la independència de les decisions estadístiques professionals.
+    referencia: |-
+      Estatut de l'INE (RD 803/2022)
+    revisio: revisada
+
+  - id: E02-018
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estatut de l'INE
+    enunciat: |-
+      Quina norma aprova l'Estatut vigent de l'Institut Nacional d'Estadística?
+    opcions:
+      - |-
+        El Reial decret 1225/2024, modificat pel Reial decret 55/2026.
+      - |-
+        El Reial decret 508/2001, modificat pel Reial decret 965/2025.
+      - |-
+        El Reial decret 803/2022, modificat pel Reial decret 965/2025.
+      - |-
+        El Reial decret 803/2022, modificat pel Reial decret 1225/2024.
+    correcta: C
+    explicacio: |-
+      L'Estatut de l'INE s'aprova pel Reial decret 803/2022, modificat pel Reial decret 965/2025. El Reial decret 508/2001 aprovava l'Estatut anterior.
+
+      El RD 1225/2024 aprova el Pla estadístic nacional 2025–2028, i el RD 55/2026, el programa anual 2026.
+    referencia: |-
+      RD 803/2022; RD 965/2025
+    revisio: revisada
+
+  - id: E02-019
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Funcions de l'INE
+    enunciat: |-
+      Quina d'aquestes funcions NO correspon a l'INE?
+    opcions:
+      - |-
+        Preparar l'avantprojecte del Pla estadístic nacional amb els altres serveis estadístics.
+      - |-
+        Aprovar el Pla estadístic nacional.
+      - |-
+        Proposar normes comunes sobre conceptes, unitats, classificacions i codis.
+      - |-
+        Actuar com a interlocutor nacional davant Eurostat.
+    correcta: B
+    explicacio: |-
+      L'INE prepara l'avantprojecte del Pla estadístic nacional, però l'aprovació correspon al Govern, per reial decret.
+
+      Les altres opcions són funcions de l'INE, juntament amb elaborar les estadístiques que té encomanades, coordinar l'activitat estadística estatal i difondre'n els resultats.
+    referencia: |-
+      Estatut de l'INE; LFEP
+    revisio: revisada
+
+  - id: E02-020
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Independència professional de l'INE
+    enunciat: |-
+      El ministeri al qual està adscrit l'INE vol revisar i aprovar la metodologia d'un indicador abans que es publiqui, perquè preveu que els resultats seran desfavorables.
+
+      Quina valoració és adequada?
+    opcions:
+      - |-
+        És correcte, perquè l'adscripció comporta la supervisió ministerial de les metodologies.
+      - |-
+        És correcte si la revisió es limita a la metodologia i no n'altera el calendari de difusió.
+      - |-
+        No és correcte, perquè la metodologia l'ha d'aprovar el Consell Superior d'Estadística.
+      - |-
+        No és correcte: l'adscripció ha de ser compatible amb la independència professional de l'INE.
+    correcta: D
+    explicacio: |-
+      L'INE està adscrit al ministeri competent en economia, però aquesta adscripció ha de ser compatible amb la independència de les decisions estadístiques professionals.
+
+      Les decisions sobre metodologia i difusió són professionals. Condicionar-les als resultats previstos vulneraria la independència professional i la imparcialitat que exigeix la LFEP. El Consell Superior d'Estadística és un òrgan consultiu: dictamina projectes, però no aprova metodologies.
+    referencia: |-
+      LFEP; Estatut de l'INE
+    revisio: revisada
+
+  - id: E02-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Consell Superior d'Estadística
+    enunciat: |-
+      Quin òrgan dictamina preceptivament els projectes d'estadístiques estatals i l'avantprojecte del Pla estadístic nacional?
+    opcions:
+      - |-
+        El Consell Superior d'Estadística.
+      - |-
+        La Comissió Interministerial d'Estadística.
+      - |-
+        El Comitè Interterritorial d'Estadística.
+      - |-
+        El Comitè del Sistema Estadístic Europeu.
+    correcta: A
+    explicacio: |-
+      El Consell Superior d'Estadística (CSE) és l'òrgan consultiu i de participació social d'informants, productors i usuaris. Hi participen administracions, organitzacions empresarials i sindicals i institucions socials i acadèmiques. Dictamina preceptivament els projectes d'estadístiques estatals i l'avantprojecte del Pla.
+
+      La CIME coordina els serveis estadístics estatals i el CITE, la cooperació amb les comunitats autònomes.
+    referencia: |-
+      LFEP
+    revisio: revisada
+
+  - id: E02-022
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dictamen preceptiu
+    enunciat: |-
+      En la tramitació d'un projecte d'estadística estatal, el Consell Superior d'Estadística emet un dictamen que en qüestiona alguns aspectes.
+
+      Quina afirmació és correcta?
+    opcions:
+      - |-
+        El dictamen és potestatiu i es podia ometre.
+      - |-
+        El dictamen és un tràmit obligatori, però ser preceptiu no el fa, per si sol, vinculant.
+      - |-
+        El dictamen és vinculant i impedeix continuar la tramitació.
+      - |-
+        El dictamen només té efectes si el ratifica el Comitè Interterritorial d'Estadística.
+    correcta: B
+    explicacio: |-
+      El CSE dictamina preceptivament els projectes d'estadístiques estatals. Un dictamen preceptiu és un tràmit obligatori, però això no significa, per si sol, que sigui vinculant.
+
+      Cal distingir, doncs, entre l'obligació de demanar el dictamen i l'obligació de seguir-lo.
+    referencia: |-
+      LFEP
+    revisio: revisada
+
+  - id: E02-023
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comitè Interterritorial d'Estadística
+    enunciat: |-
+      L'INE i diverses comunitats autònomes volen homogeneïtzar les classificacions que utilitzen en estadístiques de temàtica semblant. Quin òrgan col·legiat estatal té com a funció promoure aquesta coordinació?
+    opcions:
+      - |-
+        El Consell Superior d'Estadística.
+      - |-
+        La Comissió Interministerial d'Estadística.
+      - |-
+        El Comitè Consultiu Europeu d'Estadística.
+      - |-
+        El Comitè Interterritorial d'Estadística.
+    correcta: D
+    explicacio: |-
+      El Comitè Interterritorial d'Estadística (CITE) promou la coordinació, la cooperació i l'homogeneïtzació entre l'Estat i les comunitats autònomes.
+
+      La CIME coordina horitzontalment els serveis estadístics estatals, el CSE és l'òrgan de participació social i l'ESAC és un òrgan europeu que incorpora la perspectiva dels usuaris.
+    referencia: |-
+      LFEP
+    revisio: revisada
+
+  - id: E02-024
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Comissió Interministerial d'Estadística
+    enunciat: |-
+      Dos ministeris preparen estadístiques que se solapen parcialment. Quin òrgan s'encarrega de la coordinació horitzontal dels serveis estadístics estatals, especialment els dels ministeris?
+    opcions:
+      - |-
+        La Comissió Interministerial d'Estadística (CIME).
+      - |-
+        El Comitè Interterritorial d'Estadística (CITE).
+      - |-
+        El Consell Superior d'Estadística (CSE).
+      - |-
+        El Comitè Consultiu Europeu per a la Governança Estadística (ESGAB).
+    correcta: A
+    explicacio: |-
+      La CIME coordina horitzontalment els serveis estadístics estatals, especialment els dels ministeris.
+
+      El CITE s'ocupa de la cooperació territorial amb les comunitats autònomes i el CSE, de la participació social. L'ESGAB és un òrgan europeu que valora l'aplicació del Codi de bones pràctiques.
+    referencia: |-
+      LFEP
+    revisio: revisada
+
+  - id: E02-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Fonament jurídic del SEE
+    enunciat: |-
+      Quin precepte preveu l'elaboració de les estadístiques necessàries per a les activitats de la Unió Europea?
+    opcions:
+      - |-
+        L'article 16 del Tractat de funcionament de la Unió Europea.
+      - |-
+        L'article 338 del Tractat de funcionament de la Unió Europea.
+      - |-
+        L'article 89 del Reglament general de protecció de dades.
+      - |-
+        L'article 149.1.31 de la Constitució espanyola.
+    correcta: B
+    explicacio: |-
+      L'article 338 del TFUE és el fonament jurídic de l'estadística europea: preveu l'elaboració de les estadístiques necessàries per a les activitats de la Unió.
+
+      L'article 89 del RGPD tracta les garanties dels tractaments amb finalitats estadístiques, i l'article 149.1.31 de la Constitució, la competència estatal sobre estadística per a finalitats estatals.
+    referencia: |-
+      TFUE, art. 338
+    revisio: revisada
+
+  - id: E02-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Requisits de l'article 338 del TFUE
+    enunciat: |-
+      L'article 338 del TFUE fixa els criteris que ha de complir l'elaboració de les estadístiques de la Unió. Quin dels següents NO hi figura?
+    opcions:
+      - |-
+        La imparcialitat i la fiabilitat.
+      - |-
+        La independència científica i la relació cost-eficàcia.
+      - |-
+        La publicació de les microdades en format obert.
+      - |-
+        El secret estadístic i que no s'imposin càrregues excessives als operadors econòmics.
+    correcta: C
+    explicacio: |-
+      L'article 338 exigeix imparcialitat, fiabilitat, objectivitat, independència científica, relació cost-eficàcia i secret estadístic, i estableix que no s'han d'imposar càrregues excessives als operadors econòmics.
+
+      Publicar les microdades en format obert no hi figura i, de fet, xocaria amb el secret estadístic.
+    referencia: |-
+      TFUE, art. 338
+    revisio: revisada
+
+  - id: E02-027
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Naturalesa del Reglament 223/2009
+    enunciat: |-
+      Un Estat membre no ha aprovat cap norma interna que incorpori el Reglament (CE) 223/2009, relatiu a l'estadística europea. Quina conseqüència té?
+    opcions:
+      - |-
+        El Reglament no s'hi aplica fins que no es transposi.
+      - |-
+        El Reglament només obliga Eurostat, no els instituts nacionals.
+      - |-
+        L'Estat té dos anys per aprovar una llei de transposició.
+      - |-
+        Cap: com a reglament, és obligatori i directament aplicable i no necessita transposició.
+    correcta: D
+    explicacio: |-
+      El Reglament (CE) 223/2009 és la norma general de l'estadística europea. Com a reglament, és obligatori i directament aplicable als Estats membres: no necessita una transposició com les directives.
+
+      Es complementa amb reglaments sectorials sobre àmbits estadístics concrets.
+    referencia: |-
+      Reglament (CE) 223/2009
+    revisio: revisada
+
+  - id: E02-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reformes del Reglament 223/2009
+    enunciat: |-
+      Quins reglaments han modificat especialment el Reglament (CE) 223/2009, relatiu a l'estadística europea?
+    opcions:
+      - |-
+        Els reglaments (UE) 2016/679 i 2022/868.
+      - |-
+        Els reglaments (UE) 2015/759 i 2024/3018.
+      - |-
+        Els reglaments (UE) 2021/690 i 2023/2854.
+      - |-
+        Els reglaments (UE) 2023/138 i 2023/2854.
+    correcta: B
+    explicacio: |-
+      El Reglament 223/2009 s'ha modificat especialment pel Reglament (UE) 2015/759 (reforma de 2015, que va reforçar la independència professional i la coordinació dels instituts nacionals) i pel Reglament (UE) 2024/3018 (reforma de 2024, que l'adapta a noves fonts i necessitats).
+
+      Els altres són el RGPD (2016/679), el DGA (2022/868), el Programa per al mercat únic (2021/690), el Data Act (2023/2854) i el reglament d'execució de dades d'alt valor (2023/138).
+    referencia: |-
+      Reglaments (UE) 2015/759 i 2024/3018
+    revisio: revisada
+
+  - id: E02-029
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interlocutor únic davant Eurostat
+    enunciat: |-
+      Un ministeri elabora una estadística que forma part de les estadístiques europees. Quin paper té l'INE respecte d'aquesta operació?
+    opcions:
+      - |-
+        Coordina en l'àmbit nacional les autoritats que intervenen en l'estadística europea i és l'interlocutor únic davant Eurostat.
+      - |-
+        Valida les dades del ministeri, però el ministeri és l'interlocutor davant Eurostat per a les operacions que elabora.
+      - |-
+        N'ha d'assumir la producció, perquè les estadístiques europees les han d'elaborar els instituts nacionals.
+      - |-
+        És l'interlocutor davant Eurostat, però no té funcions de coordinació sobre les altres autoritats nacionals.
+    correcta: A
+    explicacio: |-
+      Cada Estat membre designa un institut nacional que coordina, en l'àmbit nacional, el desenvolupament, l'elaboració i la difusió de les estadístiques europees, i actua com a interlocutor únic davant Eurostat. A Espanya és l'INE.
+
+      Aquesta funció no implica que l'INE produeixi totes les dades: coordina les altres autoritats nacionals que hi intervenen, com els ministeris.
+    referencia: |-
+      Reglament (CE) 223/2009, arts. 4–12
+    revisio: revisada
+
+  - id: E02-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Òrgans europeus de governança
+    enunciat: |-
+      Quin òrgan aporta una valoració independent de l'aplicació del Codi de bones pràctiques de les estadístiques europees?
+    opcions:
+      - |-
+        El Comitè del Sistema Estadístic Europeu.
+      - |-
+        El Comitè Consultiu Europeu d'Estadística (ESAC).
+      - |-
+        El Comitè Consultiu Europeu per a la Governança Estadística (ESGAB).
+      - |-
+        El Comitè Europeu d'Innovació en matèria de Dades.
+    correcta: C
+    explicacio: |-
+      L'ESGAB aporta una valoració independent de l'aplicació del Codi de bones pràctiques.
+
+      El Comitè del SEE reuneix les autoritats estadístiques nacionals sota la presidència de la Comissió. L'ESAC incorpora la perspectiva dels usuaris, els informants i altres parts interessades. El Comitè Europeu d'Innovació en matèria de Dades el crea el DGA.
+    referencia: |-
+      Reglament (CE) 223/2009
+    revisio: revisada
+
+  - id: E02-031
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Comitè del SEE
+    enunciat: |-
+      Quin òrgan reuneix les autoritats estadístiques nacionals sota la presidència de la Comissió, mitjançant Eurostat, i intervé en la programació, les prioritats i les mesures estadístiques?
+    opcions:
+      - |-
+        El Comitè Consultiu Europeu d'Estadística (ESAC).
+      - |-
+        El Comitè del Sistema Estadístic Europeu.
+      - |-
+        El Comitè Consultiu Europeu per a la Governança Estadística (ESGAB).
+      - |-
+        El Consell de Governs del Banc Central Europeu.
+    correcta: B
+    explicacio: |-
+      El Comitè del SEE reuneix les autoritats estadístiques nacionals sota la presidència de la Comissió, mitjançant Eurostat. Orienta la cooperació del sistema i intervé en la programació, les prioritats i les mesures estadístiques.
+
+      L'ESAC representa la perspectiva dels usuaris i els informants, i l'ESGAB valora de manera independent l'aplicació del Codi. El BCE forma part d'un sistema diferent, el SEBC.
+    referencia: |-
+      Reglament (CE) 223/2009
+    revisio: revisada
+
+  - id: E02-032
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      SEE i Sistema Europeu de Bancs Centrals
+    enunciat: |-
+      L'institut nacional d'estadística i el banc central d'un país elaboren estadístiques financeres que se solapen parcialment. Quina afirmació és adequada?
+    opcions:
+      - |-
+        El Sistema Europeu de Bancs Centrals forma part del SEE i depèn d'Eurostat.
+      - |-
+        Són sistemes diferents que cooperen estretament i s'han de coordinar per evitar duplicitats i garantir la coherència.
+      - |-
+        El banc central ha de deixar de produir estadístiques, perquè és una competència exclusiva del SEE.
+      - |-
+        Cadascun pot actuar sense coordinació, perquè pertanyen a sistemes diferents.
+    correcta: B
+    explicacio: |-
+      El Sistema Europeu de Bancs Centrals (SEBC), format pel Banc Central Europeu i els bancs centrals nacionals, també desenvolupa funcions estadístiques.
+
+      El SEE i el SEBC són sistemes diferents, però cooperen estretament, especialment en estadístiques econòmiques, financeres i monetàries. Cal coordinar-los per evitar duplicitats i garantir la coherència.
+    referencia: |-
+      Reglament (CE) 223/2009
+    revisio: revisada
+
+  - id: E02-033
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reforma de 2024 i dades privades
+    enunciat: |-
+      Una autoritat estadística vol obtenir dades d'una empresa de telecomunicacions per elaborar una estadística europea. Al·lega que la reforma de 2024 del Reglament 223/2009 li permet accedir a qualsevol dada empresarial.
+
+      Quina valoració és correcta?
+    opcions:
+      - |-
+        És correcta: la reforma permet a les autoritats estadístiques exigir qualsevol dada empresarial necessària.
+      - |-
+        És incorrecta: la reforma només regula l'accés a dades administratives, no a dades de titulars privats.
+      - |-
+        És correcta, sempre que l'empresa rebi una compensació pel cost de facilitar les dades.
+      - |-
+        És incorrecta: la reforma regula l'accés a determinades dades privades, amb requisits, procediments i garanties.
+    correcta: D
+    explicacio: |-
+      La reforma de 2024 regula l'accés a determinades dades en poder de titulars privats per elaborar estadístiques europees. També reforça l'aprofitament de dades administratives, preveu mesures estadístiques urgents davant crisis i reforça el paper de les autoritats estadístiques en la governança de dades.
+
+      Aquest accés està subjecte a requisits, procediments i garanties. No és una autorització general per accedir a qualsevol dada empresarial.
+    referencia: |-
+      Reglament (UE) 2024/3018
+    revisio: revisada
+
+  - id: E02-034
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Contingut del Pla estadístic nacional
+    enunciat: |-
+      Per a cada operació estadística, el Pla estadístic nacional ha de concretar diversos aspectes essencials. Quin dels següents NO n'és un?
+    opcions:
+      - |-
+        La població o el col·lectiu de referència.
+      - |-
+        L'àmbit territorial.
+      - |-
+        El calendari concret de difusió dels resultats.
+      - |-
+        L'estimació dels recursos pressupostaris.
+    correcta: C
+    explicacio: |-
+      Per a cada operació, el PEN concreta les finalitats i el contingut general, els organismes que hi intervenen, la població o el col·lectiu de referència, l'àmbit territorial i l'estimació dels recursos pressupostaris.
+
+      La concreció dels treballs de cada any, amb els responsables, els recursos i la difusió dels resultats, correspon al programa anual.
+    referencia: |-
+      LFEP, arts. 7–11
+    revisio: revisada
+
+  - id: E02-035
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pla estadístic nacional vigent
+    enunciat: |-
+      L'octubre de 2026, quin Pla estadístic nacional és vigent i quina norma l'aprova?
+    opcions:
+      - |-
+        El PEN 2025–2028, aprovat pel Reial decret 1225/2024, de 3 de desembre.
+      - |-
+        El PEN 2021–2024, prorrogat fins que s'aprovi el següent.
+      - |-
+        El PEN 2025–2028, aprovat pel Reial decret 55/2026, de 3 de febrer.
+      - |-
+        El PEN 2026–2029, aprovat per una llei de les Corts Generals.
+    correcta: A
+    explicacio: |-
+      El Pla vigent és el PEN 2025–2028, aprovat pel Reial decret 1225/2024, de 3 de desembre. Com tots els PEN, s'aprova per reial decret i té una vigència de quatre anys.
+
+      El Reial decret 55/2026, de 3 de febrer, aprova el programa anual 2026, no el Pla.
+    referencia: |-
+      RD 1225/2024
+    revisio: revisada
+
+  - id: E02-036
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Programa anual 2026
+    enunciat: |-
+      Un tècnic vol saber quins treballs estadístics estatals concrets es faran durant el 2026, qui en serà responsable i amb quins recursos. Quina norma ha de consultar principalment?
+    opcions:
+      - |-
+        El Reial decret 1225/2024, que aprova el PEN 2025–2028.
+      - |-
+        La Llei 12/1989, de la funció estadística pública.
+      - |-
+        El Reial decret 55/2026, que aprova el programa anual 2026.
+      - |-
+        El Reglament (UE) 2021/690.
+    correcta: C
+    explicacio: |-
+      Els programes anuals, aprovats per reial decret, concreten els treballs que es faran durant l'any, els responsables, els recursos previstos i la difusió dels resultats. El del 2026 s'aprova pel RD 55/2026, de 3 de febrer.
+
+      El PEN fixa el marc del quadrienni, i el programa anual en concreta l'execució.
+    referencia: |-
+      RD 55/2026
+    revisio: revisada
+
+  - id: E02-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dades especialment protegides
+    enunciat: |-
+      Una enquesta inclosa al Pla estadístic nacional té una pregunta sobre les conviccions religioses de les persones enquestades. Quin règim de resposta s'aplica a aquesta pregunta?
+    opcions:
+      - |-
+        Obligatori, perquè l'operació forma part del PEN.
+      - |-
+        Estrictament voluntari, amb consentiment exprés.
+      - |-
+        Obligatori, però només per a les persones majors d'edat.
+      - |-
+        Voluntari, però la negativa s'ha de justificar per escrit.
+    correcta: B
+    explicacio: |-
+      Les dades de les estadístiques incloses al PEN s'exigeixen amb caràcter obligatori, amb les excepcions previstes legalment.
+
+      Una d'aquestes excepcions: la LFEP estableix que és estrictament voluntària, amb consentiment exprés, l'aportació de dades que poden revelar circumstàncies íntimes, com l'origen ètnic, les opinions polítiques o les conviccions religioses o ideològiques.
+    referencia: |-
+      LFEP
+    revisio: revisada
+
+  - id: E02-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Programa estadístic europeu
+    enunciat: |-
+      En el període 2021–2027, en quin marc s'integra la programació de l'estadística europea?
+    opcions:
+      - |-
+        En el Programa per al mercat únic, aprovat pel Reglament (UE) 2021/690.
+      - |-
+        En un programa estadístic que aprova cada Estat membre.
+      - |-
+        En el Reglament (UE) 2024/3018.
+      - |-
+        En l'Estratègia europea de dades de 2020.
+    correcta: A
+    explicacio: |-
+      Per al període 2021–2027, la programació estadística europea s'integra en el Programa per al mercat únic, aprovat pel Reglament (UE) 2021/690. Es desenvolupa mitjançant programes de treball i decisions de finançament anuals.
+
+      El Reglament 2024/3018 modifica el Reglament 223/2009, i l'Estratègia europea de dades és una orientació política.
+    referencia: |-
+      Reglament (UE) 2021/690
+    revisio: revisada
+
+  - id: E02-039
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Programació i legislació sectorial
+    enunciat: |-
+      Un reglament europeu fixa, per a una estadística empresarial, les variables que s'han de recollir, la periodicitat, els requisits de qualitat i els terminis de transmissió a Eurostat. Com es qualifica aquest instrument?
+    opcions:
+      - |-
+        Com a programació estadística europea.
+      - |-
+        Com a programa de treball anual d'Eurostat.
+      - |-
+        Com a legislació estadística sectorial.
+      - |-
+        Com a part de l'estratègia europea de dades.
+    correcta: C
+    explicacio: |-
+      La **programació** ordena objectius, prioritats i recursos. La **legislació estadística sectorial** fixa obligacions concretes sobre dades, variables, periodicitat, qualitat i terminis de transmissió.
+
+      Una obligació d'aquest tipus requereix organitzar la producció nacional necessària per complir-la.
+    referencia: |-
+      Reglament (CE) 223/2009, arts. 13–17
+    revisio: revisada
+
+  - id: E02-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Intercanvi de dades entre administracions
+    enunciat: |-
+      Una comunitat autònoma demana a un ministeri dades que aquest té, per elaborar una estadística autonòmica. Què cal fer d'acord amb el marc de cooperació?
+    opcions:
+      - |-
+        Formalitzar un conveni amb el ministeri, que és requisit imprescindible per a qualsevol cessió de dades.
+      - |-
+        Obtenir el dictamen preceptiu del Consell Superior d'Estadística sobre la sol·licitud de dades.
+      - |-
+        Incloure l'estadística autonòmica al Pla estadístic nacional perquè les dades es puguin cedir.
+      - |-
+        Identificar l'estadística destinatària, les finalitats i la norma que la regula, i complir les regles de secret.
+    correcta: D
+    explicacio: |-
+      La LFEP preveu que les administracions facilitin informació per elaborar estadístiques estatals o autonòmiques, en les condicions i amb les excepcions legals.
+
+      Cal identificar l'estadística destinatària, les seves finalitats i la norma que la regula. Si hi ha dades confidencials, també s'han de complir les regles sobre secret estadístic i comunicació de dades. Un conveni pot ser útil, però no és un requisit general, i el CSE dictamina projectes estatals, no peticions de dades.
+    referencia: |-
+      LFEP, arts. 40–46
+    revisio: revisada
+
+  - id: E02-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Convenis entre administracions
+    enunciat: |-
+      L'INE i l'Idescat volen que l'Idescat faci el treball de camp d'una operació estatal a Catalunya, amb una participació financera de l'INE. Quin instrument és adequat?
+    opcions:
+      - |-
+        Un conveni que concreti la recollida, el tractament i la difusió, els terminis i la participació financera.
+      - |-
+        Una ordre ministerial que encarregui el treball a l'Idescat i en fixi la compensació econòmica.
+      - |-
+        Un dictamen del Comitè Interterritorial d'Estadística que assigni l'execució a l'Idescat.
+      - |-
+        Un acord del Consell Superior d'Estadística que n'aprovi la delegació a l'Idescat.
+    correcta: A
+    explicacio: |-
+      Els convenis entre administracions poden concretar la recollida, el tractament i la difusió, els terminis i la participació financera. També permeten que una administració executi treballs estadístics per encàrrec d'una altra.
+
+      Un ministeri no pot imposar el treball a una administració autonòmica per ordre, i ni el CITE ni el CSE assignen l'execució de les operacions.
+    referencia: |-
+      LFEP, arts. 40–46
+    revisio: revisada
+
+  - id: E02-042
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Estratègia europea de dades
+    enunciat: |-
+      Quin és l'objectiu principal de l'Estratègia europea de dades de 2020?
+    opcions:
+      - |-
+        Centralitzar totes les dades públiques europees en una sola base gestionada per Eurostat.
+      - |-
+        Substituir el RGPD per un règim únic de dades.
+      - |-
+        Crear un mercat únic de dades que en faciliti la circulació i la utilització entre països i sectors, respectant els drets de les persones.
+      - |-
+        Prohibir que les empreses reutilitzin dades del sector públic.
+    correcta: C
+    explicacio: |-
+      L'Estratègia europea de dades de 2020 vol crear un mercat únic de dades: facilitar-ne la circulació i la utilització entre països i sectors, respectant els drets de les persones i els interessos legítims de les organitzacions.
+
+      Busca augmentar la disponibilitat de dades per a la recerca, la innovació, els serveis públics i la presa de decisions.
+    referencia: |-
+      COM(2020) 66 final
+    revisio: revisada
+
+  - id: E02-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Data Union Strategy
+    enunciat: |-
+      Quina afirmació sobre la *Data Union Strategy* de 2025 és correcta?
+    opcions:
+      - |-
+        Té força normativa directa i desplega el Data Act en matèria d'intel·ligència artificial.
+      - |-
+        Continua l'orientació de 2020 i posa l'accent en les dades per a la IA, la simplificació del marc i els fluxos internacionals.
+      - |-
+        Deroga l'Estratègia de dades de 2020 i la substitueix per un enfocament centrat en la sobirania de dades.
+      - |-
+        Continua l'orientació de 2020, però té força normativa directa pel que fa als fluxos internacionals de dades.
+    correcta: B
+    explicacio: |-
+      La *Data Union Strategy* de 2025 continua l'orientació de l'estratègia de 2020 i posa l'accent en l'accés a dades de qualitat per a la intel·ligència artificial, la simplificació del marc de dades i els fluxos internacionals.
+
+      Les estratègies són orientacions polítiques, sense força normativa directa: les obligacions jurídiques concretes deriven de les normes que les desenvolupen.
+    referencia: |-
+      COM(2025) 835 final
+    revisio: revisada
+
+  - id: E02-044
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Governança i gestió de la dada
+    enunciat: |-
+      En un organisme, un comitè decideix qui pot accedir a cada conjunt de dades, per a quins usos i amb quins criteris de qualitat. Un equip tècnic fa cada dia les càrregues, les còpies de seguretat i les validacions d'acord amb aquestes regles.
+
+      Quina distinció descriu millor aquests dos nivells?
+    opcions:
+      - |-
+        El comitè fa gestió de la dada, i l'equip tècnic en fa la governança.
+      - |-
+        Tots dos fan governança, perquè tots dos apliquen criteris de qualitat.
+      - |-
+        El comitè fa interoperabilitat organitzativa, i l'equip tècnic, interoperabilitat tècnica.
+      - |-
+        El comitè fa governança (decisions i responsabilitats), i l'equip tècnic, gestió de les dades.
+    correcta: D
+    explicacio: |-
+      La governança és el conjunt de responsabilitats, regles i processos que determina qui decideix sobre les dades, qui les gestiona, qui hi accedeix, per a què es poden utilitzar i com se'n controla la qualitat.
+
+      La gestió executa les operacions quotidianes (càrregues, còpies, validacions) d'acord amb aquest marc. Aplicar criteris de qualitat no converteix l'equip tècnic en òrgan de governança.
+    referencia: |-
+      Governança de la dada
+    revisio: revisada
+
+  - id: E02-045
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interoperabilitat jurídica
+    enunciat: |-
+      Dues administracions utilitzen els mateixos formats i definicions per a un conjunt de dades, i els seus sistemes es comuniquen sense problemes. Tanmateix, no hi ha cap base legal que permeti a l'administració receptora utilitzar aquestes dades.
+
+      Quina dimensió de la interoperabilitat falla?
+    opcions:
+      - |-
+        La tècnica.
+      - |-
+        La semàntica.
+      - |-
+        La jurídica.
+      - |-
+        Cap: si els sistemes es comuniquen, la interoperabilitat és completa.
+    correcta: C
+    explicacio: |-
+      La interoperabilitat no és només tècnica: també requereix compatibilitat semàntica, organitzativa i jurídica.
+
+      Compartir un fitxer no és suficient si no coincideixen les definicions o si no hi ha una base legal per utilitzar-lo. Aquí la dimensió tècnica i la semàntica funcionen, però falla la jurídica.
+    referencia: |-
+      Interoperabilitat
+    revisio: revisada
+
+  - id: E02-046
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Altruisme de dades
+    enunciat: |-
+      Segons el Reglament de governança de dades (DGA), què és l'altruisme de dades?
+    opcions:
+      - |-
+        La venda de dades a preu de mercat a organismes públics.
+      - |-
+        L'obligació de les empreses de cedir dades a l'Administració en situacions d'emergència.
+      - |-
+        La publicació obligatòria de les dades del sector públic com a dades obertes.
+      - |-
+        Posar dades voluntàriament a disposició per a objectius d'interès general, sense recompensa més enllà de la compensació de costos admesa.
+    correcta: D
+    explicacio: |-
+      L'altruisme de dades consisteix a posar dades voluntàriament a disposició per a objectius d'interès general, sense recompensa més enllà de la compensació de costos admesa.
+
+      És un dels mecanismes de confiança del DGA (Reglament (UE) 2022/868), juntament amb la reutilització de determinades dades protegides del sector públic i els serveis d'intermediació.
+    referencia: |-
+      Reglament (UE) 2022/868
+    revisio: revisada
+
+  - id: E02-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Data Act
+    enunciat: |-
+      Un organisme públic necessita dades que té una empresa privada per respondre a una situació de necessitat excepcional. Quina norma europea regula aquest accés, en els supòsits que preveu?
+    opcions:
+      - |-
+        El Reglament (UE) 2023/2854 (Data Act).
+      - |-
+        El Reglament (UE) 2022/868 (DGA).
+      - |-
+        La Directiva (UE) 2019/1024.
+      - |-
+        El Reglament d'execució (UE) 2023/138.
+    correcta: A
+    explicacio: |-
+      El Data Act regula l'accés d'organismes públics a dades privades quan hi ha una necessitat excepcional, en els supòsits regulats. També regula l'accés dels usuaris a les dades de productes connectats, l'intercanvi entre empreses, les clàusules abusives i el canvi de proveïdor de serveis al núvol.
+
+      El DGA organitza mecanismes de confiança per compartir dades. La Directiva 2019/1024 regula les dades obertes, i el Reglament 2023/138, les dades d'alt valor.
+    referencia: |-
+      Reglament (UE) 2023/2854
+    revisio: revisada
+
+  - id: E02-048
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dades d'alt valor
+    enunciat: |-
+      Quina d'aquestes categories NO és una de les sis categories de conjunts de dades d'alt valor del Reglament d'execució (UE) 2023/138?
+    opcions:
+      - |-
+        Meteorologia.
+      - |-
+        Mobilitat.
+      - |-
+        Societats i propietat de societats.
+      - |-
+        Dades de salut.
+    correcta: D
+    explicacio: |-
+      Les sis categories són: dades geoespacials; observació de la Terra i medi ambient; meteorologia; estadístiques; societats i propietat de societats, i mobilitat.
+
+      La salut és un dels sectors dels espais comuns europeus de dades, però no és una categoria de dades d'alt valor.
+    referencia: |-
+      Reglament d'execució (UE) 2023/138
+    revisio: revisada
+
+  - id: E02-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dades d'alt valor i secret estadístic
+    enunciat: |-
+      Un usuari argumenta que, com que les estadístiques són una categoria de dades d'alt valor, l'institut d'estadística ha de publicar gratuïtament i mitjançant una API les microdades individuals de les seves enquestes.
+
+      Quina valoració és correcta?
+    opcions:
+      - |-
+        És correcta: la categoria d'alt valor obliga a oferir gratuïtament i per API qualsevol dada de l'institut.
+      - |-
+        És correcta si l'usuari acredita que destinarà les microdades a recerca científica.
+      - |-
+        És incorrecta: les dades d'alt valor s'han d'oferir gratuïtament, però no cal fer-ho mitjançant una API.
+      - |-
+        És incorrecta: l'obertura de dades d'alt valor ha de ser compatible amb el secret estadístic i no obre les microdades.
+    correcta: D
+    explicacio: |-
+      Per als conjunts d'alt valor es preveu la disponibilitat gratuïta, amb les excepcions legals, en formats llegibles per màquina, mitjançant API i, quan correspon, per descàrrega massiva.
+
+      Aquesta regulació no converteix les microdades confidencials en informació de lliure accés: l'obertura s'ha de compatibilitzar amb el secret estadístic i la protecció de dades. L'accés científic a microdades té un règim propi, amb garanties.
+    referencia: |-
+      Reglament d'execució (UE) 2023/138
+    revisio: revisada
+
+  - id: E02-050
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      RGPD i finalitat estadística
+    enunciat: |-
+      Un organisme vol tractar dades personals d'un registre per elaborar una estadística i considera que, com que la finalitat és estadística, no cal aplicar el RGPD. Quina valoració és correcta?
+    opcions:
+      - |-
+        És correcta: el RGPD no s'aplica als tractaments amb finalitat estadística d'interès públic.
+      - |-
+        És incorrecta en part: el RGPD s'aplica, però la finalitat estadística exclou el principi de minimització.
+      - |-
+        És incorrecta: el RGPD s'aplica, cal base jurídica i minimització, i l'article 89 exigeix garanties adequades.
+      - |-
+        És incorrecta: el RGPD s'aplica, però n'hi ha prou amb la LOPDGDD, sense garanties específiques.
+    correcta: C
+    explicacio: |-
+      El RGPD continua essent aplicable quan hi ha tractament de dades personals. A Espanya, es complementa amb la Llei orgànica 3/2018.
+
+      La finalitat estadística no elimina la necessitat d'una base jurídica, la minimització de dades ni les garanties de seguretat. L'article 89 del RGPD exigeix garanties adequades per als tractaments estadístics, científics i d'arxiu d'interès públic.
+    referencia: |-
+      RGPD, art. 89; LO 3/2018
+    revisio: revisada

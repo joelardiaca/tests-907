@@ -1,0 +1,314 @@
+# E20 · Intervals de confiança · importat de preguntes_especific_17_33.tex
+tema: 20
+part: especific
+bloc: E2
+titol: |-
+  Intervals de confiança
+preguntes:
+  - id: E20-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació del nivell de confiança
+    origen: |-
+      apunts: q:especifica20-interpretacio
+    enunciat: |-
+      Quina és la interpretació freqüentista correcta d'un procediment amb cobertura exacta del 95%?
+    opcions:
+      - |-
+        El paràmetre té una probabilitat del 95% de pertànyer a l'interval ja observat.
+      - |-
+        La probabilitat que una nova observació caigui dins de l'interval és del 95%.
+      - |-
+        El 95% de les observacions de la població queda dins de cada interval.
+      - |-
+        A llarg termini, el 95% dels intervals construïts en mostres repetides contindria el paràmetre.
+    correcta: D
+    explicacio: |-
+      La cobertura descriu el comportament del procediment en mostres repetides: el 95% dels intervals contindria el paràmetre fix. No és una probabilitat sobre el paràmetre un cop observat l'interval, ni sobre les observacions individuals de la població.
+    revisio: pendent
+
+  - id: E20-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Quantitat pivotal
+    origen: |-
+      apunts: q:especifica20-pivot
+    enunciat: |-
+      Quina característica defineix una quantitat pivotal?
+    opcions:
+      - |-
+        És un estimador que coincideix amb el paràmetre en totes les mostres.
+      - |-
+        És una funció exclusivament de la mostra que sempre segueix una normal estàndard.
+      - |-
+        És una funció la distribució de la qual depèn només dels paràmetres desconeguts.
+      - |-
+        És una funció de la mostra i del paràmetre amb distribució independent dels paràmetres desconeguts.
+    correcta: D
+    explicacio: |-
+      Una quantitat pivotal pot dependre de la mostra i del paràmetre, però la seva distribució no depèn de paràmetres desconeguts. Per exemple,
+
+      \[ \frac{\bar X-\mu}{\sigma/\sqrt n}\sim N(0,1) \]
+
+      en una mostra i.i.d. normal.
+    revisio: pendent
+
+  - id: E20-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Cota unilateral de confiança
+    origen: |-
+      apunts: q:especifica20-unilateral
+    enunciat: |-
+      Per construir una cota inferior unilateral del 95% per a una mitjana normal amb variància coneguda, quin quantil normal s'utilitza?
+
+      Els quantils són de cua esquerra.
+    opcions:
+      - |-
+        $z_{0{,}99}$, perquè una cota unilateral requereix més confiança.
+      - |-
+        $z_{0{,}95}$, perquè tot l'error del 5% es situa en una cua.
+      - |-
+        $z_{0{,}975}$, perquè cal repartir un 2,5% a cada cua.
+      - |-
+        $z_{0{,}5}$, perquè només es calcula un dels extrems.
+    correcta: B
+    explicacio: |-
+      En una cota unilateral, tot l'error $\alpha=0{,}05$ es situa en una cua. La cota inferior és
+
+      \[ L=\bar X-z_{0{,}95}\frac{\sigma}{\sqrt n}. \]
+
+      Sota els supòsits indicats, $P_{\mu}(L\leq\mu)=0{,}95$. El quantil $z_{0{,}975}$ correspon a l'interval bilateral central del 95%.
+    revisio: pendent
+
+  - id: E20-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Confiança i amplada de l'interval
+    origen: |-
+      apunts: q:especifica20-amplada
+    enunciat: |-
+      Amb les mateixes dades i el mateix error estàndard, es passa d'un interval bilateral normal del 95% a un del 99%.
+
+      Què passa amb l'interval?
+    opcions:
+      - |-
+        Es fa més ample perquè augmenta el quantil crític.
+      - |-
+        Manté l'amplada i només canvia la interpretació.
+      - |-
+        Es fa més estret perquè augmenta la confiança.
+      - |-
+        Es desplaça cap a la dreta sense modificar l'amplada.
+    correcta: A
+    explicacio: |-
+      El marge d'error és el quantil crític multiplicat per l'error estàndard. Com que
+
+      \[ z_{0{,}995}>z_{0{,}975}, \]
+
+      l'interval del 99% és més ample. El centre continua sent la mateixa estimació puntual.
+    revisio: pendent
+
+  - id: E20-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Cobertura conjunta i Bonferroni
+    origen: |-
+      apunts: q:especifica20-bonferroni
+    enunciat: |-
+      Es volen estimar simultàniament quatre paràmetres amb una cobertura conjunta d'almenys el 95%.
+
+      Segons Bonferroni, quin nivell mínim ha de tenir cadascun dels quatre intervals?
+    opcions:
+      - |-
+        95%.
+      - |-
+        98,75%.
+      - |-
+        96,25%.
+      - |-
+        99,5%.
+    correcta: B
+    explicacio: |-
+      Bonferroni reparteix l'error total entre els quatre intervals:
+
+      \[ 1-\frac{\alpha}{q} =1-\frac{0{,}05}{4} =0{,}9875. \]
+
+      Cada interval ha de tenir un nivell d'almenys el 98,75%. Això garanteix una cobertura conjunta d'almenys el 95%, sense requerir independència.
+    revisio: pendent
+
+  - id: E20-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Mitjana amb variància coneguda
+    origen: |-
+      apunts: q:especifica20-mitjana-coneguda
+    enunciat: |-
+      Una mostra i.i.d. de grandària 100 prové d'una població normal amb desviació estàndard coneguda $\sigma=10$. La mitjana observada és 50.
+
+      Utilitzant $z_{0{,}975}=1{,}96$, quin és l'interval bilateral de confiança del 95% per a $\mu$?
+    opcions:
+      - |-
+        $[49;\ 51]$.
+      - |-
+        $[48{,}04;\ 51{,}96]$.
+      - |-
+        $[30{,}40;\ 69{,}60]$.
+      - |-
+        $[49{,}804;\ 50{,}196]$.
+    correcta: B
+    explicacio: |-
+      L'error estàndard és
+
+      \[ \frac{\sigma}{\sqrt n}=\frac{10}{\sqrt{100}}=1. \]
+
+      Per tant, l'interval és
+
+      \[ 50\pm1{,}96\cdot1 =[48{,}04;\ 51{,}96]. \]
+    revisio: pendent
+
+  - id: E20-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Mitjana amb variància desconeguda
+    origen: |-
+      apunts: q:especifica20-mitjana-desconeguda
+    enunciat: |-
+      Una mostra i.i.d. normal de grandària 9 té mitjana 20 i desviació estàndard mostral $S=6$, calculada a partir de la variància amb divisor $n-1$.
+
+      Utilitzant $t_{0{,}975,8}=2{,}306$, quin és l'interval bilateral del 95% per a $\mu$?
+
+      Arrodoneix els extrems a dos decimals.
+    opcions:
+      - |-
+        $[16{,}08;\ 23{,}92]$.
+      - |-
+        $[18{,}46;\ 21{,}54]$.
+      - |-
+        $[15{,}39;\ 24{,}61]$.
+      - |-
+        $[6{,}16;\ 33{,}84]$.
+    correcta: C
+    explicacio: |-
+      L'error estàndard estimat és
+
+      \[ \frac{S}{\sqrt n}=\frac6{\sqrt9}=2. \]
+
+      Amb $n-1=8$ graus de llibertat, el marge és
+
+      \[ 2{,}306\cdot2=4{,}612. \]
+
+      L'interval és $[15{,}388;\ 24{,}612]$, que arrodonit a dos decimals dona
+
+      \[ [15{,}39;\ 24{,}61]. \]
+    revisio: pendent
+
+  - id: E20-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interval per a la variància
+    origen: |-
+      apunts: q:especifica20-variancia
+    enunciat: |-
+      Una mostra i.i.d. normal de grandària 11 té variància mostral $S^2=4$, amb divisor $n-1$.
+
+      Denotem per $a$ i $b$ els quantils khi-quadrat de cua esquerra del 2,5% i del 97,5%, respectivament, amb 10 graus de llibertat.
+
+      Quin és l'interval bilateral del 95% per a $\sigma^2$?
+    opcions:
+      - |-
+        $\displaystyle \left[\frac{40}{b};\ \frac{40}{a}\right]$.
+      - |-
+        $\displaystyle \left[\frac4b;\ \frac4a\right]$.
+      - |-
+        $\displaystyle \left[\frac{44}{b};\ \frac{44}{a}\right]$.
+      - |-
+        $\displaystyle \left[\frac{40}{a};\ \frac{40}{b}\right]$.
+    correcta: A
+    explicacio: |-
+      El numerador és
+
+      \[ (n-1)S^2=10\cdot4=40. \]
+
+      El quantil més gran, $b$, dona la cota inferior; el més petit, $a$, dona la superior:
+
+      \[ \left[\frac{40}{b};\ \frac{40}{a}\right]. \]
+
+      Com que $a<b$, els extrems queden ordenats correctament.
+    revisio: pendent
+
+  - id: E20-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Determinació de la grandària mostral
+    origen: |-
+      apunts: q:especifica20-grandaria
+    enunciat: |-
+      Es vol estimar una mitjana normal amb desviació estàndard coneguda $\sigma=10$, confiança bilateral del 95% i semiamplada no superior a 2.
+
+      Utilitzant $z_{0{,}975}=1{,}96$, quina és la grandària mostral mínima?
+    opcions:
+      - |-
+        97.
+      - |-
+        385.
+      - |-
+        25.
+      - |-
+        96.
+    correcta: A
+    explicacio: |-
+      La fórmula de planificació exigeix
+
+      \[ n\geq\frac{z_{0{,}975}^2\sigma^2}{d^2} =\frac{1{,}96^2\cdot10^2}{2^2} =96{,}04. \]
+
+      Cal arrodonir cap amunt: la grandària mínima és 97. Amb 96 observacions no s'assoleix la semiamplada requerida.
+    revisio: pendent
+
+  - id: E20-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Planificació de la no-resposta
+    origen: |-
+      apunts: q:especifica20-noresposta
+    enunciat: |-
+      Un estudi necessita 300 respostes i preveu una taxa de resposta del 60%.
+
+      Quantes unitats s'haurien de seleccionar inicialment segons la fórmula orientativa d'ajust per no-resposta?
+    opcions:
+      - |-
+        180.
+      - |-
+        420.
+      - |-
+        500.
+      - |-
+        480.
+    correcta: C
+    explicacio: |-
+      La selecció inicial orientativa és
+
+      \[ n_{\text{inicial}} =\left\lceil\frac{300}{0{,}60}\right\rceil =500. \]
+
+      Amb aquesta selecció s'esperen $500\cdot0{,}60=300$ respostes. No es garanteix obtenir-ne exactament 300 ni es corregeix el possible biaix de no-resposta.
+    revisio: pendent

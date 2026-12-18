@@ -1,0 +1,1437 @@
+# E04 · Avaluació de polítiques públiques · importat de preguntes_especific_01_16.tex
+tema: 4
+part: especific
+bloc: E1
+titol: |-
+  Avaluació de polítiques públiques
+preguntes:
+  - id: E04-001
+    tipus: teorica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Tipus i moments d'avaluació
+    origen: |-
+      apunts: q:especifica4-tipus
+    enunciat: |-
+      Quina afirmació sobre els tipus i moments d'avaluació és correcta?
+    opcions:
+      - |-
+        L'avaluació econòmica es pot fer abans, durant o després de la intervenció.
+      - |-
+        L'avaluació intermèdia es limita a valorar l'execució del pressupost i de les activitats.
+      - |-
+        L'avaluació ex post requereix que la política hagi finalitzat per a totes les cohorts.
+      - |-
+        L'avaluació del disseny només es pot fer ex ante, abans d'iniciar la política.
+    correcta: A
+    explicacio: |-
+      L'avaluació econòmica compara els costos i les conseqüències de diferents alternatives. Es pot fer abans, durant o després de la intervenció.
+
+      El moment de l'avaluació i el seu objecte són dimensions diferents: el disseny també es pot avaluar durant l'execució. L'avaluació intermèdia no es limita al pressupost, i una avaluació ex post pot estudiar una cohort mentre el programa continua.
+    revisio: revisada
+
+  - id: E04-002
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Productes i resultats
+    origen: |-
+      apunts: q:especifica4-outputs
+    enunciat: |-
+      En un programa de formació per a persones desocupades, quin indicador és un producte o *output*?
+    opcions:
+      - |-
+        La taxa d'ocupació dels participants sis mesos després.
+      - |-
+        El pressupost destinat a contractar professorat.
+      - |-
+        L'augment d'ocupació atribuïble causalment al programa.
+      - |-
+        El nombre de persones que han completat els cursos.
+    correcta: D
+    explicacio: |-
+      El nombre de persones que han completat els cursos és un producte directe del programa.
+
+      El pressupost és un recurs o *input*. L'ocupació posterior és un resultat o *outcome*. La part de l'ocupació atribuïble causalment al programa és un impacte.
+    revisio: revisada
+
+  - id: E04-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Contrafactual
+    origen: |-
+      apunts: q:especifica4-contrafactual
+    enunciat: |-
+      Què representa el contrafactual per a les persones participants en un programa?
+    opcions:
+      - |-
+        L'objectiu fixat pels responsables del programa.
+      - |-
+        El resultat que haurien tingut sense rebre el programa.
+      - |-
+        El resultat posterior de qualsevol grup no participant.
+      - |-
+        El resultat que tenien abans de començar-lo.
+    correcta: B
+    explicacio: |-
+      El contrafactual és el resultat que haurien tingut les participants sense rebre el programa, en el mateix horitzó d'avaluació.
+
+      El resultat anterior no és necessàriament un contrafactual adequat, perquè poden existir tendències i altres canvis temporals.
+
+      Tampoc ho és qualsevol grup no participant: cal justificar-ne la comparabilitat mitjançant el disseny i els seus supòsits.
+    revisio: revisada
+
+  - id: E04-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Assignació aleatòria
+    origen: |-
+      apunts: q:especifica4-aleatoritzacio
+    enunciat: |-
+      Quina és l'aportació principal de l'assignació aleatòria a una avaluació d'impacte?
+    opcions:
+      - |-
+        Fa comparables els grups en esperança en factors observats i no observats.
+      - |-
+        Garanteix que la mostra representi tota la població destinatària.
+      - |-
+        Evita les pèrdues de seguiment.
+      - |-
+        Garanteix igualtat exacta de totes les característiques entre grups.
+    correcta: A
+    explicacio: |-
+      L'assignació aleatòria fa que els grups siguin comparables en esperança en factors observats i no observats.
+
+      No garanteix equilibri exacte en una mostra concreta, ni evita les pèrdues de seguiment.
+
+      Cal distingir assignació aleatòria, que facilita la identificació causal, i mostreig aleatori, que facilita la representativitat.
+    revisio: revisada
+
+  - id: E04-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Mostreig qualitatiu
+    origen: |-
+      apunts: q:especifica4-mostreig
+    enunciat: |-
+      Com convé seleccionar participants en un estudi qualitatiu sobre barreres d'accés a un servei?
+    opcions:
+      - |-
+        Seleccionant una mostra aleatòria d'usuaris per poder generalitzar els resultats.
+      - |-
+        Seleccionant intencionalment perfils diversos, incloses persones que no hi accedeixen.
+      - |-
+        Fixant un nombre de casos que garanteixi saturació en qualsevol context.
+      - |-
+        Seleccionant els casos més accessibles i assumint representativitat poblacional.
+    correcta: B
+    explicacio: |-
+      El mostreig qualitatiu intencional selecciona casos informatius per respondre les preguntes d'avaluació, no per generalitzar estadísticament.
+
+      En estudiar barreres d'accés, és especialment rellevant incloure persones que no accedeixen al servei: una mostra d'usuaris, encara que sigui aleatòria, les deixaria fora. No existeix una grandària universal que garanteixi saturació.
+    revisio: revisada
+
+  - id: E04-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Diferències en diferències
+    origen: |-
+      apunts: q:especifica4-did
+    enunciat: |-
+      La taxa d'ocupació del grup tractat passa del 40% al 58%, i la del grup de comparació, del 50% al 60%.
+
+      Sota els supòsits del disseny, quin impacte estima el mètode de diferències en diferències?
+    opcions:
+      - |-
+        $-2$ punts percentuals.
+      - |-
+        28 punts percentuals.
+      - |-
+        8 punts percentuals.
+      - |-
+        18 punts percentuals.
+    correcta: C
+    explicacio: |-
+      El canvi del grup tractat és:
+
+      \[ 58-40=18 \]
+
+      punts percentuals.
+
+      El canvi del grup de comparació és:
+
+      \[ 60-50=10 \]
+
+      punts percentuals.
+
+      L'estimació és:
+
+      \[ \widehat{DiD} =(58-40)-(60-50) =18-10 =8 \]
+
+      punts percentuals.
+
+      La interpretació causal requereix, entre altres condicions, que sense el programa els grups haguessin seguit tendències paral·leles.
+    revisio: revisada
+
+  - id: E04-007
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Intenció de tractar
+    origen: |-
+      apunts: q:especifica4-itt
+    enunciat: |-
+      Un sorteig assigna l'oferta d'un curs. Algunes persones que reben l'oferta no hi assisteixen.
+
+      Es comparen els resultats de totes les persones segons l'assignació original.
+
+      Quin efecte s'estima directament?
+    opcions:
+      - |-
+        L'efecte local entre qui assisteix gràcies al sorteig.
+      - |-
+        L'efecte de l'oferta per intenció de tractar.
+      - |-
+        L'efecte de completar el curs entre qui el completa.
+      - |-
+        L'efecte de rebre el curs en tota la població desocupada.
+    correcta: B
+    explicacio: |-
+      La comparació segons l'assignació original estima l'efecte per intenció de tractar:
+
+      \[ ITT = E[Y\mid Z=1]-E[Y\mid Z=0], \]
+
+      on $Z$ indica l'oferta assignada.
+
+      Inclou les persones que no assisteixen malgrat haver rebut l'oferta. Per tant, estima l'efecte d'oferir el curs, no directament el de completar-lo.
+
+      Identificar un efecte local de la participació efectiva requereix passos i supòsits addicionals.
+    revisio: revisada
+
+  - id: E04-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Regressió discontínua
+    origen: |-
+      apunts: q:especifica4-rd
+    enunciat: |-
+      Un ajut s'atorga si la puntuació és inferior a 50. Es comparen persones just a banda i banda del llindar.
+
+      Si es compleixen els supòsits de regressió discontínua, quin efecte s'identifica?
+    opcions:
+      - |-
+        L'efecte d'augmentar la puntuació una unitat sense canviar l'accés.
+      - |-
+        L'efecte mitjà entre tots els beneficiaris.
+      - |-
+        L'efecte local de rebre l'ajut al llindar.
+      - |-
+        L'efecte mitjà en tota la població.
+    correcta: C
+    explicacio: |-
+      La regressió discontínua compara persones amb puntuacions molt properes, però situades a costats diferents del llindar d'accés.
+
+      Sota els supòsits del disseny, identifica l'efecte local de l'ajut al voltant del llindar.
+
+      No permet generalitzar automàticament a tota la població ni a tots els beneficiaris. Cal justificar la continuïtat dels resultats potencials i descartar altres discontinuïtats rellevants.
+    revisio: revisada
+
+  - id: E04-009
+    tipus: practica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Triangulació
+    origen: |-
+      apunts: q:especifica4-triangulacio
+    enunciat: |-
+      Els gestors afirmen que un servei segueix el protocol, però les persones usuàries descriuen barreres i l'observació detecta diferències entre centres.
+
+      Quina actuació reforça el rigor de l'avaluació?
+    opcions:
+      - |-
+        Excloure els centres que no coincideixen amb la resta.
+      - |-
+        Prioritzar el relat dels gestors.
+      - |-
+        Escollir la interpretació més repetida i descartar les altres.
+      - |-
+        Contrastar les fonts i investigar les discrepàncies.
+    correcta: D
+    explicacio: |-
+      La triangulació contrasta fonts i perspectives diferents.
+
+      Les discrepàncies poden revelar diferències d'implementació, barreres o experiències que el protocol formal no recull.
+
+      No s'han de descartar els casos discrepants ni assumir que la interpretació més repetida és necessàriament correcta. Cal investigar les causes i valorar les explicacions alternatives.
+    revisio: revisada
+
+  - id: E04-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Cost-efectivitat
+    origen: |-
+      apunts: q:especifica4-cost
+    enunciat: |-
+      Respecte de la mateixa alternativa i amb el mateix horitzó temporal, el programa A costa 120.000 euros addicionals i genera 30 insercions laborals addicionals.
+
+      El programa B costa 150.000 euros addicionals i genera 50 insercions laborals addicionals.
+
+      Quin té menys cost per inserció addicional?
+    opcions:
+      - |-
+        B: 3.000 euros, davant dels 4.000 euros de A.
+      - |-
+        Tots dos tenen el mateix cost per inserció.
+      - |-
+        A, perquè té un cost total inferior.
+      - |-
+        A: 2.400 euros, davant dels 5.000 euros de B.
+    correcta: A
+    explicacio: |-
+      El cost per inserció addicional de A és:
+
+      \[ \frac{120.000}{30} =4.000 \]
+
+      euros.
+
+      El de B és:
+
+      \[ \frac{150.000}{50} =3.000 \]
+
+      euros.
+
+      Per tant, B té menys cost per inserció addicional, malgrat tenir un cost total superior.
+
+      Aquesta comparació considera únicament el criteri indicat. Una decisió completa també pot valorar el pressupost disponible, l'equitat, la qualitat dels resultats i altres conseqüències.
+    revisio: revisada
+
+  - id: E04-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte d'avaluació
+    enunciat: |-
+      Quina definició s'ajusta millor a l'avaluació de polítiques públiques?
+    opcions:
+      - |-
+        La descripció de les activitats que ha fet un programa durant l'any.
+      - |-
+        Un procés sistemàtic de recollida, anàlisi i interpretació d'informació per valorar una intervenció pública.
+      - |-
+        L'opinió dels responsables polítics sobre els resultats del programa.
+      - |-
+        El control de legalitat de la despesa executada.
+    correcta: B
+    explicacio: |-
+      L'avaluació és un procés sistemàtic de recollida, anàlisi i interpretació d'informació per valorar una intervenció pública. Ha de partir de preguntes explícites, criteris de valoració i evidència adequada.
+
+      No consisteix només a descriure activitats o a expressar una opinió sobre el programa. Fonamenta decisions sobre el disseny, la continuïtat, la modificació o l'ampliació d'una política, i afavoreix l'aprenentatge, la transparència i la rendició de comptes.
+    referencia: |-
+      Ivàlua, guies pràctiques
+    revisio: revisada
+
+  - id: E04-012
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Seguiment i avaluació
+    enunciat: |-
+      El quadre d'indicadors d'un programa mostra que només hi ha accedit el 40% de la població prevista. La direcció vol saber per què.
+
+      Quina afirmació és adequada?
+    opcions:
+      - |-
+        El seguiment ja n'explica les causes, perquè l'indicador és fiable.
+      - |-
+        Cal esperar a l'avaluació ex post, perquè durant l'execució no es pot avaluar.
+      - |-
+        N'hi ha prou d'augmentar el pressupost, perquè la baixa cobertura sempre es deu a manca de recursos.
+      - |-
+        El seguiment ha detectat la desviació, però cal una avaluació per explicar-ne les causes.
+    correcta: D
+    explicacio: |-
+      El seguiment observa regularment indicadors de recursos, activitats i resultats. Pot detectar una desviació, però no n'explica necessàriament les causes ni identifica l'impacte.
+
+      L'avaluació utilitza aquesta informació i altres evidències per respondre preguntes, com ara per què no s'arriba a la població prevista. Una avaluació intermèdia ho podria estudiar durant l'execució.
+    referencia: |-
+      Ivàlua, guies pràctiques
+    revisio: revisada
+
+  - id: E04-013
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Teoria del canvi
+    enunciat: |-
+      En un programa d'ajuts a la rehabilitació energètica d'habitatges, quin element és un resultat (*outcome*)?
+    opcions:
+      - |-
+        El pressupost assignat als ajuts.
+      - |-
+        La tramitació de les sol·licituds.
+      - |-
+        La reducció del consum energètic de les llars.
+      - |-
+        El nombre d'habitatges rehabilitats.
+    correcta: C
+    explicacio: |-
+      En la teoria del canvi:
+
+      - el pressupost és un recurs (*input*);
+      - la tramitació és una activitat;
+      - els habitatges rehabilitats són un producte (*output*);
+      - la reducció del consum és un resultat (*outcome*), un canvi en la situació de la població.
+
+      La part d'aquesta reducció atribuïble al programa, respecte del que hauria passat sense ell, seria l'impacte.
+    referencia: |-
+      Teoria del canvi
+    revisio: revisada
+
+  - id: E04-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Tipus d'avaluació segons l'objecte
+    enunciat: |-
+      Quin tipus d'avaluació estudia com s'executa una política, a qui arriba, amb quina intensitat i amb quines desviacions?
+    opcions:
+      - |-
+        L'avaluació de la implementació.
+      - |-
+        L'avaluació de necessitats.
+      - |-
+        L'avaluació d'impacte.
+      - |-
+        L'avaluació econòmica.
+    correcta: A
+    explicacio: |-
+      L'avaluació de la implementació estudia com s'executa la política, a qui arriba, amb quina intensitat i amb quines desviacions.
+
+      L'avaluació de necessitats analitza la magnitud del problema i les necessitats no cobertes. La d'impacte identifica els canvis causats per la intervenció, i l'econòmica compara costos i conseqüències d'alternatives.
+    referencia: |-
+      Ivàlua, guies pràctiques
+    revisio: revisada
+
+  - id: E04-015
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Complementarietat dels tipus d'avaluació
+    enunciat: |-
+      Una avaluació d'impacte rigorosa conclou que un programa no ha tingut cap efecte sobre l'ocupació dels participants.
+
+      Quina actuació ajuda més a interpretar aquest resultat?
+    opcions:
+      - |-
+        Repetir l'avaluació amb un altre mètode d'impacte fins a obtenir un resultat significatiu.
+      - |-
+        Ampliar la mostra, perquè un impacte nul en una avaluació rigorosa indica manca de potència.
+      - |-
+        Revisar l'execució pressupostària, que explica per si sola la manca d'impacte.
+      - |-
+        Examinar el disseny i la implementació: la teoria del canvi o l'execució poden explicar l'impacte nul.
+    correcta: D
+    explicacio: |-
+      Els tipus d'avaluació són complementaris. Un impacte nul pot explicar-se per una teoria del canvi inadequada o per una implementació deficient, i les conclusions per a la decisió són molt diferents en cada cas.
+
+      Buscar mètodes fins a trobar un efecte augmenta la discrecionalitat analítica. Un resultat nul no indica necessàriament manca de potència, i el pressupost executat no explica per què no hi ha hagut impacte.
+    referencia: |-
+      Ivàlua, guies pràctiques
+    revisio: revisada
+
+  - id: E04-016
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Avaluació ex ante
+    enunciat: |-
+      Quina afirmació sobre l'avaluació ex ante és correcta?
+    opcions:
+      - |-
+        Demostra l'impacte que tindrà el programa, perquè es basa en evidència d'altres programes.
+      - |-
+        Es fa abans de posar en marxa la política i pot usar evidència d'altres programes i simulacions, que depenen de supòsits.
+      - |-
+        Requereix dades del programa en funcionament, com les d'una prova pilot de la mateixa política.
+      - |-
+        Es limita a estimar el cost pressupostari i la viabilitat financera de la política.
+    correcta: B
+    explicacio: |-
+      L'avaluació ex ante es fa abans de posar en marxa la política o una nova alternativa. Valora les necessitats, la coherència, la viabilitat i els efectes esperats, i pot utilitzar evidència d'altres programes, revisions sistemàtiques, simulacions, projeccions i anàlisis econòmiques. No necessita dades del programa en funcionament.
+
+      Les projeccions depenen de supòsits: una previsió favorable no demostra que el programa tindrà aquell impacte en la seva aplicació real.
+    referencia: |-
+      Ivàlua, guia d'avaluació ex ante
+    revisio: revisada
+
+  - id: E04-017
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Avaluació ex post
+    enunciat: |-
+      Un programa de beques continua vigent, però la cohort que el va començar fa cinc anys ja ha acabat els estudis. Es vol valorar què li ha passat.
+
+      Quina afirmació és correcta?
+    opcions:
+      - |-
+        Es pot fer una avaluació ex post d'aquesta cohort, encara que el programa continuï.
+      - |-
+        No es pot fer cap avaluació ex post fins que el programa finalitzi per a totes les cohorts.
+      - |-
+        Cal fer una avaluació intermèdia, perquè el programa encara és vigent.
+      - |-
+        Es pot fer una avaluació ex post, però només de l'execució pressupostària de la cohort.
+    correcta: A
+    explicacio: |-
+      L'avaluació ex post es fa després d'haver executat la intervenció o d'haver transcorregut un període suficient d'exposició. No exigeix que tota la política hagi finalitzat: es pot avaluar ex post una cohort o una fase mentre el programa continua. Per a aquesta cohort, que ja ha completat la intervenció, no és una avaluació intermèdia.
+
+      Pot valorar la implementació efectiva, els resultats, els impactes i la relació entre costos i conseqüències.
+    referencia: |-
+      Ivàlua, guies pràctiques
+    revisio: revisada
+
+  - id: E04-018
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Classificacions de l'avaluació
+    enunciat: |-
+      Quina afirmació sobre les classificacions de l'avaluació és correcta?
+    opcions:
+      - |-
+        La formativa es fa sempre durant la intervenció, i la sumativa, sempre en acabar-la.
+      - |-
+        Ex ante, intermèdia i ex post indiquen l'objecte de l'avaluació, no el moment.
+      - |-
+        La formativa busca millorar la intervenció i la sumativa en fa una valoració global, sense equivaler a un moment concret.
+      - |-
+        Necessitats, disseny i impacte indiquen el moment en què es fa l'avaluació.
+    correcta: C
+    explicacio: |-
+      Ex ante, intermèdia i ex post indiquen el **moment**. Necessitats, disseny, implementació, impacte i avaluació econòmica indiquen l'**objecte**.
+
+      L'avaluació formativa busca millorar la intervenció, i la sumativa en fa una valoració global per orientar decisions. Aquests propòsits no equivalen automàticament a un únic moment.
+    referencia: |-
+      Ivàlua, guies pràctiques
+    revisio: revisada
+
+  - id: E04-019
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Criteris de valoració
+    enunciat: |-
+      Un programa assoleix tots els objectius previstos, però el cost per participant triplica el d'alternatives que obtenen resultats similars.
+
+      Quina valoració és més adequada?
+    opcions:
+      - |-
+        El programa és poc pertinent.
+      - |-
+        El programa és eficaç, però presenta un problema d'eficiència.
+      - |-
+        El programa és eficient, però no és eficaç.
+      - |-
+        El programa no és sostenible, perquè té un cost elevat.
+    correcta: B
+    explicacio: |-
+      L'**eficàcia** és l'assoliment dels objectius, i l'**eficiència**, la relació entre recursos i resultats. Una política pot ser eficaç i tenir un cost excessiu.
+
+      La pertinència fa referència a l'adequació als problemes i a les necessitats, i la sostenibilitat, a la possibilitat de mantenir els beneficis al llarg del temps.
+    referencia: |-
+      Criteris de valoració
+    revisio: revisada
+
+  - id: E04-020
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Equitat
+    enunciat: |-
+      Un programa de formació digital té uns beneficis mitjans elevats, però l'anàlisi per grups mostra que es concentren en les persones amb més estudis, mentre que les més vulnerables gairebé no hi accedeixen.
+
+      Quin criteri de valoració posa en qüestió aquesta constatació?
+    opcions:
+      - |-
+        La coherència.
+      - |-
+        L'eficàcia.
+      - |-
+        La sostenibilitat.
+      - |-
+        L'equitat.
+    correcta: D
+    explicacio: |-
+      L'**equitat** valora la distribució de l'accés, els costos i els beneficis entre col·lectius. Una política pot produir beneficis mitjans que amaguen desigualtats entre grups.
+
+      Per això convé analitzar els resultats per subgrups, i no només l'efecte mitjà.
+    referencia: |-
+      Criteris de valoració
+    revisio: revisada
+
+  - id: E04-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Avaluació econòmica
+    enunciat: |-
+      Quina és la diferència entre l'anàlisi cost-efectivitat i l'anàlisi cost-benefici?
+    opcions:
+      - |-
+        La cost-efectivitat expressa els resultats en unitats naturals; la cost-benefici expressa costos i beneficis en unitats monetàries.
+      - |-
+        La cost-efectivitat expressa els resultats en unitats monetàries; la cost-benefici, en unitats naturals.
+      - |-
+        Totes dues expressen els resultats en unitats naturals, però la cost-benefici aplica descompte temporal.
+      - |-
+        La cost-efectivitat considera només despeses pressupostàries; la cost-benefici, també costos socials.
+    correcta: A
+    explicacio: |-
+      L'anàlisi **cost-efectivitat** compara costos i resultats expressats en unitats naturals, com el cost per inserció laboral addicional.
+
+      L'anàlisi **cost-benefici** expressa costos i beneficis en unitats monetàries, i ha de considerar la perspectiva adoptada, l'horitzó temporal, el descompte i la incertesa. La perspectiva de costos no és el que distingeix les dues anàlisis: en totes dues, les despeses pressupostàries no coincideixen necessàriament amb tots els costos socials.
+    referencia: |-
+      Ivàlua, guia d'avaluació econòmica
+    revisio: revisada
+
+  - id: E04-022
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Descompte en l'anàlisi cost-benefici
+    enunciat: |-
+      Un programa té un cost de 100.000 euros avui i genera uns beneficis de 60.500 euros al cap d'un any i uns altres 60.500 euros al cap de dos anys. La taxa de descompte és del 10%.
+
+      Quin és el valor actual net (VAN) del programa?
+    opcions:
+      - |-
+        21.000 euros.
+      - |-
+        −5.000 euros.
+      - |-
+        5.000 euros.
+      - |-
+        10.000 euros.
+    correcta: C
+    explicacio: |-
+      Cal descomptar cada benefici a valor actual:
+
+      \[ \frac{60.500}{1{,}1}+\frac{60.500}{1{,}1^2}=55.000+50.000=105.000. \]
+
+      Per tant:
+
+      \[ VAN=105.000-100.000=5.000 \text{ euros}. \]
+
+      Els 21.000 euros resulten de sumar els beneficis sense descomptar-los. L'anàlisi cost-benefici ha de considerar l'horitzó temporal i el descompte.
+    referencia: |-
+      Ivàlua, guia d'avaluació econòmica
+    revisio: revisada
+
+  - id: E04-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Avaluabilitat i planificació
+    enunciat: |-
+      Què cal comprovar abans de fer una avaluació, per saber si la intervenció és avaluable?
+    opcions:
+      - |-
+        Que el programa porti almenys un any en funcionament i en tingui resultats publicats.
+      - |-
+        Que hi hagi un grup de control aleatori definit des de l'inici del programa.
+      - |-
+        Que el pressupost s'hagi executat íntegrament i estigui auditat.
+      - |-
+        Que hi hagi objectius clars, una intervenció identificable, dades suficients i possibilitat d'evidència útil.
+    correcta: D
+    explicacio: |-
+      Abans d'avaluar cal comprovar si hi ha objectius clars, una intervenció identificable, dades suficients i possibilitats de construir evidència útil. Un grup de control aleatori no és imprescindible: hi ha altres dissenys.
+
+      Convé preveure des del disseny els indicadors, les dades de partida, els grups de comparació, l'horitzó de seguiment i els recursos. Planificar l'avaluació abans de començar pot fer possibles dissenys que serien inviables retrospectivament.
+    referencia: |-
+      Ivàlua, guies pràctiques
+    revisio: revisada
+
+  - id: E04-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Marc institucional
+    enunciat: |-
+      Quin organisme és la referència en avaluació de polítiques públiques a Catalunya?
+    opcions:
+      - |-
+        L'Institut d'Estadística de Catalunya (Idescat).
+      - |-
+        L'Institut Català d'Avaluació de Polítiques Públiques (Ivàlua).
+      - |-
+        La Sindicatura de Comptes.
+      - |-
+        El Consell Català d'Estadística.
+    correcta: B
+    explicacio: |-
+      A Catalunya, l'Ivàlua és l'organisme de referència en avaluació de polítiques públiques: fa avaluacions, publica guies metodològiques i promou la cultura avaluadora a les administracions.
+    referencia: |-
+      Ivàlua
+    revisio: revisada
+
+  - id: E04-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Marc institucional estatal
+    enunciat: |-
+      Quina norma estableix el marc comú de l'avaluació de polítiques públiques a l'Administració General de l'Estat?
+    opcions:
+      - |-
+        La Llei 27/2022, d'institucionalització de l'avaluació de polítiques públiques.
+      - |-
+        La Llei 40/2015, de règim jurídic del sector públic.
+      - |-
+        La Llei 19/2013, de transparència, accés a la informació i bon govern.
+      - |-
+        La Llei 47/2003, general pressupostària.
+    correcta: A
+    explicacio: |-
+      La Llei 27/2022, de 20 de desembre, d'institucionalització de l'avaluació de polítiques públiques en l'Administració General de l'Estat, estableix un marc comú: tipus d'avaluació, planificació, òrgans responsables i publicitat dels resultats.
+
+      La Llei 40/2015 conté principis generals d'actuació del sector públic, però no regula aquest marc comú. La transparència dels informes connecta amb la Llei 19/2013, que tampoc no regula l'avaluació, i la Llei 47/2003 regula el règim pressupostari.
+    referencia: |-
+      Llei 27/2022
+    revisio: revisada
+
+  - id: E04-026
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Resultats potencials
+    enunciat: |-
+      En el marc dels resultats potencials, quin és el problema fonamental de la inferència causal?
+    opcions:
+      - |-
+        Que els resultats potencials no es poden definir quan el tractament no s'assigna aleatòriament.
+      - |-
+        Que l'efecte causal individual és constant i no es pot distingir del biaix de selecció.
+      - |-
+        Que per a una mateixa unitat i situació només s'observa un dels dos resultats potencials.
+      - |-
+        Que l'efecte mitjà només es pot estimar si totes les unitats reben el tractament.
+    correcta: C
+    explicacio: |-
+      Per a cada unitat es defineixen $Y_i(1)$, el resultat amb la intervenció, i $Y_i(0)$, el resultat sense, independentment de com s'assigni el tractament. L'efecte individual és $\tau_i=Y_i(1)-Y_i(0)$, i no ha de ser constant.
+
+      Per a una mateixa unitat i situació només s'observa un dels dos resultats: $Y_i=D_iY_i(1)+(1-D_i)Y_i(0)$. El resultat que no s'observa és el contrafactual.
+    referencia: |-
+      Avaluació d'impacte
+    revisio: revisada
+
+  - id: E04-027
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      ATE i ATT
+    enunciat: |-
+      En una simulació es coneixen els dos resultats potencials de quatre persones:
+
+      | Persona | $Y(1)$ | $Y(0)$ | Tractada |
+      |---|---|---|---|
+      | 1 | 10 | 6 | Sí |
+      | 2 | 8 | 6 | Sí |
+      | 3 | 7 | 7 | No |
+      | 4 | 9 | 7 | No |
+
+      Quins són l'efecte mitjà en la població (ATE) i l'efecte mitjà entre les persones tractades (ATT)?
+    opcions:
+      - |-
+        ATE = 3 i ATT = 2.
+      - |-
+        ATE = 2 i ATT = 3.
+      - |-
+        ATE = 2 i ATT = 2.
+      - |-
+        ATE = 3 i ATT = 3.
+    correcta: B
+    explicacio: |-
+      Els efectes individuals són 4, 2, 0 i 2.
+
+      \[ ATE=\frac{4+2+0+2}{4}=2, \qquad ATT=\frac{4+2}{2}=3. \]
+
+      No han de coincidir: les persones tractades poden tenir efectes diferents dels de la resta. A més, la comparació observada, $\frac{10+8}{2}-\frac{7+7}{2}=2$, no coincideix amb l'ATT, perquè hi ha biaix de selecció: $E[Y(0)\mid D=1]=6$ i $E[Y(0)\mid D=0]=7$.
+    referencia: |-
+      Avaluació d'impacte
+    revisio: revisada
+
+  - id: E04-028
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Biaix de selecció
+    enunciat: |-
+      La puntuació mitjana dels participants en un programa és 65, i la dels no participants, 50. Se sap que l'efecte mitjà del programa entre els participants (ATT) és de 5 punts.
+
+      Quant val el biaix de selecció de la comparació bruta?
+    opcions:
+      - |-
+        0 punts.
+      - |-
+        5 punts.
+      - |-
+        15 punts.
+      - |-
+        10 punts.
+    correcta: D
+    explicacio: |-
+      La comparació bruta es descompon així:
+
+      \[ E[Y\mid D=1]-E[Y\mid D=0]=ATT+\bigl(E[Y(0)\mid D=1]-E[Y(0)\mid D=0]\bigr). \]
+
+      Per tant, $65-50=15=5+\text{biaix}$, i el biaix de selecció és de 10 punts. És una diferència entre els grups que existiria fins i tot sense el programa, per exemple per una motivació diferent.
+    referencia: |-
+      Avaluació d'impacte
+    revisio: revisada
+
+  - id: E04-029
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comparació abans-després
+    enunciat: |-
+      La taxa d'ocupació dels participants en un curs passa del 30% al 45% en un any. Durant aquest període l'atur general disminueix molt.
+
+      Quina conclusió és adequada?
+    opcions:
+      - |-
+        El canvi pot reflectir tendències generals i no identifica per si sol l'impacte del curs.
+      - |-
+        L'impacte del curs és de 15 punts percentuals, la diferència abans-després.
+      - |-
+        L'impacte és de 15 punts menys la reducció de l'atur general en el mateix període.
+      - |-
+        L'impacte és nul, perquè la millora coincideix amb la baixada de l'atur general.
+    correcta: A
+    explicacio: |-
+      El canvi dels participants no identifica per si sol l'impacte. Pot reflectir tendències generals, altres polítiques, maduració o regressió a la mitjana.
+
+      Una millora posterior al programa no demostra que el programa l'hagi causada. Restar la variació de l'atur general no és un contrafactual vàlid (no és un grup comparable), i tampoc es pot concloure que l'impacte sigui nul: cal un grup de comparació creïble.
+    referencia: |-
+      Avaluació d'impacte
+    revisio: revisada
+
+  - id: E04-030
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efectes de contagi i desplaçament
+    enunciat: |-
+      Un programa d'ocupació ajuda els participants a obtenir llocs de treball que, sense el programa, haurien ocupat persones no participants del mateix mercat local.
+
+      Quin risc té comparar els participants amb aquests no participants?
+    opcions:
+      - |-
+        Que s'infravalori l'efecte, perquè els no participants també es beneficien del programa.
+      - |-
+        Que es confongui l'efecte de l'oferta (ITT) amb l'efecte de la participació.
+      - |-
+        Que el grup no tractat també es vegi afectat i la comparació no reflecteixi l'efecte net.
+      - |-
+        Cap, si l'assignació al programa s'ha fet per sorteig.
+    correcta: C
+    explicacio: |-
+      En el marc més simple, el resultat d'una unitat depèn del seu tractament i no del tractament d'altres unitats.
+
+      Si hi ha efectes de contagi, desplaçament o equilibri general, el grup no tractat també es pot veure afectat. Aquí els no participants empitjoren per culpa del programa, i la comparació tendiria a sobreestimar l'efecte net. Un sorteig no ho resol: assegura grups comparables, però no evita que el programa afecti els no participants. Cal incorporar aquests efectes al disseny.
+    referencia: |-
+      Avaluació d'impacte
+    revisio: revisada
+
+  - id: E04-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Experiment aleatori
+    enunciat: |-
+      En un experiment amb assignació aleatòria i compliment complet, la puntuació mitjana del grup de tractament és 62, i la del grup de control, 55.
+
+      Quina és l'estimació de l'efecte mitjà en la població experimental?
+    opcions:
+      - |-
+        55 punts.
+      - |-
+        62 punts.
+      - |-
+        117 punts.
+      - |-
+        7 punts.
+    correcta: D
+    explicacio: |-
+      Amb compliment complet i observació adequada dels resultats, la diferència de mitjanes estima l'efecte mitjà en la població experimental:
+
+      \[ \hat{\tau}=\bar{Y}_T-\bar{Y}_C=62-55=7. \]
+
+      L'aleatorització fa que els grups siguin comparables en esperança, encara que en una mostra concreta hi pugui haver desequilibris per atzar.
+    referencia: |-
+      Dissenys experimentals
+    revisio: revisada
+
+  - id: E04-032
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Assignació per grups
+    enunciat: |-
+      Un programa educatiu s'assigna aleatòriament a 20 de 40 escoles. L'analista compara els 8.000 alumnes com si cada alumne hagués estat assignat individualment i de manera independent.
+
+      Quin problema té l'anàlisi?
+    opcions:
+      - |-
+        Cap, perquè l'assignació aleatòria garanteix errors estàndard correctes.
+      - |-
+        La inferència no respecta l'assignació per escoles, i la incertesa de l'efecte es pot subestimar.
+      - |-
+        L'efecte estimat és esbiaixat, perquè els alumnes d'una mateixa escola s'assemblen entre ells.
+      - |-
+        Les dades individuals no es poden utilitzar: cal analitzar només les 40 mitjanes d'escola.
+    correcta: B
+    explicacio: |-
+      Quan l'assignació es fa per escoles, municipis o altres grups, la inferència ha de respectar aquesta estructura.
+
+      Els alumnes d'una mateixa escola no són observacions independents. Tractar-los com si ho fossin sol subestimar els errors estàndard i exagerar la precisió. El problema afecta la incertesa, no necessàriament l'estimació puntual, i les dades individuals es poden utilitzar amb mètodes que tinguin en compte els conglomerats.
+    referencia: |-
+      Dissenys experimentals
+    revisio: revisada
+
+  - id: E04-033
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Variables instrumentals
+    enunciat: |-
+      Un sorteig assigna l'oferta d'un programa. L'efecte per intenció de tractar (ITT) sobre el resultat és de 4 punts. Participa el 60% de les persones amb oferta i el 10% de les persones sense oferta.
+
+      Si el sorteig compleix els supòsits d'instrument (rellevància, independència, exclusió i monotonicitat), quin és l'efecte local entre les persones que participen gràcies a l'oferta?
+    opcions:
+      - |-
+        8 punts.
+      - |-
+        4 punts.
+      - |-
+        2,4 punts.
+      - |-
+        6,7 punts.
+    correcta: A
+    explicacio: |-
+      L'oferta augmenta la participació en $0{,}60-0{,}10=0{,}50$. L'efecte local s'obté dividint l'ITT per aquest canvi de participació:
+
+      \[ \frac{ITT}{0{,}60-0{,}10}=\frac{4}{0{,}50}=8 \text{ punts}. \]
+
+      És l'efecte entre les persones que canvien de participació per l'instrument. No és necessàriament l'efecte mitjà de tota la població.
+    referencia: |-
+      Variables instrumentals
+    revisio: revisada
+
+  - id: E04-034
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ajust per regressió
+    enunciat: |-
+      Per estimar l'efecte d'un curs sobre el salari, un analista inclou a la regressió, com a covariable, si la persona ha trobat feina després del curs.
+
+      Quina valoració és adequada?
+    opcions:
+      - |-
+        És correcte, perquè és una variable que explica molt bé el salari i, per tant, redueix el biaix.
+      - |-
+        És correcte, perquè augmenta la precisió de l'estimació sense alterar l'efecte estimat.
+      - |-
+        És problemàtic: és un mediador afectat pel programa, i controlar-lo pot alterar l'efecte o introduir biaix.
+      - |-
+        És problemàtic només perquè augmenta la variància de l'estimador de l'efecte.
+    correcta: C
+    explicacio: |-
+      En l'ajust per regressió cal utilitzar covariables pertinents anteriors al tractament. Controlar mediadors o altres variables afectades per la política pot alterar l'efecte que s'estima o introduir biaix, encara que expliquin molt bé el resultat.
+
+      Trobar feina és un dels canals pels quals el curs pot afectar el salari. A més, el coeficient del tractament no és causal automàticament: cal que l'ajust elimini adequadament els factors de confusió.
+    referencia: |-
+      Avaluació d'impacte
+    revisio: revisada
+
+  - id: E04-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Puntuació de propensió
+    enunciat: |-
+      Què és la puntuació de propensió en l'avaluació d'impacte?
+    opcions:
+      - |-
+        La probabilitat que el programa tingui un efecte positiu en cada persona.
+      - |-
+        La probabilitat de rebre el tractament condicionada a les característiques observades, $e(X)=P(D=1\mid X)$.
+      - |-
+        La probabilitat de completar el programa, condicionada a haver-hi accedit.
+      - |-
+        La probabilitat de rebre el tractament condicionada al resultat observat, $P(D=1\mid Y)$.
+    correcta: B
+    explicacio: |-
+      La puntuació de propensió és $e(X)=P(D=1\mid X)$: la probabilitat de rebre el tractament segons les característiques prèvies observades, no segons el resultat.
+
+      S'utilitza en l'emparellament (*matching*) per comparar participants i no participants similars. Després de l'ajust cal comprovar l'equilibri de les covariables.
+    referencia: |-
+      Avaluació d'impacte
+    revisio: revisada
+
+  - id: E04-036
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Supòsits de l'emparellament
+    enunciat: |-
+      Quina limitació principal té l'emparellament per puntuació de propensió?
+    opcions:
+      - |-
+        Exigeix que la puntuació de propensió s'estimi necessàriament amb una regressió logística.
+      - |-
+        No permet comprovar l'equilibri de les covariables després de l'emparellament.
+      - |-
+        Requereix que tractats i no tractats tinguin exactament la mateixa distribució de puntuacions.
+      - |-
+        No resol la selecció per factors no observats: suposa absència de confusió no observada i solapament.
+    correcta: D
+    explicacio: |-
+      Els supòsits principals són:
+
+      - **Absència de confusió no observada:** condicionant per $X$, l'assignació és independent dels resultats potencials.
+      - **Solapament:** hi ha comparacions adequades entre tractats i no tractats per a la població d'interès (no cal que les distribucions siguin idèntiques).
+
+      El *matching* no resol la selecció per factors no observats. Després de l'ajust es pot i s'ha de comprovar l'equilibri de les covariables, i la propensió es pot estimar amb diversos models.
+    referencia: |-
+      Avaluació d'impacte
+    revisio: revisada
+
+  - id: E04-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Diferències en diferències
+    enunciat: |-
+      La taxa d'ocupació d'un grup tractat passa del 20% al 26%, i la d'un grup de comparació, del 50% al 53%. Abans del programa, tots dos grups havien evolucionat de manera paral·lela durant anys.
+
+      Quina afirmació és correcta?
+    opcions:
+      - |-
+        L'estimació és de 3 punts percentuals, i la diferència de nivells inicials no invalida el disseny.
+      - |-
+        L'estimació és de 3 punts, però el disseny no és vàlid perquè els nivells inicials són molt diferents.
+      - |-
+        L'estimació és de 6 punts percentuals, que és el canvi observat en el grup tractat.
+      - |-
+        L'estimació és de 3 punts, i les tendències prèvies paral·leles en demostren el contrafactual.
+    correcta: A
+    explicacio: |-
+      L'estimació és:
+
+      \[ \widehat{DiD}=(26-20)-(53-50)=6-3=3 \text{ punts percentuals}. \]
+
+      El supòsit central és el de tendències paral·leles: sense la política, el canvi mitjà del grup tractat hauria estat igual al del grup de comparació. No exigeix igualtat de nivells inicials. Les tendències prèvies ajuden a valorar la credibilitat del disseny, però no demostren el contrafactual posterior.
+    referencia: |-
+      Diferències en diferències
+    revisio: revisada
+
+  - id: E04-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Regressió discontínua nítida i difusa
+    enunciat: |-
+      En una regressió discontínua, quina és la diferència entre el disseny nítid i el difús?
+    opcions:
+      - |-
+        En el nítid, la variable d'assignació és contínua; en el difús, és discreta.
+      - |-
+        En el difús, s'utilitzen unitats allunyades del llindar per guanyar precisió.
+      - |-
+        En el nítid, el llindar determina completament el tractament; en el difús, només en modifica la probabilitat.
+      - |-
+        En el nítid, l'efecte identificat és el mitjà de tota la població, i en el difús, local.
+    correcta: C
+    explicacio: |-
+      En el disseny **nítid**, el llindar determina completament el tractament. En el **difús**, només en modifica la probabilitat.
+
+      En tots dos casos l'efecte identificat és local: no s'ha de generalitzar automàticament a persones molt allunyades del llindar.
+    referencia: |-
+      Regressió discontínua
+    revisio: revisada
+
+  - id: E04-039
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Manipulació de la variable d'assignació
+    enunciat: |-
+      Un ajut s'atorga a les llars amb una renda declarada inferior a 20.000 euros. L'anàlisi mostra una acumulació anòmala de sol·licituds just per sota d'aquest llindar.
+
+      Quina conseqüència té per a una avaluació per regressió discontínua?
+    opcions:
+      - |-
+        Cap, perquè la regressió discontínua no depèn del comportament dels sol·licitants.
+      - |-
+        La manipulació precisa de la variable d'assignació pot invalidar el disseny.
+      - |-
+        Augmenta la validesa del disseny, perquè hi ha més observacions prop del llindar.
+      - |-
+        Converteix el disseny en un experiment aleatori.
+    correcta: B
+    explicacio: |-
+      La interpretació causal requereix la continuïtat dels resultats potencials al llindar i l'absència d'altres canvis simultanis rellevants.
+
+      Si les llars poden ajustar amb precisió la seva renda declarada per quedar per sota del llindar, les que queden a banda i banda deixen de ser comparables. Aquesta manipulació pot invalidar el disseny.
+    referencia: |-
+      Regressió discontínua
+    revisio: revisada
+
+  - id: E04-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Supòsit d'exclusió
+    enunciat: |-
+      En l'avaluació amb variables instrumentals, què exigeix el supòsit d'exclusió?
+    opcions:
+      - |-
+        Que l'instrument modifiqui la participació en el programa.
+      - |-
+        Que l'instrument sigui independent dels factors de confusió.
+      - |-
+        Que ningú no reaccioni en sentit contrari al canvi induït per l'instrument.
+      - |-
+        Que l'instrument afecti el resultat només a través del tractament.
+    correcta: D
+    explicacio: |-
+      Un instrument permet identificar un efecte causal si és **rellevant** (modifica la participació), **independent** dels factors de confusió i compleix l'**exclusió**: afecta el resultat només a través del tractament.
+
+      La **monotonicitat** exclou persones que reaccionin en sentit contrari al canvi induït per l'instrument. Una oferta aleatòria pot ser un instrument, però no si també modifica el resultat per altres vies.
+    referencia: |-
+      Variables instrumentals
+    revisio: revisada
+
+  - id: E04-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sèries temporals interrompudes
+    enunciat: |-
+      Es disposa de 60 mesos de dades d'un indicador i es vol analitzar si una política ha canviat-ne el nivell o el pendent. El mateix mes que entra en vigor, també canvia una altra normativa que afecta l'indicador.
+
+      Quina és la principal amenaça i com es pot reforçar el disseny?
+    opcions:
+      - |-
+        Altres canvis simultanis; incorporar una sèrie de comparació no afectada pot reforçar el disseny.
+      - |-
+        La manca d'observacions; cal ampliar la sèrie amb més anys previs abans de fer l'anàlisi.
+      - |-
+        L'autocorrelació, que impedeix estimar canvis de nivell amb dades mensuals.
+      - |-
+        Cap, si el canvi de nivell és estadísticament significatiu al 5%.
+    correcta: A
+    explicacio: |-
+      Les sèries temporals interrompudes analitzen si la introducció d'una política coincideix amb un canvi de nivell o de pendent respecte de l'evolució prèvia. Requereixen prou observacions (60 mesos ho són) i un tractament adequat de les tendències, l'estacionalitat i l'autocorrelació, que no impedeix l'anàlisi.
+
+      La principal amenaça són altres canvis que coincideixen amb la intervenció: la significació no la resol. Incorporar una sèrie de comparació pot reforçar el disseny.
+    referencia: |-
+      Avaluació d'impacte
+    revisio: revisada
+
+  - id: E04-042
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Control sintètic
+    enunciat: |-
+      En què consisteix el mètode de control sintètic?
+    opcions:
+      - |-
+        Construir un control a partir de la mitjana simple de totes les unitats no tractades.
+      - |-
+        Generar dades sintètiques de la unitat tractada amb un model de predicció.
+      - |-
+        Construir una combinació ponderada d'unitats no tractades que reprodueixi l'evolució prèvia de la tractada.
+      - |-
+        Assignar aleatòriament el tractament entre territoris per obtenir un grup de control.
+    correcta: C
+    explicacio: |-
+      El control sintètic construeix una combinació **ponderada** d'unitats no tractades (no una mitjana simple) que reprodueix l'evolució prèvia de la unitat tractada. La diferència posterior es pot interpretar com a impacte si la comparació és creïble.
+
+      Cal un bon ajust previ, donants adequats i absència de contaminació. Els placebos ajuden a valorar la solidesa del resultat.
+    referencia: |-
+      Avaluació d'impacte
+    revisio: revisada
+
+  - id: E04-043
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Validesa interna i externa
+    enunciat: |-
+      Una prova pilot rigorosa en tres centres troba un efecte positiu clar. El Govern vol estendre el programa a tot Catalunya.
+
+      Quina afirmació és adequada?
+    opcions:
+      - |-
+        L'efecte serà el mateix a tot el territori, perquè el pilot té una bona validesa interna.
+      - |-
+        El pilot no té validesa interna, perquè només inclou tres centres.
+      - |-
+        No cal avaluar l'ampliació, perquè el pilot ja n'ha demostrat la validesa externa.
+      - |-
+        El pilot pot tenir bona validesa interna, però l'efecte a escala pot ser diferent (validesa externa).
+    correcta: D
+    explicacio: |-
+      La **validesa interna** és la credibilitat de l'atribució causal en la població i la situació estudiades. La **validesa externa** és la possibilitat de transportar els resultats a altres poblacions, moments o formes d'implementació.
+
+      Una política efectiva en un pilot pot tenir efectes diferents quan s'amplia a gran escala: la validesa interna no garanteix l'externa.
+    referencia: |-
+      Avaluació d'impacte
+    revisio: revisada
+
+  - id: E04-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interpretació de la incertesa
+    enunciat: |-
+      Una avaluació estima un efecte de 5 punts, amb un interval de confiança del 95% entre −2 i 12 punts, i conclou que "el programa no té impacte".
+
+      Quina valoració és adequada?
+    opcions:
+      - |-
+        És correcta, perquè l'efecte no és estadísticament significatiu al 5%.
+      - |-
+        No és correcta: no ser significatiu no demostra absència d'impacte; l'interval és compatible amb efectes nuls i rellevants.
+      - |-
+        No és correcta: l'efecte és significatiu, perquè la major part de l'interval correspon a valors positius.
+      - |-
+        No és correcta: cal concloure que l'impacte és de 5 punts, perquè és la millor estimació disponible.
+    correcta: B
+    explicacio: |-
+      Cal informar de la magnitud, de les unitats de mesura i de la incertesa de l'efecte. Un resultat no significatiu no demostra l'absència d'impacte: pot reflectir una baixa precisió.
+
+      L'interval inclou el zero, de manera que l'efecte no és significatiu, però també inclou efectes de fins a 12 punts. Tampoc no es pot afirmar que l'efecte sigui de 5 punts ignorant la incertesa. A l'inrevés, un efecte significatiu pot ser substantivament petit.
+    referencia: |-
+      Avaluació d'impacte
+    revisio: revisada
+
+  - id: E04-045
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Mètodes qualitatius
+    enunciat: |-
+      Quina afirmació sobre els mètodes qualitatius en l'avaluació és correcta?
+    opcions:
+      - |-
+        Permeten comprendre experiències, barreres, mecanismes i efectes inesperats, i són útils en qualsevol moment i tipus d'avaluació.
+      - |-
+        Només serveixen per recollir la satisfacció de les persones usuàries.
+      - |-
+        Només es poden utilitzar en l'avaluació ex ante.
+      - |-
+        Serveixen per estimar l'efecte mitjà d'un programa.
+    correcta: A
+    explicacio: |-
+      Els mètodes qualitatius estudien experiències, significats, pràctiques, mecanismes i contextos. Permeten comprendre com interpreten la política els actors, quines barreres dificulten l'accés, per què la implementació difereix entre centres, com es produeixen els canvis i quins efectes inesperats apareixen.
+
+      Són útils en qualsevol moment i tipus d'avaluació, i no es limiten a recollir satisfacció ni a il·lustrar resultats quantitatius.
+    referencia: |-
+      Ivàlua, Guia pràctica 8
+    revisio: revisada
+
+  - id: E04-046
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Grups de discussió
+    enunciat: |-
+      Per a quina finalitat NO és adequat un grup de discussió?
+    opcions:
+      - |-
+        Per explorar arguments i normes compartides.
+      - |-
+        Per identificar desacords entre participants.
+      - |-
+        Per estimar percentatges poblacionals.
+      - |-
+        Per aprofitar la interacció entre participants.
+    correcta: C
+    explicacio: |-
+      Els grups de discussió aprofiten la interacció per explorar arguments, normes compartides i desacords. La moderació ha d'evitar el domini d'algunes persones i la pressió cap al consens.
+
+      No són adequats per estimar percentatges poblacionals, ni sempre per tractar experiències molt sensibles.
+    referencia: |-
+      Ivàlua, Guia pràctica 8
+    revisio: revisada
+
+  - id: E04-047
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Codificació qualitativa
+    enunciat: |-
+      En l'anàlisi qualitativa, en què consisteix la codificació inductiva?
+    opcions:
+      - |-
+        A aplicar al material una llista de categories definida abans de la recollida.
+      - |-
+        A construir les categories a partir del mateix material analitzat.
+      - |-
+        A comptar quantes vegades apareix cada tema per determinar-ne la importància.
+      - |-
+        A convertir les entrevistes en variables numèriques per fer una regressió.
+    correcta: B
+    explicacio: |-
+      La codificació pot ser **deductiva**, a partir de categories prèvies; **inductiva**, a partir del material, o combinar totes dues.
+
+      La freqüència d'un tema no determina per si sola la seva importància: un cas discrepant pot qüestionar una explicació aparentment general.
+    referencia: |-
+      Ivàlua, Guia pràctica 8
+    revisio: revisada
+
+  - id: E04-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Arguments causals qualitatius
+    enunciat: |-
+      Quina afirmació sobre el *process tracing* i l'anàlisi de contribució és correcta?
+    opcions:
+      - |-
+        Estimen l'efecte mitjà del programa amb la mateixa precisió que un experiment.
+      - |-
+        Només descriuen la satisfacció de les persones participants.
+      - |-
+        Si els participants atribueixen la millora al programa, en queda demostrada la magnitud de l'impacte.
+      - |-
+        Poden aportar arguments causals sobre mecanismes, però no equivalen automàticament a estimar un efecte mitjà.
+    correcta: D
+    explicacio: |-
+      El *process tracing* estudia els passos d'un mecanisme causal, i l'anàlisi de contribució contrasta la teoria del canvi amb evidències i explicacions alternatives.
+
+      Aquests enfocaments poden aportar arguments causals, però no equivalen automàticament a estimar un efecte mitjà. Que els participants atribueixin una millora al programa no prova prou la magnitud del seu impacte.
+    referencia: |-
+      Ivàlua, Guia pràctica 8
+    revisio: revisada
+
+  - id: E04-049
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mètodes mixtos
+    enunciat: |-
+      Una avaluació quantitativa troba que el programa té un efecte molt diferent entre centres. Després es fan entrevistes als professionals per entendre per què.
+
+      Quin tipus de combinació de mètodes s'ha utilitzat?
+    opcions:
+      - |-
+        Explicativa.
+      - |-
+        Exploratòria.
+      - |-
+        Convergent.
+      - |-
+        Cap: són dos estudis independents.
+    correcta: A
+    explicacio: |-
+      Els mètodes mixtos poden ser:
+
+      - **Exploratoris:** el treball qualitatiu ajuda a definir hipòtesis i instruments.
+      - **Explicatius:** aprofundeixen en resultats quantitatius inesperats o heterogenis.
+      - **Convergents:** recullen tots dos tipus d'evidència i els integren en la interpretació.
+
+      Integrar mètodes significa relacionar les evidències per respondre les mateixes preguntes, no només presentar dos informes separats.
+    referencia: |-
+      Ivàlua, Guia pràctica 8
+    revisio: revisada
+
+  - id: E04-050
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Ètica en l'avaluació qualitativa
+    enunciat: |-
+      Un informe d'avaluació reprodueix literalment una citació d'una de les tres professionals d'un centre petit, sense dir-ne el nom.
+
+      Quin risc ètic hi ha?
+    opcions:
+      - |-
+        Cap, perquè s'ha eliminat el nom.
+      - |-
+        Que la citació no sigui representativa de tota la població.
+      - |-
+        Que la citació permeti identificar la persona en un grup tan petit.
+      - |-
+        Que la citació no tingui valor com a evidència.
+    correcta: C
+    explicacio: |-
+      Cal garantir informació comprensible, participació voluntària, confidencialitat i un tractament segur del material recollit.
+
+      En grups petits, una citació pot identificar una persona encara que se n'elimini el nom.
+    referencia: |-
+      Ivàlua, Guia pràctica 8
+    revisio: revisada

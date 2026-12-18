@@ -1,0 +1,1317 @@
+# E12 · Bases de dades i sistemes de gestió · importat de preguntes_especific_01_16.tex
+tema: 12
+part: especific
+bloc: E1
+titol: |-
+  Bases de dades i sistemes de gestió
+preguntes:
+  - id: E12-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Independència de les dades
+    origen: |-
+      apunts: q:especifica12-independencia
+    enunciat: |-
+      S'afegeix un índex a una taula per accelerar consultes, sense modificar-ne l'esquema lògic ni les consultes de les aplicacions. Quin concepte il·lustra aquesta situació?
+    opcions:
+      - |-
+        Independència lògica de les dades.
+      - |-
+        Integritat referencial.
+      - |-
+        Normalització de les relacions.
+      - |-
+        Independència física de les dades.
+    correcta: D
+    explicacio: |-
+      Afegir un índex modifica les estructures d'accés físic sense canviar l'esquema lògic ni les consultes. És un exemple d'independència física. La independència lògica es refereix a canvis de l'esquema conceptual que preserven les interfícies externes.
+    revisio: revisada
+
+  - id: E12-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Claus i integritat
+    origen: |-
+      apunts: q:especifica12-claus
+    enunciat: |-
+      Quina afirmació sobre les claus d'una base de dades relacional és correcta?
+    opcions:
+      - |-
+        Una clau composta és qualsevol conjunt de dues columnes de la taula.
+      - |-
+        Una clau forana pot repetir-se en diverses files de la taula que la conté.
+      - |-
+        Una clau primària pot contenir valors nuls si la resta de valors són únics.
+      - |-
+        Una clau candidata és qualsevol conjunt d'atributs que contingui una superclau.
+    correcta: B
+    explicacio: |-
+      Una clau forana pot aparèixer en múltiples files, com quan diverses participacions fan referència a una persona. La clau primària és única i no admet nuls. Una clau candidata és una superclau mínima; un conjunt de columnes només és clau composta si té la capacitat d'identificació corresponent.
+    revisio: revisada
+
+  - id: E12-003
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Components del gestor
+    origen: |-
+      apunts: q:especifica12-optimitzador
+    enunciat: |-
+      Quin component del SGBD selecciona un pla d'execució a partir de les alternatives disponibles i les estimacions de cost?
+    opcions:
+      - |-
+        L'optimitzador de consultes.
+      - |-
+        El catàleg de dades.
+      - |-
+        El gestor de recuperació.
+      - |-
+        El subsistema d'autenticació.
+    correcta: A
+    explicacio: |-
+      L'optimitzador compara plans possibles mitjançant estimacions de cost i selecciona estructures d'accés, ordre d'unions i altres estratègies. El catàleg proporciona metadades que poden ajudar-lo, però no és el component que selecciona el pla.
+    revisio: revisada
+
+  - id: E12-004
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Fragmentació i replicació
+    origen: |-
+      apunts: q:especifica12-distribucio
+    enunciat: |-
+      Quina afirmació distingeix correctament fragmentació i replicació?
+    opcions:
+      - |-
+        La fragmentació divideix les dades i la replicació en manté diverses còpies.
+      - |-
+        La fragmentació s'aplica només a models relacionals i la replicació només a models documentals.
+      - |-
+        La fragmentació exigeix consistència eventual i la replicació exigeix consistència forta.
+      - |-
+        La fragmentació conserva còpies completes i la replicació reparteix files.
+    correcta: A
+    explicacio: |-
+      Fragmentar consisteix a dividir les dades; replicar consisteix a conservar-ne còpies. Es poden combinar mantenint diverses rèpliques de cada fragment. Cap de les dues tècniques determina, per si sola, el model relacional o documental ni les garanties de consistència.
+    revisio: revisada
+
+  - id: E12-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Models i garanties
+    origen: |-
+      apunts: q:especifica12-nosql
+    enunciat: |-
+      Quina afirmació sobre els gestors relacionals i no relacionals és correcta?
+    opcions:
+      - |-
+        Els gestors relacionals requereixen emmagatzemar totes les dades en un únic node.
+      - |-
+        Un esquema flexible elimina la necessitat de definir tipus i regles de validació.
+      - |-
+        Les garanties transaccionals depenen del gestor i de la configuració, no només de l'etiqueta SQL o NoSQL.
+      - |-
+        Els gestors NoSQL comparteixen un únic model d'organització de dades.
+    correcta: C
+    explicacio: |-
+      SQL i NoSQL no determinen per si sols totes les garanties. Hi ha gestors no relacionals amb transaccions i sistemes relacionals distribuïts. Un esquema flexible també necessita definicions, validacions i control de versions.
+    revisio: revisada
+
+  - id: E12-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Cardinalitat d'una unió
+    origen: |-
+      apunts: q:especifica12-join
+    enunciat: |-
+      Una persona té dues files a la taula de participacions i tres files a la taula de contactes. Es fa un `INNER JOIN` entre aquestes dues taules utilitzant només l'identificador de persona, sense altres filtres. Quantes files genera la unió per a aquesta persona?
+    opcions:
+      - |-
+        Dues.
+      - |-
+        Tres.
+      - |-
+        Cinc.
+      - |-
+        Sis.
+    correcta: D
+    explicacio: |-
+      Cada participació coincideix amb cadascun dels tres contactes de la mateixa persona:
+
+      \[ 2 \times 3 = 6. \]
+
+      La unió genera sis files. Comptar-les com si fossin persones produiria una sobreestimació; cal respectar la granularitat i la cardinalitat de les relacions.
+    revisio: revisada
+
+  - id: E12-007
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Recompte i valors nuls
+    origen: |-
+      apunts: q:especifica12-nulls
+    enunciat: |-
+      Una taula conté cinc files. La columna `edat` conté els valors 20, `NULL`, 35, `NULL` i 9999. No s'ha definit cap tractament especial per al codi 9999. Quin resultat retorna aquesta consulta?
+
+      ```
+      SELECT COUNT(*), COUNT(edat)
+      FROM resposta;
+      ```
+    opcions:
+      - |-
+        5 i 5.
+      - |-
+        5 i 3.
+      - |-
+        5 i 2.
+      - |-
+        3 i 3.
+    correcta: B
+    explicacio: |-
+      `COUNT(*)` compta les cinc files. `COUNT(edat)` compta els tres valors no nuls: 20, 35 i 9999.
+
+      El codi 9999 és un valor ordinari per al gestor mentre no es tracti explícitament com a manca de resposta.
+    revisio: revisada
+
+  - id: E12-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Atomicitat d'una transacció
+    origen: |-
+      apunts: q:especifica12-atomicitat
+    enunciat: |-
+      Una transacció ha d'inserir les respostes d'una entrevista i actualitzar-ne l'estat a «completa». La inserció s'executa, però l'actualització falla i s'avorta tota la transacció. Què exigeix l'atomicitat?
+    opcions:
+      - |-
+        Conservar les respostes inserides i deixar l'estat sense actualitzar.
+      - |-
+        Desfer també la inserció de les respostes efectuada dins de la transacció.
+      - |-
+        Conservar els canvis si cap altre usuari els ha consultat.
+      - |-
+        Confirmar la inserció i repetir l'actualització en totes les rèpliques.
+    correcta: B
+    explicacio: |-
+      Si s'avorta tota la transacció, cap de les seves modificacions no ha de quedar aplicada. Per tant, també s'ha de desfer la inserció anterior. Això evita un estat parcial amb respostes desades i una participació que no consta com a completa.
+    revisio: revisada
+
+  - id: E12-009
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Partició de xarxa
+    origen: |-
+      apunts: q:especifica12-cap
+    enunciat: |-
+      Dos nodes d'una base distribuïda perden la comunicació. El sistema ha de garantir que les operacions es comportin com si s'executessin sobre una única còpia actualitzada, respectant l'ordre temporal. Segons CAP, quina conseqüència pot tenir mantenir aquesta garantia?
+    opcions:
+      - |-
+        Les operacions s'atenen amb les dades locals de cada node i es concilien quan es restableix la comunicació.
+      - |-
+        La replicació asíncrona permet mantenir la garantia i atendre totes les peticions durant la partició.
+      - |-
+        Algunes operacions poden haver d'esperar o ser rebutjades mentre dura la partició.
+      - |-
+        Els nodes poden continuar responent lectures amb dades locals, perquè només les escriptures afecten la garantia.
+    correcta: C
+    explicacio: |-
+      Durant una partició, mantenir la consistència exigida pot requerir no atendre algunes operacions fins que sigui possible coordinar-les amb garanties. CAP impedeix garantir simultàniament aquesta consistència i la disponibilitat per a totes les peticions als nodes no fallits durant la partició.
+
+      Atendre lectures o escriptures amb dades locals pot retornar valors desactualitzats o divergents: és l'opció que prioritza la disponibilitat, no la consistència.
+    revisio: revisada
+
+  - id: E12-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Recuperació davant una eliminació
+    origen: |-
+      apunts: q:especifica12-backup
+    enunciat: |-
+      Un sistema replica les dades en diversos nodes. Una eliminació accidental s'ha propagat a totes les rèpliques. Quina mesura és adequada per recuperar l'estat anterior?
+    opcions:
+      - |-
+        Restaurar una còpia anterior i, si escau, aplicar registres fins a un punt previ a l'eliminació.
+      - |-
+        Crear una nova rèplica a partir d'una de les rèpliques actuals.
+      - |-
+        Canviar les lectures a consistència eventual fins que reapareguin les dades.
+      - |-
+        Afegir un índex a la clau primària de la taula eliminada.
+    correcta: A
+    explicacio: |-
+      Les rèpliques actuals ja incorporen l'eliminació. Crear-ne una altra no recupera l'estat anterior.
+
+      Una còpia prèvia, combinada amb registres de transaccions quan el sistema ho permeti, pot restaurar les dades fins a un punt anterior a l'error. Per això la replicació no substitueix les còpies de seguretat.
+    revisio: revisada
+
+  - id: E12-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Base de dades i SGBD
+    enunciat: |-
+      Quina distinció és correcta?
+    opcions:
+      - |-
+        La base de dades és el programari; el SGBD són les dades organitzades.
+      - |-
+        La base de dades són les dades organitzades i les seves estructures; el SGBD és el programari que les gestiona.
+      - |-
+        El sistema de bases de dades és només el programari del gestor.
+      - |-
+        Base de dades i SGBD són sinònims.
+    correcta: B
+    explicacio: |-
+      La base de dades són les dades organitzades i les seves estructures. El SGBD és el programari que permet definir, emmagatzemar, consultar, modificar i administrar les dades, controlant-ne l'accés, la integritat i la recuperació.
+
+      El sistema de bases de dades és el conjunt format per dades, gestor, aplicacions, infraestructura, usuaris i procediments.
+    referencia: |-
+      Concepte i finalitat
+    revisio: revisada
+
+  - id: E12-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Avantatges d'un SGBD
+    enunciat: |-
+      Quina afirmació sobre els avantatges d'un SGBD respecte de fitxers independents és correcta?
+    opcions:
+      - |-
+        Elimina automàticament qualsevol redundància i error.
+      - |-
+        Impedeix l'accés simultani de diversos usuaris.
+      - |-
+        Fa innecessari el disseny de la base de dades.
+      - |-
+        Facilita compartir informació, centralitzar regles, gestionar accessos simultanis i recuperar dades després d'una incidència.
+    correcta: D
+    explicacio: |-
+      Un SGBD facilita compartir informació, centralitzar regles, evitar inconsistències, gestionar accessos simultanis i recuperar dades després d'una incidència.
+
+      No elimina automàticament la redundància o els errors: cal un disseny adequat i una administració correcta.
+    referencia: |-
+      Avantatges respecte de fitxers independents
+    revisio: revisada
+
+  - id: E12-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Esquema i estat
+    enunciat: |-
+      Quina diferència hi ha entre l'esquema i l'estat d'una base de dades?
+    opcions:
+      - |-
+        L'esquema descriu l'estructura (entitats, atributs, relacions, tipus i restriccions); l'estat és el contingut en un moment determinat.
+      - |-
+        L'esquema és el contingut actual; l'estat és l'estructura.
+      - |-
+        L'esquema canvia més sovint que les dades.
+      - |-
+        No hi ha diferència: són dos noms de la mateixa cosa.
+    correcta: A
+    explicacio: |-
+      L'esquema descriu l'estructura de la base de dades: entitats, atributs, relacions, tipus i restriccions. L'estat o instància és el contingut existent en un moment determinat.
+
+      L'esquema sol canviar menys sovint que les dades.
+    referencia: |-
+      Esquema, estat i nivells d'abstracció
+    revisio: revisada
+
+  - id: E12-014
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Nivells d'abstracció
+    enunciat: |-
+      Quina correspondència entre nivells d'abstracció i continguts és correcta?
+    opcions:
+      - |-
+        Extern: vistes adaptades a usuaris o aplicacions; conceptual: organització física; intern: descripció lògica global.
+      - |-
+        Extern: descripció lògica global; conceptual: vistes adaptades a usuaris o aplicacions; intern: organització física.
+      - |-
+        Extern: vistes adaptades a usuaris o aplicacions; conceptual: descripció lògica global; intern: organització física.
+      - |-
+        Extern: fitxers, pàgines i índexs; conceptual: descripció lògica global; intern: vistes adaptades a usuaris.
+    correcta: C
+    explicacio: |-
+      El nivell extern conté vistes adaptades als diferents usuaris o aplicacions (per exemple, una vista d'anàlisi sense identificadors directes). El conceptual és la descripció lògica global de les dades i les seves relacions.
+
+      L'intern és l'organització física: fitxers, pàgines, índexs, particions i altres estructures d'emmagatzematge.
+    referencia: |-
+      Esquema, estat i nivells d'abstracció
+    revisio: revisada
+
+  - id: E12-015
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Independència lògica
+    enunciat: |-
+      Quina afirmació sobre la independència lògica de les dades és correcta?
+    opcions:
+      - |-
+        Consisteix a modificar l'organització física, com els índexs, sense modificar les aplicacions.
+      - |-
+        Consisteix a modificar l'esquema conceptual preservant les interfícies externes, i és més fàcil d'assolir que la física.
+      - |-
+        Consisteix a modificar les vistes externes sense haver de canviar l'esquema conceptual.
+      - |-
+        Consisteix a modificar l'esquema conceptual preservant les interfícies externes; és més difícil d'assolir que la física.
+    correcta: D
+    explicacio: |-
+      La independència lògica consisteix a poder modificar l'esquema conceptual preservant les interfícies externes. És més difícil d'assolir que la física i pot requerir vistes o adaptacions.
+
+      Canviar l'organització interna (com afegir un índex) sense modificar l'esquema lògic ni les aplicacions és independència física.
+    referencia: |-
+      Esquema, estat i nivells d'abstracció
+    revisio: revisada
+
+  - id: E12-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Etapes del disseny
+    enunciat: |-
+      Quin és l'ordre i el contingut de les etapes del disseny d'una base de dades?
+    opcions:
+      - |-
+        Conceptual (entitats, atributs i relacions), lògic (representació segons el model escollit) i físic (emmagatzematge i accés).
+      - |-
+        Lògic (entitats, atributs i relacions), conceptual (representació segons el model escollit) i físic (emmagatzematge i accés).
+      - |-
+        Conceptual (entitats, atributs i relacions), físic (taules i claus del model escollit) i lògic (índexs i fitxers).
+      - |-
+        Conceptual (entitats, atributs i relacions), lògic (índexs i particions) i físic (taules i claus foranes).
+    correcta: A
+    explicacio: |-
+      El disseny comprèn: disseny conceptual (identificar entitats, atributs i relacions del domini), disseny lògic (representar-los segons el model escollit, per exemple en taules i claus) i disseny físic (decidir les estructures d'emmagatzematge i d'accés, com índexs i particions).
+    referencia: |-
+      Disseny conceptual, lògic i físic
+    revisio: revisada
+
+  - id: E12-017
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Restriccions d'integritat i qualitat
+    enunciat: |-
+      Quina afirmació sobre les restriccions d'integritat és correcta?
+    opcions:
+      - |-
+        Si es compleixen totes les restriccions declarades, les dades tenen qualitat estadística.
+      - |-
+        Una edat de 45 anys pot respectar el tipus i el rang admesos i, tanmateix, ser incorrecta per a la persona concreta.
+      - |-
+        La integritat referencial garanteix que cada participació correspon a una persona real de la població.
+      - |-
+        Les restriccions de negoci són les que fixen el tipus de dada i el format de cada columna.
+    correcta: B
+    explicacio: |-
+      Les restriccions poden ser de domini (tipus, formats i valors admissibles), d'entitat (identificació unívoca), referencials (coherència entre registres relacionats) i de negoci (regles pròpies, com una participació per persona i onada).
+
+      La integritat tècnica no equival a qualitat estadística: la integritat referencial només garanteix que existeix el registre relacionat, i la cobertura, el biaix de selecció o la validesa de la mesura requereixen controls addicionals.
+    referencia: |-
+      Integritat i qualitat de les dades
+    revisio: revisada
+
+  - id: E12-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Base de dades distribuïda
+    enunciat: |-
+      Quina afirmació sobre les bases de dades distribuïdes és correcta?
+    opcions:
+      - |-
+        Una aplicació client que accedeix a un servidor remot ja implica una base de dades distribuïda.
+      - |-
+        Organitzen dades en diversos nodes, i la transparència de la distribució n'elimina l'efecte sobre la latència.
+      - |-
+        Organitzen dades lògicament relacionades en diversos nodes connectats per una xarxa, amb accés i gestió coordinats.
+      - |-
+        Organitzen dades lògicament relacionades en diversos nodes, però han de ser no relacionals.
+    correcta: C
+    explicacio: |-
+      Una base de dades distribuïda organitza dades lògicament relacionades en diversos nodes connectats per una xarxa, amb mecanismes coordinats d'accés i gestió. Pot respondre a necessitats d'escalabilitat, proximitat geogràfica, disponibilitat o autonomia organitzativa.
+
+      Un client que accedeix a un únic servidor remot no implica distribució. La transparència no és necessàriament completa ni elimina la latència, i una base distribuïda pot ser relacional o no relacional.
+    referencia: |-
+      Bases de dades distribuïdes
+    revisio: revisada
+
+  - id: E12-019
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tipus de fragmentació
+    enunciat: |-
+      Quina afirmació sobre la fragmentació és correcta?
+    opcions:
+      - |-
+        L'horitzontal distribueix files; la vertical distribueix columnes i exigeix conservar identificadors per reconstruir-les.
+      - |-
+        L'horitzontal distribueix columnes; la vertical distribueix files, i el sharding designa habitualment la vertical.
+      - |-
+        L'horitzontal distribueix files; la vertical distribueix columnes i no necessita repetir identificadors en cada fragment.
+      - |-
+        L'horitzontal distribueix files, i el sharding designa habitualment la fragmentació vertical entre nodes.
+    correcta: A
+    explicacio: |-
+      La fragmentació horitzontal distribueix files (per exemple, segons una funció de l'identificador); la vertical distribueix columnes, i cal conservar els identificadors que permeten relacionar-les. La mixta combina tots dos criteris.
+
+      El sharding acostuma a designar la fragmentació horitzontal entre nodes. La fragmentació no garanteix, per si mateixa, més rendiment.
+    referencia: |-
+      Fragmentació i replicació
+    revisio: revisada
+
+  - id: E12-020
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Replicació i consistència eventual
+    enunciat: |-
+      Quina afirmació sobre la replicació és correcta?
+    opcions:
+      - |-
+        En la replicació síncrona la propagació es completa després de confirmar l'escriptura, cosa que evita afegir latència.
+      - |-
+        En la replicació asíncrona la propagació es completa abans de confirmar l'escriptura, i les lectures són actuals.
+      - |-
+        La consistència eventual garanteix que, un cop confirmada una escriptura, qualsevol lectura n'obté el valor.
+      - |-
+        En la replicació asíncrona la propagació es pot completar després de confirmar l'escriptura, i hi pot haver lectures desactualitzades.
+    correcta: D
+    explicacio: |-
+      En la replicació síncrona, confirmar una escriptura requereix els reconeixements previstos pel protocol, cosa que pot afegir latència. En l'asíncrona, la propagació es pot completar després, i hi pot haver lectures temporalment desactualitzades.
+
+      La consistència eventual significa que, sense noves actualitzacions i amb propagació efectiva, les rèpliques convergeixen; no garanteix llegir immediatament l'últim valor confirmat.
+    referencia: |-
+      Consistència, replicació i comunicació
+    revisio: revisada
+
+  - id: E12-021
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Teorema CAP
+    enunciat: |-
+      Quina afirmació sobre el teorema CAP és correcta?
+    opcions:
+      - |-
+        Permet escollir dues de les tres propietats, encara que no hi hagi cap partició de xarxa.
+      - |-
+        Davant una partició, no es poden garantir alhora la consistència ACID i la resposta a les peticions als nodes no fallits.
+      - |-
+        Davant una partició, no es poden garantir alhora una visió d'única còpia actualitzada i la resposta a les peticions als nodes no fallits.
+      - |-
+        Davant una partició, no es poden garantir alhora la durabilitat dels canvis i la resposta a les peticions als nodes no fallits.
+    correcta: C
+    explicacio: |-
+      Una partició de xarxa separa nodes que continuen funcionant però no es poden comunicar. Davant aquesta partició, CAP expressa que no es poden garantir alhora una visió equivalent a una única còpia actualitzada i la resposta a totes les peticions als nodes no fallits.
+
+      No és una regla per escollir lliurement dues propietats de tres, i la consistència CAP no equival a la consistència ACID ni es refereix a la durabilitat.
+    referencia: |-
+      Consistència, replicació i comunicació
+    revisio: revisada
+
+  - id: E12-022
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Confirmació en dues fases
+    enunciat: |-
+      Quina afirmació sobre la confirmació en dues fases (2PC) és correcta?
+    opcions:
+      - |-
+        Separa la preparació de la decisió de confirmar o avortar, i és el mateix mecanisme que el bloqueig en dues fases.
+      - |-
+        Separa la preparació de la decisió de confirmar o avortar una transacció distribuïda, i pot quedar bloquejada en determinades fallades.
+      - |-
+        Separa la preparació de la decisió de confirmar o avortar, i no pot quedar bloquejada davant cap fallada.
+      - |-
+        Confirma primer en el node coordinador i després propaga la decisió als altres nodes de manera asíncrona.
+    correcta: B
+    explicacio: |-
+      Una transacció que modifica diferents nodes necessita coordinació per evitar confirmacions parcials. La confirmació en dues fases separa preparació i decisió de confirmar o avortar; pot quedar bloquejada en determinades fallades (per exemple, si falla el coordinador després de la preparació).
+
+      No s'ha de confondre amb el bloqueig en dues fases per controlar concurrència. Afegir nodes no assegura una millora proporcional, perquè el cost inclou comunicacions.
+    referencia: |-
+      Consultes i transaccions distribuïdes
+    revisio: revisada
+
+  - id: E12-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Arquitectura de tres capes
+    enunciat: |-
+      En una arquitectura de tres capes, com es relacionen els components?
+    opcions:
+      - |-
+        La interfície accedeix directament al gestor, i el servidor d'aplicacions emmagatzema les dades.
+      - |-
+        La interfície es comunica amb el gestor, que crida el servidor d'aplicacions per validar les dades.
+      - |-
+        Les tres capes són tres còpies replicades de la base de dades en servidors diferents.
+      - |-
+        La interfície es comunica amb un servidor d'aplicacions, que accedeix al gestor; facilita centralitzar validacions i permisos.
+    correcta: D
+    explicacio: |-
+      Es distingeixen presentació (interfície d'usuari), lògica d'aplicació (regles i fluxos de treball) i persistència (accés a les dades mitjançant el SGBD). En una arquitectura de tres capes, la interfície es comunica amb un servidor d'aplicacions, que accedeix al gestor; això facilita centralitzar validacions, permisos i connexions.
+
+      Les aplicacions poden accedir al SGBD mitjançant controladors, interfícies com ODBC o JDBC, biblioteques de llenguatge o serveis d'aplicació.
+    referencia: |-
+      Aplicacions i arquitectura client-servidor
+    revisio: revisada
+
+  - id: E12-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Consultes parametritzades
+    enunciat: |-
+      Quina mesura és essencial per evitar la injecció SQL?
+    opcions:
+      - |-
+        Utilitzar consultes parametritzades, que separen la instrucció SQL dels valors introduïts pels usuaris.
+      - |-
+        Afegir índexs a totes les columnes.
+      - |-
+        Replicar la base de dades en diversos nodes.
+      - |-
+        Desnormalitzar les taules.
+    correcta: A
+    explicacio: |-
+      Separar la instrucció SQL dels valors introduïts pels usuaris evita que aquests valors s'interpretin com a codi SQL. És una mesura essencial davant la injecció SQL.
+    referencia: |-
+      Consultes parametritzades
+    revisio: revisada
+
+  - id: E12-025
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Catàleg i gestor de recuperació
+    enunciat: |-
+      Quina correspondència entre components del SGBD i funcions és correcta?
+    opcions:
+      - |-
+        Catàleg: executa el pla de consulta; gestor de recuperació: recupera un estat coherent després de fallades.
+      - |-
+        Catàleg: metadades sobre esquemes, taules i permisos; gestor de recuperació: selecciona el pla segons el cost.
+      - |-
+        Catàleg: metadades sobre esquemes, taules, restriccions, permisos i índexs; gestor de recuperació: recupera un estat coherent.
+      - |-
+        Catàleg: manté pàgines de dades en memòria; gestor de recuperació: recupera un estat coherent després de fallades.
+    correcta: C
+    explicacio: |-
+      El catàleg o diccionari de dades emmagatzema metadades sobre esquemes, taules, columnes, restriccions, permisos i índexs. El gestor de recuperació utilitza registres de transaccions i altres mecanismes per recuperar un estat coherent després de fallades.
+
+      El motor d'execució executa el pla; l'optimitzador el selecciona; el gestor de memòria intermèdia manté pàgines en memòria; i el subsistema de seguretat gestiona autenticació i autorització.
+    referencia: |-
+      Components principals del gestor
+    revisio: revisada
+
+  - id: E12-026
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Propietats ACID
+    enunciat: |-
+      Quina definició de les propietats ACID és correcta?
+    opcions:
+      - |-
+        Aïllament: els canvis confirmats es conserven davant les fallades; durabilitat: controla què observen les transaccions simultànies.
+      - |-
+        Aïllament: controla què poden observar les transaccions simultànies; durabilitat: els canvis confirmats es conserven davant les fallades cobertes.
+      - |-
+        Aïllament: controla què poden observar les transaccions simultànies; durabilitat: s'apliquen totes les operacions o cap.
+      - |-
+        Aïllament: controla què poden observar les transaccions simultànies; consistència: el gestor detecta tots els errors de les dades.
+    correcta: B
+    explicacio: |-
+      Atomicitat: s'apliquen totes les operacions o cap. Consistència: una transacció correctament definida preserva les regles d'integritat. Aïllament: controla els efectes que les transaccions simultànies poden observar entre si. Durabilitat: els canvis confirmats es conserven davant les fallades cobertes per les garanties del sistema.
+
+      La consistència ACID no implica que el gestor pugui descobrir tots els errors conceptuals.
+    referencia: |-
+      Transaccions i propietats ACID
+    revisio: revisada
+
+  - id: E12-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Anomalies de concurrència
+    enunciat: |-
+      Quina definició d'anomalia de concurrència és correcta?
+    opcions:
+      - |-
+        Lectura fantasma: canvis en el conjunt de files que compleix una condició quan es repeteix una consulta.
+      - |-
+        Lectura bruta: rellegir una fila i trobar-la modificada per una altra transacció ja confirmada.
+      - |-
+        Lectura no repetible: llegir canvis encara no confirmats d'una altra transacció.
+      - |-
+        Serialitzable: executar físicament les transaccions d'una en una, sense concurrència.
+    correcta: A
+    explicacio: |-
+      Lectures brutes: llegir canvis no confirmats. Lectures no repetibles: rellegir una fila modificada per una altra transacció. Lectures fantasma: canvis en el conjunt de files que compleix una condició. Actualitzacions perdudes: sobreescriure un canvi aliè.
+
+      Serialitzable significa un resultat equivalent a algun ordre en sèrie, no executar físicament les transaccions d'una en una. MVCC no implica absència de conflictes.
+    referencia: |-
+      Concurrència i aïllament
+    revisio: revisada
+
+  - id: E12-028
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índexs
+    enunciat: |-
+      Quina afirmació sobre els índexs és correcta?
+    opcions:
+      - |-
+        Un índex ordinari accelera les consultes i, a més, imposa la unicitat dels valors indexats.
+      - |-
+        Si hi ha un índex adequat, l'optimitzador l'utilitza encara que la consulta recuperi gairebé tota la taula.
+      - |-
+        Ocupen espai, però el gestor els actualitza sense cost addicional quan canvien les dades.
+      - |-
+        Ocupen espai, s'han de mantenir quan canvien les dades i poden alentir insercions, actualitzacions i eliminacions.
+    correcta: D
+    explicacio: |-
+      Un índex facilita localitzar registres sense recórrer necessàriament tota la taula, però ocupa espai, s'ha de mantenir i pot alentir les modificacions. Crear índexs sobre totes les columnes no és una estratègia generalment adequada.
+
+      L'optimitzador pot preferir un recorregut complet si la consulta recupera una gran part de la taula. Un índex ordinari no imposa unicitat; un índex únic sí.
+    referencia: |-
+      Índexs i rendiment
+    revisio: revisada
+
+  - id: E12-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Autenticació i autorització
+    enunciat: |-
+      Quina afirmació sobre la seguretat d'una base de dades és correcta?
+    opcions:
+      - |-
+        L'autenticació determina què pot fer un usuari; l'autorització en comprova la identitat.
+      - |-
+        L'autenticació comprova la identitat, i les vistes substitueixen els permisos per restringir l'accés.
+      - |-
+        L'autenticació comprova la identitat; l'autorització determina què pot fer aquella identitat, amb rols i mínim privilegi.
+      - |-
+        L'autenticació comprova la identitat; el mínim privilegi consisteix a donar lectura general i escriptura a qui la necessiti.
+    correcta: C
+    explicacio: |-
+      L'autenticació comprova la identitat i l'autorització determina què pot fer aquella identitat. La gestió de rols i el principi de mínim privilegi limiten l'accés (també de lectura) a les dades necessàries.
+
+      Les vistes poden restringir files i columnes accessibles, però s'han de combinar amb permisos correctes.
+    referencia: |-
+      Seguretat, còpies i recuperació
+    revisio: revisada
+
+  - id: E12-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tipus de claus
+    enunciat: |-
+      Quina definició és correcta?
+    opcions:
+      - |-
+        Clau candidata: qualsevol conjunt d'atributs que identifica unívocament una fila.
+      - |-
+        Clau candidata: superclau mínima, de la qual cap subconjunt conserva la capacitat d'identificar unívocament una fila.
+      - |-
+        Clau candidata: la clau escollida com a identificador principal, única i sense valors nuls.
+      - |-
+        Clau candidata: conjunt d'atributs que fa referència a la clau primària d'una altra taula.
+    correcta: B
+    explicacio: |-
+      Una superclau és un conjunt d'atributs que identifica unívocament una fila; una clau candidata és una superclau mínima. La clau primària és la clau candidata escollida com a identificador principal: és única i no admet nuls.
+
+      Una clau forana fa referència a una clau primària (o amb unicitat admesa) d'una altra taula i no ha de ser única: moltes participacions poden fer referència a la mateixa persona.
+    referencia: |-
+      Claus i integritat referencial
+    revisio: revisada
+
+  - id: E12-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Granularitat
+    enunciat: |-
+      Una taula té una fila per cada intent de contacte. Un informe calcula el nombre de persones contactades amb `COUNT(*)`. Quin problema té?
+    opcions:
+      - |-
+        Cap: cada fila és una persona.
+      - |-
+        `COUNT(*)` no compta files.
+      - |-
+        No respecta la granularitat: compta intents, i una persona pot tenir diversos intents; cal comptar identificadors de persona diferents.
+      - |-
+        Cal utilitzar `ORDER BY` per comptar persones.
+    correcta: C
+    explicacio: |-
+      La granularitat indica què representa cada registre: una persona, una persona en una onada, una resposta o un intent de contacte. Definir-la és essencial per establir claus i evitar duplicacions en les consultes i els càlculs.
+
+      Aquí cada fila és un intent; per comptar persones cal comptar identificadors diferents (per exemple, `COUNT(DISTINCT id_persona)`).
+    referencia: |-
+      Granularitat
+    revisio: revisada
+
+  - id: E12-032
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Relació molts a molts
+    enunciat: |-
+      En una enquesta longitudinal, una persona pot participar en diverses onades i cada onada inclou diverses persones. Només s'admet una participació per persona i onada. Quin disseny és adequat?
+    opcions:
+      - |-
+        Una taula PARTICIPACIO que vinculi persona i onada, amb clau primària composta `(id_persona, id_onada)`.
+      - |-
+        Afegir a la taula PERSONA una columna amb la llista d'onades, separades per comes.
+      - |-
+        Una taula PARTICIPACIO que vinculi persona i onada, amb clau primària `id_persona`.
+      - |-
+        Una taula PARTICIPACIO amb un identificador autonumèric com a única restricció d'unicitat.
+    correcta: A
+    explicacio: |-
+      La relació persona–onada és molts a molts i es pot representar mitjançant una entitat de participació que vinculi persona i onada.
+
+      Si només s'admet una participació per persona i onada, `(id_persona, id_onada)` pot ser una clau primària composta. Amb clau `id_persona`, cada persona només podria participar en una onada; amb només un identificador autonumèric, es podrien repetir participacions. Una llista dins d'una columna vulneraria la primera forma normal.
+    referencia: |-
+      Disseny conceptual, lògic i físic; claus
+    revisio: revisada
+
+  - id: E12-033
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Segona forma normal
+    enunciat: |-
+      La taula `PARTICIPACIO(id_persona, id_onada, estat, nom_persona)` té clau primària `(id_persona, id_onada)`. El nom de la persona depèn només de `id_persona`. Quina forma normal s'incompleix?
+    opcions:
+      - |-
+        La primera forma normal, perquè `nom_persona` es repeteix en diverses files.
+      - |-
+        La tercera forma normal, per una dependència transitiva entre atributs no clau.
+      - |-
+        Cap: `nom_persona` depèn de `id_persona`, que forma part de la clau primària.
+      - |-
+        La segona forma normal: un atribut no primer depèn només d'una part de la clau composta.
+    correcta: D
+    explicacio: |-
+      La segona forma normal exigeix complir la primera i que els atributs no primers no depenguin només d'una part d'una clau candidata composta. `nom_persona` depèn només de `id_persona`, una part de la clau.
+
+      La repetició no vulnera la primera forma normal (no hi ha grups repetitius dins d'una cel·la). Es pot separar en `PERSONA(id_persona, nom)` i `PARTICIPACIO(id_persona, id_onada, estat)`, evitant haver de modificar el nom en múltiples files.
+    referencia: |-
+      Normalització
+    revisio: revisada
+
+  - id: E12-034
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tercera forma normal
+    enunciat: |-
+      La taula `PERSONA(id_persona, codi_municipi, nom_municipi)` té clau primària `id_persona`, i el nom del municipi depèn del codi del municipi. Quina valoració és correcta?
+    opcions:
+      - |-
+        Incompleix la segona forma normal, per una dependència parcial de `nom_municipi` respecte de la clau.
+      - |-
+        Incompleix la tercera forma normal per una dependència transitiva: `id_persona → codi_municipi → nom_municipi`.
+      - |-
+        Compleix la tercera forma normal, perquè tots els atributs depenen de la clau `id_persona`.
+      - |-
+        Incompleix la primera forma normal, perquè el nom del municipi es repeteix en diverses persones.
+    correcta: B
+    explicacio: |-
+      Per a la dependència no trivial `codi_municipi → nom_municipi`, `codi_municipi` no és superclau i `nom_municipi` no és un atribut primer: s'incompleix la tercera forma normal. En termes pràctics, hi ha una dependència transitiva d'un atribut no clau.
+
+      No pot incomplir la segona forma normal per dependència parcial, perquè la clau no és composta. Es pot separar en `MUNICIPI(codi_municipi, nom_municipi)`.
+    referencia: |-
+      Normalització
+    revisio: revisada
+
+  - id: E12-035
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Primera forma normal
+    enunciat: |-
+      Una taula de persones té una columna `telefons` amb valors com «934000000, 600000000». Quina forma normal s'incompleix?
+    opcions:
+      - |-
+        La tercera forma normal.
+      - |-
+        La segona forma normal.
+      - |-
+        La primera forma normal: cada atribut ha de contenir un valor del domini, sense grups repetitius.
+      - |-
+        Cap.
+    correcta: C
+    explicacio: |-
+      La primera forma normal exigeix que cada atribut contingui un valor del domini definit per a cada fila, sense grups repetitius dins de la mateixa estructura.
+
+      Els telèfons es poden registrar en una taula separada, amb una fila per telèfon i la clau de la persona.
+    referencia: |-
+      Normalització
+    revisio: revisada
+
+  - id: E12-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Anomalies i desnormalització
+    enunciat: |-
+      Cada fila de participació repeteix el títol de l'onada. Quan es corregeix un error tipogràfic del títol, només s'actualitzen algunes files. Quin problema il·lustra?
+    opcions:
+      - |-
+        Una anomalia de modificació, causada per la redundància; la normalització la redueix.
+      - |-
+        Una anomalia d'inserció, causada per la redundància; la desnormalització la redueix.
+      - |-
+        Una lectura no repetible, causada per transaccions concurrents sense aïllament.
+      - |-
+        Una anomalia d'eliminació, causada per la manca d'una clau forana cap a l'onada.
+    correcta: A
+    explicacio: |-
+      La normalització organitza les relacions per reduir redundàncies i anomalies d'inserció, modificació i eliminació. Si el títol es repeteix en moltes files, cal modificar-lo a totes, i es poden produir inconsistències: és una anomalia de modificació.
+
+      La desnormalització introdueix redundància deliberada per facilitar lectures, però exigeix controlar com es mantenen coherents les còpies.
+    referencia: |-
+      Normalització
+    revisio: revisada
+
+  - id: E12-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      WHERE i HAVING
+    enunciat: |-
+      Es vol obtenir les onades amb almenys 100 participacions completes. Quina clàusula ha de contenir la condició `COUNT(*) >= 100`?
+    opcions:
+      - |-
+        `WHERE`, perquè filtra les files abans de formar els grups.
+      - |-
+        `WHERE`, perquè `HAVING` només admet columnes del `GROUP BY`.
+      - |-
+        `ORDER BY`, perquè ordena els grups segons el recompte.
+      - |-
+        `HAVING`, perquè filtra grups després de `GROUP BY`.
+    correcta: D
+    explicacio: |-
+      `WHERE` filtra files abans de l'agregació (per exemple, `estat = 'completa'`), `GROUP BY` forma grups i `HAVING` filtra grups, també amb funcions d'agregació (per exemple, `COUNT(*) >= 100`). `ORDER BY` estableix l'ordre del resultat.
+    referencia: |-
+      SQL i operacions bàsiques
+    revisio: revisada
+
+  - id: E12-038
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Resultat d'una consulta agregada
+    enunciat: |-
+      La taula `participacio` conté:
+
+      | id_persona | id_onada | estat |
+      |:---|:---|:---|
+      | 1 | A | completa |
+      | 2 | A | completa |
+      | 3 | A | parcial |
+      | 1 | B | completa |
+      | 2 | B | parcial |
+      | 3 | B | parcial |
+      | 1 | C | completa |
+      | 2 | C | completa |
+      | 3 | C | completa |
+
+      Quin resultat retorna aquesta consulta?
+
+      ```
+      SELECT id_onada, COUNT(*)
+      FROM participacio
+      WHERE estat = 'completa'
+      GROUP BY id_onada
+      HAVING COUNT(*) >= 2;
+      ```
+    opcions:
+      - |-
+        Les onades A, B i C, amb 3 files cadascuna.
+      - |-
+        L'onada A amb 2 i l'onada C amb 3.
+      - |-
+        Només l'onada C, amb 3.
+      - |-
+        L'onada B, amb 1.
+    correcta: B
+    explicacio: |-
+      `WHERE` conserva només les participacions completes: A en té 2, B en té 1 i C en té 3. `HAVING COUNT(*) >= 2` exclou B.
+
+      El resultat és A (2) i C (3). Les 3 files per onada són el recompte sense filtrar l'estat.
+    referencia: |-
+      SQL i operacions bàsiques
+    revisio: revisada
+
+  - id: E12-039
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      LEFT JOIN i cardinalitat
+    enunciat: |-
+      La taula `persona` té 4 persones. A la taula `contacte`, dues persones no tenen cap contacte, una en té 1 i l'altra en té 3. Quantes files retorna `persona LEFT JOIN contacte` per l'identificador de persona?
+    opcions:
+      - |-
+        4.
+      - |-
+        2.
+      - |-
+        6.
+      - |-
+        8.
+    correcta: C
+    explicacio: |-
+      Un `LEFT JOIN` conserva totes les files de la taula esquerra i completa amb nuls quan no hi ha coincidència:
+
+      \[ 1+1+1+3=6. \]
+
+      Un `INNER JOIN` retornaria $1+3=4$ files. En tots dos casos, el resultat no serveix per comptar persones sense tenir en compte la cardinalitat.
+    referencia: |-
+      Unions, valors nuls i duplicacions
+    revisio: revisada
+
+  - id: E12-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comparacions amb NULL
+    enunciat: |-
+      Una analista vol seleccionar les persones sense edat registrada i escriu `WHERE edat = NULL`. La consulta no retorna cap fila. Per què?
+    opcions:
+      - |-
+        Perquè les comparacions ordinàries amb `NULL` donen un resultat desconegut; cal utilitzar `WHERE edat IS NULL`.
+      - |-
+        Perquè `NULL` s'emmagatzema com a zero, i cal escriure `WHERE edat = 0`.
+      - |-
+        Perquè `NULL` s'ha d'escriure entre cometes: `WHERE edat = 'NULL'`.
+      - |-
+        Perquè les comparacions amb `NULL` donen fals; cal utilitzar `WHERE COALESCE(edat, 0) = 0`.
+    correcta: A
+    explicacio: |-
+      `NULL` representa una informació absent o no especificada, no un zero ni una cadena buida. Les comparacions ordinàries amb `NULL` produeixen un resultat desconegut (no fals), i la fila no se selecciona.
+
+      S'utilitzen `IS NULL` i `IS NOT NULL`. Substituir els nuls per zero barrejaria els absents amb les edats iguals a zero.
+    referencia: |-
+      Unions, valors nuls i duplicacions
+    revisio: revisada
+
+  - id: E12-041
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Instruccions SQL de permisos
+    enunciat: |-
+      Un administrador vol donar permís de lectura d'una taula a un rol i, més endavant, retirar-l'hi. Quines instruccions SQL utilitzarà?
+    opcions:
+      - |-
+        `CREATE` i `DROP`.
+      - |-
+        `COMMIT` i `ROLLBACK`.
+      - |-
+        `INSERT` i `DELETE`.
+      - |-
+        `GRANT` i `REVOKE`.
+    correcta: D
+    explicacio: |-
+      SQL inclou instruccions de definició (`CREATE`, `ALTER`, `DROP`), de consulta i modificació (`SELECT`, `INSERT`, `UPDATE`, `DELETE`), de permisos (`GRANT`, `REVOKE`) i de transaccions (`COMMIT`, `ROLLBACK`).
+    referencia: |-
+      SQL i operacions bàsiques
+    revisio: revisada
+
+  - id: E12-042
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ordre dels resultats
+    enunciat: |-
+      Un programa agafa la primera fila d'una consulta `SELECT * FROM entrevista` i suposa que és l'entrevista més recent. Quina valoració és adequada?
+    opcions:
+      - |-
+        És correcte, perquè les files es retornen en ordre d'inserció.
+      - |-
+        No és fiable: sense `ORDER BY` no s'ha de pressuposar cap ordre; cal ordenar explícitament per data.
+      - |-
+        És correcte si la taula té una clau primària autonumèrica, perquè s'hi ordena.
+      - |-
+        És correcte si s'afegeix `LIMIT 1`, que retorna la fila més recent.
+    correcta: B
+    explicacio: |-
+      Sense `ORDER BY`, no s'ha de pressuposar un ordre estable, encara que hi hagi clau primària. `LIMIT` limita el nombre de files, però no determina quines.
+
+      Per obtenir l'entrevista més recent, cal ordenar explícitament per la data (de manera descendent) i, si escau, limitar el resultat.
+    referencia: |-
+      SQL i operacions bàsiques
+    revisio: revisada
+
+  - id: E12-043
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      OLTP i OLAP
+    enunciat: |-
+      El sistema que registra les entrevistes telefòniques i actualitza els contactes, i el magatzem on s'analitzen sèries històriques d'agregats, són, respectivament:
+    opcions:
+      - |-
+        Un sistema OLTP i un sistema OLAP.
+      - |-
+        Un sistema OLAP i un sistema OLTP.
+      - |-
+        Dos sistemes OLAP.
+      - |-
+        Dues bases de dades de grafs.
+    correcta: A
+    explicacio: |-
+      Els sistemes OLTP prioritzen operacions curtes i freqüents, com registrar una entrevista o modificar un contacte. Els OLAP prioritzen consultes analítiques, agregacions i lectura de grans volums.
+
+      Un magatzem de dades pot integrar fonts i conservar informació històrica.
+    referencia: |-
+      Sistemes transaccionals i analítics
+    revisio: revisada
+
+  - id: E12-044
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Esquema en estrella
+    enunciat: |-
+      En un magatzem de dades d'una enquesta, cada fila d'una taula central és una entrevista, amb claus cap a taules de data, territori i entrevistador. Quin disseny és?
+    opcions:
+      - |-
+        Un model de famílies de columnes, perquè la taula central agrupa moltes variables.
+      - |-
+        Un sistema OLTP normalitzat en tercera forma normal, orientat a transaccions.
+      - |-
+        Un esquema en estrella, amb una taula de fets i dimensions descriptives.
+      - |-
+        Un model documental, amb les dimensions imbricades dins de cada entrevista.
+    correcta: C
+    explicacio: |-
+      Un esquema en estrella organitza una taula de fets i dimensions descriptives. És habitual en sistemes analítics (OLAP) i magatzems de dades.
+
+      L'emmagatzematge per columnes pot afavorir agregacions sobre poques variables de moltes files, i no s'ha de confondre amb el model NoSQL de famílies de columnes.
+    referencia: |-
+      Sistemes transaccionals i analítics
+    revisio: revisada
+
+  - id: E12-045
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Model de grafs
+    enunciat: |-
+      Es vol analitzar les participacions accionarials entre empreses i trobar cadenes de control de diversos nivells. Quin model no relacional s'hi adequa més?
+    opcions:
+      - |-
+        Clau-valor, com Redis.
+      - |-
+        De famílies de columnes, com Cassandra.
+      - |-
+        Documental, com MongoDB.
+      - |-
+        De grafs, com Neo4j.
+    correcta: D
+    explicacio: |-
+      Els models de grafs representen nodes, arestes i propietats i faciliten consultes centrades en relacions i recorreguts, com xarxes d'entitats.
+
+      Els de clau-valor són adequats per a accessos directes, memòries cau o estats de sessió; els documentals, per a dades semiestructurades; i els de famílies de columnes, per a consultes conegudes i grans volums distribuïts.
+    referencia: |-
+      Models no relacionals
+    revisio: revisada
+
+  - id: E12-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Gestors documentals i esquema flexible
+    enunciat: |-
+      Un equip guarda en un gestor documental les respostes de qüestionaris amb contingut variable. Proposa no definir cap tipus ni validació, «perquè l'esquema és flexible», i incloure dins de cada resposta totes les dades de la persona. Quina valoració és adequada?
+    opcions:
+      - |-
+        És correcte: l'esquema flexible fa innecessari definir tipus i validacions, i la imbricació no té costos.
+      - |-
+        El model és adequat, però cal definir significats, tipus, versions i validacions; imbricar facilita l'accés a canvi de duplicació.
+      - |-
+        El model documental no és adequat per a contingut variable; cal un model relacional amb una columna per pregunta.
+      - |-
+        Cal definir tipus i validacions; imbricar les dades de la persona evita duplicacions entre documents.
+    correcta: B
+    explicacio: |-
+      Un gestor documental pot admetre documents amb camps diferents, però això no elimina la necessitat de definir significats, tipus, versions i validacions: un esquema flexible continua requerint governança.
+
+      Incorporar dades relacionades dins d'un document facilita l'accés conjunt, però augmenta duplicacions (les dades de la persona es repeteixen a cada resposta); separar-les amb referències evita repeticions a canvi d'altres costos de consulta i coordinació.
+    referencia: |-
+      Models no relacionals
+    revisio: revisada
+
+  - id: E12-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Clau de fragmentació
+    enunciat: |-
+      Una base de dades de registres es fragmenta horitzontalment per any d'alta. Gairebé totes les insercions noves corresponen a l'any en curs, i moltes consultes filtren per territori. Quina valoració és adequada?
+    opcions:
+      - |-
+        La clau pot concentrar les escriptures en un node i obligar a consultar tots els fragments per territori.
+      - |-
+        La clau reparteix bé les escriptures entre nodes, però les consultes per territori consulten tots els fragments.
+      - |-
+        La clau concentra les escriptures en un node, però les consultes per territori es resolen en un sol fragment.
+      - |-
+        La clau és adequada, perquè la fragmentació horitzontal garanteix per si mateixa més rendiment.
+    correcta: A
+    explicacio: |-
+      L'elecció de la clau de fragmentació determina la distribució de càrrega i les consultes que poden resoldre's localment. Si gairebé totes les insercions són de l'any en curs, es concentren en un fragment; i, com que el territori no és la clau, les consultes per territori han de recórrer tots els fragments.
+
+      La fragmentació no garanteix, per si mateixa, més rendiment.
+    referencia: |-
+      Fragmentació i replicació
+    revisio: revisada
+
+  - id: E12-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Actualització perduda
+    enunciat: |-
+      Un comptador d'intents de contacte val 5. Dues transaccions simultànies el llegeixen (5), hi sumen 1 i escriuen el resultat, sense control de concurrència. Quin valor final queda i quina anomalia és?
+    opcions:
+      - |-
+        7, perquè cada transacció suma 1 i el gestor les aplica una darrere l'altra.
+      - |-
+        6, en lloc de 7: és una lectura no repetible.
+      - |-
+        6, en lloc de 7: és una lectura bruta.
+      - |-
+        6, en lloc de 7: és una actualització perduda.
+    correcta: D
+    explicacio: |-
+      Totes dues transaccions escriuen $5+1=6$: la segona sobreescriu el canvi de la primera, i el valor final és 6 en lloc de 7.
+
+      És una actualització perduda (sobreescriure un canvi aliè). No és una lectura bruta, perquè totes dues llegeixen el valor confirmat 5. Els gestors utilitzen bloqueigs o versions de dades (MVCC), entre altres mecanismes, i diferents nivells d'aïllament per evitar-ho.
+    referencia: |-
+      Concurrència i aïllament
+    revisio: revisada
+
+  - id: E12-049
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Còpies de seguretat i reproductibilitat
+    enunciat: |-
+      Un servei fa còpies de seguretat diàries, però mai no n'ha provat la restauració ni ha definit quantes dades pot perdre ni quant de temps pot estar aturat. Quina actuació és prioritària?
+    opcions:
+      - |-
+        Substituir les còpies per una rèplica, que ja protegeix davant eliminacions accidentals.
+      - |-
+        Augmentar el nombre d'índexs.
+      - |-
+        Comprovar la restauració i definir la pèrdua de dades acceptable i el temps màxim de recuperació.
+      - |-
+        Eliminar les còpies antigues, perquè els resultats publicats no s'han de reproduir.
+    correcta: C
+    explicacio: |-
+      Cal comprovar la restauració, definir la pèrdua de dades acceptable i el temps màxim de recuperació. Una rèplica no substitueix una còpia de seguretat, perquè una eliminació accidental pot propagar-se a totes les rèpliques.
+
+      En producció estadística també és important conservar versions identificables de dades, classificacions i programes per reproduir resultats publicats.
+    referencia: |-
+      Seguretat, còpies i recuperació
+    revisio: revisada
+
+  - id: E12-050
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Criteris d'elecció del gestor
+    enunciat: |-
+      Un organisme estadístic ha de triar com organitzar la recollida, l'arxiu de qüestionaris i l'anàlisi. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Cal un sistema relacional per a tot, perquè els sistemes NoSQL no admeten transaccions.
+      - |-
+        Pot ser adequat combinar un sistema transaccional, un repositori documental i un magatzem analític, amb identificadors i versions coherents.
+      - |-
+        Convé un únic gestor per a totes les funcions, perquè és l'única manera d'assegurar la traçabilitat.
+      - |-
+        El criteri decisiu és el volum de dades, que determina si cal un sistema NoSQL.
+    correcta: B
+    explicacio: |-
+      L'elecció ha de considerar l'estructura i l'evolució de les dades, les consultes i relacions, el volum, la concurrència i la latència, les necessitats transaccionals i de consistència, la distribució i disponibilitat, i la seguretat, l'administració, els costos i les capacitats de l'equip.
+
+      NoSQL no implica absència de transaccions, i relacional no implica impossibilitat de distribució. Pot ser adequat combinar sistemes diversos amb identificadors, traçabilitat i versions coherents.
+    referencia: |-
+      Criteris d'elecció
+    revisio: revisada

@@ -1,0 +1,286 @@
+# E41 · Medi ambient i sector agrari · importat de preguntes_especific_34_50.tex
+tema: 41
+part: especific
+bloc: E3
+titol: |-
+  Medi ambient i sector agrari
+preguntes:
+  - id: E41-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Comptes ambientals i comptabilitat nacional
+    origen: |-
+      apunts: q:especifica41-comptes
+    enunciat: |-
+      Quina afirmació descriu correctament la relació entre els comptes ambientals i la comptabilitat nacional?
+    opcions:
+      - |-
+        Els comptes ambientals registren exclusivament les despeses públiques de protecció ambiental.
+      - |-
+        Els comptes ambientals converteixen tots els impactes ambientals en imports monetaris.
+      - |-
+        Els comptes ambientals amplien la informació econòmica amb magnituds físiques i monetàries compatibles amb els comptes nacionals.
+      - |-
+        Els comptes ambientals substitueixen el PIB per una mesura del patrimoni natural.
+    correcta: C
+    explicacio: |-
+      Els comptes ambientals són comptes satèl·lit que amplien la comptabilitat nacional amb informació sobre les relacions entre economia i medi ambient. Combinen magnituds físiques i monetàries, sense substituir el PIB ni exigir que tots els impactes es valorin en euros.
+    revisio: pendent
+
+  - id: E41-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Recollida selectiva i reciclatge
+    origen: |-
+      apunts: q:especifica41-recollida
+    enunciat: |-
+      Quina diferència hi ha entre recollida selectiva neta i reciclatge?
+    opcions:
+      - |-
+        La recollida selectiva neta mesura materials recuperats després del tractament; el reciclatge mesura les entrades als contenidors.
+      - |-
+        La recollida selectiva neta descompta els impropis; el reciclatge implica transformar residus en materials o productes aprofitables.
+      - |-
+        Són equivalents, perquè tot el material recollit sense impropis acaba reciclat.
+      - |-
+        La recollida selectiva neta inclou només residus industrials; el reciclatge inclou també els municipals.
+    correcta: B
+    explicacio: |-
+      La recollida selectiva neta s'obté descomptant els impropis de la recollida selectiva bruta. El reciclatge és una transformació posterior dels residus. Encara que s'hagin descomptat els impropis, poden produir-se pèrdues durant el tractament.
+    revisio: pendent
+
+  - id: E41-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Desacoblament absolut
+    origen: |-
+      apunts: q:especifica41-desacoblament
+    enunciat: |-
+      Quin resultat permet concloure que hi ha desacoblament absolut entre activitat econòmica i consum de materials?
+    opcions:
+      - |-
+        El PIB i el consum de materials disminueixen en la mateixa proporció.
+      - |-
+        El PIB augmenta i el consum de materials disminueix.
+      - |-
+        El PIB augmenta i el consum de materials augmenta més lentament.
+      - |-
+        El PIB es manté constant i el consum de materials augmenta.
+    correcta: B
+    explicacio: |-
+      Hi ha desacoblament absolut quan l'activitat econòmica augmenta mentre disminueix la pressió ambiental considerada. Si totes dues augmenten, però la pressió ho fa més lentament, el desacoblament és relatiu.
+    revisio: pendent
+
+  - id: E41-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Explotació agrària
+    origen: |-
+      apunts: q:especifica41-explotacio
+    enunciat: |-
+      Quina afirmació sobre l'explotació agrària com a unitat estadística és correcta?
+    opcions:
+      - |-
+        Només es considera explotació si el titular és propietari de totes les terres.
+      - |-
+        Cada parcel·la constitueix una explotació diferent, encara que comparteixi gestió amb altres parcel·les.
+      - |-
+        El titular i el cap de l'explotació han de ser necessàriament la mateixa persona.
+      - |-
+        Pot incloure diverses parcel·les, pròpies o arrendades, sota una gestió única.
+    correcta: D
+    explicacio: |-
+      L'explotació es defineix per la gestió única i l'ús de mitjans de producció comuns. Pot comprendre diverses parcel·les amb diferents règims de tinença. El titular i el cap de l'explotació poden ser persones diferents.
+    revisio: pendent
+
+  - id: E41-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Delimitació de l'economia blava
+    origen: |-
+      apunts: q:especifica41-blava
+    enunciat: |-
+      En mesurar l'economia blava, quin criteri de delimitació és adequat?
+    opcions:
+      - |-
+        Identificar les activitats vinculades al mar i atribuir-hi la part corresponent de les activitats mixtes.
+      - |-
+        Incloure totes les empreses domiciliades en municipis costaners.
+      - |-
+        Incloure tota l'activitat turística del territori, independentment de la seva vinculació amb el mar.
+      - |-
+        Incloure únicament les activitats que es desenvolupen físicament sobre l'aigua.
+    correcta: A
+    explicacio: |-
+      El criteri és la vinculació de l'activitat amb el mar i els seus recursos. La ubicació en un municipi costaner no és suficient. En activitats mixtes cal atribuir-hi només la part corresponent per evitar sobreestimacions.
+    revisio: pendent
+
+  - id: E41-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Productivitat material
+    origen: |-
+      apunts: q:especifica41-productivitat
+    enunciat: |-
+      Una economia extreu 80 milions de tones de materials, n'importa 50 milions i n'exporta 30 milions durant un any. El seu PIB és de 250.000 milions d'euros. Quina és la productivitat material?
+    opcions:
+      - |-
+        2.500 €/tona.
+      - |-
+        1.562,5 €/tona.
+      - |-
+        400 €/tona.
+      - |-
+        3.125 €/tona.
+    correcta: A
+    explicacio: |-
+      Primer es calcula el consum domèstic de materials:
+
+      \[ CDM=ED+M-X=80+50-30=100 \quad\text{milions de tones}. \]
+
+      La productivitat material, amb el PIB en milions d'euros i el CDM en milions de tones, és:
+
+      \[ P_M=\frac{PIB}{CDM} =\frac{250.000}{100} =2.500\text{ €/tona}. \]
+    revisio: pendent
+
+  - id: E41-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Recollida selectiva neta
+    origen: |-
+      apunts: q:especifica41-residus
+    enunciat: |-
+      Un municipi genera 2.000 tones de residus municipals. En recull selectivament 900 tones, de les quals el 20% són impropis. Quin percentatge del total generat representa la recollida selectiva neta?
+    opcions:
+      - |-
+        40%.
+      - |-
+        25%.
+      - |-
+        45%.
+      - |-
+        36%.
+    correcta: D
+    explicacio: |-
+      La quantitat recollida selectivament sense impropis és:
+
+      \[ RS_{\mathrm{neta}}=900(1-0,20)=720\text{ tones}. \]
+
+      El percentatge sobre el total generat és:
+
+      \[ \frac{720}{2.000}\cdot100=36\%. \]
+
+      El 45% correspondria a la recollida selectiva bruta.
+    revisio: pendent
+
+  - id: E41-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Potència i energia
+    origen: |-
+      apunts: q:especifica41-energia
+    enunciat: |-
+      Un parc eòlic té una potència instal·lada de 10 MW. Durant cinc hores funciona, de mitjana, al 40% de la seva potència. Quanta energia produeix durant aquest període?
+    opcions:
+      - |-
+        20 MWh.
+      - |-
+        125 MWh.
+      - |-
+        4 MWh.
+      - |-
+        50 MWh.
+    correcta: A
+    explicacio: |-
+      La potència mitjana durant el període és:
+
+      \[ P_{\mathrm{mitjana}}=10\cdot0,40=4\text{ MW}. \]
+
+      L'energia produïda és:
+
+      \[ E=P_{\mathrm{mitjana}}\cdot t =4\text{ MW}\cdot5\text{ h} =20\text{ MWh}. \]
+
+      Els MW mesuren potència; els MWh, energia.
+    revisio: pendent
+
+  - id: E41-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Renda agrària
+    origen: |-
+      apunts: q:especifica41-renda
+    enunciat: |-
+      Un sector agrari presenta, en milions d'euros: producció a preus bàsics de 1.200, consums intermedis de 500, consum de capital fix de 100, altres subvencions a la producció de 60 i altres impostos sobre la producció de 20. Quina és la renda agrària?
+    opcions:
+      - |-
+        600 milions d'euros.
+      - |-
+        640 milions d'euros.
+      - |-
+        700 milions d'euros.
+      - |-
+        740 milions d'euros.
+    correcta: B
+    explicacio: |-
+      El valor afegit brut i el net són:
+
+      \[ VAB=1.200-500=700, \qquad VAN=700-100=600. \]
+
+      La renda agrària s'obté afegint les altres subvencions a la producció i restant els altres impostos:
+
+      \[ \text{Renda agrària}=600+60-20 =640\text{ milions d'euros}. \]
+    revisio: pendent
+
+  - id: E41-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Evolució d'un indicador ODS
+    origen: |-
+      apunts: q:especifica41-ods
+    enunciat: |-
+      Un indicador ODS mesura el percentatge d'aigua residual tractada adequadament. Passa del 70% al 80%, mentre que la fita establerta és arribar al 100%. Quina interpretació és correcta?
+    opcions:
+      - |-
+        L'augment permet considerar assolida la fita perquè l'evolució és favorable.
+      - |-
+        Ha millorat un 10% i encara queda a un 20% de la fita.
+      - |-
+        Ha millorat 10 punts percentuals i encara queda a 20 punts percentuals de la fita.
+      - |-
+        Ha assolit el 80% de millora respecte del valor inicial.
+    correcta: C
+    explicacio: |-
+      La millora és:
+
+      \[ 80-70=10\text{ punts percentuals}. \]
+
+      La distància pendent fins a la fita és:
+
+      \[ 100-80=20\text{ punts percentuals}. \]
+
+      L'augment relatiu respecte del valor inicial seria:
+
+      \[ \frac{80-70}{70}\cdot100\approx14,3\%. \]
+
+      Una evolució favorable no implica que la fita ja s'hagi assolit.
+    revisio: pendent

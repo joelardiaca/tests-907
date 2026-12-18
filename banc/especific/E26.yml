@@ -1,0 +1,306 @@
+# E26 · Models per a variables qualitatives · importat de preguntes_especific_17_33.tex
+tema: 26
+part: especific
+bloc: E2
+titol: |-
+  Models per a variables qualitatives
+preguntes:
+  - id: E26-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Variables fictícies
+    origen: |-
+      apunts: q:especifica26-indicadors
+    enunciat: |-
+      Una variable explicativa té quatre categories. En una regressió amb terme independent, com es representa habitualment sense generar multicol·linealitat perfecta?
+    opcions:
+      - |-
+        Amb tres indicadors i una categoria de referència.
+      - |-
+        Amb quatre indicadors idèntics entre si.
+      - |-
+        Amb quatre indicadors i mantenint el terme independent.
+      - |-
+        Amb un indicador que assigni el valor 1 a qualsevol categoria.
+    correcta: A
+    explicacio: |-
+      Amb terme independent, una variable de $K$ categories es representa habitualment amb $K-1$ indicadors. La categoria de referència correspon al cas en què tots els indicadors valen zero.
+
+      Incloure els quatre indicadors i el terme independent genera multicol·linealitat perfecta, perquè la suma dels indicadors és sempre 1.
+    revisio: pendent
+
+  - id: E26-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Contrast global de l'ANOVA
+    origen: |-
+      apunts: q:especifica26-anova
+    enunciat: |-
+      Una ANOVA compara la puntuació mitjana entre tres mètodes d'ensenyament. El contrast global és significatiu. Què podem concloure?
+    opcions:
+      - |-
+        El primer mètode té la mitjana més alta.
+      - |-
+        Les variàncies dels tres grups són diferents.
+      - |-
+        Les tres mitjanes difereixen totes entre si.
+      - |-
+        Hi ha evidència que no totes les mitjanes són iguals.
+    correcta: D
+    explicacio: |-
+      El contrast global comprova la hipòtesi
+
+      \[ H_0:\mu_1=\mu_2=\mu_3. \]
+
+      Rebutjar-la indica que no totes les mitjanes són iguals. No implica que totes les parelles difereixin ni identifica quin grup té la mitjana més alta. Per concretar les diferències calen comparacions addicionals, controlant la multiplicitat.
+    revisio: pendent
+
+  - id: E26-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Pendents en l'ANCOVA
+    origen: |-
+      apunts: q:especifica26-ancova
+    enunciat: |-
+      Es compara la puntuació final entre dos grups ajustant per la puntuació inicial. El model inclou grup i puntuació inicial, però no la seva interacció.
+
+      Quin supòsit imposa?
+    opcions:
+      - |-
+        Els dos grups tenen la mateixa puntuació inicial mitjana.
+      - |-
+        La puntuació inicial no està relacionada amb la final.
+      - |-
+        Els grups tenen necessàriament la mateixa puntuació final ajustada.
+      - |-
+        La puntuació inicial té el mateix pendent en els dos grups.
+    correcta: D
+    explicacio: |-
+      Sense interacció entre grup i puntuació inicial, el model té un pendent comú:
+
+      \[ E(Y\mid D,X)=\beta_0+\beta_1D+\beta_2X. \]
+
+      Les rectes dels dos grups són paral·leles i la diferència ajustada és $\beta_1$ per a qualsevol valor de $X$. No cal que les mitjanes inicials dels grups siguin iguals.
+    revisio: pendent
+
+  - id: E26-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Resposta multinomial
+    origen: |-
+      apunts: q:especifica26-multinomial
+    enunciat: |-
+      Quina situació encaixa directament amb un model lògit multinomial per a categories sense ordre?
+    opcions:
+      - |-
+        El salari mensual expressat en euros.
+      - |-
+        El partit preferit entre quatre alternatives.
+      - |-
+        El temps fins a abandonar una enquesta panel.
+      - |-
+        La satisfacció baixa, mitjana o alta aprofitant el seu ordre.
+    correcta: B
+    explicacio: |-
+      La preferència entre quatre partits és una resposta amb diverses categories sense un ordre natural. El lògit multinomial modelitza les seves probabilitats respecte d'una categoria de referència.
+
+      El salari és quantitatiu; el temps fins a abandonar un panel és una variable de supervivència. Si es vol aprofitar l'ordre de la satisfacció, és més directe utilitzar un model ordinal.
+    revisio: pendent
+
+  - id: E26-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Independència en models log-lineals
+    origen: |-
+      apunts: q:especifica26-loglineal
+    enunciat: |-
+      En un model log-lineal d'una taula que creua educació i situació laboral, què representa un model amb efectes de les dues variables però sense interacció entre elles?
+    opcions:
+      - |-
+        La reproducció exacta de totes les freqüències observades.
+      - |-
+        Una associació causal entre educació i ocupació.
+      - |-
+        La independència entre educació i situació laboral.
+      - |-
+        La igualtat de totes les freqüències esperades.
+    correcta: C
+    explicacio: |-
+      El model
+
+      \[ \log m_{ab} =\lambda+\lambda^A_a+\lambda^B_b \]
+
+      representa independència entre les dues variables. Els efectes separats permeten totals marginals diferents, però no una associació entre educació i situació laboral. La interacció permet representar aquesta associació.
+    revisio: pendent
+
+  - id: E26-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació d'una interacció
+    origen: |-
+      apunts: q:especifica26-interaccio
+    enunciat: |-
+      El model d'una puntuació és
+
+      \[ \hat Y=10+2X+5D+3XD, \]
+
+      on $D$ identifica dos grups i pren els valors 0 o 1.
+
+      Quan $X=2$, quina diferència predita hi ha entre el grup $D=1$ i el grup $D=0$?
+    opcions:
+      - |-
+        25 punts.
+      - |-
+        5 punts.
+      - |-
+        11 punts.
+      - |-
+        6 punts.
+    correcta: C
+    explicacio: |-
+      Quan $X=2$, per al grup $D=0$,
+
+      \[ \hat Y_0=10+2\cdot2=14. \]
+
+      Per al grup $D=1$,
+
+      \[ \hat Y_1=10+2\cdot2+5+3\cdot2=25. \]
+
+      La diferència és $25-14=11$ punts. Equivalentment, la diferència entre grups és $5+3X$, que per a $X=2$ dona 11.
+    revisio: pendent
+
+  - id: E26-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Odds i probabilitats en el lògit
+    origen: |-
+      apunts: q:especifica26-logit
+    enunciat: |-
+      En un model logístic sense interaccions, una variable indicadora té coeficient $\log(2)$. Per a un perfil determinat, la probabilitat predita amb l'indicador igual a 0 és $0{,}20$.
+
+      Quina és la probabilitat predita quan passa a 1, mantenint constants els altres regressors?
+    opcions:
+      - |-
+        $\displaystyle \frac13$.
+      - |-
+        $0{,}40$.
+      - |-
+        $0{,}80$.
+      - |-
+        $0{,}50$.
+    correcta: A
+    explicacio: |-
+      La raó d'odds és $e^{\log(2)}=2$. Les odds inicials són
+
+      \[ \frac{0{,}20}{1-0{,}20}=0{,}25. \]
+
+      En duplicar-les passen a $0{,}50$. La probabilitat corresponent és
+
+      \[ p_1=\frac{0{,}50}{1+0{,}50}=\frac13. \]
+
+      Duplicar les odds no implica duplicar la probabilitat.
+    revisio: pendent
+
+  - id: E26-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació del pròbit
+    origen: |-
+      apunts: q:especifica26-probit
+    enunciat: |-
+      En un model pròbit, el predictor inicial és 0. Una variable indicadora té coeficient $0{,}5$ i passa de 0 a 1, sense interaccions i mantenint la resta constant. Sabem que
+
+      \[ \Phi(0)=0{,}50,\qquad \Phi(0{,}5)\simeq0{,}691. \]
+
+      Quin canvi aproximat de probabilitat prediu el model?
+    opcions:
+      - |-
+        Un augment de 50 punts percentuals.
+      - |-
+        Un augment de $19{,}1$ punts percentuals.
+      - |-
+        Cap canvi, perquè el predictor inicial és zero.
+      - |-
+        Un augment de $69{,}1$ punts percentuals.
+    correcta: B
+    explicacio: |-
+      El predictor passa de 0 a $0{,}5$. El canvi aproximat de probabilitat és
+
+      \[ \Phi(0{,}5)-\Phi(0) \simeq0{,}691-0{,}50 =0{,}191. \]
+
+      Això equival a $19{,}1$ punts percentuals. El coeficient $0{,}5$ actua sobre el predictor, no directament sobre la probabilitat.
+    revisio: pendent
+
+  - id: E26-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estimació de Kaplan–Meier
+    origen: |-
+      apunts: q:especifica26-kaplan
+    enunciat: |-
+      Deu persones inicien un seguiment. En el primer moment amb esdeveniments, una experimenta l'esdeveniment. Després es censura una altra persona. En el següent moment amb esdeveniments, en queden vuit en risc i una experimenta l'esdeveniment.
+
+      Quina és l'estimació de supervivència just després d'aquest segon esdeveniment?
+    opcions:
+      - |-
+        $0{,}7875$.
+      - |-
+        $0{,}80$.
+      - |-
+        $0{,}70$.
+      - |-
+        $0{,}875$.
+    correcta: A
+    explicacio: |-
+      Kaplan–Meier multiplica les proporcions que continuen sense l'esdeveniment en cada moment amb esdeveniments:
+
+      \[ \hat S =\left(1-\frac1{10}\right) \left(1-\frac18\right) =\frac9{10}\cdot\frac78 =\frac{63}{80} =0{,}7875. \]
+
+      La censura no fa baixar directament la corba, però redueix el conjunt en risc per als moments posteriors.
+    revisio: pendent
+
+  - id: E26-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació del model de Cox
+    origen: |-
+      apunts: q:especifica26-cox
+    enunciat: |-
+      En un model de Cox, l'esdeveniment és trobar feina. Un indicador de participació en un programa té raó de riscos $1{,}5$, sense interaccions.
+
+      Quina interpretació és correcta, mantenint constants les altres covariables?
+    opcions:
+      - |-
+        La probabilitat d'haver trobat feina al cap d'un any és un 50% superior.
+      - |-
+        La taxa instantània de trobar feina és un 50% superior entre qui encara no n'ha trobat.
+      - |-
+        El temps fins a trobar feina es redueix exactament a la meitat.
+      - |-
+        Les odds de trobar feina es multipliquen per $1{,}5$.
+    correcta: B
+    explicacio: |-
+      La raó de riscos $1{,}5$ indica una taxa instantània de trobar feina un 50% superior per als participants, mantenint constants les altres covariables i condicionant a continuar sense feina.
+
+      No és una raó de probabilitats acumulades, d'odds ni de temps fins a trobar feina. Aquesta associació ajustada tampoc té una interpretació causal automàtica.
+    revisio: pendent

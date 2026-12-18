@@ -1,0 +1,308 @@
+# E22 · Mostreig d'unitats elementals · importat de preguntes_especific_17_33.tex
+tema: 22
+part: especific
+bloc: E2
+titol: |-
+  Mostreig d'unitats elementals
+preguntes:
+  - id: E22-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Probabilitat d'inclusió conjunta
+    origen: |-
+      apunts: q:especifica22-inclusio
+    enunciat: |-
+      Què representa $\pi_{ij}$ en un disseny mostral?
+    opcions:
+      - |-
+        La probabilitat d'incloure $j$, sabent que $i$ ja ha entrat a la mostra.
+      - |-
+        La probabilitat que $i$ i $j$ apareguin totes dues a la mateixa mostra.
+      - |-
+        El producte de les probabilitats individuals, en qualsevol disseny.
+      - |-
+        La probabilitat que aparegui almenys una de les dues unitats.
+    correcta: B
+    explicacio: |-
+      $\pi_{ij}$ és la probabilitat que les dues unitats apareguin a la mateixa mostra:
+
+      \[ \pi_{ij}=P(i\in s,\ j\in s). \]
+
+      No és una probabilitat condicionada. Si $\pi_i>0$,
+
+      \[ P(j\in s\mid i\in s)=\frac{\pi_{ij}}{\pi_i}. \]
+
+      Només coincideix amb $\pi_i\pi_j$ si els indicadors d'inclusió són independents.
+    revisio: pendent
+
+  - id: E22-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació del pes de disseny
+    origen: |-
+      apunts: q:especifica22-pes
+    enunciat: |-
+      Per què Horvitz–Thompson dona més pes a les unitats amb menor probabilitat d'inclusió?
+    opcions:
+      - |-
+        Perquè així totes les observacions aporten exactament el mateix al total.
+      - |-
+        Perquè aquestes unitats tenen necessàriament valors més grans de la variable estudiada.
+      - |-
+        Perquè aquestes unitats tenen necessàriament respostes més fiables.
+      - |-
+        Per compensar que són menys probables de seleccionar i representar més unitats poblacionals.
+    correcta: D
+    explicacio: |-
+      El pes de disseny és $d_i=1/\pi_i$. Compensa que una unitat aparegui menys sovint en mostres repetides: quan és seleccionada, contribueix més al total estimat.
+
+      El pes no depèn directament del valor de la variable ni de la fiabilitat de la resposta.
+    revisio: pendent
+
+  - id: E22-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Mostreig sistemàtic
+    origen: |-
+      apunts: q:especifica22-sistematic
+    enunciat: |-
+      En el mostreig sistemàtic amb un únic inici aleatori i probabilitats iguals, quina afirmació és correcta?
+    opcions:
+      - |-
+        Totes les mostres de la mateixa grandària tenen necessàriament la mateixa probabilitat positiva.
+      - |-
+        L'ordre del marc no pot afectar la precisió perquè l'inici és aleatori.
+      - |-
+        Les unitats poden tenir la mateixa probabilitat d'inclusió, encara que no totes les mostres siguin possibles.
+      - |-
+        La variància sempre es calcula exactament amb la fórmula del MAS.
+    correcta: C
+    explicacio: |-
+      La selecció a intervals fixos restringeix les combinacions possibles, encara que totes les unitats tinguin la mateixa probabilitat d'inclusió.
+
+      L'ordre del marc pot afectar la precisió. La fórmula de variància del MAS no és automàticament exacta per al mostreig sistemàtic.
+    revisio: pendent
+
+  - id: E22-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Mostreig proporcional a la grandària
+    origen: |-
+      apunts: q:especifica22-pps
+    enunciat: |-
+      En quina situació és especialment raonable esperar una millora de precisió dels totals amb mostreig proporcional a la grandària?
+    opcions:
+      - |-
+        Quan la grandària auxiliar està estretament relacionada amb la variable d'interès.
+      - |-
+        Quan la grandària auxiliar no té cap relació amb la variable d'interès.
+      - |-
+        Quan es pot prescindir de ponderar perquè totes les unitats tenen la mateixa probabilitat.
+      - |-
+        Quan la grandària auxiliar només es coneix després de seleccionar la mostra.
+    correcta: A
+    explicacio: |-
+      El PPS pot millorar la precisió dels totals quan la grandària auxiliar està estretament relacionada de manera positiva amb la variable d'interès.
+
+      Seleccionar amb més probabilitat les unitats que contribueixen més al total pot reduir la variabilitat de les contribucions ponderades. La grandària auxiliar ha d'estar disponible abans de seleccionar la mostra.
+    revisio: pendent
+
+  - id: E22-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Criteri de l'afixació de Neyman
+    origen: |-
+      apunts: q:especifica22-neyman
+    enunciat: |-
+      Amb grandària mostral total fixa i costos iguals, quin criteri segueix l'afixació de Neyman?
+    opcions:
+      - |-
+        Assignar el mateix nombre d'observacions a tots els estrats.
+      - |-
+        Assignar mostra proporcional al producte de la grandària de l'estrat i la seva desviació estàndard.
+      - |-
+        Assignar més mostra als estrats petits i menys variables.
+      - |-
+        Assignar mostra només segons la grandària poblacional de cada estrat.
+    correcta: B
+    explicacio: |-
+      Amb costos iguals i grandària total fixa, Neyman assigna la mostra segons
+
+      \[ n_h\propto N_hS_h. \]
+
+      Dedica més mostra als estrats grans i més variables per minimitzar la variància del total o de la mitjana.
+
+      L'afixació proporcional utilitza només $N_h$; la uniforme assigna grandàries iguals.
+    revisio: pendent
+
+  - id: E22-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Càlcul de probabilitats d'inclusió
+    origen: |-
+      apunts: q:especifica22-parelles
+    enunciat: |-
+      Una població conté les unitats A, B i C. Se'n seleccionen dues sense reemplaçament i les tres parelles possibles són equiprobables.
+
+      Quins valors tenen $\pi_A$ i $\pi_{AB}$?
+    opcions:
+      - |-
+        $\displaystyle \pi_A=\frac23,\quad \pi_{AB}=\frac12$.
+      - |-
+        $\displaystyle \pi_A=\frac23,\quad \pi_{AB}=\frac13$.
+      - |-
+        $\displaystyle \pi_A=\frac13,\quad \pi_{AB}=\frac13$.
+      - |-
+        $\displaystyle \pi_A=\frac23,\quad \pi_{AB}=\frac49$.
+    correcta: B
+    explicacio: |-
+      Les mostres possibles són AB, AC i BC. A apareix en dues de les tres:
+
+      \[ \pi_A=\frac{2}{3}. \]
+
+      A i B apareixen juntes només en AB:
+
+      \[ \pi_{AB}=\frac{1}{3}. \]
+
+      El valor $1/2$ correspon a la probabilitat d'incloure B condicionada a incloure A.
+    revisio: pendent
+
+  - id: E22-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estimació de Horvitz–Thompson
+    origen: |-
+      apunts: q:especifica22-ht
+    enunciat: |-
+      En una mostra sense reemplaçament s'observen dues unitats: una té $y_1=10$ i $\pi_1=0{,}5$; l'altra té $y_2=20$ i $\pi_2=0{,}25$.
+
+      Quin és el total estimat per Horvitz–Thompson?
+    opcions:
+      - |-
+        100.
+      - |-
+        30.
+      - |-
+        40.
+      - |-
+        60.
+    correcta: A
+    explicacio: |-
+      Horvitz–Thompson suma les contribucions ponderades:
+
+      \[ \hat T_{HT} =\frac{10}{0{,}5}+\frac{20}{0{,}25} =20+80=100. \]
+
+      Els pesos de les dues unitats són 2 i 4, respectivament.
+    revisio: pendent
+
+  - id: E22-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Error estàndard sota MAS
+    origen: |-
+      apunts: q:especifica22-error
+    enunciat: |-
+      En un MAS sense reemplaçament, $N=1.000$, $n=100$ i la variància mostral amb divisor $n-1$ és $s^2=400$.
+
+      Quin és l'error estàndard estimat de la mitjana? Arrodoneix a dos decimals.
+    opcions:
+      - |-
+        $1{,}90$.
+      - |-
+        $20{,}00$.
+      - |-
+        $2{,}00$.
+      - |-
+        $3{,}60$.
+    correcta: A
+    explicacio: |-
+      La fracció mostral és $100/1000=0{,}1$. La variància estimada de la mitjana és
+
+      \[ \widehat{\operatorname{Var}}_d(\bar y) =(1-0{,}1)\frac{400}{100} =3{,}6. \]
+
+      L'error estàndard és l'arrel quadrada:
+
+      \[ \widehat{\operatorname{SE}}(\bar y) =\sqrt{3{,}6}\approx1{,}90. \]
+    revisio: pendent
+
+  - id: E22-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estimació d'una mitjana estratificada
+    origen: |-
+      apunts: q:especifica22-estratificada
+    enunciat: |-
+      Una població es divideix en dos estrats: el primer conté 800 unitats i el segon, 200. Les mitjanes mostrals dels estrats són 10 i 30, respectivament.
+
+      Quin és l'estimador estratificat de la mitjana poblacional?
+    opcions:
+      - |-
+        20.
+      - |-
+        26.
+      - |-
+        40.
+      - |-
+        14.
+    correcta: D
+    explicacio: |-
+      Els pesos poblacionals dels estrats són $800/1000=0{,}8$ i $200/1000=0{,}2$. Per tant,
+
+      \[ \hat{\bar Y}_{st} =0{,}8\cdot10+0{,}2\cdot30 =8+6=14. \]
+
+      Les dues mitjanes no s'han de ponderar igual, perquè els estrats tenen grandàries diferents.
+    revisio: pendent
+
+  - id: E22-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Càlcul de l'afixació de Neyman
+    origen: |-
+      apunts: q:especifica22-afixacio
+    enunciat: |-
+      Dos estrats tenen $N_1=600$ i $S_1=10$, i $N_2=400$ i $S_2=30$.
+
+      Amb costos iguals i una mostra total de 100 unitats, com es reparteix la mostra segons Neyman?
+
+      Arrodoneix als enters més propers mantenint el total de 100.
+    opcions:
+      - |-
+        25 al primer estrat i 75 al segon.
+      - |-
+        60 al primer estrat i 40 al segon.
+      - |-
+        33 al primer estrat i 67 al segon.
+      - |-
+        50 al primer estrat i 50 al segon.
+    correcta: C
+    explicacio: |-
+      Els productes de grandària i desviació estàndard són
+
+      \[ N_1S_1=600\cdot10=6000, \qquad N_2S_2=400\cdot30=12000. \]
+
+      Les assignacions són
+
+      \[ n_1=100\frac{6000}{18000}\approx33{,}33, \qquad n_2=100\frac{12000}{18000}\approx66{,}67. \]
+
+      Arrodonint i mantenint el total de 100, corresponen 33 unitats al primer estrat i 67 al segon.
+    revisio: pendent

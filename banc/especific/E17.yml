@@ -1,0 +1,304 @@
+# E17 · Probabilitat · importat de preguntes_especific_17_33.tex
+tema: 17
+part: especific
+bloc: E2
+titol: |-
+  Probabilitat
+preguntes:
+  - id: E17-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Incompatibilitat i independència
+    origen: |-
+      apunts: q:especifica17-teoria
+    enunciat: |-
+      Siguin $A$ i $B$ dos esdeveniments incompatibles, tots dos amb probabilitat estrictament positiva. Quina afirmació és necessàriament certa?
+    opcions:
+      - |-
+        $A$ i $B$ són complementaris.
+      - |-
+        $P(A\cup B)$ és igual a la més gran de $P(A)$ i $P(B)$.
+      - |-
+        $A$ i $B$ no poden ser independents.
+      - |-
+        $A$ i $B$ són independents.
+    correcta: C
+    explicacio: |-
+      La incompatibilitat implica $P(A\cap B)=0$. Com que les dues probabilitats són positives, $P(A)P(B)>0$. Per tant, no es compleix la condició d'independència $P(A\cap B)=P(A)P(B)$.
+    revisio: pendent
+
+  - id: E17-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Monotonia de la probabilitat
+    origen: |-
+      apunts: q:especifica17-monotonia
+    enunciat: |-
+      Si $A$ i $B$ són esdeveniments i $A\subseteq B$, quina afirmació és necessàriament certa?
+    opcions:
+      - |-
+        $P(A)=P(B)$.
+      - |-
+        $P(A)\leq P(B)$.
+      - |-
+        $P(A)<P(B)$.
+      - |-
+        $P(A)\geq P(B)$.
+    correcta: B
+    explicacio: |-
+      Com que $A\subseteq B$, podem descompondre $B$ en els esdeveniments incompatibles $A$ i $B\setminus A$:
+
+      \[ P(B)=P(A)+P(B\setminus A)\geq P(A). \]
+
+      La desigualtat no ha de ser estricta, perquè $P(B\setminus A)$ pot ser zero.
+    revisio: pendent
+
+  - id: E17-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Condicions de la regla de Laplace
+    origen: |-
+      apunts: q:especifica17-laplace
+    enunciat: |-
+      Quines condicions permeten calcular $P(A)$ amb la regla de Laplace, dividint el nombre de resultats favorables pel nombre de resultats possibles?
+    opcions:
+      - |-
+        L'espai mostral és finit i els resultats elementals són incompatibles.
+      - |-
+        L'espai mostral és numerablement infinit i els resultats són equiprobables.
+      - |-
+        L'espai mostral és finit i els resultats elementals són equiprobables.
+      - |-
+        L'espai mostral és finit i els esdeveniments d'interès són independents.
+    correcta: C
+    explicacio: |-
+      En un espai finit amb $m$ resultats elementals equiprobables, cadascun té probabilitat $1/m$. Per tant,
+
+      \[ P(A)=\frac{\text{nombre de resultats favorables}}{m}. \]
+
+      La incompatibilitat dels resultats no garanteix l'equiprobabilitat.
+    revisio: pendent
+
+  - id: E17-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Fórmula de la probabilitat total
+    origen: |-
+      apunts: q:especifica17-total
+    enunciat: |-
+      Siguin $B_1,\ldots,B_k$ una partició de l'espai mostral, amb $P(B_i)>0$. Quina expressió dona $P(A)$?
+    opcions:
+      - |-
+        $\displaystyle P(A)=\sum_{i=1}^k P(A\mid B_i)P(B_i)$.
+      - |-
+        $\displaystyle P(A)=\sum_{i=1}^k P(A\mid B_i)$.
+      - |-
+        $\displaystyle P(A)=\sum_{i=1}^k P(B_i\mid A)P(B_i)$.
+      - |-
+        $\displaystyle P(A)=\frac1k\sum_{i=1}^k P(A\mid B_i)$.
+    correcta: A
+    explicacio: |-
+      Els esdeveniments $A\cap B_i$ són incompatibles dos a dos i la seva unió és $A$. Així,
+
+      \[ P(A)=\sum_{i=1}^k P(A\cap B_i) =\sum_{i=1}^k P(A\mid B_i)P(B_i). \]
+
+      La mitjana simple de les probabilitats condicionades no és una fórmula general: només és vàlida quan tots els grups tenen el mateix pes, $P(B_i)=1/k$.
+    revisio: pendent
+
+  - id: E17-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Axioma d'additivitat numerable
+    origen: |-
+      apunts: q:especifica17-additivitat
+    enunciat: |-
+      Quina afirmació expressa correctament l'axioma d'additivitat numerable d'una probabilitat $P$?
+    opcions:
+      - |-
+        Per a qualsevol successió d'esdeveniments independents, $\displaystyle P\left(\bigcup_{i=1}^{\infty}A_i\right) =\sum_{i=1}^{\infty}P(A_i)$.
+      - |-
+        Per a qualsevol successió d'esdeveniments incompatibles dos a dos, $\displaystyle P\left(\bigcup_{i=1}^{\infty}A_i\right) =\prod_{i=1}^{\infty}P(A_i)$.
+      - |-
+        Per a qualsevol successió d'esdeveniments, encara que se superposin, $\displaystyle P\left(\bigcup_{i=1}^{\infty}A_i\right) =\sum_{i=1}^{\infty}P(A_i)$.
+      - |-
+        Per a qualsevol successió d'esdeveniments incompatibles dos a dos, $\displaystyle P\left(\bigcup_{i=1}^{\infty}A_i\right) =\sum_{i=1}^{\infty}P(A_i)$.
+    correcta: D
+    explicacio: |-
+      L'axioma d'additivitat numerable estableix que, per a una successió d'esdeveniments incompatibles dos a dos,
+
+      \[ P\left(\bigcup_{i=1}^{\infty}A_i\right) =\sum_{i=1}^{\infty}P(A_i). \]
+
+      La independència no implica incompatibilitat. Si els esdeveniments se superposen, sumar-ne directament les probabilitats compta més d'una vegada les interseccions.
+    revisio: pendent
+
+  - id: E17-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Probabilitat condicionada i resposta a una enquesta
+    origen: |-
+      apunts: q:especifica17-practica
+    enunciat: |-
+      En una població, el 40% de les persones pertanyen al grup $A$. La probabilitat de respondre una enquesta és del 75% entre les persones d'$A$ i del 50% entre les altres.
+
+      Se selecciona una persona a l'atzar de la població i es constata que ha respost. Quina és la probabilitat que pertanyi al grup $A$?
+    opcions:
+      - |-
+        50%.
+      - |-
+        75%.
+      - |-
+        60%.
+      - |-
+        40%.
+    correcta: A
+    explicacio: |-
+      Denotem per $R$ l'esdeveniment de respondre. Per la fórmula de la probabilitat total,
+
+      \[ P(R)=0{,}75\cdot0{,}40+0{,}50\cdot0{,}60=0{,}60. \]
+
+      Per Bayes,
+
+      \[ P(A\mid R) =\frac{P(R\mid A)P(A)}{P(R)} =\frac{0{,}75\cdot0{,}40}{0{,}60} =0{,}50. \]
+    revisio: pendent
+
+  - id: E17-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Probabilitat condicionada amb dos daus
+    origen: |-
+      apunts: q:especifica17-daus
+    enunciat: |-
+      Es llancen dos daus equilibrats i independents. Sabem que el primer ha donat un nombre parell. Quina és la probabilitat que la suma dels dos sigui 8?
+    opcions:
+      - |-
+        $\displaystyle \frac16$.
+      - |-
+        $\displaystyle \frac12$.
+      - |-
+        $\displaystyle \frac{5}{36}$.
+      - |-
+        $\displaystyle \frac13$.
+    correcta: A
+    explicacio: |-
+      Condicionant al fet que el primer dau és parell, hi ha $3\cdot6=18$ parells ordenats equiprobables. Sumen 8 els parells $(2,6)$, $(4,4)$ i $(6,2)$. Per tant,
+
+      \[ P(\text{suma}=8\mid\text{primer dau parell}) =\frac3{18}=\frac16. \]
+    revisio: pendent
+
+  - id: E17-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Selecció de registres sense reemplaçament
+    origen: |-
+      apunts: q:especifica17-registres
+    enunciat: |-
+      Un fitxer conté 5 registres: 3 són vàlids i 2 no ho són. Se'n seleccionen 2 a l'atzar, sense reemplaçament, de manera que totes les parelles són equiprobables.
+
+      Quina és la probabilitat que almenys un dels dos registres sigui vàlid?
+    opcions:
+      - |-
+        $\displaystyle \frac3{10}$.
+      - |-
+        $\displaystyle \frac35$.
+      - |-
+        $\displaystyle \frac{21}{25}$.
+      - |-
+        $\displaystyle \frac9{10}$.
+    correcta: D
+    explicacio: |-
+      L'esdeveniment complementari és seleccionar dos registres no vàlids. Sense reemplaçament,
+
+      \[ P(\text{cap registre vàlid}) =\frac25\cdot\frac14=\frac1{10}. \]
+
+      Per tant,
+
+      \[ P(\text{almenys un registre vàlid}) =1-\frac1{10}=\frac9{10}. \]
+    revisio: pendent
+
+  - id: E17-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Àlgebra d'esdeveniments i complements
+    origen: |-
+      apunts: q:especifica17-algebra
+    enunciat: |-
+      En seleccionar un registre a l'atzar, $A$ indica que compleix un primer criteri i $B$ que compleix un segon. Sabem que
+
+      \[ P(A)=0{,}55,\qquad P(B)=0{,}40,\qquad P(A\cup B)=0{,}70. \]
+
+      Quina és $P(A^c\cup B^c)$, és a dir, la probabilitat que el registre no compleixi simultàniament tots dos criteris?
+    opcions:
+      - |-
+        $0{,}25$.
+      - |-
+        $0{,}75$.
+      - |-
+        $0{,}70$.
+      - |-
+        $0{,}30$.
+    correcta: B
+    explicacio: |-
+      La probabilitat de complir tots dos criteris és
+
+      \[ P(A\cap B) =P(A)+P(B)-P(A\cup B) =0{,}55+0{,}40-0{,}70 =0{,}25. \]
+
+      Per la llei de De Morgan,
+
+      \[ A^c\cup B^c=(A\cap B)^c. \]
+
+      Per tant,
+
+      \[ P(A^c\cup B^c)=1-P(A\cap B)=1-0{,}25=0{,}75. \]
+    revisio: pendent
+
+  - id: E17-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Unió i comprovació de la independència
+    origen: |-
+      apunts: q:especifica17-independencia-calcul
+    enunciat: |-
+      En una població, la probabilitat de complir el requisit $A$ és $0{,}50$, la de complir $B$ és $0{,}40$ i la de complir tots dos és $0{,}20$.
+
+      Quina és la probabilitat de complir almenys un requisit i què podem concloure sobre la independència d'$A$ i $B$?
+    opcions:
+      - |-
+        La probabilitat és $0{,}70$ i $A$ i $B$ no són independents.
+      - |-
+        La probabilitat és $0{,}70$ i $A$ i $B$ són independents.
+      - |-
+        La probabilitat és $0{,}90$ i $A$ i $B$ no són independents.
+      - |-
+        La probabilitat és $0{,}90$ i $A$ i $B$ són independents.
+    correcta: B
+    explicacio: |-
+      La probabilitat de complir almenys un requisit és
+
+      \[ P(A\cup B) =P(A)+P(B)-P(A\cap B) =0{,}50+0{,}40-0{,}20 =0{,}70. \]
+
+      A més,
+
+      \[ P(A)P(B)=0{,}50\cdot0{,}40 =0{,}20=P(A\cap B). \]
+
+      Es compleix la condició d'independència. Tenir una intersecció amb probabilitat positiva no implica dependència.
+    revisio: pendent

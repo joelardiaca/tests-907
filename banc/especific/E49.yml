@@ -1,0 +1,266 @@
+# E49 · Inversió i comerç exterior · importat de preguntes_especific_34_50.tex
+tema: 49
+part: especific
+bloc: E3
+titol: |-
+  Inversió i comerç exterior
+preguntes:
+  - id: E49-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Comerç interregional
+    origen: |-
+      apunts: q:especifica49-interregional
+    enunciat: |-
+      Una empresa catalana ven mercaderies a una empresa de València. Des de la perspectiva de Catalunya, com es classifica aquest flux?
+    opcions:
+      - |-
+        Comerç amb l'estranger.
+      - |-
+        Comerç interregional amb la resta d'Espanya.
+      - |-
+        Comerç intraregional.
+      - |-
+        Inversió exterior directa.
+    correcta: B
+    explicacio: |-
+      La venda entre Catalunya i la Comunitat Valenciana és comerç interregional amb la resta d'Espanya. El comerç intraregional es produeix dins de Catalunya; el comerç amb l'estranger, amb altres països.
+    revisio: pendent
+
+  - id: E49-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Fonts del comerç amb l'estranger
+    origen: |-
+      apunts: q:especifica49-fonts
+    enunciat: |-
+      Quina correspondència entre fonts i operacions és correcta?
+    opcions:
+      - |-
+        Intrastat recull intercanvis intracomunitaris de béns; les declaracions duaneres, principalment els extracomunitaris.
+      - |-
+        Intrastat registra serveis internacionals; les declaracions duaneres, mercaderies.
+      - |-
+        Les declaracions duaneres registren exclusivament intercanvis dins de la UE.
+      - |-
+        Intrastat registra el comerç entre comunitats autònomes.
+    correcta: A
+    explicacio: |-
+      Intrastat recull els intercanvis intracomunitaris de béns subjectes a declaració. Les declaracions duaneres proporcionen informació principalment sobre els intercanvis extracomunitaris. No són fonts generals del comerç de serveis ni del comerç entre comunitats autònomes.
+    revisio: pendent
+
+  - id: E49-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Nomenclatures comercials
+    origen: |-
+      apunts: q:especifica49-nomenclatures
+    enunciat: |-
+      Quina afirmació sobre les nomenclatures és correcta?
+    opcions:
+      - |-
+        TARIC i la classificació d'activitats econòmiques tenen la mateixa finalitat i estructura.
+      - |-
+        La nomenclatura combinada classifica les empreses segons la seva activitat principal.
+      - |-
+        Les revisions de codis no afecten la comparabilitat temporal dels productes.
+      - |-
+        La nomenclatura combinada desenvolupa el sistema harmonitzat amb codis europeus de vuit dígits.
+    correcta: D
+    explicacio: |-
+      La nomenclatura combinada desenvolupa el sistema harmonitzat amb codis de vuit dígits. Classifica mercaderies, no empreses segons l'activitat principal. Les revisions dels codis poden requerir correspondències per comparar anys.
+    revisio: pendent
+
+  - id: E49-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Relació d'inversió directa
+    origen: |-
+      apunts: q:especifica49-directa
+    enunciat: |-
+      Quin criteri identifica, amb caràcter general, una relació d'inversió directa?
+    opcions:
+      - |-
+        Disposar almenys del 10% dels drets de vot en una empresa resident en una altra economia.
+      - |-
+        Finançar exclusivament la construcció de noves instal·lacions.
+      - |-
+        Comprar qualsevol actiu financer emès per un no resident.
+      - |-
+        Tenir necessàriament més del 50% del capital de l'empresa.
+    correcta: A
+    explicacio: |-
+      El criteri internacional bàsic és disposar almenys del 10% dels drets de vot en una empresa resident en una altra economia. La inversió directa implica influència significativa, però no exigeix control majoritari ni creació de noves instal·lacions.
+    revisio: pendent
+
+  - id: E49-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Posició d'inversió exterior
+    origen: |-
+      apunts: q:especifica49-posicio
+    enunciat: |-
+      Quina afirmació sobre la posició d'inversió exterior és correcta?
+    opcions:
+      - |-
+        Mesura un estoc en una data i pot variar per transaccions, revaloracions i altres ajustos.
+      - |-
+        És sempre igual a la suma de totes les inversions brutes històriques.
+      - |-
+        Només canvia quan s'obren o es tanquen empreses.
+      - |-
+        Mesura les operacions d'inversió fetes durant un trimestre.
+    correcta: A
+    explicacio: |-
+      La posició és un estoc en una data. La seva evolució incorpora fluxos nets, revaloracions i altres ajustos:
+
+      \[ P_{\mathrm{final}} = P_{\mathrm{inicial}} +\text{Fluxos nets} +\text{Revaloracions} +\text{Altres ajustos}. \]
+
+      Per això no equival necessàriament a sumar els fluxos històrics.
+    revisio: pendent
+
+  - id: E49-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Saldo comercial i cobertura
+    origen: |-
+      apunts: q:especifica49-cobertura
+    enunciat: |-
+      Un territori exporta béns per 150 milions i n'importa per 200 milions. Quin saldo comercial i quina taxa de cobertura presenta?
+    opcions:
+      - |-
+        Saldo de +50 milions i cobertura del 133,3%.
+      - |-
+        Saldo de +50 milions i cobertura del 75%.
+      - |-
+        Saldo de $-50$ milions i cobertura del 75%.
+      - |-
+        Saldo de $-50$ milions i cobertura del 133,3%.
+    correcta: C
+    explicacio: |-
+      El saldo comercial és:
+
+      \[ S=X-M=150-200=-50\text{ milions}. \]
+
+      La taxa de cobertura és:
+
+      \[ TC=\frac{X}{M}\cdot100 =\frac{150}{200}\cdot100=75\%. \]
+
+      Les exportacions cobreixen el 75% del valor de les importacions.
+    revisio: pendent
+
+  - id: E49-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Expectatives exportadores
+    origen: |-
+      apunts: q:especifica49-expectatives
+    enunciat: |-
+      En una enquesta exportadora, el 35% dels informants preveu una millora de la cartera, el 45% estabilitat i el 20% un empitjorament. Quina interpretació és correcta?
+    opcions:
+      - |-
+        El saldo és de +25 punts percentuals, després d'excloure les respostes neutres.
+      - |-
+        El saldo és de +15 punts percentuals, sense que això impliqui un augment de les exportacions del 15%.
+      - |-
+        El saldo és del 35%, perquè les respostes negatives no es compten.
+      - |-
+        Les exportacions augmentaran necessàriament un 15%.
+    correcta: B
+    explicacio: |-
+      El saldo és:
+
+      \[ S=p^{+}-p^{-}=35-20=+15\text{ punts percentuals}. \]
+
+      Les respostes neutres formen part del denominador dels percentatges, però no entren en la resta. El saldo mesura el predomini d'opinions favorables, no la magnitud prevista del creixement exportador.
+    revisio: pendent
+
+  - id: E49-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Inversor immediat i control últim
+    origen: |-
+      apunts: q:especifica49-origen
+    enunciat: |-
+      Un grup dels Estats Units inverteix a Catalunya mitjançant una filial resident als Països Baixos que és la titular directa de la participació. Quina classificació és coherent?
+    opcions:
+      - |-
+        País immediat: Estats Units; país de control últim: Països Baixos.
+      - |-
+        País immediat: Països Baixos; país de control últim: Estats Units.
+      - |-
+        País immediat i país de control últim: Països Baixos.
+      - |-
+        País immediat: Catalunya; país de control últim: Estats Units.
+    correcta: B
+    explicacio: |-
+      El titular directe de la participació resideix als Països Baixos, que són el país immediat. El grup que exerceix el control últim és dels Estats Units. L'ús d'una filial intermèdia pot fer que aquests dos països siguin diferents.
+    revisio: pendent
+
+  - id: E49-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Inversió neta
+    origen: |-
+      apunts: q:especifica49-neta
+    enunciat: |-
+      Durant un any es registren inversions brutes de 600 milions i desinversions de 750 milions. Què es pot concloure?
+    opcions:
+      - |-
+        No s'ha produït cap nova inversió.
+      - |-
+        La inversió neta és de +150 milions.
+      - |-
+        La posició final d'inversió és necessàriament negativa.
+      - |-
+        La inversió neta és de $-150$ milions, encara que hi hagi hagut noves inversions.
+    correcta: D
+    explicacio: |-
+      La inversió neta és:
+
+      \[ I_{\mathrm{neta}} =I_{\mathrm{bruta}}-\text{Desinversió} =600-750=-150\text{ milions}. \]
+
+      Hi ha hagut inversions brutes, però les desinversions les superen. El signe del flux net no determina, per si sol, el nivell de la posició final.
+    revisio: pendent
+
+  - id: E49-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Adquisició d'una empresa existent
+    origen: |-
+      apunts: q:especifica49-adquisicio
+    enunciat: |-
+      Una empresa estrangera compra a un propietari resident el 100% d'una empresa catalana existent per 80 milions. L'operació no incorpora ampliacions ni compra d'equipament. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Els 80 milions s'han de comptar com una exportació catalana de béns.
+      - |-
+        No és inversió directa perquè l'empresa adquirida ja existia.
+      - |-
+        Hi ha una operació d'inversió directa rebuda, però no implica per si mateixa 80 milions de nova capacitat productiva.
+      - |-
+        La formació bruta de capital fix catalana augmenta necessàriament en 80 milions.
+    correcta: C
+    explicacio: |-
+      La compra del 100% d'una empresa resident per un inversor no resident és una operació d'inversió directa rebuda. És un canvi de propietat i no implica necessàriament inversió en nous actius productius. No és una exportació de mercaderies ni un augment automàtic de la formació bruta de capital fix.
+    revisio: pendent

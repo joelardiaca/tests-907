@@ -1,0 +1,312 @@
+# E30 · Models de sèries temporals · importat de preguntes_especific_17_33.tex
+tema: 30
+part: especific
+bloc: E2
+titol: |-
+  Models de sèries temporals
+preguntes:
+  - id: E30-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estacionarietat feble
+    origen: |-
+      apunts: q:especifica30-estacionarietat
+    enunciat: |-
+      Quina condició caracteritza un procés estacionari en sentit feble?
+    opcions:
+      - |-
+        Té mitjana i variància constants, i l'autocovariància depèn només del retard, amb segons moments finits.
+      - |-
+        La mitjana augmenta linealment i la variància és constant.
+      - |-
+        La sèrie té necessàriament el mateix valor en tots els períodes.
+      - |-
+        Les observacions són necessàriament independents.
+    correcta: A
+    explicacio: |-
+      L'estacionarietat feble exigeix segons moments finits, mitjana i variància constants, i una autocovariància que depengui només de la separació temporal:
+
+      \[ E(Y_t)=\mu,\qquad \operatorname{Cov}(Y_t,Y_{t-h})=\gamma(h). \]
+
+      La sèrie pot fluctuar i presentar dependència temporal. No cal que les observacions siguin independents.
+    revisio: pendent
+
+  - id: E30-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Ergodicitat
+    origen: |-
+      apunts: q:especifica30-ergodicitat
+    enunciat: |-
+      Per què és rellevant l'ergodicitat quan només observem una trajectòria llarga d'una sèrie?
+    opcions:
+      - |-
+        Perquè garanteix prediccions futures sense error.
+      - |-
+        Perquè transforma automàticament qualsevol tendència en una constant.
+      - |-
+        Perquè elimina totes les autocorrelacions de la sèrie.
+      - |-
+        Perquè permet estimar característiques del procés amb promitjos temporals, sota les condicions corresponents.
+    correcta: D
+    explicacio: |-
+      L'ergodicitat permet relacionar els promitjos temporals d'una trajectòria amb característiques del procés, sota les condicions corresponents.
+
+      Això justifica estimar aquestes característiques amb una realització llarga. No elimina l'autocorrelació ni la incertesa predictiva.
+    revisio: pendent
+
+  - id: E30-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Model de mitjana mòbil
+    origen: |-
+      apunts: q:especifica30-ma
+    enunciat: |-
+      En el model
+
+      \[ Y_t=\mu+\varepsilon_t+\theta\varepsilon_{t-1}, \]
+
+      què representa el terme MA(1)?
+    opcions:
+      - |-
+        Una regressió de $Y$ exclusivament sobre el seu valor anterior.
+      - |-
+        La dependència respecte de la innovació actual i la del període anterior.
+      - |-
+        Un xoc amb efecte permanent i constant sobre tots els valors futurs.
+      - |-
+        La mitjana aritmètica dels dos últims valors observats de $Y$.
+    correcta: B
+    explicacio: |-
+      L'MA(1) combina la innovació actual amb la del període anterior. Una innovació $\varepsilon_t$ contribueix a $Y_t$ amb coeficient 1 i a $Y_{t+1}$ amb coeficient $\theta$, però no als períodes posteriors.
+
+      No és una mitjana aritmètica de valors observats, ni una autoregressió sobre $Y_{t-1}$.
+    revisio: pendent
+
+  - id: E30-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Hipòtesis dels contrasts ADF i KPSS
+    origen: |-
+      apunts: q:especifica30-contrastos
+    enunciat: |-
+      Quina afirmació descriu correctament les hipòtesis nul·les habituals d'ADF i KPSS?
+    opcions:
+      - |-
+        ADF té com a nul·la l'estacionarietat; KPSS, una arrel unitària.
+      - |-
+        Tots dos tenen com a nul·la l'estacionarietat.
+      - |-
+        ADF té com a nul·la una arrel unitària; KPSS, l'estacionarietat.
+      - |-
+        Tots dos tenen com a nul·la una arrel unitària.
+    correcta: C
+    explicacio: |-
+      ADF té com a hipòtesi nul·la una arrel unitària. KPSS té com a nul·la l'estacionarietat, al voltant d'un nivell o d'una tendència segons l'especificació.
+
+      La manca de rebuig no prova la hipòtesi nul·la. Cal valorar els termes deterministes, els retards i la potència dels contrasts.
+    revisio: pendent
+
+  - id: E30-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Identificació en un VAR estructural
+    origen: |-
+      apunts: q:especifica30-svar
+    enunciat: |-
+      En un VAR d'activitat i atur, les innovacions de les dues equacions estan correlacionades contemporàniament.
+
+      Què cal per interpretar-les com a xocs econòmics diferenciats en un VAR estructural?
+    opcions:
+      - |-
+        Augmentar sempre el nombre de retards fins que superi el nombre d'observacions.
+      - |-
+        Introduir restriccions d'identificació justificades, com restriccions contemporànies o de llarg termini.
+      - |-
+        Suposar que una bona predicció garanteix una interpretació causal.
+      - |-
+        Anomenar la primera innovació xoc d'activitat, sense cap supòsit addicional.
+    correcta: B
+    explicacio: |-
+      Les innovacions del VAR reduït poden combinar diversos xocs estructurals. Per separar-los calen restriccions addicionals justificades, com restriccions contemporànies, de llarg termini o de signe.
+
+      La interpretació econòmica i causal depèn de la validesa d'aquestes restriccions, no només de l'ajust o la predicció del model.
+    revisio: pendent
+
+  - id: E30-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Predicció en un AR(1)
+    origen: |-
+      apunts: q:especifica30-prediccio
+    enunciat: |-
+      Una sèrie segueix el model
+
+      \[ Y_t-10=0{,}8(Y_{t-1}-10)+\varepsilon_t. \]
+
+      L'últim valor observat és 15 i les innovacions futures tenen esperança condicional zero.
+
+      Quina és la predicció un període endavant?
+    opcions:
+      - |-
+        14.
+      - |-
+        4.
+      - |-
+        15.
+      - |-
+        12.
+    correcta: A
+    explicacio: |-
+      La mitjana del model és 10. La desviació actual és $15-10=5$. Amb esperança condicional zero de la innovació futura,
+
+      \[ \hat Y_{t+1\mid t} =10+0{,}8(15-10) =10+4 =14. \]
+
+      La desviació predita es redueix, però cal tornar a sumar la mitjana.
+    revisio: pendent
+
+  - id: E30-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Diferència estacional
+    origen: |-
+      apunts: q:especifica30-estacional
+    enunciat: |-
+      Es vol calcular la primera diferència estacional d'una sèrie mensual amb periodicitat 12. El valor de març de 2026 és 130 i el de març de 2025 és 100.
+
+      Quin és el valor diferenciat de març de 2026?
+    opcions:
+      - |-
+        $0{,}30$.
+      - |-
+        $1{,}30$.
+      - |-
+        230.
+      - |-
+        30.
+    correcta: D
+    explicacio: |-
+      La diferència estacional mensual amb periodicitat 12 és
+
+      \[ \Delta_{12}Y_t=Y_t-Y_{t-12}. \]
+
+      Per tant,
+
+      \[ 130-100=30. \]
+
+      És una diferència en les unitats originals, no una taxa de variació ni un quocient.
+    revisio: pendent
+
+  - id: E30-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Identificació amb FAC i FACP
+    origen: |-
+      apunts: q:especifica30-fac
+    enunciat: |-
+      En els patrons poblacionals d'una sèrie estacionària, la FAC decau progressivament i la FACP és diferent de zero només al primer retard.
+
+      Quin model és el candidat més directe?
+    opcions:
+      - |-
+        Un passeig aleatori.
+      - |-
+        Un AR(1).
+      - |-
+        Un soroll blanc.
+      - |-
+        Un MA(1).
+    correcta: B
+    explicacio: |-
+      En un AR(1) estacionari, la FAC decau geomètricament i la FACP es talla després del primer retard.
+
+      En un MA(1), el tall es produeix en la FAC. Aquests són patrons poblacionals: en una mostra, les funcions estimades presenten fluctuacions.
+    revisio: pendent
+
+  - id: E30-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Cointegració
+    origen: |-
+      apunts: q:especifica30-cointegracio
+    enunciat: |-
+      Dues sèries $X$ i $Y$ són $I(1)$. La combinació
+
+      \[ z_t=Y_t-2X_t \]
+
+      és estacionària.
+
+      Quina conclusió és correcta?
+    opcions:
+      - |-
+        $X$ i $Y$ estan cointegrades.
+      - |-
+        $X$ i $Y$ són individualment estacionàries en nivells.
+      - |-
+        Cal diferenciar dues vegades cadascuna de les sèries.
+      - |-
+        $X$ i $Y$ són necessàriament independents.
+    correcta: A
+    explicacio: |-
+      Les dues sèries són $I(1)$, però una combinació lineal no trivial és $I(0)$:
+
+      \[ Y_t-2X_t=z_t. \]
+
+      Això defineix una relació de cointegració. Les sèries poden tenir tendències estocàstiques, mentre que la desviació respecte de la relació de llarg termini és estacionària.
+    revisio: pendent
+
+  - id: E30-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Correcció de l'error
+    origen: |-
+      apunts: q:especifica30-ecm
+    enunciat: |-
+      Un model estableix
+
+      \[ \Delta Y_t =0{,}5\Delta X_t-0{,}2z_{t-1}+\varepsilon_t, \]
+
+      on $z$ és la desviació respecte de la relació de llarg termini.
+
+      La desviació anterior és 5, $\Delta X_t=0$ i l'error té esperança condicional zero.
+
+      Quin canvi esperat de $Y$ prediu el model en aquest període?
+    opcions:
+      - |-
+        4.
+      - |-
+        $-0{,}2$.
+      - |-
+        $-1$.
+      - |-
+        $+1$.
+    correcta: C
+    explicacio: |-
+      Substituint els valors i prenent esperança condicional de l'error igual a zero,
+
+      \[ E(\Delta Y_t\mid\text{informació considerada}) =0{,}5\cdot0-0{,}2\cdot5 =-1. \]
+
+      El model prediu una disminució d'una unitat de $Y$.
+
+      El valor 4 correspondria a la desviació posterior si la relació de llarg termini és estable, $X$ no canvia i només actua aquesta correcció. No és el canvi de $Y$ que es demana.
+    revisio: pendent

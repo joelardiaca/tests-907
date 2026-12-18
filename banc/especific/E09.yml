@@ -1,0 +1,1343 @@
+# E09 · Classificacions i nomenclatures · importat de preguntes_especific_01_16.tex
+tema: 9
+part: especific
+bloc: E1
+titol: |-
+  Classificacions i nomenclatures
+preguntes:
+  - id: E09-001
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Propietats de les categories
+    origen: |-
+      apunts: q:especifica9-categories
+    enunciat: |-
+      Quines propietats han de tenir les categories d'una classificació en un mateix nivell?
+    opcions:
+      - |-
+        Han de ser exhaustives i mútuament excloents, amb criteris d'assignació clars.
+      - |-
+        Han de mantenir sempre el mateix nombre de categories entre revisions.
+      - |-
+        Han de ser ordenables quantitativament i tenir codis consecutius.
+      - |-
+        Han de tenir la mateixa freqüència i denominacions semblants.
+    correcta: A
+    explicacio: |-
+      Les categories han de cobrir l'univers que es vol classificar i permetre una assignació única segons les regles del nivell.
+
+      No cal que tinguin la mateixa freqüència, ni que els codis siguin magnituds quantitatives. Les revisions poden modificar el nombre i el contingut de les categories.
+    revisio: revisada
+
+  - id: E09-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Classificacions d'activitats
+    origen: |-
+      apunts: q:especifica9-familia
+    enunciat: |-
+      Quina correspondència entre classificacions d'activitats econòmiques és correcta?
+    opcions:
+      - |-
+        NACE: internacional; CIIU: europea; CCAE: estatal; CNAE: catalana.
+      - |-
+        CIIU: internacional; NACE: europea; CNAE: estatal; CCAE: catalana.
+      - |-
+        CIUO: internacional; CPA: europea; CNO: estatal; CCAE: catalana.
+      - |-
+        CIIU: internacional; CPA: europea; CNED: estatal; CCO: catalana.
+    correcta: B
+    explicacio: |-
+      La família de classificacions d'activitats econòmiques és:
+
+      - CIIU: àmbit internacional.
+      - NACE: àmbit europeu.
+      - CNAE: àmbit estatal.
+      - CCAE: àmbit català.
+
+      La CPA classifica productes; la CIUO, la CNO i la CCO, ocupacions; i la CNED, educació.
+    revisio: revisada
+
+  - id: E09-003
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Classificació d'ocupacions
+    origen: |-
+      apunts: q:especifica9-ocupacions
+    enunciat: |-
+      Què classifica principalment una classificació d'ocupacions?
+    opcions:
+      - |-
+        El nivell educatiu més alt que ha assolit la persona.
+      - |-
+        L'activitat principal de l'empresa on treballa la persona.
+      - |-
+        La situació professional de la persona, com assalariada o autònoma.
+      - |-
+        El lloc de treball segons les tasques i funcions que s'hi desenvolupen.
+    correcta: D
+    explicacio: |-
+      L'ocupació es defineix segons les tasques i funcions del lloc de treball.
+
+      És diferent de l'activitat econòmica de la unitat on es treballa, de la titulació personal i de la situació professional.
+
+      Per codificar-la adequadament, cal informació sobre el treball efectiu, no només sobre el sector de l'empresa.
+    revisio: revisada
+
+  - id: E09-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Classificació educativa
+    origen: |-
+      apunts: q:especifica9-educacio
+    enunciat: |-
+      Quina afirmació sobre la classificació educativa és adequada?
+    opcions:
+      - |-
+        Els anys d'escolarització determinen sense excepcions el nivell assolit.
+      - |-
+        El programa cursat, el nivell assolit i el camp d'estudi són dimensions diferents.
+      - |-
+        L'equivalència estadística d'un títol estranger implica la seva homologació professional.
+      - |-
+        El nivell que s'està cursant coincideix sempre amb el nivell assolit.
+    correcta: B
+    explicacio: |-
+      Cal distingir:
+
+      - El programa que s'està cursant.
+      - El nivell de formació assolit.
+      - El camp d'estudi.
+
+      Estar matriculat en un nivell no implica haver-lo assolit.
+
+      Els anys d'escolarització no determinen sempre el nivell educatiu, i una equivalència estadística no constitueix necessàriament una homologació acadèmica o professional.
+    revisio: revisada
+
+  - id: E09-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      NUTS i LAU
+    origen: |-
+      apunts: q:especifica9-nuts
+    enunciat: |-
+      Quina afirmació sobre NUTS i LAU és correcta?
+    opcions:
+      - |-
+        NUTS té tres nivells i les LAU identifiquen unitats administratives locals.
+      - |-
+        NUTS té quatre nivells i el quart correspon als municipis.
+      - |-
+        Totes les comarques catalanes constitueixen unitats NUTS 3.
+      - |-
+        Les LAU substitueixen els nivells NUTS 1 i NUTS 2 en la difusió municipal.
+    correcta: A
+    explicacio: |-
+      NUTS té tres nivells: NUTS 1, NUTS 2 i NUTS 3.
+
+      Les LAU identifiquen unitats administratives locals; a Espanya corresponen als municipis.
+
+      No són un quart nivell NUTS. Les comarques catalanes tampoc constitueixen, amb caràcter general, unitats NUTS 3: a Catalunya aquest nivell correspon a les províncies.
+    revisio: revisada
+
+  - id: E09-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Activitat, ocupació i formació
+    origen: |-
+      apunts: q:especifica9-dimensions
+    enunciat: |-
+      Una persona amb un grau universitari treballa com a administrativa en un hospital i està cursant un màster.
+
+      Quina assignació conceptual és correcta?
+    opcions:
+      - |-
+        Ocupació sanitària, activitat administrativa i nivell assolit de màster.
+      - |-
+        Ocupació administrativa, activitat sanitària i nivell assolit de grau.
+      - |-
+        Ocupació universitària, activitat sanitària i nivell assolit de màster.
+      - |-
+        Ocupació administrativa, activitat educativa i nivell assolit de grau.
+    correcta: B
+    explicacio: |-
+      Les tres dimensions són:
+
+      - **Ocupació:** administrativa, segons les tasques del lloc.
+      - **Activitat:** sanitària, segons l'activitat de l'hospital.
+      - **Formació assolida:** grau, perquè el màster encara s'està cursant.
+
+      La titulació no determina automàticament l'ocupació, ni l'activitat de l'empresa defineix les tasques de cada treballador.
+    revisio: revisada
+
+  - id: E09-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Correspondències entre versions
+    origen: |-
+      apunts: q:especifica9-correspondencies
+    enunciat: |-
+      En una revisió, una categoria antiga es divideix en dues categories noves. Només es coneix el total agregat de la categoria antiga.
+
+      Què es pot fer?
+    opcions:
+      - |-
+        Buscar informació addicional o estimar el repartiment amb supòsits explícits.
+      - |-
+        Assignar tot el total a la categoria nova amb el codi més semblant.
+      - |-
+        Recuperar el repartiment exacte utilitzant només els títols de les categories.
+      - |-
+        Repartir el total a parts iguals i considerar exactes els resultats.
+    correcta: A
+    explicacio: |-
+      Una correspondència un-a-molts indica que la categoria antiga es reparteix entre diverses categories noves.
+
+      El total antic no informa de les proporcions del repartiment.
+
+      Cal informació addicional, doble codificació o una estimació amb supòsits explícits. Un repartiment estimat no s'ha de presentar com a exacte.
+    revisio: revisada
+
+  - id: E09-008
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Activitat principal
+    origen: |-
+      apunts: q:especifica9-principal
+    enunciat: |-
+      Una empresa desenvolupa diverses activitats. Aplicant correctament les regles de classificació, s'identifica una activitat principal que representa el 40% del valor afegit.
+
+      És possible?
+    opcions:
+      - |-
+        No; si cap activitat supera el 50%, l'empresa es classifica per l'activitat amb més ocupació.
+      - |-
+        No; una activitat només pot ser principal si supera el 50% del valor afegit.
+      - |-
+        Sí, però només si aquesta activitat concentra també la major part de l'ocupació.
+      - |-
+        Sí; l'activitat principal no ha de superar necessàriament el 50% del valor afegit.
+    correcta: D
+    explicacio: |-
+      L'activitat principal no ha de representar necessàriament més del 50% del valor afegit. Una unitat pot desenvolupar diverses activitats, sense que cap tingui majoria absoluta.
+
+      La classificació s'ha d'assignar aplicant les regles oficials, inclòs el procediment jeràrquic pertinent, segons el valor afegit. No s'exigeix que l'activitat principal concentri l'ocupació.
+    revisio: revisada
+
+  - id: E09-009
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Harmonització de codis municipals
+    origen: |-
+      apunts: q:especifica9-codis
+    enunciat: |-
+      S'han d'enllaçar dos fitxers municipals. Un utilitza codis de cinc dígits i l'altre, codis catalans de sis dígits amb dígit de control.
+
+      Quin procediment és més adequat?
+    opcions:
+      - |-
+        Enllaçar pels noms municipals normalitzats, que són més estables que els codis.
+      - |-
+        Convertir els codis a nombres i comparar-los, eliminant-ne els zeros inicials.
+      - |-
+        Identificar els sistemes, harmonitzar els codis i validar la correspondència i la data territorial.
+      - |-
+        Afegir un zero al final dels codis de cinc dígits i enllaçar-los directament.
+    correcta: C
+    explicacio: |-
+      Cal identificar els sistemes de codificació de cada font i establir una correspondència validada. El codi català de sis dígits incorpora un dígit de control: no es pot obtenir afegint sempre un zero.
+
+      També cal comprovar la data de referència, els canvis territorials i les altes o baixes de municipis. Els noms no són més estables (variants lingüístiques, canvis de denominació), i els codis s'han de conservar com a text per preservar els zeros inicials.
+    revisio: revisada
+
+  - id: E09-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Comparabilitat temporal
+    origen: |-
+      apunts: q:especifica9-comparabilitat
+    enunciat: |-
+      En una sèrie temporal, el codi d'una activitat és el mateix abans i després d'una revisió de la classificació.
+
+      Es pot assumir que els valors són plenament comparables?
+    opcions:
+      - |-
+        Sí, si les dues dades provenen del mateix organisme i de la mateixa operació.
+      - |-
+        No; una revisió impedeix comparar la sèrie, i cal iniciar-ne una de nova.
+      - |-
+        No; cal comprovar les definicions, les notes i les correspondències entre versions.
+      - |-
+        Sí, perquè els codis que es mantenen entre versions conserven el contingut.
+    correcta: C
+    explicacio: |-
+      Un mateix codi pot tenir continguts diferents entre versions. Cal consultar les definicions, les notes explicatives i les taules de correspondència. La coincidència de codi o d'organisme productor no garanteix comparabilitat.
+
+      Una revisió tampoc impedeix sempre la comparació: es poden utilitzar doble codificació, agregacions compatibles o reconstruccions de la sèrie, amb les limitacions corresponents.
+    revisio: revisada
+
+  - id: E09-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Classificació i nomenclatura
+    enunciat: |-
+      Quina diferència hi ha entre una classificació estadística i una nomenclatura?
+    opcions:
+      - |-
+        La classificació assigna codis; la nomenclatura defineix els criteris d'agrupació.
+      - |-
+        La classificació organitza unitats, activitats o fenòmens en categories segons criteris comuns; la nomenclatura estableix les denominacions i els codis d'aquestes categories.
+      - |-
+        La classificació és sempre internacional; la nomenclatura és sempre catalana.
+      - |-
+        No hi ha cap relació entre els dos conceptes.
+    correcta: B
+    explicacio: |-
+      Una classificació estadística organitza un conjunt d'unitats, activitats o fenòmens en categories definides segons criteris comuns. Una nomenclatura estableix les denominacions i els codis que identifiquen aquestes categories.
+
+      En la pràctica, els dos termes s'utilitzen sovint de manera relacionada.
+    referencia: |-
+      Concepte i finalitat
+    revisio: revisada
+
+  - id: E09-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Finalitat de les classificacions
+    enunciat: |-
+      Quina és una funció de les classificacions estadístiques?
+    opcions:
+      - |-
+        Substituir la recollida de dades.
+      - |-
+        Garantir que totes les categories tinguin la mateixa freqüència.
+      - |-
+        Convertir les variables categòriques en magnituds quantitatives.
+      - |-
+        Agregar dades amb criteris comuns i comparar fonts, territoris i períodes.
+    correcta: D
+    explicacio: |-
+      Les classificacions permeten recollir i codificar informació de manera homogènia, agregar dades amb criteris comuns, comparar fonts, territoris i períodes, integrar registres i enquestes, i construir estrats, indicadors i resultats estadístics.
+    referencia: |-
+      Concepte i finalitat
+    revisio: revisada
+
+  - id: E09-013
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Categories residuals
+    enunciat: |-
+      Quina afirmació sobre una categoria residual com «altres activitats» és correcta?
+    opcions:
+      - |-
+        No s'ha de confondre amb informació desconeguda o absent.
+      - |-
+        S'ha d'utilitzar per a totes les unitats de les quals es desconeix l'activitat.
+      - |-
+        Trenca el requisit d'exhaustivitat de la classificació.
+      - |-
+        Equival a un valor absent en el càlcul d'indicadors.
+    correcta: A
+    explicacio: |-
+      Les categories residuals, com «altres activitats», recullen unitats amb una activitat coneguda que no encaixa en les categories específiques. No s'han de confondre amb informació desconeguda o absent.
+
+      Les categories residuals contribueixen, de fet, a fer exhaustiva la classificació.
+    referencia: |-
+      Requisits de les categories
+    revisio: revisada
+
+  - id: E09-014
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Naturalesa dels codis
+    enunciat: |-
+      Quin tractament s'ha de donar als codis d'una classificació?
+    opcions:
+      - |-
+        S'han de tractar com a variables quantitatives, perquè són nombres.
+      - |-
+        S'han d'arrodonir al nivell jeràrquic superior abans d'emmagatzemar-los.
+      - |-
+        S'han de tractar com a identificadors categòrics, conservant els zeros inicials.
+      - |-
+        Es poden eliminar els zeros inicials, perquè no canvien el significat.
+    correcta: C
+    explicacio: |-
+      El codi identifica una categoria, però no és una magnitud quantitativa: no té sentit calcular la mitjana dels codis d'activitat.
+
+      Cal conservar zeros inicials i tractar els codis com a identificadors categòrics.
+    referencia: |-
+      Estructura jeràrquica
+    revisio: revisada
+
+  - id: E09-015
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Normalització i harmonització
+    enunciat: |-
+      Quina parella de definicions és correcta?
+    opcions:
+      - |-
+        Normalització: fer compatibles sistemes amb diferències d'origen; harmonització: establir definicions i codis comuns.
+      - |-
+        Normalització: establir definicions, regles i codis comuns; harmonització: fer compatibles sistemes o resultats amb diferències d'origen.
+      - |-
+        Normalització: adaptar una classificació a un àmbit territorial; harmonització: traduir-ne les denominacions.
+      - |-
+        Normalització: establir codis comuns; harmonització: transformar codificacions, només després de la recollida.
+    correcta: B
+    explicacio: |-
+      La normalització estableix definicions, regles i codis comuns. L'harmonització fa compatibles sistemes o resultats que poden tenir diferències d'origen.
+
+      L'harmonització pot actuar abans de la recollida, utilitzant una classificació comuna, o després, transformant codificacions.
+    referencia: |-
+      Normalització i harmonització
+    revisio: revisada
+
+  - id: E09-016
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Límits de la recodificació
+    enunciat: |-
+      Quina afirmació sobre la recodificació posterior a la recollida és correcta?
+    opcions:
+      - |-
+        Permet recuperar el detall original, si es disposa d'una taula de correspondència.
+      - |-
+        Fa equivalents dues classificacions de conceptes diferents si els codis tenen la mateixa estructura.
+      - |-
+        Fa innecessari aplicar una classificació comuna abans de la recollida.
+      - |-
+        No pot recuperar un detall que no es va recollir ni resoldre qualsevol diferència conceptual.
+    correcta: D
+    explicacio: |-
+      L'harmonització posterior, transformant codificacions, té límits: no pot recuperar un detall que no es va recollir ni resoldre qualsevol diferència conceptual, encara que hi hagi una taula de correspondència o els codis tinguin la mateixa estructura.
+
+      Per això té valor l'harmonització abans de la recollida, utilitzant una classificació comuna.
+    referencia: |-
+      Normalització i harmonització
+    revisio: revisada
+
+  - id: E09-017
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Família de classificacions de productes
+    enunciat: |-
+      Quina és la família de classificacions de productes, de l'àmbit internacional al català?
+    opcions:
+      - |-
+        CCP o CPC internacional, CPA europea i CCPA catalana.
+      - |-
+        CIIU internacional, NACE europea i CCAE catalana.
+      - |-
+        CIUO internacional, CNO estatal i CCO catalana.
+      - |-
+        CINE internacional, CNED estatal i CCED catalana.
+    correcta: A
+    explicacio: |-
+      Productes: CCP o CPC internacional, CPA europea i CCPA catalana.
+
+      Les altres famílies són d'activitats (CIIU, NACE, CNAE, CCAE), d'ocupacions (CIUO, CNO, CCO) i d'educació (CINE, CNED, CCED).
+    referencia: |-
+      Famílies internacionals
+    revisio: revisada
+
+  - id: E09-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Famílies d'ocupacions i d'educació
+    enunciat: |-
+      Quina correspondència és correcta?
+    opcions:
+      - |-
+        Ocupacions: CINE, CNED i CCED; educació: CIUO, CNO i CCO.
+      - |-
+        Ocupacions: CIIU, CNAE i CCAE; educació: CPA i CCPA.
+      - |-
+        Ocupacions: CIUO o ISCO, CNO i CCO; educació: CINE o ISCED, CNED i CCED.
+      - |-
+        Ocupacions: NACE i CNO; educació: ISCO i CCED.
+    correcta: C
+    explicacio: |-
+      Ocupacions: CIUO o ISCO internacional, CNO estatal i CCO catalana. Educació: CINE o ISCED internacional, CNED estatal i CCED catalana.
+
+      Aquesta relació no implica identitat absoluta de tots els codis ni actualització simultània de totes les versions.
+    referencia: |-
+      Famílies internacionals
+    revisio: revisada
+
+  - id: E09-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Codificació
+    enunciat: |-
+      Quina pràctica és adequada per codificar una observació en una classificació?
+    opcions:
+      - |-
+        Cercar una paraula clau de la resposta en els títols i assignar el codi que hi coincideixi.
+      - |-
+        Assignar el codi més freqüent de la classificació quan hi ha dubtes.
+      - |-
+        Assignar a cada ocupació el codi de l'activitat de l'empresa on es treballa.
+      - |-
+        Utilitzar l'estructura, les denominacions, les notes explicatives, les regles d'inclusió i exclusió i els índexs.
+    correcta: D
+    explicacio: |-
+      Codificar és assignar una observació a una categoria de la classificació. Cal utilitzar l'estructura de codis, les denominacions oficials, les notes explicatives, les regles d'inclusió i exclusió, i els índexs i taules de correspondència.
+
+      No sempre n'hi ha prou amb cercar una paraula al títol: la descripció de tasques, processos o característiques pot ser necessària per escollir el codi correcte. L'ocupació i l'activitat són classificacions diferents.
+    referencia: |-
+      Codificació
+    revisio: revisada
+
+  - id: E09-020
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tipus de correspondència
+    enunciat: |-
+      En una revisió d'una classificació, quina correspondència permet traslladar exactament els totals de la versió antiga a la nova, sense informació addicional?
+    opcions:
+      - |-
+        Un-a-molts: una categoria antiga es divideix en diverses categories noves.
+      - |-
+        Molts-a-un: diverses categories antigues s'agrupen en una categoria nova.
+      - |-
+        Molts-a-molts: les categories antigues i noves es redistribueixen parcialment.
+      - |-
+        Cap: qualsevol revisió exigeix sempre informació addicional.
+    correcta: B
+    explicacio: |-
+      Si diverses categories antigues s'agrupen en una de nova (molts-a-un), n'hi ha prou de sumar-ne els totals.
+
+      Si una categoria antiga es divideix (un-a-molts o molts-a-molts), no es poden repartir els seus efectius entre les categories noves sense informació addicional.
+    referencia: |-
+      Revisions i correspondències
+    revisio: revisada
+
+  - id: E09-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Què és l'activitat econòmica
+    enunciat: |-
+      Què classifica una classificació d'activitats econòmiques?
+    opcions:
+      - |-
+        La professió de les persones treballadores de cada empresa.
+      - |-
+        La forma jurídica i la titularitat pública o privada de l'empresa.
+      - |-
+        Les unitats econòmiques segons l'activitat que desenvolupen.
+      - |-
+        El producte concret que ven cada empresa.
+    correcta: C
+    explicacio: |-
+      Classifica les unitats econòmiques segons l'activitat que desenvolupen: agricultura, indústria, comerç, serveis, etc.
+
+      L'activitat econòmica no és la professió de la persona treballadora, la forma jurídica de l'empresa, la seva titularitat pública o privada ni el producte concret que es ven. També cal definir la unitat, perquè una empresa pot tenir establiments amb activitats diferents.
+    referencia: |-
+      Classificacions d'activitats econòmiques
+    revisio: revisada
+
+  - id: E09-022
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Criteri d'activitat principal
+    enunciat: |-
+      Quin és el criteri general per determinar l'activitat principal d'una unitat que desenvolupa diverses activitats?
+    opcions:
+      - |-
+        La major contribució al valor afegit, aplicant el procediment jeràrquic de la classificació.
+      - |-
+        L'activitat que ocupa més personal, aplicant el procediment jeràrquic de la classificació.
+      - |-
+        La major contribució a la xifra de negocis, sempre que superi el 50%.
+      - |-
+        L'activitat declarada en l'impost d'activitats econòmiques (IAE).
+    correcta: A
+    explicacio: |-
+      El criteri general és la major contribució al valor afegit, aplicant el procediment jeràrquic que estableix la classificació. Si aquesta informació no és disponible, s'utilitzen aproximacions adequades (per exemple, l'ocupació), però no és el criteri general.
+
+      L'activitat principal no ha de representar necessàriament més del 50% del valor afegit, i cal distingir també les activitats secundàries i auxiliars. La classificació de l'IAE respon a finalitats fiscals.
+    referencia: |-
+      Activitat principal
+    revisio: revisada
+
+  - id: E09-023
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      CCAE-2025
+    enunciat: |-
+      Quina afirmació sobre la Classificació catalana d'activitats econòmiques 2025 (CCAE-2025) és correcta?
+    opcions:
+      - |-
+        S'aprova pel Decret 99/2025 i s'adapta a la CNAE-2009 i a la NACE Rev. 2.
+      - |-
+        S'aprova pel Decret 150/2020, substitueix la CCAE-2009 i s'adapta a la NACE Rev. 2.1.
+      - |-
+        S'aprova pel Decret 99/2025, substitueix la CCAE-2009 i té 21 seccions, com la NACE Rev. 2.
+      - |-
+        S'aprova pel Decret 99/2025, substitueix la CCAE-2009 i s'adapta a la CNAE-2025 i a la NACE Rev. 2.1.
+    correcta: D
+    explicacio: |-
+      La CCAE-2025 s'aprova pel Decret 99/2025, de 13 de maig. Substitueix la CCAE-2009 i s'adapta a la CNAE-2025 (RD 10/2025) i a la NACE Rev. 2.1. La nova estructura té 22 seccions.
+
+      El Decret 150/2020 aprova la CCED-2020 (educació).
+    referencia: |-
+      Decret 99/2025
+    revisio: revisada
+
+  - id: E09-024
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estructura de la CCAE-2025
+    enunciat: |-
+      Quins són els quatre nivells principals de la CCAE-2025 i com s'identifiquen?
+    opcions:
+      - |-
+        Divisions (lletra), seccions (dos dígits), classes (tres dígits) i grups (quatre dígits).
+      - |-
+        Seccions (lletra), divisions (dos dígits), grups (tres dígits) i classes (quatre dígits).
+      - |-
+        Seccions (dos dígits), grups (tres dígits), classes (quatre dígits) i subclasses (sis dígits).
+      - |-
+        Grans grups (un dígit), subgrups (dos dígits), grups (tres dígits) i grups primaris (quatre dígits).
+    correcta: B
+    explicacio: |-
+      La CCAE-2025 té quatre nivells principals: seccions (una lletra), divisions (dos dígits), grups (tres dígits) i classes (quatre dígits).
+
+      Els grans grups, subgrups i grups primaris són nivells de la classificació d'ocupacions.
+    referencia: |-
+      CCAE-2025
+    revisio: revisada
+
+  - id: E09-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Implantació de noves versions
+    enunciat: |-
+      Quina afirmació sobre la implantació de la NACE Rev. 2.1 és correcta?
+    opcions:
+      - |-
+        Totes les sèries es transformen a la nova versió a partir de l'1 de gener de 2025.
+      - |-
+        S'introdueix a partir del 2025, i la classificació de l'IAE s'hi adapta automàticament.
+      - |-
+        S'introdueix en les estadístiques europees a partir del 2025, amb calendaris específics segons l'operació.
+      - |-
+        S'introdueix a partir del 2027, coincidint amb l'aplicació de la nova NUTS.
+    correcta: C
+    explicacio: |-
+      La NACE Rev. 2.1 s'introdueix en les estadístiques europees a partir del 2025, amb calendaris específics segons l'operació. L'aprovació d'una classificació no significa que totes les sèries es transformin alhora.
+
+      Cal consultar la metodologia de cada operació i distingir resultats originals, doblement codificats i reconstruïts. L'IAE respon a finalitats fiscals i no s'ha de confondre amb la CCAE o la CNAE.
+    referencia: |-
+      Versions i implantació
+    revisio: revisada
+
+  - id: E09-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Versions de les classificacions de productes
+    enunciat: |-
+      Quina afirmació sobre les classificacions de productes és correcta?
+    opcions:
+      - |-
+        La CCPA-2014 s'aprova pel Decret 114/2014 i es vincula a la CPA-2008.
+      - |-
+        La CCPA-2014 es vincula a la CPA versió 2.2.
+      - |-
+        La CPA versió 2.2 s'aplica a partir de l'any de referència 2014.
+      - |-
+        La CCPA classifica les unitats econòmiques segons la seva activitat principal.
+    correcta: A
+    explicacio: |-
+      La CCPA-2014 s'aprova pel Decret 114/2014 i es vincula a la CPA-2008. A escala europea, la CPA versió 2.2 s'aplica a partir de l'any de referència 2025, amb excepcions i transicions específiques.
+
+      La CCPA és la classificació catalana de productes per activitats: classifica béns i serveis, no unitats econòmiques.
+    referencia: |-
+      Situació de les versions
+    revisio: revisada
+
+  - id: E09-027
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Altres nomenclatures de productes
+    enunciat: |-
+      Quina correspondència entre nomenclatures de productes i usos és correcta?
+    opcions:
+      - |-
+        PRODCOM: mercaderies en l'àmbit duaner; Nomenclatura combinada: producció industrial.
+      - |-
+        CUCI: producció industrial; PRODCOM: comerç internacional.
+      - |-
+        Nomenclatura combinada: comerç exterior, amb codis de sis dígits; PRODCOM: consum de les llars.
+      - |-
+        PRODCOM: producció industrial; Nomenclatura combinada: comerç exterior, amb codis de vuit dígits.
+    correcta: D
+    explicacio: |-
+      PRODCOM classifica els productes de l'estadística de producció industrial. La Nomenclatura combinada classifica mercaderies en l'àmbit duaner i del comerç exterior, amb codis de vuit dígits. La CUCI és la classificació uniforme per al comerç internacional.
+
+      No són classificacions intercanviables: responen a objectius i nivells de detall diferents. El consum segons finalitats es classifica amb la COICOP.
+    referencia: |-
+      Altres nomenclatures de productes
+    revisio: revisada
+
+  - id: E09-028
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Criteris de les classificacions d'ocupacions
+    enunciat: |-
+      Segons quins criteris es classifiquen les ocupacions en la família CIUO-08, CNO-2011 i CCO-2011?
+    opcions:
+      - |-
+        El salari i el prestigi social associats al lloc de treball.
+      - |-
+        El nivell i l'especialització de les competències que requereix el treball.
+      - |-
+        La titulació acadèmica de la persona que ocupa el lloc.
+      - |-
+        L'activitat principal de l'establiment on es treballa.
+    correcta: B
+    explicacio: |-
+      La CCO-2011 s'adapta a la CNO-2011, vinculada a la CIUO-2008 o ISCO-08. Els criteris internacionals inclouen el nivell i l'especialització de les competències necessàries.
+
+      Classifiquen el contingut del treball, no directament el salari, el prestigi o la titulació personal. L'activitat de l'establiment és objecte de la CCAE.
+    referencia: |-
+      Família i criteris
+    revisio: revisada
+
+  - id: E09-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Grans grups d'ocupacions
+    enunciat: |-
+      Quina correspondència entre gran grup i denominació abreujada de la classificació d'ocupacions és correcta?
+    opcions:
+      - |-
+        0: directors i gerents.
+      - |-
+        9: ocupacions militars.
+      - |-
+        4: empleats comptables, administratius i d'oficina.
+      - |-
+        2: tècnics i professionals de suport.
+    correcta: C
+    explicacio: |-
+      Els deu grans grups són: 0 ocupacions militars; 1 directors i gerents; 2 tècnics i professionals científics i intel·lectuals; 3 tècnics i professionals de suport; 4 empleats comptables, administratius i d'oficina; 5 treballadors dels serveis i venedors; 6 treballadors qualificats agraris, forestals i pesquers; 7 artesans i treballadors qualificats de la indústria i la construcció; 8 operadors d'instal·lacions i maquinària, i muntadors; 9 ocupacions elementals.
+
+      La codificació detallada exigeix consultar les rúbriques i les notes oficials.
+    referencia: |-
+      Estructura
+    revisio: revisada
+
+  - id: E09-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dimensions de la CCED-2020
+    enunciat: |-
+      Quines dimensions distingeix la CCED-2020?
+    opcions:
+      - |-
+        P: programes per nivells educatius; A: nivell de formació assolit; F: camps d'educació i capacitació.
+      - |-
+        P: nivell de formació assolit; A: programes per nivells; F: camps d'educació i capacitació.
+      - |-
+        P: programes per nivells; A: anys d'escolarització; F: camps d'educació i capacitació.
+      - |-
+        P: programes per nivells; A: nivell de formació assolit; F: famílies professionals.
+    correcta: A
+    explicacio: |-
+      La CCED-2020 (Decret 150/2020) distingeix P (programes per nivells educatius), A (nivell de formació assolit) i F (camps d'educació i capacitació).
+
+      No és el mateix què s'està cursant, quin nivell s'ha assolit i en quin camp s'ha estudiat. Els anys d'escolarització no substitueixen el nivell assolit.
+    referencia: |-
+      Classificacions d'educació
+    revisio: revisada
+
+  - id: E09-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Codis i operacions aritmètiques
+    enunciat: |-
+      Un informe calcula la mitjana dels codis d'activitat de les empreses d'una comarca i la presenta com a «activitat mitjana». Quina valoració és adequada?
+    opcions:
+      - |-
+        És correcta si tots els codis tenen el mateix nombre de dígits.
+      - |-
+        És correcta si es calcula amb els codis de dos dígits.
+      - |-
+        És correcta si es pondera per l'ocupació de cada empresa.
+      - |-
+        No té sentit: els codis identifiquen categories i no són magnituds quantitatives.
+    correcta: D
+    explicacio: |-
+      El codi identifica una categoria, però no és una magnitud quantitativa: no té sentit calcular la mitjana dels codis d'activitat.
+
+      Per descriure l'activitat de la comarca s'han d'utilitzar freqüències o distribucions per categoria.
+    referencia: |-
+      Estructura jeràrquica
+    revisio: revisada
+
+  - id: E09-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Zeros inicials
+    enunciat: |-
+      En importar un fitxer, el codi municipal de cinc dígits «08019» apareix com a «8019». Quina n'és la causa i com s'evita?
+    opcions:
+      - |-
+        És un error del productor de la font; cal descartar el fitxer.
+      - |-
+        El codi s'ha llegit com a nombre; cal importar-lo i conservar-lo com a text.
+      - |-
+        És correcte, perquè els zeros inicials no tenen significat.
+      - |-
+        Cal afegir un zero al final per recuperar els cinc dígits.
+    correcta: B
+    explicacio: |-
+      En llegir el codi com a nombre es perd el zero inicial. Els codis s'han de conservar com a text per no perdre zeros inicials: els dos primers dígits identifiquen la província i el zero en forma part.
+
+      Afegir un zero al final produiria un codi diferent.
+    referencia: |-
+      Codis municipals
+    revisio: revisada
+
+  - id: E09-033
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Informació per codificar l'ocupació
+    enunciat: |-
+      En una enquesta, a la pregunta sobre l'ocupació, una persona respon: «Treballo en una empresa industrial». Què cal fer per codificar-la adequadament?
+    opcions:
+      - |-
+        Preguntar pel lloc de treball i per les tasques principals que hi fa.
+      - |-
+        Assignar-li el gran grup 7, perquè l'empresa és industrial.
+      - |-
+        Codificar l'activitat de l'empresa com a ocupació.
+      - |-
+        Assignar-li una ocupació segons la seva titulació.
+    correcta: A
+    explicacio: |-
+      Cal preguntar pel lloc i per les tasques principals. Una resposta com «treballa en una empresa industrial» no permet identificar l'ocupació, perquè descriu l'activitat de l'empresa.
+
+      En una empresa industrial hi treballen, per exemple, personal administratiu, tècnic o d'operació de maquinària, amb ocupacions diferents. La titulació personal tampoc determina l'ocupació.
+    referencia: |-
+      Informació per codificar
+    revisio: revisada
+
+  - id: E09-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ocupació, activitat i situació professional
+    enunciat: |-
+      Una persona assalariada d'una cadena de supermercats condueix un camió de repartiment de l'empresa. Quina assignació conceptual és correcta?
+    opcions:
+      - |-
+        Ocupació: comerç; activitat: transport; situació professional: assalariada.
+      - |-
+        Ocupació i activitat: comerç, perquè treballa per a una cadena de supermercats.
+      - |-
+        Ocupació: conducció de vehicles; activitat: comerç; situació professional: assalariada.
+      - |-
+        Ocupació: assalariada; activitat: conducció de vehicles.
+    correcta: C
+    explicacio: |-
+      L'ocupació es defineix per les tasques del lloc (conduir un camió). L'activitat econòmica classifica la unitat on es treballa (una cadena de supermercats, comerç). La situació professional (assalariat o autònom) és una variable diferent.
+
+      Cap d'aquestes variables es dedueix de les altres: l'ocupació no equival a l'activitat econòmica de l'empresa.
+    referencia: |-
+      Classificacions d'ocupacions
+    revisio: revisada
+
+  - id: E09-035
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Procediment jeràrquic d'activitat principal
+    enunciat: |-
+      El valor afegit d'una empresa es reparteix així: 45% en una activitat de la secció C (indústria manufacturera); 30% en una activitat de comerç al detall i 25% en una activitat de comerç a l'engròs, totes dues de la secció G.
+
+      Aplicant el procediment jeràrquic, quina és l'activitat principal?
+    opcions:
+      - |-
+        L'activitat de la secció C, perquè és la que té més valor afegit individualment.
+      - |-
+        El comerç al detall: la secció G suma el 55% i, dins d'aquesta, és l'activitat amb més valor afegit.
+      - |-
+        El comerç a l'engròs, perquè dins de la secció G el procediment prioritza el comerç a l'engròs.
+      - |-
+        Cap, perquè cap activitat individual supera el 50% del valor afegit.
+    correcta: B
+    explicacio: |-
+      El procediment jeràrquic determina primer la secció amb més valor afegit: G suma $30+25=55\%$ i C, $45\%$. Dins de la secció G, s'escull l'activitat amb més valor afegit: el comerç al detall (30%).
+
+      L'activitat principal no ha de superar necessàriament el 50% del valor afegit, i el resultat del procediment jeràrquic pot diferir de l'activitat individual més gran.
+    referencia: |-
+      Activitat principal
+    revisio: revisada
+
+  - id: E09-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Correspondència molts-a-un
+    enunciat: |-
+      En una revisió, les categories antigues $A$ (120 empreses) i $B$ (80 empreses) s'agrupen íntegrament en la categoria nova $C$. Quantes empreses té $C$ segons la versió nova?
+    opcions:
+      - |-
+        No es pot saber sense doble codificació.
+      - |-
+        100, la mitjana de les dues categories.
+      - |-
+        120, la categoria antiga més gran.
+      - |-
+        200, i el resultat és exacte.
+    correcta: D
+    explicacio: |-
+      És una correspondència molts-a-un: n'hi ha prou de sumar els totals, $120+80=200$, i el resultat és exacte.
+
+      El cas problemàtic és el contrari (un-a-molts): si una categoria antiga es divideix, no es poden repartir els seus efectius sense informació addicional.
+    referencia: |-
+      Revisions i correspondències
+    revisio: revisada
+
+  - id: E09-037
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Matrius de conversió amb proporcions estimades
+    enunciat: |-
+      Una categoria antiga amb 1.000 empreses es divideix en les categories noves $X$ i $Y$. En una mostra doblement codificada, el 70% de les empreses de la categoria antiga corresponen a $X$ i el 30% a $Y$.
+
+      Quina conversió de la sèrie antiga és adequada?
+    opcions:
+      - |-
+        Estimar 700 empreses a $X$ i 300 a $Y$, i documentar que la conversió és estimada i té incertesa.
+      - |-
+        Assignar 1.000 empreses a $X$, perquè hi correspon la majoria.
+      - |-
+        Assignar 500 empreses a cada categoria nova.
+      - |-
+        Estimar 700 i 300 i presentar-les com a valors exactes vàlids per a qualsevol territori i període.
+    correcta: A
+    explicacio: |-
+      Amb la proporció estimada, $0{,}7\cdot1000=700$ i $0{,}3\cdot1000=300$.
+
+      Les conversions amb proporcions estimades introdueixen incertesa i poden dependre del període o territori. Cal documentar la versió utilitzada, la data d'aplicació i les ruptures de sèrie.
+    referencia: |-
+      Comparabilitat temporal
+    revisio: revisada
+
+  - id: E09-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Preservació de sèries
+    enunciat: |-
+      Una operació passa de la CCAE-2009 a la CCAE-2025 i vol mantenir una sèrie llarga d'ocupació per activitats. Quin conjunt d'eines és adequat?
+    opcions:
+      - |-
+        Reutilitzar els codis que coincideixen entre versions, que mantenen el mateix contingut.
+      - |-
+        Interrompre la sèrie i començar-ne una de nova, sense enllaç amb l'anterior.
+      - |-
+        Doble codificació, recodificació de microdades, matrius de conversió o reconstrucció, documentant les ruptures.
+      - |-
+        Utilitzar la classificació de l'IAE com a pont, perquè té correspondència unívoca amb totes dues.
+    correcta: C
+    explicacio: |-
+      Per preservar sèries es poden utilitzar doble codificació, recodificació de microdades, matrius de conversió o reconstrucció retrospectiva. Cal documentar la versió utilitzada, la data d'aplicació i les ruptures de sèrie.
+
+      Un codi igual en dues versions no garanteix un contingut igual, i les correspondències amb l'IAE no són necessàriament unívoques.
+    referencia: |-
+      Comparabilitat temporal
+    revisio: revisada
+
+  - id: E09-039
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      IAE i classificació estadística
+    enunciat: |-
+      Un equip vol utilitzar directament els epígrafs de l'impost d'activitats econòmiques (IAE) com a codis de la CCAE. Quina valoració és adequada?
+    opcions:
+      - |-
+        És correcte, perquè l'IAE i la CCAE són la mateixa classificació.
+      - |-
+        No és adequat: l'IAE respon a finalitats fiscals i les correspondències amb la CCAE no són necessàriament unívoques.
+      - |-
+        És correcte si l'empresa té una sola activitat.
+      - |-
+        No és adequat, perquè l'IAE classifica ocupacions.
+    correcta: B
+    explicacio: |-
+      La classificació de l'IAE respon a finalitats fiscals i no s'ha de confondre amb la CCAE o la CNAE. Les correspondències poden ajudar, però no són necessàriament unívoques.
+    referencia: |-
+      Activitat estadística i fiscal
+    revisio: revisada
+
+  - id: E09-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Activitats i productes
+    enunciat: |-
+      Una empresa té com a activitat principal la fabricació de mobles i, a més, ven serveis de muntatge i de transport. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Tots els seus productes es classifiquen en el codi de producte vinculat a la fabricació de mobles.
+      - |-
+        La classificació de productes i la d'activitats responen a la mateixa pregunta.
+      - |-
+        L'empresa té tres activitats principals, una per a cada producte que ven.
+      - |-
+        Les activitats responen a «què fa la unitat?» i els productes, a «què es produeix?»: pot produir productes de diverses categories.
+    correcta: D
+    explicacio: |-
+      La classificació d'activitats respon a «què fa la unitat?»; la de productes, a «quin bé o servei es produeix o s'intercanvia?». Una empresa té una sola activitat principal, però pot produir diversos productes.
+
+      La vinculació de la CPA amb l'activitat d'origen no implica que cada empresa produeixi només els productes associats al seu codi principal.
+    referencia: |-
+      Classificacions de productes
+    revisio: revisada
+
+  - id: E09-041
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Nomenclatura combinada
+    enunciat: |-
+      Cal classificar les mercaderies que les empreses catalanes exporten fora de la Unió Europea, amb el detall utilitzat en l'àmbit duaner. Quina nomenclatura és la pertinent?
+    opcions:
+      - |-
+        La Nomenclatura combinada.
+      - |-
+        La CCAE-2025.
+      - |-
+        La CCO-2011.
+      - |-
+        La COICOP.
+    correcta: A
+    explicacio: |-
+      La Nomenclatura combinada classifica mercaderies en l'àmbit duaner i del comerç exterior, amb codis de vuit dígits.
+
+      La CCAE classifica activitats; la CCO, ocupacions; i la COICOP, el consum individual segons finalitats.
+    referencia: |-
+      Altres nomenclatures de productes
+    revisio: revisada
+
+  - id: E09-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Codificació del nivell educatiu
+    enunciat: |-
+      Una persona ha estat escolaritzada 14 anys, però no ha finalitzat cap programa d'educació secundària postobligatòria. També té un títol estranger amb equivalència estadística establerta.
+
+      Quina afirmació és correcta?
+    opcions:
+      - |-
+        El nivell assolit es dedueix dels anys d'escolarització, amb una taula d'equivalències.
+      - |-
+        L'equivalència estadística del títol estranger n'implica l'homologació professional.
+      - |-
+        Cal considerar el programa, els requisits d'accés, la durada, la finalització i les acreditacions, no els anys d'escolarització.
+      - |-
+        El títol estranger s'ha de codificar com a nivell desconegut mentre no estigui homologat.
+    correcta: C
+    explicacio: |-
+      La codificació educativa ha de considerar el programa, els requisits d'accés, la durada, la finalització i les acreditacions obtingudes. Els anys d'escolarització no substitueixen el nivell assolit.
+
+      Les titulacions antigues o estrangeres es codifiquen amb regles d'equivalència estadística, que no requereixen ni impliquen una homologació acadèmica o professional.
+    referencia: |-
+      Codificació educativa
+    revisio: revisada
+
+  - id: E09-043
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Consum segons finalitats
+    enunciat: |-
+      Es vol analitzar la despesa de les llars segons la finalitat de consum (alimentació, habitatge, salut, transport…). Quina classificació és la pertinent?
+    opcions:
+      - |-
+        La CPA.
+      - |-
+        La COICOP o l'ECOICOP.
+      - |-
+        La CIM.
+      - |-
+        La NUTS.
+    correcta: B
+    explicacio: |-
+      La COICOP i l'ECOICOP classifiquen el consum individual segons finalitats.
+
+      La mateixa despesa es pot classificar pel producte adquirit (CPA), la finalitat de consum (COICOP) o la funció pública corresponent: el criteri depèn de la pregunta estadística.
+    referencia: |-
+      Altres classificacions bàsiques
+    revisio: revisada
+
+  - id: E09-044
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Classificació de malalties
+    enunciat: |-
+      Una estadística de defuncions necessita codificar les malalties i problemes de salut. Quina classificació és la pertinent?
+    opcions:
+      - |-
+        La CCED.
+      - |-
+        La CCAE.
+      - |-
+        La COICOP.
+      - |-
+        La CIM o ICD.
+    correcta: D
+    explicacio: |-
+      La CIM o ICD classifica malalties i problemes de salut.
+
+      La CCED classifica l'educació; la CCAE, les activitats econòmiques; i la COICOP, el consum individual segons finalitats.
+    referencia: |-
+      Altres classificacions bàsiques
+    revisio: revisada
+
+  - id: E09-045
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Territori, entitat i unitat estadística
+    enunciat: |-
+      Un informe afirma que «les agrupacions censals han aprovat el pressupost municipal» i que «el municipi i l'ajuntament són la mateixa cosa». Quina correcció és adequada?
+    opcions:
+      - |-
+        Les agrupacions censals són unitats de difusió estadística; el municipi és el territori i l'ajuntament, la corporació que el governa.
+      - |-
+        Les agrupacions censals són administracions, però el municipi i l'ajuntament són conceptes diferents.
+      - |-
+        Les agrupacions censals són unitats estadístiques, però el municipi i l'ajuntament són la mateixa entitat.
+      - |-
+        Les agrupacions censals són entitats municipals descentralitzades amb pressupost propi.
+    correcta: A
+    explicacio: |-
+      Les agrupacions censals són unitats de difusió estadística, no administracions públiques.
+
+      Municipi i ajuntament estan relacionats, però no són el mateix: el primer és una entitat territorial; el segon és la corporació que el governa. Cal distingir territori, entitat administrativa i unitat estadística territorial.
+    referencia: |-
+      Nomenclatures territorials i administratives
+    revisio: revisada
+
+  - id: E09-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estructura del codi municipal
+    enunciat: |-
+      Un fitxer estatal identifica un municipi amb el codi de cinc dígits «17079». Un fitxer de l'Idescat utilitza la codificació municipal oficial catalana de sis dígits.
+
+      Quina relació hi ha entre els dos codis del mateix municipi?
+    opcions:
+      - |-
+        El codi català s'obté afegint un zero al final: «170790».
+      - |-
+        El codi català s'obté afegint un zero al davant: «017079».
+      - |-
+        El codi català té dos dígits de província (17), tres de municipi (079) i un dígit de control.
+      - |-
+        El codi català té dos dígits de comarca, tres de municipi i un dígit de província.
+    correcta: C
+    explicacio: |-
+      La codificació municipal oficial utilitzada a Catalunya té sis dígits: dos de província, tres d'identificació del municipi i un dígit de control. En fitxers estatals és habitual trobar el codi de cinc dígits, sense el dígit de control.
+
+      El dígit de control no és sempre zero, i no convé enllaçar només pel nom: hi pot haver variants lingüístiques, canvis de denominació o noms semblants.
+    referencia: |-
+      Codis municipals
+    revisio: revisada
+
+  - id: E09-047
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      NUTS a Catalunya
+    enunciat: |-
+      Es vol difondre un indicador per a Catalunya al nivell NUTS 3. Quines unitats s'han d'utilitzar?
+    opcions:
+      - |-
+        Les comarques i l'Aran.
+      - |-
+        Les quatre unitats ES511 Barcelona, ES512 Girona, ES513 Lleida i ES514 Tarragona.
+      - |-
+        La unitat ES51 Catalunya.
+      - |-
+        Els municipis, que constitueixen el quart nivell NUTS.
+    correcta: B
+    explicacio: |-
+      A Catalunya, el nivell NUTS 3 correspon a ES511 Barcelona, ES512 Girona, ES513 Lleida i ES514 Tarragona. ES51 Catalunya és NUTS 2 i ES5 Este, NUTS 1.
+
+      Les LAU identifiquen unitats administratives locals (a Espanya, els municipis), però no constitueixen un quart nivell NUTS.
+    referencia: |-
+      Nomenclatura NUTS
+    revisio: revisada
+
+  - id: E09-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Versions de la NUTS
+    enunciat: |-
+      Segons el temari (situació a novembre de 2026), una estadística regional amb dades de l'any 2026 s'ha de difondre amb una nomenclatura NUTS. Quina afirmació és correcta?
+    opcions:
+      - |-
+        S'ha d'utilitzar la NUTS 2027, perquè ja està aprovada.
+      - |-
+        S'ha d'utilitzar la NUTS 2021, perquè les revisions de la NUTS no s'apliquen fins que les adopta cada comunitat autònoma.
+      - |-
+        La data d'aprovació d'una revisió coincideix sempre amb la data des de la qual s'utilitza.
+      - |-
+        La classificació aplicable és la NUTS 2024; la NUTS 2027 s'aplica a partir de l'1 de gener de 2027.
+    correcta: D
+    explicacio: |-
+      A novembre de 2026, la classificació aplicable és la NUTS 2024. La versió NUTS 2027 s'aplica a partir de l'1 de gener de 2027.
+
+      Cal distingir l'aprovació d'una revisió de la data des de la qual s'utilitza estadísticament.
+    referencia: |-
+      Versions territorials
+    revisio: revisada
+
+  - id: E09-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Segregacions i repartiment per superfície
+    enunciat: |-
+      Un municipi de 10.000 habitants se segrega i el nou municipi ocupa el 20% de la superfície original. Per reconstruir la sèrie anterior sobre els límits nous, només es disposa dels agregats antics.
+
+      Quina valoració és adequada si s'assignen 2.000 habitants al nou municipi?
+    opcions:
+      - |-
+        És una aproximació per superfície: la població es pot concentrar en una part del territori.
+      - |-
+        És exacte, perquè els 2.000 habitants corresponen al 20% de la població original.
+      - |-
+        No és admissible cap reconstrucció; cal interrompre la sèrie.
+      - |-
+        Cal assignar els 10.000 habitants al municipi original, perquè en conserva el nom i el codi.
+    correcta: A
+    explicacio: |-
+      $0{,}2\cdot10000=2000$ és un repartiment per superfície. Si només es disposa d'agregats antics, pot ser necessari repartir-los amb informació auxiliar, però una ponderació per superfície no equival a una distribució exacta de la població o de l'activitat.
+
+      Per comparar períodes, és preferible reconstruir les dades sobre límits territorials constants amb informació més detallada (per exemple, microdades o seccions censals).
+    referencia: |-
+      Canvis de límits i comparabilitat
+    revisio: revisada
+
+  - id: E09-050
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Codis postals
+    enunciat: |-
+      Un fitxer només conté el codi postal de cada persona i es vol assignar-la a un municipi o barri. Quina valoració és adequada?
+    opcions:
+      - |-
+        El codi postal identifica el municipi de manera unívoca, però no el barri.
+      - |-
+        El codi postal coincideix amb la secció censal en els municipis grans.
+      - |-
+        Els codis postals responen al servei postal i no coincideixen necessàriament amb municipis o barris.
+      - |-
+        El codi postal equival al codi municipal de cinc dígits de l'INE.
+    correcta: C
+    explicacio: |-
+      Els codis postals responen a l'organització del servei postal i no coincideixen necessàriament amb municipis o barris: un codi pot abastar diversos municipis, i un municipi gran pot tenir-ne diversos.
+
+      En tots els casos cal documentar sistema, versió, data, unitat i correspondències.
+    referencia: |-
+      Altres codificacions
+    revisio: revisada

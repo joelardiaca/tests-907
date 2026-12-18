@@ -1,0 +1,1318 @@
+# E01 · Governança de l'estadística catalana · importat de preguntes_especific_01_16.tex
+tema: 1
+part: especific
+bloc: E1
+titol: |-
+  Governança de l'estadística catalana
+preguntes:
+  - id: E01-001
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Estadística oficial
+    origen: |-
+      apunts: q:especifica1-oficial
+    enunciat: |-
+      Quina condició determina que una activitat estadística tingui la consideració d'estadística oficial segons la Llei 23/1998?
+    opcions:
+      - |-
+        Que sigui declarada d'interès de la Generalitat pels procediments legals.
+      - |-
+        Que disposi d'una metodologia validada per una universitat pública.
+      - |-
+        Que sigui elaborada i publicada per qualsevol administració pública.
+      - |-
+        Que utilitzi exclusivament dades de registres administratius.
+    correcta: A
+    explicacio: |-
+      Les activitats declarades d'interès de la Generalitat pels procediments establerts legalment tenen la consideració d'estadística oficial.
+
+      La naturalesa pública del productor, l'ús de registres administratius o la validació acadèmica no atribueixen, per si sols, aquest caràcter.
+    revisio: revisada
+
+  - id: E01-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Organització del SEC
+    origen: |-
+      apunts: q:especifica1-sec
+    enunciat: |-
+      Quina afirmació descriu adequadament el Sistema estadístic de Catalunya?
+    opcions:
+      - |-
+        Combina producció descentralitzada amb coordinació i gestió de l'Idescat.
+      - |-
+        Permet que cada productor fixi les normes tècniques sense coordinació comuna.
+      - |-
+        Concentra en l'Idescat la producció de totes les estadístiques oficials.
+      - |-
+        Agrupa únicament els òrgans estadístics dels departaments de la Generalitat.
+    correcta: A
+    explicacio: |-
+      El SEC combina producció descentralitzada i coordinació comuna. Els departaments, els ens locals i altres institucions poden executar actuacions estadístiques oficials.
+
+      L'Idescat coordina i gestiona el sistema, promou la normalització tècnica i també produeix estadístiques. No concentra tota la producció.
+    revisio: revisada
+
+  - id: E01-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Aprovació del Pla estadístic
+    origen: |-
+      apunts: q:especifica1-pla
+    enunciat: |-
+      D'acord amb la reforma de 2026, com s'aprova el Pla estadístic de Catalunya i quina vigència té?
+    opcions:
+      - |-
+        Per ordre del departament competent, amb una vigència de quatre anys.
+      - |-
+        Per decret del Govern, amb una vigència de quatre anys.
+      - |-
+        Per llei del Parlament, amb una vigència de quatre anys.
+      - |-
+        Per decret del Govern, amb una vigència de sis anys.
+    correcta: B
+    explicacio: |-
+      Des de la reforma introduïda per l'article 130 de la Llei 11/2026, el Pla estadístic de Catalunya s'aprova per decret del Govern i té una vigència de quatre anys.
+
+      S'ha de donar compte al Parlament de l'aprovació del projecte de decret i del decret aprovat. L'aprovació per llei correspon a la regulació anterior.
+    revisio: revisada
+
+  - id: E01-004
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Fonts d'informació
+    origen: |-
+      apunts: q:especifica1-fonts
+    enunciat: |-
+      Quin criteri estableix la Llei 23/1998 sobre les fonts de les estadístiques d'interès de la Generalitat?
+    opcions:
+      - |-
+        Escollir qualsevol font sense necessitat de justificar-la en el projecte.
+      - |-
+        Prioritzar els arxius i registres administratius i estadístics disponibles.
+      - |-
+        Prioritzar enquestes noves, encara que existeixin registres aprofitables.
+      - |-
+        Utilitzar registres administratius només per validar enquestes.
+    correcta: B
+    explicacio: |-
+      La Llei prioritza els arxius i registres administratius i estadístics disponibles per reduir la càrrega dels informants i millorar l'eficiència de la despesa pública.
+
+      Aquesta prioritat no exclou les enquestes. L'aprofitament dels registres també ha de complir els requisits tècnics i les garanties legals aplicables.
+    revisio: revisada
+
+  - id: E01-005
+    tipus: teorica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Codi de bones pràctiques
+    origen: |-
+      apunts: q:especifica1-codi
+    enunciat: |-
+      Quina estructura correspon al Codi de bones pràctiques de les estadístiques europees de 2017?
+    opcions:
+      - |-
+        Quinze principis sobre precisió, confidencialitat i comparabilitat.
+      - |-
+        Setze principis sobre planificació, pressupost i control jurídic.
+      - |-
+        Quinze principis sobre recollida, estimació i publicació.
+      - |-
+        Setze principis sobre entorn institucional, processos i resultats.
+    correcta: D
+    explicacio: |-
+      El Codi de 2017 conté setze principis, organitzats en tres blocs:
+
+      - Entorn institucional.
+      - Processos estadístics.
+      - Resultats o productes estadístics.
+
+      La numeració acaba en el principi 15, però inclou el principi 1 bis, relatiu a coordinació i cooperació.
+    revisio: revisada
+
+  - id: E01-006
+    tipus: practica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Resposta en estudis d'opinió
+    origen: |-
+      apunts: q:especifica1-opinio
+    enunciat: |-
+      En un estudi d'opinió de la Generalitat, una persona accepta participar però rebutja respondre una pregunta sobre valoració dels partits polítics.
+
+      Què correspon fer?
+    opcions:
+      - |-
+        Exigir la resposta perquè ja ha acceptat participar.
+      - |-
+        Respectar la negativa i continuar si la persona ho vol.
+      - |-
+        Anul·lar l'entrevista perquè la resposta ha de ser completa.
+      - |-
+        Advertir que la negativa constitueix una infracció lleu.
+    correcta: B
+    explicacio: |-
+      En els estudis d'opinió de la Generalitat, la resposta és sempre voluntària. La persona pot refusar l'entrevista completa o deixar sense resposta preguntes concretes.
+
+      Acceptar participar no implica renunciar a aquest dret. La negativa no constitueix una infracció de l'obligació estadística general, que no s'aplica a aquests estudis.
+    revisio: revisada
+
+  - id: E01-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Coordinació dels projectes
+    origen: |-
+      apunts: q:especifica1-projectes
+    enunciat: |-
+      Un departament prepara una nova estadística oficial. Abans d'iniciar-la, quina actuació s'ajusta a la Llei 23/1998?
+    opcions:
+      - |-
+        Comunicar a l'Idescat només els resultats després de publicar-los.
+      - |-
+        Aprovar internament el projecte sense revisió de possibles duplicitats.
+      - |-
+        Demanar a l'Idescat que assumeixi tota la producció del projecte.
+      - |-
+        Presentar a l'Idescat els objectius i la metodologia per obtenir-ne el vistiplau.
+    correcta: D
+    explicacio: |-
+      Abans d'iniciar el projecte, el departament ha de comunicar a l'Idescat els objectius i la metodologia.
+
+      L'Idescat comprova l'adequació a la normativa i l'absència de duplicitats amb altres fonts existents. El vistiplau comporta la tramitació de l'oficialització de l'estadística.
+
+      Aquesta revisió no obliga a traspassar la producció del projecte a l'Idescat.
+    revisio: revisada
+
+  - id: E01-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Aprovació del programa anual
+    origen: |-
+      apunts: q:especifica1-programa
+    enunciat: |-
+      El Consell Rector del SEC aprova la proposta de Programa anual d'actuació estadística.
+
+      Quin és el pas que correspon per aprovar definitivament el programa?
+    opcions:
+      - |-
+        El Consell Català d'Estadística l'aprova mitjançant un dictamen vinculant.
+      - |-
+        La direcció de l'Idescat l'aprova mitjançant una resolució.
+      - |-
+        El Govern l'aprova per decret a proposta del conseller competent.
+      - |-
+        El Parlament l'aprova mitjançant una llei anual.
+    correcta: C
+    explicacio: |-
+      El Consell Rector aprova la proposta que s'eleva al Govern. L'aprovació definitiva del programa anual correspon al Govern mitjançant decret, a proposta del conseller competent.
+
+      El Consell Català d'Estadística té funcions consultives: el seu dictamen no substitueix l'aprovació del Govern.
+    revisio: revisada
+
+  - id: E01-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Identificació indirecta
+    origen: |-
+      apunts: q:especifica1-secret
+    enunciat: |-
+      Un fitxer sotmès al secret estadístic es publica sense noms ni identificadors directes. La combinació de municipi, edat i professió permet, però, identificar raonablement una persona i conèixer-ne una dada privada.
+
+      Quina afirmació és adequada?
+    opcions:
+      - |-
+        La publicació pot vulnerar el secret per identificació indirecta.
+      - |-
+        La protecció afecta només l'organisme que va recollir les dades.
+      - |-
+        El secret queda garantit perquè s'han eliminat els identificadors directes.
+      - |-
+        La publicació és admissible si la informació s'utilitza només per a recerca.
+    correcta: A
+    explicacio: |-
+      El secret estadístic també protegeix davant la identificació indirecta. Es pot vulnerar quan les dades difoses permeten deduir raonablement informació individual protegida.
+
+      Eliminar noms i identificadors directes no garanteix, per si sol, l'anonimat. Cal valorar les combinacions de variables i el risc de reidentificació.
+    revisio: revisada
+
+  - id: E01-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Oportunitat i puntualitat
+    origen: |-
+      apunts: q:especifica1-oportunitat
+    enunciat: |-
+      Una estadística sobre el primer trimestre es publica exactament el dia anunciat al calendari, però nou mesos després d'acabar el trimestre. Els usuaris consideren que aquest retard en redueix molt la utilitat.
+
+      Quina valoració és més adequada?
+    opcions:
+      - |-
+        Compleix totes dues dimensions perquè respecta el calendari.
+      - |-
+        Incompleix la puntualitat i demostra manca de precisió.
+      - |-
+        Compleix la puntualitat, però presenta un problema d'oportunitat.
+      - |-
+        Compleix l'oportunitat, però presenta un problema de puntualitat.
+    correcta: C
+    explicacio: |-
+      La **puntualitat** és el compliment de la data de publicació anunciada. En aquest cas es compleix.
+
+      L'**oportunitat** es refereix al temps transcorregut entre el fenomen observat i la disponibilitat dels resultats. El retard de nou mesos, que en redueix la utilitat, assenyala un problema en aquesta dimensió.
+
+      Aquest retard no permet concloure, per si sol, que les estimacions siguin poc precises.
+    revisio: revisada
+
+  - id: E01-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Marc competencial
+    enunciat: |-
+      Quin precepte atribueix a la Generalitat la competència exclusiva sobre l'estadística del seu interès?
+    opcions:
+      - |-
+        L'article 149.1.31a de la Constitució.
+      - |-
+        L'article 135 de l'Estatut d'autonomia de Catalunya.
+      - |-
+        L'article 1 de la Llei 12/1989, de la funció estadística pública.
+      - |-
+        L'article 338 del Tractat de funcionament de la Unió Europea.
+    correcta: B
+    explicacio: |-
+      L'article 135 de l'Estatut atribueix a la Generalitat la competència exclusiva sobre l'estadística del seu interès, que inclou la planificació, l'organització administrativa i la creació d'un sistema estadístic oficial propi.
+
+      L'article 149.1.31a de la Constitució reserva a l'Estat l'estadística per a finalitats estatals, que regula la Llei 12/1989. L'estadística europea es regeix pel Reglament (CE) 223/2009.
+    referencia: |-
+      EAC, art. 135
+    revisio: revisada
+
+  - id: E01-012
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Concepte d'activitat estadística
+    enunciat: |-
+      La Llei 23/1998 adopta un concepte ampli d'activitat estadística. Quina de les actuacions següents en queda fora?
+    opcions:
+      - |-
+        La recerca metodològica necessària per elaborar estadístiques.
+      - |-
+        La conservació i l'emmagatzematge de les dades recollides.
+      - |-
+        L'ús de les dades individuals per resoldre expedients administratius de les persones informants.
+      - |-
+        L'elaboració de normes estadístiques, com classificacions i codis.
+    correcta: C
+    explicacio: |-
+      L'activitat estadística inclou obtenir i recopilar dades, elaborar-les i ordenar-les, conservar-les i emmagatzemar-les, i publicar-ne els resultats. També inclou les activitats instrumentals: recerca metodològica, desenvolupament tècnic i elaboració de normes estadístiques.
+
+      Utilitzar dades individuals per prendre decisions administratives sobre els informants no és activitat estadística: és una finalitat incompatible amb la recollida estadística i la prohibeix el secret estadístic.
+    referencia: |-
+      Llei 23/1998, arts. 1–5
+    revisio: revisada
+
+  - id: E01-013
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estadístiques d'interès de la Generalitat
+    enunciat: |-
+      Des de la reforma de la Llei 23/1998 feta el 2026, a qui correspon aprovar que una activitat estadística té el caràcter d'estadística d'interès de la Generalitat?
+    opcions:
+      - |-
+        Al Parlament de Catalunya, mitjançant llei.
+      - |-
+        A la direcció de l'Idescat, mitjançant resolució.
+      - |-
+        Al Consell Rector del Sistema estadístic de Catalunya.
+      - |-
+        Al Govern de la Generalitat.
+    correcta: D
+    explicacio: |-
+      Després de la reforma de l'article 3.2 de la Llei 23/1998 per la Llei 11/2026, correspon al Govern aprovar el caràcter d'interès de la Generalitat d'una activitat estadística. Aquestes activitats tenen la consideració d'estadística oficial.
+
+      No l'aprova el Parlament per llei. L'Idescat i el Consell Rector intervenen en la planificació i la coordinació del sistema, però no fan aquesta aprovació.
+    referencia: |-
+      Llei 23/1998, art. 3.2 (redacció de la Llei 11/2026)
+    revisio: revisada
+
+  - id: E01-014
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Correcció tècnica
+    enunciat: |-
+      La correcció tècnica que la Llei 23/1998 exigeix a les estadístiques d'interès de la Generalitat comprèn diversos requisits que s'han de complir conjuntament. Quin dels següents NO n'és un?
+    opcions:
+      - |-
+        Que el projecte tècnic hagi obtingut el dictamen favorable del Consell Català d'Estadística.
+      - |-
+        Que hi hagi un projecte tècnic ajustat a la normativa.
+      - |-
+        Que la metodologia permeti comparar els resultats amb estadístiques similars.
+      - |-
+        Que no hi hagi duplicitats amb altres estadístiques existents.
+    correcta: A
+    explicacio: |-
+      La correcció tècnica exigeix conjuntament un projecte tècnic ajustat a la normativa; conceptes, definicions, classificacions i codis normalitzats; una metodologia comparable; actualització periòdica, i absència de duplicitats.
+
+      El dictamen del Consell Català d'Estadística no n'és cap: el Consell és un òrgan consultiu i no valida el projecte tècnic de cada estadística. Qui comprova l'adequació legal i tècnica i l'absència de duplicitats és l'Idescat.
+    referencia: |-
+      Llei 23/1998, arts. 1–5
+    revisio: revisada
+
+  - id: E01-015
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Prioritat de les fonts administratives
+    enunciat: |-
+      Un departament vol elaborar una estadística sobre les llicències d'activitat. Les dades necessàries ja consten en un registre administratiu propi, però la unitat responsable proposa fer una enquesta nova a totes les empreses.
+
+      Quin criteri de la Llei 23/1998 aconsella replantejar la proposta?
+    opcions:
+      - |-
+        La gratuïtat de la difusió dels resultats sintètics, que obliga a contenir el cost de les operacions.
+      - |-
+        La prioritat dels arxius i registres administratius disponibles, per reduir la càrrega dels informants.
+      - |-
+        La reserva a l'Idescat de les enquestes dirigides a empreses de més d'un sector d'activitat.
+      - |-
+        L'exigència de preveure la màxima desagregació territorial possible dels resultats.
+    correcta: B
+    explicacio: |-
+      La Llei dona prioritat als arxius i registres administratius i estadístics disponibles. Així es redueix la càrrega dels informants i es millora l'eficiència de la despesa pública. Una enquesta nova que dupliqui informació disponible va contra aquest criteri.
+
+      Els departaments poden produir estadístiques oficials: l'Idescat no té reservades les enquestes a empreses. La gratuïtat de la difusió i la desagregació territorial són exigències reals, però no tenen relació amb la tria de la font.
+    referencia: |-
+      Llei 23/1998, arts. 1–5
+    revisio: revisada
+
+  - id: E01-016
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Accés als registres administratius
+    enunciat: |-
+      L'Idescat vol aprofitar dades tributàries de l'Administració de la Generalitat per elaborar una estadística de rendes. Quina afirmació és correcta?
+    opcions:
+      - |-
+        No hi pot accedir sense el consentiment de cada contribuent, perquè les dades tributàries tenen un règim de reserva específic.
+      - |-
+        Hi pot accedir per a finalitats estadístiques i, amb autorització de la direcció, comunicar a la inspecció les irregularitats greus.
+      - |-
+        Hi pot accedir per a finalitats exclusivament estadístiques, amb les garanties legals, i l'aprofitament requereix un projecte estadístic.
+      - |-
+        Hi pot accedir per a finalitats estadístiques sense projecte estadístic, perquè el registre ja existeix i no hi ha recollida nova.
+    correcta: C
+    explicacio: |-
+      L'Idescat pot accedir als registres administratius de l'Administració de la Generalitat i de les entitats dependents, inclosos els tributaris, per a finalitats exclusivament estadístiques i amb les garanties legals. No cal el consentiment de cada persona. L'aprofitament estadístic d'un registre també requereix un projecte estadístic, encara que no hi hagi recollida nova.
+
+      Comunicar dades a la inspecció seria fer-les servir per a una finalitat no estadística, cosa que prohibeix el secret estadístic, sigui quina sigui l'autorització interna.
+    referencia: |-
+      Llei 23/1998
+    revisio: revisada
+
+  - id: E01-017
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Desagregació territorial
+    enunciat: |-
+      El projecte d'una nova estadística d'interès de la Generalitat només preveu resultats per al conjunt de Catalunya i no explica per què. Què exigeix la Llei 23/1998?
+    opcions:
+      - |-
+        Preveure resultats per comarques i vegueries, sense necessitat de justificar l'absència d'altres nivells.
+      - |-
+        Preveure resultats municipals en tots els casos, aplicant si cal tècniques de protecció de la informació.
+      - |-
+        Justificar l'absència de desagregació territorial només si l'estadística es basa en una mostra.
+      - |-
+        Preveure la màxima desagregació territorial possible, indicar-ne els nivells i justificar-ne les limitacions.
+    correcta: D
+    explicacio: |-
+      Les estadístiques han de preveure la màxima desagregació territorial possible. El projecte n'ha d'indicar els nivells previstos i justificar-ne les limitacions, sigui quina sigui la font (mostra, cens o registre).
+
+      La Llei no fixa uns nivells concrets obligatoris, i la desagregació ha de ser compatible amb la protecció de la informació individual.
+    referencia: |-
+      Llei 23/1998
+    revisio: revisada
+
+  - id: E01-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tipus de resultats
+    enunciat: |-
+      Segons la Llei 23/1998, com s'anomenen les explotacions estàndard que contenen les taules i les desagregacions previstes en el projecte d'una estadística?
+    opcions:
+      - |-
+        Resultats sintètics.
+      - |-
+        Resultats bàsics.
+      - |-
+        Resultats específics.
+      - |-
+        Resultats provisionals.
+    correcta: B
+    explicacio: |-
+      La Llei distingeix tres tipus de resultats:
+
+      - **Sintètics**: resums dels principals resultats globals.
+      - **Bàsics**: explotacions estàndard amb les taules i desagregacions previstes.
+      - **Específics**: explotacions no estandarditzades o accessos particulars, respectant el secret estadístic.
+    referencia: |-
+      Llei 23/1998, arts. 15–23 bis
+    revisio: revisada
+
+  - id: E01-019
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Caràcter oficial dels resultats
+    enunciat: |-
+      En quin moment adquireixen caràcter oficial els resultats d'una estadística d'interès de la Generalitat?
+    opcions:
+      - |-
+        Quan es fan públics els resultats sintètics mitjançant difusió autoritzada.
+      - |-
+        Quan el Consell Rector del SEC n'aprova la metodologia.
+      - |-
+        Quan es publiquen al Diari Oficial de la Generalitat de Catalunya.
+      - |-
+        Quan s'acaba la recollida de dades del treball de camp.
+    correcta: A
+    explicacio: |-
+      Els resultats adquireixen caràcter oficial quan es fan públics els resultats sintètics mitjançant difusió autoritzada. La difusió dels resultats sintètics és obligatòria i gratuïta.
+
+      La publicació al DOGC, l'aprovació de la metodologia o el final del treball de camp no són els moments que la Llei vincula a l'oficialitat dels resultats.
+    referencia: |-
+      Llei 23/1998
+    revisio: revisada
+
+  - id: E01-020
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Resultats específics
+    enunciat: |-
+      Un equip de recerca demana a l'Idescat una explotació a mida d'una estadística oficial, amb creuaments que no figuren a les taules estàndard publicades. Quina afirmació és correcta?
+    opcions:
+      - |-
+        És un resultat sintètic: forma part de la difusió obligatòria i s'ha de lliurar gratuïtament, respectant el secret.
+      - |-
+        És un resultat específic: pot quedar limitat pels recursos disponibles i comportar un preu proporcional al cost.
+      - |-
+        És un resultat bàsic: l'Idescat l'ha d'elaborar i publicar perquè sigui accessible a tothom en les mateixes condicions.
+      - |-
+        És un resultat específic, però s'ha de lliurar gratuïtament perquè la difusió de l'estadística oficial és gratuïta.
+    correcta: B
+    explicacio: |-
+      Les explotacions no estandarditzades o els accessos particulars a la informació són resultats específics. Poden estar limitats pels recursos disponibles i comportar el pagament d'un preu proporcional al cost, sempre respectant el secret estadístic.
+
+      La difusió obligatòria i gratuïta correspon als resultats sintètics. Els bàsics són les explotacions estàndard previstes.
+    referencia: |-
+      Llei 23/1998
+    revisio: revisada
+
+  - id: E01-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Marc normatiu
+    enunciat: |-
+      Quina norma regula l'estadística per a finalitats estatals?
+    opcions:
+      - |-
+        La Llei 23/1998, d'estadística de Catalunya.
+      - |-
+        El Reglament (CE) 223/2009.
+      - |-
+        La Llei 12/1989, de la funció estadística pública.
+      - |-
+        La Llei 11/2026.
+    correcta: C
+    explicacio: |-
+      L'estadística per a finalitats estatals es regeix per la Llei estatal 12/1989. La Llei 23/1998 regula l'estadística d'interès de la Generalitat, i el Reglament (CE) 223/2009, l'estadística europea. La Llei 11/2026 va reformar alguns preceptes de la Llei 23/1998.
+    referencia: |-
+      Llei 12/1989
+    revisio: revisada
+
+  - id: E01-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Composició del SEC
+    enunciat: |-
+      Quina de les entitats següents NO forma part del Sistema estadístic de Catalunya?
+    opcions:
+      - |-
+        Els òrgans d'estadística oficial dels ens locals.
+      - |-
+        Els centres de recerca universitaris que fan activitats estadístiques oficials per encàrrec o subvenció.
+      - |-
+        Una empresa privada que publica dades sobre el seu sector per iniciativa pròpia.
+      - |-
+        Les dependències de les cambres de comerç que elaboren estadístiques oficials.
+    correcta: C
+    explicacio: |-
+      El SEC comprèn l'Idescat; els òrgans estadístics dels departaments i de les entitats dependents; els dels ens locals; els d'universitats, cambres de comerç i altres entitats de dret públic que elaboren estadístiques oficials, i els centres de recerca universitaris que fan les activitats oficials previstes per encàrrec o subvenció.
+
+      Una empresa privada que publica dades pel seu compte no fa estadística oficial ni forma part del sistema.
+    referencia: |-
+      Llei 23/1998, arts. 6–14
+    revisio: revisada
+
+  - id: E01-023
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Pertinença al SEC
+    enunciat: |-
+      Un servei d'un departament gestiona una base de dades de persones beneficiàries d'ajuts, però no elabora cap estadística oficial. Forma part del Sistema estadístic de Catalunya?
+    opcions:
+      - |-
+        Sí, perquè les dades que gestiona es poden aprofitar per elaborar estadístiques oficials.
+      - |-
+        Sí, perquè està adscrit a un departament que té un òrgan estadístic integrat en el sistema.
+      - |-
+        Només si el departament l'inclou en la comunicació anual d'òrgans que fa a l'Idescat.
+      - |-
+        No, perquè la pertinença al sistema es vincula a l'exercici d'activitats d'estadística oficial.
+    correcta: D
+    explicacio: |-
+      La pertinença al SEC es vincula a l'exercici d'activitats d'estadística oficial. Un servei que tracta dades aprofitables, o que pertany a un departament amb un òrgan estadístic, no esdevé per aquest sol fet un òrgan del sistema. La comunicació anual a l'Idescat recull els òrgans amb atribucions estadístiques; no converteix en estadístic un servei que no ho és.
+
+      Si el servei fes estadística oficial amb aquestes dades, s'integraria al sistema i quedaria sotmès al secret estadístic.
+    referencia: |-
+      Llei 23/1998, arts. 6–14
+    revisio: revisada
+
+  - id: E01-024
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Naturalesa de l'Idescat
+    enunciat: |-
+      Quina és la naturalesa jurídica de l'Institut d'Estadística de Catalunya?
+    opcions:
+      - |-
+        Organisme autònom de caràcter administratiu, amb personalitat jurídica pròpia i autonomia administrativa i financera.
+      - |-
+        Entitat de dret públic que ajusta la seva activitat a l'ordenament jurídic privat.
+      - |-
+        Direcció general integrada en el departament competent en matèria d'economia.
+      - |-
+        Societat mercantil amb capital íntegrament de la Generalitat.
+    correcta: A
+    explicacio: |-
+      L'Idescat és l'òrgan estadístic de la Generalitat i un organisme autònom de caràcter administratiu, amb personalitat jurídica pròpia i autonomia administrativa i financera.
+
+      No és un òrgan sense personalitat integrat en un departament, ni una entitat sotmesa al dret privat.
+    referencia: |-
+      Llei 23/1998; Decret 62/2026
+    revisio: revisada
+
+  - id: E01-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Funcions de l'Idescat
+    enunciat: |-
+      Quina de les funcions següents NO correspon a l'Idescat?
+    opcions:
+      - |-
+        Planificar, coordinar i gestionar el Sistema estadístic de Catalunya.
+      - |-
+        Mantenir directoris i marcs estadístics.
+      - |-
+        Aprovar per decret el programa anual d'actuació estadística.
+      - |-
+        Vetllar pel compliment de les normes tècniques i del secret estadístic.
+    correcta: C
+    explicacio: |-
+      L'Idescat planifica, coordina i gestiona el SEC; produeix i difon estadístiques; promou normes i metodologies comunes; vetlla pel secret estadístic; dona assistència tècnica, i manté directoris i marcs estadístics.
+
+      L'aprovació del programa anual correspon al Govern, per decret. L'Idescat en prepara el projecte.
+    referencia: |-
+      Llei 23/1998, arts. 6–14
+    revisio: revisada
+
+  - id: E01-026
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comunicació dels òrgans estadístics
+    enunciat: |-
+      Un ajuntament crea una unitat que elaborarà estadístiques oficials del municipi. Quina obligació té respecte de l'Idescat?
+    opcions:
+      - |-
+        Sol·licitar a l'Idescat l'autorització prèvia de cada estadística que vulgui elaborar.
+      - |-
+        Comunicar anualment a l'Idescat els òrgans amb atribucions estadístiques, que queden sotmesos al secret.
+      - |-
+        Comunicar-ho a l'Idescat en crear la unitat, que no queda sotmesa al secret fins que difon resultats.
+      - |-
+        Signar un conveni amb l'Idescat, que n'assumeix la direcció tècnica mentre no tingui personal propi.
+    correcta: B
+    explicacio: |-
+      Els òrgans d'estadística oficial dels ens locals formen part del SEC. Les institucions han de comunicar anualment a l'Idescat els òrgans amb atribucions estadístiques, que queden sotmesos al secret estadístic des del primer moment, no pas des que difonen resultats.
+
+      El model és de producció descentralitzada: la unitat continua depenent de l'ajuntament, i no cal cap autorització prèvia de l'Idescat per a cada estadística municipal.
+    referencia: |-
+      Llei 23/1998, arts. 6–14
+    revisio: revisada
+
+  - id: E01-027
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Vistiplau de l'Idescat
+    enunciat: |-
+      Un departament comunica a l'Idescat el projecte d'una nova estadística. L'Idescat constata que duplicaria una font oficial que ja existeix. Quina afirmació és correcta?
+    opcions:
+      - |-
+        L'Idescat emet un informe no vinculant i el departament la pot oficialitzar igualment per ordre del conseller.
+      - |-
+        La duplicitat impedeix incloure-la al programa anual, però no oficialitzar-la per una altra via.
+      - |-
+        El Consell Català d'Estadística la pot autoritzar si el departament justifica la necessitat de la duplicitat.
+      - |-
+        L'Idescat comprova l'adequació legal i tècnica i l'absència de duplicitats, i el seu vistiplau permet l'oficialització.
+    correcta: D
+    explicacio: |-
+      Abans d'iniciar un projecte, els òrgans estadístics dels departaments n'han de comunicar els objectius i la metodologia a l'Idescat. L'Idescat comprova l'adequació legal i tècnica i que no es dupliquin fonts existents, i el seu vistiplau és el que permet tramitar l'oficialització: no és un simple informe.
+
+      L'absència de duplicitats és un requisit de la correcció tècnica. El Consell Català d'Estadística és consultiu: no autoritza projectes.
+    referencia: |-
+      Llei 23/1998
+    revisio: revisada
+
+  - id: E01-028
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Òrgans del sistema
+    enunciat: |-
+      Quin òrgan és consultiu i d'assessorament, amb participació social, empresarial, sindical i acadèmica, i formula recomanacions i dictàmens sobre la planificació estadística?
+    opcions:
+      - |-
+        El Consell Rector del Sistema estadístic de Catalunya.
+      - |-
+        La Junta de Govern de l'Idescat.
+      - |-
+        El Consell Català d'Estadística.
+      - |-
+        La direcció de l'Idescat.
+    correcta: C
+    explicacio: |-
+      El Consell Català d'Estadística és l'òrgan consultiu i d'assessorament, amb participació social, empresarial, sindical i acadèmica.
+
+      El Consell Rector representa les institucions productores del SEC i aprova la proposta del programa anual. La Junta de Govern i la direcció són òrgans de govern de l'Idescat.
+    referencia: |-
+      Llei 23/1998, arts. 6–14
+    revisio: revisada
+
+  - id: E01-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Direcció de l'Idescat
+    enunciat: |-
+      Com es nomena la direcció de l'Idescat i quin mandat té?
+    opcions:
+      - |-
+        La nomena el Govern amb criteris professionals i tècnics, per un mandat de sis anys no renovables.
+      - |-
+        La nomena el Govern per un mandat de quatre anys, renovable una sola vegada.
+      - |-
+        La nomena el Parlament per majoria absoluta, per un mandat de sis anys renovables.
+      - |-
+        La nomena el conseller competent, per un mandat que coincideix amb la legislatura.
+    correcta: A
+    explicacio: |-
+      La direcció de l'Idescat és nomenada pel Govern amb criteris professionals i tècnics, per un mandat de sis anys no renovables. Ha de garantir una producció estadística independent, objectiva, professional i transparent.
+
+      Un mandat llarg i no renovable, desvinculat de la legislatura, reforça la independència professional.
+    referencia: |-
+      Llei 23/1998; Decret 62/2026
+    revisio: revisada
+
+  - id: E01-030
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tramitació del programa anual
+    enunciat: |-
+      Quina seqüència descriu correctament la tramitació d'un programa anual d'actuació estadística?
+    opcions:
+      - |-
+        El Consell Rector prepara el projecte, l'Idescat n'aprova la proposta i el Parlament l'aprova per llei.
+      - |-
+        L'Idescat prepara el projecte amb la participació dels òrgans del SEC, el Consell Rector n'aprova la proposta i el Govern l'aprova per decret.
+      - |-
+        El Consell Català d'Estadística prepara el projecte, el Govern n'aprova la proposta i l'Idescat l'aprova per resolució.
+      - |-
+        Cada departament aprova per ordre la seva part del programa i l'Idescat les publica conjuntament.
+    correcta: B
+    explicacio: |-
+      L'Idescat prepara el projecte de programa amb la participació dels altres òrgans del SEC. El Consell Rector aprova la proposta que s'eleva al Govern, i el Govern aprova el programa per decret, a proposta del conseller competent.
+
+      Aprovar la proposta no equival a aprovar definitivament el programa.
+    referencia: |-
+      Llei 23/1998, arts. 40–46
+    revisio: revisada
+
+  - id: E01-031
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Obligació de subministrar informació
+    enunciat: |-
+      Qui està obligat a proporcionar la informació necessària per elaborar les estadístiques d'interès de la Generalitat?
+    opcions:
+      - |-
+        Només les empreses i els professionals.
+      - |-
+        Només les administracions públiques.
+      - |-
+        Les persones físiques, les persones jurídiques i les administracions públiques que disposin de la informació.
+      - |-
+        Només les persones que hi donin el consentiment exprés.
+    correcta: C
+    explicacio: |-
+      L'obligació de subministrar informació afecta les persones físiques, les persones jurídiques i les administracions públiques que disposen d'informació objecte de les estadístiques d'interès de la Generalitat.
+
+      L'excepció són els estudis d'opinió de la Generalitat, en què la resposta és voluntària.
+    referencia: |-
+      Llei 23/1998, arts. 24–39 bis
+    revisio: revisada
+
+  - id: E01-032
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Forma i termini de la resposta
+    enunciat: |-
+      Una empresa respon el qüestionari d'una estadística oficial dos mesos després del termini i en un format diferent del requerit. Les dades que proporciona són veraces i completes. Ha complert l'obligació de subministrar informació?
+    opcions:
+      - |-
+        Sí, perquè el que exigeix la Llei és que la informació sigui veraç.
+      - |-
+        Sí, perquè els terminis de resposta són orientatius.
+      - |-
+        No, perquè la informació s'ha de facilitar dins del termini establert i amb el format i el suport requerits.
+      - |-
+        No, però només perquè les estadístiques empresarials exigeixen resposta electrònica.
+    correcta: C
+    explicacio: |-
+      La informació s'ha de facilitar de manera completa i veraç, dins dels terminis establerts, amb el format i el suport requerits i seguint les instruccions de resposta.
+
+      Per tant, complir l'obligació no és només respondre amb dades correctes. El retard és, de fet, una de les conductes que el règim sancionador té en compte.
+    referencia: |-
+      Llei 23/1998, arts. 24–39 bis
+    revisio: revisada
+
+  - id: E01-033
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Deures de qui recull la informació
+    enunciat: |-
+      En una estadística oficial de resposta obligatòria, l'agent de recollida s'ha d'acreditar i ha d'informar la persona requerida de diversos aspectes. Quin dels següents NO hi correspon?
+    opcions:
+      - |-
+        La finalitat estadística oficial de la recollida.
+      - |-
+        L'obligació de proporcionar informació completa i veraç.
+      - |-
+        La protecció de les dades pel secret estadístic.
+      - |-
+        El dret a deixar sense resposta les preguntes que consideri.
+    correcta: D
+    explicacio: |-
+      Els agents han d'informar de la finalitat estadística oficial, de l'obligació de proporcionar informació completa i veraç, de la protecció pel secret estadístic i de la limitació de l'ús de les dades a la finalitat estadística.
+
+      El dret a no respondre és propi dels estudis d'opinió de la Generalitat, que són voluntaris. En una estadística obligatòria no existeix.
+    referencia: |-
+      Llei 23/1998, arts. 24–39 bis
+    revisio: revisada
+
+  - id: E01-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Advertiment en els qüestionaris
+    enunciat: |-
+      El qüestionari en paper d'una estadística oficial de resposta obligatòria inclou l'advertiment legal sobre l'obligació de respondre i el secret estadístic a l'última pàgina. És correcte?
+    opcions:
+      - |-
+        No: l'advertiment ha de figurar a la primera pàgina dels qüestionaris escrits.
+      - |-
+        Sí: la Llei no fixa en quina pàgina ha de figurar.
+      - |-
+        No: l'advertiment només es pot fer de manera oral.
+      - |-
+        Sí, sempre que l'agent el llegeixi en veu alta abans de començar.
+    correcta: A
+    explicacio: |-
+      La Llei preveu una declaració oral i exigeix que l'advertiment figuri a la primera pàgina dels qüestionaris escrits o d'altres suports de text.
+
+      La mateixa regla de la primera pàgina s'aplica als estudis d'opinió, on l'advertiment informa de la voluntarietat i de l'anonimat.
+    referencia: |-
+      Llei 23/1998, arts. 24–39 bis
+    revisio: revisada
+
+  - id: E01-035
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Estudis d'opinió
+    enunciat: |-
+      Una persona seleccionada per a un baròmetre d'opinió de la Generalitat refusa fer l'entrevista. Quina conseqüència té?
+    opcions:
+      - |-
+        Comet una infracció lleu per manca de resposta.
+      - |-
+        Comet una infracció greu si ja havia refusat altres enquestes.
+      - |-
+        Cap: la resposta als estudis d'opinió de la Generalitat és voluntària.
+      - |-
+        Ha de respondre, com a mínim, les preguntes sociodemogràfiques.
+    correcta: C
+    explicacio: |-
+      La regla general d'obligatorietat no s'aplica als estudis d'opinió de la Generalitat. La resposta és sempre voluntària: la persona pot refusar tota l'entrevista o deixar preguntes concretes sense resposta, sense cap conseqüència sancionadora.
+    referencia: |-
+      Llei 23/1998
+    revisio: revisada
+
+  - id: E01-036
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Secret estadístic
+    enunciat: |-
+      Quina afirmació sobre el deure de secret estadístic és correcta?
+    opcions:
+      - |-
+        Es manté durant cinc anys després de finalitzar la relació professional, i el personal amb accés ha de declarar formalment que el coneix.
+      - |-
+        Es manté després de finalitzar la relació professional, però només afecta el personal de l'Idescat i dels òrgans estadístics dels departaments.
+      - |-
+        Es manté després de finalitzar la relació professional, i el personal amb accés a informació protegida ha de declarar formalment que el coneix i el complirà.
+      - |-
+        Es manté després de finalitzar la relació professional, però només protegeix les dades de persones físiques, no les d'empreses.
+    correcta: C
+    explicacio: |-
+      El deure de secret afecta totes les persones i institucions que intervenen en les operacions estadístiques, incloses les dels ens locals, i es manté després de finalitzar la relació professional, sense límit temporal. El personal amb accés a informació protegida ha de declarar formalment que coneix i complirà aquesta obligació.
+
+      El secret protegeix les dades individualitzades de caràcter privat, tant de persones com d'entitats.
+    referencia: |-
+      Llei 23/1998
+    revisio: revisada
+
+  - id: E01-037
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Excepcions al secret
+    enunciat: |-
+      Un ajuntament demana a l'Idescat les respostes individuals d'una enquesta oficial per actualitzar el seu padró fiscal. L'ajuntament té un òrgan estadístic que forma part del SEC. Pot l'Idescat cedir-li les dades?
+    opcions:
+      - |-
+        No, perquè les excepcions al secret no autoritzen cedir dades per a finalitats no estadístiques.
+      - |-
+        Sí, si un conveni garanteix que només el personal de gestió tributària tindrà accés a les dades.
+      - |-
+        Sí, perquè la comunicació entre òrgans del SEC sotmesos al secret és una excepció prevista.
+      - |-
+        Sí, si l'Idescat elimina prèviament els noms i els identificadors directes.
+    correcta: A
+    explicacio: |-
+      La Llei regula excepcions concretes, com determinades comunicacions entre organismes sotmesos al secret o l'accés científic amb garanties. Aquestes comunicacions són per a finalitats estadístiques: no autoritzen l'ús de les dades per a una finalitat no estadística com la gestió fiscal, encara que el destinatari tingui un òrgan estadístic o hi hagi un conveni.
+
+      Treure els noms tampoc no resol el problema: la finalitat continua sent incompatible i les dades podrien permetre identificar persones.
+    referencia: |-
+      Llei 23/1998
+    revisio: revisada
+
+  - id: E01-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Règim sancionador
+    enunciat: |-
+      Quina afirmació descriu el règim sancionador de la Llei 23/1998?
+    opcions:
+      - |-
+        Preveu infraccions lleus, greus i molt greus, però només dels informants; els productors responen per via disciplinària.
+      - |-
+        Preveu infraccions lleus i greus, tant dels informants com dels productors i del personal que hi col·labora.
+      - |-
+        Remet íntegrament al règim sancionador de la normativa de protecció de dades personals.
+      - |-
+        Preveu infraccions lleus, greus i molt greus, tant dels informants com dels productors i del personal que hi col·labora.
+    correcta: D
+    explicacio: |-
+      La Llei classifica les infraccions en lleus, greus i molt greus, i n'hi ha tant dels informants (manca de resposta, retard, inexactitud, informació incompleta) com dels productors i del personal que col·labora en les operacions.
+
+      La responsabilitat administrativa pot coexistir amb responsabilitats civils o penals.
+    referencia: |-
+      Llei 23/1998, arts. 56–62
+    revisio: revisada
+
+  - id: E01-039
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Infraccions dels productors
+    enunciat: |-
+      Un tècnic d'un òrgan estadístic lliura dades protegides d'una enquesta a un servei d'inspecció de la mateixa administració perquè les faci servir en uns expedients. Quina valoració és correcta?
+    opcions:
+      - |-
+        És una infracció lleu, perquè la comunicació s'ha fet dins de la mateixa administració i no hi ha hagut difusió pública.
+      - |-
+        No és infracció si l'òrgan estadístic i el servei d'inspecció tenen un conveni que en delimita l'ús.
+      - |-
+        És una conducta especialment greu (comunicació no autoritzada i ús no estadístic), compatible amb responsabilitat civil o penal.
+      - |-
+        És una conducta especialment greu, però la via penal exclou la sanció administrativa pels mateixos fets.
+    correcta: C
+    explicacio: |-
+      En els productors, són especialment greus la comunicació no autoritzada de dades protegides i el seu ús per a finalitats no estadístiques. Que el destinatari sigui de la mateixa administració, o que hi hagi un conveni, no canvia res: el secret impedeix utilitzar les dades per a finalitats incompatibles.
+
+      La responsabilitat administrativa pot coexistir amb les responsabilitats civils o penals.
+    referencia: |-
+      Llei 23/1998, arts. 56–62
+    revisio: revisada
+
+  - id: E01-040
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Gradació de les infraccions
+    enunciat: |-
+      Entre altres factors, quins es tenen en compte per graduar la gravetat d'una infracció d'un informant per manca de resposta?
+    opcions:
+      - |-
+        El perjudici causat, el dol i la reincidència.
+      - |-
+        Només el volum de facturació de l'empresa.
+      - |-
+        El nombre de preguntes del qüestionari.
+      - |-
+        El cost total de l'operació estadística.
+    correcta: A
+    explicacio: |-
+      En els informants, es consideren infraccions la manca de resposta, el retard, la inexactitud o la informació incompleta. La gravetat depèn, entre altres factors, del perjudici causat, del dol i de la reincidència.
+    referencia: |-
+      Llei 23/1998, arts. 56–62
+    revisio: revisada
+
+  - id: E01-041
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contingut del Pla estadístic
+    enunciat: |-
+      Quin d'aquests elements NO forma part del contingut mínim del Pla estadístic de Catalunya?
+    opcions:
+      - |-
+        Els objectius generals del Pla i els específics de les activitats previstes.
+      - |-
+        La col·laboració institucional necessària.
+      - |-
+        Els criteris i les prioritats d'execució.
+      - |-
+        La relació nominal de les persones i empreses obligades a respondre.
+    correcta: D
+    explicacio: |-
+      El Pla és l'instrument d'ordenació i planificació de l'estadística oficial. Com a mínim, ha de contenir els objectius generals i específics, la col·laboració institucional necessària i els criteris i prioritats d'execució.
+
+      No conté cap relació nominal d'informants: les obligacions de resposta deriven de la Llei i de cada operació.
+    referencia: |-
+      Llei 23/1998, arts. 40–46
+    revisio: revisada
+
+  - id: E01-042
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Pròrroga del Pla
+    enunciat: |-
+      S'acaba el període de vigència del Pla estadístic de Catalunya i el nou Pla encara no s'ha aprovat. Quina és la situació?
+    opcions:
+      - |-
+        No hi ha cap pla vigent fins que s'aprovi el nou.
+      - |-
+        El Pla anterior queda prorrogat automàticament fins que entri en vigor el nou.
+      - |-
+        Cal una llei de pròrroga aprovada pel Parlament.
+      - |-
+        El programa anual substitueix el Pla mentre no se n'aprovi un de nou.
+    correcta: B
+    explicacio: |-
+      Mentre no entra en vigor un nou Pla, l'anterior queda prorrogat automàticament. L'entrada en vigor del nou Pla posa fi a la vigència de l'anterior.
+
+      Per això el PEC 2017–2020 continuava vigent el 2026.
+    referencia: |-
+      Llei 23/1998, arts. 40–46
+    revisio: revisada
+
+  - id: E01-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pla estadístic i Parlament
+    enunciat: |-
+      D'acord amb la regulació vigent des de la Llei 11/2026, quina relació té el Parlament amb l'aprovació del Pla estadístic de Catalunya?
+    opcions:
+      - |-
+        L'aprova mitjançant llei, a proposta del Govern, com en el règim anterior a la reforma.
+      - |-
+        Ha de convalidar el decret del Govern en un termini de trenta dies.
+      - |-
+        Se li ha de donar compte tant de l'aprovació del projecte de decret com de l'aprovació del decret.
+      - |-
+        Se li ha de donar compte de l'aprovació del decret, però no de la del projecte de decret.
+    correcta: C
+    explicacio: |-
+      Des de la reforma de la Llei 11/2026, el Pla s'aprova per decret del Govern i té una vigència de quatre anys. S'ha de donar compte al Parlament **tant** de l'aprovació del projecte de decret **com** de l'aprovació del decret. No hi ha convalidació parlamentària.
+
+      Abans de la reforma, el Pla s'aprovava per llei del Parlament.
+    referencia: |-
+      Llei 23/1998, art. 40 (redacció de l'art. 130 de la Llei 11/2026)
+    revisio: revisada
+
+  - id: E01-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pla vigent el 2026
+    enunciat: |-
+      L'octubre de 2026, el Pla estadístic vigent és el PEC 2017–2020, aprovat per llei. Com és compatible amb el fet que els plans s'aprovin ara per decret?
+    opcions:
+      - |-
+        Es va aprovar per la Llei 5/2016, abans de la reforma, i continua vigent per pròrroga; els plans nous s'aprovaran per decret.
+      - |-
+        La Llei 11/2026 el va derogar i el Govern el va tornar a aprovar per decret amb el mateix contingut.
+      - |-
+        Es va aprovar per la Llei 5/2016, i la Llei 11/2026 en va prorrogar expressament la vigència fins al 2028.
+      - |-
+        La Llei 5/2016 no aprovava el Pla, sinó el programa anual de 2016, i el Pla es va aprovar per decret.
+    correcta: A
+    explicacio: |-
+      El PEC 2017–2020 es va aprovar per la Llei 5/2016, quan els plans encara s'aprovaven per llei, i continua vigent per la pròrroga automàtica, no per una pròrroga expressa amb data. La reforma de 2026 canvia la forma d'aprovar els plans nous, que serà per decret del Govern.
+
+      El programa anual de 2026 es va aprovar pel Decret 8/2026.
+    referencia: |-
+      Llei 5/2016; Llei 11/2026; Decret 8/2026
+    revisio: revisada
+
+  - id: E01-045
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Programes anuals
+    enunciat: |-
+      Un programa anual d'actuació estadística preveu iniciar una estadística que no té descripció tècnica en el Pla vigent. Què ha d'incorporar el programa?
+    opcions:
+      - |-
+        Un dictamen del Consell Català d'Estadística.
+      - |-
+        La descripció tècnica corresponent de la nova estadística.
+      - |-
+        Una autorització prèvia del Parlament.
+      - |-
+        Res més, perquè n'hi ha prou que hi figuri el nom de l'estadística.
+    correcta: B
+    explicacio: |-
+      Els programes anuals identifiquen les actuacions, els organismes responsables i les característiques necessàries per executar-les. La Llei diferencia entre les estadístiques que ja tenen descripció tècnica en el Pla i les que es preveu iniciar: per a aquestes, el programa ha d'incorporar la descripció tècnica corresponent.
+    referencia: |-
+      Llei 23/1998, arts. 40–46
+    revisio: revisada
+
+  - id: E01-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Modificació del programa anual
+    enunciat: |-
+      A mig any, cal afegir al programa anual vigent una estadística que no s'havia previst. Com es pot fer?
+    opcions:
+      - |-
+        El Govern la pot incorporar per decret, sense necessitat de donar-ne compte al Parlament.
+      - |-
+        El Consell Rector de l'Idescat la pot incorporar per acord i n'ha d'informar el Govern.
+      - |-
+        El conseller competent la pot incorporar per ordre i n'ha de donar compte al Parlament.
+      - |-
+        El Govern la pot incorporar mitjançant decret i n'ha de donar compte al Parlament.
+    correcta: D
+    explicacio: |-
+      Durant la vigència d'un programa anual, el Govern hi pot incorporar altres estadístiques mitjançant decret i n'ha de donar compte al Parlament.
+
+      Ni el Consell Rector ni el conseller poden modificar per si sols un programa aprovat per decret del Govern.
+    referencia: |-
+      Llei 23/1998, arts. 40–46
+    revisio: revisada
+
+  - id: E01-047
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Seguiment del programa
+    enunciat: |-
+      Què ha d'explicar l'informe de finalització d'un programa anual d'actuació estadística?
+    opcions:
+      - |-
+        El grau de compliment dels objectius i, si escau, les causes d'incompliment.
+      - |-
+        Només el cost econòmic de les operacions.
+      - |-
+        La relació d'informants sancionats durant l'any.
+      - |-
+        Les dades individuals recollides en cada operació.
+    correcta: A
+    explicacio: |-
+      El Govern ha de donar compte al Parlament de l'aprovació i de la finalització dels programes anuals. L'informe de finalització explica el grau de compliment dels objectius i, si escau, les causes d'incompliment.
+
+      Cal distingir el Pla (objectius pluriennals), el programa (actuacions de l'any) i l'informe de compliment (execució efectiva i desviacions).
+    referencia: |-
+      Llei 23/1998, arts. 40–46
+    revisio: revisada
+
+  - id: E01-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Programa anual de 2026
+    enunciat: |-
+      Quina norma aprova el programa anual d'actuació estadística per a l'any 2026?
+    opcions:
+      - |-
+        La Llei 5/2016.
+      - |-
+        El Decret 62/2026.
+      - |-
+        El Decret 8/2026.
+      - |-
+        La Llei 11/2026.
+    correcta: C
+    explicacio: |-
+      El programa anual de 2026 s'aprova pel Decret 8/2026, de 20 de gener.
+
+      La Llei 5/2016 va aprovar el PEC 2017–2020. El Decret 62/2026 regula l'organització i el funcionament de l'Idescat, i la Llei 11/2026 va reformar la Llei 23/1998.
+    referencia: |-
+      Decret 8/2026
+    revisio: revisada
+
+  - id: E01-049
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Independència professional
+    enunciat: |-
+      Un alt càrrec demana a l'òrgan estadístic que endarrereixi la publicació d'un indicador desfavorable fins després d'unes eleccions. L'òrgan s'hi nega i publica en la data prevista. Quin principi del Codi de bones pràctiques fonamenta principalment aquesta decisió?
+    opcions:
+      - |-
+        La relació cost-eficàcia.
+      - |-
+        La independència professional.
+      - |-
+        La càrrega no excessiva per als informants.
+      - |-
+        L'adequació dels recursos.
+    correcta: B
+    explicacio: |-
+      La independència professional (principi 1) exigeix que les decisions sobre mètodes, procediments i difusió responguin a criteris professionals, protegits d'ingerències externes. Decidir quan es publica un resultat per raons polítiques la vulneraria.
+
+      Mantenir la data anunciada també respon a la puntualitat, però cap de les altres opcions no té relació amb el cas.
+    referencia: |-
+      Codi de bones pràctiques de les estadístiques europees (2017), principi 1
+    revisio: revisada
+
+  - id: E01-050
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Blocs del Codi de bones pràctiques
+    enunciat: |-
+      En quin bloc del Codi de bones pràctiques de les estadístiques europees se situa el principi de càrrega no excessiva per als informants?
+    opcions:
+      - |-
+        Processos estadístics.
+      - |-
+        Entorn institucional.
+      - |-
+        Resultats estadístics.
+      - |-
+        Coordinació i cooperació.
+    correcta: A
+    explicacio: |-
+      El bloc de processos estadístics comprèn la metodologia sòlida (7), els procediments adequats (8), la càrrega no excessiva per als informants (9) i la relació cost-eficàcia (10).
+
+      L'entorn institucional va del principi 1 al 6, amb el 1 bis de coordinació i cooperació. Els resultats estadístics, de l'11 al 15.
+    referencia: |-
+      Codi de bones pràctiques de les estadístiques europees (2017)
+    revisio: revisada

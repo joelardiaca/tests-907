@@ -1,0 +1,227 @@
+# G29 · Pressupostos de la Generalitat · importat de preguntes_general_22_35.tex
+tema: 29
+part: general
+bloc: G6
+titol: |-
+  Pressupostos de la Generalitat
+preguntes:
+  - id: G29-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu29-competencies
+    enunciat: |-
+      D'acord amb l'article 212 de l'Estatut d'autonomia de Catalunya, com es distribueixen les funcions en matèria pressupostària?
+    opcions:
+      - |-
+        El Govern elabora i aprova el pressupost. El Parlament n'examina i controla l'execució.
+      - |-
+        El Govern elabora el pressupost. El Parlament l'aprova i l'executa, i el Govern en controla l'execució.
+      - |-
+        El Parlament elabora i aprova el pressupost. El Govern l'esmena i l'executa.
+      - |-
+        El Govern elabora i executa el pressupost. El Parlament l'examina, l'esmena, l'aprova i el controla.
+    correcta: D
+    explicacio: |-
+      L'art. 212 de l'Estatut atribueix al Govern l'elaboració i l'execució del pressupost. El Parlament l'examina, l'esmena, l'aprova i el controla. El Govern aprova el projecte i el Parlament aprova la llei.
+    revisio: pendent
+
+  - id: G29-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu29-tramesa
+    enunciat: |-
+      D'acord amb la redacció vigent de l'article 32 del text refós de la Llei de finances públiques de Catalunya, quan s'ha de trametre al Parlament el projecte de llei de pressupostos aprovat pel Govern?
+    opcions:
+      - |-
+        Amb prou antelació perquè pugui entrar en vigor l'1 de gener, tenint en compte el procediment establert pel Reglament del Parlament.
+      - |-
+        Abans del 30 de juny de cada any.
+      - |-
+        Abans del 10 d'octubre de cada any.
+      - |-
+        Com a mínim, un mes abans de l'inici de l'exercici pressupostari.
+    correcta: A
+    explicacio: |-
+      L'art. 32 del TRLFPC exigeix trametre el projecte amb prou antelació perquè pugui entrar en vigor l'1 de gener, tenint en compte el procediment parlamentari. El termini del 10 d'octubre correspon a una redacció anterior.
+    revisio: pendent
+
+  - id: G29-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu29-programes
+    enunciat: |-
+      Quina és la jerarquia correcta de la classificació per programes de la despesa, del nivell més agregat al més detallat?
+    opcions:
+      - |-
+        Àrea de despesa, política de despesa i programa pressupostari.
+      - |-
+        Àrea de despesa, programa pressupostari i política de despesa.
+      - |-
+        Política de despesa, àrea de despesa i programa pressupostari.
+      - |-
+        Cap de les anteriors.
+    correcta: A
+    explicacio: |-
+      Cada àrea de despesa agrupa polítiques de despesa, que es concreten en programes pressupostaris. La secció pressupostària és una unitat de la classificació orgànica.
+    revisio: pendent
+
+  - id: G29-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu29-transparencia
+    enunciat: |-
+      D'acord amb l'article 11.1.a de la Llei 19/2014, quina informació pressupostària ha de fer pública l'Administració?
+    opcions:
+      - |-
+        El pressupost i els pagaments trimestrals. La publicació de la liquidació és potestativa.
+      - |-
+        El projecte de pressupostos i la liquidació. Les dades d'execució es faciliten a petició de les persones interessades.
+      - |-
+        El pressupost amb la descripció de les partides anuals, les dades per conèixer el grau d'execució trimestral i la liquidació, i el compliment dels objectius d'estabilitat pressupostària i sostenibilitat financera.
+      - |-
+        El pressupost per capítols i les dades d'execució anuals. Les partides s'han de publicar quan es liquidi l'exercici.
+    correcta: C
+    explicacio: |-
+      L'art. 11.1.a de la Llei 19/2014 exigeix publicar les partides anuals, les dades per conèixer el grau d'execució trimestral i la liquidació, i el compliment dels objectius d'estabilitat pressupostària i sostenibilitat financera.
+    revisio: pendent
+
+  - id: G29-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu29-participacio
+    enunciat: |-
+      Quin element caracteritza un procés de pressupostos participatius?
+    opcions:
+      - |-
+        La delegació en les persones participants de l'aprovació formal del pressupost de l'Administració.
+      - |-
+        La intervenció de la ciutadania o dels col·lectius convocats en la priorització de la despesa d'una part delimitada del pressupost.
+      - |-
+        La consulta sobre el tipus impositiu dels tributs que han de finançar les actuacions públiques.
+      - |-
+        La difusió de les principals xifres del pressupost en un format accessible a la ciutadania.
+    correcta: B
+    explicacio: |-
+      Les persones o els col·lectius convocats intervenen en la priorització de la despesa dins d'un import delimitat. El pressupost l'aprova formalment l'òrgan competent.
+    revisio: pendent
+
+  - id: G29-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu29-partida
+    enunciat: |-
+      Un servei de la Generalitat té assignat un crèdit en el programa `521`, *Carreteres*, i en l'aplicació `660.0001`, corresponent a inversions en béns destinats a l'ús general per compte propi. Quina lectura de la partida és correcta?
+    opcions:
+      - |-
+        El servei identifica el gestor, el programa indica la finalitat i l'aplicació concreta la naturalesa econòmica de la despesa.
+      - |-
+        El servei identifica el gestor, el programa concreta la naturalesa econòmica i l'aplicació indica la finalitat.
+      - |-
+        El servei indica la finalitat, el programa identifica el gestor i l'aplicació concreta la naturalesa econòmica.
+      - |-
+        El servei identifica el gestor, el programa indica la finalitat i l'aplicació concreta el territori on es fa la inversió.
+    correcta: A
+    explicacio: |-
+      El servei identifica el gestor, el programa 521 identifica la finalitat vinculada a carreteres i l'aplicació 660.0001 concreta la naturalesa econòmica de la inversió.
+    revisio: pendent
+
+  - id: G29-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu29-capitols
+    enunciat: |-
+      La Generalitat atorga una subvenció a un ajuntament perquè construeixi un equipament municipal. D'altra banda, obté ingressos per la venda d'entrades d'un museu de la seva titularitat. En quins capítols s'imputen, respectivament, aquestes operacions?
+    opcions:
+      - |-
+        Capítol 7 de despeses i capítol 3 d'ingressos.
+      - |-
+        Capítol 4 de despeses i capítol 3 d'ingressos.
+      - |-
+        Capítol 6 de despeses i capítol 3 d'ingressos.
+      - |-
+        Capítol 7 de despeses i capítol 5 d'ingressos.
+    correcta: A
+    explicacio: |-
+      Com que l'ajuntament executa la inversió, l'aportació de la Generalitat és una transferència de capital del capítol 7 de despeses. La venda d'entrades s'imputa al capítol 3 d'ingressos.
+    revisio: pendent
+
+  - id: G29-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu29-execucio
+    enunciat: |-
+      Quines magnituds es comparen per calcular el grau d'execució d'un crèdit de despesa sobre la dotació definitiva?
+    opcions:
+      - |-
+        Els pagaments efectuats i les obligacions reconegudes netes.
+      - |-
+        Els compromisos de despesa i el crèdit inicial.
+      - |-
+        Les obligacions reconegudes netes i el crèdit inicial.
+      - |-
+        Les obligacions reconegudes netes i el crèdit definitiu.
+    correcta: D
+    explicacio: |-
+      El grau d'execució sobre la dotació definitiva és el quocient entre les obligacions reconegudes netes i el crèdit definitiu, multiplicat per 100. El crèdit definitiu incorpora les modificacions aprovades durant l'exercici.
+    revisio: pendent
+
+  - id: G29-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu29-consolidacio
+    enunciat: |-
+      Quin tractament rep una transferència entre un departament i una entitat adscrita quan tots dos s'inclouen en el pressupost consolidat?
+    opcions:
+      - |-
+        S'elimina de les despeses del departament i es manté com a ingrés de l'entitat.
+      - |-
+        Es manté com a despesa del departament i com a ingrés de l'entitat.
+      - |-
+        S'elimina de les despeses del departament i dels ingressos de l'entitat.
+      - |-
+        Es manté com a despesa del departament i s'elimina dels ingressos de l'entitat.
+    correcta: C
+    explicacio: |-
+      La transferència interna s'elimina tant de les despeses del departament com dels ingressos de l'entitat adscrita. Es manté la despesa final que fa l'entitat amb aquests recursos.
+    revisio: pendent
+
+  - id: G29-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu29-prorroga
+    enunciat: |-
+      Quin efecte té la pròrroga automàtica del pressupost de la Generalitat, d'acord amb l'article 33 del text refós de la Llei de finances públiques de Catalunya?
+    opcions:
+      - |-
+        Es prorroguen els crèdits inicials, inclosos els dels serveis o programes que han finalitzat.
+      - |-
+        Es prorroguen els crèdits definitius, inclosos els dels serveis o programes que han finalitzat.
+      - |-
+        Es prorroguen els crèdits inicials i se n'exclouen els dels serveis o programes que han finalitzat.
+      - |-
+        Es prorroguen els crèdits definitius i se n'exclouen els dels serveis o programes que han finalitzat.
+    correcta: C
+    explicacio: |-
+      Segons l'art. 33 del TRLFPC, la pròrroga automàtica pren com a base els crèdits inicials. Se n'exclouen els crèdits dels serveis o programes que han finalitzat durant l'exercici del pressupost prorrogat.
+    revisio: pendent

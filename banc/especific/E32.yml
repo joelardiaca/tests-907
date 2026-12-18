@@ -1,0 +1,318 @@
+# E32 · Models de dades de panell · importat de preguntes_especific_17_33.tex
+tema: 32
+part: especific
+bloc: E2
+titol: |-
+  Models de dades de panell
+preguntes:
+  - id: E32-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Informació utilitzada pels efectes fixos
+    origen: |-
+      apunts: q:especifica32-within
+    enunciat: |-
+      En un model de satisfacció vital amb efectes fixos individuals, d'on prové la informació que identifica el coeficient dels ingressos?
+    opcions:
+      - |-
+        Dels canvis d'ingressos dins de les mateixes persones.
+      - |-
+        Només de les diferències d'ingressos mitjans entre persones.
+      - |-
+        De les diferències en característiques constants, com el lloc de naixement.
+      - |-
+        Només de les persones que tenen els ingressos més alts.
+    correcta: A
+    explicacio: |-
+      L'estimador d'efectes fixos individuals utilitza la variació dins de cada persona. La transformació within resta les mitjanes individuals i elimina les diferències constants entre persones.
+
+      Per tant, el pendent dels ingressos s'identifica a partir dels seus canvis intraindividuals.
+    revisio: pendent
+
+  - id: E32-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Supòsit dels efectes aleatoris
+    origen: |-
+      apunts: q:especifica32-aleatoris
+    enunciat: |-
+      Quin és el supòsit distintiu del model convencional d'efectes aleatoris respecte del d'efectes fixos?
+    opcions:
+      - |-
+        L'efecte individual té esperança condicional zero donats els regressors de tots els períodes.
+      - |-
+        Els regressors no poden canviar amb el temps.
+      - |-
+        Totes les persones tenen exactament el mateix intercept.
+      - |-
+        L'efecte individual canvia aleatòriament en cada onada.
+    correcta: A
+    explicacio: |-
+      El model convencional d'efectes aleatoris assumeix
+
+      \[ E(a_i\mid\mathbf{x}_{i1},\ldots,\mathbf{x}_{iT})=0. \]
+
+      Això exclou una relació sistemàtica entre l'heterogeneïtat individual no observada i els regressors de qualsevol període.
+
+      Els efectes fixos permeten aquesta relació. En tots dos casos, l'intercept individual bàsic es manté constant en el temps.
+    revisio: pendent
+
+  - id: E32-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Indicadors temporals
+    origen: |-
+      apunts: q:especifica32-temporals
+    enunciat: |-
+      Quina és la funció dels indicadors d'any en un model amb efectes fixos individuals i temporals?
+    opcions:
+      - |-
+        Fer independents totes les observacions d'una mateixa persona.
+      - |-
+        Eliminar qualsevol factor omès que canviï de manera diferent per persona.
+      - |-
+        Permetre un pendent dels ingressos diferent per a cada persona.
+      - |-
+        Recollir desplaçaments del resultat comuns a totes les unitats en cada període.
+    correcta: D
+    explicacio: |-
+      Els indicadors temporals recullen desplaçaments comuns a totes les unitats en un període, com una baixada general de satisfacció durant una crisi.
+
+      No controlen totes les circumstàncies particulars que canvien entre persones i períodes, ni eliminen necessàriament la dependència residual.
+    revisio: pendent
+
+  - id: E32-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Contrast de Hausman
+    origen: |-
+      apunts: q:especifica32-hausman
+    enunciat: |-
+      Sota les condicions del contrast, Hausman detecta una discrepància significativa entre els coeficients d'efectes fixos i aleatoris.
+
+      Com s'interpreta?
+    opcions:
+      - |-
+        Demostra que els efectes fixos identifiquen efectes causals.
+      - |-
+        Indica que cal eliminar totes les variables temporals.
+      - |-
+        Aporta evidència contra el model convencional d'efectes aleatoris.
+      - |-
+        Confirma que els efectes aleatoris són més vàlids.
+    correcta: C
+    explicacio: |-
+      Sota la hipòtesi nul·la i les condicions del contrast, els dos estimadors haurien de donar coeficients compatibles.
+
+      Una discrepància significativa aporta evidència contra el model convencional d'efectes aleatoris, mantenint els supòsits que justifiquen la consistència dels efectes fixos. No demostra que aquests últims identifiquin efectes causals.
+    revisio: pendent
+
+  - id: E32-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Errors estàndard agrupats
+    origen: |-
+      apunts: q:especifica32-errors
+    enunciat: |-
+      Què permeten els errors estàndard agrupats per persona, sota les condicions habituals i amb prou persones independents entre si?
+    opcions:
+      - |-
+        Eliminar el biaix causat per regressors endògens.
+      - |-
+        Tenir en compte heteroscedasticitat i dependència residual dins de cada persona.
+      - |-
+        Estimar coeficients de variables constants en un model d'efectes fixos individuals.
+      - |-
+        Corregir automàticament l'atrició selectiva del panell.
+    correcta: B
+    explicacio: |-
+      Els errors estàndard agrupats permeten heteroscedasticitat i dependència residual entre observacions d'una mateixa persona.
+
+      Modifiquen el càlcul de la incertesa, no els coeficients estimats. No resolen l'endogeneïtat ni l'atrició selectiva, i no permeten identificar variables sense variació intraindividual en un model d'efectes fixos.
+    revisio: pendent
+
+  - id: E32-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Transformació intraindividual
+    origen: |-
+      apunts: q:especifica32-transformacio
+    enunciat: |-
+      Els ingressos d'una persona en tres onades, en milers d'euros, són 1, 2 i 6.
+
+      Quins valors pren aquesta variable després de restar-ne la mitjana individual?
+    opcions:
+      - |-
+        $-2$, $-1$ i 3.
+      - |-
+        0, 1 i 5.
+      - |-
+        $\displaystyle \frac13$, $\displaystyle \frac23$ i 2.
+      - |-
+        $-1$, 0 i 4.
+    correcta: A
+    explicacio: |-
+      La mitjana individual és
+
+      \[ \bar X_i=\frac{1+2+6}{3}=3. \]
+
+      Els valors transformats són
+
+      \[ 1-3=-2,\qquad 2-3=-1,\qquad 6-3=3. \]
+
+      Les desviacions sumen zero, com correspon a la centració respecte de la mitjana.
+    revisio: pendent
+
+  - id: E32-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Pendent amb efectes fixos
+    origen: |-
+      apunts: q:especifica32-pendent
+    enunciat: |-
+      S'ajusta un model amb un pendent comú i efectes fixos individuals, sense efectes temporals. Hi ha dues onades:
+
+      - Persona A: $X$ passa d'1 a 3 i $Y$ de 4 a 5.
+      - Persona B: $X$ passa de 2 a 4 i $Y$ de 7 a 8.
+
+      Quin pendent de $X$ estima el model?
+    opcions:
+      - |-
+        2.
+      - |-
+        $0{,}5$.
+      - |-
+        3.
+      - |-
+        1.
+    correcta: B
+    explicacio: |-
+      En totes dues persones,
+
+      \[ \Delta X=2,\qquad \Delta Y=1. \]
+
+      Amb dues onades, el pendent d'efectes fixos es pot obtenir a partir de les primeres diferències:
+
+      \[ \hat\beta =\frac{\sum_i\Delta X_i\Delta Y_i} {\sum_i(\Delta X_i)^2} =\frac{2\cdot1+2\cdot1}{2^2+2^2} =\frac48 =0{,}5. \]
+
+      La diferència estable de nivell entre A i B queda absorbida pels efectes individuals.
+    revisio: pendent
+
+  - id: E32-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Nombre de coeficients amb indicadors
+    origen: |-
+      apunts: q:especifica32-indicadors
+    enunciat: |-
+      Un panell complet té 4 persones i 3 períodes. S'ajusta un model amb intercept, un regressor quantitatiu, indicadors individuals i indicadors temporals, ometent una persona i un període de referència. No hi ha altres dependències lineals.
+
+      Quants coeficients s'estimen en total?
+    opcions:
+      - |-
+        9.
+      - |-
+        5.
+      - |-
+        7.
+      - |-
+        6.
+    correcta: C
+    explicacio: |-
+      El model inclou:
+
+      - Un intercept.
+      - Un pendent per al regressor quantitatiu.
+      - $4-1=3$ indicadors individuals.
+      - $3-1=2$ indicadors temporals.
+
+      En total,
+
+      \[ 1+1+3+2=7 \]
+
+      coeficients. Ometre una referència de cada tipus evita les dependències lineals amb l'intercept.
+    revisio: pendent
+
+  - id: E32-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Intercept aleatori
+    origen: |-
+      apunts: q:especifica32-intercept
+    enunciat: |-
+      Un model estableix
+
+      \[ Y_{it}=4+0{,}5X_{it}+a_i+\varepsilon_{it}. \]
+
+      Per a una persona, l'intercept aleatori $a_i$ és $-0{,}5$. En una onada té $X_{it}=2$.
+
+      Quina és l'esperança de $Y_{it}$ condicionada a $X_{it}$ i a aquest efecte individual, si l'error té esperança condicional zero?
+    opcions:
+      - |-
+        5.
+      - |-
+        $4{,}5$.
+      - |-
+        $3{,}5$.
+      - |-
+        $5{,}5$.
+    correcta: B
+    explicacio: |-
+      Condicionant al regressor i a l'efecte individual, l'error té esperança zero. Per tant,
+
+      \[ E(Y_{it}\mid X_{it}=2,a_i=-0{,}5) =4+0{,}5\cdot2-0{,}5 =4{,}5. \]
+
+      L'intercept propi d'aquesta persona és $3{,}5$, al qual s'afegeix la contribució del regressor.
+    revisio: pendent
+
+  - id: E32-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Associació intraindividual i entre persones
+    origen: |-
+      apunts: q:especifica32-mundlak
+    enunciat: |-
+      En un model de Mundlak, la part sistemàtica estimada és
+
+      \[ \hat Y_{it} =5+0{,}2(X_{it}-\bar X_i)+0{,}8\bar X_i, \]
+
+      on $X$ són ingressos en milers d'euros mensuals.
+
+      Quina interpretació és correcta?
+    opcions:
+      - |-
+        L'associació intraindividual és $0{,}8$ i l'associació entre persones és $0{,}2$.
+      - |-
+        El model imposa la mateixa associació dins i entre persones.
+      - |-
+        Un augment intraindividual de 1000 euros s'associa amb 1 punt més de $Y$.
+      - |-
+        L'associació intraindividual és $0{,}2$ i l'associació entre persones és $0{,}8$.
+    correcta: D
+    explicacio: |-
+      El terme $X_{it}-\bar X_i$ representa desviacions respecte de la mitjana personal: el seu coeficient $0{,}2$ descriu l'associació intraindividual.
+
+      El terme $\bar X_i$ compara els nivells mitjans d'ingressos de persones diferents: el coeficient $0{,}8$ descriu l'associació entre persones.
+
+      Els coeficients no s'han de sumar per interpretar un canvi intraindividual.
+    revisio: pendent

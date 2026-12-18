@@ -1,0 +1,314 @@
+# E18 · Distribucions de probabilitat · importat de preguntes_especific_17_33.tex
+tema: 18
+part: especific
+bloc: E2
+titol: |-
+  Distribucions de probabilitat
+preguntes:
+  - id: E18-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Densitat i probabilitat
+    origen: |-
+      apunts: q:especifica18-densitat
+    enunciat: |-
+      Si $X$ és una variable absolutament contínua amb densitat $f$, quina afirmació és necessàriament certa?
+    opcions:
+      - |-
+        La probabilitat que $X$ sigui exactament igual a $x$ és zero.
+      - |-
+        $f(x)$ és la probabilitat que $X$ sigui exactament igual a $x$.
+      - |-
+        Qualsevol interval de longitud 1 té probabilitat 1.
+      - |-
+        La densitat $f(x)$ sempre és inferior o igual a 1.
+    correcta: A
+    explicacio: |-
+      En una distribució absolutament contínua,
+
+      \[ P(X=x)=0. \]
+
+      Les probabilitats es calculen integrant la densitat sobre intervals. La densitat pot superar 1, però la seva integral total ha de ser igual a 1.
+    revisio: pendent
+
+  - id: E18-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Condicions de la distribució binomial
+    origen: |-
+      apunts: q:especifica18-binomial
+    enunciat: |-
+      Quines condicions permeten modelitzar el nombre d'èxits amb una binomial de paràmetres $n$ i $p$?
+    opcions:
+      - |-
+        Assaigs Bernoulli independents amb probabilitat d'èxit constant fins a obtenir el primer èxit.
+      - |-
+        $n$ assaigs amb probabilitat $p$, encara que siguin dependents.
+      - |-
+        $n$ assaigs Bernoulli independents, tots amb probabilitat d'èxit $p$.
+      - |-
+        $n$ assaigs independents, encara que les probabilitats d'èxit siguin diferents.
+    correcta: C
+    explicacio: |-
+      La binomial compta els èxits en un nombre fix de $n$ assaigs Bernoulli independents amb la mateixa probabilitat d'èxit $p$. Si les probabilitats són diferents o hi ha dependència, la suma no segueix, en general, una binomial.
+    revisio: pendent
+
+  - id: E18-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Manca de memòria de la geomètrica
+    origen: |-
+      apunts: q:especifica18-geometrica
+    enunciat: |-
+      En una successió d'assaigs Bernoulli independents amb probabilitat d'èxit constant $0<p<1$, s'han observat cinc fracassos.
+
+      Què implica la manca de memòria de la distribució geomètrica?
+    opcions:
+      - |-
+        El nombre d'assaigs addicionals fins a l'èxit té la mateixa distribució que al començament.
+      - |-
+        La probabilitat d'èxit en el següent assaig augmenta després dels cinc fracassos.
+      - |-
+        L'èxit es produirà necessàriament abans de cinc assaigs addicionals.
+      - |-
+        El nombre total d'assaigs fins a l'èxit deixa de tenir variabilitat.
+    correcta: A
+    explicacio: |-
+      Si $X$ compta els assaigs fins al primer èxit,
+
+      \[ P(X>5+t\mid X>5)=P(X>t), \qquad t=0,1,\ldots \]
+
+      Condicionat als cinc fracassos, el nombre d'assaigs addicionals fins a l'èxit conserva la distribució geomètrica. La probabilitat d'èxit en el següent assaig continua sent $p$.
+    revisio: pendent
+
+  - id: E18-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació del teorema central del límit
+    origen: |-
+      apunts: q:especifica18-tcl
+    enunciat: |-
+      Siguin $X_1,\ldots,X_n$ variables independents i idènticament distribuïdes, amb esperança $\mu$ i variància positiva i finita $\sigma^2$.
+
+      Què estableix el teorema central del límit?
+    opcions:
+      - |-
+        La mitjana convergeix en distribució a una normal amb variància $\sigma^2$.
+      - |-
+        Les observacions individuals esdevenen normals quan augmenta $n$.
+      - |-
+        La mitjana mostral té una distribució normal exacta per a qualsevol $n$.
+      - |-
+        La mitjana, centrada en $\mu$ i dividida per $\sigma/\sqrt n$, convergeix en distribució a $N(0,1)$.
+    correcta: D
+    explicacio: |-
+      El teorema central del límit estableix:
+
+      \[ \frac{\bar X_n-\mu}{\sigma/\sqrt n} \xrightarrow{d}N(0,1). \]
+
+      No afirma que les observacions originals esdevinguin normals ni que la mitjana sigui exactament normal per a qualsevol $n$.
+    revisio: pendent
+
+  - id: E18-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Distribució t de Student
+    origen: |-
+      apunts: q:especifica18-student
+    enunciat: |-
+      En una mostra aleatòria de grandària $n\geq2$ d'una població normal, per què l'estadístic
+
+      \[ \frac{\bar X-\mu}{S/\sqrt n} \]
+
+      segueix una t de Student en lloc d'una normal estàndard? $S$ és la desviació estàndard mostral calculada a partir de la variància amb divisor $n-1$.
+    opcions:
+      - |-
+        Perquè la mitjana mostral deixa de tenir una distribució normal.
+      - |-
+        Perquè substituir $\sigma$ per $S$ introdueix variabilitat addicional en el denominador.
+      - |-
+        Perquè la t elimina la incertesa associada a estimar la variància.
+      - |-
+        Perquè la t només pren valors positius, igual que $S$.
+    correcta: B
+    explicacio: |-
+      Substituir la desviació poblacional $\sigma$ per l'estimació mostral $S$ introdueix un denominador aleatori. Sota normalitat,
+
+      \[ \frac{\bar X-\mu}{S/\sqrt n}\sim t_{n-1}. \]
+
+      La t incorpora aquesta incertesa addicional amb cues més pesants que les de la normal estàndard.
+    revisio: pendent
+
+  - id: E18-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Recompte en un procés de Poisson
+    origen: |-
+      apunts: q:especifica18-poisson
+    enunciat: |-
+      Les arribades a un servei segueixen un procés de Poisson homogeni de taxa 3 persones per hora.
+
+      Quines són l'esperança i la variància del nombre d'arribades en dues hores?
+    opcions:
+      - |-
+        Esperança 6 i variància 12.
+      - |-
+        Esperança 6 i variància 36.
+      - |-
+        Esperança 6 i variància 6.
+      - |-
+        Esperança 3 i variància 3.
+    correcta: C
+    explicacio: |-
+      En un procés de Poisson homogeni, el paràmetre del recompte és la taxa multiplicada per la durada:
+
+      \[ \lambda=3\cdot2=6. \]
+
+      Per tant, si $N$ és el nombre d'arribades en dues hores,
+
+      \[ N\sim\operatorname{Pois}(6), \qquad E(N)=\operatorname{Var}(N)=6. \]
+    revisio: pendent
+
+  - id: E18-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Probabilitat en una distribució uniforme
+    origen: |-
+      apunts: q:especifica18-uniforme
+    enunciat: |-
+      El temps d'espera $X$, en minuts, segueix una distribució uniforme $U(2,10)$.
+
+      Quina és la probabilitat d'esperar entre 4 i 7 minuts?
+    opcions:
+      - |-
+        $\displaystyle \frac18$.
+      - |-
+        $\displaystyle \frac38$.
+      - |-
+        $\displaystyle \frac58$.
+      - |-
+        $\displaystyle \frac3{10}$.
+    correcta: B
+    explicacio: |-
+      La densitat és constant i igual a $1/(10-2)=1/8$. La probabilitat és la longitud de l'interval favorable dividida per la longitud del suport:
+
+      \[ P(4<X<7)=\frac{7-4}{10-2}=\frac38. \]
+
+      Incloure els extrems no modifica la probabilitat, perquè la variable és contínua.
+    revisio: pendent
+
+  - id: E18-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Temps d'espera exponencial
+    origen: |-
+      apunts: q:especifica18-exponencial
+    enunciat: |-
+      El temps fins a una avaria segueix una distribució exponencial de taxa $\lambda=0{,}2$ per hora.
+
+      Quina és la probabilitat que el temps fins a l'avaria superi les 5 hores?
+    opcions:
+      - |-
+        $e^{-5}$, aproximadament $0{,}0067$.
+      - |-
+        $e^{-1}$, aproximadament $0{,}3679$.
+      - |-
+        $0{,}2$.
+      - |-
+        $1-e^{-1}$, aproximadament $0{,}6321$.
+    correcta: B
+    explicacio: |-
+      La probabilitat de superar un temps $t$ és:
+
+      \[ P(X>t)=1-F_X(t)=e^{-\lambda t}. \]
+
+      Per tant,
+
+      \[ P(X>5)=e^{-0{,}2\cdot5} =e^{-1}\approx0{,}3679. \]
+    revisio: pendent
+
+  - id: E18-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Aplicació de la desigualtat de Txebixov
+    origen: |-
+      apunts: q:especifica18-txebixov
+    enunciat: |-
+      Una variable té esperança 50 i desviació estàndard 4. Sense conèixer-ne la distribució, quina és la millor cota inferior que proporciona directament Txebixov per a $P(38<X<62)$?
+    opcions:
+      - |-
+        $\displaystyle \frac89$, aproximadament 88,89%.
+      - |-
+        $\displaystyle \frac34$, aproximadament 75%.
+      - |-
+        $0{,}9973$, aproximadament 99,73%.
+      - |-
+        $\displaystyle \frac19$, aproximadament 11,11%.
+    correcta: A
+    explicacio: |-
+      Els extrems es troben a tres desviacions estàndard de la mitjana:
+
+      \[ \frac{62-50}{4}=\frac{50-38}{4}=3. \]
+
+      Aplicant Txebixov,
+
+      \[ P(|X-50|\geq12) \leq\frac{4^2}{12^2}=\frac19. \]
+
+      Prenent el complement,
+
+      \[ P(38<X<62)\geq1-\frac19=\frac89 \approx0{,}8889. \]
+
+      És una cota inferior, no necessàriament la probabilitat exacta.
+    revisio: pendent
+
+  - id: E18-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Distribució F i graus de llibertat
+    origen: |-
+      apunts: q:especifica18-f
+    enunciat: |-
+      Es disposa de dues mostres normals independents de grandàries 11 i 16. Les variàncies mostrals $S_1^2$ i $S_2^2$ es calculen amb divisor $n-1$.
+
+      Sota la hipòtesi d'igualtat de variàncies poblacionals, quina distribució té $S_1^2/S_2^2$?
+    opcions:
+      - |-
+        Khi-quadrat amb 25 graus de llibertat.
+      - |-
+        F amb 11 i 16 graus de llibertat.
+      - |-
+        F amb 15 i 10 graus de llibertat.
+      - |-
+        F amb 10 i 15 graus de llibertat.
+    correcta: D
+    explicacio: |-
+      Per a mostres normals independents,
+
+      \[ \frac{S_1^2/\sigma_1^2}{S_2^2/\sigma_2^2} \sim F_{n_1-1,n_2-1}. \]
+
+      Sota $\sigma_1^2=\sigma_2^2$,
+
+      \[ \frac{S_1^2}{S_2^2}\sim F_{10,15}. \]
+
+      Els graus de llibertat del numerador són $11-1=10$ i els del denominador, $16-1=15$. L'ordre importa.
+    revisio: pendent

@@ -1,0 +1,227 @@
+# G03 · Transparència i accés a la informació pública · importat de preguntes_general_1_12.tex
+tema: 3
+part: general
+bloc: G1
+titol: |-
+  Transparència i accés a la informació pública
+preguntes:
+  - id: G03-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu3-normativa
+    enunciat: |-
+      Quina relació existeix entre la Llei estatal 19/2013 i la Llei catalana 19/2014 pel que fa a les obligacions de publicitat activa?
+    opcions:
+      - |-
+        La legislació estatal només és aplicable als subjectes del sector públic estatal.
+      - |-
+        La legislació catalana pot ampliar o reduir lliurement les obligacions establertes per l'estatal.
+      - |-
+        La legislació estatal estableix unes obligacions mínimes que la catalana pot ampliar, però no reduir.
+      - |-
+        La legislació catalana ha de reproduir exactament les obligacions establertes per l'estatal.
+    correcta: C
+    explicacio: |-
+      L'article 5 de l'LTE estableix unes obligacions mínimes de publicitat activa. La legislació autonòmica pot ampliar aquestes obligacions, però no reduir-les.
+    revisio: pendent
+
+  - id: G03-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu3-subjectes
+    enunciat: |-
+      Una entitat privada percep 85.000 euros anuals en subvencions públiques, que representen el 42% dels seus ingressos anuals. Quin règim li és aplicable?
+    opcions:
+      - |-
+        Està subjecta íntegrament a les mateixes obligacions que una administració pública.
+      - |-
+        No està subjecta a publicitat activa perquè no supera els 100.000 euros anuals.
+      - |-
+        Està subjecta a les obligacions de publicitat activa previstes a l'article 3.4 de l'LTC.
+      - |-
+        Només està subjecta a publicitat activa si les subvencions superen el 50% dels ingressos.
+    correcta: C
+    explicacio: |-
+      L'article 3.4 de l'LTC estableix dos criteris alternatius: superar els 100.000 euros anuals o percebre ajuts que representin almenys el 40% dels ingressos anuals i superin els 5.000 euros. L'entitat compleix el segon criteri.
+    revisio: pendent
+
+  - id: G03-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu3-unitats
+    enunciat: |-
+      Quin rang mínim han de tenir els òrgans departamentals que exerceixen les funcions d'unitat d'informació a l'Administració de la Generalitat?
+    opcions:
+      - |-
+        Secretaria general.
+      - |-
+        Direcció general.
+      - |-
+        Subdirecció general.
+      - |-
+        Cap de les anteriors.
+    correcta: C
+    explicacio: |-
+      L'article 78.2 del RLTC estableix que els òrgans departamentals que exerceixen les funcions d'unitat d'informació han de tenir, com a mínim, rang de subdirecció general.
+    revisio: pendent
+
+  - id: G03-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu3-actualitzacio
+    enunciat: |-
+      Amb caràcter general, quina periodicitat mínima d'actualització i quin termini de manteniment de la informació publicada estableix el Decret 8/2021?
+    opcions:
+      - |-
+        Actualització anual i manteniment durant cinc anys.
+      - |-
+        Actualització anual i manteniment durant deu anys.
+      - |-
+        Actualització semestral i manteniment durant cinc anys.
+      - |-
+        Actualització biennal i manteniment durant cinc anys.
+    correcta: A
+    explicacio: |-
+      El Decret 8/2021 estableix, amb caràcter general, una actualització com a mínim anual i el manteniment de la informació publicada durant cinc anys, llevat que una norma estableixi un altre termini.
+    revisio: pendent
+
+  - id: G03-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu3-frequencia
+    enunciat: |-
+      Una mateixa persona sol·licita quatre vegades una determinada informació pública durant un any natural. En totes les ocasions se li reconeix el dret d'accés. Es compleix el criteri de freqüència establert a l'article 51 del RLTC?
+    opcions:
+      - |-
+        No, perquè calen almenys cinc sol·licituds durant un any natural.
+      - |-
+        Sí, perquè totes les sol·licituds han estat estimades.
+      - |-
+        Sí, perquè s'han presentat més de tres sol·licituds.
+      - |-
+        No, perquè les sol·licituds han de procedir de persones diferents.
+    correcta: D
+    explicacio: |-
+      L'article 51 del RLTC exigeix que la informació hagi estat sol·licitada almenys tres vegades durant un any natural per persones diferents i que se n'hagi reconegut el dret d'accés.
+    revisio: pendent
+
+  - id: G03-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu3-identificacio
+    enunciat: |-
+      Quina de les informacions següents s'ha de publicar amb la identificació individual de les persones afectades?
+    opcions:
+      - |-
+        Les resolucions d'autorització de compatibilitat dels empleats públics.
+      - |-
+        La relació de persones alliberades sindicals.
+      - |-
+        Els dictàmens de la Comissió Jurídica Assessora.
+      - |-
+        La relació de llocs de treball.
+    correcta: A
+    explicacio: |-
+      Els extractes de les resolucions de compatibilitat han d'incloure el nom i cognoms de la persona afectada. En canvi, l'RLT, la informació sobre alliberaments sindicals i els dictàmens no han d'identificar individualment les persones afectades.
+    revisio: pendent
+
+  - id: G03-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu3-petjada
+    enunciat: |-
+      Durant quant de temps s'ha de mantenir publicada la documentació relativa a la tramitació d'una norma?
+    opcions:
+      - |-
+        Durant els dos anys posteriors a la seva entrada en vigor.
+      - |-
+        Exclusivament durant el procediment d'elaboració.
+      - |-
+        Durant els cinc anys posteriors a la seva aprovació.
+      - |-
+        Durant tota la vigència de la norma.
+    correcta: D
+    explicacio: |-
+      L'article 42.5 del RLTC obliga a mantenir publicada la documentació relativa a la tramitació normativa durant tota la vigència de la norma.
+    revisio: pendent
+
+  - id: G03-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu3-contractes-menors
+    enunciat: |-
+      Una administració adjudica un contracte menor amb un valor estimat de 4.500 euros, que es paga mitjançant transferència bancària ordinària, sense utilitzar un sistema d'avançament de caixa fixa o equivalent. Es pot aplicar l'excepció de publicació de l'article 63.4 de la Llei 9/2017?
+    opcions:
+      - |-
+        No, perquè l'excepció només s'aplica als contractes amb un valor estimat inferior a 3.000 euros.
+      - |-
+        Sí, perquè el valor estimat és inferior a 5.000 euros.
+      - |-
+        No, perquè no es compleixen simultàniament les dues condicions exigides.
+      - |-
+        Sí, perquè tots els contractes menors estan exceptuats de publicació.
+    correcta: C
+    explicacio: |-
+      L'article 63.4 de la Llei 9/2017 exigeix que concorrin simultàniament un valor estimat inferior a 5.000 euros i el pagament mitjançant avançament de caixa fixa o sistema similar. En aquest cas només es compleix la primera condició.
+    revisio: pendent
+
+  - id: G03-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu3-subvencions
+    enunciat: |-
+      Quina afirmació és correcta respecte de la publicació de les subvencions i els ajuts públics?
+    opcions:
+      - |-
+        Cal preservar la identitat dels beneficiaris quan els ajuts s'atorguin per motius de vulnerabilitat social.
+      - |-
+        La publicació a la BDNS eximeix de les obligacions de publicitat activa.
+      - |-
+        Només s'han de publicar els ajuts concedits mitjançant procediments de concurrència competitiva.
+      - |-
+        La informació sobre els ajuts atorgats ha de referir-se obligatòriament als darrers deu anys.
+    correcta: A
+    explicacio: |-
+      Com a regla general, s'ha d'identificar els beneficiaris dels ajuts públics, però cal preservar-ne la identitat quan els ajuts s'atorguin per motius de vulnerabilitat social o revelin dades especialment protegides.
+    revisio: pendent
+
+  - id: G03-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu3-titularitat
+    enunciat: |-
+      Una persona de 16 anys presenta una sol·licitud d'accés a informació pública sense motivar-la ni acreditar cap interès personal. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Pot exercir el dret d'accés, però ha d'acreditar un interès legítim.
+      - |-
+        Pot exercir el dret d'accés sense necessitat de motivar la sol·licitud ni acreditar un interès personal.
+      - |-
+        Només pot exercir el dret d'accés mitjançant el seu representant legal.
+      - |-
+        No pot exercir el dret d'accés fins que compleixi els 18 anys.
+    correcta: B
+    explicacio: |-
+      L'article 18 de l'LTC permet exercir el dret d'accés a partir dels 16 anys, sense necessitat d'acreditar un interès personal, motivar la sol·licitud ni invocar cap norma.
+    revisio: pendent

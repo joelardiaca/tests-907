@@ -1,0 +1,227 @@
+# G17 · El procediment administratiu · importat de preguntes_general_13_21.tex
+tema: 17
+part: general
+bloc: G3
+titol: |-
+  El procediment administratiu
+preguntes:
+  - id: G17-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu17-representacio-mer-tramit
+    enunciat: |-
+      En quin tràmit es presumeix, amb caràcter general, la representació?
+    opcions:
+      - |-
+        Presentar una declaració responsable.
+      - |-
+        Sol·licitar informació sobre l'estat de la tramitació com a acte de mer tràmit.
+      - |-
+        Desistir d'una sol·licitud.
+      - |-
+        Presentar un recurs d'alçada.
+    correcta: B
+    explicacio: |-
+      L'art. 5.3 exigeix acreditació per a recursos, sol·licituds inicials, declaracions, comunicacions, desistiment i renúncia, i la presumeix per a actes de mer tràmit.
+    revisio: pendent
+
+  - id: G17-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu17-informes-procediment
+    enunciat: |-
+      Quina afirmació sobre els informes en el procediment comú és correcta?
+    opcions:
+      - |-
+        Són facultatius i no vinculants, llevat de disposició expressa en contra.
+      - |-
+        Són preceptius i vinculants, llevat que una resolució dispensi de demanar-los.
+      - |-
+        Són facultatius i vinculants per defecte.
+      - |-
+        Són preceptius i no vinculants per defecte.
+    correcta: A
+    explicacio: |-
+      L'art. 80.1 estableix la doble regla general. La Llei 26/2010 l'aplica amb respecte a la legislació sectorial.
+    revisio: pendent
+
+  - id: G17-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu17-audiencia
+    enunciat: |-
+      Quan es pot ometre l'audiència ordinària?
+    opcions:
+      - |-
+        Quan s'ha demanat un informe facultatiu.
+      - |-
+        Quan l'expedient s'ha iniciat d'ofici.
+      - |-
+        Quan la resolució només té en compte fets, al·legacions i proves aportats per la persona interessada.
+      - |-
+        Cap de les anteriors.
+    correcta: C
+    explicacio: |-
+      L'art. 82.4 permet ometre-la quan a l'expedient i a la decisió no figuren altres elements que els aportats per l'interessat.
+    revisio: pendent
+
+  - id: G17-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu17-terminis-hores
+    enunciat: |-
+      Quina regla s'aplica als terminis fixats per hores, llevat de norma especial?
+    opcions:
+      - |-
+        Es compten d'hora i minut i no poden superar vint-i-quatre hores.
+      - |-
+        S'hi inclouen les hores d'un dia inhàbil.
+      - |-
+        Sempre es poden fixar en quaranta-vuit hores.
+      - |-
+        S'inicien a les 00.00 h de l'endemà.
+    correcta: A
+    explicacio: |-
+      L'art. 30.1 compta hores hàbils, d'hora i minut. Quan el termini supera vint-i-quatre hores s'ha d'expressar en dies.
+    revisio: pendent
+
+  - id: G17-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu17-declaracio-comunicacio
+    enunciat: |-
+      Quina diferència hi ha entre una declaració responsable i una comunicació?
+    opcions:
+      - |-
+        L'Administració ha d'exigir totes dues per a una mateixa activitat.
+      - |-
+        La declaració es limita a identificar la persona i el domicili.
+      - |-
+        La comunicació requereix una autorització expressa posterior en tot cas.
+      - |-
+        La declaració manifesta el compliment de requisits sota responsabilitat, mentre que la comunicació aporta dades rellevants a l'Administració.
+    correcta: D
+    explicacio: |-
+      L'art. 69 distingeix el contingut de cada figura i impedeix exigir-les acumulativament per al mateix dret o activitat.
+    revisio: pendent
+
+  - id: G17-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu17-persona-interessada
+    enunciat: |-
+      Una persona és titular d'un dret que pot quedar afectat per la resolució, però no ha promogut el procediment. Quina posició té?
+    opcions:
+      - |-
+        Només pot intervenir durant el tràmit d'informació pública.
+      - |-
+        Només adquireix la condició si ja ha patit un perjudici econòmic efectiu.
+      - |-
+        Cal que es personi abans de la resolució perquè adquireixi la condició.
+      - |-
+        Té la condició d'interessada per la possible afectació del seu dret.
+    correcta: D
+    explicacio: |-
+      L'art. 4.1.b inclou el titular d'un dret afectable. La personació prèvia a la resolució s'exigeix a qui es troba en el supòsit de l'art. 4.1.c.
+    revisio: pendent
+
+  - id: G17-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu17-iniciacio-denuncia
+    enunciat: |-
+      Una oficina rep la denúncia d'un veí i, després d'actuacions prèvies, l'òrgan competent acorda iniciar un expedient sancionador. Com s'ha iniciat?
+    opcions:
+      - |-
+        Per declaració responsable del denunciant.
+      - |-
+        A instància del veí, que esdevé interessat automàticament.
+      - |-
+        Per petició raonada d'un altre òrgan.
+      - |-
+        D'ofici, arran de denúncia.
+    correcta: D
+    explicacio: |-
+      Els arts. 58, 62 i 63 estableixen la iniciació d'ofici i que la denúncia, per si sola, no confereix la condició d'interessat.
+    revisio: pendent
+
+  - id: G17-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu17-abstencio-perit
+    enunciat: |-
+      La persona instructora va actuar com a pèrita en el mateix procediment. Quina conseqüència procedimental correspon?
+    opcions:
+      - |-
+        Ha d'abstenir-se i comunicar-ho al superior.
+      - |-
+        Només ha d'informar si el dictamen era desfavorable.
+      - |-
+        Pot continuar si l'informe pericial ha estat ratificat.
+      - |-
+        El procediment queda automàticament anul·lat.
+    correcta: A
+    explicacio: |-
+      La intervenció com a pèrit és causa d'abstenció (art. 23 de la Llei 40/2015). La manca d'abstenció no implica necessàriament invalidesa.
+    revisio: pendent
+
+  - id: G17-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu17-desistiment-tercer
+    enunciat: |-
+      Dues persones estan personades amb interessos propis. La sol·licitant desisteix i l'altra demana que el procediment continuï vuit dies després de ser notificada. Què correspon?
+    opcions:
+      - |-
+        Declarar la caducitat de l'expedient.
+      - |-
+        Continuar el procediment en haver-ho demanat la tercera interessada dins el termini.
+      - |-
+        Tramitar un procediment nou si l'altra renuncia al dret.
+      - |-
+        Arxivar perquè només la sol·licitant podia impulsar-lo.
+    correcta: B
+    explicacio: |-
+      L'art. 94.4 permet als tercers personats instar la continuació dins deu dies des de la notificació del desistiment.
+    revisio: pendent
+
+  - id: G17-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu17-urgencia-recursos
+    enunciat: |-
+      En un procediment ordinari sotmès a urgència, quin termini conserva la durada íntegra per mandat de l'article 33?
+    opcions:
+      - |-
+        El termini ordinari de tramitació per resoldre.
+      - |-
+        El termini per interposar un recurs administratiu.
+      - |-
+        El termini d'al·legacions d'un tràmit d'audiència.
+      - |-
+        El termini ordinari per elaborar un informe.
+    correcta: B
+    explicacio: |-
+      L'art. 33 redueix els terminis a la meitat amb dues excepcions expresses, la presentació de sol·licituds i la de recursos.
+    revisio: pendent

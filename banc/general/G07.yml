@@ -1,0 +1,227 @@
+# G07 · Marc constitucional · importat de preguntes_general_1_12.tex
+tema: 7
+part: general
+bloc: G2
+titol: |-
+  Marc constitucional
+preguntes:
+  - id: G07-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu7-reforma
+    enunciat: |-
+      Quina de les reformes constitucionals següents exigeix l'aplicació del procediment agreujat de l'art. 168 CE?
+    opcions:
+      - |-
+        Una reforma de l'art. 14, relatiu al principi d'igualtat.
+      - |-
+        Una reforma de l'art. 23, relatiu al dret de participació en els assumptes públics.
+      - |-
+        Una reforma de l'art. 49, relatiu als drets de les persones amb discapacitat.
+      - |-
+        Una reforma de l'art. 135, relatiu a l'estabilitat pressupostària.
+    correcta: B
+    explicacio: |-
+      El procediment agreujat de l'art. 168 CE s'aplica a les revisions totals i a les reformes parcials que afectin el títol preliminar, els arts. 15–29 o el títol II. L'art. 14, malgrat gaudir de protecció reforçada, no està inclòs en aquest supòsit.
+    revisio: pendent
+
+  - id: G07-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu7-principis
+    enunciat: |-
+      Quina de les afirmacions següents és correcta d'acord amb l'art. 9.3 de la Constitució espanyola?
+    opcions:
+      - |-
+        Es prohibeix la retroactivitat de qualsevol disposició normativa, independentment del seu contingut.
+      - |-
+        Es garanteix la irretroactivitat de les disposicions sancionadores no favorables o restrictives de drets individuals.
+      - |-
+        La publicitat de les normes només és exigible a les disposicions amb rang de llei.
+      - |-
+        Es reconeix la possibilitat que els poders públics actuïn arbitràriament en l'exercici de potestats discrecionals.
+    correcta: B
+    explicacio: |-
+      L'art. 9.3 CE garanteix la irretroactivitat de les disposicions sancionadores no favorables o restrictives de drets individuals, però no estableix una prohibició general de retroactivitat de totes les normes jurídiques.
+    revisio: pendent
+
+  - id: G07-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu7-garanties
+    enunciat: |-
+      Quin dels drets següents, malgrat no estar inclòs en la secció primera del capítol II del títol I, és susceptible de protecció mitjançant el recurs d'empara constitucional?
+    opcions:
+      - |-
+        El dret a la propietat privada.
+      - |-
+        El dret a la negociació col·lectiva laboral.
+      - |-
+        El dret a l'objecció de consciència de l'art. 30.2 CE.
+      - |-
+        Cap de les anteriors.
+    correcta: C
+    explicacio: |-
+      D'acord amb l'art. 53.2 CE, el recurs d'empara protegeix els drets dels arts. 14 i 15–29, així com, excepcionalment, l'objecció de consciència reconeguda a l'art. 30.2 CE.
+    revisio: pendent
+
+  - id: G07-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu7-drets
+    enunciat: |-
+      En relació amb els drets fonamentals i les llibertats públiques, quina afirmació és correcta?
+    opcions:
+      - |-
+        L'Administració civil pot imposar sancions que comportin subsidiàriament la privació de llibertat.
+      - |-
+        Les associacions poden ser dissoltes mitjançant resolució administrativa motivada.
+      - |-
+        Les reunions pacífiques en llocs de trànsit públic requereixen autorització administrativa prèvia.
+      - |-
+        La detenció preventiva no pot superar el temps estrictament necessari per a les investigacions ni, en tot cas, les 72 hores.
+    correcta: D
+    explicacio: |-
+      L'art. 17.2 CE estableix que la detenció preventiva no pot durar més del temps estrictament necessari per a les investigacions i que, en tot cas, en un màxim de 72 hores la persona detinguda ha de ser alliberada o posada a disposició judicial.
+    revisio: pendent
+
+  - id: G07-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu7-corona
+    enunciat: |-
+      A qui correspon contrasignar la dissolució de les Corts Generals quan han transcorregut dos mesos des de la primera votació d'investidura sense que cap candidat hagi obtingut la confiança del Congrés?
+    opcions:
+      - |-
+        Al president del Congrés dels Diputats.
+      - |-
+        Al president del Govern en funcions.
+      - |-
+        Al ministre competent en matèria de relacions amb les Corts.
+      - |-
+        Al president del Senat.
+    correcta: A
+    explicacio: |-
+      D'acord amb els arts. 64 i 99 CE, la dissolució de les Corts Generals per manca d'investidura dins del termini de dos mesos ha de ser contrasignada pel president del Congrés dels Diputats.
+    revisio: pendent
+
+  - id: G07-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu7-comissions
+    enunciat: |-
+      Quina de les matèries següents pot ser objecte de delegació del Ple d'una cambra a una comissió legislativa permanent per a l'aprovació d'una llei?
+    opcions:
+      - |-
+        L'aprovació dels pressupostos generals de l'Estat.
+      - |-
+        L'aprovació d'una llei de bases.
+      - |-
+        L'aprovació d'una llei ordinària que no afecti cap de les matèries excloses de delegació per la Constitució.
+      - |-
+        L'aprovació d'una llei orgànica.
+    correcta: C
+    explicacio: |-
+      L'art. 75.3 CE exclou de la delegació legislativa a les comissions permanents la reforma constitucional, les qüestions internacionals, les lleis orgàniques i de bases i els pressupostos generals de l'Estat.
+    revisio: pendent
+
+  - id: G07-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu7-censura
+    enunciat: |-
+      Quina afirmació és correcta respecte de la moció de censura i la qüestió de confiança regulades a la Constitució?
+    opcions:
+      - |-
+        La moció de censura requereix majoria absoluta i ha d'incloure un candidat a la presidència del Govern.
+      - |-
+        Ambdós mecanismes requereixen majoria absoluta del Congrés.
+      - |-
+        La moció de censura es pot votar 48 hores després de la seva presentació.
+      - |-
+        La qüestió de confiança pot ser plantejada per una desena part dels diputats.
+    correcta: A
+    explicacio: |-
+      La moció de censura és constructiva, ja que ha d'incloure un candidat a la presidència del Govern, i requereix majoria absoluta del Congrés. En canvi, la qüestió de confiança requereix majoria simple.
+    revisio: pendent
+
+  - id: G07-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu7-estats
+    enunciat: |-
+      Quina de les afirmacions següents sobre els estats d'alarma, excepció i setge és correcta?
+    opcions:
+      - |-
+        L'estat de setge és declarat pel Govern, amb autorització prèvia del Senat.
+      - |-
+        L'estat d'alarma requereix autorització prèvia del Congrés i té una durada màxima inicial de 30 dies.
+      - |-
+        L'estat d'excepció és declarat directament pel Congrés per majoria absoluta.
+      - |-
+        L'estat d'excepció és declarat pel Govern amb autorització prèvia del Congrés per un màxim de 30 dies, prorrogables per 30 dies més.
+    correcta: D
+    explicacio: |-
+      L'estat d'excepció és declarat pel Govern amb autorització prèvia del Congrés per un màxim de 30 dies, prorrogables per 30 dies més amb els mateixos requisits (art. 116.3 CE).
+    revisio: pendent
+
+  - id: G07-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu7-inconstitucionalitat
+    enunciat: |-
+      Un jutjat contenciós administratiu considera que una norma amb rang de llei, aplicable al litigi i de la validesa de la qual depèn la resolució, pot vulnerar la Constitució. Quin mecanisme constitucional és procedent?
+    opcions:
+      - |-
+        El recurs d'empara interposat d'ofici pel jutjat.
+      - |-
+        El recurs d'inconstitucionalitat interposat directament pel jutjat.
+      - |-
+        La qüestió d'inconstitucionalitat davant el Tribunal Constitucional.
+      - |-
+        El conflicte de competències davant el Consell General del Poder Judicial.
+    correcta: C
+    explicacio: |-
+      La qüestió d'inconstitucionalitat permet als òrgans judicials plantejar davant el TC els dubtes sobre la constitucionalitat d'una norma amb rang de llei aplicable al cas i de la validesa de la qual depèn la decisió.
+    revisio: pendent
+
+  - id: G07-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu7-cgpj
+    enunciat: |-
+      Quina de les afirmacions següents sobre el Consell General del Poder Judicial és correcta?
+    opcions:
+      - |-
+        Està integrat pel president del Tribunal Suprem i 20 vocals, dels quals 12 són de procedència judicial i 8 són advocats o altres juristes de competència reconeguda.
+      - |-
+        És l'òrgan jurisdiccional superior en tots els ordres i està integrat per 20 membres.
+      - |-
+        El fiscal general de l'Estat n'exerceix la presidència i els vocals són designats pel Govern.
+      - |-
+        Està integrat per 12 magistrats amb un mandat de nou anys i es renova per terceres parts.
+    correcta: A
+    explicacio: |-
+      El CGPJ és l'òrgan de govern del poder judicial i està integrat pel president del Tribunal Suprem i 20 vocals: 12 jutges o magistrats i 8 advocats o altres juristes de competència reconeguda amb més de 15 anys d'exercici professional.
+    revisio: pendent

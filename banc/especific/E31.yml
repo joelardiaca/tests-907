@@ -1,0 +1,306 @@
+# E31 · Ajust estacional i intervencions · importat de preguntes_especific_17_33.tex
+tema: 31
+part: especific
+bloc: E2
+titol: |-
+  Ajust estacional i intervencions
+preguntes:
+  - id: E31-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Efectes de calendari
+    origen: |-
+      apunts: q:especifica31-calendari
+    enunciat: |-
+      Quin dels fenòmens següents és específicament un efecte de calendari?
+    opcions:
+      - |-
+        La diferència en el nombre de dies laborables entre dos mesos de març.
+      - |-
+        L'augment habitual del turisme durant l'estiu.
+      - |-
+        Una errada puntual en registrar les vendes d'un mes.
+      - |-
+        Una disminució permanent de producció després de tancar una fàbrica.
+    correcta: A
+    explicacio: |-
+      El nombre de dies laborables és una característica del calendari concret de cada període. Pot variar entre dos mesos de març i afectar l'activitat observada.
+
+      L'augment habitual del turisme a l'estiu és estacionalitat; un tancament permanent pot generar un canvi de nivell, i una errada puntual, un atípic additiu.
+    revisio: pendent
+
+  - id: E31-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Model regARIMA
+    origen: |-
+      apunts: q:especifica31-regarima
+    enunciat: |-
+      Què combina un model regARIMA?
+    opcions:
+      - |-
+        Una regressió amb efectes explicables i un component restant que segueix un ARIMA.
+      - |-
+        Una regressió amb errors necessàriament independents i sense estacionalitat.
+      - |-
+        Una mitjana mòbil dels coeficients de diverses regressions independents.
+      - |-
+        Un model que elimina tota la variació excepte la tendència.
+    correcta: A
+    explicacio: |-
+      El model combina una regressió amb un component que segueix un ARIMA:
+
+      \[ Y_t=\mathbf{x}_t^{\mathsf T}\boldsymbol{\beta}+N_t. \]
+
+      Els regressors poden representar calendari, intervencions i atípics. $N_t$ pot tenir autocorrelació i estructura estacional; no és necessàriament soroll blanc.
+    revisio: pendent
+
+  - id: E31-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      X-11 i SEATS
+    origen: |-
+      apunts: q:especifica31-metodes
+    enunciat: |-
+      Quina afirmació diferencia correctament l'enfocament X-11 de SEATS?
+    opcions:
+      - |-
+        SEATS només calcula una mitjana aritmètica de cada mes de l'any.
+      - |-
+        X-11 utilitza filtres de formes preestablertes; SEATS els deriva del model ARIMA.
+      - |-
+        X-11 treballa amb dades temporals i SEATS només amb dades transversals.
+      - |-
+        X-11 exigeix absència d'estacionalitat i SEATS exigeix una estacionalitat constant.
+    correcta: B
+    explicacio: |-
+      X-11 aplica successions de filtres de mitjanes mòbils amb formes preestablertes. SEATS deriva els models dels components i els filtres corresponents a partir del model ARIMA estimat.
+
+      Tots dos són enfocaments de descomposició de sèries temporals. X-13ARIMA-SEATS permet utilitzar tant l'opció X-11 com SEATS.
+    revisio: pendent
+
+  - id: E31-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Revisions als extrems
+    origen: |-
+      apunts: q:especifica31-revisions
+    enunciat: |-
+      Per què els valors ajustats més recents poden revisar-se quan arriben observacions noves?
+    opcions:
+      - |-
+        Perquè una sèrie ajustada ha de tenir sempre la mateixa mitjana en tots els anys.
+      - |-
+        Perquè les dades noves converteixen qualsevol sèrie additiva en multiplicativa.
+      - |-
+        Perquè els valors ajustats recents són necessàriament errors de registre.
+      - |-
+        Perquè les dades noves aporten informació per estimar components abans calculats sense observacions futures.
+    correcta: D
+    explicacio: |-
+      A l'interior de la sèrie es disposa d'observacions anteriors i posteriors. Als extrems, la informació futura encara no està disponible i s'utilitzen prediccions o filtres asimètrics.
+
+      Quan arriben observacions noves, l'estimació dels components pot canviar. Aquestes revisions poden produir-se encara que les dades originals siguin correctes.
+    revisio: pendent
+
+  - id: E31-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Tractament d'atípics
+    origen: |-
+      apunts: q:especifica31-atipics
+    enunciat: |-
+      Una caiguda excepcional de l'activitat és real i es modelitza com a atípic durant el pretractament.
+
+      Quina actuació és adequada?
+    opcions:
+      - |-
+        Substituir tota la sèrie per la seva tendència estimada.
+      - |-
+        Eliminar-ne sempre l'efecte de la sèrie ajustada publicada.
+      - |-
+        Evitar que contamini l'estacionalitat i reincorporar-ne l'efecte al component corresponent.
+      - |-
+        Reclassificar-la com a estacional encara que no sigui recurrent.
+    correcta: C
+    explicacio: |-
+      Retirar temporalment l'efecte excepcional pot evitar que distorsioni l'estimació de l'estacionalitat.
+
+      Després cal reincorporar-lo al component corresponent. Un xoc real no s'ha d'eliminar automàticament de la sèrie ajustada: desestacionalitzar no equival a esborrar tots els moviments excepcionals.
+    revisio: pendent
+
+  - id: E31-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Identificació del tipus d'atípic
+    origen: |-
+      apunts: q:especifica31-ao
+    enunciat: |-
+      Una incidència provoca una desviació molt gran de les vendes en un únic mes. Els mesos posteriors recuperen immediatament el comportament habitual, sense efectes persistents.
+
+      Quin tipus d'atípic descriu més directament aquest patró?
+    opcions:
+      - |-
+        Canvi transitori amb decaïment gradual, TC.
+      - |-
+        Atípic additiu, AO.
+      - |-
+        Canvi de nivell, LS.
+      - |-
+        Canvi de pendent representat amb una rampa.
+    correcta: B
+    explicacio: |-
+      Un AO representa una desviació directa limitada a un període. El retorn immediat al comportament habitual és coherent amb aquesta forma.
+
+      Un LS és persistent; un TC desapareix gradualment; i una rampa representa un canvi progressiu del nivell associat a un canvi de pendent.
+    revisio: pendent
+
+  - id: E31-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Intervenció amb esglaó
+    origen: |-
+      apunts: q:especifica31-esglao
+    enunciat: |-
+      Un model és
+
+      \[ Y_t=500+80D_t+N_t, \]
+
+      amb esperança de $N_t$ igual a zero. $D_t$ val 0 abans d'una reforma i 1 des de la reforma.
+
+      Què representa el coeficient 80?
+    opcions:
+      - |-
+        Un augment addicional de 80 unitats en cada període successiu.
+      - |-
+        Una desviació de 80 unitats només en el període inicial de la reforma.
+      - |-
+        Un desplaçament de nivell de 80 unitats des de la reforma.
+      - |-
+        Un augment del 80% respecte del nivell inicial.
+    correcta: C
+    explicacio: |-
+      La part determinista abans de la reforma és
+
+      \[ 500+80\cdot0=500. \]
+
+      Des de la reforma és
+
+      \[ 500+80\cdot1=580. \]
+
+      Per tant, hi ha un desplaçament de 80 unitats que es manté. No és un increment addicional de 80 en cada període ni un augment del 80%.
+
+      La interpretació causal requereix descartar explicacions alternatives sota els supòsits corresponents.
+    revisio: pendent
+
+  - id: E31-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Funció de transferència
+    origen: |-
+      apunts: q:especifica31-transferencia
+    enunciat: |-
+      El model és
+
+      \[ Y_t=100+3X_t+2X_{t-1}+N_t. \]
+
+      $X$ augmenta una unitat només en un període i després torna al nivell anterior.
+
+      Quina és la contribució acumulada d'aquest augment puntual sobre $Y$, respecte del camí sense aquest augment i mantenint igual el component $N_t$?
+    opcions:
+      - |-
+        3 unitats.
+      - |-
+        6 unitats.
+      - |-
+        105 unitats.
+      - |-
+        5 unitats.
+    correcta: D
+    explicacio: |-
+      L'augment puntual d'una unitat de $X$ contribueix amb 3 unitats a $Y$ en el mateix període i amb 2 en el següent:
+
+      \[ \text{Contribució acumulada}=3+2=5. \]
+
+      Després, l'augment deixa d'aparèixer tant en $X_t$ com en $X_{t-1}$.
+
+      L'intercept i el component $N_t$ es cancel·len en comparar els dos camins segons les condicions de l'enunciat.
+    revisio: pendent
+
+  - id: E31-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Ajust multiplicatiu
+    origen: |-
+      apunts: q:especifica31-multiplicatiu
+    enunciat: |-
+      Una sèrie ja corregida de calendari té valor 144. El factor estacional multiplicatiu estimat és $1{,}20$ i la tendència–cicle estimada és 110.
+
+      Quin és el valor desestacionalitzat?
+    opcions:
+      - |-
+        124.
+      - |-
+        120.
+      - |-
+        $172{,}8$.
+      - |-
+        110.
+    correcta: B
+    explicacio: |-
+      En una descomposició multiplicativa, s'elimina l'estacionalitat dividint pel factor estacional:
+
+      \[ Y_t^{\mathrm{ajustat}} =\frac{144}{1{,}20} =120. \]
+
+      La tendència–cicle és 110, però la sèrie ajustada conserva també la irregularitat. Per això els dos valors no han de coincidir.
+    revisio: pendent
+
+  - id: E31-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Ajust directe i indirecte
+    origen: |-
+      apunts: q:especifica31-indirecte
+    enunciat: |-
+      Un total és la suma de dos components. Després d'ajustar-los estacionalment per separat, els seus valors són 90 i 110. Ajustant directament la sèrie del total s'obté 205.
+
+      Quin és el valor del total segons l'ajust indirecte?
+    opcions:
+      - |-
+        200.
+      - |-
+        5.
+      - |-
+        100.
+      - |-
+        205.
+    correcta: A
+    explicacio: |-
+      L'ajust indirecte agrega els components ja ajustats:
+
+      \[ 90+110=200. \]
+
+      El valor 205 correspon a l'ajust directe de la sèrie agregada.
+
+      Els resultats poden diferir perquè la descomposició aplicada al total no és necessàriament equivalent a ajustar cada component i sumar-los.
+    revisio: pendent

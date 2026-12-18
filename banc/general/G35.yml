@@ -1,0 +1,227 @@
+# G35 · Delictes contra l'Administració pública · importat de preguntes_general_22_35.tex
+tema: 35
+part: general
+bloc: G6
+titol: |-
+  Delictes contra l'Administració pública
+preguntes:
+  - id: G35-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu35-concepte-delicte
+    enunciat: |-
+      D'acord amb el Codi penal, quines conductes poden constituir un delicte?
+    opcions:
+      - |-
+        Les accions doloses o imprudents i les omissions doloses, amb independència que estiguin penades per la llei.
+      - |-
+        Les accions doloses i les omissions imprudents, sempre que estiguin penades per la llei.
+      - |-
+        Les accions i les omissions doloses o imprudents penades per la llei.
+      - |-
+        Les accions i les omissions doloses, ja que la imprudència només pot donar lloc a responsabilitat disciplinària.
+    correcta: C
+    explicacio: |-
+      L'art. 10 del Codi penal inclou les accions i les omissions doloses o imprudents penades per la llei. La imprudència es castiga quan la llei ho preveu expressament (art. 12).
+    revisio: pendent
+
+  - id: G35-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu35-exempcio-extincio
+    enunciat: |-
+      En relació amb les eximents, les atenuants i les causes d'extinció de la responsabilitat criminal, assenyala l'afirmació correcta.
+    opcions:
+      - |-
+        La concurrència de dues atenuants obliga a declarar l'exempció de responsabilitat criminal.
+      - |-
+        El compliment de la condemna és una circumstància atenuant de la responsabilitat criminal.
+      - |-
+        La legítima defensa completa és una causa d'extinció de la responsabilitat criminal.
+      - |-
+        La legítima defensa completa és una eximent i el compliment de la condemna és una causa d'extinció.
+    correcta: D
+    explicacio: |-
+      La legítima defensa completa és una eximent de responsabilitat criminal (art. 20.4). El compliment de la condemna és una causa d'extinció de la responsabilitat (art. 130.1.2n).
+    revisio: pendent
+
+  - id: G35-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu35-autoritat
+    enunciat: |-
+      A quina d'aquestes persones atribueix expressament l'art. 24.1 del Codi penal la condició d'autoritat pel fet d'ocupar el càrrec indicat?
+    opcions:
+      - |-
+        A una diputada del Parlament de Catalunya.
+      - |-
+        A una funcionària interina destinada a una unitat de tramitació.
+      - |-
+        A un funcionari de carrera destinat a una unitat de gestió.
+      - |-
+        Cap de les anteriors.
+    correcta: A
+    explicacio: |-
+      L'art. 24.1 del Codi penal atribueix expressament la condició d'autoritat als membres de les assemblees legislatives de les comunitats autònomes, entre els quals hi ha els diputats del Parlament de Catalunya.
+    revisio: pendent
+
+  - id: G35-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu35-dies-multa
+    enunciat: |-
+      Si una persona jurídica és condemnada a una multa mitjançant el sistema de dies multa, quin és l'interval legal de la quota diària?
+    opcions:
+      - |-
+        De 300 a 50.000 euros.
+      - |-
+        De 30 a 5.000 euros.
+      - |-
+        De 2 a 400 euros.
+      - |-
+        De 6 a 600 euros.
+    correcta: B
+    explicacio: |-
+      Segons l'art. 50.4 del Codi penal, la quota diària del sistema de dies multa per a les persones jurídiques és de 30 a 5.000 euros. La forquilla de 2 a 400 euros correspon a les persones físiques.
+    revisio: pendent
+
+  - id: G35-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu35-falsedat-particular
+    enunciat: |-
+      Quina de les conductes següents queda fora de les modalitats de falsedat documental a les quals remet l'art. 392.1 del Codi penal per als particulars?
+    opcions:
+      - |-
+        Fer constar en un acte documentat la intervenció d'una persona que no hi ha intervingut.
+      - |-
+        Simular un document públic de manera que indueixi a error sobre la seva autenticitat.
+      - |-
+        Alterar un requisit essencial d'un document oficial.
+      - |-
+        Faltar a la veritat en la narració dels fets d'un document mercantil autèntic, sense cap altra manipulació.
+    correcta: D
+    explicacio: |-
+      L'art. 392.1 remet als tres primers supòsits de l'art. 390.1. La mera falsedat en la narració dels fets correspon al quart supòsit i queda fora d'aquesta remissió.
+    revisio: pendent
+
+  - id: G35-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu35-prevaricacio
+    enunciat: |-
+      En quin tipus penal incorre l'autoritat o el funcionari públic que dicta una resolució arbitrària en un assumpte administratiu sabent que és injusta?
+    opcions:
+      - |-
+        En el nomenament il·legal.
+      - |-
+        En la prevaricació administrativa.
+      - |-
+        En la desobediència a una autoritat superior.
+      - |-
+        En el tràfic d'influències.
+    correcta: B
+    explicacio: |-
+      L'art. 404 tipifica la prevaricació administrativa: dictar una resolució arbitrària en un assumpte administratiu amb coneixement de la seva injustícia.
+    revisio: pendent
+
+  - id: G35-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu35-nomenament-acceptacio
+    enunciat: |-
+      D'acord amb els articles 405 i 406 del Codi penal, quina responsabilitat es pot exigir a qui fa un nomenament il·legal i a qui l'accepta sabent que no compleix els requisits legals?
+    opcions:
+      - |-
+        L'autoritat pot respondre pel nomenament il·legal i la persona nomenada, per l'acceptació conscient, castigada amb multa.
+      - |-
+        L'autoritat pot respondre pel nomenament il·legal i la persona nomenada queda exempta pel fet de ser particular.
+      - |-
+        Totes dues persones poden respondre penalment i l'acceptació es castiga amb presó.
+      - |-
+        La persona nomenada pot respondre per l'acceptació i l'autoritat només pot incórrer en responsabilitat disciplinària.
+    correcta: A
+    explicacio: |-
+      L'art. 405 castiga l'autoritat o el funcionari que fa el nomenament il·legal sabent-ho. L'art. 406 castiga amb multa qui accepta el nomenament sabent que no compleix els requisits legals.
+    revisio: pendent
+
+  - id: G35-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu35-omissio-inspeccio
+    enunciat: |-
+      Quin delicte comet l'autoritat o el funcionari públic que deixa intencionadament de promoure la persecució d'un delicte del qual té notícia i que està obligat a perseguir per raó del càrrec?
+    opcions:
+      - |-
+        Desobediència a una autoritat superior.
+      - |-
+        Denegació d'auxili.
+      - |-
+        Omissió del deure de perseguir delictes.
+      - |-
+        Abandó de destinació.
+    correcta: C
+    explicacio: |-
+      L'art. 408 castiga l'autoritat o el funcionari que incompleix intencionadament el deure del càrrec de promoure la persecució d'un delicte del qual té notícia.
+    revisio: pendent
+
+  - id: G35-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu35-suborn-acte-propi
+    enunciat: |-
+      Un funcionari demana diners per expedir un certificat que correspon a les seves funcions. La persona interessada rebutja la petició. Quina modalitat de suborn pot concórrer?
+    opcions:
+      - |-
+        El suborn per ometre un acte degut.
+      - |-
+        L'admissió d'un regal ofert en consideració al càrrec, sense relació amb un acte concret.
+      - |-
+        El suborn per rebre una recompensa després d'haver realitzat un acte propi del càrrec.
+      - |-
+        El suborn per sol·licitar una retribució a canvi d'un acte propi del càrrec.
+    correcta: D
+    explicacio: |-
+      El certificat és un acte propi del càrrec i el funcionari demana una retribució a canvi d'expedir-lo. La sol·licitud és suficient perquè es pugui aplicar l'art. 420, encara que la persona rebutgi la petició.
+    revisio: pendent
+
+  - id: G35-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu35-malversacio-aplicacio-publica
+    enunciat: |-
+      En què consisteix la modalitat de malversació prevista a l'article 433 del Codi penal?
+    opcions:
+      - |-
+        Falsejament dels documents que reflecteixen la situació econòmica d'una entitat pública.
+      - |-
+        Aplicació del patrimoni públic a una destinació pública diferent de la prevista.
+      - |-
+        Apropiació de patrimoni públic amb ànim de lucre.
+      - |-
+        Destinació del patrimoni públic a usos privats sense ànim d'apropiar-se'l.
+    correcta: B
+    explicacio: |-
+      L'art. 433 regula l'aplicació del patrimoni públic administrat a una destinació pública diferent de la prevista. El dany o l'entorpiment greus del servei al qual estava destinat determinen l'aplicació de la pena més greu prevista en l'article.
+    revisio: pendent

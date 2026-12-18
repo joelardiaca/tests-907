@@ -1,0 +1,227 @@
+# G12 · La Unió Europea · importat de preguntes_general_1_12.tex
+tema: 12
+part: general
+bloc: G2
+titol: |-
+  La Unió Europea
+preguntes:
+  - id: G12-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu12-tractats
+    enunciat: |-
+      Quin dels tractats següents va reconèixer expressament la personalitat jurídica pròpia de la Unió Europea i va suprimir l'estructura dels tres pilars?
+    opcions:
+      - |-
+        El Tractat de Maastricht.
+      - |-
+        El Tractat d'Amsterdam.
+      - |-
+        El Tractat de Lisboa.
+      - |-
+        El Tractat de Niça.
+    correcta: C
+    explicacio: |-
+      El Tractat de Lisboa, signat el 2007 i vigent des de l'1 de desembre de 2009, va reconèixer expressament la personalitat jurídica de la Unió i va suprimir l'estructura dels tres pilars introduïda pel Tractat de Maastricht.
+    revisio: pendent
+
+  - id: G12-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu12-subsidiarietat
+    enunciat: |-
+      En relació amb els principis que regeixen les competències de la Unió Europea, quina afirmació és correcta?
+    opcions:
+      - |-
+        El principi de subsidiarietat s'aplica als àmbits que no són de competència exclusiva de la Unió.
+      - |-
+        El principi de subsidiarietat determina la titularitat originària de les competències.
+      - |-
+        El principi de proporcionalitat només s'aplica a les competències compartides.
+      - |-
+        El principi d'atribució permet a la Unió assumir unilateralment competències no previstes pels tractats.
+    correcta: A
+    explicacio: |-
+      D'acord amb l'article 5 TUE, el principi de subsidiarietat s'aplica als àmbits que no són de competència exclusiva. El principi d'atribució delimita les competències de la Unió, mentre que el de proporcionalitat és aplicable a totes les seves competències.
+    revisio: pendent
+
+  - id: G12-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu12-competencies
+    enunciat: |-
+      Quin dels àmbits següents constitueix una competència exclusiva de la Unió Europea, d'acord amb l'article 3 TFUE?
+    opcions:
+      - |-
+        El mercat interior.
+      - |-
+        La política comercial comuna.
+      - |-
+        La protecció dels consumidors.
+      - |-
+        Cap de les anteriors.
+    correcta: B
+    explicacio: |-
+      L'art. 3 TFUE atribueix a la Unió competència exclusiva en matèria de política comercial comuna. El mercat interior, la protecció dels consumidors i els transports són competències compartides. Per tant, l'opció correcta és l'única que correspon a la llista de l'article esmentat.
+    revisio: pendent
+
+  - id: G12-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu12-dret-derivat
+    enunciat: |-
+      Quin acte jurídic de la Unió Europea obliga els estats membres destinataris quant al resultat que s'ha d'assolir, però deixa a les autoritats nacionals l'elecció de la forma i els mitjans?
+    opcions:
+      - |-
+        El dictamen.
+      - |-
+        La recomanació.
+      - |-
+        La directiva.
+      - |-
+        El reglament.
+    correcta: C
+    explicacio: |-
+      La directiva obliga l'Estat membre destinatari quant al resultat que s'ha d'assolir, però deixa a les autoritats nacionals la forma i els mitjans (art. 288 TFUE). El reglament és obligatori en tots els seus elements i directament aplicable; les recomanacions i els dictàmens no són vinculants.
+    revisio: pendent
+
+  - id: G12-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu12-parlament
+    enunciat: |-
+      Quina de les afirmacions següents sobre el Parlament Europeu és correcta?
+    opcions:
+      - |-
+        Els diputats són elegits per un mandat de cinc anys i el president del Parlament per un mandat de dos anys i mig, renovable.
+      - |-
+        El mandat dels diputats és de quatre anys i el del president és de dos anys, renovable una vegada.
+      - |-
+        El president del Parlament és nomenat pel Consell Europeu per majoria qualificada.
+      - |-
+        Els diputats i el president del Parlament són elegits necessàriament per un mandat de cinc anys.
+    correcta: A
+    explicacio: |-
+      Els diputats al Parlament Europeu són elegits per cinc anys. El president o presidenta és elegit pel Parlament per un període de dos anys i mig, renovable (art. 14 TUE). No el nomena el Consell Europeu ni comparteix necessàriament el mandat quinquennal dels diputats.
+    revisio: pendent
+
+  - id: G12-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu12-consell-europeu
+    enunciat: |-
+      Quina de les funcions següents correspon al Consell Europeu?
+    opcions:
+      - |-
+        Adoptar actes legislatius conjuntament amb el Parlament Europeu.
+      - |-
+        Definir les orientacions i prioritats polítiques generals de la Unió.
+      - |-
+        Exercir, amb caràcter general, la iniciativa legislativa.
+      - |-
+        Executar el pressupost de la Unió.
+    correcta: B
+    explicacio: |-
+      El Consell Europeu dona a la Unió els impulsos necessaris i en defineix les orientacions i prioritats polítiques generals (art. 15 TUE). No exerceix funcions legislatives, no executa el pressupost i la iniciativa legislativa correspon ordinàriament a la Comissió.
+    revisio: pendent
+
+  - id: G12-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu12-majoria-qualificada
+    enunciat: |-
+      En una votació del Consell de la UE sobre una proposta de la Comissió, quina majoria qualificada s'exigeix amb caràcter general?
+    opcions:
+      - |-
+        La majoria absoluta dels estats membres, independentment de la població que representin.
+      - |-
+        El 55% dels estats membres, amb un mínim de 15, que representin almenys el 65% de la població.
+      - |-
+        El 72% dels estats membres que representin el 65% de la població.
+      - |-
+        El 65% dels estats membres que representin el 55% de la població.
+    correcta: B
+    explicacio: |-
+      Amb caràcter general, la majoria qualificada és el 55
+    revisio: pendent
+
+  - id: G12-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu12-comissio-nomenament
+    enunciat: |-
+      Quin òrgan nomena formalment la Comissió Europea, una vegada obtinguda l'aprovació col·legiada del Parlament Europeu?
+    opcions:
+      - |-
+        El Consell de la Unió Europea, per unanimitat.
+      - |-
+        El president de la Comissió, mitjançant decisió pròpia.
+      - |-
+        El Parlament Europeu, per majoria absoluta.
+      - |-
+        El Consell Europeu, per majoria qualificada.
+    correcta: D
+    explicacio: |-
+      El Consell Europeu, per majoria qualificada, nomena la Comissió després d'obtenir l'aprovació del Parlament Europeu (art. 17.7 TUE). El Parlament elegeix la presidència de la Comissió, però no nomena col·legiadament la institució; tampoc ho fa el Consell de la UE per unanimitat.
+    revisio: pendent
+
+  - id: G12-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu12-mocio-censura
+    enunciat: |-
+      Quina majoria és necessària perquè el Parlament Europeu aprovi una moció de censura contra la Comissió Europea?
+    opcions:
+      - |-
+        Tres cinquenes parts dels membres del Parlament.
+      - |-
+        Dos terços dels vots emesos, independentment del nombre total de membres del Parlament.
+      - |-
+        La majoria absoluta dels membres del Parlament, sense cap altre requisit.
+      - |-
+        Dos terços dels vots emesos, que representin la majoria dels membres del Parlament.
+    correcta: D
+    explicacio: |-
+      La moció de censura requereix una majoria de dos terços dels vots emesos que representi, alhora, la majoria dels membres que componen el Parlament Europeu (art. 234 TFUE). Els dos requisits són acumulatius; no n'hi ha prou amb una sola de les majories.
+    revisio: pendent
+
+  - id: G12-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu12-questio-prejudicial
+    enunciat: |-
+      Un òrgan jurisdiccional nacional té dubtes sobre la interpretació d'una disposició del dret de la Unió Europea necessària per resoldre un litigi. Quin mecanisme pot utilitzar per obtenir una interpretació del TJUE?
+    opcions:
+      - |-
+        El recurs per omissió.
+      - |-
+        El recurs d'anul·lació.
+      - |-
+        La qüestió prejudicial.
+      - |-
+        El recurs per incompliment.
+    correcta: C
+    explicacio: |-
+      La qüestió prejudicial permet al TJUE interpretar el dret de la Unió o pronunciar-se sobre la validesa dels seus actes quan això és necessari per resoldre el litigi nacional (art. 267 TFUE). Els recursos d'anul·lació, d'omissió i per incompliment tenen objectes i legitimacions diferents.
+    revisio: pendent

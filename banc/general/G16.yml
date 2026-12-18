@@ -1,0 +1,227 @@
+# G16 · L'acte administratiu · importat de preguntes_general_13_21.tex
+tema: 16
+part: general
+bloc: G3
+titol: |-
+  L'acte administratiu
+preguntes:
+  - id: G16-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu16-acte-tramit-qualificat
+    enunciat: |-
+      Quin acte de tràmit és impugnable separadament?
+    opcions:
+      - |-
+        L'acord que incorpora a l'expedient una al·legació.
+      - |-
+        L'acord que impedeix continuar el procediment.
+      - |-
+        La petició d'un informe facultatiu.
+      - |-
+        L'obertura d'informació pública, quan no determina el resultat.
+    correcta: B
+    explicacio: |-
+      L'art. 112.1 inclou els actes que impedeixen continuar, decideixen el fons o causen indefensió o perjudici irreparable.
+    revisio: pendent
+
+  - id: G16-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu16-motivacio-rebuig-prova
+    enunciat: |-
+      Quina decisió ha de ser motivada d'acord amb l'article 35 de la Llei 39/2015?
+    opcions:
+      - |-
+        La confirmació automàtica de recepció d'una sol·licitud.
+      - |-
+        La remissió d'una còpia ja sol·licitada, sense cap limitació d'accés.
+      - |-
+        L'acord que rebutja una prova proposada per la persona interessada.
+      - |-
+        La diligència ordinària que ordena cronològicament documents.
+    correcta: C
+    explicacio: |-
+      El rebuig de proves figura expressament a l'art. 35.1.f. La motivació ha de permetre entendre la raó del rebuig.
+    revisio: pendent
+
+  - id: G16-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu16-convalidacio-incompetencia
+    enunciat: |-
+      Quan es pot convalidar una incompetència jeràrquica que ha produït anul·labilitat?
+    opcions:
+      - |-
+        Si l'òrgan incompetent ratifica el seu acte.
+      - |-
+        Si l'òrgan competent és superior jeràrquic del que va dictar l'acte i el convalida.
+      - |-
+        Si l'òrgan competent és de rang equivalent.
+      - |-
+        Cap de les anteriors.
+    correcta: B
+    explicacio: |-
+      L'art. 52.3 exigeix que l'òrgan convalidador sigui competent i superior jeràrquic de l'autor.
+    revisio: pendent
+
+  - id: G16-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu16-publicacio-selectiu
+    enunciat: |-
+      Quina afirmació és correcta sobre la publicació substitutiva de la notificació en un procés selectiu?
+    opcions:
+      - |-
+        El termini es compta necessàriament des d'una notificació postal posterior.
+      - |-
+        L'òrgan pot canviar lliurement el mitjà de publicació un cop iniciat.
+      - |-
+        El mitjà vàlid és el que la convocatòria indica per a les publicacions successives.
+      - |-
+        Només pot tenir eficàcia si els participants són indeterminats.
+    correcta: C
+    explicacio: |-
+      L'art. 45.1.b exigeix indicar el mitjà a la convocatòria i nega validesa a les publicacions en llocs diferents.
+    revisio: pendent
+
+  - id: G16-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu16-multa-coercitiva
+    enunciat: |-
+      Quin requisit específic regeix l'ús de multes coercitives?
+    opcions:
+      - |-
+        Substitueixen la sanció administrativa imposada per la mateixa infracció.
+      - |-
+        Han d'haver estat declarades fermes judicialment abans d'executar-se.
+      - |-
+        Només es poden utilitzar per cobrar un deute líquid.
+      - |-
+        Cal que la llei n'autoritzi l'ús i en determini la forma i la quantia.
+    correcta: D
+    explicacio: |-
+      L'art. 103 exigeix cobertura legal. La multa coercitiva es pot reiterar i és independent i compatible amb la sanció.
+    revisio: pendent
+
+  - id: G16-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu16-silenci-positiu
+    enunciat: |-
+      Una sol·licitud sotmesa a silenci positiu s'entén estimada. L'òrgan vol dictar resolució expressa tardana sobre la mateixa sol·licitud. Quin contingut pot tenir?
+    opcions:
+      - |-
+        Pot decidir amb llibertat perquè el silenci només obre recurs.
+      - |-
+        Pot desestimar-la, si aporta una motivació suficient.
+      - |-
+        Només pot confirmar l'estimació presumpta.
+      - |-
+        Pot declarar-ne la caducitat, perquè ja ha vençut el termini.
+    correcta: C
+    explicacio: |-
+      L'art. 24.3.a vincula la resolució posterior al sentit estimatori. Per revisar l'acte caldria, si escau, una via pròpia.
+    revisio: pendent
+
+  - id: G16-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu16-retroactivitat-favorable
+    enunciat: |-
+      La llei habilita una ajuda i els requisits ja concorrien l'1 de març. La resolució favorable es dicta a l'abril. Pot tenir efectes des de l'1 de març?
+    opcions:
+      - |-
+        Sí, fins i tot si perjudica drets de tercers.
+      - |-
+        Sí, excepcionalment, si en aquella data ja existien els fets necessaris i es respecten drets i interessos legítims de tercers.
+      - |-
+        Només si es publica en comptes de notificar-se.
+      - |-
+        Només si en substitueix una d'anul·lada.
+    correcta: B
+    explicacio: |-
+      L'art. 39.3 permet retroactivitat favorable amb aquests requisits.
+    revisio: pendent
+
+  - id: G16-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu16-segon-intent-notificacio
+    enunciat: |-
+      Un primer intent de notificació en paper es fa dilluns a les 13.00 h i no hi ha ningú. Quin segon intent compleix el règim ordinari, si no hi ha festius?
+    opcions:
+      - |-
+        Dimarts a les 16.30 h.
+      - |-
+        Dimarts a les 14.00 h.
+      - |-
+        Divendres a les 17.00 h.
+      - |-
+        Dijous a les 14.30 h.
+    correcta: A
+    explicacio: |-
+      L'art. 42.2 exigeix canviar de franja respecte de les 15 h, deixar tres hores de diferència i repetir dins els tres dies següents.
+    revisio: pendent
+
+  - id: G16-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu16-executivitat-sancions
+    enunciat: |-
+      Una resolució sancionadora posa fi a la via administrativa i es troba encara en termini de reposició. Es pot executar immediatament?
+    opcions:
+      - |-
+        Sí, llevat que ja s'hagi interposat el recurs.
+      - |-
+        Sí, perquè posa fi a la via administrativa.
+      - |-
+        No, fins que en tots els casos hi hagi sentència ferma.
+      - |-
+        No, mentre sigui susceptible de recurs administratiu, inclosa la reposició potestativa.
+    correcta: D
+    explicacio: |-
+      L'art. 98.1.b estableix l'excepció d'executivitat per a resolucions sancionadores encara recurribles administrativament.
+    revisio: pendent
+
+  - id: G16-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu16-notificacio-incompleta
+    enunciat: |-
+      La notificació conté el text íntegre però omet el termini i l'òrgan del recurs. La persona interposa el recurs procedent. Quin efecte té?
+    opcions:
+      - |-
+        La notificació produeix efecte retroactiu des de la seva emissió.
+      - |-
+        El recurs és prematur fins que es torni a notificar.
+      - |-
+        La notificació produeix efecte des de la interposició.
+      - |-
+        L'acte esdevé nul de ple dret.
+    correcta: C
+    explicacio: |-
+      L'art. 40.3 dona efectes a la notificació incompleta amb text íntegre quan l'interessat interposa el recurs procedent o actua demostrant coneixement.
+    revisio: pendent

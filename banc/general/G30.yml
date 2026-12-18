@@ -1,0 +1,227 @@
+# G30 · Gestió i control pressupostari · importat de preguntes_general_22_35.tex
+tema: 30
+part: general
+bloc: G6
+titol: |-
+  Gestió i control pressupostari
+preguntes:
+  - id: G30-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu30-execucio-pressupost
+    enunciat: |-
+      Què comprèn l'execució del pressupost de la Generalitat?
+    opcions:
+      - |-
+        La recaptació dels ingressos i l'aprovació de les modificacions de crèdit, amb exclusió de la realització de les despeses.
+      - |-
+        L'aprovació del pressupost i la fiscalització del Compte general.
+      - |-
+        La realització de les despeses i la gestió i recaptació dels ingressos de l'exercici.
+      - |-
+        La realització de les despeses i l'aprovació del pressupost de l'exercici següent.
+    correcta: C
+    explicacio: |-
+      L'execució comprèn l'aplicació dels crèdits de despesa i la gestió dels ingressos, incloses la liquidació dels drets i la seva recaptació.
+    revisio: pendent
+
+  - id: G30-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu30-autoritzacio
+    enunciat: |-
+      Quin acte de l'execució de la despesa permet acordar la realització d'una despesa per un import cert o aproximat per excés i reservar-hi tot o part del crèdit disponible?
+    opcions:
+      - |-
+        La proposta de pagament.
+      - |-
+        L'autorització de la despesa.
+      - |-
+        El reconeixement de l'obligació.
+      - |-
+        La disposició de la despesa.
+    correcta: B
+    explicacio: |-
+      L'autorització acorda fer la despesa per un import cert o aproximat per excés i reserva el crèdit. La disposició compromet la despesa en les condicions concretes de l'operació.
+    revisio: pendent
+
+  - id: G30-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu30-sindicatura-designacio
+    enunciat: |-
+      Qui designa els membres de la Sindicatura de Comptes de Catalunya i quina és la durada del seu mandat?
+    opcions:
+      - |-
+        El Parlament, per majoria de tres cinquenes parts, per a un període de nou anys.
+      - |-
+        El Govern, per majoria absoluta, per a un període de sis anys renovable una vegada.
+      - |-
+        El Parlament, per majoria de tres cinquenes parts, per a un període de sis anys renovable una vegada.
+      - |-
+        Cap de les anteriors.
+    correcta: C
+    explicacio: |-
+      L'art. 18 de la Llei 18/2010 atribueix al Parlament la designació dels síndics per majoria de tres cinquenes parts. El mandat és de sis anys i es pot renovar una vegada.
+    revisio: pendent
+
+  - id: G30-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu30-pluriennalitat
+    enunciat: |-
+      Quina afirmació és correcta sobre els compromisos de despesa a càrrec d'exercicis futurs, d'acord amb l'article 36 del TRLFPC?
+    opcions:
+      - |-
+        L'autorització queda subordinada als crèdits de cada exercici i les inversions reals estan subjectes al límit ordinari de quatre exercicis.
+      - |-
+        Els compromisos pluriennals es comptabilitzen íntegrament com a obligacions reconegudes en l'exercici en què s'autoritzen.
+      - |-
+        L'autorització inicial garanteix per si sola la disponibilitat de crèdit en tots els exercicis futurs.
+      - |-
+        El límit de quatre exercicis s'aplica en els mateixos termes a les inversions reals, als arrendaments d'immobles i a les càrregues del deute.
+    correcta: A
+    explicacio: |-
+      Els compromisos queden subordinats al crèdit dels exercicis futurs. Per a les inversions reals, el límit ordinari és de quatre exercicis futurs, sens perjudici de les excepcions de l'art. 36 del TRLFPC.
+    revisio: pendent
+
+  - id: G30-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu30-pagament-proposat
+    enunciat: |-
+      Quina operació correspon a la fase de pagament proposat, d'acord amb l'article 46.4 del TRLFPC?
+    opcions:
+      - |-
+        La comprovació de la prestació i el reconeixement del crèdit exigible.
+      - |-
+        La concreció de l'import i les condicions de la despesa en el moment de l'adjudicació.
+      - |-
+        La sortida efectiva dels fons del compte de Tresoreria.
+      - |-
+        L'expedició d'un manament de pagament contra la Tresoreria en relació amb una obligació concreta.
+    correcta: D
+    explicacio: |-
+      El pagament proposat consisteix a expedir un manament de pagament contra la Tresoreria per una obligació concreta. La sortida efectiva dels fons es produeix amb el pagament material.
+    revisio: pendent
+
+  - id: G30-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu30-saldos-autoritzacio-disposicio
+    enunciat: |-
+      Què representa el saldo de disposicions en l'execució del pressupost de despeses?
+    opcions:
+      - |-
+        La part del crèdit definitiu que encara no s'ha autoritzat.
+      - |-
+        La despesa compromesa per la qual encara no s'ha reconegut l'obligació.
+      - |-
+        La despesa autoritzada que encara no s'ha compromès.
+      - |-
+        L'import de les obligacions reconegudes pendents de pagament.
+    correcta: B
+    explicacio: |-
+      El saldo de disposicions és la diferència entre la despesa compromesa i les obligacions reconegudes. Identifica la part ja compromesa que encara està pendent de reconeixement.
+    revisio: pendent
+
+  - id: G30-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu30-generacio-finalista
+    enunciat: |-
+      La Generalitat rep en el mateix exercici una aportació d'una altra administració que no estava prevista al pressupost inicial i que està destinada a una actuació concreta. Si es compleixen els requisits legals, quin expedient permet dotar el crèdit de despesa amb càrrec a aquest ingrés?
+    opcions:
+      - |-
+        Una ampliació de crèdit.
+      - |-
+        Una generació de crèdit.
+      - |-
+        Una transferència de crèdit.
+      - |-
+        Una incorporació de romanents de crèdit.
+    correcta: B
+    explicacio: |-
+      La generació de crèdit permet dotar la despesa amb càrrec a un ingrés que la pot finançar, si es compleixen els requisits legals. En aquest cas, l'aportació finalista és la font de finançament de l'actuació.
+    revisio: pendent
+
+  - id: G30-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu30-transferencia-competencia
+    enunciat: |-
+      Segons la regla general de l'article 12 de la Llei 10/2026, qui autoritza les transferències entre agrupacions departamentals d'un import igual o superior a un milió d'euros?
+    opcions:
+      - |-
+        Al Govern, a proposta de la persona titular del departament competent en finances públiques.
+      - |-
+        A la persona titular del departament que rep l'increment de crèdit.
+      - |-
+        A la persona titular del departament competent en finances públiques.
+      - |-
+        A la Intervenció General, amb informe dels dos departaments afectats.
+    correcta: A
+    explicacio: |-
+      Com a regla general, l'art. 12 de la Llei 10/2026 atribueix al Govern les transferències entre agrupacions departamentals d'un import igual o superior a un milió d'euros, a proposta de la persona titular del departament competent en finances públiques.
+    revisio: pendent
+
+  - id: G30-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu30-objeccio-credit
+    enunciat: |-
+      En fiscalitzar la disposició d'una despesa, una intervenció delegada detecta que el crèdit és insuficient. L'òrgan gestor discrepa de l'objecció. Quin efecte té l'objecció i qui resol la discrepància en primera instància?
+    opcions:
+      - |-
+        L'objecció no suspèn la tramitació i resol la Intervenció General.
+      - |-
+        L'objecció suspèn la tramitació i resol la persona titular del departament gestor.
+      - |-
+        L'objecció suspèn la tramitació i resol directament el Govern.
+      - |-
+        L'objecció suspèn la tramitació i resol la Intervenció General.
+    correcta: D
+    explicacio: |-
+      La insuficiència de crèdit en la fiscalització de la disposició de la despesa suspèn la tramitació. Si l'objecció prové d'una intervenció delegada, la primera discrepància la resol la Intervenció General (art. 66 i 67 del TRLFPC).
+    revisio: pendent
+
+  - id: G30-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu30-responsabilitat-comptable
+    enunciat: |-
+      En fiscalitzar un ens del sector públic català, la Sindicatura aprecia indicis d'un perjudici econòmic que podria donar lloc a responsabilitat comptable. A quin òrgan correspon enjudiciar aquesta responsabilitat?
+    opcions:
+      - |-
+        Al Parlament de Catalunya, a través de la comissió competent en la matèria.
+      - |-
+        Al Tribunal de Comptes, en exercici de la jurisdicció comptable.
+      - |-
+        A la Intervenció General, en exercici de la funció interventora.
+      - |-
+        Al Ple de la Sindicatura de Comptes.
+    correcta: B
+    explicacio: |-
+      El Tribunal de Comptes enjudicia la responsabilitat comptable. La Sindicatura de Comptes exerceix la fiscalització externa i pot detectar indicis d'aquesta responsabilitat.
+    revisio: pendent

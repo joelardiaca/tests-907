@@ -1,0 +1,288 @@
+# E43 · Macroeconomia i sector públic · importat de preguntes_especific_34_50.tex
+tema: 43
+part: especific
+bloc: E3
+titol: |-
+  Macroeconomia i sector públic
+preguntes:
+  - id: E43-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Creixement nominal i en volum
+    origen: |-
+      apunts: q:especifica43-creixement
+    enunciat: |-
+      El PIB nominal d'una economia augmenta durant un any. Quina informació addicional és necessària per determinar si ha crescut la producció en volum?
+    opcions:
+      - |-
+        La variació de la població activa.
+      - |-
+        La variació dels preus de la producció inclosa en el PIB.
+      - |-
+        La variació de l'IPC, que coincideix per definició amb el deflactor del PIB.
+      - |-
+        La variació del deute públic.
+    correcta: B
+    explicacio: |-
+      El PIB nominal incorpora tant els canvis de producció com els de preus. Per determinar el creixement en volum cal eliminar l'efecte dels preus de la producció inclosa en el PIB. L'IPC té una cobertura diferent del deflactor del PIB.
+    revisio: pendent
+
+  - id: E43-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Dividends i balança de pagaments
+    origen: |-
+      apunts: q:especifica43-dividends
+    enunciat: |-
+      Una empresa resident paga dividends a un accionista no resident. On es registra aquesta operació en la balança de pagaments?
+    opcions:
+      - |-
+        En el compte financer, com una compra d'accions.
+      - |-
+        En la renda primària del compte corrent.
+      - |-
+        En el compte de capital.
+      - |-
+        En la renda secundària del compte corrent.
+    correcta: B
+    explicacio: |-
+      Els dividends són rendes de la inversió i es registren en la renda primària del compte corrent. La compra d'accions correspon al compte financer; les transferències corrents sense contrapartida, a la renda secundària.
+    revisio: pendent
+
+  - id: E43-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Objectiu d'inflació del BCE
+    origen: |-
+      apunts: q:especifica43-bce
+    enunciat: |-
+      Quina afirmació descriu correctament l'objectiu d'inflació del BCE?
+    opcions:
+      - |-
+        Assolir una inflació del 2% a mitjà termini a la zona euro, amb un objectiu simètric.
+      - |-
+        Mantenir la inflació per sota del 2% en tots els països de la Unió Europea.
+      - |-
+        Evitar les desviacions per sobre del 2%, acceptant les desviacions persistents per sota.
+      - |-
+        Garantir una inflació exactament del 2% cada mes en el conjunt de la zona euro.
+    correcta: A
+    explicacio: |-
+      L'objectiu és una inflació del 2% a mitjà termini per al conjunt de la zona euro. És simètric: les desviacions persistents per sobre i per sota són indesitjables. No exigeix exactament un 2% cada mes ni a cada país.
+    revisio: pendent
+
+  - id: E43-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Estabilitzadors automàtics
+    origen: |-
+      apunts: q:especifica43-estabilitzadors
+    enunciat: |-
+      Quina situació és un exemple d'estabilitzador automàtic?
+    opcions:
+      - |-
+        L'augment de les prestacions d'atur quan creix el nombre de persones amb dret a percebre-les.
+      - |-
+        Una reforma que redueix els tipus de l'IRPF per estimular el consum.
+      - |-
+        Una reducció dels tipus oficials acordada pel BCE.
+      - |-
+        L'aprovació d'un programa extraordinari d'inversió pública durant una recessió.
+    correcta: A
+    explicacio: |-
+      Les prestacions augmenten en resposta a la situació econòmica aplicant les regles existents, sense necessitat d'aprovar una nova mesura. Un programa extraordinari o una reforma dels tipus impositius són mesures discrecionals; una reducció de tipus oficials és política monetària.
+    revisio: pendent
+
+  - id: E43-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació de les estadístiques tributàries
+    origen: |-
+      apunts: q:especifica43-tributs
+    enunciat: |-
+      Quina afirmació sobre les estadístiques tributàries és correcta?
+    opcions:
+      - |-
+        Les declaracions de l'IRPF representen directament totes les persones residents.
+      - |-
+        La recaptació territorial identifica directament qui suporta econòmicament els impostos.
+      - |-
+        La recaptació d'un any coincideix necessàriament amb els impostos meritats aquell any.
+      - |-
+        Un augment de recaptació pot derivar de més activitat o de la inflació sense que canviïn els tipus legals.
+    correcta: D
+    explicacio: |-
+      La recaptació depèn de les bases imposables, dels tipus i altres regles tributàries, així com dels calendaris de cobrament i devolució. Pot augmentar perquè creixen l'activitat o les magnituds nominals, sense modificar els tipus legals.
+    revisio: pendent
+
+  - id: E43-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Saldo estructural
+    origen: |-
+      apunts: q:especifica43-estructural
+    enunciat: |-
+      Una administració presenta un dèficit total del 4% del PIB. S'estima que el component cíclic és de $-1,5$ punts del PIB i que hi ha mesures puntuals amb un efecte de $-0,5$ punts. Quin és el saldo estructural?
+    opcions:
+      - |-
+        $-6\%$ del PIB.
+      - |-
+        $-4\%$ del PIB.
+      - |-
+        $-2\%$ del PIB.
+      - |-
+        $-2,5\%$ del PIB.
+    correcta: C
+    explicacio: |-
+      El saldo estructural elimina del saldo total el component cíclic i les mesures puntuals:
+
+      \[ SE=-4-(-1,5)-(-0,5)=-2\%\text{ del PIB}. \]
+
+      El $-2,5\%$ resultaria de descomptar només el component cíclic, i el $-6\%$, de sumar-hi els components en lloc de restar-los. Una part del dèficit es deu a la recessió; la resta persistiria amb l'economia en el seu nivell potencial.
+    revisio: pendent
+
+  - id: E43-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Capacitat o necessitat de finançament
+    origen: |-
+      apunts: q:especifica43-exterior
+    enunciat: |-
+      Una economia presenta els saldos següents: béns, $-40$; serveis, $+25$; renda primària, $-5$; renda secundària, $+10$; compte de capital, $+15$. Tots els imports estan expressats en milions d'euros. Quina és la seva capacitat o necessitat de finançament?
+    opcions:
+      - |-
+        Necessitat de finançament de 5 milions.
+      - |-
+        Capacitat de finançament de 5 milions.
+      - |-
+        Necessitat de finançament de 10 milions.
+      - |-
+        Capacitat de finançament de 15 milions.
+    correcta: B
+    explicacio: |-
+      El saldo del compte corrent és:
+
+      \[ S_{\mathrm{corrent}}=-40+25-5+10=-10. \]
+
+      Afegint el compte de capital:
+
+      \[ S_{\mathrm{corrent}}+S_{\mathrm{capital}} =-10+15=5. \]
+
+      L'economia té capacitat de finançament de 5 milions d'euros, tot i presentar dèficit per compte corrent.
+    revisio: pendent
+
+  - id: E43-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Tipus de canvi i importacions
+    origen: |-
+      apunts: q:especifica43-canvi
+    enunciat: |-
+      El tipus de canvi passa d'1 euro = 1,10 dòlars a 1 euro = 1,25 dòlars. Un producte importat manté un preu de 110 dòlars. Sense impostos ni altres costos, què passa amb el preu en euros?
+    opcions:
+      - |-
+        L'euro es deprecia i el producte passa de 100 a 125 euros.
+      - |-
+        L'euro es deprecia i el producte passa de 100 a 88 euros.
+      - |-
+        L'euro s'aprecia i el producte passa de 100 a 110 euros.
+      - |-
+        L'euro s'aprecia i el producte passa de 100 a 88 euros.
+    correcta: D
+    explicacio: |-
+      L'euro s'aprecia perquè permet comprar més dòlars. El preu inicial és:
+
+      \[ \frac{110}{1,10}=100\text{ euros}. \]
+
+      El preu final és:
+
+      \[ \frac{110}{1,25}=88\text{ euros}. \]
+
+      Amb el preu en dòlars constant, el producte importat s'abarateix en euros.
+    revisio: pendent
+
+  - id: E43-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Dèficit i saldo primari
+    origen: |-
+      apunts: q:especifica43-deficit
+    enunciat: |-
+      Una administració presenta ingressos no financers de 200 milions i despeses no financeres de 230 milions, que inclouen 10 milions d'interessos. Emet deute per 30 milions per finançar la diferència. Suposant que no cal cap ajust comptable, quin resultat és correcte?
+    opcions:
+      - |-
+        El dèficit és zero, perquè l'emissió de deute cobreix la diferència.
+      - |-
+        El dèficit és de 30 milions i el superàvit primari és de 10 milions.
+      - |-
+        El dèficit és de 30 milions i el dèficit primari és de 20 milions.
+      - |-
+        El dèficit és de 20 milions i el dèficit primari és de 30 milions.
+    correcta: C
+    explicacio: |-
+      El dèficit és:
+
+      \[ D=230-200=30\text{ milions}. \]
+
+      Excloent els interessos, la despesa primària és:
+
+      \[ 230-10=220\text{ milions}. \]
+
+      Per tant, el dèficit primari és:
+
+      \[ D_{\mathrm{primari}}=220-200=20\text{ milions}. \]
+
+      L'emissió de deute finança el dèficit, però no l'elimina.
+    revisio: pendent
+
+  - id: E43-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Desinflació i salari real
+    origen: |-
+      apunts: q:especifica43-salari
+    enunciat: |-
+      La inflació interanual passa del 5% al 2%, mentre que un salari nominal augmenta un 1% durant l'últim any. Quina interpretació és correcta?
+    opcions:
+      - |-
+        Hi ha desinflació i el salari perd aproximadament un 1% de poder adquisitiu durant l'últim any.
+      - |-
+        Els preus han baixat un 3% i el salari real ha augmentat aproximadament un 4%.
+      - |-
+        Hi ha deflació i el salari guanya aproximadament un 3% de poder adquisitiu.
+      - |-
+        Hi ha desinflació i el salari manté el poder adquisitiu perquè continua augmentant nominalment.
+    correcta: A
+    explicacio: |-
+      La reducció de la inflació positiva del 5% al 2% és desinflació: els preus continuen augmentant.
+
+      La variació aproximada del salari real és:
+
+      \[ g_{\mathrm{real}}\approx1\%-2\%=-1\%. \]
+
+      El càlcul exacte és:
+
+      \[ g_{\mathrm{real}} =\left(\frac{1,01}{1,02}-1\right)\cdot100 \approx-0,98\%. \]
+
+      El salari augmenta nominalment, però perd poder adquisitiu.
+    revisio: pendent

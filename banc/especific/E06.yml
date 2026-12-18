@@ -1,0 +1,1352 @@
+# E06 · Recollida de dades i gestió del treball de camp · importat de preguntes_especific_01_16.tex
+tema: 6
+part: especific
+bloc: E1
+titol: |-
+  Recollida de dades i gestió del treball de camp
+preguntes:
+  - id: E06-001
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Redacció de preguntes
+    origen: |-
+      apunts: q:especifica6-doble
+    enunciat: |-
+      Quin problema presenta la pregunta “Està satisfet amb la rapidesa i l'amabilitat del servei?”?
+    opcions:
+      - |-
+        Conté categories de resposta que se solapen.
+      - |-
+        Utilitza un període de record massa llarg.
+      - |-
+        Barreja dues dimensions que poden rebre valoracions diferents.
+      - |-
+        Impedeix qualsevol comparació entre persones.
+    correcta: C
+    explicacio: |-
+      És una pregunta doble: la satisfacció amb la rapidesa pot ser diferent de la satisfacció amb l'amabilitat.
+
+      Una resposta única no permet saber quina dimensió s'està valorant. Convé formular dues preguntes separades.
+    revisio: revisada
+
+  - id: E06-002
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Modalitats de recollida
+    origen: |-
+      apunts: q:especifica6-cawi
+    enunciat: |-
+      Quina modalitat correspon a un qüestionari web que la persona respon sense entrevistador?
+    opcions:
+      - |-
+        CATI.
+      - |-
+        PAPI.
+      - |-
+        CAPI.
+      - |-
+        CAWI.
+    correcta: D
+    explicacio: |-
+      CAWI correspon a un qüestionari web autoadministrat.
+
+      CATI és una entrevista telefònica assistida per ordinador; CAPI, una entrevista presencial assistida per ordinador; i PAPI utilitza un qüestionari en paper.
+    revisio: revisada
+
+  - id: E06-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Paradades
+    origen: |-
+      apunts: q:especifica6-paradades
+    enunciat: |-
+      Quin dels elements següents és una paradada?
+    opcions:
+      - |-
+        La definició conceptual de la variable renda.
+      - |-
+        La descripció del mètode de ponderació.
+      - |-
+        El nombre d'intents necessaris per contactar amb una persona.
+      - |-
+        La classificació territorial utilitzada en la difusió.
+    correcta: C
+    explicacio: |-
+      Les paradades descriuen el procés de recollida: intents de contacte, durades, dates, dispositius o interrupcions.
+
+      La definició de variables, les classificacions i la metodologia formen part de les metadades estadístiques.
+    revisio: revisada
+
+  - id: E06-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Tècnica Delphi
+    origen: |-
+      apunts: q:especifica6-delphi
+    enunciat: |-
+      Quina combinació caracteritza la tècnica Delphi?
+    opcions:
+      - |-
+        Mostreig aleatori, entrevista única i estimació de proporcions poblacionals.
+      - |-
+        Rondes successives, anonimat entre participants i retorn controlat d'informació.
+      - |-
+        Debat presencial, identificació pública dels participants i votació final.
+      - |-
+        Observació directa, absència de qüestionari i anàlisi de conductes espontànies.
+    correcta: B
+    explicacio: |-
+      El Delphi combina rondes successives, anonimat de les respostes individuals entre participants i retorn controlat d'informació agregada.
+
+      Els experts poden revisar els judicis a partir de les valoracions i els arguments del panel.
+
+      No es basa en un debat presencial directe. El consens assolit tampoc garanteix que la conclusió sigui correcta.
+    revisio: revisada
+
+  - id: E06-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Grups de discussió
+    origen: |-
+      apunts: q:especifica6-grups
+    enunciat: |-
+      Quina afirmació sobre els grups de discussió és correcta?
+    opcions:
+      - |-
+        La interacció permet explorar arguments, normes compartides i desacords.
+      - |-
+        La moderació ha de garantir que cada participant respongui individualment cada pregunta.
+      - |-
+        La moderació ha d'orientar el grup cap a un consens final sobre cada tema.
+      - |-
+        Les opinions majoritàries del grup indiquen les opinions majoritàries de la població.
+    correcta: A
+    explicacio: |-
+      La interacció és una font d'informació: permet explorar arguments, normes compartides i desacords. No es tracta de recollir respostes individuals successives.
+
+      La moderació ha de facilitar la participació i l'expressió de perspectives diferents, sense imposar consens. Les proporcions observades dins del grup no estimen proporcions poblacionals.
+    revisio: revisada
+
+  - id: E06-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Entrevista cognitiva
+    origen: |-
+      apunts: q:especifica6-cognitiva
+    enunciat: |-
+      Abans de llançar una enquesta, es demana a diverses persones que expliquin què entenen per cada pregunta i com han escollit la resposta.
+
+      Quina tècnica s'està aplicant principalment?
+    opcions:
+      - |-
+        Una supervisió retrospectiva d'entrevistadors.
+      - |-
+        Una entrevista cognitiva.
+      - |-
+        Una ronda Delphi.
+      - |-
+        Una prova de significació estadística.
+    correcta: B
+    explicacio: |-
+      L'entrevista cognitiva examina com la persona comprèn la pregunta, recupera informació i elabora i selecciona la resposta.
+
+      Permet detectar interpretacions inesperades, problemes de record o dificultats amb les categories.
+
+      La prova pilot, en canvi, comprova també el funcionament del conjunt del procés de recollida.
+    revisio: revisada
+
+  - id: E06-007
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Efectes del canal de recollida
+    origen: |-
+      apunts: q:especifica6-mode
+    enunciat: |-
+      Es comparen respostes obtingudes per telèfon i per web. Les persones han escollit lliurement el canal.
+
+      S'observen diferències en la declaració d'un comportament sensible.
+
+      Què es pot concloure?
+    opcions:
+      - |-
+        Les diferències es deuen a l'efecte d'entrevistador, perquè el canal web no en té.
+      - |-
+        Les diferències es deuen al perfil dels participants, perquè cadascú ha triat el canal.
+      - |-
+        Les diferències indiquen que el canal web obté respostes més sinceres.
+      - |-
+        Les diferències poden combinar efectes de selecció i de mesura.
+    correcta: D
+    explicacio: |-
+      Les diferències poden reflectir:
+
+      - **Selecció:** els canals són escollits per persones amb perfils diferents.
+      - **Mesura:** el canal i la presència d'entrevistador poden modificar la resposta.
+
+      Sense un disseny que permeti separar-los, no es pot atribuir tota la diferència a un únic efecte. Tampoc es pot assumir que un canal produeixi sempre respostes més sinceres.
+    revisio: revisada
+
+  - id: E06-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Resposta i biaix
+    origen: |-
+      apunts: q:especifica6-biaix
+    enunciat: |-
+      Una enquesta augmenta la taxa de resposta del 45% al 60% després d'enviar recordatoris.
+
+      Quina conclusió és adequada?
+    opcions:
+      - |-
+        Ha augmentat la resposta, però cal examinar qui s'ha incorporat i com afecta les estimacions.
+      - |-
+        El biaix de no-resposta s'ha reduït en la mateixa proporció que ha augmentat la resposta.
+      - |-
+        La mostra ja és representativa, perquè la taxa de resposta supera el 50%.
+      - |-
+        Els recordatoris poden introduir biaix, de manera que cal descartar les respostes tardanes.
+    correcta: A
+    explicacio: |-
+      La taxa de resposta ha augmentat 15 punts percentuals, però això no quantifica el canvi en el biaix de no-resposta, ni hi ha cap llindar de resposta que garanteixi representativitat.
+
+      Cal analitzar quines persones s'han incorporat, si redueixen desequilibris i com afecten les variables d'interès. Les respostes tardanes poden ser precisament les que corregeixen desequilibris: no s'han de descartar.
+    revisio: revisada
+
+  - id: E06-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Qualitat de la resposta
+    origen: |-
+      apunts: q:especifica6-durada
+    enunciat: |-
+      Una persona completa el qüestionari molt més ràpidament que la mediana.
+
+      Quin procediment és més adequat per valorar la qualitat de la seva resposta?
+    opcions:
+      - |-
+        Excloure-la si la durada és inferior a la meitat de la mediana, segons la pràctica habitual.
+      - |-
+        Combinar la durada amb el recorregut, les incoherències i altres indicadors, amb criteris documentats.
+      - |-
+        Excloure-la, perquè una durada tan curta demostra falta d'atenció.
+      - |-
+        Conservar-la, perquè ha completat totes les preguntes obligatòries.
+    correcta: B
+    explicacio: |-
+      Una durada curta és un indici, no una prova suficient de resposta de mala qualitat, i no hi ha cap llindar fix d'exclusió. Pot explicar-se per un recorregut breu, lectura ràpida o experiència prèvia.
+
+      Cal combinar-la amb incoherències, patrons mecànics, contingut de les respostes i altres evidències. Els criteris han d'estar documentats i s'ha de valorar l'efecte de les exclusions sobre la mostra.
+    revisio: revisada
+
+  - id: E06-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Taxa de resposta
+    origen: |-
+      apunts: q:especifica6-taxa
+    enunciat: |-
+      En una enquesta hi ha 800 unitats elegibles, totes amb elegibilitat coneguda. Se'n contacten 400 i s'obtenen 240 entrevistes completes. No hi ha entrevistes parcials.
+
+      Definint la taxa de resposta com a entrevistes completes dividides entre totes les unitats elegibles, quin valor té?
+    opcions:
+      - |-
+        30%.
+      - |-
+        60%.
+      - |-
+        80%.
+      - |-
+        50%.
+    correcta: A
+    explicacio: |-
+      Segons la definició de l'enunciat:
+
+      \[ RR = \frac{\text{entrevistes completes}} {\text{unitats elegibles}} = \frac{240}{800} = 0{,}30 = 30\%. \]
+
+      La proporció d'unitats contactades és:
+
+      \[ \frac{400}{800}=50\%. \]
+
+      La proporció d'entrevistes completes entre les unitats contactades és:
+
+      \[ \frac{240}{400}=60\%. \]
+
+      Són indicadors diferents perquè utilitzen denominadors diferents.
+    revisio: revisada
+
+  - id: E06-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Fonts de recollida
+    enunciat: |-
+      Quina afirmació sobre les dades obtingudes de sensors, transaccions i altres rastres digitals és correcta?
+    opcions:
+      - |-
+        Tenen sempre més qualitat que les dades d'enquesta.
+      - |-
+        No necessiten cap planificació prèvia.
+      - |-
+        Cobreixen sempre tota la població d'interès.
+      - |-
+        Poden tenir problemes de cobertura, mesura, selecció o interpretació.
+    correcta: D
+    explicacio: |-
+      La recollida pot utilitzar qüestionaris, entrevistes, observació, registres administratius, sensors, transaccions i altres rastres digitals.
+
+      La captura digital no garanteix qualitat: les dades poden tenir problemes de cobertura, mesura, selecció o interpretació.
+    referencia: |-
+      Recollida de dades
+    revisio: revisada
+
+  - id: E06-012
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Planificació de la recollida
+    enunciat: |-
+      Quin criteri ha de guiar el disseny de la recollida de dades?
+    opcions:
+      - |-
+        La rapidesa, per sobre de qualsevol altra consideració.
+      - |-
+        L'error total d'enquesta, i no només la rapidesa o el cost.
+      - |-
+        El cost mínim, encara que augmenti l'error.
+      - |-
+        La preferència del personal entrevistador.
+    correcta: B
+    explicacio: |-
+      La recollida s'ha de dissenyar considerant l'error total d'enquesta, no només la rapidesa o el cost.
+
+      Abans de recollir cal definir objectius, població, unitats, variables, període de referència, marc, mostra, canals i recursos, i establir protocols, responsabilitats, garanties de confidencialitat, controls de qualitat i criteris de finalització.
+    referencia: |-
+      Planificació de la recollida
+    revisio: revisada
+
+  - id: E06-013
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Operacionalització
+    enunciat: |-
+      Quina afirmació sobre l'operacionalització dels conceptes en un qüestionari és correcta?
+    opcions:
+      - |-
+        Una pregunta pot ser clara i, tanmateix, no mesurar bé el concepte d'interès.
+      - |-
+        Si una pregunta és clara i s'entén bé, mesura correctament el concepte.
+      - |-
+        N'hi ha prou de definir com es codifica la resposta de cada pregunta.
+      - |-
+        El període de referència només cal definir-lo en preguntes de freqüència.
+    correcta: A
+    explicacio: |-
+      Dissenyar preguntes exigeix convertir conceptes en indicadors observables: cal definir què es mesura, a qui es pregunta, quin període es considera i com es codifica la resposta.
+
+      Una pregunta pot ser clara i, tanmateix, no mesurar bé el concepte d'interès.
+    referencia: |-
+      Disseny del qüestionari
+    revisio: revisada
+
+  - id: E06-014
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Procés de resposta
+    enunciat: |-
+      Quin és l'ordre de les etapes del procés de resposta a una pregunta?
+    opcions:
+      - |-
+        Elaborar un judici, comprendre, recuperar informació i adaptar la resposta.
+      - |-
+        Adaptar la resposta a les opcions, comprendre, recuperar informació i elaborar un judici.
+      - |-
+        Comprendre la pregunta, recuperar informació, elaborar un judici i adaptar-lo a les opcions disponibles.
+      - |-
+        Recuperar informació, comprendre la pregunta, adaptar la resposta i elaborar un judici.
+    correcta: C
+    explicacio: |-
+      La persona ha de:
+
+      1. Comprendre la pregunta.
+      2. Recuperar informació de la memòria.
+      3. Elaborar un judici o estimació.
+      4. Adaptar-lo a les opcions disponibles.
+
+      Les dificultats en qualsevol etapa poden generar error de mesura.
+    referencia: |-
+      Procés de resposta
+    revisio: revisada
+
+  - id: E06-015
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Període de record
+    enunciat: |-
+      Una enquesta pregunta: "Quantes vegades ha anat al metge de capçalera en els últims cinc anys?". Quin problema principal té?
+    opcions:
+      - |-
+        És una pregunta doble, perquè combina dues qüestions.
+      - |-
+        El període de record és massa llarg per recordar amb precisió.
+      - |-
+        Pressuposa una experiència que la persona pot no tenir.
+      - |-
+        Conté una negació que en dificulta la comprensió.
+    correcta: B
+    explicacio: |-
+      En l'etapa de recuperació d'informació, un període de record massa llarg dificulta recordar amb precisió, i genera error de mesura.
+
+      Cal evitar exigir càlculs o records innecessaris. Un període de referència més curt sol millorar la qualitat de la resposta. La pregunta admet la resposta «cap vegada», de manera que no pressuposa l'experiència.
+    referencia: |-
+      Procés de resposta
+    revisio: revisada
+
+  - id: E06-016
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Redacció de preguntes
+    enunciat: |-
+      Quin problema té la pregunta "No creu que la nova taxa és clarament injusta?"?
+    opcions:
+      - |-
+        Té categories de resposta solapades.
+      - |-
+        Té un període de record massa llarg.
+      - |-
+        És massa curta.
+      - |-
+        Combina una negació complexa amb una formulació inductiva o carregada.
+    correcta: D
+    explicacio: |-
+      La pregunta utilitza una negació ("No creu...") que en complica la comprensió, i una formulació carregada ("clarament injusta") que indueix la resposta.
+
+      Les preguntes han de ser clares, concretes i adequades al públic, i cal evitar les negacions complexes i les formulacions inductives o carregades.
+    referencia: |-
+      Redacció de preguntes
+    revisio: revisada
+
+  - id: E06-017
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Pressuposicions i filtres
+    enunciat: |-
+      Un qüestionari pregunta a totes les persones enquestades: "Com valora el servei de teleassistència que utilitza?". Quina millora és adequada?
+    opcions:
+      - |-
+        Afegir abans una pregunta filtre sobre l'ús del servei i dirigir-hi només qui l'utilitza.
+      - |-
+        Mantenir-la, perquè les persones que no l'utilitzen la deixaran en blanc.
+      - |-
+        Convertir-la en una pregunta oberta per recollir valoracions diverses.
+      - |-
+        Ampliar l'escala de valoració a deu categories.
+    correcta: A
+    explicacio: |-
+      La pregunta pressuposa una experiència que moltes persones no tenen. Cal evitar pressuposar experiències inexistents: una resposta en blanc no permetria distingir qui no l'utilitza de qui no vol respondre.
+
+      Els filtres han de dirigir cada persona a les preguntes pertinents. Cal comprovar tots els recorreguts del qüestionari.
+    referencia: |-
+      Redacció i flux del qüestionari
+    revisio: revisada
+
+  - id: E06-018
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Preguntes obertes i tancades
+    enunciat: |-
+      Quina és una característica de les preguntes obertes?
+    opcions:
+      - |-
+        Faciliten la comparació directa entre respostes.
+      - |-
+        No requereixen cap tractament posterior.
+      - |-
+        Permeten respostes no anticipades, però incrementen la càrrega i requereixen codificació.
+      - |-
+        Impedeixen recollir informació detallada.
+    correcta: C
+    explicacio: |-
+      Les preguntes **obertes** permeten respostes no anticipades, però incrementen la càrrega i requereixen codificació.
+
+      Les **tancades** faciliten respondre i comparar, però poden excloure alternatives o suggerir respostes.
+    referencia: |-
+      Disseny del qüestionari
+    revisio: revisada
+
+  - id: E06-019
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Categories de resposta
+    enunciat: |-
+      Una pregunta de resposta única sobre l'edat ofereix les categories "18–25", "25–35", "35–45" i "Més de 45". Quin problema té?
+    opcions:
+      - |-
+        Les categories no són mútuament excloents: una persona de 25 o de 35 anys en pot triar dues.
+      - |-
+        Hi ha massa categories.
+      - |-
+        És una pregunta oberta.
+      - |-
+        Les categories haurien d'estar ordenades alfabèticament.
+    correcta: A
+    explicacio: |-
+      Quan es demana una resposta única, les categories han de ser exhaustives i mútuament excloents. Aquí els límits 25 i 35 apareixen en dues categories.
+
+      Una solució seria "18–24", "25–34", "35–44" i "45 o més".
+    referencia: |-
+      Disseny del qüestionari
+    revisio: revisada
+
+  - id: E06-020
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Respostes no substantives
+    enunciat: |-
+      En el disseny de les categories de resposta, quines situacions convé diferenciar?
+    opcions:
+      - |-
+        Cap: totes les respostes no substantives es codifiquen com un únic valor perdut.
+      - |-
+        El desconeixement, la no aplicabilitat i la negativa a respondre.
+      - |-
+        Només el desconeixement i la negativa, perquè la no aplicabilitat no és una resposta.
+      - |-
+        La negativa a respondre i l'abandonament del qüestionari.
+    correcta: B
+    explicacio: |-
+      Cal diferenciar el desconeixement (no sap), la no aplicabilitat (la pregunta no correspon a la persona) i la negativa a respondre.
+
+      Són situacions diferents, que tenen implicacions diferents per al tractament de les dades i la imputació: per exemple, un valor no aplicable no s'ha d'imputar.
+    referencia: |-
+      Disseny del qüestionari
+    revisio: revisada
+
+  - id: E06-021
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Escales de resposta
+    enunciat: |-
+      Quina afirmació sobre les escales de resposta és correcta?
+    opcions:
+      - |-
+        Un ítem de tipus Likert equival a una escala composta, i l'ordre de les categories no hi influeix.
+      - |-
+        Un ítem de tipus Likert no és una escala composta, però l'ordre de les categories no hi influeix.
+      - |-
+        Un ítem de tipus Likert no és una escala composta, i sempre cal incloure-hi un punt intermedi.
+      - |-
+        Un ítem de tipus Likert no és una escala composta, i l'ordre pot produir efectes de primacia o recència.
+    correcta: D
+    explicacio: |-
+      En les escales cal valorar el nombre de categories, les etiquetes, l'equilibri, l'ordre i la presència d'un punt intermedi, que no és obligatori.
+
+      Un ítem de tipus Likert no és el mateix que una escala composta per diversos ítems. L'ordre pot produir efectes de primacia o recència.
+    referencia: |-
+      Escales de resposta
+    revisio: revisada
+
+  - id: E06-022
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Aleatorització de categories
+    enunciat: |-
+      Per reduir els efectes d'ordre, l'equip proposa presentar en ordre aleatori les categories d'una escala que va de "Molt d'acord" a "Molt en desacord". Quina valoració és adequada?
+    opcions:
+      - |-
+        És adequat, perquè l'aleatorització elimina els efectes de primacia i recència.
+      - |-
+        És adequat si l'ordre aleatori es registra per a cada persona enquestada.
+      - |-
+        No és adequat: l'aleatorització pot reduir efectes d'ordre, però no ha de trencar una escala ordinal.
+      - |-
+        No és adequat, perquè les escales ordinals no pateixen efectes d'ordre.
+    correcta: C
+    explicacio: |-
+      L'ordre de les categories pot produir efectes de primacia o recència, i l'aleatorització en pot reduir els efectes.
+
+      Tanmateix, no és adequada per trencar una escala ordinal: les categories d'acord i desacord han de mantenir el seu ordre natural, encara que l'ordre aplicat es registri. L'aleatorització és útil, per exemple, en llistes de categories nominals.
+    referencia: |-
+      Escales de resposta
+    revisio: revisada
+
+  - id: E06-023
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Validacions
+    enunciat: |-
+      En un qüestionari electrònic, una persona declara 150 anys d'edat, i una altra, 12 fills. Quin tipus de validació correspon a cada cas?
+    opcions:
+      - |-
+        Tova per a l'edat i dura per als fills.
+      - |-
+        Dura per a l'edat (valor impossible) i tova per als fills (improbable però possible).
+      - |-
+        Dura per als dos casos, perquè tots dos són valors atípics.
+      - |-
+        Tova per als dos casos, perquè cap validació no ha d'impedir continuar.
+    correcta: B
+    explicacio: |-
+      Les validacions **dures** impedeixen continuar davant un valor impossible, com una edat de 150 anys.
+
+      Les **toves** demanen confirmar un valor improbable però possible, com tenir 12 fills.
+    referencia: |-
+      Ordre i flux del qüestionari
+    revisio: revisada
+
+  - id: E06-024
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Respostes forçades
+    enunciat: |-
+      En una enquesta voluntària per web, el qüestionari no permet continuar si no es respon la pregunta sobre els ingressos de la llar, i no ofereix cap opció de "No ho sap" o "Prefereix no respondre".
+
+      Quina valoració és adequada?
+    opcions:
+      - |-
+        No és adequat: si el règim ho permet, no s'ha de forçar una resposta substantiva a qui no sap o no vol respondre.
+      - |-
+        És adequat, perquè evita la no-resposta d'ítem en una variable clau de l'enquesta.
+      - |-
+        És adequat si la pregunta permet respondre per trams d'ingressos.
+      - |-
+        És adequat si el qüestionari informa prèviament que la pregunta és obligatòria.
+    correcta: A
+    explicacio: |-
+      No s'ha de forçar una resposta substantiva quan la persona no sap o no vol respondre, si el règim de l'enquesta ho permet.
+
+      Forçar-la pot provocar abandonaments o respostes inventades, que són pitjors que una no-resposta d'ítem identificada. Els trams poden facilitar la resposta, però no resolen el problema de forçar-la.
+    referencia: |-
+      Ordre i flux del qüestionari
+    revisio: revisada
+
+  - id: E06-025
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Efectes de context
+    enunciat: |-
+      Per què pot influir l'ordre de les preguntes en les respostes d'un qüestionari?
+    opcions:
+      - |-
+        Perquè les preguntes més llargues s'han de situar sempre al principi.
+      - |-
+        Perquè l'ordre determina quines preguntes són obligatòries.
+      - |-
+        No hi influeix si les preguntes estan ben redactades i són clares.
+      - |-
+        Perquè les preguntes prèvies poden activar marcs de referència que afecten les posteriors.
+    correcta: D
+    explicacio: |-
+      Les preguntes prèvies poden activar marcs de referència que afectin les respostes posteriors, encara que estiguin ben redactades.
+
+      A més, les preguntes inicials han de facilitar l'entrada al qüestionari, i els filtres han de dirigir cada persona a les preguntes pertinents.
+    referencia: |-
+      Ordre i flux del qüestionari
+    revisio: revisada
+
+  - id: E06-026
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Prova pilot
+    enunciat: |-
+      Abans del treball de camp es vol comprovar el contacte amb les unitats, la durada del qüestionari, el funcionament dels sistemes, les incidències i els fluxos de dades. Quina tècnica és la més adequada?
+    opcions:
+      - |-
+        Una entrevista cognitiva.
+      - |-
+        Una tècnica Delphi.
+      - |-
+        Una prova pilot.
+      - |-
+        Una revisió experta del llenguatge.
+    correcta: C
+    explicacio: |-
+      La prova pilot comprova el funcionament del procés: contacte, qüestionari, durada, sistemes, incidències i fluxos de dades.
+
+      Les entrevistes cognitives exploren com s'interpreten les preguntes, i la revisió experta examina el contingut, el llenguatge i la programació.
+    referencia: |-
+      Pretest i prova pilot
+    revisio: revisada
+
+  - id: E06-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pretest i prova pilot
+    enunciat: |-
+      Quina relació hi ha entre les entrevistes cognitives i la prova pilot?
+    opcions:
+      - |-
+        Són complementàries: el pilot no substitueix l'anàlisi cognitiva, ni aquesta comprova la logística.
+      - |-
+        La prova pilot inclou l'anàlisi cognitiva de les preguntes i, per tant, la substitueix.
+      - |-
+        Les entrevistes cognitives comproven la logística, i el pilot, la comprensió de les preguntes.
+      - |-
+        Les entrevistes cognitives es fan després del pilot, per validar-ne els resultats.
+    correcta: A
+    explicacio: |-
+      Les entrevistes cognitives exploren com s'interpreten les preguntes, mitjançant la verbalització i preguntes de sondeig. La prova pilot comprova el funcionament del procés.
+
+      El pilot no substitueix l'anàlisi cognitiva, ni aquesta comprova tota la logística.
+    referencia: |-
+      Pretest i prova pilot
+    revisio: revisada
+
+  - id: E06-028
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Traducció del qüestionari
+    enunciat: |-
+      Una enquesta s'ha de fer en català, castellà i àrab. Quin procediment de traducció és el més adequat?
+    opcions:
+      - |-
+        Una traducció literal feta per un traductor professional de cada llengua.
+      - |-
+        Una traducció automàtica revisada per una persona bilingüe.
+      - |-
+        Una traducció directa i una retrotraducció, sense pretest.
+      - |-
+        Combinar traducció, revisió, resolució de discrepàncies i pretest, preservant el significat.
+    correcta: D
+    explicacio: |-
+      La traducció ha de preservar el significat i la funció de les preguntes, no només les paraules.
+
+      Convé combinar traducció, revisió, resolució de discrepàncies i pretest en les llengües utilitzades. La comparabilitat entre llengües requereix comprovar que les persones interpreten el mateix concepte, cosa que una retrotraducció sense pretest no garanteix.
+    referencia: |-
+      Traducció i equivalència
+    revisio: revisada
+
+  - id: E06-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Modalitats de recollida
+    enunciat: |-
+      Què és la modalitat CATI?
+    opcions:
+      - |-
+        Una entrevista presencial amb qüestionari en paper.
+      - |-
+        Una entrevista telefònica assistida per ordinador.
+      - |-
+        Un qüestionari web autoadministrat.
+      - |-
+        Una entrevista presencial assistida per ordinador.
+    correcta: B
+    explicacio: |-
+      CATI és l'entrevista telefònica assistida per ordinador.
+
+      PAPI és l'entrevista amb qüestionari en paper, CAWI el qüestionari web autoadministrat i CAPI l'entrevista presencial assistida per ordinador.
+    referencia: |-
+      Canals de recollida
+    revisio: revisada
+
+  - id: E06-030
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Autoadministració assistida
+    enunciat: |-
+      En una entrevista presencial, l'entrevistador lliura la tauleta a la persona perquè respongui ella sola les preguntes sobre consum de drogues. Quina modalitat s'aplica en aquesta part?
+    opcions:
+      - |-
+        CATI.
+      - |-
+        PAPI.
+      - |-
+        CASI.
+      - |-
+        CAWI.
+    correcta: C
+    explicacio: |-
+      CASI és l'autoadministració assistida per ordinador, eventualment dins d'una entrevista presencial.
+
+      En preguntes sensibles, l'autoadministració pot facilitar la privacitat i reduir la desitjabilitat social que pot provocar la presència de l'entrevistador.
+    referencia: |-
+      Canals de recollida
+    revisio: revisada
+
+  - id: E06-031
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Errors de programació
+    enunciat: |-
+      En una enquesta CAPI, un filtre mal programat salta un bloc de preguntes per a totes les persones de més de 65 anys. Quin tipus de problema genera?
+    opcions:
+      - |-
+        Un error aleatori, que es compensa entre entrevistes.
+      - |-
+        Una no-resposta d'ítem, que es pot imputar sense més problemes.
+      - |-
+        Un error de cobertura del marc, perquè exclou les persones grans.
+      - |-
+        Un error sistemàtic de programació que afecta moltes entrevistes alhora.
+    correcta: D
+    explicacio: |-
+      L'assistència informàtica facilita filtres, validacions, aleatorització, registre de temps i transmissió, però pot introduir problemes de programació, de dispositiu, de connexió o d'accessibilitat.
+
+      Un filtre incorrecte afecta sistemàticament moltes entrevistes: no és aleatori ni un problema del marc (les persones grans hi són i se les entrevista). Per això cal comprovar tots els recorreguts abans del camp.
+    referencia: |-
+      Canals de recollida
+    revisio: revisada
+
+  - id: E06-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Modalitats amb entrevistador
+    enunciat: |-
+      Quin avantatge i quin inconvenient tenen les modalitats amb entrevistador?
+    opcions:
+      - |-
+        Permeten aclariments i motivació, però poden augmentar la desitjabilitat social i els efectes d'entrevistador.
+      - |-
+        Garanteixen la privacitat de les respostes, però exigeixen més autonomia a la persona.
+      - |-
+        Redueixen la desitjabilitat social, però tenen un cost més elevat.
+      - |-
+        Permeten aclariments, però impedeixen utilitzar filtres i validacions.
+    correcta: A
+    explicacio: |-
+      Les modalitats amb entrevistador permeten aclariments i motivació, però poden augmentar la desitjabilitat social i els efectes d'entrevistador.
+
+      Les autoadministrades poden facilitar la privacitat, però exigeixen més autonomia i poden patir exclusió digital.
+    referencia: |-
+      Canals de recollida
+    revisio: revisada
+
+  - id: E06-033
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Modalitats autoadministrades
+    enunciat: |-
+      Quina limitació poden tenir els qüestionaris web autoadministrats?
+    opcions:
+      - |-
+        No permeten filtres ni validacions.
+      - |-
+        Augmenten els efectes d'entrevistador.
+      - |-
+        Exigeixen més autonomia de la persona i poden patir exclusió digital.
+      - |-
+        No permeten preguntar sobre temes sensibles.
+    correcta: C
+    explicacio: |-
+      Les modalitats autoadministrades poden facilitar la privacitat, però exigeixen més autonomia i poden patir exclusió digital.
+
+      Precisament, no hi ha entrevistador, i el qüestionari electrònic permet filtres i validacions.
+    referencia: |-
+      Canals de recollida
+    revisio: revisada
+
+  - id: E06-034
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Recollida multimode
+    enunciat: |-
+      Una enquesta convida primer a respondre per web i, al cap de tres setmanes, contacta per telèfon les persones que no han respost. Quin disseny és?
+    opcions:
+      - |-
+        Multimode simultani.
+      - |-
+        Multimode seqüencial.
+      - |-
+        Unimode amb recordatoris.
+      - |-
+        Disseny Delphi.
+    correcta: B
+    explicacio: |-
+      En el disseny **seqüencial** es comença per un canal i es passa a un altre per als no-responents. En el **simultani** s'ofereixen alhora diverses opcions d'entrada.
+
+      La recollida multimode pot millorar la cobertura i la participació i controlar costos, però cal tenir en compte els efectes de selecció i de mesura.
+    referencia: |-
+      Recollida multimode
+    revisio: revisada
+
+  - id: E06-035
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Equivalència entre canals
+    enunciat: |-
+      En una enquesta multimode, la versió web mostra l'opció "No ho sap" en totes les preguntes, mentre que per telèfon l'entrevistador no la llegeix i només l'accepta si la persona la diu espontàniament.
+
+      Quin problema hi ha?
+    opcions:
+      - |-
+        Els canals no són equivalents: cal preservar el significat i les opcions, i adaptar només la presentació.
+      - |-
+        Cap, perquè cada canal pot adaptar la presentació de les opcions de resposta.
+      - |-
+        Només és un problema si la proporció de «No ho sap» supera el 5%.
+      - |-
+        Es resol eliminant l'opció «No ho sap» de la versió web.
+    correcta: A
+    explicacio: |-
+      L'equivalència entre canals exigeix preservar el significat i les opcions, adaptant la presentació a les característiques de cada canal.
+
+      Si «No ho sap» és visible en un canal i no en l'altre, la proporció de respostes no substantives pot diferir pel canal: és un efecte de mesura. Eliminar-la de la web forçaria respostes substantives.
+    referencia: |-
+      Recollida multimode
+    revisio: revisada
+
+  - id: E06-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Paradades
+    enunciat: |-
+      Quina afirmació sobre les paradades és correcta?
+    opcions:
+      - |-
+        Descriuen el significat, l'estructura i la metodologia de les variables.
+      - |-
+        Són dades de procés que es poden difondre lliurement, perquè no són respostes.
+      - |-
+        Només són útils per documentar l'enquesta un cop tancat el camp.
+      - |-
+        Permeten detectar incidències durant el camp, però poden contenir informació personal.
+    correcta: D
+    explicacio: |-
+      Les paradades descriuen com es produeix la recollida: intents de contacte, dates, durades, dispositius, interrupcions i recorreguts. Les metadades descriuen el significat, l'estructura i la metodologia de les dades.
+
+      Les paradades permeten detectar incidències i orientar decisions durant el camp, però també poden contenir informació personal que cal protegir.
+    referencia: |-
+      Monitorització del procés
+    revisio: revisada
+
+  - id: E06-037
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Estats de resultat
+    enunciat: |-
+      En una enquesta a llars, una de les adreces seleccionades resulta ser un local comercial on no viu ningú. Com s'ha de registrar?
+    opcions:
+      - |-
+        Com una negativa.
+      - |-
+        Com un no-contacte.
+      - |-
+        Com una unitat ineligible.
+      - |-
+        Com una entrevista parcial.
+    correcta: C
+    explicacio: |-
+      Cal registrar de manera normalitzada els estats: entrevista completa o parcial, negativa, no-contacte, ineligibilitat i elegibilitat desconeguda.
+
+      Un local comercial no forma part de la població objectiu de llars: és una unitat ineligible, i no s'ha d'incloure al denominador de la taxa de resposta.
+    referencia: |-
+      AAPOR, Standard Definitions
+    revisio: revisada
+
+  - id: E06-038
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Taxes de contacte, cooperació i resposta
+    enunciat: |-
+      Se seleccionen 200 unitats, totes elegibles. Se'n contacten 150 i s'obtenen 90 entrevistes completes, sense entrevistes parcials.
+
+      Quina és la taxa de cooperació entre les unitats contactades?
+    opcions:
+      - |-
+        45%.
+      - |-
+        60%.
+      - |-
+        75%.
+      - |-
+        90%.
+    correcta: B
+    explicacio: |-
+      La cooperació entre les unitats contactades és:
+
+      \[ \frac{90}{150}=0{,}60=60\%. \]
+
+      La taxa de contacte és $150/200=75\%$, i la de resposta sobre les elegibles, $90/200=45\%$. No són tres noms del mateix indicador: tenen denominadors diferents.
+    referencia: |-
+      Indicadors del treball de camp
+    revisio: revisada
+
+  - id: E06-039
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Abandonaments
+    enunciat: |-
+      En una enquesta web, 4.000 persones reben la invitació, 1.000 comencen el qüestionari i 850 l'acaben. Quina és la taxa d'abandonament?
+    opcions:
+      - |-
+        3,75%, sobre les persones invitades.
+      - |-
+        78,75%, incloent-hi les que no han començat.
+      - |-
+        17,6%, sobre les persones que l'han acabat.
+      - |-
+        15%, sobre les persones que l'han començat.
+    correcta: D
+    explicacio: |-
+      Els abandonaments s'han de relacionar amb qui ha començat el qüestionari:
+
+      \[ \frac{1.000-850}{1.000}=0{,}15=15\%. \]
+
+      Dividir pels 850 que l'han acabat (17,6%) o pels 4.000 invitats (3,75%) canvia el denominador. Tampoc s'han de confondre amb les negatives o les no-respostes de qui no ha començat, ni amb la no-resposta d'ítem.
+    referencia: |-
+      Indicadors del treball de camp
+    revisio: revisada
+
+  - id: E06-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Monitorització de la representació
+    enunciat: |-
+      A mig camp, una enquesta ja ha superat el nombre d'entrevistes previst, però les persones joves continuen clarament infrarepresentades respecte del marc.
+
+      Quina conclusió és adequada?
+    opcions:
+      - |-
+        No n'hi ha prou amb comptar entrevistes: cal comparar la composició amb el marc i actuar sobre els grups infrarepresentats.
+      - |-
+        El camp es pot tancar si la mida assolida supera la prevista almenys en un 10%.
+      - |-
+        La ponderació posterior ho corregirà, de manera que no cal actuar durant el camp.
+      - |-
+        Cal substituir els joves que no responen per persones grans que sí que responen.
+    correcta: A
+    explicacio: |-
+      Cal comparar la composició assolida amb el marc i les referències disponibles, i examinar les diferències de resposta per estrat, territori, edat o altres variables auxiliars.
+
+      La mostra pot créixer i continuar infrarepresentant els mateixos col·lectius. La ponderació només corregeix parcialment els desequilibris i depèn de supòsits, i substituir unitats per unes altres de més accessibles pot introduir biaix.
+    referencia: |-
+      Monitorització de la representació
+    revisio: revisada
+
+  - id: E06-041
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Comunicació prèvia
+    enunciat: |-
+      Quina funció té la carta o comunicació prèvia a una enquesta?
+    opcions:
+      - |-
+        Substituir el qüestionari.
+      - |-
+        Anunciar l'enquesta, explicar-ne la finalitat i acreditar l'organisme.
+      - |-
+        Comunicar els resultats a les persones enquestades.
+      - |-
+        Sancionar les persones que no responen.
+    correcta: B
+    explicacio: |-
+      La carta o comunicació prèvia anuncia l'enquesta, n'explica la finalitat i acredita l'organisme. Afavoreix la participació.
+
+      Altres estratègies són els intents de contacte en dies i franges horàries diferents, els incentius i la conversió de negatives.
+    referencia: |-
+      Estratègies per obtenir la resposta
+    revisio: revisada
+
+  - id: E06-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Incentius
+    enunciat: |-
+      Quina afirmació sobre els incentius en les enquestes és correcta?
+    opcions:
+      - |-
+        Els incentius condicionals solen ser més efectius per euro que els incondicionals.
+      - |-
+        Els incentius incondicionals són més efectius, però només en enquestes de resposta obligatòria.
+      - |-
+        Els incentius incondicionals, lliurats abans de respondre, solen ser més efectius per euro que els condicionals.
+      - |-
+        Els incentius incondicionals són més efectius per euro i eliminen el biaix de no-resposta.
+    correcta: C
+    explicacio: |-
+      Els incentius **incondicionals**, lliurats abans de respondre, solen ser més efectius per euro que els **condicionals**, lliurats només si es respon.
+
+      Augmentar la resposta, però, no garanteix eliminar el biaix de no-resposta.
+    referencia: |-
+      Estratègies per obtenir la resposta
+    revisio: revisada
+
+  - id: E06-043
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Informant indirecte
+    enunciat: |-
+      La persona seleccionada d'una llar no és a casa, i la seva parella s'ofereix a respondre per ella. El qüestionari ho admet. Quina conseqüència pot tenir?
+    opcions:
+      - |-
+        Cap: les respostes són sempre idèntiques.
+      - |-
+        Que l'entrevista s'hagi de registrar com una negativa.
+      - |-
+        Que les dades quedin fora del secret estadístic.
+      - |-
+        Pot augmentar la resposta, però també l'error de mesura.
+    correcta: D
+    explicacio: |-
+      L'informant indirecte (*proxy*) és un altre membre de la llar que respon per la persona seleccionada, si el qüestionari ho admet.
+
+      Pot augmentar la resposta, però també l'error de mesura, perquè no sempre coneix amb precisió la situació o les opinions de la persona seleccionada.
+    referencia: |-
+      Estratègies per obtenir la resposta
+    revisio: revisada
+
+  - id: E06-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Substitució d'unitats
+    enunciat: |-
+      Per complir el termini, un supervisor proposa substituir les llars seleccionades que no responen per llars veïnes que sí que hi estan disposades. Quina valoració és adequada?
+    opcions:
+      - |-
+        Pot alterar la selecció i introduir biaix; qualsevol canvi ha de respectar el disseny mostral i estar documentat.
+      - |-
+        És adequat si les llars veïnes tenen la mateixa composició que les seleccionades.
+      - |-
+        És adequat si se substitueixen com a màxim un 10% de les llars de la mostra.
+      - |-
+        És adequat si després es calibren els pesos de la mostra final.
+    correcta: A
+    explicacio: |-
+      Substituir una unitat no-responent per una altra de més accessible pot alterar la selecció i introduir biaix: les llars disposades a respondre poden ser diferents de les que no responen, encara que tinguin la mateixa composició. El calibratge no ho corregeix completament.
+
+      Els canvis de la gestió activa han d'estar documentats i respectar el disseny mostral, la normativa i els protocols.
+    referencia: |-
+      Gestió activa del treball de camp
+    revisio: revisada
+
+  - id: E06-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dissenys responsius i adaptatius
+    enunciat: |-
+      Quina és la idea comuna dels dissenys responsius i adaptatius del treball de camp?
+    opcions:
+      - |-
+        Maximitzar la taxa de resposta global, perquè així es minimitza el biaix.
+      - |-
+        Aplicar la mateixa estratègia a totes les unitats i revisar-la en acabar el camp.
+      - |-
+        Gestionar el compromís entre costos, resposta, representació i mesura amb informació del procés o de les unitats.
+      - |-
+        Els responsius diferencien estratègies per unitats, i els adaptatius usen indicadors de procés.
+    correcta: C
+    explicacio: |-
+      Els dissenys **responsius** utilitzen indicadors de procés i de qualitat per prendre decisions durant el camp. Els **adaptatius** diferencien estratègies segons les característiques de les unitats o la informació disponible.
+
+      La idea comuna és gestionar el compromís entre costos, resposta, representació i mesura. Maximitzar el nombre de respostes no equival necessàriament a minimitzar el biaix.
+    referencia: |-
+      Gestió activa del treball de camp
+    revisio: revisada
+
+  - id: E06-046
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tancament del camp
+    enunciat: |-
+      Quins elements ha de considerar la decisió de tancar el treball de camp?
+    opcions:
+      - |-
+        El pressupost restant i el nombre d'entrevistes previst.
+      - |-
+        La precisió, la composició de la mostra, el cost marginal i el rendiment dels esforços, amb registre de decisions.
+      - |-
+        El nombre d'entrevistes completes i la taxa de resposta assolida.
+      - |-
+        La disponibilitat del personal entrevistador i el calendari de difusió.
+    correcta: B
+    explicacio: |-
+      El tancament ha de considerar la precisió, la composició, el cost marginal i el rendiment dels esforços. Cal conservar el registre de decisions i incidències.
+
+      La formació i la supervisió, amb recontactes i revisió d'entrevistes, contribueixen a la qualitat durant tot el camp.
+    referencia: |-
+      Supervisió i tancament
+    revisio: revisada
+
+  - id: E06-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Patrons anòmals d'entrevistador
+    enunciat: |-
+      Les entrevistes d'un entrevistador tenen durades molt més curtes que la resta i respostes gairebé idèntiques en totes les bateries de preguntes. Quina actuació és adequada?
+    opcions:
+      - |-
+        Eliminar totes les seves entrevistes i substituir-les per les d'un altre entrevistador.
+      - |-
+        No fer-hi res: una durada curta pot reflectir experiència i eficiència.
+      - |-
+        Reponderar les seves entrevistes perquè pesin menys en les estimacions.
+      - |-
+        Investigar-ho combinant evidències, com recontactes de supervisió, amb criteris definits prèviament.
+    correcta: D
+    explicacio: |-
+      Les durades anormalment curtes, les respostes mecàniques en bateries i els patrons anòmals d'entrevistador són indicis de problemes de qualitat, però cap indicador aïllat no ho prova.
+
+      Cal combinar evidències, definir criteris previs i valorar els efectes de les exclusions. La supervisió pot incloure recontactes i revisió d'entrevistes, amb les garanties corresponents. Reponderar no resol el problema de mesura.
+    referencia: |-
+      Qualitat de la resposta
+    revisio: revisada
+
+  - id: E06-048
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Grups de discussió
+    enunciat: |-
+      Quin criteri és adequat per formar un grup de discussió?
+    opcions:
+      - |-
+        Que comparteixin prou experiències per dialogar, sense eliminar la diversitat rellevant.
+      - |-
+        Que tinguin opinions semblants, per facilitar el consens del grup.
+      - |-
+        Que hi hagi relacions jeràrquiques entre ells, per contrastar opinions.
+      - |-
+        Que el grup sigui prou gran per estimar la freqüència de cada opinió.
+    correcta: A
+    explicacio: |-
+      Les persones del grup han de compartir prou experiències per dialogar, sense eliminar la diversitat rellevant per a l'estudi.
+
+      Les jerarquies i la pressió grupal poden limitar l'expressió, i el grup no permet estimar freqüències poblacionals. La confidencialitat entre participants té límits que s'han d'explicar.
+    referencia: |-
+      Dinàmica del grup de discussió
+    revisio: revisada
+
+  - id: E06-049
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Entrevistes qualitatives
+    enunciat: |-
+      En una entrevista qualitativa, un responsable d'un servei afirma que totes les sol·licituds es resolen en menys d'una setmana. Com s'ha de tractar aquesta declaració?
+    opcions:
+      - |-
+        Com un fet verificat, perquè prové del responsable del servei.
+      - |-
+        Com una dada que s'ha de descartar, perquè no es pot comprovar a l'entrevista.
+      - |-
+        Com a evidència sobre la seva percepció, que cal contrastar i no assumir com a fet verificat.
+      - |-
+        Com una estimació del temps mitjà de resolució del servei.
+    correcta: C
+    explicacio: |-
+      Les declaracions són evidència sobre experiències i percepcions, però no s'han d'assumir automàticament com a fets verificats ni descartar.
+
+      Es poden contrastar amb altres fonts, com els registres de les sol·licituds. L'anàlisi implica codificació, comparació de casos i interpretació contextual.
+    referencia: |-
+      Entrevistes qualitatives
+    revisio: revisada
+
+  - id: E06-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Consens en la tècnica Delphi
+    enunciat: |-
+      Quina afirmació sobre el consens en un estudi Delphi és correcta?
+    opcions:
+      - |-
+        L'acord entre experts garanteix la validesa de la conclusió si hi ha hagut prou rondes.
+      - |-
+        Cal definir prèviament com es valoren el consens, l'estabilitat i la finalització; el desacord també pot ser rellevant.
+      - |-
+        Cal repetir les rondes fins que tots els experts coincideixin en cada ítem.
+      - |-
+        El consens es mesura amb la mitjana aritmètica de les puntuacions de cada ítem.
+    correcta: B
+    explicacio: |-
+      Cal definir prèviament com es valoren el consens, l'estabilitat i la finalització. Es poden utilitzar la mediana, el rang interquartílic o proporcions d'acord, segons les preguntes i les escales.
+
+      L'acord no garanteix la veritat ni la precisió predictiva, i no sempre cal eliminar el desacord: també pot ser un resultat rellevant. Els resultats depenen de la selecció dels experts, de la formulació dels ítems, del retorn d'informació i dels abandonaments.
+    referencia: |-
+      Tècnica Delphi
+    revisio: revisada

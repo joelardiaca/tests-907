@@ -1,0 +1,227 @@
+# G08 · Marc estatutari · importat de preguntes_general_1_12.tex
+tema: 8
+part: general
+bloc: G2
+titol: |-
+  Marc estatutari
+preguntes:
+  - id: G08-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu8-naturalesa
+    enunciat: |-
+      Quina de les afirmacions següents descriu correctament la naturalesa jurídica de l'Estatut d'autonomia de Catalunya?
+    opcions:
+      - |-
+        És una llei orgànica estatal i la norma institucional bàsica de Catalunya, integrada en el bloc de la constitucionalitat.
+      - |-
+        És una norma constitucional que no està sotmesa al control del Tribunal Constitucional.
+      - |-
+        És una llei ordinària estatal que pot ser modificada per qualsevol llei orgànica posterior.
+      - |-
+        És una norma aprovada exclusivament pel Parlament de Catalunya, amb rang equivalent al de la Constitució.
+    correcta: A
+    explicacio: |-
+      L'Estatut presenta una doble naturalesa: és una llei orgànica estatal i la norma institucional bàsica de Catalunya. Està subordinat a la Constitució i forma part del bloc de la constitucionalitat.
+    revisio: pendent
+
+  - id: G08-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu8-reforma
+    enunciat: |-
+      Quina majoria del Parlament de Catalunya és necessària per aprovar una proposta de reforma de l'Estatut, tant en el procediment de l'art. 222 com en el de l'art. 223 EAC?
+    opcions:
+      - |-
+        Majoria absoluta.
+      - |-
+        Majoria simple, sempre que posteriorment es ratifiqui mitjançant referèndum.
+      - |-
+        Majoria de tres cinquenes parts.
+      - |-
+        Majoria de dos terços.
+    correcta: D
+    explicacio: |-
+      Tant el procediment de reforma de l'art. 222 com el de l'art. 223 EAC requereixen l'aprovació de la proposta per majoria de dos terços del Parlament, la intervenció de les Corts Generals i un referèndum positiu dels electors de Catalunya.
+    revisio: pendent
+
+  - id: G08-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu8-llengua
+    enunciat: |-
+      D'acord amb l'Estatut i la interpretació efectuada per la STC 31/2010, quina afirmació és correcta?
+    opcions:
+      - |-
+        El català és la llengua d'ús normal i preferent de les administracions públiques de Catalunya.
+      - |-
+        El deure de conèixer el català té exactament el mateix abast general que el deure constitucional de conèixer el castellà.
+      - |-
+        El català és la llengua pròpia de Catalunya i la llengua d'ús normal de les seves administracions públiques, sense que se'n pugui establir una preferència general.
+      - |-
+        Cap de les anteriors.
+    correcta: C
+    explicacio: |-
+      L'art. 6 EAC estableix que el català és la llengua pròpia de Catalunya. La STC 31/2010 va declarar nul l'incís relatiu al seu ús preferent en les administracions públiques i els mitjans de comunicació públics, però va mantenir el seu caràcter de llengua d'ús normal.
+    revisio: pendent
+
+  - id: G08-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu8-condicio
+    enunciat: |-
+      Un ciutadà espanyol resident a l'estranger va tenir el seu darrer veïnatge administratiu a Catalunya. D'acord amb l'art. 7 EAC, quina afirmació és correcta?
+    opcions:
+      - |-
+        Només gaudeix dels drets polítics estatutaris si manté el veïnatge civil català.
+      - |-
+        Perd necessàriament els drets polítics estatutaris en traslladar la residència a l'estranger.
+      - |-
+        Els seus descendents gaudeixen automàticament dels drets polítics estatutaris, encara que no tinguin la ciutadania espanyola.
+      - |-
+        Gaudeix dels drets polítics definits per l'Estatut, i els seus descendents que mantinguin la ciutadania espanyola també en poden gaudir si ho sol·liciten en els termes legals.
+    correcta: D
+    explicacio: |-
+      L'art. 7.2 EAC reconeix els drets polítics estatutaris als espanyols residents a l'estranger que hagin tingut a Catalunya el darrer veïnatge administratiu i als seus descendents que mantinguin la ciutadania espanyola, si ho sol·liciten en els termes legals.
+    revisio: pendent
+
+  - id: G08-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu8-principis
+    enunciat: |-
+      Quina afirmació descriu correctament l'eficàcia jurídica dels principis rectors del títol I de l'Estatut?
+    opcions:
+      - |-
+        No tenen cap eficàcia jurídica i constitueixen únicament declaracions polítiques.
+      - |-
+        Tenen el mateix règim de garanties que els drets fonamentals dels arts. 15–29 CE.
+      - |-
+        Informen la legislació positiva, la pràctica judicial i l'actuació dels poders públics, i són exigibles jurisdiccionalment d'acord amb les disposicions que els desenvolupin.
+      - |-
+        Poden ser invocats directament mitjançant un recurs d'empara estatutari davant el Tribunal Constitucional.
+    correcta: C
+    explicacio: |-
+      D'acord amb l'art. 39 EAC, els principis rectors informen la legislació positiva, la pràctica judicial i l'actuació dels poders públics, i són exigibles davant la jurisdicció en els termes establerts per les disposicions que els desenvolupin.
+    revisio: pendent
+
+  - id: G08-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu8-drets
+    enunciat: |-
+      Quina de les afirmacions següents és correcta en relació amb els drets estatutaris?
+    opcions:
+      - |-
+        Poden modificar el contingut essencial dels drets fonamentals constitucionals.
+      - |-
+        Només vinculen el Govern de la Generalitat, però no el Parlament ni les altres administracions catalanes.
+      - |-
+        La seva incorporació a l'Estatut atribueix automàticament noves competències a la Generalitat.
+      - |-
+        No alteren el règim de distribució de competències ni poden interpretar-se de manera que limitin els drets fonamentals constitucionals.
+    correcta: D
+    explicacio: |-
+      L'art. 37.4 EAC estableix que els drets i principis estatutaris no alteren la distribució de competències, no creen nous títols competencials i no poden interpretar-se de manera que redueixin o limitin els drets fonamentals.
+    revisio: pendent
+
+  - id: G08-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu8-compartides
+    enunciat: |-
+      En una matèria de competència compartida entre l'Estat i la Generalitat, quina afirmació és correcta?
+    opcions:
+      - |-
+        L'Estat ha d'esgotar la regulació de la matèria, deixant a la Generalitat únicament l'organització administrativa.
+      - |-
+        La Generalitat exerceix les potestats legislativa, reglamentària i executiva en el marc de les bases estatals, que excepcionalment poden establir-se mitjançant reglaments o actes executius.
+      - |-
+        La Generalitat només pot exercir funcions executives.
+      - |-
+        Les bases estatals han d'establir-se necessàriament i sense excepcions mitjançant normes amb rang de llei.
+    correcta: B
+    explicacio: |-
+      En les competències compartides, la Generalitat exerceix les potestats legislativa, reglamentària i executiva en el marc de les bases estatals. D'acord amb la jurisprudència constitucional, aquestes bases poden establir-se excepcionalment mitjançant reglaments o actes executius.
+    revisio: pendent
+
+  - id: G08-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu8-executives
+    enunciat: |-
+      Quin és l'abast de la potestat reglamentària de la Generalitat en les matèries de competència executiva, d'acord amb la interpretació de la STC 31/2010?
+    opcions:
+      - |-
+        Permet modificar les disposicions estatals amb rang de llei aplicables a Catalunya.
+      - |-
+        Comprèn una potestat general de desenvolupament de la legislació estatal.
+      - |-
+        No existeix cap potestat reglamentària, ni tan sols d'organització administrativa.
+      - |-
+        Comprèn els reglaments d'organització interna i d'ordenació funcional de l'exercici de la competència executiva.
+    correcta: D
+    explicacio: |-
+      La STC 31/2010 interpreta la potestat reglamentària de l'art. 112 EAC en el sentit que comprèn l'organització interna i l'ordenació funcional de la competència executiva, però no una potestat general de desenvolupament de la legislació estatal.
+    revisio: pendent
+
+  - id: G08-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu8-estadistica
+    enunciat: |-
+      D'acord amb la Constitució i l'Estatut, com es distribueix la competència en matèria d'estadística?
+    opcions:
+      - |-
+        La Generalitat només té competència executiva en matèria estadística.
+      - |-
+        Tota l'activitat estadística oficial és competència exclusiva de l'Estat.
+      - |-
+        La Generalitat té competència exclusiva sobre estadística d'interès de la Generalitat, mentre que l'Estat té competència exclusiva sobre estadística per a fins estatals.
+      - |-
+        La competència es determina exclusivament segons el territori al qual es refereixen les dades estadístiques.
+    correcta: C
+    explicacio: |-
+      L'art. 135 EAC atribueix a la Generalitat la competència exclusiva sobre estadística d'interès de la Generalitat, mentre que l'art. 149.1.31 CE reserva a l'Estat l'estadística per a fins estatals.
+    revisio: pendent
+
+  - id: G08-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu8-transferencia
+    enunciat: |-
+      Mitjançant quin instrument pot l'Estat transferir o delegar a les comunitats autònomes facultats corresponents a matèries de titularitat estatal que siguin susceptibles de transferència o delegació per la seva naturalesa?
+    opcions:
+      - |-
+        Mitjançant una llei orgànica de l'art. 150.2 CE.
+      - |-
+        Mitjançant un reglament aprovat pel Consell de Ministres.
+      - |-
+        Mitjançant un acord de la Comissió Bilateral Generalitat–Estat, sense necessitat d'una norma amb rang de llei.
+      - |-
+        Mitjançant una llei d'harmonització de l'art. 150.3 CE.
+    correcta: A
+    explicacio: |-
+      L'art. 150.2 CE permet a l'Estat transferir o delegar, mitjançant llei orgànica, facultats corresponents a matèries de titularitat estatal que siguin susceptibles de transferència o delegació.
+    revisio: pendent

@@ -1,0 +1,227 @@
+# G14 · La competència administrativa · importat de preguntes_general_13_21.tex
+tema: 14
+part: general
+bloc: G3
+titol: |-
+  La competència administrativa
+preguntes:
+  - id: G14-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu14-desconcentracio
+    enunciat: |-
+      Quina figura comporta atribuir la titularitat i l'exercici a un òrgan jeràrquicament dependent?
+    opcions:
+      - |-
+        La desconcentració.
+      - |-
+        La delegació de competències.
+      - |-
+        L'avocació.
+      - |-
+        La suplència.
+    correcta: A
+    explicacio: |-
+      L'art. 8.2 de la Llei 40/2015 preveu la desconcentració de la titularitat i l'exercici segons la norma d'atribució.
+    revisio: pendent
+
+  - id: G14-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu14-relacio-interorganica
+    enunciat: |-
+      Quina relació té caràcter interorgànic?
+    opcions:
+      - |-
+        La d'un consorci amb una administració consorciada.
+      - |-
+        La d'un ajuntament amb un organisme autònom municipal amb personalitat pròpia.
+      - |-
+        La de dues direccions generals del mateix departament.
+      - |-
+        La d'un departament de la Generalitat amb una diputació.
+    correcta: C
+    explicacio: |-
+      La relació interorgànica es dona dins la mateixa persona jurídica. Els altres supòsits relacionen ens diferents.
+    revisio: pendent
+
+  - id: G14-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu14-competencia-indelegable
+    enunciat: |-
+      Quina competència és indelegable segons l'article 9 de la Llei 40/2015?
+    opcions:
+      - |-
+        L'adopció de disposicions de caràcter general.
+      - |-
+        La resolució de procediments amb informe encara no emès.
+      - |-
+        La resolució de sol·licituds d'autorització, si la llei no imposa cap límit.
+      - |-
+        Cap de les anteriors.
+    correcta: A
+    explicacio: |-
+      L'art. 9.2.b exclou expressament l'adopció de disposicions de caràcter general.
+    revisio: pendent
+
+  - id: G14-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu14-delegacio-signatura
+    enunciat: |-
+      Quina afirmació és correcta sobre la delegació de signatura?
+    opcions:
+      - |-
+        Permet signar a qualsevol òrgan de la mateixa administració.
+      - |-
+        Transfereix temporalment la titularitat de la competència.
+      - |-
+        Requereix publicació al diari oficial per ser vàlida.
+      - |-
+        S'ha de fer constar a l'acte la signatura per delegació i l'autoritat de procedència.
+    correcta: D
+    explicacio: |-
+      L'art. 12 preserva la competència, limita la delegació a òrgans o unitats dependents i exigeix la indicació a l'acte.
+    revisio: pendent
+
+  - id: G14-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu14-instruccions-servei
+    enunciat: |-
+      Quin efecte té, per si mateix, l'incompliment d'una instrucció de servei?
+    opcions:
+      - |-
+        Pot comportar responsabilitat disciplinària sense afectar per si mateix la validesa de l'acte.
+      - |-
+        Trasllada la responsabilitat exclusivament a l'òrgan que va dictar la instrucció.
+      - |-
+        Pot convertir l'acte en nul per prescindir del procediment.
+      - |-
+        Fa l'acte anul·lable quan la instrucció s'ha publicat.
+    correcta: A
+    explicacio: |-
+      L'art. 6.2 diferencia la validesa de l'acte i la responsabilitat disciplinària en què es pugui incórrer.
+    revisio: pendent
+
+  - id: G14-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu14-organ-competent
+    enunciat: |-
+      Una norma assigna una competència a una administració sense concretar l'òrgan. Hi ha dos òrgans inferiors igualment competents per matèria i territori. A qui correspon instruir i resoldre?
+    opcions:
+      - |-
+        Als dos òrgans, mitjançant una resolució conjunta.
+      - |-
+        A la unitat que gestiona el registre general.
+      - |-
+        Al superior jeràrquic comú.
+      - |-
+        A l'òrgan que hagi rebut primer la sol·licitud.
+    correcta: C
+    explicacio: |-
+      L'art. 8.3 atribueix instrucció i resolució al superior jeràrquic comú quan hi ha diversos òrgans inferiors competents.
+    revisio: pendent
+
+  - id: G14-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu14-avocacio
+    enunciat: |-
+      Un òrgan ha delegat una competència en un altre sense dependència jeràrquica i vol assumir un expedient concret per raons tècniques. Qui pot avocar-lo?
+    opcions:
+      - |-
+        El delegat mateix, mitjançant revocació.
+      - |-
+        Qualsevol òrgan equivalent al delegant que tingui competència material.
+      - |-
+        L'òrgan delegant, mitjançant acord motivat.
+      - |-
+        El superior jeràrquic de l'òrgan delegat.
+    correcta: C
+    explicacio: |-
+      L'art. 10.1 reserva l'avocació al delegant quan no hi ha dependència jeràrquica entre delegant i delegat.
+    revisio: pendent
+
+  - id: G14-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu14-encarrec-gestio
+    enunciat: |-
+      Un departament fa fer a un organisme públic amb mitjans idonis el tractament tècnic d'un fitxer, i es reserva les resolucions que se'n deriven. Quina figura hi encaixa?
+    opcions:
+      - |-
+        La suplència.
+      - |-
+        La delegació de competències.
+      - |-
+        La desconcentració funcional.
+      - |-
+        L'encàrrec de gestió.
+    correcta: D
+    explicacio: |-
+      L'art. 11 permet encomanar activitats materials o tècniques i reserva a l'òrgan que encarrega els actes jurídics de suport.
+    revisio: pendent
+
+  - id: G14-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu14-suplencia
+    enunciat: |-
+      El titular d'un òrgan es recupera d'una malaltia i durant la seva absència un altre titular exerceix temporalment les funcions del càrrec per designació conforme a dret. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Es tracta de delegació de signatura i es trasllada la facultat de decidir.
+      - |-
+        Es tracta de suplència i cal identificar a l'acte qui supleix i qui és suplert.
+      - |-
+        Es tracta d'avocació de tots els expedients per absència.
+      - |-
+        S'ha alterat la titularitat per substitució definitiva.
+    correcta: B
+    explicacio: |-
+      La malaltia és causa de suplència, que manté la competència de l'òrgan i s'ha de fer constar en els actes (art. 13).
+    revisio: pendent
+
+  - id: G14-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu14-coordinacio
+    enunciat: |-
+      Dues direccions generals harmonitzen el calendari d'inspeccions amb una comissió comuna. Cada òrgan continua resolent els seus expedients. Quina figura descriu el cas?
+    opcions:
+      - |-
+        Delegació de competències.
+      - |-
+        Coordinació administrativa.
+      - |-
+        Desconcentració material.
+      - |-
+        Avocació successiva.
+    correcta: B
+    explicacio: |-
+      La comissió alinea l'exercici de funcions que romanen atribuïdes als mateixos òrgans.
+    revisio: pendent

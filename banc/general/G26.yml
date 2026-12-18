@@ -1,0 +1,227 @@
+# G26 · Patrimoni públic i expropiació · importat de preguntes_general_22_35.tex
+tema: 26
+part: general
+bloc: G5
+titol: |-
+  Patrimoni públic i expropiació
+preguntes:
+  - id: G26-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu26-titularitat-demanial
+    enunciat: |-
+      Quina afirmació és correcta sobre la titularitat dels béns de domini públic?
+    opcions:
+      - |-
+        La titularitat d'un bé demanial correspon a l'entitat que gestiona efectivament el servei al qual està afectat.
+      - |-
+        Una universitat pública només pot utilitzar béns demanials si una altra administració els hi adscriu.
+      - |-
+        Un immoble de la Generalitat destinat a les dependències d'un departament és patrimonial perquè no està obert a l'ús general.
+      - |-
+        Una empresa concessionària pot utilitzar una infraestructura demanial per prestar un servei i l'Administració en conserva la titularitat.
+    correcta: D
+    explicacio: |-
+      Una empresa concessionària pot utilitzar una infraestructura demanial per prestar un servei públic. La concessió li atribueix un dret d'ús, i l'Administració conserva la titularitat del bé. L'afectació a un servei públic també pot donar caràcter demanial a un immoble sense accés general.
+    revisio: pendent
+
+  - id: G26-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu26-inscripcio-registral
+    enunciat: |-
+      Quina regla estableix l'article 36.1 de la Llei 33/2003 sobre la inscripció registral dels béns i drets de les administracions públiques?
+    opcions:
+      - |-
+        És obligatòria per als béns i drets susceptibles d'inscripció, siguin demanials o patrimonials, i potestativa en el cas dels arrendaments inscriptibles.
+      - |-
+        És obligatòria per als béns i drets inscriptibles, inclosos en tot cas els arrendaments inscriptibles.
+      - |-
+        És obligatòria per als béns demanials i potestativa per als patrimonials.
+      - |-
+        És obligatòria per als béns patrimonials i potestativa per als demanials.
+    correcta: A
+    explicacio: |-
+      L'art. 36.1 de la Llei 33/2003 obliga a inscriure els béns i drets **susceptibles d'inscripció**, tant demanials com patrimonials. El mateix precepte estableix que, per a les administracions públiques, la inscripció dels arrendaments inscriptibles és **potestativa**.
+    revisio: pendent
+
+  - id: G26-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu26-us-comu-especial
+    enunciat: |-
+      Una persona fa un ús d'un bé demanial que, per la seva intensitat, presenta circumstàncies singulars, però permet que les altres persones continuïn utilitzant el bé. Quin règim li correspon segons el Decret legislatiu 1/2002?
+    opcions:
+      - |-
+        Ús comú general, exercit lliurement dins dels límits aplicables.
+      - |-
+        Ús comú especial, subjecte a llicència.
+      - |-
+        Ús privatiu sense obres permanents, subjecte a permís d'ocupació temporal.
+      - |-
+        Cap de les anteriors.
+    correcta: B
+    explicacio: |-
+      La intensitat singular de l'ús, juntament amb la possibilitat que les altres persones continuïn utilitzant el bé, caracteritza l'**ús comú especial**. L'art. 27 del Decret legislatiu 1/2002 el subjecta a llicència per garantir la continuïtat de l'ús comú.
+    revisio: pendent
+
+  - id: G26-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu26-contraprestacio-demanial
+    enunciat: |-
+      Quina afirmació és correcta sobre el règim de contraprestació dels permisos d'ocupació temporal i les concessions demanials de la Generalitat?
+    opcions:
+      - |-
+        Tant el permís com la concessió requereixen contraprestació sempre que l'ocupació exclogui l'ús d'altres persones.
+      - |-
+        Només es pot atorgar gratuïtament el permís d'ocupació temporal.
+      - |-
+        Només es pot atorgar gratuïtament la concessió demanial.
+      - |-
+        Tant el permís com la concessió es poden atorgar gratuïtament o amb contraprestació, d'acord amb les condicions aplicables a cadascun.
+    correcta: D
+    explicacio: |-
+      Tant el permís d'ocupació temporal com la concessió demanial es poden atorgar gratuïtament o amb contraprestació. En la concessió, la gratuïtat és possible quan l'ús no aporta utilitat econòmica al concessionari o quan les condicions imposades l'anul·len o la fan irrellevant (art. 28 i 29 del Decret legislatiu 1/2002).
+    revisio: pendent
+
+  - id: G26-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu26-recuperacio-ofici
+    enunciat: |-
+      D'acord amb l'article 33 del Decret legislatiu 1/2002, durant quin termini pot la Generalitat recuperar d'ofici la possessió dels seus béns demanials i patrimonials, respectivament?
+    opcions:
+      - |-
+        Durant un any per als demanials i en qualsevol moment per als patrimonials.
+      - |-
+        En qualsevol moment per als demanials i durant un any des que l'Administració coneix la usurpació per als patrimonials.
+      - |-
+        En qualsevol moment per als demanials i durant un any des de l'endemà de la usurpació per als patrimonials.
+      - |-
+        Durant un any en tots dos casos, comptat des de l'endemà de la usurpació.
+    correcta: C
+    explicacio: |-
+      La Generalitat pot recuperar d'ofici la possessió dels béns demanials **en qualsevol moment**. Per als patrimonials, té **un any des de l'endemà de la usurpació**. Un cop transcorregut aquest termini, ha d'acudir a la jurisdicció ordinària (art. 33 del Decret legislatiu 1/2002).
+    revisio: pendent
+
+  - id: G26-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu26-beneficiari-expropiacio
+    enunciat: |-
+      En una expropiació per causa d'utilitat pública, quina posició pot ocupar una empresa concessionària a la qual la llei reconeix la condició de beneficiària?
+    opcions:
+      - |-
+        Pot ser beneficiària i assumir el pagament del preu just, mentre que la potestat expropiatòria correspon a l'Administració competent.
+      - |-
+        Pot exercir la potestat expropiatòria en nom propi i declarar la necessitat d'ocupació.
+      - |-
+        Pot fixar el preu just mitjançant una decisió unilateral quan discrepa de la valoració de la persona expropiada.
+      - |-
+        Pot rebre el bé expropiat, però el pagament del preu just correspon sempre a l'Administració expropiant.
+    correcta: A
+    explicacio: |-
+      L'art. 2.2 de la Llei d'expropiació forçosa permet que els concessionaris legalment habilitats siguin beneficiaris d'una expropiació per utilitat pública. El beneficiari assumeix el pagament del preu just, i l'Administració expropiant exerceix la potestat expropiatòria.
+    revisio: pendent
+
+  - id: G26-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu26-necessitat-ocupacio
+    enunciat: |-
+      Quin efecte té l'acord de necessitat d'ocupació en el procediment expropiatori ordinari?
+    opcions:
+      - |-
+        Habilita l'ocupació immediata del bé abans del pagament o la consignació del preu just.
+      - |-
+        Inicia l'expedient expropiatori i individualitza els béns i drets necessaris per a la finalitat declarada.
+      - |-
+        Declara la utilitat pública o l'interès social i deixa per a una fase posterior la identificació dels béns afectats.
+      - |-
+        Fixa provisionalment el preu just i obre el termini per acceptar-lo o rebutjar-lo.
+    correcta: B
+    explicacio: |-
+      L'acord de necessitat d'ocupació **inicia l'expedient expropiatori** i concreta els béns i drets necessaris per a la finalitat declarada (art. 15 i 21 de la Llei d'expropiació forçosa). La declaració d'utilitat pública o interès social és el pressupòsit previ.
+    revisio: pendent
+
+  - id: G26-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu26-jurat-expropiacio
+    enunciat: |-
+      Quina afirmació és correcta sobre el Jurat d'Expropiació de Catalunya?
+    opcions:
+      - |-
+        És un òrgan administratiu els acords del qual s'han de ratificar mitjançant un recurs d'alçada davant del departament d'adscripció.
+      - |-
+        És un òrgan consultiu que emet un informe sobre la valoració, i el departament d'adscripció fixa el preu just.
+      - |-
+        És un òrgan jurisdiccional que resol els recursos contra els acords de necessitat d'ocupació.
+      - |-
+        És un òrgan col·legiat administratiu adscrit al Departament de la Presidència, amb independència jeràrquica per fixar el preu just.
+    correcta: D
+    explicacio: |-
+      El Jurat d'Expropiació de Catalunya és un òrgan col·legiat administratiu adscrit al Departament de la Presidència. Fixa el preu just amb **independència jeràrquica**. Els seus acords exhaureixen la via administrativa (art. 1, 2 i 13 de la Llei 9/2005).
+    revisio: pendent
+
+  - id: G26-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu26-autoritzacio-entrada
+    enunciat: |-
+      D'acord amb l'article 51 de la Llei d'expropiació forçosa, quan cal autorització judicial per entrar en un immoble expropiat a fi d'ocupar-lo?
+    opcions:
+      - |-
+        En qualsevol immoble expropiat si el titular s'oposa a l'entrada, amb independència de les seves característiques.
+      - |-
+        Quan es tracta d'un domicili o d'un local tancat sense accés al públic, encara que el titular hi consenti.
+      - |-
+        Només quan es tracta del domicili d'una persona física i el titular no hi consent.
+      - |-
+        Quan es tracta d'un domicili constitucionalment protegit o d'un local tancat sense accés al públic i el titular no hi consent.
+    correcta: D
+    explicacio: |-
+      Per ocupar un **domicili constitucionalment protegit** o un **local tancat sense accés al públic**, cal el consentiment del titular. Si no s'obté, cal autorització judicial (art. 51 de la Llei d'expropiació forçosa).
+    revisio: pendent
+
+  - id: G26-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu26-ocupacio-urgent
+    enunciat: |-
+      Quina seqüència correspon al procediment d'ocupació urgent de l'article 52 de la Llei d'expropiació forçosa?
+    opcions:
+      - |-
+        Acta prèvia, determinació del preu just, pagament íntegre i ocupació.
+      - |-
+        Dipòsit previ, ocupació, aixecament de l'acta prèvia i determinació del preu just.
+      - |-
+        Acta prèvia, ocupació i determinació del preu just, amb constitució del dipòsit previ després de l'ocupació.
+      - |-
+        Acta prèvia, dipòsit previ i abonament o consignació dels perjudicis per l'ocupació ràpida, si escau, ocupació i determinació posterior del preu just.
+    correcta: D
+    explicacio: |-
+      En el procediment urgent, primer s'aixeca l'acta prèvia, es constitueix el dipòsit previ i, si escau, s'abona o es consigna la indemnització pels perjudicis de l'ocupació ràpida. Després s'ocupa el bé i es tramita la determinació definitiva del preu just i el seu pagament (art. 52 de la Llei d'expropiació forçosa).
+    revisio: pendent

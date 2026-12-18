@@ -1,0 +1,266 @@
+# E48 · Indicadors conjunturals i habitatge · importat de preguntes_especific_34_50.tex
+tema: 48
+part: especific
+bloc: E3
+titol: |-
+  Indicadors conjunturals i habitatge
+preguntes:
+  - id: E48-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Producció, preus i facturació
+    origen: |-
+      apunts: q:especifica48-produccio
+    enunciat: |-
+      Una indústria manté la quantitat i la qualitat dels productes fabricats, però augmenta els preus de venda. Quin resultat és compatible amb aquesta situació?
+    opcions:
+      - |-
+        La facturació pot augmentar mentre l'IPI es manté.
+      - |-
+        La facturació en euros i la producció en volum evolucionen necessàriament igual.
+      - |-
+        L'IPI augmenta necessàriament tant com els preus.
+      - |-
+        L'IPRI es manté perquè no ha canviat la quantitat produïda.
+    correcta: A
+    explicacio: |-
+      L'IPI mesura l'evolució de la producció en volum, sense l'efecte dels preus. La facturació és monetària i pot augmentar per un encariment dels productes, encara que la quantitat i la qualitat produïdes es mantinguin.
+    revisio: pendent
+
+  - id: E48-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Preus industrials
+    origen: |-
+      apunts: q:especifica48-ipri
+    enunciat: |-
+      Quins preus mesura principalment l'IPRI?
+    opcions:
+      - |-
+        Els preus de venda a sortida de fàbrica dels productes industrials venuts al mercat interior.
+      - |-
+        Els preus dels inputs comprats per les empreses industrials.
+      - |-
+        Els preus finals pagats per les llars, inclosos els marges comercials.
+      - |-
+        Els preus dels productes industrials exportats, exclusivament.
+    correcta: A
+    explicacio: |-
+      L'IPRI mesura els preus de venda a sortida de fàbrica dels productes industrials venuts al mercat interior. No mesura els preus dels inputs ni els preus finals de consum amb marges comercials i IVA.
+    revisio: pendent
+
+  - id: E48-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Indicadors del sector serveis
+    origen: |-
+      apunts: q:especifica48-serveis
+    enunciat: |-
+      Quina afirmació sobre els indicadors dels serveis és correcta?
+    opcions:
+      - |-
+        Els indicadors dels serveis de mercat cobreixen necessàriament tots els serveis de la comptabilitat nacional.
+      - |-
+        La facturació comercial equival al valor afegit del comerç.
+      - |-
+        L'expressió «volum de negoci» significa que la facturació ja està corregida de preus.
+      - |-
+        El volum de negoci és monetari i incorpora els preus; un indicador de producció en volum busca eliminar-ne l'efecte.
+    correcta: D
+    explicacio: |-
+      El volum de negoci correspon a facturació i incorpora l'efecte dels preus. Els indicadors de producció en volum busquen eliminar aquest efecte. En el comerç, les vendes inclouen el valor de les mercaderies revenudes i no equivalen al valor afegit.
+    revisio: pendent
+
+  - id: E48-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Fases de l'activitat constructora
+    origen: |-
+      apunts: q:especifica48-construccio
+    enunciat: |-
+      Quina afirmació sobre els indicadors de construcció és correcta?
+    opcions:
+      - |-
+        Els visats i les llicències informen sobre projectes i autoritzacions, però no garanteixen execució immediata.
+      - |-
+        El nombre de compravendes mesura directament la producció d'habitatges nous.
+      - |-
+        La licitació pública mesura l'import de les obres ja executades.
+      - |-
+        Els habitatges acabats durant un any pertanyen necessàriament a les obres iniciades aquell any.
+    correcta: A
+    explicacio: |-
+      Els visats i les llicències corresponen a projectes i autoritzacions. No garanteixen que les obres s'iniciïn o s'executin immediatament. La licitació precedeix l'execució, i els habitatges acabats poden haver-se iniciat en anys anteriors.
+    revisio: pendent
+
+  - id: E48-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació de l'ICEH
+    origen: |-
+      apunts: q:especifica48-iceh
+    enunciat: |-
+      L'ICEH d'un territori se situa en 115. Què es pot concloure directament?
+    opcions:
+      - |-
+        El 15% dels establiments preveu millorar.
+      - |-
+        El saldo d'expectatives és de +15 punts percentuals.
+      - |-
+        L'índex de confiança és superior al nivell del seu període base.
+      - |-
+        La producció augmentarà un 15% durant el trimestre següent.
+    correcta: C
+    explicacio: |-
+      L'ICEH és un índex referenciat a un període base igual a 100. Un valor de 115 indica un nivell superior al del període base. No equival a un saldo de +15 punts ni a una previsió de creixement de la producció.
+    revisio: pendent
+
+  - id: E48-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Deflació de les vendes
+    origen: |-
+      apunts: q:especifica48-deflacio
+    enunciat: |-
+      Les vendes monetàries d'un sector augmenten un 12% i un índex de preus adequat per deflactar-les augmenta un 5%. En aquest exemple simplificat, quin és el creixement en volum?
+    opcions:
+      - |-
+        17%.
+      - |-
+        Aproximadament 6,67%.
+      - |-
+        Exactament 7%.
+      - |-
+        Aproximadament 11,43%.
+    correcta: B
+    explicacio: |-
+      El creixement en volum s'obté dividint el factor de creixement nominal pel factor de creixement dels preus:
+
+      \[ g_{\mathrm{volum}} =\left(\frac{1,12}{1,05}-1\right)\cdot100 \approx6,67\%. \]
+
+      Restar \(12\%-5\%=7\%\) és una aproximació, no el resultat exacte.
+    revisio: pendent
+
+  - id: E48-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Tones-quilòmetre
+    origen: |-
+      apunts: q:especifica48-transport
+    enunciat: |-
+      Una empresa transporta 40 tones durant 150 km en un període. En el següent transporta les mateixes 40 tones durant 225 km. Què passa amb les tones-quilòmetre?
+    opcions:
+      - |-
+        Augmenten un 33,3%, de 6.000 a 8.000.
+      - |-
+        Augmenten un 50%, de 6.000 a 9.000.
+      - |-
+        Es mantenen perquè no canvia el pes transportat.
+      - |-
+        Augmenten un 50%, de 150 a 225.
+    correcta: B
+    explicacio: |-
+      Les tones-quilòmetre inicials són:
+
+      \[ 40\cdot150=6.000. \]
+
+      En el període següent:
+
+      \[ 40\cdot225=9.000. \]
+
+      La variació és:
+
+      \[ \left(\frac{9.000}{6.000}-1\right)\cdot100=50\%. \]
+
+      El pes transportat es manté, però augmenta la distància recorreguda.
+    revisio: pendent
+
+  - id: E48-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Saldo d'expectatives
+    origen: |-
+      apunts: q:especifica48-saldo
+    enunciat: |-
+      En una enquesta empresarial, el 30% dels establiments preveu una evolució favorable, el 50% estabilitat i el 20% una evolució desfavorable. Quin és el saldo?
+    opcions:
+      - |-
+        +50 punts percentuals.
+      - |-
+        +30 punts percentuals.
+      - |-
+        +20 punts percentuals.
+      - |-
+        +10 punts percentuals.
+    correcta: D
+    explicacio: |-
+      El saldo és la diferència entre els percentatges de respostes favorables i desfavorables:
+
+      \[ S=30-20=+10\text{ punts percentuals}. \]
+
+      Les respostes neutres formen part del denominador dels percentatges, però no entren directament en la resta.
+    revisio: pendent
+
+  - id: E48-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Preus i composició dels habitatges
+    origen: |-
+      apunts: q:especifica48-preushabitatge
+    enunciat: |-
+      El preu mitjà dels habitatges venuts augmenta un 10%. Durant el mateix període es venen proporcionalment més habitatges grans i situats en zones cares. Quina interpretació és adequada?
+    opcions:
+      - |-
+        La mitjana permet descartar que els preus d'habitatges comparables s'hagin mantingut.
+      - |-
+        La superfície dels habitatges és irrellevant si el preu s'expressa en euros.
+      - |-
+        L'augment de la mitjana pot reflectir parcialment un canvi de composició; cal un índex amb ajustos de característiques per estudiar millor l'evolució dels preus.
+      - |-
+        El preu de cada habitatge comparable ha augmentat un 10%.
+    correcta: C
+    explicacio: |-
+      La mitjana depèn dels preus i de les característiques dels habitatges venuts. Una proporció superior d'habitatges grans o situats en zones cares pot elevar-la sense que augmenti el preu d'habitatges comparables. Els ajustos de característiques busquen separar aquests efectes.
+    revisio: pendent
+
+  - id: E48-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Contractes de lloguer i parc
+    origen: |-
+      apunts: q:especifica48-lloguer
+    enunciat: |-
+      Una estadística registra 2.000 contractes de lloguer formalitzats durant un trimestre, amb una renda mitjana de 900 euros. Quina conclusió és correcta?
+    opcions:
+      - |-
+        El parc d'habitatges de lloguer ha augmentat en 2.000 unitats.
+      - |-
+        Les dades descriuen els contractes del període i no determinen, per si soles, el parc total ni la renda mitjana de tots els contractes vigents.
+      - |-
+        Hi ha exactament 2.000 habitatges de lloguer al territori.
+      - |-
+        Totes les llars arrendatàries paguen una mitjana de 900 euros.
+    correcta: B
+    explicacio: |-
+      Els contractes formalitzats durant el trimestre són un flux. El conjunt de contractes vigents és un estoc. Ni el nombre de nous contractes ni la seva renda mitjana determinen directament el parc total, el seu augment net o la renda mitjana de tots els lloguers vigents.
+    revisio: pendent

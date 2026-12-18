@@ -1,0 +1,227 @@
+# G10 · Organització de l'Administració de la Generalitat de Catalunya · importat de preguntes_general_1_12.tex
+tema: 10
+part: general
+bloc: G2
+titol: |-
+  Organització de l'Administració de la Generalitat de Catalunya
+preguntes:
+  - id: G10-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu10-creacio-organs
+    enunciat: |-
+      D'acord amb l'article 5 de la Llei 40/2015, quin dels requisits següents no és exigible necessàriament per crear un òrgan administratiu?
+    opcions:
+      - |-
+        Delimitar les seves funcions i competències.
+      - |-
+        Nomenar la persona que n'ha d'exercir la titularitat.
+      - |-
+        Determinar la seva dependència jeràrquica.
+      - |-
+        Dotar-lo dels crèdits necessaris per posar-lo en funcionament.
+    correcta: B
+    explicacio: |-
+      L'article 5.3 de la Llei 40/2015 exigeix determinar la integració i dependència jeràrquica de l'òrgan, delimitar-ne les funcions i competències i dotar-lo dels crèdits necessaris. El nomenament de la persona titular no constitueix un requisit per crear-lo.
+    revisio: pendent
+
+  - id: G10-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu10-organs-superiors
+    enunciat: |-
+      Quina de les figures següents té la consideració d'òrgan superior de l'Administració de la Generalitat?
+    opcions:
+      - |-
+        El delegat territorial del Govern.
+      - |-
+        El secretari general del Departament de la Presidència.
+      - |-
+        El secretari del Govern.
+      - |-
+        El conseller primer.
+    correcta: D
+    explicacio: |-
+      D'acord amb l'article 5.2 de la Llei 13/1989, són òrgans superiors el president de la Generalitat, el Govern, el conseller primer, el vicepresident i els consellers. Els secretaris generals, el secretari del Govern i els delegats territorials no tenen aquesta consideració.
+    revisio: pendent
+
+  - id: G10-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu10-nomenament-alts-carrecs
+    enunciat: |-
+      Quin dels alts càrrecs següents és nomenat i cessat pel president de la Generalitat, en lloc de ser-ho pel Govern?
+    opcions:
+      - |-
+        El secretari general del Departament de la Presidència.
+      - |-
+        El secretari del Govern.
+      - |-
+        El director de serveis del Departament de la Presidència.
+      - |-
+        Cap de les anteriors.
+    correcta: B
+    explicacio: |-
+      Amb caràcter general, els alts càrrecs són nomenats i cessats per decret del Govern, a proposta del president o del conseller competent. El secretari del Govern constitueix una excepció, ja que és nomenat i cessat pel president de la Generalitat.
+    revisio: pendent
+
+  - id: G10-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu10-secretaria-general
+    enunciat: |-
+      Quina de les funcions següents correspon al secretari general d'un departament, d'acord amb l'article 13 de la Llei 13/1989?
+    opcions:
+      - |-
+        Contractar el personal laboral i nomenar els funcionaris interins del departament.
+      - |-
+        Nomenar els directors generals del departament.
+      - |-
+        Exercir la potestat reglamentària pròpia del titular del departament.
+      - |-
+        Determinar l'àmbit de competències del departament.
+    correcta: A
+    explicacio: |-
+      L'article 13 de la Llei 13/1989 atribueix al secretari general la prefectura superior del personal del departament, la contractació del personal laboral i el nomenament dels funcionaris interins, sens perjudici de les competències reservades al conseller.
+    revisio: pendent
+
+  - id: G10-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu10-comissionats
+    enunciat: |-
+      Quina de les afirmacions següents sobre els comissionats de la Generalitat és correcta?
+    opcions:
+      - |-
+        Són òrgans superiors d'existència obligatòria en tots els departaments.
+      - |-
+        Tenen dret a assistir a totes les reunions del Govern sense necessitat de convocatòria específica.
+      - |-
+        Han d'estar adscrits necessàriament al Departament de la Presidència.
+      - |-
+        Poden ser nomenats pel Govern per a un àmbit d'actuació específic i han d'ésser adscrits a un departament.
+    correcta: D
+    explicacio: |-
+      Els comissionats són alts càrrecs d'existència optativa que el Govern pot nomenar per a un àmbit d'actuació específic. Han d'estar adscrits a un departament i només assisteixen a les reunions del Govern quan hi són convocats específicament.
+    revisio: pendent
+
+  - id: G10-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu10-estructura-departamental
+    enunciat: |-
+      Quina de les afirmacions següents sobre l'estructura dels departaments de la Generalitat és correcta?
+    opcions:
+      - |-
+        Tots els departaments poden disposar d'una secretaria general adjunta.
+      - |-
+        Les secretaries generals i les direccions generals són obligatòries, mentre que les secretaries sectorials i les direccions de serveis són optatives.
+      - |-
+        Les direccions de serveis són obligatòries i tenen rang de secretaria general.
+      - |-
+        Les secretaries sectorials són obligatòries i tenen rang de direcció general.
+    correcta: B
+    explicacio: |-
+      Les secretaries generals i les direccions generals són òrgans d'existència obligatòria. Les secretaries sectorials i les direccions de serveis són optatives i tenen rang de secretaria general i de direcció general, respectivament. La secretaria general adjunta només pot existir al Departament de la Presidència.
+    revisio: pendent
+
+  - id: G10-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu10-competencies-organitzatives
+    enunciat: |-
+      A quin òrgan correspon, respectivament, determinar el nombre de departaments de la Generalitat, crear una secció i nomenar-ne la persona titular, d'acord amb el règim general?
+    opcions:
+      - |-
+        Al president de la Generalitat, al Govern i al conseller.
+      - |-
+        Al president de la Generalitat, al conseller i al Govern.
+      - |-
+        Al Govern, al Govern i al secretari general.
+      - |-
+        Al Govern, al conseller i al secretari general.
+    correcta: A
+    explicacio: |-
+      El president de la Generalitat determina per decret el nombre, la denominació i les competències dels departaments. La creació d'òrgans fins al nivell de secció correspon al Govern, mentre que el nomenament dels titulars de les unitats administratives correspon, amb caràcter general, al conseller competent.
+    revisio: pendent
+
+  - id: G10-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu10-instruccions
+    enunciat: |-
+      Quina de les afirmacions següents sobre les circulars i les instruccions dels secretaris generals i dels directors generals és correcta?
+    opcions:
+      - |-
+        Constitueixen una manifestació de la potestat reglamentària quan es publiquen al DOGC.
+      - |-
+        Permeten dirigir l'activitat dels subordinats i no constitueixen una manifestació de la potestat reglamentària.
+      - |-
+        No poden ser publicades en cap diari oficial.
+      - |-
+        Només poden ser dictades amb autorització expressa del Govern.
+    correcta: B
+    explicacio: |-
+      Els secretaris generals i els directors generals poden dictar circulars i instruccions per dirigir l'activitat dels subordinats. Aquestes no constitueixen una manifestació de la potestat reglamentària, encara que es puguin publicar oficialment.
+    revisio: pendent
+
+  - id: G10-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu10-comissio-juridica
+    enunciat: |-
+      Quina de les afirmacions següents sobre la Comissió Jurídica Assessora és correcta?
+    opcions:
+      - |-
+        És l'alt òrgan consultiu del Govern, està integrada per quinze membres i el mandat dels membres electius és de sis anys, renovable una sola vegada.
+      - |-
+        És un òrgan actiu de l'Administració que exerceix funcions executives.
+      - |-
+        Està integrada per quinze membres elegits pel Parlament per majoria de tres cinquenes parts.
+      - |-
+        És l'alt òrgan consultiu del Parlament, està integrada per nou membres i el seu mandat no és renovable.
+    correcta: A
+    explicacio: |-
+      La Comissió Jurídica Assessora és l'alt òrgan consultiu del Govern, d'acord amb l'article 72.1 EAC. Està integrada per quinze membres, tretze juristes de reconegut prestigi i dos membres nats. El mandat dels membres electius és de sis anys, renovable una sola vegada.
+    revisio: pendent
+
+  - id: G10-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu10-delegats-territorials
+    enunciat: |-
+      Quin rang tenen els delegats territorials del Govern de la Generalitat?
+    opcions:
+      - |-
+        Rang de secretari general tant als efectes orgànics com de protocol.
+      - |-
+        Rang de secretari general als efectes de protocol i de director general als efectes orgànics.
+      - |-
+        Rang de director general tant als efectes orgànics com de protocol.
+      - |-
+        Rang de director general als efectes de protocol i de secretari general als efectes orgànics.
+    correcta: B
+    explicacio: |-
+      Els delegats territorials del Govern tenen rang de secretari general als efectes de protocol (art. 25 Llei 13/2008) i rang de director general als efectes orgànics (art. 2 Decret 223/2004). Són nomenats i cessats per decret del Govern.
+    revisio: pendent

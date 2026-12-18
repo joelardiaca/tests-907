@@ -1,0 +1,1381 @@
+# E07 · Error total d'enquesta · importat de preguntes_especific_01_16.tex
+tema: 7
+part: especific
+bloc: E1
+titol: |-
+  Error total d'enquesta
+preguntes:
+  - id: E07-001
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Classificació dels errors d'enquesta
+    origen: |-
+      apunts: q:especifica7-classificacio
+    enunciat: |-
+      Segons la classificació del temari, quin conjunt està format exclusivament per errors d'observació o mesura?
+    opcions:
+      - |-
+        Validesa, mesura i processament.
+      - |-
+        Cobertura, mostreig i no-resposta.
+      - |-
+        Mesura, cobertura i processament.
+      - |-
+        Validesa, mostreig i no-resposta.
+    correcta: A
+    explicacio: |-
+      Els errors de validesa, mesura i processament són errors d'observació. Els de cobertura, mostreig i no-resposta pertanyen als errors de representació.
+    revisio: revisada
+
+  - id: E07-002
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Validesa i fiabilitat
+    origen: |-
+      apunts: q:especifica7-validesa
+    enunciat: |-
+      Quina afirmació descriu correctament la relació entre validesa i fiabilitat d'un instrument de mesura?
+    opcions:
+      - |-
+        Una mesura poc vàlida ha de produir respostes molt variables.
+      - |-
+        Una fiabilitat elevada garanteix una validesa elevada.
+      - |-
+        La validesa i la fiabilitat expressen la mateixa propietat.
+      - |-
+        Un instrument pot ser fiable i tenir poca validesa.
+    correcta: D
+    explicacio: |-
+      La fiabilitat expressa la consistència de les mesures; la validesa, la seva adequació al concepte d'interès. Un instrument pot produir respostes estables i, alhora, representar inadequadament el concepte que es vol mesurar.
+    revisio: revisada
+
+  - id: E07-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Taxa de resposta i biaix de no-resposta
+    origen: |-
+      apunts: q:especifica7-noresposta
+    enunciat: |-
+      Pel que fa al biaix de no-resposta, quina afirmació és correcta?
+    opcions:
+      - |-
+        Una taxa de resposta superior al 70% garanteix un biaix negligible.
+      - |-
+        El biaix és proporcional a la taxa de no-resposta, sigui quina sigui la variable.
+      - |-
+        Amb la mateixa taxa de resposta, totes les variables tenen el mateix biaix.
+      - |-
+        La taxa de resposta, tota sola, no permet determinar el biaix.
+    correcta: D
+    explicacio: |-
+      La taxa de resposta no informa, per si sola, de les diferències entre responents i no-responents en la variable d'interès:
+
+      \[ \bar Y_R-\bar Y=(1-r)(\bar Y_R-\bar Y_{NR}). \]
+
+      Aquestes diferències varien segons la variable, i juntament amb els ajustos aplicats són determinants per valorar el biaix.
+    revisio: revisada
+
+  - id: E07-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Interpretació del marge d'error mostral
+    origen: |-
+      apunts: q:especifica7-marge
+    enunciat: |-
+      En una enquesta probabilística, què expressa el marge d'error mostral calculat correctament segons el disseny?
+    opcions:
+      - |-
+        La suma de tots els errors de cobertura, mesura i no-resposta.
+      - |-
+        El biaix introduït per una redacció inadequada del qüestionari.
+      - |-
+        La incertesa associada a la variació mostral, sota els supòsits utilitzats.
+      - |-
+        La desviació màxima possible de qualsevol resultat respecte del valor real.
+    correcta: C
+    explicacio: |-
+      El marge d'error mostral reflecteix la incertesa derivada del mostreig sota el disseny i els supòsits utilitzats. No incorpora automàticament els errors de cobertura, mesura, processament o no-resposta.
+    revisio: revisada
+
+  - id: E07-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Tècniques de correcció
+    origen: |-
+      apunts: q:especifica7-correccions
+    enunciat: |-
+      Quina correspondència entre tècniques i objectius és adequada?
+    opcions:
+      - |-
+        Depuració: substituir el treball de camp; imputació: garantir absència de biaix; calibratge: eliminar tots els errors.
+      - |-
+        Depuració: detectar incoherències; imputació: tractar valors absents; calibratge: ajustar pesos a totals coneguts.
+      - |-
+        Depuració: augmentar la mostra; imputació: ajustar pesos; calibratge: corregir la redacció de preguntes.
+      - |-
+        Depuració: ajustar pesos; imputació: corregir el marc; calibratge: substituir respostes absents.
+    correcta: B
+    explicacio: |-
+      La depuració detecta incoherències; la imputació tracta valors absents; i el calibratge ajusta els pesos perquè els totals ponderats de les variables auxiliars coincideixin amb totals poblacionals coneguts. Cap tècnica garanteix eliminar qualsevol biaix.
+    revisio: revisada
+
+  - id: E07-006
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Errors de mesura i processament
+    origen: |-
+      apunts: q:especifica7-mesura-processament
+    enunciat: |-
+      En una entrevista, algunes persones declaren haver votat perquè consideren que és la resposta socialment ben vista, tot i que no ho van fer. Després, un error del programa transforma algunes respostes «No» en «Sí».
+
+      Quins errors il·lustren, respectivament, aquests dos problemes?
+    opcions:
+      - |-
+        Error de mesura i error de processament.
+      - |-
+        Error de processament i error de mesura.
+      - |-
+        Error de cobertura i error de mostreig.
+      - |-
+        Error de no-resposta i error de validesa.
+    correcta: A
+    explicacio: |-
+      La desitjabilitat social altera la resposta declarada i introdueix un error de mesura. La recodificació incorrecta posterior és un error de processament.
+    revisio: revisada
+
+  - id: E07-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Millora de la cobertura
+    origen: |-
+      apunts: q:especifica7-cobertura
+    enunciat: |-
+      Una enquesta vol representar totes les persones adultes residents en un territori, però el marc només inclou les que tenen telèfon fix.
+
+      Quina actuació aborda més directament el problema descrit?
+    opcions:
+      - |-
+        Revisar el codi que transforma les respostes en variables.
+      - |-
+        Ampliar o combinar marcs per incloure també les persones sense telèfon fix.
+      - |-
+        Fer proves cognitives de la redacció del qüestionari.
+      - |-
+        Duplicar la mostra seleccionada del mateix marc de telèfons fixos.
+    correcta: B
+    explicacio: |-
+      El marc exclou les persones sense telèfon fix i produeix infracobertura. Ampliar o combinar marcs aborda aquesta exclusió. Augmentar la mostra dins del mateix marc no dona possibilitat de selecció a les persones que hi falten.
+    revisio: revisada
+
+  - id: E07-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Efecte de la no-resposta sobre una mitjana
+    origen: |-
+      apunts: q:especifica7-biaix
+    enunciat: |-
+      Es convida a respondre totes les 1.000 persones d'una població. Responen 600 i la seva mitjana en una variable és 50. Una comprovació externa permet saber que les 400 persones que no han respost tenen una mitjana de 40.
+
+      Si s'utilitza la mitjana dels responents sense ajustar, quant sobreestima la mitjana poblacional?
+    opcions:
+      - |-
+        4 unitats.
+      - |-
+        10 unitats.
+      - |-
+        0 unitats.
+      - |-
+        $-4$ unitats.
+    correcta: A
+    explicacio: |-
+      La mitjana poblacional és
+
+      \[ \bar Y =\frac{600\cdot50+400\cdot40}{1000} =46. \]
+
+      La mitjana dels responents sobreestima aquest valor en
+
+      \[ 50-46=4. \]
+
+      Convidar tota la població elimina el mostreig en aquest exemple, però no el problema de no-resposta.
+    revisio: revisada
+
+  - id: E07-009
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Comparació de dissenys mitjançant l'EQM
+    origen: |-
+      apunts: q:especifica7-eqm
+    enunciat: |-
+      Dos dissenys d'enquesta tenen el mateix cost i estimen el mateix paràmetre. El disseny $A$ té biaix 3 i error estàndard 2; el disseny $B$ té biaix 1 i error estàndard 3.
+
+      Quin disseny té menys error quadràtic mitjà (EQM) i quin és aquest valor?
+    opcions:
+      - |-
+        El disseny $B$, amb EQM igual a 4.
+      - |-
+        El disseny $A$, amb EQM igual a 5.
+      - |-
+        El disseny $B$, amb EQM igual a 10.
+      - |-
+        El disseny $A$, amb EQM igual a 13.
+    correcta: C
+    explicacio: |-
+      L'error estàndard és l'arrel quadrada de la variància. Per tant,
+
+      \[ \operatorname{EQM}_A=2^2+3^2=13, \qquad \operatorname{EQM}_B=3^2+1^2=10. \]
+
+      Amb el mateix cost, $B$ té menys EQM tot i tenir més error estàndard.
+    revisio: revisada
+
+  - id: E07-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Calibratge i mitjana ponderada
+    origen: |-
+      apunts: q:especifica7-calibratge
+    enunciat: |-
+      Una població té un 50% de persones del grup $A$ i un 50% del grup $B$. Entre els responents, $A$ representa el 25% i $B$ el 75%. Les mitjanes observades d'una variable són 20 en $A$ i 40 en $B$.
+
+      Es calibren els pesos perquè cada grup representi el 50%, sense alterar les mitjanes dins de cada grup. Quina és la mitjana ponderada resultant?
+    opcions:
+      - |-
+        35.
+      - |-
+        30.
+      - |-
+        20.
+      - |-
+        40.
+    correcta: B
+    explicacio: |-
+      Amb els pesos calibrats, els dos grups representen cadascun el 50%:
+
+      \[ \bar Y_{\mathrm{cal}} =0{,}50\cdot20+0{,}50\cdot40 =30. \]
+
+      Abans del calibratge, la mitjana era
+
+      \[ 0{,}25\cdot20+0{,}75\cdot40=35. \]
+
+      L'ajust corregeix la composició per grup, però no garanteix corregir diferències entre responents i no-responents dins de cada grup.
+    revisio: revisada
+
+  - id: E07-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte d'error total d'enquesta
+    enunciat: |-
+      Quin és l'abast del marc de l'error total d'enquesta?
+    opcions:
+      - |-
+        Només l'error derivat d'observar una mostra en lloc de tota la població.
+      - |-
+        Les desviacions originades en el disseny, la recollida, el processament i l'anàlisi de les dades.
+      - |-
+        Només els errors comesos pels entrevistadors durant el treball de camp.
+      - |-
+        Només els errors de cobertura del marc mostral.
+    correcta: B
+    explicacio: |-
+      L'error total d'enquesta comprèn les desviacions que poden separar una estimació del valor poblacional d'interès, originades en el disseny, la recollida, el processament i l'anàlisi de les dades.
+
+      Aquest marc examina tot el procés de producció estadística, no només el mostreig.
+    referencia: |-
+      Validesa, fiabilitat, costos i qualitat
+    revisio: revisada
+
+  - id: E07-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Branca de la representació
+    enunciat: |-
+      En el marc de Groves i col·laboradors, quins errors corresponen a la branca de la representació?
+    opcions:
+      - |-
+        Validesa, mesura i processament.
+      - |-
+        Validesa, cobertura, mostreig i processament.
+      - |-
+        Mesura, no-resposta i processament.
+      - |-
+        Cobertura, mostreig, no-resposta i ajust.
+    correcta: D
+    explicacio: |-
+      La branca de la representació va de la població objectiu a l'estimació ponderada: població objectiu → marc (cobertura), marc → mostra (mostreig), mostra → responents (no-resposta) i responents → estimació ponderada (ajust).
+
+      La validesa, la mesura i el processament formen la branca de la mesura.
+    referencia: |-
+      El cicle de l'enquesta en dues branques
+    revisio: revisada
+
+  - id: E07-013
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Biaix i error quadràtic mitjà
+    enunciat: |-
+      Per a un estimador $\hat\theta$ d'un paràmetre $\theta$, quina expressió és correcta?
+    opcions:
+      - |-
+        $\operatorname{EQM}(\hat\theta)=\operatorname{Var}(\hat\theta)+\operatorname{Biaix}(\hat\theta)^2$, amb $\operatorname{Biaix}(\hat\theta)=E(\hat\theta)-\theta$.
+      - |-
+        $\operatorname{EQM}(\hat\theta)=\operatorname{Var}(\hat\theta)+\operatorname{Biaix}(\hat\theta)$, amb $\operatorname{Biaix}(\hat\theta)=E(\hat\theta)-\theta$.
+      - |-
+        $\operatorname{EQM}(\hat\theta)=\operatorname{Var}(\hat\theta)-\operatorname{Biaix}(\hat\theta)^2$, amb $\operatorname{Biaix}(\hat\theta)=\theta-E(\hat\theta)$.
+      - |-
+        $\operatorname{EQM}(\hat\theta)=\sqrt{\operatorname{Var}(\hat\theta)}+\operatorname{Biaix}(\hat\theta)^2$, amb $\operatorname{Biaix}(\hat\theta)=\hat\theta-\theta$.
+    correcta: A
+    explicacio: |-
+      El biaix és la diferència entre l'esperança de l'estimador i el paràmetre, $E(\hat\theta)-\theta$. L'error quadràtic mitjà combina variància i biaix:
+
+      \[ \operatorname{EQM}(\hat\theta)=E\bigl[(\hat\theta-\theta)^2\bigr]=\operatorname{Var}(\hat\theta)+\operatorname{Biaix}(\hat\theta)^2. \]
+
+      El biaix entra al quadrat, i la variància (no pas l'error estàndard) s'hi suma.
+    referencia: |-
+      Validesa, fiabilitat, costos i qualitat
+    revisio: revisada
+
+  - id: E07-014
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Precisió i biaix
+    enunciat: |-
+      Una enquesta publica una estimació amb un error estàndard molt petit. Què se'n pot concloure?
+    opcions:
+      - |-
+        Que l'estimació és necessàriament propera al valor poblacional.
+      - |-
+        Que l'enquesta no té errors de cobertura ni de no-resposta.
+      - |-
+        Que l'estimació és precisa, però pot estar esbiaixada.
+      - |-
+        Que el biaix és, com a màxim, igual a l'error estàndard.
+    correcta: C
+    explicacio: |-
+      La precisió es relaciona amb la variància de l'estimador. Un estimador molt precís pot ser esbiaixat; per tant, un error estàndard petit no garanteix una estimació propera al valor real.
+
+      L'error estàndard no informa sobre els errors de cobertura, no-resposta o mesura, que poden generar biaix.
+    referencia: |-
+      Validesa, fiabilitat, costos i qualitat
+    revisio: revisada
+
+  - id: E07-015
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Naturalesa de l'error total
+    enunciat: |-
+      Quina afirmació sobre la composició de l'error total d'enquesta és correcta?
+    opcions:
+      - |-
+        És la suma de la variància mostral i dels biaixos de cada component.
+      - |-
+        Les fonts d'error no mostrals afecten el biaix, però no la variància.
+      - |-
+        És el mateix per a totes les variables i subgrups d'una mateixa enquesta.
+      - |-
+        Hi pot haver interaccions i compensacions entre les fonts d'error.
+    correcta: D
+    explicacio: |-
+      L'error total no és una suma simple de components independents: hi pot haver interaccions i compensacions.
+
+      Les fonts d'error poden contribuir al biaix, a la variància o a tots dos (per exemple, l'efecte entrevistador augmenta la variància), i una mateixa enquesta pot tenir errors diferents segons la variable, l'estimador o el subgrup analitzat.
+    referencia: |-
+      Validesa, fiabilitat, costos i qualitat
+    revisio: revisada
+
+  - id: E07-016
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Compromís entre costos i qualitat
+    enunciat: |-
+      Amb recursos limitats, quina afirmació sobre el compromís entre costos i qualitat és correcta?
+    opcions:
+      - |-
+        Augmentar la mostra és l'opció preferible, perquè redueix la variància i el biaix de no-resposta.
+      - |-
+        Incorporar un altre mode de recollida pot millorar la cobertura o la resposta, però introduir diferències de mesura.
+      - |-
+        Dedicar pressupost a entrevistes cognitives redueix sobretot la variància mostral.
+      - |-
+        L'objectiu és minimitzar l'error estàndard, encara que augmentin altres errors.
+    correcta: B
+    explicacio: |-
+      Un mode addicional pot recuperar unitats mal representades i, alhora, introduir efectes de mode que cal avaluar.
+
+      Augmentar la mostra pot reduir la variància mostral sense corregir el biaix de no-resposta, i les entrevistes cognitives milloren la mesura, no la variància mostral. L'opció preferible depèn de quina font d'error condiciona més el resultat: l'objectiu és reduir l'error rellevant per a les inferències amb els recursos disponibles.
+    referencia: |-
+      Validesa, fiabilitat, costos i qualitat
+    revisio: revisada
+
+  - id: E07-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Error d'ajust
+    enunciat: |-
+      En el marc de Groves i col·laboradors, què recull l'error d'ajust?
+    opcions:
+      - |-
+        Els efectes de pesos i calibratges inadequats, en passar dels responents a l'estimació ponderada.
+      - |-
+        Les diferències entre el concepte d'interès i la mesura.
+      - |-
+        Les unitats de la població objectiu que no figuren al marc.
+      - |-
+        Els errors de codificació i d'entrada de dades.
+    correcta: A
+    explicacio: |-
+      L'ajust és el darrer pas de la branca de la representació: responents → estimació ponderada. L'error d'ajust recull els efectes de pesos i calibratges inadequats.
+
+      La distància entre concepte i mesura és l'error de validesa; les unitats que falten al marc, l'error de cobertura; i els errors de codificació i entrada, l'error de processament.
+    referencia: |-
+      El cicle de l'enquesta en dues branques
+    revisio: revisada
+
+  - id: E07-018
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Error de validesa i error de mesura
+    enunciat: |-
+      Quina afirmació distingeix correctament l'error de validesa de l'error de mesura?
+    opcions:
+      - |-
+        La validesa és la distància entre la resposta i el valor real; la mesura, entre el concepte i la pregunta.
+      - |-
+        La validesa és la distància entre el concepte i la pregunta; la mesura, entre la resposta i el valor codificat.
+      - |-
+        La validesa és la distància entre el concepte i la pregunta; la mesura, entre el valor que es pretén registrar i la resposta.
+      - |-
+        La validesa és la distància entre la població objectiu i el marc; la mesura, entre la resposta i el valor real.
+    correcta: C
+    explicacio: |-
+      L'error de validesa és la discrepància entre el concepte d'interès i la seva operacionalització. L'error de mesura és la discrepància entre el valor de la característica que es pretén registrar i la resposta obtinguda.
+
+      La distància entre la resposta i el valor codificat és error de processament, i la distància entre la població objectiu i el marc, error de cobertura. L'error de mesura pot tenir components sistemàtics i variables.
+    referencia: |-
+      Errors d'observació: validesa, mesura i processament
+    revisio: revisada
+
+  - id: E07-019
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Control de l'error de processament
+    enunciat: |-
+      Quina mesura redueix el risc d'error de processament?
+    opcions:
+      - |-
+        Augmentar la mida de la mostra.
+      - |-
+        Aplicar controls de rang i coherència, revisar el codi i garantir la traçabilitat de les transformacions.
+      - |-
+        Ampliar el marc mostral amb un segon directori.
+      - |-
+        Modificar automàticament qualsevol dada aparentment incoherent.
+    correcta: B
+    explicacio: |-
+      L'error de processament s'introdueix en registrar, codificar, enllaçar, transformar o analitzar les dades. Els controls de rang i coherència, la revisió del codi i la traçabilitat de les transformacions en redueixen el risc.
+
+      Una dada aparentment incoherent no s'ha de modificar automàticament sense un criteri justificat. Augmentar la mostra i ampliar el marc actuen sobre altres errors.
+    referencia: |-
+      Error de processament
+    revisio: revisada
+
+  - id: E07-020
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efecte entrevistador
+    enunciat: |-
+      Amb un nombre total d'entrevistes fix, quina actuació redueix l'efecte entrevistador sobre la variància de les estimacions?
+    opcions:
+      - |-
+        Concentrar les entrevistes en menys entrevistadors, perquè cadascun adquireixi més experiència.
+      - |-
+        Augmentar la correlació intraclasse entre les respostes d'un mateix entrevistador.
+      - |-
+        Substituir les regles de depuració per imputació per la mitjana.
+      - |-
+        Repartir el treball entre més entrevistadors i estandarditzar-ne la feina.
+    correcta: D
+    explicacio: |-
+      Si cada entrevistador fa $m$ entrevistes i la correlació intraclasse és $\rho_{\mathrm{int}}$, la variància s'infla aproximadament pel factor $1+\rho_{\mathrm{int}}(m-1)$.
+
+      Repartir el treball entre més entrevistadors redueix $m$, i estandarditzar la feina redueix $\rho_{\mathrm{int}}$. Concentrar les entrevistes augmenta $m$ i, per tant, l'efecte. La formació, la supervisió i les proves pilot també ajuden a detectar-lo i reduir-lo.
+    referencia: |-
+      Efecte entrevistador
+    revisio: revisada
+
+  - id: E07-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tipus d'error de cobertura
+    enunciat: |-
+      Quina correspondència sobre els errors de cobertura és correcta?
+    opcions:
+      - |-
+        Infracobertura: el marc exclou unitats de la població objectiu; sobrecobertura: el marc inclou unitats inelegibles.
+      - |-
+        Infracobertura: el marc inclou unitats inelegibles; sobrecobertura: el marc exclou unitats de la població objectiu.
+      - |-
+        Infracobertura: unitats seleccionades que no responen; sobrecobertura: unitats que responen dues vegades.
+      - |-
+        Infracobertura: preguntes sense resposta; sobrecobertura: preguntes amb més d'una resposta.
+    correcta: A
+    explicacio: |-
+      L'error de cobertura apareix quan el marc exclou unitats de la població objectiu (infracobertura), inclou unitats inelegibles (sobrecobertura) o conté duplicacions.
+
+      Les unitats seleccionades que no responen i les preguntes sense resposta són casos de no-resposta, d'unitat i d'ítem respectivament.
+    referencia: |-
+      Error de cobertura
+    revisio: revisada
+
+  - id: E07-022
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Intervals de confiança i biaix
+    enunciat: |-
+      Una enquesta calcula correctament, segons el disseny, un interval de confiança del 95% per a una proporció. L'enquesta té un biaix de no-resposta no corregit. Quina afirmació és correcta?
+    opcions:
+      - |-
+        L'interval conté el valor poblacional amb una probabilitat del 95%, perquè el disseny és probabilístic.
+      - |-
+        El biaix queda inclòs a l'interval, perquè l'error estàndard s'estima a partir dels responents.
+      - |-
+        La cobertura nominal del 95% pot no mantenir-se respecte del valor poblacional.
+      - |-
+        L'interval s'ha d'interpretar com el rang de valors en què es troba el 95% de les respostes individuals.
+    correcta: C
+    explicacio: |-
+      El marge d'error mostral i els intervals de confiança no incorporen automàticament les altres fonts d'error. Una cobertura nominal del 95% pot no mantenir-se respecte del valor poblacional si hi ha biaixos no considerats.
+
+      L'error estàndard reflecteix la variabilitat mostral, no la diferència sistemàtica entre responents i no-responents.
+    referencia: |-
+      Error de mostreig
+    revisio: revisada
+
+  - id: E07-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      No-resposta d'unitat i d'ítem
+    enunciat: |-
+      Què és la no-resposta d'ítem?
+    opcions:
+      - |-
+        La impossibilitat d'obtenir cap informació d'una unitat seleccionada.
+      - |-
+        La manca de resposta a preguntes concretes d'una unitat que sí que participa.
+      - |-
+        La presència al marc d'unitats que no pertanyen a la població objectiu.
+      - |-
+        L'assignació d'un codi erroni a una resposta oberta.
+    correcta: B
+    explicacio: |-
+      La no-resposta d'ítem es produeix quan falten respostes a preguntes concretes. La no-resposta d'unitat, quan no s'obté la informació de la unitat seleccionada.
+
+      Les unitats inelegibles al marc són sobrecobertura, i la codificació errònia és un error de processament.
+    referencia: |-
+      Error de no-resposta
+    revisio: revisada
+
+  - id: E07-024
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Depuració selectiva
+    enunciat: |-
+      En què consisteix la depuració selectiva?
+    opcions:
+      - |-
+        En revisar manualment tots els registres, un per un.
+      - |-
+        En eliminar els registres que incompleixen alguna regla d'edició.
+      - |-
+        En revisar només els agregats, sense tornar mai als registres individuals.
+      - |-
+        En concentrar la revisió manual en els registres amb més impacte sobre les estimacions.
+    correcta: D
+    explicacio: |-
+      La depuració selectiva concentra la revisió manual en els registres amb més impacte sobre les estimacions, en lloc de revisar-los tots.
+
+      La microdepuració revisa registres individuals, i la macrodepuració revisa agregats i distribucions i torna als registres que causen les anomalies.
+    referencia: |-
+      Depuració
+    revisio: revisada
+
+  - id: E07-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Principi de Fellegi–Holt
+    enunciat: |-
+      Què proposa el principi de Fellegi–Holt quan un registre incompleix regles d'edició?
+    opcions:
+      - |-
+        Modificar el mínim nombre de variables necessari perquè el registre compleixi totes les regles.
+      - |-
+        Eliminar el registre i substituir-lo per un donant semblant.
+      - |-
+        Modificar totes les variables que intervenen en alguna regla incomplerta.
+      - |-
+        Imputar per la mitjana totes les variables del registre.
+    correcta: A
+    explicacio: |-
+      Quan un registre incompleix regles, el principi de Fellegi–Holt proposa modificar el mínim nombre de variables necessari perquè el registre les compleixi totes.
+
+      Depurar en excés també és un error: pot eliminar variació real i consumir recursos sense millorar la qualitat.
+    referencia: |-
+      Depuració
+    revisio: revisada
+
+  - id: E07-026
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Macrodepuració
+    enunciat: |-
+      Quina descripció correspon a la macrodepuració?
+    opcions:
+      - |-
+        Revisa cada registre individual aplicant-hi regles de rang i de coherència.
+      - |-
+        Substitueix els valors absents per valors de donants semblants.
+      - |-
+        Revisa agregats i distribucions i torna als registres que causen les anomalies.
+      - |-
+        Ajusta els pesos perquè els totals ponderats coincideixin amb totals coneguts.
+    correcta: C
+    explicacio: |-
+      La macrodepuració revisa agregats i distribucions, com una variació inesperada respecte del període anterior, i torna als registres que la causen.
+
+      La revisió de registres individuals és microdepuració, la substitució per valors de donants és imputació (hot-deck) i l'ajust de pesos a totals coneguts és calibratge.
+    referencia: |-
+      Depuració
+    revisio: revisada
+
+  - id: E07-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Imputació múltiple
+    enunciat: |-
+      Quin avantatge té la imputació múltiple respecte d'imputar un únic valor per a cada absència?
+    opcions:
+      - |-
+        Garanteix l'absència de biaix, sigui quin sigui el motiu de les absències.
+      - |-
+        La variabilitat entre els fitxers completats incorpora la incertesa de la imputació en els resultats.
+      - |-
+        Evita haver d'identificar els valors imputats al fitxer.
+      - |-
+        Permet tractar els valors imputats com si fossin observats sense error.
+    correcta: B
+    explicacio: |-
+      La imputació múltiple genera diversos valors plausibles per a cada absència, analitza cada fitxer completat i combina els resultats. La variabilitat entre fitxers incorpora la incertesa de la imputació (regles de Rubin).
+
+      Cap mètode garanteix absència de biaix, perquè tots depenen de supòsits sobre per què falten les dades. Els valors imputats s'han de poder identificar, i tractar-los com si fossin observats sense error pot infraestimar la incertesa.
+    referencia: |-
+      Imputació
+    revisio: revisada
+
+  - id: E07-028
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Bones pràctiques d'imputació
+    enunciat: |-
+      Quina pràctica és adequada en imputar valors absents?
+    opcions:
+      - |-
+        Identificar els valors imputats al fitxer i tenir en compte la imputació en el càlcul de variàncies.
+      - |-
+        Tractar els valors imputats com a observats, perquè així s'eviten distorsions.
+      - |-
+        Triar el mètode amb la garantia que no introdueix biaix.
+      - |-
+        Esborrar del fitxer la marca que indica quins valors s'han imputat.
+    correcta: A
+    explicacio: |-
+      Els valors imputats s'han de poder identificar al fitxer, i el càlcul de variàncies ha de considerar la imputació. Tractar-los com si fossin observats sense error pot infraestimar la incertesa.
+
+      Cap mètode garanteix absència de biaix: tots depenen de supòsits sobre per què falten les dades.
+    referencia: |-
+      Imputació
+    revisio: revisada
+
+  - id: E07-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pesos desiguals
+    enunciat: |-
+      Una enquesta té pesos molt desiguals després dels ajustos. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Els pesos molt desiguals poden augmentar la variància; limitar-los la redueix sense cap cost en biaix.
+      - |-
+        Els pesos molt desiguals redueixen la variància, perquè corregeixen la no-resposta.
+      - |-
+        Els pesos molt desiguals afecten el biaix, però no la variància de les estimacions.
+      - |-
+        Els pesos molt desiguals poden augmentar la variància; limitar-los pot reduir-la, però introduir biaix.
+    correcta: D
+    explicacio: |-
+      Els pesos molt desiguals poden augmentar la variància. Limitar-los (retallar els extrems) pot reduir-la, però també introduir biaix: és un compromís.
+
+      Per això cal avaluar les correccions conjuntament i documentar els supòsits, els indicadors de qualitat i les limitacions.
+    referencia: |-
+      Ponderació
+    revisio: revisada
+
+  - id: E07-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Eficàcia dels ajustos de ponderació
+    enunciat: |-
+      De què depèn l'eficàcia dels ajustos de ponderació?
+    opcions:
+      - |-
+        De la mida de la mostra i del nombre de variables de calibratge utilitzades.
+      - |-
+        Del nombre d'iteracions del procediment de calibratge.
+      - |-
+        De la qualitat de la informació auxiliar i de la seva relació amb la selecció, la resposta i les variables.
+      - |-
+        Que els totals ponderats igualin els marginals coneguts, cosa que corregeix les diferències.
+    correcta: C
+    explicacio: |-
+      L'eficàcia dels ajustos depèn de la qualitat de la informació auxiliar i de la seva relació amb la selecció, la resposta i les variables estudiades. Més variables de calibratge no impliquen un ajust millor.
+
+      Igualar marginals coneguts no garanteix corregir totes les diferències dins dels grups, ni els errors de mesura.
+    referencia: |-
+      Ponderació
+    revisio: revisada
+
+  - id: E07-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Identificació d'un error de validesa
+    enunciat: |-
+      Un estudi vol mesurar la confiança general de la ciutadania en l'Administració, però només pregunta per la satisfacció amb un servei concret. Les respostes són molt estables en repeticions de l'enquesta.
+
+      Quin problema presenta principalment aquesta mesura?
+    opcions:
+      - |-
+        Un error de validesa.
+      - |-
+        Un error de mostreig.
+      - |-
+        Un error de cobertura.
+      - |-
+        Un error de processament.
+    correcta: A
+    explicacio: |-
+      La pregunta pot produir respostes molt estables (fiabilitat), però no mesura adequadament la confiança general en l'Administració. La distància entre l'indicador i el concepte és un error de validesa.
+
+      L'estabilitat no resol aquesta distància.
+    referencia: |-
+      Fiabilitat, validesa i decisions de disseny
+    revisio: revisada
+
+  - id: E07-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Identificació de sobrecobertura
+    enunciat: |-
+      Una enquesta adreçada a la població resident utilitza un directori que encara inclou persones que ja han emigrat. Quin error de cobertura il·lustra aquesta situació?
+    opcions:
+      - |-
+        Infracobertura.
+      - |-
+        No-resposta d'ítem.
+      - |-
+        Sobrecobertura.
+      - |-
+        Error de validesa.
+    correcta: C
+    explicacio: |-
+      El marc inclou unitats inelegibles, que no pertanyen a la població objectiu: és sobrecobertura.
+
+      La infracobertura seria l'exclusió del marc d'unitats que sí que pertanyen a la població objectiu.
+    referencia: |-
+      Error de cobertura
+    revisio: revisada
+
+  - id: E07-033
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      No contacte i no-resposta
+    enunciat: |-
+      Una llar figura al marc i ha estat seleccionada. Després de diversos intents en horaris diferents, no s'aconsegueix contactar-hi.
+
+      Com es classifica habitualment aquest cas?
+    opcions:
+      - |-
+        Com a infracobertura.
+      - |-
+        Com a no-resposta d'unitat.
+      - |-
+        Com a no-resposta d'ítem.
+      - |-
+        Com a error de mostreig.
+    correcta: B
+    explicacio: |-
+      Una unitat que figura al marc, ha estat seleccionada i no s'aconsegueix contactar constitueix habitualment un cas de no-resposta, no d'infracobertura.
+
+      Com que no s'obté cap informació de la unitat, és no-resposta d'unitat, no d'ítem.
+    referencia: |-
+      Error de cobertura
+    revisio: revisada
+
+  - id: E07-034
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Regles d'edició
+    enunciat: |-
+      En una enquesta de pressupostos, la depuració comprova que la suma de les partides de despesa d'una llar sigui igual a la despesa total declarada.
+
+      Quin tipus de regla d'edició s'aplica?
+    opcions:
+      - |-
+        Una regla de rang.
+      - |-
+        Una regla de coherència.
+      - |-
+        Una regla de ponderació.
+      - |-
+        Una regla d'equilibri.
+    correcta: D
+    explicacio: |-
+      Les regles d'equilibri exigeixen que les parts sumin el total.
+
+      Una regla de rang limita els valors possibles (edat entre 0 i 110), i una de coherència relaciona variables (una persona de 10 anys no pot estar casada).
+    referencia: |-
+      Depuració
+    revisio: revisada
+
+  - id: E07-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Factor d'inflació per efecte entrevistador
+    enunciat: |-
+      Cada entrevistador fa 41 entrevistes i la correlació intraclasse de les respostes d'un mateix entrevistador és $\rho_{\mathrm{int}}=0{,}01$.
+
+      Per quin factor s'infla aproximadament la variància?
+    opcions:
+      - |-
+        1,01.
+      - |-
+        1,41.
+      - |-
+        1,40.
+      - |-
+        0,41.
+    correcta: C
+    explicacio: |-
+      El factor d'inflació és
+
+      \[ 1+\rho_{\mathrm{int}}(m-1)=1+0{,}01\cdot40=1{,}40. \]
+
+      La variància augmenta un 40%. Una correlació petita pot tenir un efecte gran si cada entrevistador fa moltes entrevistes.
+    referencia: |-
+      Efecte entrevistador
+    revisio: revisada
+
+  - id: E07-036
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pes del biaix en l'EQM
+    enunciat: |-
+      Una enquesta estima una proporció amb un error estàndard de 0,5 punts percentuals. Una avaluació posterior indica que l'estimació té un biaix de cobertura de $+4$ punts.
+
+      Quin percentatge aproximat de l'error quadràtic mitjà es deu al biaix?
+    opcions:
+      - |-
+        98%.
+      - |-
+        89%.
+      - |-
+        50%.
+      - |-
+        2%.
+    correcta: A
+    explicacio: |-
+      En punts percentuals al quadrat,
+
+      \[ \operatorname{EQM}=0{,}5^2+4^2=0{,}25+16=16{,}25, \qquad \frac{16}{16{,}25}\approx0{,}98. \]
+
+      El biaix explica aproximadament el 98% de l'EQM. L'opció del 89% compara erròniament l'error estàndard i el biaix sense elevar-los al quadrat ($4/4{,}5$). Un error estàndard petit no garanteix una estimació propera al valor real.
+    referencia: |-
+      Validesa, fiabilitat, costos i qualitat
+    revisio: revisada
+
+  - id: E07-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Desviació per no-resposta
+    enunciat: |-
+      En una població, el 80% de les unitats responen. La mitjana d'una variable és 30 entre els responents i 20 entre els no-responents.
+
+      Quina és la desviació de la mitjana dels responents respecte de la mitjana poblacional?
+    opcions:
+      - |-
+        $-2$.
+      - |-
+        $+2$.
+      - |-
+        $+8$.
+      - |-
+        $+10$.
+    correcta: B
+    explicacio: |-
+      Amb la identitat del temari,
+
+      \[ \bar Y_R-\bar Y=(1-r)(\bar Y_R-\bar Y_{NR})=0{,}2\cdot(30-20)=2. \]
+
+      Comprovació: $\bar Y=0{,}8\cdot30+0{,}2\cdot20=28$, i $30-28=2$. La mitjana dels responents sobreestima la poblacional en 2 unitats.
+    referencia: |-
+      Error de no-resposta
+    revisio: revisada
+
+  - id: E07-038
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Taxa de resposta i magnitud del biaix
+    enunciat: |-
+      A l'enquesta $A$ respon el 90% i la diferència entre les mitjanes de responents i no-responents és de 50 unitats. A l'enquesta $B$ respon el 40% i aquesta diferència és de 5 unitats.
+
+      Quina conclusió és correcta sobre la desviació de la mitjana dels responents?
+    opcions:
+      - |-
+        L'enquesta $B$ té més desviació, perquè té una taxa de resposta més baixa.
+      - |-
+        Les dues enquestes tenen la mateixa desviació, de 5 unitats.
+      - |-
+        L'enquesta $A$ no té desviació, perquè la taxa de resposta supera el 80%.
+      - |-
+        L'enquesta $A$ té més desviació (5 unitats) que la $B$ (3 unitats).
+    correcta: D
+    explicacio: |-
+      Amb $\bar Y_R-\bar Y=(1-r)(\bar Y_R-\bar Y_{NR})$:
+
+      \[ A:\ 0{,}10\cdot50=5, \qquad B:\ 0{,}60\cdot5=3. \]
+
+      Malgrat la taxa de resposta més alta, l'enquesta $A$ té més desviació. La taxa de resposta no determina, tota sola, el biaix: també hi intervé la diferència entre responents i no-responents.
+    referencia: |-
+      Error de no-resposta
+    revisio: revisada
+
+  - id: E07-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comparació d'estimadors per l'EQM
+    enunciat: |-
+      L'estimador $T_1$ és no esbiaixat i té error estàndard 5. L'estimador $T_2$ té biaix 2 i error estàndard 4.
+
+      Quin té menys error quadràtic mitjà?
+    opcions:
+      - |-
+        $T_2$, amb EQM 20 davant de 25.
+      - |-
+        $T_1$, perquè no té biaix.
+      - |-
+        $T_2$, amb EQM 6 davant de 5.
+      - |-
+        Tots dos tenen el mateix EQM.
+    correcta: A
+    explicacio: |-
+      \[ \operatorname{EQM}(T_1)=5^2+0^2=25, \qquad \operatorname{EQM}(T_2)=4^2+2^2=20. \]
+
+      L'estimador esbiaixat té menys EQM perquè la seva menor variància compensa el biaix. L'opció «6 davant de 5» suma errors estàndard i biaixos sense elevar-los al quadrat.
+    referencia: |-
+      Validesa, fiabilitat, costos i qualitat
+    revisio: revisada
+
+  - id: E07-040
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Error estàndard a partir de l'EQM
+    enunciat: |-
+      Un estimador té error quadràtic mitjà 29 i biaix 2. Quin és el seu error estàndard?
+    opcions:
+      - |-
+        25.
+      - |-
+        27.
+      - |-
+        5.
+      - |-
+        5,2.
+    correcta: C
+    explicacio: |-
+      De $\operatorname{EQM}=\operatorname{Var}+\operatorname{Biaix}^2$:
+
+      \[ \operatorname{Var}=29-2^2=25, \qquad \text{error estàndard}=\sqrt{25}=5. \]
+
+      25 és la variància, no l'error estàndard. Les opcions 27 i 5,2 ($\approx\sqrt{27}$) resten el biaix sense elevar-lo al quadrat.
+    referencia: |-
+      Validesa, fiabilitat, costos i qualitat
+    revisio: revisada
+
+  - id: E07-041
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Pes de disseny
+    enunciat: |-
+      Una unitat té una probabilitat d'inclusió $\pi_i=0{,}02$. Quin és el seu pes de disseny?
+    opcions:
+      - |-
+        0,02.
+      - |-
+        50.
+      - |-
+        2.
+      - |-
+        0,98.
+    correcta: B
+    explicacio: |-
+      El pes de disseny és l'invers de la probabilitat d'inclusió:
+
+      \[ d_i=\frac{1}{\pi_i}=\frac{1}{0{,}02}=50. \]
+
+      Cada unitat de la mostra representa 50 unitats de la població.
+    referencia: |-
+      Ponderació
+    revisio: revisada
+
+  - id: E07-042
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Pesos de postestratificació
+    enunciat: |-
+      Una població té 6.000 dones i 4.000 homes. Responen 40 dones i 60 homes. Es postestratifica per sexe perquè els totals ponderats coincideixin amb els poblacionals.
+
+      Quin pes rep cada dona i cada home responent?
+    opcions:
+      - |-
+        100 per a totes les persones.
+      - |-
+        66,7 per a cada dona i 150 per a cada home.
+      - |-
+        60 per a cada dona i 40 per a cada home.
+      - |-
+        150 per a cada dona i 66,7 per a cada home.
+    correcta: D
+    explicacio: |-
+      Cada postestrat rep un pes igual al total poblacional dividit pel nombre de responents:
+
+      \[ \frac{6000}{40}=150, \qquad \frac{4000}{60}\approx66{,}7. \]
+
+      Comprovació: $40\cdot150+60\cdot66{,}7\approx10000$. Les dones, infrarepresentades entre els responents, reben més pes.
+    referencia: |-
+      Ponderació
+    revisio: revisada
+
+  - id: E07-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Imputació per la mitjana i variabilitat
+    enunciat: |-
+      Una variable té quatre valors observats: 40, 45, 55 i 60. Hi ha dos valors absents, que s'imputen amb la mitjana dels observats.
+
+      Quina és la variància mostral (amb divisor $n-1$) del fitxer complet?
+    opcions:
+      - |-
+        50.
+      - |-
+        83,3.
+      - |-
+        62,5.
+      - |-
+        0.
+    correcta: A
+    explicacio: |-
+      La mitjana observada és 50 i la suma de quadrats de desviacions és $100+25+25+100=250$. La variància observada és $250/3\approx83{,}3$.
+
+      Els dos valors imputats (50) no afegeixen desviacions, però sí observacions:
+
+      \[ s^2=\frac{250}{6-1}=50. \]
+
+      La mitjana no canvia, però la variabilitat es redueix artificialment. Per això la imputació per la mitjana, tot i ser senzilla, distorsiona la variància i les relacions entre variables.
+    referencia: |-
+      Imputació
+    revisio: revisada
+
+  - id: E07-044
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mètodes d'imputació
+    enunciat: |-
+      En una enquesta, a una persona li falta l'ingrés. S'imputa copiant el valor d'una altra persona de la mateixa enquesta que pertany a la mateixa classe d'edat i sexe.
+
+      Quin mètode d'imputació s'ha aplicat?
+    opcions:
+      - |-
+        Imputació deductiva.
+      - |-
+        Imputació per la mitjana.
+      - |-
+        Hot-deck.
+      - |-
+        Imputació múltiple.
+    correcta: C
+    explicacio: |-
+      En l'hot-deck es copia el valor d'un donant semblant de la mateixa enquesta, per exemple dins de la mateixa classe d'edat i sexe.
+
+      La imputació deductiva dedueix el valor amb certesa d'altres respostes; la imputació múltiple genera diversos valors plausibles per a cada absència.
+    referencia: |-
+      Imputació
+    revisio: revisada
+
+  - id: E07-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Aplicació de Fellegi–Holt
+    enunciat: |-
+      Un fitxer té aquestes regles d'edició:
+
+      - R1: una persona menor de 16 anys no pot estar casada.
+      - R2: si la relació amb la persona de referència és «cònjuge», l'estat civil ha de ser «casat».
+
+      Un registre conté: edat 10, estat civil «casat», relació «cònjuge». Sense altra informació ni ponderacions de fiabilitat, quina modificació s'ajusta al principi de Fellegi–Holt?
+    opcions:
+      - |-
+        Canviar l'estat civil i la relació amb la persona de referència.
+      - |-
+        Canviar només l'edat.
+      - |-
+        Canviar les tres variables.
+      - |-
+        Canviar només l'estat civil.
+    correcta: B
+    explicacio: |-
+      El registre incompleix R1. Canviar només l'estat civil faria incomplir R2, perquè «cònjuge» exigeix «casat»; caldria canviar també la relació (dues variables).
+
+      Canviar només l'edat (a 16 o més) fa complir R1 i R2 alhora. El principi de Fellegi–Holt proposa modificar el mínim nombre de variables necessari perquè el registre compleixi totes les regles.
+    referencia: |-
+      Depuració
+    revisio: revisada
+
+  - id: E07-046
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Identificació de la macrodepuració
+    enunciat: |-
+      En revisar els resultats provisionals, l'equip detecta que la despesa mitjana d'una comarca ha augmentat un 60% respecte del període anterior. Busca quins registres expliquen aquesta variació i en revisa els valors.
+
+      Quin procediment de depuració s'ha aplicat?
+    opcions:
+      - |-
+        Imputació deductiva.
+      - |-
+        Microdepuració de tots els registres.
+      - |-
+        Calibratge.
+      - |-
+        Macrodepuració.
+    correcta: D
+    explicacio: |-
+      La macrodepuració revisa agregats i distribucions, com una variació inesperada respecte del període anterior, i torna als registres que la causen.
+
+      La microdepuració revisaria els registres individuals d'entrada, sense partir de l'anomalia de l'agregat.
+    referencia: |-
+      Depuració
+    revisio: revisada
+
+  - id: E07-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mode addicional de recollida
+    enunciat: |-
+      Una enquesta web té poca resposta entre les persones grans. S'hi afegeix un canal telefònic per a les persones que no responen per internet.
+
+      Quina valoració és més ajustada?
+    opcions:
+      - |-
+        Pot recuperar unitats mal representades, però pot introduir efectes de mode que cal avaluar.
+      - |-
+        Elimina el biaix de no-resposta, perquè augmenta la resposta entre les persones grans.
+      - |-
+        Només afecta la variància mostral, perquè augmenta el nombre de respostes.
+      - |-
+        No afecta la mesura, perquè el qüestionari és el mateix en tots dos canals.
+    correcta: A
+    explicacio: |-
+      Oferir un canal alternatiu pot recuperar unitats mal representades i, alhora, introduir efectes de mode que cal avaluar: una mateixa pregunta pot obtenir respostes diferents per web i per telèfon, encara que el qüestionari sigui el mateix.
+
+      Augmentar la taxa de resposta no garanteix reduir el biaix si els nous responents no milloren la representació de la variable d'interès.
+    referencia: |-
+      Validesa, fiabilitat, costos i qualitat
+    revisio: revisada
+
+  - id: E07-048
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Classificació d'un error d'ajust
+    enunciat: |-
+      Una enquesta calibra els pesos amb totals de població per edat de fa deu anys, que ja no reflecteixen l'estructura actual.
+
+      En el marc de les dues branques, quin error s'introdueix principalment?
+    opcions:
+      - |-
+        Error de validesa.
+      - |-
+        Error d'ajust.
+      - |-
+        Error de mesura.
+      - |-
+        Error de no-resposta d'ítem.
+    correcta: B
+    explicacio: |-
+      L'error d'ajust és el darrer pas de la branca de la representació (responents → estimació ponderada) i recull els efectes de pesos i calibratges inadequats.
+
+      L'eficàcia dels ajustos depèn de la qualitat de la informació auxiliar; uns totals desactualitzats en redueixen la qualitat.
+    referencia: |-
+      El cicle de l'enquesta en dues branques
+    revisio: revisada
+
+  - id: E07-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mitjana dels no-responents
+    enunciat: |-
+      En una població respon el 75% de les unitats, amb una mitjana de 60. Un registre administratiu permet saber que la mitjana poblacional és 57.
+
+      Quina és la mitjana dels no-responents?
+    opcions:
+      - |-
+        54.
+      - |-
+        45.
+      - |-
+        48.
+      - |-
+        57.
+    correcta: C
+    explicacio: |-
+      De $\bar Y=r\bar Y_R+(1-r)\bar Y_{NR}$:
+
+      \[ 57=0{,}75\cdot60+0{,}25\,\bar Y_{NR} \;\Rightarrow\; \bar Y_{NR}=\frac{57-45}{0{,}25}=48. \]
+
+      Comprovació amb la identitat: $\bar Y_R-\bar Y=0{,}25\cdot(60-48)=3=60-57$.
+    referencia: |-
+      Error de no-resposta
+    revisio: revisada
+
+  - id: E07-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Organització del treball de camp i efecte entrevistador
+    enunciat: |-
+      Cal fer 1.000 entrevistes i la correlació intraclasse per entrevistador és $\rho_{\mathrm{int}}=0{,}02$. Es comparen dues organitzacions: 20 entrevistadors amb 50 entrevistes cadascun, o 50 entrevistadors amb 20 entrevistes cadascun.
+
+      Quins són els factors aproximats d'inflació de la variància?
+    opcions:
+      - |-
+        2,00 i 1,40.
+      - |-
+        1,49 i 1,19.
+      - |-
+        1,98 en tots dos casos.
+      - |-
+        1,98 i 1,38.
+    correcta: D
+    explicacio: |-
+      Amb el factor $1+\rho_{\mathrm{int}}(m-1)$:
+
+      \[ m=50:\ 1+0{,}02\cdot49=1{,}98, \qquad m=20:\ 1+0{,}02\cdot19=1{,}38. \]
+
+      Amb el mateix nombre total d'entrevistes, repartir el treball entre més entrevistadors redueix l'efecte entrevistador. L'opció «2,00 i 1,40» oblida restar 1 a $m$.
+    referencia: |-
+      Efecte entrevistador
+    revisio: revisada

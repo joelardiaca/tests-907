@@ -1,0 +1,12 @@
+---
+title: "Temari"
+description: "Els 85 temes de l'oposició 907, agrupats per blocs, amb el nombre de preguntes de cada tema."
+toc: true
+toc-title: Blocs
+---
+
+Els noms dels blocs són els dels apunts. Sota el títol curt de cada tema hi ha el
+títol oficial del temari publicat al DOGC. Per fer un test d'un tema concret, ves a
+[Fes un test](test.qmd) i obre el bloc corresponent.
+
+{{< include _generat/temari.md >}}

@@ -1,0 +1,1345 @@
+# E10 · Informació geogràfica · importat de preguntes_especific_01_16.tex
+tema: 10
+part: especific
+bloc: E1
+titol: |-
+  Informació geogràfica
+preguntes:
+  - id: E10-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Projecció conforme
+    origen: |-
+      apunts: q:especifica10-conforme
+    enunciat: |-
+      Quina propietat conserva una projecció conforme?
+    opcions:
+      - |-
+        Les àrees de tots els territoris.
+      - |-
+        Les àrees i les distàncies simultàniament.
+      - |-
+        Les distàncies entre qualsevol parella de punts.
+      - |-
+        Els angles locals i les formes infinitesimals.
+    correcta: D
+    explicacio: |-
+      Una projecció conforme preserva els angles locals i les formes infinitesimals.
+
+      No garanteix conservar les àrees ni totes les distàncies. Les projeccions equivalents preserven la proporcionalitat de les àrees; les equidistants, determinades distàncies segons la seva definició.
+    revisio: revisada
+
+  - id: E10-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Coordenades UTM
+    origen: |-
+      apunts: q:especifica10-utm
+    enunciat: |-
+      Quina informació és necessària per interpretar adequadament unes coordenades UTM?
+    opcions:
+      - |-
+        El sistema geodèsic, el fus i l'hemisferi.
+      - |-
+        El fus i l'hemisferi; el dàtum no cal, perquè la projecció és la mateixa.
+      - |-
+        El sistema geodèsic i el fus; l'hemisferi es dedueix del valor de la coordenada nord.
+      - |-
+        El sistema geodèsic i l'escala del mapa d'origen.
+    correcta: A
+    explicacio: |-
+      Per interpretar coordenades UTM cal identificar el sistema geodèsic, el fus i l'hemisferi.
+
+      Un mateix parell de valors numèrics pot correspondre a localitzacions diferents segons aquests elements. Per exemple, ED50 / UTM 31 Nord i ETRS89 / UTM 31 Nord utilitzen la mateixa projecció i el mateix fus, però no el mateix sistema geodèsic. L'escala del mapa d'origen informa de l'exactitud, però no permet interpretar les coordenades.
+    revisio: revisada
+
+  - id: E10-003
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Models vectorial i ràster
+    origen: |-
+      apunts: q:especifica10-models
+    enunciat: |-
+      Quina distinció entre dades vectorials i ràster és correcta?
+    opcions:
+      - |-
+        Les vectorials representen entitats geomètriques; les ràster divideixen l'espai en cel·les amb valors.
+      - |-
+        Les vectorials tenen atributs, mentre que les ràster només contenen colors.
+      - |-
+        Les ràster sempre representen variables contínues i mai categories.
+      - |-
+        Les vectorials només poden representar punts; les ràster, línies i polígons.
+    correcta: A
+    explicacio: |-
+      El model vectorial representa entitats mitjançant punts, línies i polígons, amb atributs associats.
+
+      El model ràster divideix l'espai en cel·les amb valors. Pot representar variables contínues, com l'altitud, o categories, com els usos del sòl.
+    revisio: revisada
+
+  - id: E10-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Servei WMS
+    origen: |-
+      apunts: q:especifica10-wms
+    enunciat: |-
+      Què proporciona principalment un servei WMS?
+    opcions:
+      - |-
+        Geometries vectorials amb atributs, que es poden consultar i descarregar.
+      - |-
+        Cobertures ràster amb els valors originals de cada cel·la.
+      - |-
+        Mapes en tessel·les predefinides a escales fixes.
+      - |-
+        Imatges de mapes georeferenciades, generades a cada petició.
+    correcta: D
+    explicacio: |-
+      Un servei WMS proporciona imatges de mapes georeferenciades. Visualitzar aquestes imatges no equival a disposar de les geometries originals per editar-les o analitzar-les.
+
+      Les entitats vectorials amb geometries i atributs s'obtenen amb WFS o OGC API – Features; les cobertures ràster, amb WCS; i els mapes en tessel·les, amb WMTS.
+    revisio: revisada
+
+  - id: E10-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Unitat espacial modificable
+    origen: |-
+      apunts: q:especifica10-maup
+    enunciat: |-
+      Què expressa el problema de la unitat espacial modificable?
+    opcions:
+      - |-
+        Que els resultats varien segons la projecció cartogràfica utilitzada.
+      - |-
+        Que els resultats poden variar segons l'escala i la zonificació utilitzades.
+      - |-
+        Que els límits administratius canvien amb el temps i trenquen les sèries.
+      - |-
+        Que les relacions observades entre àrees no es poden atribuir als individus.
+    correcta: B
+    explicacio: |-
+      El problema de la unitat espacial modificable indica que els resultats estadístics poden variar segons:
+
+      - L'escala d'agregació.
+      - La delimitació de les zones.
+
+      Canviar l'agrupació territorial pot modificar patrons, correlacions i conclusions, encara que les dades individuals de partida siguin les mateixes. Atribuir als individus relacions entre àrees és la fal·làcia ecològica, un problema diferent.
+    revisio: revisada
+
+  - id: E10-006
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Assignació i transformació del SRC
+    origen: |-
+      apunts: q:especifica10-transformacio
+    enunciat: |-
+      Una capa té coordenades correctes en ED50 / UTM 31 Nord.
+
+      Per integrar-la amb una capa ETRS89 / UTM 31 Nord, se li assigna directament EPSG:25831, sense recalcular les coordenades.
+
+      Què s'ha fet?
+    opcions:
+      - |-
+        S'ha transformat la capa d'ED50 a ETRS89, perquè EPSG:25831 inclou els paràmetres de transformació.
+      - |-
+        S'ha reprojectat la capa a un altre fus, però mantenint el mateix sistema geodèsic.
+      - |-
+        S'ha modificat la interpretació de les coordenades, però no s'ha efectuat la transformació necessària.
+      - |-
+        S'ha transformat correctament la capa, perquè ED50 i ETRS89 comparteixen fus i projecció.
+    correcta: C
+    explicacio: |-
+      Assignar un sistema de referència modifica com s'interpreten les coordenades existents, però no recalcula els seus valors: no hi ha transformació ni reprojecció.
+
+      Cal identificar correctament el sistema original i aplicar la transformació d'ED50 a ETRS89. Compartir projecció, fus i unitats no elimina les diferències entre sistemes geodèsics.
+    revisio: revisada
+
+  - id: E10-007
+    tipus: practica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Escala cartogràfica
+    origen: |-
+      apunts: q:especifica10-escala
+    enunciat: |-
+      En un mapa a escala $1:50.000$, dos punts estan separats per 3 cm.
+
+      Quina distància representa aquesta separació?
+    opcions:
+      - |-
+        150 km.
+      - |-
+        150 m.
+      - |-
+        $1{,}5$ km.
+      - |-
+        15 km.
+    correcta: C
+    explicacio: |-
+      A escala $1:50.000$, cada centímetre representa 50.000 centímetres.
+
+      Per tant:
+
+      \[ 3\cdot50.000 = 150.000\text{ cm} = 1.500\text{ m} = 1{,}5\text{ km}. \]
+    revisio: revisada
+
+  - id: E10-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Remostreig de categories
+    origen: |-
+      apunts: q:especifica10-remostreig
+    enunciat: |-
+      Es canvia la resolució d'un ràster d'usos del sòl amb codis enters: 1 = bosc, 2 = conreu i 3 = zona urbana.
+
+      Quin procediment evita generar valors intermedis sense significat categòric?
+    opcions:
+      - |-
+        Interpolació bilineal dels codis.
+      - |-
+        Remostreig pel veí més proper.
+      - |-
+        Mitjana aritmètica dels codis de les cel·les veïnes.
+      - |-
+        Interpolació cúbica seguida d'una interpretació dels decimals com a usos mixtos.
+    correcta: B
+    explicacio: |-
+      El veí més proper assigna el valor d'una cel·la original i conserva codis existents.
+
+      La interpolació bilineal, la cúbica o la mitjana poden generar valors intermedis sense significat per a categories.
+
+      Els codis dels usos del sòl són etiquetes, no magnituds quantitatives interpolables.
+    revisio: revisada
+
+  - id: E10-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Agregació de taxes
+    origen: |-
+      apunts: q:especifica10-taxa
+    enunciat: |-
+      Un municipi té 20 casos d'una malaltia entre 1.000 habitants, i un altre, 90 casos entre 9.000 habitants.
+
+      Quina és la taxa conjunta per 1.000 habitants?
+    opcions:
+      - |-
+        11 casos per 1.000 habitants.
+      - |-
+        110 casos per 1.000 habitants.
+      - |-
+        30 casos per 1.000 habitants.
+      - |-
+        15 casos per 1.000 habitants.
+    correcta: A
+    explicacio: |-
+      La taxa conjunta s'obté sumant els casos i les poblacions:
+
+      \[ r = \frac{20+90}{1.000+9.000} \cdot1.000 = \frac{110}{10.000} \cdot1.000 = 11. \]
+
+      El resultat és d'11 casos per 1.000 habitants.
+
+      Les taxes dels dos municipis són 20 i 10 per 1.000. La seva mitjana simple, 15, és incorrecta: dona el mateix pes als dos municipis, encara que el segon tingui nou vegades més població. Les taxes territorials no s'han de sumar ni agregar amb una mitjana simple: cal considerar els denominadors.
+    revisio: revisada
+
+  - id: E10-010
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Accessibilitat territorial
+    origen: |-
+      apunts: q:especifica10-accessibilitat
+    enunciat: |-
+      Es vol estimar la població que pot arribar a un hospital en menys de quinze minuts amb cotxe.
+
+      Quin enfocament és més adequat?
+    opcions:
+      - |-
+        Seleccionar els municipis que tenen el centre geomètric més proper a l'hospital.
+      - |-
+        Calcular una àrea accessible sobre la xarxa viària, incorporant velocitats i restriccions, i relacionar-la amb la població.
+      - |-
+        Construir un cercle al voltant de l'hospital i assumir que totes les persones dins del cercle hi arriben en quinze minuts.
+      - |-
+        Mesurar quinze unitats sobre coordenades de longitud i latitud.
+    correcta: B
+    explicacio: |-
+      L'accessibilitat temporal depèn de la xarxa viària, les velocitats, els sentits de circulació i altres restriccions.
+
+      Cal calcular una àrea accessible en quinze minuts i relacionar-la amb la població, evitant dobles recomptes.
+
+      Un cercle representa proximitat geomètrica, però no garanteix un mateix temps de desplaçament.
+
+      Les coordenades angulars tampoc expressen minuts de viatge.
+    revisio: revisada
+
+  - id: E10-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Components de la informació geogràfica
+    enunciat: |-
+      Quins components combina la informació geogràfica?
+    opcions:
+      - |-
+        Només coordenades i colors.
+      - |-
+        Escala, llegenda i títol del mapa.
+      - |-
+        Geometria, atributs i referència temporal.
+      - |-
+        Projecció, simbologia i format de fitxer.
+    correcta: C
+    explicacio: |-
+      La informació geogràfica descriu fenòmens vinculats a una localització. Combina geometria (posició, forma i extensió), atributs (característiques de les unitats) i referència temporal (moment o període de validesa).
+
+      Per exemple, una secció censal té una geometria, un codi identificador i atributs com la població en una data determinada.
+    referencia: |-
+      Informació geogràfica
+    revisio: revisada
+
+  - id: E10-012
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      El·lipsoide i geoide
+    enunciat: |-
+      Quina afirmació sobre l'el·lipsoide i el geoide és correcta?
+    opcions:
+      - |-
+        L'el·lipsoide és una superfície matemàtica regular; el geoide, una superfície equipotencial de la gravetat lligada al nivell mitjà del mar.
+      - |-
+        L'el·lipsoide és una superfície equipotencial de la gravetat; el geoide, una superfície matemàtica regular.
+      - |-
+        Tots dos són superfícies matemàtiques regulars, i el geoide només se'n diferencia per l'aplanament.
+      - |-
+        L'el·lipsoide és regular i el geoide irregular, però les altures respecte de tots dos coincideixen.
+    correcta: A
+    explicacio: |-
+      L'el·lipsoide és una superfície matemàtica regular que aproxima la forma de la Terra i facilita els càlculs geodèsics. El geoide és una superfície equipotencial del camp de gravetat terrestre, relacionada amb el nivell mitjà del mar.
+
+      No són equivalents: una altura respecte de l'el·lipsoide no coincideix necessàriament amb una altura respecte del geoide.
+    referencia: |-
+      Models de la Terra
+    revisio: revisada
+
+  - id: E10-013
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sistema de referència de coordenades
+    enunciat: |-
+      Què inclou un sistema de referència de coordenades (SRC o CRS)?
+    opcions:
+      - |-
+        El sistema de coordenades i la projecció, però no el dàtum, que és una propietat de les dades.
+      - |-
+        El dàtum i la projecció, però no les unitats, que depenen del programa utilitzat.
+      - |-
+        El sistema de coordenades, el dàtum i l'escala de representació del mapa.
+      - |-
+        El sistema de coordenades, el dàtum o marc de referència i, si és projectat, la projecció i els seus paràmetres.
+    correcta: D
+    explicacio: |-
+      Un SRC permet interpretar unes coordenades com a posicions sobre la Terra. Inclou el sistema de coordenades (amb els eixos i les unitats), el dàtum o marc de referència i, si és projectat, la projecció i els seus paràmetres.
+
+      L'escala de representació no forma part del SRC. Un parell de nombres no defineix una localització sense aquesta informació.
+    referencia: |-
+      Sistema de referència
+    revisio: revisada
+
+  - id: E10-014
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Coordenades geogràfiques
+    enunciat: |-
+      Quina afirmació sobre les coordenades geogràfiques és correcta?
+    opcions:
+      - |-
+        L'ordre latitud–longitud és comú a tots els sistemes i serveis, i un grau equival a una distància fixa.
+      - |-
+        Cal comprovar l'ordre dels eixos, i un grau no correspon a una distància constant en totes les direccions i latituds.
+      - |-
+        Cal comprovar l'ordre dels eixos, però un grau equival a la mateixa distància en totes les direccions.
+      - |-
+        La latitud és la posició angular respecte del meridià de referència, i la longitud, respecte de l'equador.
+    correcta: B
+    explicacio: |-
+      La latitud és la posició angular respecte de l'equador i la longitud, respecte del meridià de referència. Alguns sistemes i serveis utilitzen latitud–longitud i altres, longitud–latitud: cal comprovar l'ordre dels eixos.
+
+      Un grau no correspon a una distància constant en totes les direccions i latituds (la longitud d'un grau de longitud disminueix amb la latitud): no s'han de tractar els graus com si fossin metres.
+    referencia: |-
+      Coordenades geogràfiques
+    revisio: revisada
+
+  - id: E10-015
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Propietats conservades per les projeccions
+    enunciat: |-
+      Quina afirmació sobre les propietats que conserven les projeccions és correcta?
+    opcions:
+      - |-
+        Una projecció equidistant preserva les distàncies sobre determinades línies i la proporcionalitat de les àrees.
+      - |-
+        Una projecció conforme preserva els angles locals i la proporcionalitat de les àrees.
+      - |-
+        Una projecció equivalent preserva la proporcionalitat de les àrees, però deforma formes o angles.
+      - |-
+        Una projecció de compromís preserva exactament les àrees i els angles, però no les distàncies.
+    correcta: C
+    explicacio: |-
+      Les projeccions equivalents preserven la proporcionalitat de les àrees, però deformen formes o angles. Les conformes preserven angles locals i formes infinitesimals, però no les àrees.
+
+      Les equidistants preserven distàncies sobre determinades línies o respecte de determinats punts, però no les àrees. Les de compromís distribueixen les deformacions sense preservar exactament cap propietat general.
+    referencia: |-
+      Tipus segons la propietat conservada
+    revisio: revisada
+
+  - id: E10-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Famílies de projeccions
+    enunciat: |-
+      Quina afirmació sobre la classificació geomètrica de les projeccions és correcta?
+    opcions:
+      - |-
+        Segons la superfície poden ser cilíndriques, còniques o azimutals, i les cilíndriques són sempre conformes.
+      - |-
+        Segons la superfície poden ser conformes, equivalents o equidistants, amb orientació normal o transversal.
+      - |-
+        Segons la superfície poden ser cilíndriques, còniques o azimutals, però l'orientació és sempre normal.
+      - |-
+        Segons la superfície poden ser cilíndriques, còniques o azimutals, amb orientació normal, transversal o obliqua.
+    correcta: D
+    explicacio: |-
+      Segons la superfície de projecció, es distingeixen projeccions cilíndriques, còniques o azimutals (també anomenades planes). També poden tenir orientació normal, transversal o obliqua.
+
+      Aquesta classificació geomètrica és diferent de la classificació segons les propietats conservades (conformes, equivalents, equidistants): per exemple, hi ha projeccions cilíndriques conformes (Mercator) i cilíndriques equivalents (Lambert).
+    referencia: |-
+      Famílies de projeccions
+    revisio: revisada
+
+  - id: E10-017
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Projecció UTM
+    enunciat: |-
+      Quina afirmació sobre la projecció UTM és correcta?
+    opcions:
+      - |-
+        És transversal i conforme, divideix la Terra en 60 fusos de 6 graus i assigna un fals est de 500.000 metres al meridià central.
+      - |-
+        És transversal i equivalent, divideix la Terra en 60 fusos de 6 graus i assigna un fals est de 500.000 metres al meridià central.
+      - |-
+        És transversal i conforme, divideix la Terra en 60 fusos de 6 graus i assigna un fals nord de 500.000 metres a l'equador.
+      - |-
+        És transversal i conforme, té 60 fusos de 6 graus i, a Catalunya, s'utilitza el fus 31, amb meridià central de 0 graus.
+    correcta: A
+    explicacio: |-
+      La Universal Transversal de Mercator és una projecció transversal i conforme. Divideix la Terra en 60 fusos de 6 graus de longitud, cadascun amb un meridià central, i les coordenades s'expressen en metres. S'introdueixen falsos orígens: un fals est de 500.000 metres al meridià central (a l'hemisferi nord, el fals nord a l'equador és 0).
+
+      A Catalunya és habitual utilitzar el fus 31 Nord, amb meridià central de 3 graus est.
+    referencia: |-
+      Projecció UTM
+    revisio: revisada
+
+  - id: E10-018
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Sistemes de referència habituals
+    enunciat: |-
+      Quin és el sistema de referència oficial a la Península i les Illes Balears?
+    opcions:
+      - |-
+        ED50.
+      - |-
+        ETRS89.
+      - |-
+        REGCAN95.
+      - |-
+        Pseudo-Mercator.
+    correcta: B
+    explicacio: |-
+      L'ETRS89 és el sistema de referència europeu, oficial a la Península i les Illes Balears (RD 1071/2007). A les Canàries, el sistema oficial és REGCAN95.
+
+      L'ED50 és un sistema antic present en cartografia històrica, i el Pseudo-Mercator és una projecció per a mapes web, no un sistema geodèsic oficial.
+    referencia: |-
+      Sistemes habituals
+    revisio: revisada
+
+  - id: E10-019
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Codis EPSG
+    enunciat: |-
+      Quina correspondència de codis EPSG és correcta?
+    opcions:
+      - |-
+        EPSG:25831: ED50 / UTM fus 31 Nord; EPSG:23031: ETRS89 / UTM fus 31 Nord.
+      - |-
+        EPSG:4326: Pseudo-Mercator; EPSG:3857: WGS84 en coordenades geogràfiques.
+      - |-
+        EPSG:25831: WGS84 en coordenades geogràfiques; EPSG:4326: ETRS89 / UTM fus 31 Nord.
+      - |-
+        EPSG:25831: ETRS89 / UTM fus 31 Nord; EPSG:4326: WGS84 en coordenades geogràfiques.
+    correcta: D
+    explicacio: |-
+      EPSG:25831 és ETRS89 / UTM fus 31 Nord; EPSG:23031, ED50 / UTM fus 31 Nord; EPSG:4326, WGS84 en coordenades geogràfiques; i EPSG:3857, Pseudo-Mercator, molt utilitzat en mapes web.
+    referencia: |-
+      Codis EPSG
+    revisio: revisada
+
+  - id: E10-020
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Escala, resolució i exactitud
+    enunciat: |-
+      Quina afirmació sobre escala, resolució i exactitud posicional és correcta?
+    opcions:
+      - |-
+        Una escala $1:500.000$ és més gran que una $1:5.000$, perquè el denominador és més gran.
+      - |-
+        La resolució expressa la proximitat a la posició real; l'exactitud posicional, el detall representable.
+      - |-
+        La resolució expressa el detall espacial representable; l'exactitud posicional, la proximitat a la posició real.
+      - |-
+        Afegir decimals a les coordenades augmenta la resolució i, per tant, l'exactitud de la font.
+    correcta: C
+    explicacio: |-
+      La resolució expressa el detall espacial representable i l'exactitud posicional indica la proximitat a la posició real. Més decimals o més píxels no garanteixen més exactitud de la font.
+
+      Una escala gran, com $1:5.000$ (denominador petit), ofereix habitualment més detall que una escala petita, com $1:500.000$.
+    referencia: |-
+      Escala, resolució i exactitud
+    revisio: revisada
+
+  - id: E10-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte de SIG
+    enunciat: |-
+      Què és un sistema d'informació geogràfica (SIG)?
+    opcions:
+      - |-
+        La integració de dades, programari, infraestructura, procediments i persones per gestionar i analitzar informació espacial.
+      - |-
+        Només un programa per dibuixar mapes.
+      - |-
+        Un format de fitxer per emmagatzemar coordenades.
+      - |-
+        Un servei web que proporciona imatges de mapes.
+    correcta: A
+    explicacio: |-
+      Un SIG integra dades, programari, infraestructura, procediments i persones per gestionar i analitzar informació espacial.
+
+      No és només un programa per dibuixar mapes: permet consultar, integrar, transformar, analitzar i difondre informació geogràfica.
+    referencia: |-
+      Sistemes d'informació geogràfica
+    revisio: revisada
+
+  - id: E10-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Model ràster
+    enunciat: |-
+      Quina informació cal conèixer per utilitzar correctament un ràster?
+    opcions:
+      - |-
+        El nombre de files i columnes i la paleta de colors, que ja en defineixen l'extensió.
+      - |-
+        La mida de cel·la, l'extensió i l'origen, el sistema de referència, el significat de les bandes i els valors NoData.
+      - |-
+        La mida de cel·la i el sistema de referència; els valors NoData es poden tractar com a zero.
+      - |-
+        La mida de cel·la i el format; l'extensió del fitxer indica el sistema de referència.
+    correcta: B
+    explicacio: |-
+      Cal conèixer la mida de cel·la, l'extensió i l'origen de la malla, el sistema de referència, el significat de les bandes i els valors absents o NoData.
+
+      Un valor NoData no equival a zero, i un ràster pot representar variables contínues o categories. L'extensió del fitxer no substitueix la comprovació del sistema de referència, les unitats i les metadades.
+    referencia: |-
+      Model ràster
+    revisio: revisada
+
+  - id: E10-023
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Geocodificació i georeferenciació
+    enunciat: |-
+      Quina parella de definicions és correcta?
+    opcions:
+      - |-
+        Geocodificació: situar una imatge en un sistema espacial amb punts de control; georeferenciació: assignar coordenades a adreces.
+      - |-
+        Geocodificació inversa: assignar coordenades a adreces; georeferenciació: situar una imatge amb punts de control.
+      - |-
+        Geocodificació: assignar coordenades a adreces; georeferenciació: obtenir una adreça a partir d'una posició.
+      - |-
+        Geocodificació: assignar coordenades a adreces; georeferenciació: situar una imatge en un sistema espacial amb punts de control.
+    correcta: D
+    explicacio: |-
+      La geocodificació assigna coordenades a adreces o referències territorials; la geocodificació inversa obté una adreça o referència a partir d'una posició. La georeferenciació situa una imatge o document en un sistema espacial mitjançant punts de control i una transformació (per exemple, un mapa històric escanejat).
+
+      En la georeferenciació cal avaluar els residus i la distribució dels punts de control: un bon ajust als punts utilitzats no garanteix exactitud uniforme a tota la imatge.
+    referencia: |-
+      Geocodificació; georeferenciació
+    revisio: revisada
+
+  - id: E10-024
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Serveis OGC
+    enunciat: |-
+      Quina correspondència entre serveis de l'OGC i el que proporcionen és correcta?
+    opcions:
+      - |-
+        WFS: imatges de mapes; WCS: cobertures, com ràsters; WMTS: mapes en tessel·les.
+      - |-
+        WFS: entitats vectorials amb atributs; WCS: mapes en tessel·les; WMTS: cobertures ràster.
+      - |-
+        WFS: entitats vectorials amb atributs; WCS: cobertures, com ràsters; WMTS: mapes en tessel·les.
+      - |-
+        WFS: entitats vectorials amb atributs; WCS: catàleg de metadades; WMTS: mapes en tessel·les.
+    correcta: C
+    explicacio: |-
+      WMS proporciona imatges de mapes georeferenciades; WMTS, mapes en tessel·les; WFS permet consultar entitats vectorials amb geometries i atributs; WCS proporciona cobertures, com dades ràster; i OGC API – Features dona accés a entitats geogràfiques mitjançant API.
+
+      Els catàlegs de metadades no són la funció de WCS.
+    referencia: |-
+      Serveis interoperables
+    revisio: revisada
+
+  - id: E10-025
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Infraestructures de dades espacials
+    enunciat: |-
+      Què és una infraestructura de dades espacials (IDE)?
+    opcions:
+      - |-
+        La coordinació de dades, metadades, serveis, estàndards i responsabilitats per facilitar l'ús de la informació geogràfica.
+      - |-
+        Un portal web que publica els mapes d'un sol organisme, sense metadades ni estàndards comuns.
+      - |-
+        Un conjunt de programes SIG que comparteixen el mateix format de fitxer.
+      - |-
+        Una xarxa de punts geodèsics que materialitza el sistema de referència oficial.
+    correcta: A
+    explicacio: |-
+      Una IDE coordina dades, metadades, serveis, estàndards i responsabilitats per facilitar descobrir i utilitzar informació geogràfica. Els catàlegs permeten trobar conjunts de dades i serveis i conèixer-ne la cobertura, la qualitat i les condicions d'ús.
+
+      Una xarxa geodèsica materialitza un sistema de referència, però no és una IDE. En l'entorn català, l'ICGC i la infraestructura de dades espacials de Catalunya són referències per accedir a cartografia i serveis oficials.
+    referencia: |-
+      Infraestructures de dades espacials
+    revisio: revisada
+
+  - id: E10-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Marc normatiu de la informació geogràfica
+    enunciat: |-
+      Quina correspondència normativa és correcta?
+    opcions:
+      - |-
+        INSPIRE: Directiva 2007/2/CE; LISIGE: Llei 16/2005; marc català de la informació geogràfica i de l'ICGC: Llei 14/2010.
+      - |-
+        INSPIRE: Directiva 2007/2/CE; LISIGE: Llei 14/2010; marc català de la informació geogràfica i de l'ICGC: Llei 16/2005.
+      - |-
+        INSPIRE: Directiva 2007/2/CE; LISIGE: Llei 14/2010; sistema geodèsic oficial: Llei 16/2005.
+      - |-
+        INSPIRE: Directiva 2007/2/CE; LISIGE: RD 1071/2007; marc català de la informació geogràfica i de l'ICGC: Llei 16/2005.
+    correcta: B
+    explicacio: |-
+      La Directiva 2007/2/CE (INSPIRE) crea la infraestructura d'informació espacial de la Unió Europea i obliga les administracions a documentar amb metadades, harmonitzar i oferir mitjançant serveis en xarxa determinats conjunts de dades. La Llei 14/2010 (LISIGE) la incorpora a l'ordenament espanyol. La Llei 16/2005, de la informació geogràfica i de l'Institut Cartogràfic de Catalunya, és el marc català.
+
+      El RD 1071/2007 regula el sistema geodèsic oficial.
+    referencia: |-
+      Marc normatiu
+    revisio: revisada
+
+  - id: E10-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Índexs espacials
+    enunciat: |-
+      Quina afirmació sobre els índexs espacials és correcta?
+    opcions:
+      - |-
+        Permeten resoldre interseccions comparant només els rectangles envolupants, sense comprovació exacta.
+      - |-
+        Milloren el rendiment de les consultes i corregeixen les geometries invàlides en construir-se.
+      - |-
+        Redueixen els candidats a comprovar, però redueixen també la precisió de les coordenades emmagatzemades.
+      - |-
+        Redueixen els candidats a comprovar en interseccions o proximitat, però no substitueixen la comprovació exacta.
+    correcta: D
+    explicacio: |-
+      Els índexs espacials redueixen el nombre de candidats que cal comprovar en operacions com interseccions o proximitat (per exemple, filtrant per envolupants aproximades). Milloren el rendiment, però no substitueixen la comprovació geomètrica exacta.
+
+      Tampoc no resolen errors de qualitat, com les geometries invàlides, ni modifiquen les coordenades.
+    referencia: |-
+      Consultes i índexs espacials
+    revisio: revisada
+
+  - id: E10-028
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Reixes estadístiques
+    enunciat: |-
+      Quin avantatge té difondre dades en una reixa estadística de cel·les regulars (per exemple, d'1 km²)?
+    opcions:
+      - |-
+        Les cel·les coincideixen amb les seccions censals, i això en facilita l'enllaç amb el cens.
+      - |-
+        Les cel·les tenen una població semblant, i això redueix el risc de confidencialitat.
+      - |-
+        Les cel·les són estables en el temps, comparables entre països i es poden agregar de maneres diverses.
+      - |-
+        Les cel·les eliminen el problema de la unitat espacial modificable, perquè són regulars.
+    correcta: C
+    explicacio: |-
+      Una reixa de cel·les regulars és una alternativa a les unitats administratives: les cel·les són estables en el temps, comparables entre països i es poden agregar de maneres diverses. La iniciativa GEOSTAT i la reixa definida per INSPIRE en són la referència; el cens de 2021 va publicar dades de població en aquesta reixa a escala europea.
+
+      Les cel·les tenen la mateixa superfície, no la mateixa població: les poc poblades exigeixen especial atenció a la confidencialitat. La regularitat tampoc elimina el problema de la unitat espacial modificable.
+    referencia: |-
+      Reixes estadístiques
+    revisio: revisada
+
+  - id: E10-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Autocorrelació espacial
+    enunciat: |-
+      En analitzar dades de seccions censals veïnes, quina precaució és adequada?
+    opcions:
+      - |-
+        Les observacions properes poden presentar autocorrelació espacial; la independència no s'ha de donar per suposada.
+      - |-
+        Les seccions veïnes es poden tractar com a independents si tenen poblacions de mida semblant.
+      - |-
+        L'autocorrelació espacial afecta les dades ràster; amb polígons de seccions es pot assumir independència.
+      - |-
+        L'autocorrelació espacial es pot eliminar reprojectant les dades a una projecció equivalent.
+    correcta: A
+    explicacio: |-
+      Les observacions properes poden presentar autocorrelació espacial: la independència estadística no s'ha de donar per suposada.
+
+      És una propietat de les dades i del fenomen, no de la projecció, del model de dades ni de la mida de les unitats.
+    referencia: |-
+      Límits de la interpretació
+    revisio: revisada
+
+  - id: E10-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Metadades i projectes SIG
+    enunciat: |-
+      Un tècnic comparteix només el fitxer de projecte SIG perquè una companya pugui reproduir una anàlisi. Quina afirmació és correcta?
+    opcions:
+      - |-
+        N'hi ha prou, perquè el fitxer de projecte incorpora les dades i la simbologia.
+      - |-
+        Pot ser insuficient: el projecte pot enllaçar les dades sense incorporar-les; cal compartir dades i metadades.
+      - |-
+        N'hi ha prou si s'hi adjunta també una captura del mapa resultant.
+      - |-
+        Cal compartir també les dades, però no les metadades, perquè el projecte ja documenta el SRC.
+    correcta: B
+    explicacio: |-
+      El projecte SIG pot contenir enllaços als fitxers, simbologia i configuració sense incorporar necessàriament les dades originals: compartir només el projecte pot ser insuficient.
+
+      Cal documentar productor i procedència, data de referència i actualització, SRC, escala i resolució, qualitat i limitacions, transformacions i operacions, i llicència i restriccions. Un procés reproduïble conserva fonts, versions, paràmetres i seqüència d'operacions.
+    referencia: |-
+      Organització en capes; metadades i reproductibilitat
+    revisio: revisada
+
+  - id: E10-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Escala: del mapa al terreny
+    enunciat: |-
+      En un mapa a escala $1:25.000$, dos punts estan separats per 4 cm. Quina distància real representa?
+    opcions:
+      - |-
+        100 m.
+      - |-
+        10 km.
+      - |-
+        250 m.
+      - |-
+        1 km.
+    correcta: D
+    explicacio: |-
+      \[ 4\cdot25000=100000\text{ cm}=1000\text{ m}=1\text{ km}. \]
+    referencia: |-
+      Escala, resolució i exactitud
+    revisio: revisada
+
+  - id: E10-032
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Escala: del terreny al mapa
+    enunciat: |-
+      Quina longitud tindrà en un mapa a escala $1:10.000$ un tram de carretera de 2 km?
+    opcions:
+      - |-
+        20 cm.
+      - |-
+        2 cm.
+      - |-
+        200 cm.
+      - |-
+        5 cm.
+    correcta: A
+    explicacio: |-
+      2 km són $200000$ cm. A escala $1:10.000$:
+
+      \[ \frac{200000}{10000}=20\text{ cm}. \]
+    referencia: |-
+      Escala, resolució i exactitud
+    revisio: revisada
+
+  - id: E10-033
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Distància plana en coordenades projectades
+    enunciat: |-
+      Dos punts tenen coordenades ETRS89 / UTM 31 Nord (EPSG:25831) $(420.000,\ 4.580.000)$ i $(423.000,\ 4.584.000)$, en metres. Quina és la distància plana entre tots dos?
+    opcions:
+      - |-
+        7.000 m.
+      - |-
+        1.000 m.
+      - |-
+        5.000 m.
+      - |-
+        25.000.000 m.
+    correcta: C
+    explicacio: |-
+      Les diferències de coordenades són $\Delta x=423000-420000=3000$ m i $\Delta y=4584000-4580000=4000$ m, de manera que
+
+      \[ d=\sqrt{\Delta x^2+\Delta y^2}=\sqrt{3000^2+4000^2}=5000\text{ m}. \]
+
+      La distància plana és adequada aquí perquè les coordenades són projectades en metres i els punts són propers. 7.000 m suma les diferències sense aplicar la fórmula, i 25.000.000 és el quadrat de la distància.
+    referencia: |-
+      Mesurament
+    revisio: revisada
+
+  - id: E10-034
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Distàncies en coordenades geogràfiques
+    enunciat: |-
+      Un analista té punts en EPSG:4326 (graus de longitud i latitud). Calcula $\sqrt{\Delta\lambda^2+\Delta\varphi^2}$, multiplica el resultat per 100 i el presenta com a quilòmetres. Quina valoració és adequada?
+    opcions:
+      - |-
+        És incorrecte només pel factor: cal multiplicar per 111, la longitud d'un grau en qualsevol direcció.
+      - |-
+        És incorrecte: els graus no són metres i la distància d'un grau varia amb la direcció i la latitud.
+      - |-
+        És correcte si les coordenades estan en ordre longitud–latitud, com espera la fórmula.
+      - |-
+        És correcte si després es visualitza el resultat en EPSG:3857, que treballa en metres.
+    correcta: B
+    explicacio: |-
+      Les coordenades geogràfiques són angulars. Un grau de latitud equival aproximadament a 111 km, però un grau de longitud és més curt com més lluny de l'equador; no hi ha cap factor únic de conversió, i no s'han de tractar els graus com si fossin metres.
+
+      Cal utilitzar càlculs geodèsics o una projecció adequada. La projecció de visualització no determina necessàriament com el programa calcula distàncies.
+    referencia: |-
+      Coordenades geogràfiques; mesurament
+    revisio: revisada
+
+  - id: E10-035
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Ordre dels eixos
+    enunciat: |-
+      En carregar una capa de punts de Catalunya en EPSG:4326, tots apareixen a prop de l'equador, a l'Àfrica oriental. Quina és la causa més probable?
+    opcions:
+      - |-
+        S'han intercanviat la latitud i la longitud: cal comprovar l'ordre dels eixos.
+      - |-
+        La capa està en un format ràster.
+      - |-
+        L'escala del mapa és massa petita.
+      - |-
+        Els punts tenen massa decimals.
+    correcta: A
+    explicacio: |-
+      Catalunya és aproximadament entre 40,5° i 43° N i entre 0° i 3,5° E. Si els valors s'interpreten a l'inrevés (longitud 40,5–43° E i latitud 0–3,5° N), els punts cauen a prop de l'equador, a l'Àfrica oriental.
+
+      Alguns sistemes i serveis utilitzen latitud–longitud i altres, longitud–latitud: cal comprovar l'ordre dels eixos.
+    referencia: |-
+      Coordenades geogràfiques
+    revisio: revisada
+
+  - id: E10-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mesurar superfícies en mapes web
+    enunciat: |-
+      Es vol calcular la superfície de les comarques catalanes a partir d'una capa en EPSG:3857 (Pseudo-Mercator). Quina valoració és adequada?
+    opcions:
+      - |-
+        És adequat, perquè les coordenades d'EPSG:3857 s'expressen en metres.
+      - |-
+        És adequat a Catalunya, perquè la distorsió de Pseudo-Mercator només és rellevant prop dels pols.
+      - |-
+        No és adequat; cal calcular les superfícies en EPSG:4326, en graus quadrats.
+      - |-
+        No és adequat: EPSG:3857 distorsiona àrees; cal un sistema adequat per mesurar o càlculs geodèsics.
+    correcta: D
+    explicacio: |-
+      EPSG:3857 és útil per visualitzar, però distorsiona àrees i distàncies, i la distorsió augmenta amb la latitud. A uns 41,5° de latitud, les àrees queden multiplicades aproximadament per $1/\cos^2(41{,}5^\circ)\approx1{,}8$. Que les coordenades siguin en metres no fa que les superfícies siguin correctes.
+
+      Per a Catalunya, es pot reprojectar a un sistema adequat (per exemple, ETRS89 / UTM 31 Nord) o utilitzar càlculs geodèsics, comprovant la configuració del programa. Els graus quadrats no són una unitat de superfície útil.
+    referencia: |-
+      Codis EPSG
+    revisio: revisada
+
+  - id: E10-037
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Elecció de projecció
+    enunciat: |-
+      Es vol fer un mapa mundial que permeti comparar visualment la superfície de països situats a latituds molt diferents. Quin tipus de projecció és més adequat?
+    opcions:
+      - |-
+        Una projecció conforme, com Mercator, perquè preserva la forma dels països.
+      - |-
+        Una projecció cilíndrica, com EPSG:3857, perquè manté l'escala constant a tot el mapa.
+      - |-
+        Una projecció equivalent, perquè preserva la proporcionalitat de les àrees.
+      - |-
+        Una projecció azimutal equidistant, perquè conserva les distàncies des del punt central.
+    correcta: C
+    explicacio: |-
+      Per comparar superfícies cal una projecció equivalent, que preserva la proporcionalitat de les àrees (per exemple, la cilíndrica equivalent de Lambert), tot i que deforma les formes.
+
+      Mercator conserva els angles locals, però exagera les àrees amb la latitud; el Pseudo-Mercator dels mapes web també distorsiona àrees i no té escala constant. Una projecció equidistant conserva distàncies respecte de determinats punts o línies, no les àrees.
+    referencia: |-
+      Tipus segons la propietat conservada
+    revisio: revisada
+
+  - id: E10-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Valors NoData
+    enunciat: |-
+      Un ràster de quatre cel·les té els valors 10, 12, 14 i una cel·la NoData, codificada com $-9999$. Quina és la mitjana correcta dels valors vàlids?
+    opcions:
+      - |-
+        9.
+      - |-
+        12.
+      - |-
+        $-2.490{,}75$.
+      - |-
+        36.
+    correcta: B
+    explicacio: |-
+      Només cal considerar els valors vàlids:
+
+      \[ \frac{10+12+14}{3}=12. \]
+
+      Tractar NoData com a zero dona $36/4=9$, i tractar el codi $-9999$ com un valor dona $-2.490{,}75$. Un valor NoData no equival a zero.
+    referencia: |-
+      Model ràster
+    revisio: revisada
+
+  - id: E10-039
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Combinació de ràsters
+    enunciat: |-
+      Es vol multiplicar un ràster de 25 m de cel·la en ETRS89 / UTM 31 Nord per un altre de 100 m en un altre sistema de referència i amb una malla d'origen diferent. Quina actuació és adequada?
+    opcions:
+      - |-
+        Alinear SRC, extensió, mida de cel·la i origen de la malla, amb un mètode de remostreig adequat al tipus de dada.
+      - |-
+        Reprojectar el ràster de 100 m al SRC de l'altre i multiplicar-los: la diferència d'origen de malla és negligible.
+      - |-
+        Alinear-los remostrejant el de 25 m a 100 m amb interpolació bilineal, sigui quin sigui el tipus de dada.
+      - |-
+        Remostrejar el de 100 m a 25 m, perquè així el resultat té l'exactitud del ràster més detallat.
+    correcta: A
+    explicacio: |-
+      Abans de combinar ràsters cal alinear SRC, extensió, mida de cel·la i origen de la malla. Reprojectar sense alinear l'origen de la malla deixa cel·les desplaçades.
+
+      En el remostreig, el veí més proper és habitual per a dades categòriques, i la interpolació bilineal o cúbica pot ser adequada per a superfícies contínues. Augmentar la resolució del fitxer no crea informació real nova.
+    referencia: |-
+      Operacions amb ràsters
+    revisio: revisada
+
+  - id: E10-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Cardinalitat de l'enllaç per atributs
+    enunciat: |-
+      Una capa té tres municipis amb 1.000, 2.000 i 3.000 habitants. S'hi enllaça una taula per codi municipal, però el codi del tercer municipi hi apareix dues vegades. Després de l'enllaç, se sumen les poblacions de la taula resultant.
+
+      Quin resultat s'obté i quin és el correcte?
+    opcions:
+      - |-
+        6.000, perquè l'enllaç no altera els registres de la capa.
+      - |-
+        12.000, quan el correcte és 6.000.
+      - |-
+        6.000, quan el correcte és 9.000.
+      - |-
+        9.000, quan el correcte és 6.000.
+    correcta: D
+    explicacio: |-
+      La clau repetida duplica el registre del tercer municipi:
+
+      \[
+      1000+2000+2\cdot3000=9000 \quad\text{en lloc de}\quad 1000+2000+3000=6000.
+      \]
+
+      Cal comprovar la cardinalitat de l'enllaç: una clau repetida pot multiplicar registres i duplicar totals.
+    referencia: |-
+      Enllaç per atributs
+    revisio: revisada
+
+  - id: E10-041
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Punts sobre límits en l'enllaç espacial
+    enunciat: |-
+      En assignar adreces geocodificades a seccions censals amb un enllaç «punt dins de polígon», alguns punts cauen exactament sobre el límit entre dues seccions. Quina actuació és adequada?
+    opcions:
+      - |-
+        Eliminar-los, perquè el predicat «dins de» no els assigna a cap secció i això no afecta els totals.
+      - |-
+        Comptar-los a les dues seccions, perquè així no es perd cap registre de la font.
+      - |-
+        Definir regles explícites d'assignació i controlar quantitativament els casos sense assignació i amb coincidències múltiples.
+      - |-
+        Substituir el predicat per «interseca», que assigna cada punt de límit a una sola secció.
+    correcta: C
+    explicacio: |-
+      Els punts sobre límits poden quedar sense assignació o tenir diverses coincidències, segons el predicat utilitzat: «dins de» pot deixar-los sense secció i «interseca» els pot assignar a totes dues. Cal definir regles explícites.
+
+      La inspecció visual s'ha de complementar amb controls quantitatius: registres perduts, coincidències múltiples, totals i casos sense assignació. Eliminar els punts en redueix els totals, i comptar-los dues vegades produeix dobles recomptes.
+    referencia: |-
+      Enllaç espacial
+    revisio: revisada
+
+  - id: E10-042
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Topologia i solapaments
+    enunciat: |-
+      En una capa de municipis es detecten polígons que se solapen parcialment. En una altra capa, d'àrees de servei de diferents equipaments, també hi ha solapaments. Quina valoració és adequada?
+    opcions:
+      - |-
+        Tots dos solapaments són errors, perquè les capes poligonals han de formar una partició.
+      - |-
+        Els solapaments entre municipis són problemàtics, perquè han de formar una partició; els de les àrees de servei poden ser correctes.
+      - |-
+        Tots dos poden ser correctes, perquè el solapament depèn de l'escala de digitalització.
+      - |-
+        Els solapaments entre àrees de servei són errors; els dels municipis poden ser correctes.
+    correcta: B
+    explicacio: |-
+      Un solapament no és sempre un error: pot ser correcte entre àrees de servei diferents, però és problemàtic entre municipis, que han de formar una partició.
+
+      Les reparacions automàtiques s'han de revisar, perquè poden modificar geometries.
+    referencia: |-
+      Topologia i qualitat geomètrica
+    revisio: revisada
+
+  - id: E10-043
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Operació de dissolució
+    enunciat: |-
+      Es vol obtenir els polígons dels districtes a partir de la capa de seccions censals, que té el codi de districte com a atribut. Quina operació s'ha d'aplicar?
+    opcions:
+      - |-
+        Dissolució segons el codi de districte.
+      - |-
+        Retall (clip).
+      - |-
+        Diferència.
+      - |-
+        Buffer.
+    correcta: A
+    explicacio: |-
+      La dissolució agrega geometries segons una categoria comuna: en aquest cas, les seccions del mateix districte.
+
+      El retall conserva la part d'una capa dins d'una zona, la diferència elimina d'una geometria la part coberta per una altra, i el buffer delimita una zona a una distància d'una entitat.
+    referencia: |-
+      Selecció i superposició
+    revisio: revisada
+
+  - id: E10-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fragments en la superposició
+    enunciat: |-
+      En intersecar la capa de seccions censals amb una capa de zones inundables d'un altre productor, apareixen centenars de polígons molt petits i allargats al llarg dels límits. Quina interpretació és més adequada?
+    opcions:
+      - |-
+        Són zones inundables reals de mida petita, que cal mantenir per no perdre superfície.
+      - |-
+        Són errors de l'índex espacial, que cal reconstruir abans de repetir la intersecció.
+      - |-
+        Són geometries invàlides, que una reparació topològica automàtica elimina sense revisió.
+      - |-
+        Poden ser artefactes per diferències de precisió entre límits, i cal distingir-los dels fragments reals.
+    correcta: D
+    explicacio: |-
+      La superposició pot generar fragments molt petits i allargats per diferències de precisió entre límits. Cal distingir fragments reals d'artefactes geomètrics; no són errors de l'índex espacial, i les reparacions automàtiques s'han de revisar.
+
+      Abans d'integrar capes cal comprovar també l'escala, la resolució, l'exactitud i la data de cadascuna.
+    referencia: |-
+      Selecció i superposició
+    revisio: revisada
+
+  - id: E10-045
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Buffer i accessibilitat real
+    enunciat: |-
+      Es dibuixa un buffer de 500 m al voltant d'una parada de metro per estimar la població que hi pot arribar a peu. Entre la parada i part del buffer hi ha un riu sense pont proper. Quina valoració és adequada?
+    opcions:
+      - |-
+        El buffer mesura exactament l'accessibilitat a peu.
+      - |-
+        Cal augmentar el radi del buffer fins a 1.000 m.
+      - |-
+        La distància en línia recta no equival a l'accessibilitat real; cal una anàlisi de xarxes amb el recorregut a peu.
+      - |-
+        Cal canviar la projecció del buffer.
+    correcta: C
+    explicacio: |-
+      Un buffer delimita una zona a una distància d'una entitat, però la distància en línia recta no equival a accessibilitat real: rius, pendents i xarxes viàries poden modificar el recorregut.
+
+      L'anàlisi de xarxes permet calcular rutes, distàncies de desplaçament i àrees accessibles en un temps, amb direccions, restriccions i costos pertinents.
+    referencia: |-
+      Proximitat i accessibilitat
+    revisio: revisada
+
+  - id: E10-046
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Agregació de magnituds intensives
+    enunciat: |-
+      La zona $A$ té 500 llars amb una renda mitjana de 20.000 euros i la zona $B$, 1.500 llars amb una renda mitjana de 30.000 euros. Quina és la renda mitjana per llar del conjunt?
+    opcions:
+      - |-
+        25.000 euros.
+      - |-
+        27.500 euros.
+      - |-
+        50.000 euros.
+      - |-
+        22.500 euros.
+    correcta: B
+    explicacio: |-
+      La renda mitjana és una magnitud intensiva: cal ponderar per les llars (sumar numeradors i denominadors):
+
+      \[ \frac{500\cdot20000+1500\cdot30000}{500+1500}=\frac{55000000}{2000}=27500. \]
+
+      La mitjana simple de les dues zones (25.000) no coincideix, en general, amb la del conjunt. Les magnituds extensives (recomptes, totals) sí que es poden sumar en unitats disjuntes.
+    referencia: |-
+      Agregació
+    revisio: revisada
+
+  - id: E10-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Canvi de zonificació amb informació auxiliar
+    enunciat: |-
+      Una secció censal de 1.200 habitants queda dividida per una nova zonificació: el 25% de la seva superfície passa a la zona nova, però segons el cadastre hi ha el 60% dels habitatges de la secció.
+
+      Quina estimació de població per a la part que passa a la zona nova és més raonable, i amb quina precaució?
+    opcions:
+      - |-
+        720 habitants, repartint per habitatges, tot i que el resultat continua subjecte a supòsits.
+      - |-
+        300 habitants, repartint per superfície, que no requereix supòsits sobre la distribució.
+      - |-
+        510 habitants, la mitjana dels repartiments per superfície i per habitatges.
+      - |-
+        720 habitants, i el resultat és exacte perquè es basa en dades cadastrals.
+    correcta: A
+    explicacio: |-
+      El repartiment per superfície ($0{,}25\cdot1200=300$) pressuposa una distribució uniforme dins de l'àrea original. Es pot millorar amb informació auxiliar, com edificis o habitatges: $0{,}6\cdot1200=720$. Fer la mitjana dels dos repartiments (510) no té justificació.
+
+      El resultat continua subjecte a supòsits (per exemple, que l'ocupació mitjana dels habitatges és similar a les dues parts): no és exacte. Si es disposa de microdades geocodificades, és preferible utilitzar-les.
+    referencia: |-
+      Canvi d'unitats territorials
+    revisio: revisada
+
+  - id: E10-048
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Fal·làcia ecològica
+    enunciat: |-
+      Entre els municipis d'una comarca, els que tenen més proporció de població jubilada tenen també més ús de la biblioteca per habitant. Un informe conclou que les persones jubilades són les que més utilitzen la biblioteca.
+
+      Quin problema té aquesta conclusió?
+    opcions:
+      - |-
+        Un biaix de selecció: els municipis analitzats no són una mostra aleatòria.
+      - |-
+        Una relació espúria deguda a l'autocorrelació entre municipis veïns.
+      - |-
+        La fal·làcia atomista: atribueix a les àrees una relació observada entre individus.
+      - |-
+        La fal·làcia ecològica: atribueix als individus una relació observada entre àrees.
+    correcta: D
+    explicacio: |-
+      La fal·làcia ecològica consisteix a atribuir als individus relacions observades entre àrees. La relació entre municipis no demostra que siguin les persones jubilades les que fan servir més la biblioteca. La fal·làcia atomista és l'error invers.
+
+      A més, els resultats agregats poden variar segons l'escala i la zonificació (problema de la unitat espacial modificable).
+    referencia: |-
+      Límits de la interpretació
+    revisio: revisada
+
+  - id: E10-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Confidencialitat de dades geolocalitzades
+    enunciat: |-
+      Es vol publicar un mapa amb els domicilis de persones ateses per un servei social. Es proposa desplaçar aleatòriament cada punt uns centenars de metres. Quina valoració és adequada?
+    opcions:
+      - |-
+        El desplaçament elimina el risc de reidentificació i preserva l'assignació a seccions censals.
+      - |-
+        Les coordenades precises es poden publicar si s'eliminen els noms i les adreces dels registres.
+      - |-
+        Pot reduir el risc, però pot alterar l'assignació territorial i l'accessibilitat; cal valorar també agregació, supressió o accés restringit.
+      - |-
+        És preferible agregar per secció censal, que garanteix la confidencialitat amb qualsevol nombre de casos.
+    correcta: C
+    explicacio: |-
+      Les coordenades precises poden identificar persones o revelar informació sensible, encara que no es publiquin noms ni adreces. Cal valorar agregació, supressió, desplaçament o accés restringit, segons el risc i la finalitat; l'agregació tampoc no garanteix la confidencialitat si hi ha pocs casos.
+
+      Desplaçar punts pot alterar l'assignació territorial o l'estimació d'accessibilitat: la protecció també té un cost d'utilitat estadística.
+    referencia: |-
+      Confidencialitat
+    revisio: revisada
+
+  - id: E10-050
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      WMS i anàlisi vectorial
+    enunciat: |-
+      Una analista vol calcular la superfície de cada parcel·la d'una capa que només té disponible com a servei WMS. Què li cal?
+    opcions:
+      - |-
+        Res més: el WMS proporciona les geometries originals.
+      - |-
+        Accedir a les geometries vectorials, per exemple mitjançant un servei WFS, OGC API – Features o una descàrrega.
+      - |-
+        Augmentar la resolució de la imatge WMS.
+      - |-
+        Canviar el sistema de referència del WMS a EPSG:3857.
+    correcta: B
+    explicacio: |-
+      Un servei WMS proporciona imatges de mapes georeferenciades. Visualitzar una capa WMS no equival a disposar de les geometries originals per fer anàlisi vectorial.
+
+      Per obtenir entitats vectorials amb geometries i atributs, cal un servei WFS, OGC API – Features o una descàrrega del conjunt de dades.
+    referencia: |-
+      Serveis interoperables
+    revisio: revisada

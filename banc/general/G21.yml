@@ -1,0 +1,227 @@
+# G21 · Control jurisdiccional de l'Administració · importat de preguntes_general_13_21.tex
+tema: 21
+part: general
+bloc: G4
+titol: |-
+  Control jurisdiccional de l'Administració
+preguntes:
+  - id: G21-001
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu21-ordre-social
+    enunciat: |-
+      Quina pretensió correspon ordinàriament a l'ordre social?
+    opcions:
+      - |-
+        La impugnació d'una sanció de trànsit.
+      - |-
+        L'anul·lació d'una ordenança municipal.
+      - |-
+        La impugnació de l'acomiadament d'una treballadora amb contracte laboral per part d'un ajuntament.
+      - |-
+        La reclamació de responsabilitat patrimonial per l'estat de la via pública.
+    correcta: C
+    explicacio: |-
+      La pretensió d'acomiadament es fonamenta en una relació laboral. Les altres pretensions són pròpies del contenciós administratiu.
+    revisio: pendent
+
+  - id: G21-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu21-tribunals-instancia
+    enunciat: |-
+      Amb la LO 1/2025, a quin òrgan remeten les mencions als antics jutjats contenciosos administratius territorials?
+    opcions:
+      - |-
+        A les audiències provincials.
+      - |-
+        A les seccions contencioses administratives dels tribunals d'instància.
+      - |-
+        A la secció corresponent del Tribunal Central d'Instància en tots els casos.
+      - |-
+        A les sales contencioses administratives dels tribunals superiors de justícia.
+    correcta: B
+    explicacio: |-
+      La DA 1a de la LO 1/2025 estableix l'equivalència. Els jutjats centrals tenen la seva correspondència pròpia al Tribunal Central d'Instància.
+    revisio: pendent
+
+  - id: G21-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    ordre_fix: true
+    origen: |-
+      apunts: q:comu21-parts-demandades
+    enunciat: |-
+      Qui pot comparèixer com a part demandada quan es demana l'anul·lació d'un acte favorable a un tercer?
+    opcions:
+      - |-
+        L'Administració autora i el tercer els drets o interessos legítims del qual es puguin veure afectats.
+      - |-
+        Únicament l'Administració, perquè la intervenció del tercer queda limitada a l'expedient administratiu.
+      - |-
+        Només el tercer si l'Administració es persona com a recurrent.
+      - |-
+        Cap de les anteriors.
+    correcta: A
+    explicacio: |-
+      L'art. 21 inclou l'Administració autora i les persones o entitats afectables per l'estimació de les pretensions.
+    revisio: pendent
+
+  - id: G21-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu21-efectes-sentencia-reglament
+    enunciat: |-
+      Quan produeix efectes generals la sentència ferma que anul·la una disposició general?
+    opcions:
+      - |-
+        Quan es notifica únicament a l'Administració autora.
+      - |-
+        Amb la publicació oficial de la decisió i dels preceptes anul·lats.
+      - |-
+        En signar-se, encara que no sigui pública.
+      - |-
+        Des de la publicació de l'acte d'interposició.
+    correcta: B
+    explicacio: |-
+      L'art. 72.2 LJCA fixa els efectes generals des de la publicació al diari oficial en què es va publicar la disposició anul·lada.
+    revisio: pendent
+
+  - id: G21-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu21-drets-fonamentals
+    enunciat: |-
+      Quina afirmació és correcta sobre el procediment especial de protecció dels drets fonamentals?
+    opcions:
+      - |-
+        Exclou la intervenció del Ministeri Fiscal.
+      - |-
+        Té caràcter preferent i l'escrit inicial ha d'identificar el dret fonamental que es considera lesionat.
+      - |-
+        Permet impugnar qualsevol infracció de legalitat ordinària sense connexió amb un dret protegit.
+      - |-
+        Es tramita sempre pel procediment ordinari, amb termini d'interposició de dos mesos.
+    correcta: B
+    explicacio: |-
+      Els arts. 114–119 LJCA regulen la preferència, la identificació del dret protegit i la intervenció del Ministeri Fiscal.
+    revisio: pendent
+
+  - id: G21-006
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu21-termini-contencios
+    enunciat: |-
+      Una administració notifica una resolució expressa que posa fi a la via administrativa. Quin termini ordinari té l'interessat per recórrer directament al contenciós?
+    opcions:
+      - |-
+        Sis mesos des de la data en què es va dictar.
+      - |-
+        Dos mesos des de l'endemà de la notificació.
+      - |-
+        Un mes des de l'endemà de la notificació.
+      - |-
+        Tres mesos des de l'endemà de la notificació.
+    correcta: B
+    explicacio: |-
+      L'art. 46.1 LJCA fixa dos mesos per als actes expressos finals en via administrativa.
+    revisio: pendent
+
+  - id: G21-007
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu21-inactivitat
+    enunciat: |-
+      Una persona reclama una prestació concreta deguda en els termes de l'article 29.1 LJCA i l'Administració no compleix ni acorda una solució. Quin és el règim ordinari?
+    opcions:
+      - |-
+        Pot recórrer immediatament i té un mes per interposar el recurs.
+      - |-
+        Ha de recórrer dins els deu dies següents a la reclamació.
+      - |-
+        Pot recórrer després de tres mesos d'inactivitat i té dos mesos per interposar el recurs.
+      - |-
+        Ha d'esperar un mes i després disposa de vint dies per recórrer.
+    correcta: C
+    explicacio: |-
+      Els arts. 29.1 i 46.2 distingeixen els tres mesos d'espera després de la reclamació i els dos mesos d'interposició.
+    revisio: pendent
+
+  - id: G21-008
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu21-apelacio-reglament
+    enunciat: |-
+      En un recurs per una sanció de 12.000 euros, la secció judicial estima la impugnació indirecta d'un reglament. És apel·lable la sentència?
+    opcions:
+      - |-
+        Només si el reglament l'havia aprovat el Consell de Govern.
+      - |-
+        No, perquè la quantia queda per sota de 30.000 euros.
+      - |-
+        Sí, perquè resol una impugnació indirecta de disposicions generals.
+      - |-
+        Només si es demana una indemnització addicional.
+    correcta: C
+    explicacio: |-
+      L'art. 81.2.d estableix aquesta excepció al límit ordinari per quantia.
+    revisio: pendent
+
+  - id: G21-009
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu21-execucio-sentencia
+    enunciat: |-
+      La Generalitat dicta una resolució per eludir el compliment d'una sentència ferma. Quin règim s'aplica?
+    opcions:
+      - |-
+        La resolució és vàlida fins que s'estimi necessàriament un recurs administratiu ordinari.
+      - |-
+        Només el Tribunal Suprem pot intervenir en l'execució.
+      - |-
+        L'acte desplaça la sentència si el dicta un òrgan superior al que va resoldre l'expedient original.
+      - |-
+        La resolució és nul·la i l'òrgan judicial d'execució pot pronunciar-s'hi en els termes de la LJCA.
+    correcta: D
+    explicacio: |-
+      L'art. 103.4 declara nuls els actes contraris al pronunciament dictats amb la finalitat d'eludir-lo. L'art. 103.5 en regula el control en execució.
+    revisio: pendent
+
+  - id: G21-010
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    origen: |-
+      apunts: q:comu21-revisio-sentencia
+    enunciat: |-
+      Després de la fermesa d'una sentència, es recupera un document decisiu que no es va poder aportar per força major. Quina via és potencialment procedent?
+    opcions:
+      - |-
+        La revisió de sentència ferma de l'article 102 LJCA.
+      - |-
+        Una qüestió d'il·legalitat.
+      - |-
+        Una reposició administrativa contra la sentència.
+      - |-
+        Una nova apel·lació per raó de quantia.
+    correcta: A
+    explicacio: |-
+      L'art. 102.1.a preveu la recuperació de documents decisius no aportats per força major com a causa excepcional de revisió.
+    revisio: pendent

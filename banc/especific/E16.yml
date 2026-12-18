@@ -1,0 +1,1302 @@
+# E16 · Intel·ligència artificial i aprenentatge automàtic · importat de preguntes_especific_01_16.tex
+tema: 16
+part: especific
+bloc: E1
+titol: |-
+  Intel·ligència artificial i aprenentatge automàtic
+preguntes:
+  - id: E16-001
+    tipus: teorica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Aprenentatge supervisat i no supervisat
+    origen: |-
+      apunts: q:especifica16-tipus-aprenentatge
+    enunciat: |-
+      Quina diferència hi ha entre aprenentatge supervisat i no supervisat?
+    opcions:
+      - |-
+        El supervisat aplica regles escrites manualment i el no supervisat aprèn de dades.
+      - |-
+        El supervisat disposa d'una resposta objectiu en els exemples; el no supervisat busca patrons sense aquesta resposta.
+      - |-
+        El supervisat utilitza dades numèriques i el no supervisat només textos.
+      - |-
+        El supervisat serveix per predir i el no supervisat exclusivament per generar continguts.
+    correcta: B
+    explicacio: |-
+      L'aprenentatge supervisat utilitza exemples amb una resposta objectiu, com el preu conegut d'un pis o l'etiqueta de correu brossa. El no supervisat busca estructures o patrons sense disposar d'aquesta resposta.
+    revisio: revisada
+
+  - id: E16-002
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Boscos aleatoris i boosting
+    origen: |-
+      apunts: q:especifica16-bosc-boosting
+    enunciat: |-
+      Quina afirmació distingeix correctament un bosc aleatori del boosting?
+    opcions:
+      - |-
+        El bosc combina arbres diversos; el boosting afegeix models successivament per millorar el resultat conjunt.
+      - |-
+        El bosc afegeix arbres successivament per corregir errors; el boosting fa la mitjana d'arbres independents.
+      - |-
+        El bosc combina arbres diversos; el boosting és un mètode no supervisat d'agrupament.
+      - |-
+        El bosc utilitza un únic arbre profund; el boosting combina arbres diversos en paral·lel.
+    correcta: A
+    explicacio: |-
+      El bosc aleatori agrega prediccions d'arbres diversos, entrenats de manera independent. El boosting incorpora models successivament per millorar el resultat conjunt, atenent els errors o la funció de pèrdua.
+
+      Tots dos són mètodes de conjunt supervisats.
+    revisio: revisada
+
+  - id: E16-003
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Retropropagació
+    origen: |-
+      apunts: q:especifica16-retropropagacio
+    enunciat: |-
+      Quina és la funció de la retropropagació en una xarxa neuronal?
+    opcions:
+      - |-
+        Determinar automàticament quina finalitat ha de tenir el model.
+      - |-
+        Calcular com influeixen els paràmetres sobre la funció de pèrdua.
+      - |-
+        Separar les dades d'entrenament de les dades de prova.
+      - |-
+        Substituir les prediccions incorrectes pels valors observats.
+    correcta: B
+    explicacio: |-
+      La retropropagació calcula els gradients: com varia la funció de pèrdua quan es modifiquen els paràmetres. L'optimitzador utilitza aquesta informació per actualitzar els pesos.
+    revisio: revisada
+
+  - id: E16-004
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Aprenentatge profund
+    origen: |-
+      apunts: q:especifica16-profund
+    enunciat: |-
+      Què caracteritza l'aprenentatge profund?
+    opcions:
+      - |-
+        Utilitza xarxes neuronals amb múltiples capes, i garanteix millors resultats que qualsevol model senzill.
+      - |-
+        Utilitza xarxes neuronals amb múltiples capes de transformació.
+      - |-
+        Utilitza un únic model lineal entrenat amb grans volums de dades.
+      - |-
+        Utilitza xarxes neuronals d'una sola capa amb moltes neurones.
+    correcta: B
+    explicacio: |-
+      L'aprenentatge profund utilitza xarxes neuronals amb múltiples capes que aprenen transformacions successives.
+
+      La profunditat no garanteix millors resultats en qualsevol problema.
+    revisio: revisada
+
+  - id: E16-005
+    tipus: teorica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Enfocament del Reglament d'IA
+    origen: |-
+      apunts: q:especifica16-reglament
+    enunciat: |-
+      Segons l'enfocament del Reglament europeu d'IA, com s'han de determinar les obligacions d'un sistema?
+    opcions:
+      - |-
+        Cal examinar la finalitat, l'ús i les condicions de classificació previstes pel Reglament.
+      - |-
+        Els sistemes utilitzats per administracions són automàticament d'alt risc.
+      - |-
+        Depenen de la tècnica utilitzada: les xarxes neuronals profundes són d'alt risc.
+      - |-
+        Un sistema queda exempt d'obligacions si una persona en confirma sempre el resultat.
+    correcta: A
+    explicacio: |-
+      El Reglament (UE) 2024/1689 estableix obligacions segons els riscos i els usos, no segons la tècnica. La classificació d'alt risc s'ha d'examinar segons l'article 6 i els annexos corresponents.
+
+      L'ús per una administració no implica, per si sol, aquesta classificació.
+    revisio: revisada
+
+  - id: E16-006
+    tipus: practica
+    dificultat: baixa
+    font: apunts
+    subtema: |-
+      Predicció del preu d'un pis
+    origen: |-
+      apunts: q:especifica16-regressio
+    enunciat: |-
+      Disposem d'anuncis de pisos amb superfície, ubicació i preu. Volem aprendre a estimar el preu d'un pis nou. Quin tipus de problema és?
+    opcions:
+      - |-
+        Classificació supervisada.
+      - |-
+        Aprenentatge per reforç.
+      - |-
+        Agrupament no supervisat.
+      - |-
+        Regressió supervisada.
+    correcta: D
+    explicacio: |-
+      És un problema supervisat perquè els exemples inclouen el preu conegut. És de regressió perquè es vol predir una quantitat numèrica, no una categoria.
+    revisio: revisada
+
+  - id: E16-007
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Rendiment amb dades noves
+    origen: |-
+      apunts: q:especifica16-sobreajustament
+    enunciat: |-
+      Un model encerta gairebé tots els exemples d'entrenament, però funciona molt pitjor amb dades noves. Quina és l'explicació més probable?
+    opcions:
+      - |-
+        S'ha subajustat: és massa simple per captar els patrons de les dades.
+      - |-
+        Les dades de prova contenien informació de l'entrenament (fuita d'informació).
+      - |-
+        S'ha sobreajustat a les particularitats de l'entrenament.
+      - |-
+        Cal augmentar-ne la complexitat perquè generalitzi a dades noves.
+    correcta: C
+    explicacio: |-
+      El model s'ha adaptat massa a les particularitats de l'entrenament i no generalitza adequadament. Un model subajustat funcionaria malament també amb l'entrenament.
+
+      Una fuita d'informació faria semblar millor el rendiment amb les dades de prova, no pitjor. Augmentar la complexitat pot agreujar el sobreajustament.
+    revisio: revisada
+
+  - id: E16-008
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Exactitud en categories desequilibrades
+    origen: |-
+      apunts: q:especifica16-exactitud
+    enunciat: |-
+      Només un 1% dels casos són fraus. Un sistema classifica tots els casos com a «no frau» i obté un 99% d'encerts. Quina valoració és correcta?
+    opcions:
+      - |-
+        El sistema detecta correctament el 99% dels fraus.
+      - |-
+        El sistema comet falsos positius en tots els casos.
+      - |-
+        El percentatge d'encerts demostra que el sistema és útil per detectar frau.
+      - |-
+        L'exactitud global amaga que el sistema no detecta cap frau.
+    correcta: D
+    explicacio: |-
+      Predir sempre «no frau» encerta tots els casos legítims, que són el 99%, però deixa sense detectar tots els fraus.
+
+      Si «frau» és la categoria positiva, aquests fraus són falsos negatius. Cal examinar els tipus d'error, no només l'exactitud global.
+    revisio: revisada
+
+  - id: E16-009
+    tipus: practica
+    dificultat: mitjana
+    font: apunts
+    subtema: |-
+      Discriminació indirecta
+    origen: |-
+      apunts: q:especifica16-biaix
+    enunciat: |-
+      Un model de selecció de personal deixa d'utilitzar el sexe, però conserva altres variables molt relacionades amb aquesta característica. Què es pot afirmar?
+    opcions:
+      - |-
+        Pot continuar produint discriminació perquè altres variables actuen com a indicadors indirectes.
+      - |-
+        L'exactitud global permet demostrar que les decisions són equitatives.
+      - |-
+        Ja no pot discriminar directament ni indirectament, perquè s'ha eliminat la variable protegida.
+      - |-
+        Només pot discriminar si les variables conservades tenen una correlació perfecta amb el sexe.
+    correcta: A
+    explicacio: |-
+      Eliminar una variable protegida no elimina necessàriament la discriminació. Altres variables poden conservar informació relacionada amb aquesta característica, encara que la relació no sigui perfecta.
+
+      Cal examinar les dades, les decisions i els errors per grups: l'exactitud global no demostra l'equitat.
+    revisio: revisada
+
+  - id: E16-010
+    tipus: practica
+    dificultat: alta
+    font: apunts
+    subtema: |-
+      Selecció de configuracions
+    origen: |-
+      apunts: q:especifica16-validacio
+    enunciat: |-
+      Un equip compara diverses configuracions d'un model i escull la que funciona millor. Quin conjunt de dades hauria d'utilitzar per fer aquesta selecció, reservant-ne un altre per a l'avaluació final?
+    opcions:
+      - |-
+        Les dades que es recolliran després del desplegament.
+      - |-
+        Únicament els exemples d'entrenament que el model ja encerta.
+      - |-
+        El conjunt de validació.
+      - |-
+        El conjunt de prova final, consultant-lo després de cada canvi.
+    correcta: C
+    explicacio: |-
+      El conjunt de validació serveix per comparar configuracions i seleccionar hiperparàmetres. El conjunt de prova s'ha de reservar per avaluar el model final.
+
+      Utilitzar repetidament la prova per escollir el model pot adaptar la selecció a aquestes dades i generar una estimació massa optimista del rendiment.
+    revisio: revisada
+
+  - id: E16-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Què és la intel·ligència artificial
+    enunciat: |-
+      Quina afirmació sobre la intel·ligència artificial (IA) és correcta?
+    opcions:
+      - |-
+        Un sistema d'IA pensa i té consciència com una persona.
+      - |-
+        És un àmbit que desenvolupa sistemes capaços de generar prediccions, recomanacions, decisions o continguts a partir de la informació que reben, sense que això impliqui que pensin o comprenguin com una persona.
+      - |-
+        Només inclou els robots físics.
+      - |-
+        És sinònim de qualsevol programa informàtic.
+    correcta: B
+    explicacio: |-
+      La IA desenvolupa sistemes capaços de generar prediccions, recomanacions, decisions o continguts a partir de la informació que reben (reconèixer objectes, classificar documents, generar una resposta escrita).
+
+      Això no implica que el sistema pensi, comprengui o tingui consciència com una persona.
+    referencia: |-
+      Què és la intel·ligència artificial?
+    revisio: revisada
+
+  - id: E16-012
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Regles explícites i aprenentatge
+    enunciat: |-
+      Quina afirmació sobre automatització, IA i aprenentatge automàtic és correcta?
+    opcions:
+      - |-
+        No tota automatització és IA, i no tota IA es basa en aprenentatge automàtic.
+      - |-
+        Tota automatització és IA.
+      - |-
+        Tota IA es basa necessàriament en aprenentatge automàtic.
+      - |-
+        Un sistema basat en regles escrites per persones aprèn a partir d'exemples.
+    correcta: A
+    explicacio: |-
+      Un sistema basat en regles aplica instruccions definides per persones («si la temperatura supera un llindar, activa una alerta»). Un sistema d'aprenentatge automàtic pot aprendre a partir d'exemples sense que una persona escrigui totes les regles.
+
+      No tota automatització és IA i no tota IA es basa en aprenentatge automàtic.
+    referencia: |-
+      Regles explícites i aprenentatge
+    revisio: revisada
+
+  - id: E16-013
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Algoritme i model
+    enunciat: |-
+      En aprenentatge automàtic, quina és la diferència entre algoritme i model?
+    opcions:
+      - |-
+        L'algoritme és la regla ajustada a les dades; el model, el procediment per aprendre-la.
+      - |-
+        L'algoritme és el procediment d'aprenentatge; el model és l'aplicació a una observació nova.
+      - |-
+        L'algoritme és el procediment per aprendre o calcular; el model és la regla ajustada a les dades després d'entrenar.
+      - |-
+        L'algoritme és el procediment d'aprenentatge; el model és el conjunt de dades d'entrenament.
+    correcta: C
+    explicacio: |-
+      Algoritme: procediment que permet aprendre o calcular, semblant a una recepta. Model: resultat obtingut després de l'aprenentatge, la regla ajustada a les dades.
+
+      Entrenament: procés d'ajustar el model amb exemples. Predicció: aplicació del model a una observació.
+    referencia: |-
+      Aprenentatge automàtic
+    revisio: revisada
+
+  - id: E16-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Variables predictores i objectiu
+    enunciat: |-
+      Per predir el preu d'un pis a partir de la superfície i la ubicació, com s'anomena el preu?
+    opcions:
+      - |-
+        Hiperparàmetre.
+      - |-
+        Variable predictora.
+      - |-
+        Funció d'activació.
+      - |-
+        Variable objectiu.
+    correcta: D
+    explicacio: |-
+      Les característiques utilitzades com a entrada (superfície, ubicació) són les variables predictores. El preu que es vol predir és la variable objectiu.
+    referencia: |-
+      Aprenentatge automàtic: exemple
+    revisio: revisada
+
+  - id: E16-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Regressió i classificació
+    enunciat: |-
+      En aprenentatge supervisat, quina diferència hi ha entre regressió i classificació?
+    opcions:
+      - |-
+        La regressió no utilitza dades etiquetades.
+      - |-
+        La regressió prediu una quantitat (com el preu d'un pis) i la classificació, una categoria (com si un correu és brossa).
+      - |-
+        La classificació prediu una quantitat i la regressió, una categoria.
+      - |-
+        Totes dues agrupen observacions sense resposta objectiu.
+    correcta: B
+    explicacio: |-
+      L'aprenentatge supervisat aprèn a partir d'exemples que inclouen la resposta. Pot ser regressió (predir una quantitat) o classificació (predir una categoria).
+    referencia: |-
+      Tipus d'aprenentatge
+    revisio: revisada
+
+  - id: E16-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Aprenentatge semisupervisat
+    enunciat: |-
+      Què caracteritza l'aprenentatge semisupervisat?
+    opcions:
+      - |-
+        Un agent aprèn a partir de recompenses, combinades amb alguns exemples etiquetats.
+      - |-
+        Combina diversos models entrenats només amb dades sense etiqueta.
+      - |-
+        Combina una part de dades etiquetades amb una altra sense etiqueta, com documents parcialment revisats.
+      - |-
+        Utilitza només dades etiquetades, però amb etiquetes incertes.
+    correcta: C
+    explicacio: |-
+      L'aprenentatge semisupervisat combina una part de dades etiquetades amb una altra sense etiqueta; per exemple, classificar documents quan només una part ha estat revisada manualment.
+
+      Aprendre a partir de recompenses o penalitzacions és l'aprenentatge per reforç.
+    referencia: |-
+      Tipus d'aprenentatge
+    revisio: revisada
+
+  - id: E16-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Aprenentatge per reforç
+    enunciat: |-
+      Quin és l'objectiu de l'aprenentatge per reforç?
+    opcions:
+      - |-
+        Que un agent aprengui a actuar en un entorn millorant la recompensa acumulada.
+      - |-
+        Que un model agrupi observacions semblants a partir de recompenses.
+      - |-
+        Que un model prediga una quantitat a partir d'exemples etiquetats.
+      - |-
+        Que un agent imiti exemples etiquetats d'accions correctes.
+    correcta: A
+    explicacio: |-
+      En l'aprenentatge per reforç, un agent aprèn a actuar en un entorn a partir de recompenses o penalitzacions (per exemple, un programa que aprèn a jugar provant accions). L'objectiu és millorar la recompensa acumulada.
+
+      Aprendre d'exemples etiquetats és aprenentatge supervisat, i agrupar observacions, no supervisat.
+    referencia: |-
+      Tipus d'aprenentatge
+    revisio: revisada
+
+  - id: E16-018
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      IA generativa
+    enunciat: |-
+      Quina afirmació sobre la IA generativa és correcta?
+    opcions:
+      - |-
+        És una capacitat o un ús, i una resposta fluida i ben argumentada en garanteix l'exactitud.
+      - |-
+        És un quart tipus d'aprenentatge, al costat del supervisat, el no supervisat i el per reforç.
+      - |-
+        És una capacitat o un ús limitat a generar text, que pot produir al·lucinacions.
+      - |-
+        Descriu una capacitat o un ús (textos, imatges, àudio o codi), no un tipus d'aprenentatge; pot produir afirmacions plausibles però falses.
+    correcta: D
+    explicacio: |-
+      La IA generativa produeix continguts, com textos, imatges, àudio o codi. Una resposta fluida no garanteix exactitud: el sistema pot produir afirmacions plausibles però falses, sovint anomenades al·lucinacions.
+
+      Descriu una capacitat o un ús; no és una categoria equivalent a supervisat o no supervisat.
+    referencia: |-
+      IA generativa
+    revisio: revisada
+
+  - id: E16-019
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Regressió logística
+    enunciat: |-
+      Quina afirmació sobre la regressió logística és correcta?
+    opcions:
+      - |-
+        Modelitza una quantitat contínua, com el preu d'un pis, i un llindar la converteix en categories.
+      - |-
+        Modelitza la probabilitat d'un resultat, habitualment binari, que un llindar converteix en classificació; s'usa en estadística i en aprenentatge automàtic.
+      - |-
+        Modelitza la probabilitat d'un resultat binari, però és una tècnica exclusiva de l'aprenentatge automàtic.
+      - |-
+        Modelitza la probabilitat de pertànyer a grups descoberts sense etiquetes, com un mètode d'agrupament.
+    correcta: B
+    explicacio: |-
+      La regressió lineal relaciona una variable quantitativa amb predictors. La logística modelitza la probabilitat d'un resultat, habitualment binari (per exemple, que un missatge sigui brossa), i un llindar la converteix en una classificació; és supervisada.
+
+      Una mateixa tècnica pot utilitzar-se en estadística tradicional i en aprenentatge automàtic: no són mons separats.
+    referencia: |-
+      Regressió lineal i logística
+    revisio: revisada
+
+  - id: E16-020
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Arbres de decisió
+    enunciat: |-
+      Quina afirmació sobre els arbres de decisió és correcta?
+    opcions:
+      - |-
+        Sempre generalitzen millor com més complexos són.
+      - |-
+        No es poden explicar mai.
+      - |-
+        Divideixen les dades mitjançant preguntes successives; són fàcils d'explicar quan són petits, però un arbre molt complex pot adaptar-se massa a les dades d'entrenament.
+      - |-
+        Són un mètode d'agrupament no supervisat.
+    correcta: C
+    explicacio: |-
+      Un arbre de decisió divideix les dades mitjançant preguntes successives (el pis té més de 80 m²? és en una determinada zona?). Cada recorregut acaba en una predicció.
+
+      Són fàcils d'explicar quan són petits, però un arbre molt complex pot adaptar-se massa als exemples d'entrenament.
+    referencia: |-
+      Arbres de decisió
+    revisio: revisada
+
+  - id: E16-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Transparència i explicabilitat
+    enunciat: |-
+      Quina afirmació sobre la transparència i l'explicabilitat dels sistemes d'IA és correcta?
+    opcions:
+      - |-
+        La transparència informa de l'ús d'IA, la finalitat i les limitacions; l'explicabilitat ajuda a entendre un resultat, però no en demostra la correcció.
+      - |-
+        La transparència informa de l'ús d'IA; una explicació comprensible del resultat demostra que és just.
+      - |-
+        La transparència informa de l'ús d'IA; l'explicabilitat consisteix a publicar el codi font del sistema.
+      - |-
+        La transparència només és exigible als sistemes prohibits; l'explicabilitat, als d'alt risc.
+    correcta: A
+    explicacio: |-
+      La transparència informa que s'utilitza IA, amb quina finalitat i amb quines limitacions. L'explicabilitat ajuda a comprendre el funcionament o els factors que intervenen en un resultat; no equival a publicar el codi.
+
+      Una explicació comprensible no demostra que el resultat sigui correcte, just o causal.
+    referencia: |-
+      Impacte social i ètic: transparència i explicabilitat
+    revisio: revisada
+
+  - id: E16-022
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Màquines de vectors de suport
+    enunciat: |-
+      Quina afirmació sobre les màquines de vectors de suport (SVM) és correcta?
+    opcions:
+      - |-
+        Busquen una frontera amb un marge ampli, però només poden trobar fronteres rectes en l'espai original.
+      - |-
+        Agrupen observacions sense etiquetes al voltant dels vectors de suport, com el $k$-means.
+      - |-
+        Busquen la frontera que minimitza el marge entre grups i, amb *kernels*, poden representar fronteres no lineals.
+      - |-
+        Busquen una frontera que separi els grups amb un marge ampli i, mitjançant *kernels*, poden representar fronteres no lineals.
+    correcta: D
+    explicacio: |-
+      Les SVM són un mètode supervisat que classifica observacions buscant una frontera que separi els grups amb un marge ampli (no mínim).
+
+      Mitjançant funcions anomenades *kernels* poden representar fronteres no lineals: no cal que la frontera sigui una recta en l'espai original.
+    referencia: |-
+      Màquines de vectors de suport
+    revisio: revisada
+
+  - id: E16-023
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      k-means i components principals
+    enunciat: |-
+      Quina diferència hi ha entre el $k$-means i l'anàlisi de components principals?
+    opcions:
+      - |-
+        El $k$-means resumeix variables en combinacions; l'anàlisi de components principals agrupa observacions.
+      - |-
+        El $k$-means agrupa observacions segons la proximitat a $k$ centres; l'ACP resumeix variables en combinacions que expliquen la variabilitat.
+      - |-
+        El $k$-means agrupa observacions segons la proximitat a $k$ centres i en determina automàticament el nombre.
+      - |-
+        Tots dos agrupen observacions: el $k$-means per centres i l'anàlisi de components principals per variància.
+    correcta: B
+    explicacio: |-
+      El $k$-means és un mètode no supervisat que divideix observacions en $k$ grups segons la proximitat als seus centres; cal escollir el nombre de grups i interpretar-ne el significat. L'anàlisi de components principals (ACP) resumeix la informació de diverses variables.
+
+      Reduir dimensió no és el mateix que descobrir grups: una tècnica resumeix variables i l'altra agrupa observacions.
+    referencia: |-
+      Agrupament i reducció de dimensió
+    revisio: revisada
+
+  - id: E16-024
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Paràmetres i hiperparàmetres
+    enunciat: |-
+      Quin dels elements següents és un hiperparàmetre?
+    opcions:
+      - |-
+        Els pesos d'una xarxa neuronal ajustats durant l'entrenament.
+      - |-
+        Els coeficients estimats d'una regressió.
+      - |-
+        La profunditat màxima d'un arbre de decisió.
+      - |-
+        La predicció d'una observació nova.
+    correcta: C
+    explicacio: |-
+      Els paràmetres s'aprenen durant l'ajust (pesos, coeficients). Els hiperparàmetres són configuracions, com el nombre de veïns o la profunditat màxima d'un arbre, i s'escullen habitualment amb el conjunt de validació.
+    referencia: |-
+      Entrenament, validació i prova
+    revisio: revisada
+
+  - id: E16-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Validació creuada amb dependència
+    enunciat: |-
+      Quina afirmació sobre la validació creuada és correcta?
+    opcions:
+      - |-
+        Si les observacions depenen entre si, la partició ha de respectar-ho; per predir el futur, no s'ha d'usar informació futura.
+      - |-
+        Les particions han de ser aleatòries, també amb sèries temporals, per evitar biaixos de selecció.
+      - |-
+        Repeteix particions per aprofitar millor les dades i, per això, substitueix el conjunt de prova final.
+      - |-
+        Si les observacions depenen entre si, cal augmentar el nombre de particions aleatòries per compensar-ho.
+    correcta: A
+    explicacio: |-
+      La validació creuada repeteix particions per aprofitar millor les dades disponibles, però no substitueix la reserva d'un conjunt de prova per a l'avaluació final.
+
+      Si les observacions depenen entre si, la partició ha de respectar aquesta estructura; més particions aleatòries no ho resolen. Per predir el futur, per exemple, cal evitar utilitzar informació futura per construir el model.
+    referencia: |-
+      Entrenament, validació i prova
+    revisio: revisada
+
+  - id: E16-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pràctiques prohibides
+    enunciat: |-
+      Quina afirmació sobre les pràctiques prohibides del Reglament (UE) 2024/1689 (Reglament d'IA) és correcta?
+    opcions:
+      - |-
+        L'article 5 prohibeix qualsevol classificació de persones, perquè constitueix puntuació social.
+      - |-
+        L'article 5 prohibeix els sistemes d'IA que les administracions utilitzen en decisions sobre persones.
+      - |-
+        L'article 6 prohibeix determinats usos, com la manipulació i la puntuació social, en qualsevol condició.
+      - |-
+        L'article 5 prohibeix determinats usos (certes formes de manipulació, explotació de vulnerabilitats, puntuació social…) sota les condicions del Reglament.
+    correcta: D
+    explicacio: |-
+      L'article 5 prohibeix determinats usos, com certes formes de manipulació, explotació de vulnerabilitats i puntuació social, sota les condicions definides pel Reglament. L'article 6 regula la classificació d'alt risc.
+
+      La prohibició depèn del supòsit jurídic: no tota classificació de persones és automàticament puntuació social prohibida.
+    referencia: |-
+      Reglament europeu d'intel·ligència artificial
+    revisio: revisada
+
+  - id: E16-027
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Neurona artificial
+    enunciat: |-
+      Quin és el funcionament d'una neurona en una xarxa neuronal artificial?
+    opcions:
+      - |-
+        Rep valors d'entrada, en calcula la mitjana sense pesos i transmet el resultat.
+      - |-
+        Rep valors d'entrada, els combina amb pesos i un terme addicional, aplica una funció d'activació i transmet el resultat.
+      - |-
+        Emmagatzema exemples d'entrenament i els compara amb l'observació nova.
+      - |-
+        Rep valors d'entrada, els combina amb pesos i transmet la combinació lineal, sense funció d'activació.
+    correcta: B
+    explicacio: |-
+      Una neurona rep valors d'entrada, els combina amb pesos i un terme addicional, aplica una funció d'activació i transmet el resultat. Els pesos s'ajusten durant l'entrenament, i les funcions d'activació permeten, entre altres coses, representar relacions no lineals.
+
+      La comparació amb el cervell és una inspiració, no una reproducció.
+    referencia: |-
+      Què és una xarxa neuronal?
+    revisio: revisada
+
+  - id: E16-028
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Fonts de biaix
+    enunciat: |-
+      Un model s'entrena amb etiquetes que incorporen decisions discriminatòries preses en el passat. Quin tipus de biaix és?
+    opcions:
+      - |-
+        Biaix de selecció.
+      - |-
+        Biaix d'aplicació.
+      - |-
+        Biaix d'etiquetatge.
+      - |-
+        Biaix d'automatització.
+    correcta: C
+    explicacio: |-
+      Els biaixos poden aparèixer en diverses etapes:
+
+      - **selecció**: grups poc representats a les dades;
+      - **mesura**: variables que no mesuren igualment bé tots els grups;
+      - **etiquetatge**: respostes d'entrenament amb errors o decisions discriminatòries;
+      - **modelatge**: objectiu o llindar que afavoreix alguns resultats;
+      - **aplicació**: ús en una població diferent d'aquella on s'ha validat.
+
+      El biaix d'automatització és la confiança excessiva d'una persona en les recomanacions del sistema.
+    referencia: |-
+      D'on poden provenir els biaixos?
+    revisio: revisada
+
+  - id: E16-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Arquitectures de xarxes neuronals
+    enunciat: |-
+      Quina correspondència entre arquitectures de xarxes neuronals i característiques és correcta?
+    opcions:
+      - |-
+        Convolucionals: patrons locals, com els d'una imatge; recurrents: seqüències; *transformers*: mecanismes d'atenció.
+      - |-
+        Convolucionals: seqüències, amb informació anterior; recurrents: patrons locals d'imatges; *transformers*: mecanismes d'atenció.
+      - |-
+        Convolucionals: patrons locals; recurrents: seqüències; *transformers*: recompenses acumulades en un entorn.
+      - |-
+        Convolucionals: patrons locals; recurrents: mecanismes d'atenció; *transformers*: seqüències amb informació anterior.
+    correcta: A
+    explicacio: |-
+      Les xarxes convolucionals són especialment adequades per captar patrons locals, com els d'una imatge. Les recurrents estan dissenyades per tractar seqüències, tenint en compte informació anterior.
+
+      Els *transformers* utilitzen mecanismes d'atenció per relacionar parts de l'entrada i tenen una presència destacada en models de llenguatge.
+    referencia: |-
+      Arquitectures i aplicacions
+    revisio: revisada
+
+  - id: E16-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Proveïdor i responsable del desplegament
+    enunciat: |-
+      En el Reglament d'IA, quina diferència hi ha entre el proveïdor i el responsable del desplegament?
+    opcions:
+      - |-
+        El proveïdor utilitza el sistema sota la seva autoritat; el responsable del desplegament el desenvolupa o comercialitza.
+      - |-
+        El proveïdor desenvolupa o comercialitza el sistema; el responsable del desplegament és la persona afectada per les decisions.
+      - |-
+        El proveïdor desenvolupa el sistema i n'és l'únic obligat; el responsable del desplegament no té obligacions.
+      - |-
+        El proveïdor desenvolupa o comercialitza el sistema; el responsable del desplegament l'utilitza sota la seva autoritat.
+    correcta: D
+    explicacio: |-
+      El Reglament distingeix el proveïdor, que desenvolupa o comercialitza el sistema en les condicions previstes, i el responsable del desplegament, que l'utilitza sota la seva autoritat. Totes dues figures tenen obligacions; la persona afectada és una altra figura.
+
+      El règim d'alt risc preveu requisits de gestió de riscos, qualitat i governança de les dades, documentació i traçabilitat, informació d'ús, supervisió humana, i exactitud, robustesa i ciberseguretat.
+    referencia: |-
+      Obligacions principals
+    revisio: revisada
+
+  - id: E16-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Sistema basat en regles
+    enunciat: |-
+      Un sistema activa una alerta quan la temperatura d'una sala supera els 30 °C, segons una regla escrita per un tècnic. Com es classifica?
+    opcions:
+      - |-
+        Aprenentatge per reforç.
+      - |-
+        IA generativa.
+      - |-
+        Sistema basat en regles explícites, sense aprenentatge a partir d'exemples.
+      - |-
+        Aprenentatge profund.
+    correcta: C
+    explicacio: |-
+      Un sistema basat en regles aplica instruccions definides per persones. Un sistema d'aprenentatge automàtic aprendria a detectar situacions a partir d'exemples, sense que una persona n'escrivís totes les regles.
+    referencia: |-
+      Regles explícites i aprenentatge
+    revisio: revisada
+
+  - id: E16-032
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Agrupar establiments
+    enunciat: |-
+      Un servei d'estadística vol agrupar establiments amb característiques semblants. No disposa de cap categoria prèvia. Quin enfocament és adequat i quina precaució cal tenir?
+    opcions:
+      - |-
+        Aprenentatge no supervisat; els grups descoberts no són necessàriament categories reals o útils i cal interpretar-los.
+      - |-
+        Aprenentatge supervisat; cal etiquetar prèviament els grups que es volen obtenir.
+      - |-
+        Aprenentatge no supervisat; els grups obtinguts corresponen a categories reals de la població.
+      - |-
+        Aprenentatge per reforç; cal definir recompenses per a cada establiment.
+    correcta: A
+    explicacio: |-
+      L'aprenentatge no supervisat busca patrons sense una resposta objectiu etiquetada, com agrupar establiments amb característiques semblants (per exemple, amb $k$-means).
+
+      Els grups descoberts no són necessàriament categories reals o útils: cal interpretar-los.
+    referencia: |-
+      Tipus d'aprenentatge
+    revisio: revisada
+
+  - id: E16-033
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Codificació automàtica de respostes obertes
+    enunciat: |-
+      Un servei d'estadística vol utilitzar un model de llenguatge per codificar 50.000 respostes obertes d'ocupació segons una classificació oficial. Quina actuació és adequada?
+    opcions:
+      - |-
+        Acceptar les codificacions amb una confiança declarada pel model superior al 90%.
+      - |-
+        Codificar-ho tot automàticament i revisar només les respostes que el model deixa en blanc.
+      - |-
+        Validar una mostra amb codificació manual al principi i, si és bona, deixar de fer-ne seguiment.
+      - |-
+        Validar els resultats (per exemple, amb una mostra codificada manualment) i fer-ne seguiment, perquè un error es pot propagar.
+    correcta: D
+    explicacio: |-
+      La IA pot ajudar a codificar respostes obertes o classificar activitats, però els resultats requereixen validació i seguiment continuat: un error automatitzat es pot propagar a moltes observacions, i el comportament pot canviar amb el temps.
+
+      Una resposta fluida o una confiança declarada pel model no garanteixen exactitud.
+    referencia: |-
+      IA generativa: aplicacions estadístiques
+    revisio: revisada
+
+  - id: E16-034
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Al·lucinacions
+    enunciat: |-
+      Un assistent de text cita, amb tota seguretat, una llei amb un número i una data que no existeixen. Com s'anomena aquest fenomen?
+    opcions:
+      - |-
+        Sobreajustament.
+      - |-
+        Al·lucinació.
+      - |-
+        Fuita d'informació.
+      - |-
+        Biaix de selecció.
+    correcta: B
+    explicacio: |-
+      La IA generativa pot produir afirmacions plausibles però falses, sovint anomenades al·lucinacions. Una resposta fluida no garanteix exactitud.
+    referencia: |-
+      IA generativa
+    revisio: revisada
+
+  - id: E16-035
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Predicció amb veïns més propers
+    enunciat: |-
+      Per estimar el preu d'un pis amb el mètode dels $k=3$ veïns més propers, se seleccionen els tres pisos més semblants, que valen 200, 220 i 240 milers d'euros. Si la predicció és la mitjana dels veïns, quin preu s'estima?
+    opcions:
+      - |-
+        220 milers d'euros.
+      - |-
+        200 milers d'euros.
+      - |-
+        660 milers d'euros.
+      - |-
+        240 milers d'euros.
+    correcta: A
+    explicacio: |-
+      \[ \frac{200+220+240}{3}=220. \]
+
+      El mètode dels $k$ veïns més propers prediu a partir dels exemples més semblants. Cal decidir quants veïns s'utilitzen, com es mesura la semblança i com es tracten les escales de les variables.
+    referencia: |-
+      Veïns més propers
+    revisio: revisada
+
+  - id: E16-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Escales en els veïns més propers
+    enunciat: |-
+      Un model de veïns més propers fa servir la superfície (40–150 m²) i la distància al centre en metres (0–20.000). Quin problema hi pot haver?
+    opcions:
+      - |-
+        Cap: el mètode de veïns més propers no depèn de les escales de les variables.
+      - |-
+        La superfície dominarà la distància, perquè la seva variació relativa és més gran.
+      - |-
+        La distància al centre pot dominar la mesura de semblança només per la seva escala; convé estandarditzar les variables.
+      - |-
+        La distància al centre dominarà la semblança; convé eliminar-la del model.
+    correcta: C
+    explicacio: |-
+      Si una variable té una escala molt gran, pot dominar la distància sense ser la més rellevant. Una diferència de 1.000 metres pesaria molt més que una de 50 m².
+
+      Estandarditzar les variables evita aquest efecte sense haver de renunciar a la informació de cap variable.
+    referencia: |-
+      Veïns més propers
+    revisio: revisada
+
+  - id: E16-037
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Llindar de classificació
+    enunciat: |-
+      Una regressió logística dona aquestes probabilitats de frau a quatre casos: 0,30; 0,55; 0,70 i 0,45. Un cas es marca com a frau si la probabilitat és igual o superior al llindar. Quants casos es marquen amb un llindar de 0,5 i quants amb un de 0,4?
+    opcions:
+      - |-
+        3 i 2; baixar el llindar redueix els casos marcats.
+      - |-
+        2 i 2; el llindar de 0,4 no afecta cap cas nou.
+      - |-
+        2 i 4; baixar el llindar detecta més casos i redueix els falsos positius.
+      - |-
+        2 i 3; baixar el llindar detecta més casos, però pot augmentar els falsos positius.
+    correcta: D
+    explicacio: |-
+      Amb 0,5: 0,55 i 0,70 → 2 casos. Amb 0,4: 0,45, 0,55 i 0,70 → 3 casos (0,30 no arriba al llindar).
+
+      Baixar el llindar de decisió acostuma a detectar més casos, però també pot augmentar els falsos positius.
+    referencia: |-
+      Regressió logística; mesures de rendiment
+    revisio: revisada
+
+  - id: E16-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Reduir el sobreajustament
+    enunciat: |-
+      Un arbre de decisió molt profund encerta el 99% de l'entrenament i només el 70% amb dades noves. Quina mesura és adequada?
+    opcions:
+      - |-
+        Augmentar la profunditat de l'arbre perquè capti més patrons.
+      - |-
+        Utilitzar un model menys complex (per exemple, limitar la profunditat), regularització o aturada primerenca.
+      - |-
+        Afegir més variables predictores perquè l'arbre generalitzi millor.
+      - |-
+        Reduir el conjunt d'entrenament perquè l'arbre memoritzi menys casos.
+    correcta: B
+    explicacio: |-
+      Hi ha sobreajustament quan un model aprèn massa les particularitats de l'entrenament i funciona pitjor amb observacions noves.
+
+      Per reduir-lo es poden utilitzar models menys complexos, regularització i aturada primerenca de l'entrenament. Més profunditat o més variables el poden agreujar, i menys dades d'entrenament no l'eviten.
+    referencia: |-
+      Sobreajustament i generalització
+    revisio: revisada
+
+  - id: E16-039
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fuita d'informació en la preparació
+    enunciat: |-
+      Un equip estandarditza totes les variables amb la mitjana i la desviació estàndard del conjunt complet de dades i, després, el separa en entrenament i prova. Quin problema hi ha?
+    opcions:
+      - |-
+        Cap: l'estandardització és una transformació lineal que no afecta l'avaluació.
+      - |-
+        Biaix de selecció: el conjunt de prova deixa de ser representatiu de la població.
+      - |-
+        Fuita d'informació: la preparació ha usat conjuntament dades d'entrenament i de prova, i la valoració pot ser massa optimista.
+      - |-
+        Fuita d'informació, que es resol estandarditzant la prova amb la seva pròpia mitjana i desviació.
+    correcta: C
+    explicacio: |-
+      La fuita d'informació es produeix quan l'entrenament utilitza informació que no estaria disponible en el moment real de predir, o quan es preparen les dades utilitzant conjuntament informació de l'entrenament i de la prova. Això pot donar una valoració massa optimista.
+
+      Les mitjanes i desviacions s'han de calcular amb l'entrenament i aplicar-les després a la prova, no recalcular-les amb la prova.
+    referencia: |-
+      Fuita d'informació
+    revisio: revisada
+
+  - id: E16-040
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Validació amb sèries temporals
+    enunciat: |-
+      Per predir l'atur del mes següent, un equip fa validació creuada amb particions aleatòries de 10 anys de dades mensuals, de manera que entrena amb mesos posteriors als que avalua. Quina valoració és adequada?
+    opcions:
+      - |-
+        La partició ha de respectar l'ordre temporal (entrenar amb el passat i avaluar amb el futur); altrament el rendiment sembla millor del real.
+      - |-
+        És correcte: la validació creuada aleatòria aprofita millor els 120 mesos disponibles.
+      - |-
+        Cal mantenir particions aleatòries, però més nombroses, perquè la dependència temporal es compensi.
+      - |-
+        El problema és que la partició aleatòria redueix la mida de l'entrenament, no l'ús d'informació futura.
+    correcta: A
+    explicacio: |-
+      Si les observacions depenen entre si, la partició ha de respectar aquesta estructura. Per predir el futur cal evitar utilitzar informació futura per construir el model; altrament hi ha fuita d'informació i una valoració massa optimista.
+
+      Augmentar el nombre de particions aleatòries no resol el problema.
+    referencia: |-
+      Entrenament, validació i prova; fuita d'informació
+    revisio: revisada
+
+  - id: E16-041
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sensibilitat i precisió
+    enunciat: |-
+      De 200 casos, 50 són fraus. El model en detecta 40, en deixa passar 10 i assenyala erròniament 20 casos legítims. Quines són la sensibilitat i la precisió (valor predictiu positiu)?
+    opcions:
+      - |-
+        Sensibilitat 66,7% i precisió 80%.
+      - |-
+        Sensibilitat 80% i precisió 86,7%.
+      - |-
+        Sensibilitat 85% i precisió 66,7%.
+      - |-
+        Sensibilitat 80% i precisió 66,7%.
+    correcta: D
+    explicacio: |-
+      VP = 40, FN = 10, FP = 20, VN = 150 − 20 = 130.
+
+      \[ \text{Sensibilitat}=\frac{40}{50}=80\%, \qquad \text{Precisió}=\frac{40}{40+20}\simeq66{,}7\%. \]
+
+      L'especificitat és $130/150\simeq86{,}7\%$ i l'exactitud global, $(40+130)/200=85\%$. La sensibilitat pregunta quants positius reals es detecten; la precisió, quantes alertes són correctes.
+    referencia: |-
+      Mesures de rendiment
+    revisio: revisada
+
+  - id: E16-042
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Falsos positius i falsos negatius
+    enunciat: |-
+      En un sistema de detecció de frau, on «frau» és la categoria positiva, què és un fals positiu?
+    opcions:
+      - |-
+        Un frau que el sistema no detecta.
+      - |-
+        Un cas legítim que el sistema assenyala injustificadament com a frau.
+      - |-
+        Un frau detectat correctament.
+      - |-
+        Un cas legítim reconegut correctament.
+    correcta: B
+    explicacio: |-
+      Fals positiu: predir que hi ha la característica quan no hi és (assenyalar injustificadament un cas legítim). Fals negatiu: no detectar una característica que sí que hi és (deixar passar un frau). Cal valorar els tipus d'error, els seus costos i els resultats per grups.
+    referencia: |-
+      Mesures de rendiment
+    revisio: revisada
+
+  - id: E16-043
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mesures d'error en regressió
+    enunciat: |-
+      Els errors de predicció d'un model de regressió en quatre observacions són 2, −2, 4 i 0. Quins són l'error absolut mitjà (EAM) i l'error quadràtic mitjà (EQM)?
+    opcions:
+      - |-
+        EAM 1 i EQM 6.
+      - |-
+        EAM 6 i EQM 2.
+      - |-
+        EAM 2 i EQM 6.
+      - |-
+        EAM 2 i EQM 2,45.
+    correcta: C
+    explicacio: |-
+      \[ \text{EAM}=\frac{2+2+4+0}{4}=2, \qquad \text{EQM}=\frac{4+4+16+0}{4}=6. \]
+
+      1 és la mitjana dels errors amb signe (els positius i negatius es compensen) i 2,45 és l'arrel de l'EQM.
+    referencia: |-
+      Mesures de rendiment
+    revisio: revisada
+
+  - id: E16-044
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Descens del gradient
+    enunciat: |-
+      Un pes val 2, el gradient de la pèrdua respecte d'aquest pes és 0,5 i la taxa d'aprenentatge és 0,1. Amb el descens del gradient, quin és el nou valor del pes?
+    opcions:
+      - |-
+        1,95.
+      - |-
+        2,05.
+      - |-
+        1,5.
+      - |-
+        2,5.
+    correcta: A
+    explicacio: |-
+      El descens del gradient modifica el pes en la direcció que redueix la pèrdua:
+
+      \[ w_{\text{nou}}=w-\eta\cdot\text{gradient}=2-0{,}1\cdot0{,}5=1{,}95. \]
+
+      La taxa d'aprenentatge controla la magnitud dels canvis: massa grans poden desestabilitzar l'entrenament; massa petits, alentir-lo.
+    referencia: |-
+      Com s'entrena una xarxa?
+    revisio: revisada
+
+  - id: E16-045
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Èpoques i lots
+    enunciat: |-
+      Una xarxa s'entrena amb 10.000 exemples, en lots de 100 exemples i durant 5 èpoques. Si els pesos s'actualitzen un cop per lot, quantes actualitzacions es fan en total?
+    opcions:
+      - |-
+        100.
+      - |-
+        50.000.
+      - |-
+        5.
+      - |-
+        500.
+    correcta: D
+    explicacio: |-
+      Una època és una passada pel conjunt d'entrenament: $10.000/100=100$ lots i, per tant, 100 actualitzacions per època. En 5 èpoques: $100\cdot5=500$ actualitzacions.
+    referencia: |-
+      Com s'entrena una xarxa?
+    revisio: revisada
+
+  - id: E16-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Càlcul d'una neurona
+    enunciat: |-
+      Una neurona rep les entrades $x_1=2$ i $x_2=1$, amb pesos $w_1=0{,}5$ i $w_2=-2$ i terme addicional $b=0{,}5$. Aplica la funció d'activació ReLU, $f(z)=\max(0,z)$. Quina sortida transmet?
+    opcions:
+      - |-
+        −0,5.
+      - |-
+        0.
+      - |-
+        0,5.
+      - |-
+        3,5.
+    correcta: B
+    explicacio: |-
+      \[ z=0{,}5\cdot2+(-2)\cdot1+0{,}5=-0{,}5, \qquad f(z)=\max(0;\,-0{,}5)=0. \]
+
+      La neurona combina les entrades amb pesos i un terme addicional i aplica una funció d'activació, que permet representar relacions no lineals.
+    referencia: |-
+      Què és una xarxa neuronal?
+    revisio: revisada
+
+  - id: E16-047
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Biaix d'automatització
+    enunciat: |-
+      Una tècnica ha de revisar les recomanacions d'un sistema d'IA, però en la pràctica les confirma totes sense examinar-les. Què passa?
+    opcions:
+      - |-
+        Hi ha supervisió humana efectiva, perquè una persona confirma cada recomanació.
+      - |-
+        Hi ha fuita d'informació, perquè la persona coneix el resultat del model.
+      - |-
+        Hi ha biaix d'automatització: la supervisió ha de permetre comprendre limitacions, revisar resultats i intervenir.
+      - |-
+        Hi ha sobreajustament de la persona a les recomanacions del model.
+    correcta: C
+    explicacio: |-
+      La supervisió humana ha de permetre comprendre les limitacions, revisar resultats i intervenir efectivament.
+
+      No és suficient que una persona confirmi automàticament les recomanacions: aquesta confiança excessiva s'anomena biaix d'automatització.
+    referencia: |-
+      Impacte social i ètic: supervisió humana
+    revisio: revisada
+
+  - id: E16-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Criteris d'equitat
+    enunciat: |-
+      Un model concedeix una ajuda al 30% de les persones de dos grups. Tanmateix, la taxa de falsos positius és del 10% en un grup i del 25% en l'altre. Quina valoració és adequada?
+    opcions:
+      - |-
+        Compleix el criteri de taxes d'error semblants, però no el de proporcions semblants de decisions favorables.
+      - |-
+        Compleix tots dos criteris, perquè les proporcions de decisions favorables són iguals en els dos grups.
+      - |-
+        Compleix el criteri de proporcions semblants i, eliminant la variable de grup, també compliria el d'errors.
+      - |-
+        Compleix el criteri de proporcions semblants de decisions favorables, però no el de taxes d'error semblants; cal justificar el criteri escollit.
+    correcta: D
+    explicacio: |-
+      L'equitat no té una única mesura: es pot estudiar si els grups reben decisions favorables en proporcions semblants (aquí, 30% en tots dos), si tenen taxes semblants de falsos positius o falsos negatius (aquí, 10% i 25%), o si una mateixa probabilitat predita té un significat comparable entre grups.
+
+      Aquests criteris poden entrar en conflicte i no es poden exigir tots simultàniament en qualsevol situació: cal justificar el que s'escull i valorar les conseqüències dels errors. Eliminar una variable protegida no garanteix eliminar la discriminació.
+    referencia: |-
+      Què significa equitat?
+    revisio: revisada
+
+  - id: E16-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Calendari d'aplicació del Reglament d'IA
+    enunciat: |-
+      Segons el temari (situació a novembre de 2026), des de quan s'apliquen les obligacions d'alt risc a un sistema de selecció de personal inclòs a l'annex III del Reglament d'IA?
+    opcions:
+      - |-
+        Des del 2 de desembre de 2027.
+      - |-
+        Des del 2 de febrer de 2025.
+      - |-
+        Des del 2 d'agost de 2026, com totes les obligacions d'alt risc.
+      - |-
+        Des del 2 d'agost de 2028.
+    correcta: A
+    explicacio: |-
+      Calendari vigent a novembre de 2026 (Reglament (UE) 2024/1689, modificat pel Reglament (UE) 2026/1744):
+
+      - 2 de febrer de 2025: alfabetització en IA i prohibicions inicials;
+      - 2 d'agost de 2025: determinades normes de governança i models d'ús general;
+      - 2 d'agost de 2026: data general d'aplicació, amb excepcions i règims transitoris;
+      - 2 de desembre de 2027: obligacions d'alt risc dels sistemes de l'annex III;
+      - 2 d'agost de 2028: sistemes vinculats a productes de l'annex I.
+
+      No és correcte afirmar que totes les obligacions d'alt risc s'apliquen des de l'agost de 2026.
+    referencia: |-
+      Aplicació progressiva
+    revisio: revisada
+
+  - id: E16-050
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Decisions automatitzades
+    enunciat: |-
+      Una administració denega sol·licituds d'ajuda únicament a partir d'una puntuació automàtica, sense cap intervenció humana. Quina norma cal considerar especialment?
+    opcions:
+      - |-
+        El Reglament d'IA, que substitueix el RGPD en les decisions automatitzades.
+      - |-
+        L'article 22 del RGPD: dret a no ser objecte de decisions basades únicament en tractament automatitzat, amb excepcions i garanties.
+      - |-
+        L'article 22 del RGPD, que prohibeix qualsevol suport automatitzat en decisions administratives.
+      - |-
+        L'article 5 del Reglament d'IA, que prohibeix qualsevol puntuació automàtica de sol·licitants.
+    correcta: B
+    explicacio: |-
+      El Reglament d'IA no substitueix el RGPD. L'article 22 del RGPD reconeix el dret a no ser objecte de determinades decisions basades únicament en tractament automatitzat que produeixin efectes jurídics o afectin significativament de manera similar.
+
+      Hi ha excepcions previstes legalment i garanties aplicables; no equival a una prohibició general de qualsevol suport automatitzat. L'article 5 del Reglament d'IA prohibeix usos concrets (com determinades puntuacions socials), no qualsevol puntuació.
+    referencia: |-
+      Protecció de dades personals
+    revisio: revisada
