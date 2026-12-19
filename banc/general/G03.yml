@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       L'article 18 de l'LTC permet exercir el dret d'accés a partir dels 16 anys, sense necessitat d'acreditar un interès personal, motivar la sol·licitud ni invocar cap norma.
     revisio: pendent
+
+  - id: G03-011
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Beneficis de la transparència
+    origen: |-
+      test2024: tema 3, pregunta 1
+    enunciat: |-
+      Quin dels efectes següents no és un dels beneficis de la transparència?
+    opcions:
+      - |-
+        Reforçar el control i la fiscalització de la gestió pública.
+      - |-
+        Contribuir a garantir un bon ús dels recursos públics.
+      - |-
+        Fomentar la participació informada de la ciutadania.
+      - |-
+        Augmentar la protecció de les dades personals.
+    correcta: D
+    explicacio: |-
+      Els beneficis de la transparència són fomentar la col·laboració i la participació informada, reforçar el control de la gestió pública, contribuir al bon ús dels recursos públics i reforçar la legitimitat i la confiança. La protecció de dades personals no és un benefici de la transparència, sinó un dels seus límits: la transparència ha de ser compatible amb aquesta protecció.
+    referencia: |-
+      Transparència: concepte i beneficis
+    revisio: revisada
+
+  - id: G03-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Relació entre l'LTE i l'LTC
+    origen: |-
+      test2024: tema 3, pregunta 2
+    enunciat: |-
+      Si l'LTC no recollís una obligació de publicitat activa que l'LTE estableix, què passaria amb aquesta obligació a Catalunya?
+    opcions:
+      - |-
+        Seria exigible igualment, perquè l'LTE fixa uns mínims.
+      - |-
+        Deixaria de ser exigible, perquè preval la llei catalana.
+      - |-
+        Només seria exigible si ho acordés la GAIP en cada cas.
+      - |-
+        Seria exigible només a l'Administració de la Generalitat.
+    correcta: A
+    explicacio: |-
+      L'LTE fixa unes obligacions mínimes de publicitat activa que la legislació autonòmica pot ampliar, però no reduir. Per tant, una obligació estatal no recollida a l'LTC continuaria sent exigible, i per a tots els subjectes obligats, no només per a la Generalitat. La GAIP resol reclamacions d'accés, però no decideix l'abast de les obligacions de publicitat activa.
+    referencia: |-
+      Relació entre l'LTE i l'LTC
+    revisio: revisada
+
+  - id: G03-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Concepte d'informació pública
+    origen: |-
+      test2024: tema 3, pregunta 3
+    enunciat: |-
+      Quina definició d'informació pública recull l'LTC?
+    opcions:
+      - |-
+        La que l'Administració elabora per si mateixa.
+      - |-
+        La que l'Administració rep de la ciutadania.
+      - |-
+        La que l'Administració elabora i la que té en el seu poder.
+      - |-
+        La que l'Administració rep d'altres administracions públiques.
+    correcta: C
+    explicacio: |-
+      La informació pública és la informació elaborada per l'Administració i la que aquesta té en el seu poder com a conseqüència de la seva activitat o de l'exercici de les seves funcions, incloent-hi la que li subministren els altres subjectes obligats. Per això no es limita a la que elabora ni a la que rep d'un origen concret.
+    referencia: |-
+      Art. 2 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Subjectes obligats per l'LTC
+    origen: |-
+      test2024: tema 3, pregunta 4
+    enunciat: |-
+      Quin dels subjectes següents no està obligat per l'LTC a complir obligacions de publicitat activa?
+    opcions:
+      - |-
+        Un consell comarcal, com a ens integrant de l'Administració local.
+      - |-
+        Una entitat privada amb 60.000 euros de subvencions (25% dels ingressos).
+      - |-
+        Una universitat pública, juntament amb els seus ens instrumentals.
+      - |-
+        Un partit polític, en els termes de l'aplicació parcial de la llei.
+    correcta: B
+    explicacio: |-
+      Les entitats privades perceptores de subvencions estan obligades quan aquestes superen els 100.000 euros anuals o representen almenys el 40% dels ingressos anuals, sempre que superin els 5.000 euros. Una entitat amb 60.000 euros que representen el 25% no compleix cap dels dos criteris. Els ens locals i les universitats públiques estan plenament obligats, i els partits polítics hi estan sotmesos parcialment (art. 3.4).
+    referencia: |-
+      Art. 3 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-015
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Requisits de la informació publicada
+    origen: |-
+      test2024: tema 3, pregunta 5
+    enunciat: |-
+      Quina de les exigències següents no s'aplica a la informació publicada als portals de transparència?
+    opcions:
+      - |-
+        Ha de ser veraç i objectiva.
+      - |-
+        Ha de romandre publicada indefinidament.
+      - |-
+        S'hi ha de poder accedir de manera fàcil i gratuïta.
+      - |-
+        Ha d'indicar la data de la darrera actualització.
+    correcta: B
+    explicacio: |-
+      L'article 6 de l'LTC exigeix informació veraç i objectiva i amb constància i actualització permanent, indicant-ne la data de la darrera actualització, i els portals han de garantir un accés fàcil i gratuït. L'actualització permanent no implica mantenir-la indefinidament: amb caràcter general, el Decret 8/2021 fixa un termini de manteniment de 5 anys des de la difusió.
+    referencia: |-
+      Art. 6 Llei 19/2014 i Decret 8/2021
+    revisio: revisada
+
+  - id: G03-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Matèries de publicitat activa
+    origen: |-
+      test2024: tema 3, pregunta 6
+    enunciat: |-
+      Quina de les matèries següents no figura entre les que l'article 8 de l'LTC sotmet a publicitat activa?
+    opcions:
+      - |-
+        L'organització institucional i l'estructura administrativa.
+      - |-
+        Les decisions i actuacions de rellevància jurídica especial.
+      - |-
+        Els contractes i els convenis.
+      - |-
+        Els expedients disciplinaris del personal.
+    correcta: D
+    explicacio: |-
+      L'article 8 de l'LTC inclou, entre altres matèries, l'organització institucional i l'estructura administrativa, les decisions i actuacions de rellevància jurídica especial, i els contractes i convenis. Els expedients disciplinaris del personal no hi figuren i contenen dades personals protegides.
+    referencia: |-
+      Art. 8 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Informació organitzativa i dades del personal
+    origen: |-
+      test2024: tema 3, pregunta 7
+    enunciat: |-
+      D'acord amb l'article 9 de l'LTC, quina de les informacions següents no s'ha de publicar?
+    opcions:
+      - |-
+        La identitat de cadascuna de les persones alliberades sindicals.
+      - |-
+        La identificació dels responsables dels òrgans.
+      - |-
+        La relació de llocs de treball i la plantilla.
+      - |-
+        Les llistes d'admesos a determinades activitats formatives.
+    correcta: A
+    explicacio: |-
+      L'article 9.2 obliga a publicar el nombre d'alliberats sindicals, els sindicats, els costos i les hores utilitzades, però no la identificació individual dels alliberats. Sí que s'han de publicar la identificació dels responsables dels òrgans, l'RLT i la plantilla (sense identificar els ocupants dels llocs) i les llistes d'admesos a activitats formatives no obligatòries vinculades a la promoció.
+    referencia: |-
+      Art. 9 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Publicació sense dades personals
+    origen: |-
+      test2024: tema 3, pregunta 8
+    enunciat: |-
+      Com s'han de publicar els actes administratius amb incidència sobre el domini públic o la gestió dels serveis públics?
+    opcions:
+      - |-
+        Amb el nom i cognoms de les persones interessades en l'acte.
+      - |-
+        Amb les inicials i el DNI parcial de les persones interessades.
+      - |-
+        Sense dades personals ni identificació directa o indirecta.
+      - |-
+        Només amb el consentiment exprés de les persones afectades.
+    correcta: C
+    explicacio: |-
+      L'article 10.3 de l'LTC estableix que aquests actes, com els objecte de revisió administrativa, les resolucions de rellevància pública i els dictàmens consultius, s'han de publicar sense dades o referències personals. La dissociació ha d'impedir tant la identificació directa com la indirecta, de manera que les inicials no són suficients, i la publicació no depèn del consentiment.
+    referencia: |-
+      Art. 10.3 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-019
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Retribucions dels empleats públics
+    origen: |-
+      test2024: tema 3, pregunta 9
+    enunciat: |-
+      Com s'ha de publicar la informació sobre les retribucions dels empleats públics, segons l'article 11 de l'LTC?
+    opcions:
+      - |-
+        De manera agrupada per nivells i cossos.
+      - |-
+        De manera individualitzada, amb el nom de cada persona.
+      - |-
+        Individualitzada, només per a qui superi un import fixat.
+      - |-
+        No s'ha de publicar en cap cas.
+    correcta: A
+    explicacio: |-
+      Les retribucions, indemnitzacions i dietes dels empleats públics es publiquen de manera agrupada per nivells i cossos. La publicació individualitzada correspon als membres del Govern, als alts càrrecs i al personal directiu. El cost de les campanyes de publicitat institucional també s'ha de publicar.
+    referencia: |-
+      Art. 11 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Subvencions i BDNS
+    origen: |-
+      test2024: tema 3, pregunta 10
+    enunciat: |-
+      Una administració ja ha comunicat les subvencions atorgades a la Base de dades nacional de subvencions (BDNS). Quina obligació té respecte del seu portal de transparència?
+    opcions:
+      - |-
+        Cap, perquè la BDNS ja garanteix la publicitat de les subvencions.
+      - |-
+        Només ha d'enllaçar la BDNS des del portal de transparència.
+      - |-
+        Només ha de publicar-hi les subvencions de més de 10.000 euros.
+      - |-
+        Ha de publicar-les igualment al portal, amb les dels darrers 5 anys.
+    correcta: D
+    explicacio: |-
+      La publicació a la BDNS no elimina les obligacions de publicitat activa dels portals de transparència. La informació sobre subvencions ha d'estar actualitzada i referir-se als darrers 5 anys, identificant els beneficiaris llevat dels ajuts per vulnerabilitat social o que revelin dades especialment protegides. El llindar de 10.000 euros es refereix a l'obligació de comunicar les retribucions dels òrgans de direcció dels beneficiaris.
+    referencia: |-
+      Art. 15 Llei 19/2014
+    revisio: revisada

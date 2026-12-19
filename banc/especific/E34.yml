@@ -7,7 +7,7 @@ titol: |-
 preguntes:
   - id: E34-001
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Cohorts en el diagrama de Lexis
@@ -27,7 +27,7 @@ preguntes:
     correcta: D
     explicacio: |-
       Les persones d'una cohort de naixement envelleixen a mesura que avança el calendari. Per això ocupen una franja diagonal. Les franges verticals corresponen a períodes i les horitzontals a edats.
-    revisio: pendent
+    revisio: revisada
 
   - id: E34-002
     tipus: teorica
@@ -51,7 +51,7 @@ preguntes:
     correcta: C
     explicacio: |-
       L'anàlisi longitudinal segueix una cohort al llarg del temps. La transversal observa un moment o període i pot reunir persones de generacions diferents. L'anàlisi longitudinal també es pot construir amb històries retrospectives o registres, sense una enquesta de panel.
-    revisio: pendent
+    revisio: revisada
 
   - id: E34-003
     tipus: teorica
@@ -75,7 +75,7 @@ preguntes:
     correcta: A
     explicacio: |-
       L'esperança de vida de període resumeix les condicions de mortalitat observades mitjançant una cohort hipotètica. No és l'edat mitjana de les defuncions ni una predicció exacta dels anys que viuran els nadons actuals.
-    revisio: pendent
+    revisio: revisada
 
   - id: E34-004
     tipus: teorica
@@ -99,7 +99,7 @@ preguntes:
     correcta: A
     explicacio: |-
       Una taxa relaciona esdeveniments amb població o temps d'exposició. No és necessàriament una probabilitat, encara que s'expressi per mil. A més, una mateixa persona pot protagonitzar diversos moviments migratoris.
-    revisio: pendent
+    revisio: revisada
 
   - id: E34-005
     tipus: teorica
@@ -123,11 +123,11 @@ preguntes:
     correcta: B
     explicacio: |-
       La perspectiva interseccional examina com es combinen eixos com gènere, edat, origen, classe social o territori. Les combinacions poden generar situacions que no es comprenen estudiant cada característica per separat.
-    revisio: pendent
+    revisio: revisada
 
   - id: E34-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Equació compensadora
@@ -155,7 +155,7 @@ preguntes:
       \[ P_{t+1} =20.000+150-220+600-430 =20.100. \]
 
       El saldo natural és $-70$ i el migratori és $170$. El creixement total és de 100 habitants.
-    revisio: pendent
+    revisio: revisada
 
   - id: E34-007
     tipus: practica
@@ -183,11 +183,11 @@ preguntes:
       \[ I_D= \frac{P_{0-14}+P_{65+}}{P_{15-64}}\cdot100 = \frac{1.500+2.500}{6.000}\cdot100 \simeq66,7. \]
 
       És una relació entre grups d'edat, no una mesura directa de dependència econòmica.
-    revisio: pendent
+    revisio: revisada
 
   - id: E34-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Edat complerta i generació
@@ -207,7 +207,7 @@ preguntes:
     correcta: A
     explicacio: |-
       Una persona nascuda el 1994 pot tenir 30 anys durant 2025 abans de celebrar el seu aniversari. Una persona nascuda el 1995 els té després de celebrar-lo. Per tant, l'any i l'edat complerta poden incloure dues generacions consecutives.
-    revisio: pendent
+    revisio: revisada
 
   - id: E34-009
     tipus: practica
@@ -231,7 +231,7 @@ preguntes:
     correcta: C
     explicacio: |-
       La taxa bruta depèn tant de la mortalitat a cada edat com de l'estructura de la població. Comparar taxes específiques o aplicar una estructura estàndard comuna permet controlar aquest efecte de composició.
-    revisio: pendent
+    revisio: revisada
 
   - id: E34-010
     tipus: practica
@@ -255,4 +255,1007 @@ preguntes:
     correcta: B
     explicacio: |-
       L'ajornament dels naixements pot reduir la fecunditat observada en un període, encara que una part es recuperi posteriorment. Cal distingir calendari i intensitat: quan es tenen els fills i quants se'n tenen al final de la vida reproductiva.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E34-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Estocs i fluxos
+    enunciat: |-
+      Quina de les magnituds següents és un estoc?
+    opcions:
+      - |-
+        Els naixements registrats durant un any.
+      - |-
+        Les defuncions produïdes durant un trimestre.
+      - |-
+        Les immigracions registrades durant un any.
+      - |-
+        La població resident l'1 de gener.
+    correcta: D
+    explicacio: |-
+      Un estoc és una quantitat observada en un moment concret, com la població resident l'1 de gener. Els naixements, les defuncions i les migracions d'un interval són fluxos.
+    referencia: |-
+      Anàlisi demogràfica i diagrama de Lexis
+    revisio: revisada
+
+  - id: E34-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Saldo natural
+    enunciat: |-
+      Com es defineix el saldo natural d'una població?
+    opcions:
+      - |-
+        Immigracions menys emigracions.
+      - |-
+        Naixements menys defuncions.
+      - |-
+        Població final menys població inicial.
+      - |-
+        Naixements més immigracions.
+    correcta: B
+    explicacio: |-
+      El saldo natural és $N-D$, naixements menys defuncions. Immigracions menys emigracions és el saldo migratori, i la diferència entre poblacions final i inicial és el creixement total.
+    referencia: |-
+      Anàlisi demogràfica i diagrama de Lexis
+    revisio: revisada
+
+  - id: E34-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Generació
+    enunciat: |-
+      En demografia, què és una generació?
+    opcions:
+      - |-
+        Una cohort de naixement, com les persones nascudes el 1990.
+      - |-
+        Un grup de persones que conviuen en una mateixa llar.
+      - |-
+        Les persones que tenen una mateixa edat en un any concret.
+      - |-
+        Les persones que es casen en un mateix any.
+    correcta: A
+    explicacio: |-
+      Una generació és una cohort de naixement: persones nascudes en un mateix període. Les persones que es casen en un mateix any formen una cohort de matrimoni, no una generació.
+    referencia: |-
+      Anàlisi demogràfica i diagrama de Lexis
+    revisio: revisada
+
+  - id: E34-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Densitat de població
+    enunciat: |-
+      Com es calcula la densitat de població?
+    opcions:
+      - |-
+        Superfície en km² dividida per la població.
+      - |-
+        Població dividida pel nombre de llars.
+      - |-
+        Població dividida per la superfície en km².
+      - |-
+        Població multiplicada per la superfície.
+    correcta: C
+    explicacio: |-
+      La densitat és la població dividida per la superfície en km², i s'expressa en habitants per km².
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Piràmide de població
+    enunciat: |-
+      Què representa una piràmide de població?
+    opcions:
+      - |-
+        L'evolució de la població total al llarg del temps.
+      - |-
+        La distribució de la població per edat i sexe.
+      - |-
+        La distribució de la població per territoris.
+      - |-
+        Els naixements i les defuncions de cada any.
+    correcta: B
+    explicacio: |-
+      La piràmide representa la distribució per edat i sexe. Permet observar l'envelliment, generacions nombroses o desigualtats en la composició.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Edat mediana
+    enunciat: |-
+      Què indica l'edat mediana d'una població?
+    opcions:
+      - |-
+        L'edat que divideix la població en dues meitats.
+      - |-
+        El punt mitjà entre l'edat mínima i la màxima.
+      - |-
+        La mitjana aritmètica de les edats.
+      - |-
+        L'edat més freqüent de la població.
+    correcta: A
+    explicacio: |-
+      L'edat mediana divideix la població en dues meitats, una més jove i una més gran. No és el punt mitjà entre l'edat mínima i la màxima, ni la mitjana aritmètica de les edats.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Lectura del diagrama de Lexis
+    enunciat: |-
+      En un diagrama de Lexis amb el temps a l'eix horitzontal i l'edat al vertical, què representa una franja horitzontal?
+    opcions:
+      - |-
+        Un període concret, observant diferents edats.
+      - |-
+        Una cohort que envelleix al llarg del temps.
+      - |-
+        Una edat o un grup d'edats en diferents períodes.
+      - |-
+        La trajectòria individual d'una persona.
+    correcta: C
+    explicacio: |-
+      La franja horitzontal representa una edat o un grup d'edats observat en diferents períodes. La vertical és un període concret amb diferents edats, i la diagonal, una cohort que envelleix.
+    referencia: |-
+      Anàlisi demogràfica i diagrama de Lexis
+    revisio: revisada
+
+  - id: E34-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Cohort fictícia
+    enunciat: |-
+      Quins indicadors es basen en una cohort fictícia?
+    opcions:
+      - |-
+        La descendència final i l'edat mitjana a la maternitat d'una generació.
+      - |-
+        La densitat i la relació de masculinitat.
+      - |-
+        El saldo natural i el saldo migratori.
+      - |-
+        L'indicador conjuntural de fecunditat i l'esperança de vida de període.
+    correcta: D
+    explicacio: |-
+      L'ICF i l'esperança de vida de període combinen les taxes per edat d'un mateix període com si les experimentés una única cohort. Aquesta cohort fictícia és una construcció analítica, no un grup real seguit tota la vida.
+    referencia: |-
+      Anàlisi longitudinal i transversal
+    revisio: revisada
+
+  - id: E34-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Intensitat i calendari
+    enunciat: |-
+      En l'anàlisi d'un fenomen demogràfic, què distingeix la intensitat del calendari?
+    opcions:
+      - |-
+        La intensitat és l'edat dels esdeveniments; el calendari, quants n'hi ha.
+      - |-
+        La intensitat és quants esdeveniments hi ha; el calendari, quan es produeixen.
+      - |-
+        La intensitat es mesura transversalment i el calendari, longitudinalment.
+      - |-
+        La intensitat és una taxa bruta i el calendari, una taxa específica.
+    correcta: B
+    explicacio: |-
+      La intensitat és quants esdeveniments es produeixen al llarg de la trajectòria; el calendari, quan es produeixen. Un ajornament de la maternitat pot canviar el calendari sense reduir necessàriament la intensitat final.
+    referencia: |-
+      Anàlisi longitudinal i transversal
+    revisio: revisada
+
+  - id: E34-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Forma de la piràmide
+    enunciat: |-
+      De què depèn la forma de la piràmide de població d'un territori?
+    opcions:
+      - |-
+        Només de la natalitat de l'any de referència.
+      - |-
+        Només de la mortalitat de les edats avançades.
+      - |-
+        De naixements, defuncions i migracions anteriors.
+      - |-
+        Només del saldo migratori de l'últim any registrat.
+    correcta: C
+    explicacio: |-
+      La forma de la piràmide resulta dels naixements, les defuncions i les migracions anteriors: no reflecteix només la natalitat actual.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Saldo migratori nul
+    enunciat: |-
+      Un municipi té un saldo migratori nul en un any. Quina conclusió és correcta?
+    opcions:
+      - |-
+        Pot haver-hi moltes entrades i sortides que es compensin.
+      - |-
+        No hi ha hagut cap moviment migratori.
+      - |-
+        La migració no ha pogut modificar l'estructura per edat.
+      - |-
+        La població total no ha canviat durant l'any.
+    correcta: A
+    explicacio: |-
+      Un saldo migratori nul no implica absència de moviments: hi pot haver moltes entrades i sortides que es compensin, i la migració pot modificar l'estructura segons les edats de qui arriba i de qui marxa. La població pot canviar pel saldo natural.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Límits de la dependència demogràfica
+    enunciat: |-
+      Quina limitació té l'índex de dependència demogràfica?
+    opcions:
+      - |-
+        Que només es pot calcular amb les dades dels censos de població.
+      - |-
+        Que no té en compte la població de 65 anys i més al numerador.
+      - |-
+        Que exclou els menors de 15 anys del numerador de l'índex.
+      - |-
+        Que es basa en l'edat i no mesura la dependència econòmica.
+    correcta: D
+    explicacio: |-
+      La dependència demogràfica es basa en l'edat. No mesura directament dependència econòmica, ocupació o necessitat de cures: no totes les persones de 15 a 64 anys treballen, ni totes les grans depenen d'altres.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sexe, gènere i desagregació
+    enunciat: |-
+      Quina afirmació sobre la perspectiva de gènere en l'anàlisi demogràfica és correcta?
+    opcions:
+      - |-
+        Desagregar per sexe és suficient per explicar les desigualtats.
+      - |-
+        Desagregar per sexe és un punt de partida, però no és suficient.
+      - |-
+        Sexe i gènere són sinònims en les fonts estadístiques.
+      - |-
+        La perspectiva de gènere només s'aplica a la fecunditat.
+    correcta: B
+    explicacio: |-
+      Desagregar per sexe és un punt de partida, però no explica les desigualtats. Sexe i gènere són conceptes diferents: cal identificar quina variable recull cada font. La perspectiva s'aplica a fecunditat, mortalitat, envelliment, etc.
+    referencia: |-
+      Perspectives de gènere i interseccional
+    revisio: revisada
+
+  - id: E34-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estandardització directa
+    enunciat: |-
+      En què consisteix l'estandardització directa de la mortalitat?
+    opcions:
+      - |-
+        En aplicar taxes de referència a l'estructura de la població estudiada.
+      - |-
+        En dividir les defuncions observades per les esperades.
+      - |-
+        En aplicar les taxes per edat de cada població a una estructura comuna.
+      - |-
+        En comparar les taxes brutes de les poblacions.
+    correcta: C
+    explicacio: |-
+      L'estandardització directa aplica les taxes de cada població a una estructura d'edats comuna: $m^{est}=\sum_x w_xm_x$. Aplicar taxes de referència a l'estructura estudiada és l'estandardització indirecta, que porta a la RME.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estandardització indirecta
+    enunciat: |-
+      Quan és especialment útil l'estandardització indirecta i la raó de mortalitat estandarditzada?
+    opcions:
+      - |-
+        Quan la població és petita i les seves taxes per edat són inestables.
+      - |-
+        Quan es disposa de taxes per edat molt precises de totes les poblacions.
+      - |-
+        Quan es vol comparar el nombre absolut de defuncions.
+      - |-
+        Quan la població no té defuncions observades.
+    correcta: A
+    explicacio: |-
+      L'estandardització indirecta aplica taxes de referència a l'estructura de la població estudiada i compara defuncions observades i esperades. És útil quan la població és petita i les taxes específiques són inestables.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efectes d'edat, període i cohort
+    enunciat: |-
+      En un any concret, els joves participen més que els grans en una activitat. Quina conclusió és adequada?
+    opcions:
+      - |-
+        Quan els joves envelleixin, participaran menys.
+      - |-
+        La diferència és un efecte de període.
+      - |-
+        La diferència és un efecte de cohort.
+      - |-
+        No permet separar efectes d'edat, període i cohort.
+    correcta: D
+    explicacio: |-
+      Edat, període i cohort estan vinculats matemàticament i separar-ne els efectes no és automàtic. Una diferència entre joves i grans en un únic any no permet concloure, per si sola, què passarà quan els joves envelleixin.
+    referencia: |-
+      Anàlisi longitudinal i transversal
+    revisio: revisada
+
+  - id: E34-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Càlcul de l'ICF amb grups quinquennals
+    enunciat: |-
+      Les taxes de fecunditat per edat estan expressades per mil i en grups quinquennals. Com s'obté l'ICF?
+    opcions:
+      - |-
+        Sumant directament les taxes de tots els grups d'edat.
+      - |-
+        Sumant les taxes, multiplicant per 5 i dividint per 1.000.
+      - |-
+        Fent la mitjana de les taxes i dividint per 1.000.
+      - |-
+        Sumant les taxes i dividint el resultat per 5.000.
+    correcta: B
+    explicacio: |-
+      L'ICF és $\sum_x f_x$ amb taxes anuals per dona. Amb taxes per mil cal dividir per 1.000, i amb grups quinquennals cal multiplicar per l'amplada de l'interval, 5.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Llei orgànica 3/2007
+    enunciat: |-
+      Què estableix l'article 20 de la Llei orgànica 3/2007, per a la igualtat efectiva de dones i homes, per a les estadístiques?
+    opcions:
+      - |-
+        Que les estadístiques publiquin només dades agregades sense desagregar.
+      - |-
+        Que la variable sexe se substitueixi sempre per la de gènere.
+      - |-
+        Incloure el sexe, indicadors de desigualtat i mostres adequades.
+      - |-
+        Que només els estudis de fecunditat incloguin la variable sexe.
+    correcta: C
+    explicacio: |-
+      L'article 20 obliga a incloure la variable sexe en les estadístiques i els estudis, a incorporar indicadors que permetin conèixer les situacions de desigualtat i a dissenyar mostres que permetin explotar-les. A Catalunya, la Llei 17/2015 estableix obligacions semblants.
+    referencia: |-
+      Perspectives de gènere i interseccional
+    revisio: revisada
+
+  - id: E34-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Índex de sobreenvelliment
+    enunciat: |-
+      Com es defineix l'índex de sobreenvelliment segons Idescat?
+    opcions:
+      - |-
+        Persones de 85 anys i més per cada 100 de 65 anys i més.
+      - |-
+        Persones de 65 anys i més per cada 100 menors de 15 anys.
+      - |-
+        Persones de 85 anys i més per cada 100 habitants.
+      - |-
+        Persones de 65 anys i més per cada 100 de 15 a 64 anys.
+    correcta: A
+    explicacio: |-
+      L'índex de sobreenvelliment és $I_S=P_{85+}/P_{65+}\cdot100$: el pes de les edats més avançades dins de la població gran. Els de 65 i més per cada 100 menors de 15 formen l'índex d'envelliment, i per cada 100 de 15 a 64, la dependència de la gent gran.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Creuaments i confidencialitat
+    enunciat: |-
+      Una anàlisi interseccional creua sexe, edat, origen, discapacitat i municipi. Quin problema cal gestionar?
+    opcions:
+      - |-
+        Cap: com més creuaments, més precises són les estimacions.
+      - |-
+        Que cal eliminar sistemàticament els grups minoritaris.
+      - |-
+        Que els creuaments substitueixen la perspectiva de gènere.
+      - |-
+        Grups petits, estimacions inestables i risc d'identificació.
+    correcta: D
+    explicacio: |-
+      Creuar moltes variables pot generar grups petits, estimacions inestables o riscos d'identificació. Cal equilibrar detall analític, qualitat i secret estadístic, sense invisibilitzar sistemàticament els grups minoritaris.
+    referencia: |-
+      Perspectives de gènere i interseccional
+    revisio: revisada
+
+  - id: E34-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Saldo migratori
+    enunciat: |-
+      Un municipi registra 500 immigracions i 320 emigracions en un any. Quin és el saldo migratori?
+    opcions:
+      - |-
+        820.
+      - |-
+        $-180$.
+      - |-
+        180.
+      - |-
+        $1{,}56$.
+    correcta: C
+    explicacio: |-
+      El saldo migratori és $I-E=500-320=180$. 820 suma els moviments, $-180$ resta a l'inrevés, i $1{,}56$ és el quocient.
+    referencia: |-
+      Anàlisi demogràfica i diagrama de Lexis
+    revisio: revisada
+
+  - id: E34-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Densitat
+    enunciat: |-
+      Un municipi té 45.000 habitants i 150 km². Quina és la seva densitat?
+    opcions:
+      - |-
+        300 hab./km².
+      - |-
+        $3{,}3$ hab./km².
+      - |-
+        6.750.000 hab./km².
+      - |-
+        30 hab./km².
+    correcta: A
+    explicacio: |-
+      $45.000/150=300$ habitants per km². $3{,}3$ inverteix el quocient (per mil habitants), 6.750.000 multiplica, i 30 desplaça un zero.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Relació de masculinitat
+    enunciat: |-
+      Una població té 4.800 homes i 5.200 dones. Quina és la relació de masculinitat?
+    opcions:
+      - |-
+        $108{,}3$.
+      - |-
+        48.
+      - |-
+        $52{,}0$.
+      - |-
+        $92{,}3$.
+    correcta: D
+    explicacio: |-
+      \[ R_M=\frac{4.800}{5.200}\cdot100\approx92{,}3 \]
+
+      homes per cada 100 dones. $108{,}3$ són dones per cada 100 homes, 48 és el percentatge d'homes, i 52 el de dones.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa bruta de natalitat
+    enunciat: |-
+      Un territori passa de 29.800 a 30.200 habitants durant un any i registra 270 nascuts vius. Quina és la taxa bruta de natalitat, amb la població mitjana?
+    opcions:
+      - |-
+        $9{,}06$ per mil.
+      - |-
+        $9{,}00$ per mil.
+      - |-
+        $8{,}94$ per mil.
+      - |-
+        $0{,}90$ per mil.
+    correcta: B
+    explicacio: |-
+      La població mitjana és $(29.800+30.200)/2=30.000$:
+
+      \[ TBN=\frac{270}{30.000}\cdot1.000=9{,}00. \]
+
+      $9{,}06$ fa servir la població inicial, $8{,}94$ la final, i $0{,}90$ és el resultat per cent.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índex d'envelliment
+    enunciat: |-
+      Una població de 15.000 habitants té 4.200 persones de 65 anys i més i 2.800 menors de 15 anys. Quin és l'índex d'envelliment?
+    opcions:
+      - |-
+        150.
+      - |-
+        $66{,}7$.
+      - |-
+        28.
+      - |-
+        250.
+    correcta: A
+    explicacio: |-
+      \[ I_E=\frac{4.200}{2.800}\cdot100=150 \]
+
+      persones grans per cada 100 menors de 15. $66{,}7$ inverteix el quocient, 28 és el percentatge de persones grans sobre el total, i 250 suma els dos grups per cada 100 menors.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Indicador conjuntural de fecunditat
+    enunciat: |-
+      Les taxes de fecunditat per mil dels grups quinquennals de 15–19 a 45–49 anys són 5, 25, 60, 90, 50, 10 i 1. Quin és l'ICF?
+    opcions:
+      - |-
+        241.
+      - |-
+        $0{,}24$.
+      - |-
+        $1{,}21$.
+      - |-
+        $34{,}4$.
+    correcta: C
+    explicacio: |-
+      La suma és 241; amb grups de 5 anys i taxes per mil,
+
+      \[ ICF=\frac{241\cdot5}{1.000}\approx1{,}21 \]
+
+      fills per dona. 241 no divideix per 1.000, $0{,}24$ oblida l'amplada dels grups, i $34{,}4$ és la mitjana de les taxes.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa de creixement total
+    enunciat: |-
+      Amb una població mitjana de 40.000 habitants, un any registra 300 naixements, 420 defuncions, 900 immigracions i 600 emigracions. Quina és la taxa de creixement total, sense correccions?
+    opcions:
+      - |-
+        $-3{,}0$ per mil.
+      - |-
+        $7{,}5$ per mil.
+      - |-
+        $10{,}5$ per mil.
+      - |-
+        $4{,}5$ per mil.
+    correcta: D
+    explicacio: |-
+      La taxa natural és $(300-420)/40.000\cdot1.000=-3$ i la migratòria, $(900-600)/40.000\cdot1.000=7{,}5$. La total és $-3+7{,}5=4{,}5$ per mil.
+
+      $-3$ i $7{,}5$ són les taxes parcials, i $10{,}5$ suma els seus valors absoluts.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Raó de mortalitat estandarditzada
+    enunciat: |-
+      Una comarca té 2.000 persones de menys de 65 anys i 500 de 65 i més. Les taxes de referència són de l'1 i el 30 per mil, i s'observen 20 defuncions. Quina és la RME?
+    opcions:
+      - |-
+        $85{,}0$.
+      - |-
+        $117{,}6$.
+      - |-
+        $3{,}0$.
+      - |-
+        $17{,}0$.
+    correcta: B
+    explicacio: |-
+      Les defuncions esperades són $2.000\cdot0{,}001+500\cdot0{,}030=17$, i
+
+      \[ RME=\frac{20}{17}\cdot100\approx117{,}6. \]
+
+      85 inverteix el quocient, 3 és la diferència entre observades i esperades, i 17 són les esperades.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dependència de la gent gran
+    enunciat: |-
+      Una població té 1.800 menors de 15 anys, 6.000 persones de 15 a 64 i 2.400 de 65 i més. Quin és l'índex de dependència de la gent gran?
+    opcions:
+      - |-
+        40.
+      - |-
+        70.
+      - |-
+        $133{,}3$.
+      - |-
+        $23{,}5$.
+    correcta: A
+    explicacio: |-
+      \[ \frac{2.400}{6.000}\cdot100=40. \]
+
+      70 és la dependència global, $133{,}3$ l'índex d'envelliment, i $23{,}5$ el percentatge de persones grans sobre el total.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Edat en anys complerts
+    enunciat: |-
+      Una persona va néixer el 15 de març de 1995. Quina edat en anys complerts té l'1 de gener de 2025?
+    opcions:
+      - |-
+        30 anys.
+      - |-
+        31 anys.
+      - |-
+        29 anys.
+      - |-
+        28 anys.
+    correcta: C
+    explicacio: |-
+      Encara no ha fet l'aniversari del 2025: té 29 anys complerts (edat exacta d'uns 29,8 anys). 30 resta directament els anys de calendari, $2025-1995$, sense tenir en compte la data de naixement.
+    referencia: |-
+      Anàlisi demogràfica i diagrama de Lexis
+    revisio: revisada
+
+  - id: E34-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Persones-any
+    enunciat: |-
+      En un estudi, 3 persones s'observen un any sencer, 4 durant mig any i 2 durant tres mesos. Quantes persones-any d'exposició aporten?
+    opcions:
+      - |-
+        9.
+      - |-
+        3.
+      - |-
+        $6{,}0$.
+      - |-
+        $5{,}5$.
+    correcta: D
+    explicacio: |-
+      $3\cdot1+4\cdot0{,}5+2\cdot0{,}25=5{,}5$ persones-any. 9 compta persones, 3 només les observades tot l'any, i 6 compta els tres mesos com a mig any.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estandardització directa
+    enunciat: |-
+      La població estàndard té un 70% de menors de 65 anys i un 30% de 65 i més. Un territori té taxes de mortalitat del 2 i el 40 per mil en aquests grups. Quina és la seva taxa estandarditzada?
+    opcions:
+      - |-
+        21,0 per mil.
+      - |-
+        13,4 per mil.
+      - |-
+        28,6 per mil.
+      - |-
+        42,0 per mil.
+    correcta: B
+    explicacio: |-
+      \[ m^{est}=0{,}7\cdot2+0{,}3\cdot40=1{,}4+12=13{,}4. \]
+
+      21 és la mitjana simple de les taxes, $28{,}6$ inverteix els pesos, i 42 suma les taxes.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Taxes brutes i estandarditzades
+    enunciat: |-
+      El territori A té una taxa bruta de mortalitat del 12 per mil i el B, del 8 per mil. Estandarditzades amb una mateixa estructura, són del 7 i el 9 per mil. Quina conclusió és correcta?
+    opcions:
+      - |-
+        B té pitjors condicions; la diferència bruta reflecteix l'estructura.
+      - |-
+        A té pitjors condicions, perquè la seva taxa bruta és més alta.
+      - |-
+        Les dues mesures es contradiuen i no permeten concloure res.
+      - |-
+        A i B tenen les mateixes condicions de mortalitat.
+    correcta: A
+    explicacio: |-
+      La taxa estandarditzada elimina l'efecte de l'estructura d'edats: amb la mateixa estructura, B té més mortalitat. La taxa bruta d'A és més alta perquè la seva població és més envellida.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Generacions i edats al Lexis
+    enunciat: |-
+      Quines edats en anys complerts poden tenir les persones nascudes el 1995 que moren durant el 2025?
+    opcions:
+      - |-
+        Només 30 anys.
+      - |-
+        Només 29 anys.
+      - |-
+        29 o 30 anys.
+      - |-
+        30 o 31 anys.
+    correcta: C
+    explicacio: |-
+      Les nascudes el 1995 fan 30 anys en algun moment del 2025: abans de l'aniversari en tenen 29 i després, 30. En el diagrama de Lexis, el quadrat d'un any i una generació queda dividit entre dues edats.
+    referencia: |-
+      Anàlisi demogràfica i diagrama de Lexis
+    revisio: revisada
+
+  - id: E34-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      RME amb tres grups
+    enunciat: |-
+      Una població té 1.000 persones de 0–14 anys, 3.000 de 15–64 i 1.000 de 65 i més. Les taxes de referència són 0,5, 2 i 45 per mil, i s'observen 46 defuncions. Quina és la RME?
+    opcions:
+      - |-
+        $112{,}0$.
+      - |-
+        $46{,}0$.
+      - |-
+        $-5{,}5$.
+      - |-
+        $89{,}3$.
+    correcta: D
+    explicacio: |-
+      Les esperades són $0{,}5+6+45=51{,}5$, i
+
+      \[ RME=\frac{46}{51{,}5}\cdot100\approx89{,}3. \]
+
+      La mortalitat és un 11% inferior a l'esperada. $112{,}0$ inverteix el quocient, 46 són les observades, i $-5{,}5$ la diferència.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Migració i estructura
+    enunciat: |-
+      Un municipi té un saldo migratori nul, però hi arriben sobretot persones de 25 a 35 anys i en marxen sobretot de més de 65. Quin efecte té la migració?
+    opcions:
+      - |-
+        Cap, perquè el saldo és nul.
+      - |-
+        Rejoveneix l'estructura per edat.
+      - |-
+        Envelleix l'estructura per edat.
+      - |-
+        Redueix la població total.
+    correcta: B
+    explicacio: |-
+      La migració modifica l'estructura segons les edats de qui arriba i de qui marxa. Encara que el saldo sigui nul i la població no canviï per aquest motiu, l'estructura es rejoveneix.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Edat mediana amb grups
+    enunciat: |-
+      Una població es distribueix així:
+
+      - de 0 a 19 anys, 20%; de 20 a 39 anys, 25%;
+      - de 40 a 59 anys, 30%; de 60 a 95 anys, 25%.
+
+      Suposant una distribució uniforme dins de cada grup, quina és aproximadament l'edat mediana?
+    opcions:
+      - |-
+        40,0 anys.
+      - |-
+        50,0 anys.
+      - |-
+        43,3 anys.
+      - |-
+        47,5 anys.
+    correcta: C
+    explicacio: |-
+      Als 40 anys s'acumula el 45%; falta un 5% dins d'un grup del 30% i 20 anys d'amplada:
+
+      \[ 40+\frac{5}{30}\cdot20\approx43{,}3. \]
+
+      40 és el límit inferior del grup, 50 el seu punt mitjà, i $47{,}5$ el punt mitjà entre les edats mínima i màxima.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada
+
+  - id: E34-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Correcció en l'equació compensadora
+    enunciat: |-
+      Un municipi passa de 50.000 a 50.420 habitants. Ha registrat 400 naixements, 500 defuncions, 1.200 immigracions i 800 emigracions. Quina és la correcció estadística implícita?
+    opcions:
+      - |-
+        120.
+      - |-
+        $-120$.
+      - |-
+        420.
+      - |-
+        300.
+    correcta: A
+    explicacio: |-
+      Els components donen $50.000+400-500+1.200-800=50.300$. La correcció és $50.420-50.300=120$.
+
+      $-120$ resta a l'inrevés, 420 és el creixement total, i 300 el creixement explicat pels components.
+    referencia: |-
+      Anàlisi demogràfica i diagrama de Lexis
+    revisio: revisada
+
+  - id: E34-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Anàlisi interseccional
+    enunciat: |-
+      Un informe mostra que la taxa de pobresa de les dones és similar a la mitjana. Es vol saber si hi ha situacions específiques de dones grans nascudes a l'estranger en zones rurals. Quina estratègia és adequada?
+    opcions:
+      - |-
+        Analitzar cada característica per separat i sumar-ne els efectes.
+      - |-
+        Concloure que no hi ha desigualtat, perquè la mitjana és similar.
+      - |-
+        Atribuir les diferències a causes culturals de cada grup.
+      - |-
+        Creuar les dimensions amb denominadors comparables i grups prou grans.
+    correcta: D
+    explicacio: |-
+      La perspectiva interseccional estudia com es combinen els eixos de desigualtat: no consisteix a sumar desavantatges. La mitjana pot ocultar situacions específiques, però cal creuar amb denominadors comparables, vigilar la precisió dels grups petits i no atribuir automàticament les diferències a causes culturals.
+    referencia: |-
+      Perspectives de gènere i interseccional
+    revisio: revisada
+
+  - id: E34-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dependència i envelliment a partir de percentatges
+    enunciat: |-
+      En una població, el 15% té menys de 15 anys i el 25%, 65 anys o més. Quins són l'índex de dependència global i l'índex d'envelliment?
+    opcions:
+      - |-
+        40,0 i 166,7.
+      - |-
+        66,7 i 166,7.
+      - |-
+        66,7 i 60,0.
+      - |-
+        150,0 i 166,7.
+    correcta: B
+    explicacio: |-
+      La població de 15 a 64 anys és el 60%:
+
+      \[ I_D=\frac{15+25}{60}\cdot100\approx66{,}7, \]
+
+      \[ I_E=\frac{25}{15}\cdot100\approx166{,}7. \]
+
+      40 suma les proporcions sense dividir pel 60%, 60 inverteix l'índex d'envelliment, i 150 inverteix el de dependència.
+    referencia: |-
+      Indicadors demogràfics
+    revisio: revisada

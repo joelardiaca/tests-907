@@ -27,7 +27,7 @@ preguntes:
     correcta: D
     explicacio: |-
       La cobertura descriu el comportament del procediment en mostres repetides: el 95% dels intervals contindria el paràmetre fix. No és una probabilitat sobre el paràmetre un cop observat l'interval, ni sobre les observacions individuals de la població.
-    revisio: pendent
+    revisio: revisada
 
   - id: E20-002
     tipus: teorica
@@ -55,7 +55,7 @@ preguntes:
       \[ \frac{\bar X-\mu}{\sigma/\sqrt n}\sim N(0,1) \]
 
       en una mostra i.i.d. normal.
-    revisio: pendent
+    revisio: revisada
 
   - id: E20-003
     tipus: teorica
@@ -85,11 +85,11 @@ preguntes:
       \[ L=\bar X-z_{0{,}95}\frac{\sigma}{\sqrt n}. \]
 
       Sota els supòsits indicats, $P_{\mu}(L\leq\mu)=0{,}95$. El quantil $z_{0{,}975}$ correspon a l'interval bilateral central del 95%.
-    revisio: pendent
+    revisio: revisada
 
   - id: E20-004
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Confiança i amplada de l'interval
@@ -115,7 +115,7 @@ preguntes:
       \[ z_{0{,}995}>z_{0{,}975}, \]
 
       l'interval del 99% és més ample. El centre continua sent la mateixa estimació puntual.
-    revisio: pendent
+    revisio: revisada
 
   - id: E20-005
     tipus: teorica
@@ -145,7 +145,7 @@ preguntes:
       \[ 1-\frac{\alpha}{q} =1-\frac{0{,}05}{4} =0{,}9875. \]
 
       Cada interval ha de tenir un nivell d'almenys el 98,75%. Això garanteix una cobertura conjunta d'almenys el 95%, sense requerir independència.
-    revisio: pendent
+    revisio: revisada
 
   - id: E20-006
     tipus: practica
@@ -177,7 +177,7 @@ preguntes:
       Per tant, l'interval és
 
       \[ 50\pm1{,}96\cdot1 =[48{,}04;\ 51{,}96]. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E20-007
     tipus: practica
@@ -215,11 +215,11 @@ preguntes:
       L'interval és $[15{,}388;\ 24{,}612]$, que arrodonit a dos decimals dona
 
       \[ [15{,}39;\ 24{,}61]. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E20-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Interval per a la variància
@@ -251,7 +251,7 @@ preguntes:
       \[ \left[\frac{40}{b};\ \frac{40}{a}\right]. \]
 
       Com que $a<b$, els extrems queden ordenats correctament.
-    revisio: pendent
+    revisio: revisada
 
   - id: E20-009
     tipus: practica
@@ -281,11 +281,11 @@ preguntes:
       \[ n\geq\frac{z_{0{,}975}^2\sigma^2}{d^2} =\frac{1{,}96^2\cdot10^2}{2^2} =96{,}04. \]
 
       Cal arrodonir cap amunt: la grandària mínima és 97. Amb 96 observacions no s'assoleix la semiamplada requerida.
-    revisio: pendent
+    revisio: revisada
 
   - id: E20-010
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Planificació de la no-resposta
@@ -311,4 +311,1086 @@ preguntes:
       \[ n_{\text{inicial}} =\left\lceil\frac{300}{0{,}60}\right\rceil =500. \]
 
       Amb aquesta selecció s'esperen $500\cdot0{,}60=300$ respostes. No es garanteix obtenir-ne exactament 300 ni es corregeix el possible biaix de no-resposta.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E20-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Què és aleatori en un interval de confiança
+    enunciat: |-
+      En un interval de confiança freqüentista per a un paràmetre $\theta$, quins elements són aleatoris abans d'observar la mostra?
+    opcions:
+      - |-
+        El paràmetre $\theta$, que varia d'una mostra a l'altra.
+      - |-
+        Els extrems de l'interval, que depenen de la mostra.
+      - |-
+        El nivell de confiança, que depèn de les dades.
+      - |-
+        La població, que canvia cada vegada que es mostreja.
+    correcta: B
+    explicacio: |-
+      En l'enfocament freqüentista, el paràmetre és fix i desconegut. Els extrems de l'interval són funcions de la mostra i, per tant, aleatoris.
+
+      El nivell de confiança es fixa abans de mostrejar, i la població no canvia: el que varia d'una mostra a l'altra és l'interval obtingut.
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada
+
+  - id: E20-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Marge d'error
+    enunciat: |-
+      De què depèn el marge d'error d'un interval de confiança simètric habitual, de la forma «estimació ± marge»?
+    opcions:
+      - |-
+        De l'error estàndard de l'estimador i del nivell de confiança.
+      - |-
+        Només de la grandària de la població.
+      - |-
+        Només del valor de l'estimació puntual.
+      - |-
+        Del nombre de paràmetres del model, però no de la mostra.
+    correcta: A
+    explicacio: |-
+      El marge d'error és un quantil, que depèn del nivell de confiança, multiplicat per l'error estàndard de l'estimador. Mantenint la resta fixa, més confiança implica un interval més ample, i més mostra, un error estàndard més petit.
+
+      L'estimació puntual en determina el centre, no l'amplada, i la grandària de la població només hi intervé a través de la correcció per població finita.
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada
+
+  - id: E20-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Grandària de la mostra i biaixos
+    enunciat: |-
+      Quin efecte té augmentar la grandària de la mostra sobre els errors d'una enquesta?
+    opcions:
+      - |-
+        Elimina tots els errors, inclosos els de cobertura i de no-resposta.
+      - |-
+        No té cap efecte sobre la precisió de les estimacions.
+      - |-
+        Redueix la variabilitat mostral, però no elimina els biaixos de cobertura, no-resposta o mesura.
+      - |-
+        Redueix els biaixos de mesura, però augmenta la variabilitat mostral.
+    correcta: C
+    explicacio: |-
+      Una mostra més gran redueix l'error estàndard i fa més estrets els intervals. En canvi, els biaixos de cobertura, de no-resposta o de mesura no depenen de la grandària: una mostra gran però esbiaixada dona una estimació precisa d'un valor equivocat.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Planificació d'una proporció sense informació prèvia
+    enunciat: |-
+      Per planificar la grandària d'una mostra per estimar una proporció sense informació prèvia, per què s'utilitza $p=0{,}5$?
+    opcions:
+      - |-
+        Perquè és la proporció més probable en qualsevol població.
+      - |-
+        Perquè minimitza la grandària mostral necessària.
+      - |-
+        Perquè fa que l'interval resultant sigui exacte.
+      - |-
+        Perquè maximitza $p(1-p)$ i dona la grandària més conservadora.
+    correcta: D
+    explicacio: |-
+      La fórmula de planificació és
+
+      \[ n\geq\frac{z_{1-\alpha/2}^2\,p(1-p)}{d^2}. \]
+
+      $p(1-p)$ és màxim per a $p=0{,}5$, de manera que aquest valor dona la grandària més gran necessària: la més conservadora. No minimitza $n$ ni fa exacte l'interval, i no té res a veure amb la proporció més probable.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Regió de confiança
+    enunciat: |-
+      Quan el paràmetre $\theta$ és un vector, quin concepte generalitza l'interval de confiança per estimar conjuntament els seus components?
+    opcions:
+      - |-
+        La regió de confiança.
+      - |-
+        L'interval de credibilitat.
+      - |-
+        L'interval de predicció.
+      - |-
+        La correcció per població finita.
+    correcta: A
+    explicacio: |-
+      Una regió de confiança $C(\mathbf X)$ compleix $P_\theta(\theta\in C(\mathbf X))\geq1-\alpha$ per a un paràmetre vectorial. En dues dimensions, una regió de Wald és habitualment una el·lipse.
+
+      L'interval de credibilitat és el concepte bayesià, l'interval de predicció es refereix a una observació futura i la correcció per població finita s'aplica en planificar la grandària.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Cobertura exacta, conservadora i asimptòtica
+    enunciat: |-
+      Un procediment té un nivell nominal del 95%, però la seva cobertura real és del 97% per a tots els valors del paràmetre. Com es qualifica?
+    opcions:
+      - |-
+        Exacte, perquè la cobertura supera el nivell nominal.
+      - |-
+        Asimptòtic, perquè la cobertura no és exactament del 95%.
+      - |-
+        Conservador, perquè la cobertura és superior al nivell nominal.
+      - |-
+        Invàlid, perquè la cobertura no coincideix amb el nivell.
+    correcta: C
+    explicacio: |-
+      Si la cobertura és exactament $1-\alpha$, el procediment és exacte; si és superior, és conservador. És asimptòtic si la cobertura s'aproxima al nivell nominal quan $n$ creix.
+
+      Un procediment conservador és vàlid (cobreix almenys el 95%), tot i que dona intervals més amples del necessari.
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada
+
+  - id: E20-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Quantitat pivotal per a la mitjana
+    enunciat: |-
+      En una mostra normal amb $\mu$ i $\sigma$ desconeguts, quina d'aquestes expressions és una quantitat pivotal útil per construir un interval per a $\mu$?
+    opcions:
+      - |-
+        $\bar X$.
+      - |-
+        $\bar X-\mu$.
+      - |-
+        $S^2$.
+      - |-
+        $\dfrac{\bar X-\mu}{S/\sqrt n}$.
+    correcta: D
+    explicacio: |-
+      \[ \frac{\bar X-\mu}{S/\sqrt n}\sim t_{n-1}, \]
+
+      una distribució que no depèn de cap paràmetre desconegut. A partir d'una desigualtat de probabilitat sobre aquesta quantitat s'aïlla $\mu$.
+
+      $\bar X-\mu$ segueix una $N(0,\sigma^2/n)$, que depèn de $\sigma$. $\bar X$ i $S^2$ no contenen $\mu$ i les seves distribucions depenen de paràmetres desconeguts.
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada
+
+  - id: E20-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Inversió de contrastos
+    enunciat: |-
+      Com s'obté un interval de confiança per inversió d'un contrast de nivell $\alpha$?
+    opcions:
+      - |-
+        Reunint els valors $\theta_0$ que el contrast rebutja.
+      - |-
+        Reunint els valors $\theta_0$ que el contrast no rebutja.
+      - |-
+        Prenent com a extrems els valors crítics de l'estadístic de contrast.
+      - |-
+        Reunint els valors $\theta_0$ amb un valor $p$ inferior a $\alpha$.
+    correcta: B
+    explicacio: |-
+      Es reuneixen els valors $\theta_0$ que no serien rebutjats per un contrast de nivell $\alpha$: els compatibles amb les dades. Si els contrastos són vàlids, el conjunt té cobertura almenys $1-\alpha$.
+
+      Els valors rebutjats, o amb $p<\alpha$, són precisament els que queden fora de l'interval. Els valors crítics de l'estadístic no són valors del paràmetre.
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada
+
+  - id: E20-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Bootstrap i estructura de les dades
+    enunciat: |-
+      Les dades d'una enquesta provenen d'una mostra de llars agrupades en seccions censals (conglomerats). Quina afirmació sobre un interval bootstrap és correcta?
+    opcions:
+      - |-
+        Cal remostrejar respectant l'estructura, per exemple seccions senceres, i no llars individuals.
+      - |-
+        Es poden remostrejar llars individuals: el bootstrap no depèn de l'estructura de les dades.
+      - |-
+        L'interval bootstrap és exacte, sigui quina sigui l'estructura de les dades.
+      - |-
+        El bootstrap només es pot aplicar si les dades segueixen una distribució normal.
+    correcta: A
+    explicacio: |-
+      El bootstrap aproxima la distribució mostral per remostreig, i ha de reproduir com s'han obtingut les dades. Si hi ha conglomerats o dependència, remostrejar observacions individuals subestima la variabilitat.
+
+      Els intervals bootstrap no són automàticament exactes i no requereixen normalitat.
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada
+
+  - id: E20-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Distribució de referència per a la mitjana
+    enunciat: |-
+      En una mostra i.i.d. d'una població normal, es vol un interval per a la mitjana i la desviació estàndard poblacional és desconeguda. Quina distribució de referència cal utilitzar?
+    opcions:
+      - |-
+        La normal estàndard, perquè les dades són normals.
+      - |-
+        La khi-quadrat amb $n-1$ graus de llibertat.
+      - |-
+        La $t$ de Student amb $n-1$ graus de llibertat.
+      - |-
+        La $t$ de Student amb $n$ graus de llibertat.
+    correcta: C
+    explicacio: |-
+      La distribució de referència correspon a l'estadístic utilitzat. Si $\sigma$ s'estima amb $S$,
+
+      \[ \frac{\bar X-\mu}{S/\sqrt n}\sim t_{n-1}. \]
+
+      La normal estàndard només val si $\sigma$ és coneguda; que les dades siguin normals no basta. La khi-quadrat serveix per a la variància, i els graus de llibertat són $n-1$, no $n$.
+    referencia: |-
+      Mitjana i variància de la població normal
+    revisio: revisada
+
+  - id: E20-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interval per a la desviació estàndard
+    enunciat: |-
+      S'ha obtingut un interval de confiança per a la variància $\sigma^2$ d'una població normal. Com s'obté l'interval per a la desviació estàndard $\sigma$?
+    opcions:
+      - |-
+        Dividint els dos extrems per $\sqrt n$.
+      - |-
+        Prenent l'arrel quadrada dels dos extrems.
+      - |-
+        Prenent l'arrel quadrada de la semiamplada i centrant-la en $S$.
+      - |-
+        No cal: l'interval per a $\sigma^2$ ja és vàlid per a $\sigma$.
+    correcta: B
+    explicacio: |-
+      L'arrel quadrada és creixent per a valors positius: $\sigma^2\in[L,U]$ si i només si $\sigma\in[\sqrt L,\sqrt U]$. L'interval resultant té el mateix nivell de confiança i també és asimètric.
+
+      Dividir per $\sqrt n$ no té sentit aquí, centrar en $S$ amb una semiamplada canvia el procediment, i l'interval per a $\sigma^2$ està en unes altres unitats.
+    referencia: |-
+      Mitjana i variància de la població normal
+    revisio: revisada
+
+  - id: E20-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interval de credibilitat i interval de confiança
+    enunciat: |-
+      Quina diferència hi ha entre un interval de credibilitat bayesià del 95% i un interval de confiança del 95%?
+    opcions:
+      - |-
+        Cap: són dos noms del mateix procediment.
+      - |-
+        L'interval de credibilitat conté el 95% de les observacions de la població.
+      - |-
+        L'interval de confiança assigna una probabilitat posterior del 95% al paràmetre.
+      - |-
+        El de credibilitat conté una probabilitat posterior del 95%, condicionada a les dades i a la prior.
+    correcta: D
+    explicacio: |-
+      L'interval de credibilitat conté una probabilitat posterior especificada sobre el paràmetre, condicionada a les dades i a la distribució inicial.
+
+      L'interval de confiança s'interpreta en mostres repetides: el procediment cobreix el paràmetre en el 95% dels casos. No assigna cap probabilitat posterior al paràmetre, i cap dels dos no descriu el 95% de les observacions.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Límits de l'interval de Wald
+    enunciat: |-
+      En quina situació pot tenir una cobertura deficient l'interval de Wald, $\hat\theta\pm z_{1-\alpha/2}\,\widehat{\operatorname{SE}}(\hat\theta)$?
+    opcions:
+      - |-
+        Amb mostres petites, distribucions molt asimètriques o paràmetres propers a una frontera.
+      - |-
+        Només quan l'estimador segueix exactament una distribució normal.
+      - |-
+        Quan la mostra és molt gran i l'error estàndard s'estima de manera consistent.
+      - |-
+        Quan s'utilitza un nivell de confiança del 99% en lloc del 95%.
+    correcta: A
+    explicacio: |-
+      L'interval de Wald es basa en la normalitat aproximada de l'estimador i en una estimació consistent de l'error estàndard. Falla quan aquesta aproximació és dolenta: mostres petites, distribucions molt asimètriques o paràmetres propers a una frontera, com una proporció propera a 0 o a 1.
+
+      Amb normalitat exacta i mostres grans funciona bé, i canviar el nivell no el fa deficient.
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada
+
+  - id: E20-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interpretació d'un interval observat
+    enunciat: |-
+      Amb unes dades concretes s'ha obtingut l'interval del 95% $[12{,}1;\ 15{,}3]$ per a una mitjana $\mu$. Quina afirmació és correcta?
+    opcions:
+      - |-
+        La probabilitat que $\mu$ sigui entre 12,1 i 15,3 és del 95%.
+      - |-
+        El 95% dels valors individuals de la població és entre 12,1 i 15,3.
+      - |-
+        El procediment cobreix $\mu$ en el 95% de les mostres; aquest interval concret el conté o no.
+      - |-
+        Si es repetís el mostreig, el 95% de les mitjanes mostrals seria entre 12,1 i 15,3.
+    correcta: C
+    explicacio: |-
+      El 95% és una propietat del procediment en mostres repetides. Un cop observada la mostra, $\mu$ (fix) és dins o fora de l'interval, i no s'hi assigna una probabilitat freqüentista del 95%.
+
+      L'interval descriu la incertesa sobre la mitjana, no la dispersió dels valors individuals. I les mitjanes de noves mostres es concentren al voltant de $\mu$, no de la mitjana observada, de manera que la proporció que cauria dins d'aquest interval concret no és, en general, del 95%.
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada
+
+  - id: E20-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cobertura conjunta de diversos intervals
+    enunciat: |-
+      Es construeixen tres intervals individuals del 95% per a tres paràmetres, amb estimadors que poden estar correlacionats. Quina afirmació és correcta?
+    opcions:
+      - |-
+        La cobertura conjunta és d'almenys el 95%, perquè cada interval té aquesta cobertura.
+      - |-
+        La cobertura conjunta pot ser inferior al 95%; amb nivells individuals de $1-0{,}05/3$, Bonferroni en garanteix almenys el 95%.
+      - |-
+        La cobertura conjunta és exactament $0{,}95^3$, sigui quina sigui la dependència entre els estimadors.
+      - |-
+        Bonferroni només garanteix la cobertura conjunta si els tres estimadors són independents.
+    correcta: B
+    explicacio: |-
+      Diversos intervals individuals al 95% no garanteixen una cobertura conjunta del 95%. Bonferroni construeix cada interval amb nivell $1-\alpha/q$; la probabilitat que almenys un falli és com a màxim $q\cdot\alpha/q=\alpha$.
+
+      És una solució conservadora que no requereix independència. $0{,}95^3$ només seria la cobertura conjunta amb estimadors independents.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Regió de confiança de Wald
+    enunciat: |-
+      Per a un vector de dos paràmetres amb estimadors aproximadament normals i correlacionats, com és la regió de confiança de Wald del 95%?
+    opcions:
+      - |-
+        Un rectangle format pels dos intervals individuals del 95%, amb el quantil $\chi^2_{0{,}95,1}$.
+      - |-
+        Un cercle, sigui quina sigui la covariància dels estimadors, amb el quantil $\chi^2_{0{,}95,2}$.
+      - |-
+        Una el·lipse, amb el quantil $z_{0{,}975}$ de la normal estàndard.
+      - |-
+        Una el·lipse que reflecteix variàncies i covariància, amb el quantil $\chi^2_{0{,}95,2}$.
+    correcta: D
+    explicacio: |-
+      La regió de Wald és
+
+      \[ (\hat\theta-\theta)^{\mathsf T}\,\widehat{\operatorname{Var}}(\hat\theta)^{-1}\,(\hat\theta-\theta)\leq\chi^2_{1-\alpha,q}, \]
+
+      amb $q=2$: una el·lipse la forma i l'orientació de la qual reflecteixen les variàncies i la covariància dels estimadors. Només seria un cercle amb variàncies iguals i covariància zero. El rectangle de dos intervals individuals no té cobertura conjunta del 95%.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Propietats de l'interval per a la variància
+    enunciat: |-
+      Quina afirmació sobre l'interval khi-quadrat per a la variància d'una població normal és correcta?
+    opcions:
+      - |-
+        És asimètric al voltant de $S^2$ i és especialment sensible a la manca de normalitat.
+      - |-
+        És simètric, de la forma $S^2\pm$ marge, com l'interval per a la mitjana.
+      - |-
+        És robust a la manca de normalitat gràcies al teorema central del límit.
+      - |-
+        El quantil més gran de la khi-quadrat va al denominador de la cota superior.
+    correcta: A
+    explicacio: |-
+      \[ \left[\frac{(n-1)S^2}{\chi^2_{1-\alpha/2,n-1}},\ \frac{(n-1)S^2}{\chi^2_{\alpha/2,n-1}}\right] \]
+
+      La khi-quadrat és asimètrica, i l'interval no és simètric al voltant de $S^2$. El quantil més gran va al denominador de la cota inferior. El resultat és exacte sota normalitat, però especialment sensible a desviacions d'aquest supòsit.
+    referencia: |-
+      Mitjana i variància de la població normal
+    revisio: revisada
+
+  - id: E20-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cota unilateral amb variància desconeguda
+    enunciat: |-
+      Es vol una cota superior unilateral del 95% per a la mitjana d'una població normal, amb $\sigma$ desconeguda i $n=16$. Quin quantil s'utilitza? Els quantils són de cua esquerra.
+    opcions:
+      - |-
+        $t_{0{,}975,15}$, perquè cal repartir el 5% entre les dues cues.
+      - |-
+        $z_{0{,}95}$, perquè la cota és unilateral.
+      - |-
+        $t_{0{,}95,15}$, perquè tot l'error se situa en una cua.
+      - |-
+        $t_{0{,}95,16}$, perquè la mostra té 16 observacions.
+    correcta: C
+    explicacio: |-
+      Amb $\sigma$ desconeguda cal la $t$ amb $n-1=15$ graus de llibertat, i en una cota unilateral tot l'error $\alpha=0{,}05$ es concentra en una cua:
+
+      \[ U=\bar X+t_{0{,}95,15}\frac{S}{\sqrt{16}}. \]
+
+      $t_{0{,}975,15}$ correspon a l'interval bilateral; $z_{0{,}95}$ només serviria amb $\sigma$ coneguda.
+    referencia: |-
+      Mitjana i variància de la població normal
+    revisio: revisada
+
+  - id: E20-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Població finita i efecte del disseny
+    enunciat: |-
+      Quina afirmació sobre la planificació de la grandària en poblacions finites i dissenys complexos és correcta?
+    opcions:
+      - |-
+        La correcció per població finita augmenta la grandària necessària, sobretot si la població és petita.
+      - |-
+        L'efecte del disseny divideix la grandària calculada sota mostreig aleatori simple.
+      - |-
+        Amb un efecte del disseny superior a 1, el disseny complex requereix menys unitats.
+      - |-
+        La correcció per població finita redueix la grandària, i només és important si la fracció mostral no és petita.
+    correcta: D
+    explicacio: |-
+      Amb la correcció per població finita,
+
+      \[ n=\frac{n_0}{1+n_0/N}\leq n_0, \]
+
+      i la reducció només és apreciable si $n_0/N$ no és petit. L'efecte del disseny multiplica la grandària: amb $\operatorname{DEFF}=1{,}5$ calen $1{,}5n$ unitats per a la mateixa precisió. Un DEFF superior a 1 indica que el disseny és menys eficient que el mostreig aleatori simple.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Precisió, grandària i no-resposta
+    enunciat: |-
+      Quina afirmació sobre la precisió i la grandària de la mostra és correcta?
+    opcions:
+      - |-
+        Duplicar la mostra redueix el marge d'error a la meitat, amb la resta igual.
+      - |-
+        Duplicar la mostra redueix el marge d'error en un factor $\sqrt2$, no a la meitat.
+      - |-
+        Seleccionar $n/r$ unitats garanteix $n$ respostes i corregeix el biaix de no-resposta.
+      - |-
+        Si $\sigma$ s'estima amb una mostra pilot, l'amplada final de l'interval queda garantida.
+    correcta: B
+    explicacio: |-
+      El marge és proporcional a $1/\sqrt n$: duplicar $n$ el divideix per $\sqrt2\approx1{,}41$; per reduir-lo a la meitat cal multiplicar $n$ per 4.
+
+      Seleccionar $n/r$ unitats preveu el nombre de respostes, però no el garanteix ni corregeix el biaix de no-resposta. Amb una estimació pilot de $\sigma$, la fórmula és orientativa: l'amplada final calculada amb $S$ és aleatòria.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Interval normal a partir de l'error estàndard
+    enunciat: |-
+      Una enquesta estima una proporció en $0{,}45$, amb un error estàndard de $0{,}02$. Amb $z_{0{,}975}=1{,}96$, quin és l'interval de confiança aproximat del 95%?
+    opcions:
+      - |-
+        $[0{,}430;\ 0{,}470]$.
+      - |-
+        $[0{,}411;\ 0{,}489]$.
+      - |-
+        $[0{,}417;\ 0{,}483]$.
+      - |-
+        $[0{,}398;\ 0{,}502]$.
+    correcta: B
+    explicacio: |-
+      \[ 0{,}45\pm1{,}96\cdot0{,}02=0{,}45\pm0{,}0392=[0{,}411;\ 0{,}489]. \]
+
+      $[0{,}430;\ 0{,}470]$ només suma i resta un error estàndard. Els altres dos usen $z=1{,}645$ (90%) i $z=2{,}576$ (99%).
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada
+
+  - id: E20-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Estimació puntual i semiamplada
+    enunciat: |-
+      Un interval de confiança simètric per a una mitjana és $[42;\ 50]$. Quines són l'estimació puntual i la semiamplada?
+    opcions:
+      - |-
+        Estimació 42 i semiamplada 8.
+      - |-
+        Estimació 46 i semiamplada 8.
+      - |-
+        Estimació 50 i semiamplada 4.
+      - |-
+        Estimació 46 i semiamplada 4.
+    correcta: D
+    explicacio: |-
+      L'estimació puntual és el centre, $(42+50)/2=46$, i la semiamplada és la meitat de l'amplada, $(50-42)/2=4$. 8 és l'amplada completa.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Reduir el marge d'error a la meitat
+    enunciat: |-
+      Amb una mostra de 400 persones, el marge d'error d'una estimació és de 5 punts percentuals. Mantenint la resta igual, quina mostra caldria aproximadament per reduir-lo a 2,5 punts?
+    opcions:
+      - |-
+        800.
+      - |-
+        566.
+      - |-
+        1.600.
+      - |-
+        200.
+    correcta: C
+    explicacio: |-
+      El marge és proporcional a $1/\sqrt n$. Per reduir-lo a la meitat, $\sqrt n$ s'ha de doblar, és a dir, $n$ s'ha de multiplicar per 4: $4\cdot400=1.600$.
+
+      800 només el reduiria en un factor $\sqrt2$, 566 multiplica $n$ per $\sqrt2$, i amb 200 el marge augmentaria.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interval t per a la mitjana
+    enunciat: |-
+      Una mostra i.i.d. normal de 16 observacions té mitjana 120 i desviació estàndard mostral $S=15$. Amb $t_{0{,}975,15}=2{,}131$, quin és l'interval bilateral del 95% per a $\mu$?
+    opcions:
+      - |-
+        $[112{,}01;\ 127{,}99]$.
+      - |-
+        $[112{,}65;\ 127{,}35]$.
+      - |-
+        $[118{,}00;\ 122{,}00]$.
+      - |-
+        $[111{,}75;\ 128{,}25]$.
+    correcta: A
+    explicacio: |-
+      L'error estàndard estimat és $15/\sqrt{16}=3{,}75$, i el marge,
+
+      \[ 2{,}131\cdot3{,}75\approx7{,}99, \]
+
+      de manera que l'interval és $120\pm7{,}99$.
+
+      $[112{,}65;\ 127{,}35]$ usa $1{,}96$ en lloc del quantil $t$; $[118{,}00;\ 122{,}00]$ divideix $S$ per $n$ en lloc de $\sqrt n$, i $[111{,}75;\ 128{,}25]$ divideix per $\sqrt{15}$.
+    referencia: |-
+      Mitjana i variància de la població normal
+    revisio: revisada
+
+  - id: E20-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interval del 90% amb variància coneguda
+    enunciat: |-
+      Una mostra i.i.d. de 25 observacions d'una població normal amb $\sigma=30$ coneguda té mitjana 200. Amb $z_{0{,}95}=1{,}645$, quin és l'interval bilateral del 90% per a $\mu$?
+    opcions:
+      - |-
+        $[188{,}24;\ 211{,}76]$.
+      - |-
+        $[192{,}31;\ 207{,}69]$.
+      - |-
+        $[198{,}03;\ 201{,}97]$.
+      - |-
+        $[190{,}13;\ 209{,}87]$.
+    correcta: D
+    explicacio: |-
+      Per a un interval bilateral del 90%, $\alpha/2=0{,}05$ i el quantil és $z_{0{,}95}=1{,}645$. L'error estàndard és $30/\sqrt{25}=6$:
+
+      \[ 200\pm1{,}645\cdot6=200\pm9{,}87. \]
+
+      $[188{,}24;\ 211{,}76]$ usa $1{,}96$ (95%) i $[192{,}31;\ 207{,}69]$ usa $1{,}2816$ (80%). $[198{,}03;\ 201{,}97]$ divideix $\sigma$ per $n$.
+    referencia: |-
+      Mitjana i variància de la població normal
+    revisio: revisada
+
+  - id: E20-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interval de Wald per a una proporció
+    enunciat: |-
+      En una mostra aleatòria de 400 persones, 120 declaren haver fet un tràmit en línia. Amb $z_{0{,}975}=1{,}96$, quin és l'interval de Wald del 95% per a la proporció?
+    opcions:
+      - |-
+        $[0{,}246;\ 0{,}354]$.
+      - |-
+        $[0{,}255;\ 0{,}345]$.
+      - |-
+        $[0{,}262;\ 0{,}338]$.
+      - |-
+        $[0{,}299;\ 0{,}301]$.
+    correcta: B
+    explicacio: |-
+      $\hat p=120/400=0{,}30$ i
+
+      \[ \widehat{\operatorname{SE}}=\sqrt{\frac{0{,}3\cdot0{,}7}{400}}\approx0{,}0229, \]
+
+      de manera que l'interval és $0{,}30\pm1{,}96\cdot0{,}0229=0{,}30\pm0{,}045$.
+
+      $[0{,}246;\ 0{,}354]$ oblida el factor $1-\hat p$, $[0{,}262;\ 0{,}338]$ usa $1{,}645$ i $[0{,}299;\ 0{,}301]$ usa la variància en lloc de l'error estàndard.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Grandària per estimar una proporció
+    enunciat: |-
+      Es vol estimar una proporció amb confiança del 95% ($z=1{,}96$) i un marge màxim de 4 punts percentuals, sense informació prèvia. Quina grandària mínima cal, amb mostreig aleatori simple en una població molt gran?
+    opcions:
+      - |-
+        601.
+      - |-
+        600.
+      - |-
+        385.
+      - |-
+        1.068.
+    correcta: A
+    explicacio: |-
+      Amb $p=0{,}5$,
+
+      \[ n\geq\frac{1{,}96^2\cdot0{,}25}{0{,}04^2}=600{,}25, \]
+
+      i s'arrodoneix cap amunt: 601. Amb 600 no s'assoleix el marge. 385 correspon a un marge de 5 punts i 1.068, a un de 3.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Grandària per estimar una mitjana al 99%
+    enunciat: |-
+      Es vol estimar una mitjana amb $\sigma=15$ coneguda, confiança del 99% ($z_{0{,}995}=2{,}576$) i semiamplada no superior a 3. Quina grandària mínima cal?
+    opcions:
+      - |-
+        97.
+      - |-
+        13.
+      - |-
+        166.
+      - |-
+        165.
+    correcta: C
+    explicacio: |-
+      \[ n\geq\frac{2{,}576^2\cdot15^2}{3^2}\approx165{,}9, \]
+
+      que s'arrodoneix cap amunt: 166. Arrodonir a 165 no garanteix la semiamplada. 97 correspon al 95% ($z=1{,}96$) i 13 oblida elevar al quadrat ($2{,}576\cdot15/3\approx12{,}9$).
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Correcció per població finita
+    enunciat: |-
+      Per a una població molt gran, la grandària necessària seria $n_0=600$. Si la població té $N=2.000$ unitats i s'aplica mostreig aleatori simple sense reemplaçament, quina grandària n'hi ha prou amb la correcció per població finita?
+    opcions:
+      - |-
+        600.
+      - |-
+        780.
+      - |-
+        420.
+      - |-
+        462.
+    correcta: D
+    explicacio: |-
+      \[ n=\frac{n_0}{1+n_0/N}=\frac{600}{1+0{,}3}\approx461{,}5, \]
+
+      que s'arrodoneix a 462. 600 ignora la correcció, 780 multiplica per $1{,}3$ en lloc de dividir-hi, i 420 resta la fracció mostral ($600\cdot0{,}7$).
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Cota inferior unilateral
+    enunciat: |-
+      Una mostra i.i.d. de 36 observacions d'una població normal amb $\sigma=12$ coneguda té mitjana 80. Amb $z_{0{,}95}=1{,}645$, quina és la cota inferior unilateral de confiança del 95% per a $\mu$?
+    opcions:
+      - |-
+        76,71.
+      - |-
+        76,08.
+      - |-
+        83,29.
+      - |-
+        77,44.
+    correcta: A
+    explicacio: |-
+      L'error estàndard és $12/\sqrt{36}=2$, i tot l'error se situa en una cua:
+
+      \[ L=80-1{,}645\cdot2=76{,}71. \]
+
+      $76{,}08$ usa el quantil bilateral $1{,}96$, $83{,}29$ és la cota superior i $77{,}44$ usa $1{,}2816$, que correspon al 90%.
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada
+
+  - id: E20-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Recuperar l'error estàndard d'un interval
+    enunciat: |-
+      Un informe dona l'interval de confiança del 95% $[46{,}2;\ 53{,}8]$ per a una mitjana, calculat amb l'aproximació normal ($z=1{,}96$). Quin és l'error estàndard de l'estimació?
+    opcions:
+      - |-
+        3,8.
+      - |-
+        3,88.
+      - |-
+        1,94.
+      - |-
+        2,31.
+    correcta: C
+    explicacio: |-
+      La semiamplada és $(53{,}8-46{,}2)/2=3{,}8=1{,}96\cdot\operatorname{SE}$, de manera que
+
+      \[ \operatorname{SE}=\frac{3{,}8}{1{,}96}\approx1{,}94. \]
+
+      $3{,}8$ és la semiamplada, $3{,}88$ divideix l'amplada completa per $1{,}96$ i $2{,}31$ divideix per $1{,}645$.
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada
+
+  - id: E20-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interval per a la variància
+    enunciat: |-
+      Una mostra i.i.d. normal de 10 observacions té variància mostral $S^2=25$. Els quantils khi-quadrat de cua esquerra amb 9 graus de llibertat són $\chi^2_{0{,}025,9}=2{,}700$ i $\chi^2_{0{,}975,9}=19{,}023$.
+
+      Quin és l'interval del 95% per a $\sigma^2$?
+    opcions:
+      - |-
+        $[13{,}14;\ 92{,}59]$.
+      - |-
+        $[11{,}83;\ 83{,}33]$.
+      - |-
+        $[1{,}31;\ 9{,}26]$.
+      - |-
+        $[3{,}44;\ 9{,}13]$.
+    correcta: B
+    explicacio: |-
+      $(n-1)S^2=9\cdot25=225$, i el quantil més gran va a la cota inferior:
+
+      \[ \left[\frac{225}{19{,}023};\ \frac{225}{2{,}700}\right]\approx[11{,}83;\ 83{,}33]. \]
+
+      $[13{,}14;\ 92{,}59]$ usa $nS^2=250$, $[1{,}31;\ 9{,}26]$ oblida multiplicar per $n-1$ i $[3{,}44;\ 9{,}13]$ és l'interval per a $\sigma$, no per a $\sigma^2$.
+    referencia: |-
+      Mitjana i variància de la població normal
+    revisio: revisada
+
+  - id: E20-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Quantil de Bonferroni
+    enunciat: |-
+      Es volen tres intervals bilaterals per a tres mitjanes, amb cobertura conjunta d'almenys el 95% segons Bonferroni i l'aproximació normal. Quin quantil $z$ cal utilitzar a cada interval?
+    opcions:
+      - |-
+        $z_{0{,}975}=1{,}960$.
+      - |-
+        $z_{0{,}9833}=2{,}128$.
+      - |-
+        $z_{0{,}995}=2{,}576$.
+      - |-
+        $z_{0{,}9917}=2{,}394$.
+    correcta: D
+    explicacio: |-
+      Cada interval ha de tenir nivell $1-0{,}05/3\approx0{,}9833$. Com que és bilateral, cada cua rep $0{,}05/6\approx0{,}0083$:
+
+      \[ z_{1-0{,}05/6}=z_{0{,}9917}\approx2{,}394. \]
+
+      $1{,}960$ no corregeix res, $2{,}128$ posa tot l'error de cada interval en una sola cua, i $2{,}576$ correspon a intervals del 99%, més conservadors del necessari.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efecte del disseny i no-resposta
+    enunciat: |-
+      Amb mostreig aleatori simple calen 400 respostes per assolir una precisió. L'enquesta tindrà un disseny per conglomerats amb un efecte del disseny previst d'1,5, i s'espera una taxa de resposta del 80%.
+
+      Quantes unitats cal seleccionar inicialment, de manera orientativa?
+    opcions:
+      - |-
+        750.
+      - |-
+        600.
+      - |-
+        500.
+      - |-
+        480.
+    correcta: A
+    explicacio: |-
+      L'efecte del disseny multiplica les respostes necessàries, $400\cdot1{,}5=600$, i la no-resposta obliga a seleccionar-ne més:
+
+      \[ n_{\text{inicial}}=\frac{600}{0{,}8}=750. \]
+
+      600 ignora la no-resposta, 500 ignora l'efecte del disseny i 480 multiplica per la taxa de resposta en lloc de dividir-hi.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Grandària per a una proporció en una població finita
+    enunciat: |-
+      Es vol estimar una proporció amb confiança del 95% ($z=1{,}96$), un marge de 3 punts i $p=0{,}5$, en una població de 3.000 unitats, amb mostreig aleatori simple sense reemplaçament. Quina grandària cal?
+    opcions:
+      - |-
+        1.068.
+      - |-
+        1.067.
+      - |-
+        788.
+      - |-
+        688.
+    correcta: C
+    explicacio: |-
+      Per a una població molt gran,
+
+      \[ n_0=\frac{1{,}96^2\cdot0{,}25}{0{,}03^2}\approx1.067{,}1\ \to\ 1.068. \]
+
+      Amb la correcció per població finita,
+
+      \[ n=\frac{1.068}{1+1.068/3.000}\approx787{,}6\ \to\ 788. \]
+
+      1.068 ignora la correcció, 1.067 a més arrodoneix cap avall, i 688 resta la fracció mostral en lloc de dividir.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Grandària amb informació prèvia sobre la proporció
+    enunciat: |-
+      Un estudi previ indica que la proporció és propera al 20%. Es vol un marge de 5 punts amb confiança del 95% ($z=1{,}96$). Quina grandària mínima cal, en una població molt gran?
+    opcions:
+      - |-
+        385.
+      - |-
+        246.
+      - |-
+        308.
+      - |-
+        245.
+    correcta: B
+    explicacio: |-
+      \[ n\geq\frac{1{,}96^2\cdot0{,}2\cdot0{,}8}{0{,}05^2}\approx245{,}9\ \to\ 246. \]
+
+      385 usa $p=0{,}5$: és conservador, però més gran del necessari si la informació prèvia és fiable. 308 usa $p$ en lloc de $p(1-p)$, i 245 arrodoneix cap avall.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interval de Wald prop de zero
+    enunciat: |-
+      En una mostra de 50 registres se'n troben 2 amb errors. Quin interval de Wald del 95% s'obté per a la proporció d'errors ($z=1{,}96$), i quin problema té?
+    opcions:
+      - |-
+        $[0;\ 0{,}094]$: és exacte, perquè la proporció no pot ser negativa.
+      - |-
+        $[0{,}012;\ 0{,}068]$: no té cap problema, perquè la mostra és aleatòria.
+      - |-
+        $[-0{,}014;\ 0{,}094]$: és correcte, perquè la cobertura de Wald és exacta.
+      - |-
+        $[-0{,}014;\ 0{,}094]$: inclou valors impossibles; prop de 0, Wilson funciona millor.
+    correcta: D
+    explicacio: |-
+      $\hat p=0{,}04$ i $\widehat{\operatorname{SE}}=\sqrt{0{,}04\cdot0{,}96/50}\approx0{,}0277$:
+
+      \[ 0{,}04\pm1{,}96\cdot0{,}0277=[-0{,}014;\ 0{,}094]. \]
+
+      L'extrem inferior és negatiu: prop de 0, l'aproximació normal falla i la cobertura real queda per sota del 95%. L'interval de Wilson, aproximadament $[0{,}011;\ 0{,}135]$, es comporta millor. Retallar a 0 no el fa exacte, i $[0{,}012;\ 0{,}068]$ només suma i resta un error estàndard.
+    referencia: |-
+      Regions de confiança i grandària de mostra
+    revisio: revisada
+
+  - id: E20-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cobertura estimada per simulació
+    enunciat: |-
+      En un estudi de simulació es generen 1.000 mostres i, a cadascuna, es calcula un interval del 95% amb un procediment aproximat. 932 intervals contenen el valor real del paràmetre. Què se'n pot concloure?
+    opcions:
+      - |-
+        La cobertura real estimada és del 93,2%, clarament per sota del nivell nominal.
+      - |-
+        El procediment és conservador, perquè la cobertura supera el 90%.
+      - |-
+        És compatible amb una cobertura exacta del 95%: la diferència és només d'1,8 punts.
+      - |-
+        Cadascun dels 932 intervals té una probabilitat del 95% de contenir el paràmetre.
+    correcta: A
+    explicacio: |-
+      La cobertura estimada és $932/1.000=0{,}932$. Si la cobertura real fos del 95%, l'error estàndard d'aquesta estimació seria
+
+      \[ \sqrt{\frac{0{,}95\cdot0{,}05}{1.000}}\approx0{,}0069, \]
+
+      i 1,8 punts són unes 2,6 vegades aquest error: hi ha evidència que el procediment no assoleix el nivell nominal. Un procediment conservador tindria cobertura superior al 95%, i un interval ja calculat conté el paràmetre o no el conté.
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada
+
+  - id: E20-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interval bilateral i cota unilateral
+    enunciat: |-
+      Per a una mitjana normal amb $\sigma$ coneguda, l'interval bilateral del 90% és $[47{,}5;\ 52{,}5]$. Quina és la cota inferior unilateral de confiança del 95%?
+    opcions:
+      - |-
+        47,02.
+      - |-
+        48,05.
+      - |-
+        47,50.
+      - |-
+        46,46.
+    correcta: C
+    explicacio: |-
+      L'interval bilateral del 90% deixa un 5% a cada cua i usa $z_{0{,}95}=1{,}645$, el mateix quantil que la cota unilateral del 95%. Per tant, la cota inferior unilateral del 95% coincideix amb l'extrem inferior, 47,50.
+
+      Amb un error estàndard de $2{,}5/1{,}645\approx1{,}52$: $47{,}02$ és l'extrem inferior de l'interval bilateral del 95%, $48{,}05$ la cota unilateral del 90% i $46{,}46$ la del 99%.
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada
+
+  - id: E20-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interval i contrast bilateral
+    enunciat: |-
+      Per a una mitjana s'ha obtingut l'interval bilateral del 95% $[48{,}04;\ 51{,}96]$. Pel principi d'inversió, quins dels valors $\mu_0=47$, $48$, $50$ i $52$ rebutjaria el contrast bilateral corresponent de nivell 5%?
+    opcions:
+      - |-
+        Només 47.
+      - |-
+        47, 48 i 52.
+      - |-
+        Només 50.
+      - |-
+        48 i 52, però no 47.
+    correcta: B
+    explicacio: |-
+      L'interval reuneix els valors $\mu_0$ que el contrast no rebutja. 50 és dins de l'interval; 47, 48 i 52 en queden fora i, per tant, es rebutgen al 5%, encara que 48 i 52 hi siguin molt a prop. Si 48 es rebutja, 47, més allunyat, també.
+    referencia: |-
+      Mètodes generals de construcció
+    revisio: revisada

@@ -7,7 +7,7 @@ titol: |-
 preguntes:
   - id: E24-001
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Estimador de raó
@@ -27,7 +27,7 @@ preguntes:
     correcta: A
     explicacio: |-
       L'estimador de raó és especialment adequat quan la relació entre $Y$ i $X$ és aproximadament proporcional, és a dir, s'aproxima a una recta que passa per l'origen. Estima la raó entre les variables i l'aplica al total auxiliar conegut.
-    revisio: pendent
+    revisio: revisada
 
   - id: E24-002
     tipus: teorica
@@ -55,7 +55,7 @@ preguntes:
       \[ \hat T_{\mathrm{reg}} =\hat T_y+\hat B(T_x-\hat T_x). \]
 
       El pendent $\hat B$ tradueix aquesta discrepància auxiliar en una correcció de la variable d'interès.
-    revisio: pendent
+    revisio: revisada
 
   - id: E24-003
     tipus: teorica
@@ -79,7 +79,7 @@ preguntes:
     correcta: B
     explicacio: |-
       La postestratificació ajusta els totals dels grups definits, com ara cada combinació de sexe i edat. El raking pot ajustar els totals marginals de sexe i d'edat sense conèixer la taula conjunta completa. Ajustar marginals no garanteix reproduir totes les interaccions entre variables.
-    revisio: pendent
+    revisio: revisada
 
   - id: E24-004
     tipus: teorica
@@ -103,11 +103,11 @@ preguntes:
     correcta: B
     explicacio: |-
       El calibratge garanteix el compliment de les restriccions especificades, però no l'absència de biaix en qualsevol variable. Poden persistir diferències entre participants i no participants dins de les categories d'edat i sexe. Tampoc garanteix una reducció de la variància en tots els casos.
-    revisio: pendent
+    revisio: revisada
 
   - id: E24-005
     tipus: teorica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Fusió de dades
@@ -129,7 +129,7 @@ preguntes:
     correcta: C
     explicacio: |-
       Les fonts permeten estudiar ingressos i salut en relació amb l'edat, però no observar ingressos i salut conjuntament. La seva relació no queda identificada sense informació addicional o supòsits, com la independència condicional donada l'edat. Aquest supòsit no es dedueix del simple fet de compartir una variable.
-    revisio: pendent
+    revisio: revisada
 
   - id: E24-006
     tipus: practica
@@ -159,7 +159,7 @@ preguntes:
       \[ \hat T_R =T_x\frac{\hat T_y}{\hat T_x} =900\cdot\frac{24}{600} =36\text{ milions d'euros}. \]
 
       Equivalentment, multiplica el total inicial pel factor $900/600=1{,}5$.
-    revisio: pendent
+    revisio: revisada
 
   - id: E24-007
     tipus: practica
@@ -193,7 +193,7 @@ preguntes:
       \[ \hat T_{\mathrm{reg}} =24\,000\,000+6\,000\,000 =30\,000\,000\text{ euros}. \]
 
       Els 6 milions són la correcció, no el total final.
-    revisio: pendent
+    revisio: revisada
 
   - id: E24-008
     tipus: practica
@@ -227,7 +227,7 @@ preguntes:
       \[ w_i=10\cdot1{,}5=15. \]
 
       Així, el total ajustat coincideix amb el poblacional: $80\cdot15=1200$.
-    revisio: pendent
+    revisio: revisada
 
   - id: E24-009
     tipus: practica
@@ -253,11 +253,11 @@ preguntes:
     correcta: A
     explicacio: |-
       Ajustar una variable pot modificar els totals d'una altra. Per això, el raking alterna els ajustos fins que tots els marginals especificats compleixen la tolerància establerta. Una sola passada no garanteix satisfer-los simultàniament.
-    revisio: pendent
+    revisio: revisada
 
   - id: E24-010
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Errors d'acarament de registres
@@ -279,4 +279,1046 @@ preguntes:
     correcta: D
     explicacio: |-
       Un fals enllaç uneix registres de persones diferents com si corresponguessin a la mateixa unitat. Un enllaç omès és el cas contrari: no vincular registres que sí que corresponen a la mateixa persona.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E24-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Informació auxiliar
+    enunciat: |-
+      En l'estimació assistida, què s'entén per informació auxiliar?
+    opcions:
+      - |-
+        Les respostes de les unitats que no formen part de la mostra.
+      - |-
+        Les variables d'interès que es recullen en una segona onada.
+      - |-
+        Els pesos de disseny inicials de la mostra.
+      - |-
+        Variables relacionades amb la d'interès, disponibles a la mostra i amb totals poblacionals coneguts.
+    correcta: D
+    explicacio: |-
+      La informació auxiliar són variables relacionades amb la variable d'interès, observades a la mostra i amb totals poblacionals coneguts: per exemple, el nombre de treballadors per estimar la facturació de les empreses.
+    referencia: |-
+      Estimadors de raó i regressió
+    revisio: revisada
+
+  - id: E24-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Moment de la postestratificació
+    enunciat: |-
+      Quina diferència hi ha entre la postestratificació i l'estratificació del disseny?
+    opcions:
+      - |-
+        La postestratificació selecciona una mostra independent dins de cada grup.
+      - |-
+        La postestratificació s'aplica després de seleccionar la mostra, ajustant els pesos.
+      - |-
+        La postestratificació exigeix que tots els grups tinguin la mateixa grandària.
+      - |-
+        No hi ha cap diferència: són dos noms del mateix procediment.
+    correcta: B
+    explicacio: |-
+      L'estratificació del disseny reparteix la selecció entre els estrats abans de seleccionar. La postestratificació s'aplica després: divideix la mostra en grups i ajusta els pesos perquè cada grup reprodueixi la seva grandària poblacional.
+    referencia: |-
+      Postestratificació i ajustament iteratiu proporcional
+    revisio: revisada
+
+  - id: E24-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Acarament de registres
+    enunciat: |-
+      Quin és l'objectiu de l'acarament de registres (record linkage)?
+    opcions:
+      - |-
+        Identificar registres de fonts diferents que corresponen a la mateixa unitat.
+      - |-
+        Combinar fonts que observen unitats diferents a partir de variables comunes.
+      - |-
+        Ajustar els pesos de la mostra a totals poblacionals coneguts.
+      - |-
+        Eliminar les variables que no són comunes a totes les fonts.
+    correcta: A
+    explicacio: |-
+      L'acarament busca identificar els registres de fonts diferents que corresponen a la mateixa unitat, com una persona a l'enquesta i al registre administratiu.
+
+      Combinar fonts amb unitats diferents a partir de variables comunes és la fusió de dades, i ajustar pesos a totals és el calibratge.
+    referencia: |-
+      Fusió de dades i acarament de registres
+    revisio: revisada
+
+  - id: E24-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Definició de calibratge
+    enunciat: |-
+      Què fa el calibratge dels pesos d'una enquesta?
+    opcions:
+      - |-
+        Iguala tots els pesos perquè la mostra sigui autoponderada.
+      - |-
+        Substitueix els pesos de disseny per pesos escollits lliurement.
+      - |-
+        Modifica els pesos tan poc com sigui possible perquè reprodueixin totals auxiliars coneguts.
+      - |-
+        Elimina les unitats que tenen pesos extrems.
+    correcta: C
+    explicacio: |-
+      El calibratge modifica els pesos inicials tan poc com sigui possible, segons una funció de distància, subjecte al fet que reprodueixin els totals auxiliars coneguts:
+
+      \[ \sum_{i\in s}w_i\mathbf{x}_i=\mathbf{T}_x. \]
+    referencia: |-
+      Calibratge: definició, objectius i mètodes
+    revisio: revisada
+
+  - id: E24-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Acarament determinista
+    enunciat: |-
+      Què caracteritza l'acarament de registres determinista?
+    opcions:
+      - |-
+        Valora coincidències i discrepàncies parcials en camps com el nom o l'adreça.
+      - |-
+        Vincula registres mitjançant identificadors o regles de coincidència exacta.
+      - |-
+        Combina fonts sense unitats comunes a partir de variables compartides.
+      - |-
+        Assigna els enllaços a l'atzar entre els registres candidats.
+    correcta: B
+    explicacio: |-
+      L'acarament determinista vincula registres mitjançant identificadors o regles exactes. El probabilístic valora coincidències i discrepàncies en diversos camps. Combinar fonts sense unitats comunes és la fusió de dades.
+    referencia: |-
+      Fusió de dades i acarament de registres
+    revisio: revisada
+
+  - id: E24-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Biaix de l'estimador de raó
+    enunciat: |-
+      Quina afirmació sobre l'estimador de raó és correcta?
+    opcions:
+      - |-
+        És no lineal i generalment esbiaixat en mostres finites, però pot reduir l'error quadràtic mitjà.
+      - |-
+        És lineal i exactament insesgat per a qualsevol grandària mostral.
+      - |-
+        Només requereix que $y$ i $x$ estiguin correlacionades, sigui quina sigui la relació.
+      - |-
+        Funciona millor com més petit i inestable és el denominador $\hat T_x$.
+    correcta: A
+    explicacio: |-
+      L'estimador de raó és no lineal i generalment esbiaixat en mostres finites. Pot reduir l'error quadràtic mitjà si la relació és adequada.
+
+      No n'hi ha prou amb la correlació: cal que la proporcionalitat sigui raonable i que el denominador no sigui petit o inestable.
+    referencia: |-
+      Estimadors de raó i regressió
+    revisio: revisada
+
+  - id: E24-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sentit de la correcció de regressió
+    enunciat: |-
+      La mostra infraestima el total conegut de la variable auxiliar, i la relació entre la variable d'interès i l'auxiliar és positiva. Què fa l'estimador de regressió?
+    opcions:
+      - |-
+        Redueix el total estimat de la variable d'interès.
+      - |-
+        Manté el total inicial, perquè la discrepància és de la variable auxiliar.
+      - |-
+        Incrementa el total estimat de la variable d'interès.
+      - |-
+        Substitueix el total estimat pel total auxiliar conegut.
+    correcta: C
+    explicacio: |-
+      \[ \hat T_{\mathrm{reg}}=\hat T_y+\hat B(T_x-\hat T_x). \]
+
+      Si $T_x>\hat T_x$ i $\hat B>0$, la correcció és positiva i incrementa el total estimat. Amb un pendent negatiu, la correcció tindria el signe contrari.
+    referencia: |-
+      Estimadors de raó i regressió
+    revisio: revisada
+
+  - id: E24-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Guany de precisió
+    enunciat: |-
+      De què depèn principalment el guany de precisió dels estimadors assistits per models?
+    opcions:
+      - |-
+        Del nombre de variables auxiliars, sigui quina sigui la seva relació amb $y$.
+      - |-
+        Que el model sigui exactament cert per a totes les unitats de la població.
+      - |-
+        De la grandària de la població, independentment de la relació.
+      - |-
+        De la mesura en què les variables auxiliars expliquen $y$: com més petits els residus, més guany.
+    correcta: D
+    explicacio: |-
+      El guany depèn de com les variables auxiliars expliquen la variable d'interès: com més petits són els residus de la relació ajustada, més marge hi ha per reduir la variància.
+
+      El model no ha de ser exactament cert, perquè la inferència continua basada en el disseny, i afegir variables poc relacionades no aporta guany.
+    referencia: |-
+      Estimadors de raó i regressió
+    revisio: revisada
+
+  - id: E24-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Requisits de la postestratificació
+    enunciat: |-
+      Es vol postestratificar per sexe i grup d'edat. Quina informació poblacional cal?
+    opcions:
+      - |-
+        Només els totals de sexe i, per separat, els d'edat.
+      - |-
+        Els totals de cada combinació de sexe i grup d'edat.
+      - |-
+        La grandària total de la població, sense desagregar.
+      - |-
+        Les mitjanes de la variable d'interès a cada grup.
+    correcta: B
+    explicacio: |-
+      La postestratificació ajusta els pesos als totals dels grups conjunts, de manera que cal conèixer la població de cada combinació de sexe i edat. Si només es coneixen els marginals per separat, es pot fer raking.
+    referencia: |-
+      Postestratificació i ajustament iteratiu proporcional
+    revisio: revisada
+
+  - id: E24-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Abast del raking
+    enunciat: |-
+      Quina afirmació sobre l'ajustament iteratiu proporcional (raking) és correcta?
+    opcions:
+      - |-
+        Exigeix conèixer la taula conjunta completa de les variables auxiliars.
+      - |-
+        Reprodueix necessàriament les interaccions poblacionals entre les variables.
+      - |-
+        Ajusta diversos totals marginals sense exigir la taula conjunta, però no en garanteix les interaccions.
+      - |-
+        Convergeix sempre, encara que alguna categoria no tingui cap observació.
+    correcta: C
+    explicacio: |-
+      El raking ajusta successivament els pesos a diversos totals marginals i no exigeix conèixer la taula conjunta. Ajustar els marginals, però, no garanteix reproduir les interaccions.
+
+      La convergència requereix restriccions compatibles i suport mostral suficient; les categories buides o molt escasses poden impedir l'ajust.
+    referencia: |-
+      Postestratificació i ajustament iteratiu proporcional
+    revisio: revisada
+
+  - id: E24-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Constant entre les variables auxiliars
+    enunciat: |-
+      En calibrar, s'inclou una constant entre les variables auxiliars. Què implica?
+    opcions:
+      - |-
+        Que la suma dels pesos calibrats coincideix amb la grandària poblacional.
+      - |-
+        Que tots els pesos calibrats són iguals.
+      - |-
+        Que els pesos calibrats no poden ser negatius.
+      - |-
+        Que la variància dels estimadors passa a ser zero.
+    correcta: A
+    explicacio: |-
+      Si $x_i$ inclou una constant 1, la restricció corresponent és $\sum_{i\in s}w_i=N$: la suma dels pesos coincideix amb la grandària poblacional.
+
+      No iguala els pesos ni n'impedeix valors negatius, que depenen de la distància utilitzada.
+    referencia: |-
+      Calibratge: definició, objectius i mètodes
+    revisio: revisada
+
+  - id: E24-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Relació entre els ajustos
+    enunciat: |-
+      Quina relació hi ha entre el calibratge i altres procediments d'ajust?
+    opcions:
+      - |-
+        El calibratge és un cas particular de la postestratificació.
+      - |-
+        El calibratge només es pot aplicar si no s'ha fet raking ni postestratificació.
+      - |-
+        El raking i el GREG són incompatibles amb el calibratge.
+      - |-
+        La postestratificació i el raking en són casos particulars; amb distància quadràtica, s'acosta al GREG.
+    correcta: D
+    explicacio: |-
+      El calibratge és el marc general: la postestratificació i el raking es poden interpretar com a casos particulars. Amb una distància quadràtica, el calibratge està estretament relacionat amb l'estimació GREG.
+    referencia: |-
+      Calibratge: definició, objectius i mètodes
+    revisio: revisada
+
+  - id: E24-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Harmonització prèvia
+    enunciat: |-
+      Abans d'integrar dues fonts de dades, què cal fer?
+    opcions:
+      - |-
+        Eliminar les unitats que apareixen en una sola font.
+      - |-
+        Harmonitzar conceptes, unitats, poblacions i períodes de referència.
+      - |-
+        Calibrar cada font per separat als mateixos totals.
+      - |-
+        Assegurar-se que totes dues fonts tenen la mateixa grandària.
+    correcta: B
+    explicacio: |-
+      Abans d'integrar fonts cal harmonitzar conceptes, unitats, poblacions i períodes. Sense aquesta harmonització, les variables aparentment iguals poden mesurar coses diferents.
+    referencia: |-
+      Fusió de dades i acarament de registres
+    revisio: revisada
+
+  - id: E24-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pesos negatius i extrems
+    enunciat: |-
+      Quina afirmació sobre els mètodes de calibratge és correcta?
+    opcions:
+      - |-
+        El calibratge lineal garanteix pesos positius, i el raking pot donar-ne de negatius.
+      - |-
+        Imposar límits als factors d'ajust garanteix complir totes les restriccions.
+      - |-
+        El lineal pot donar pesos negatius; el raking els manté positius, però pot generar-ne d'extrems.
+      - |-
+        Tots els mètodes donen els mateixos pesos, perquè reprodueixen els mateixos totals.
+    correcta: C
+    explicacio: |-
+      El calibratge lineal, amb distància quadràtica i sense restriccions, pot produir pesos negatius. El raking, amb un ajust multiplicatiu, manté els pesos positius quan els inicials ho són, però en pot generar d'extrems.
+
+      Els límits controlen els factors, però poden dificultar que es compleixin totes les restriccions. Mètodes diferents reprodueixen els mateixos totals amb pesos diferents.
+    referencia: |-
+      Calibratge: definició, objectius i mètodes
+    revisio: revisada
+
+  - id: E24-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Retallar pesos extrems
+    enunciat: |-
+      Després de calibrar, es retallen els pesos més extrems. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Pot reduir la variància, però també introduir biaix i trencar les igualtats de calibratge.
+      - |-
+        Redueix la variància i el biaix alhora, sense cap contrapartida.
+      - |-
+        Manté les igualtats de calibratge, perquè només afecta uns quants pesos.
+      - |-
+        Si es recalibra després, ja no cal tornar a comprovar els pesos.
+    correcta: A
+    explicacio: |-
+      Retallar pesos extrems pot reduir la variància, però pot introduir biaix i fer que els pesos deixin de reproduir els totals auxiliars. Si es recalibra, cal tornar a comprovar els resultats, perquè el recalibratge pot tornar a generar pesos extrems.
+    referencia: |-
+      Calibratge: definició, objectius i mètodes
+    revisio: revisada
+
+  - id: E24-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Grups sense observacions
+    enunciat: |-
+      En una enquesta, el grup de dones de més de 85 anys no té cap observació. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Es pot representar ajustant a l'alça els pesos de les dones de 75 a 84 anys.
+      - |-
+        El raking ho resol, perquè només ajusta els marginals d'edat i sexe.
+      - |-
+        La postestratificació hi assigna automàticament el pes que li correspon.
+      - |-
+        Ajustar pesos d'altres grups no aporta informació directa sobre aquell grup.
+    correcta: D
+    explicacio: |-
+      Ponderar no crea observacions absents: incrementar els pesos d'altres grups no proporciona informació directa sobre un grup sense observacions. Fer-ho equival a suposar que aquell grup s'assembla als que se n'usen per compensar.
+
+      La postestratificació no pot assignar pes a una cel·la buida, i el raking també necessita suport mostral suficient.
+    referencia: |-
+      Calibratge: definició, objectius i mètodes
+    revisio: revisada
+
+  - id: E24-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Calibratge d'una mostra per quotes
+    enunciat: |-
+      Una mostra per quotes es calibra perquè reprodueixi exactament els totals d'edat, sexe i territori. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Passa a ser una mostra probabilística, perquè els pesos reprodueixen la població.
+      - |-
+        Reprodueix aquells totals, però això no la converteix en una mostra probabilística.
+      - |-
+        Les estimacions de qualsevol variable passen a ser insesgades.
+      - |-
+        El calibratge no es pot aplicar a mostres no probabilístiques.
+    correcta: B
+    explicacio: |-
+      Reproduir totals coneguts és una propietat dels pesos. El calibratge no converteix una mostra per quotes en probabilística: la validesa de les estimacions depèn també de la selecció i dels supòsits.
+
+      Es pot calibrar qualsevol mostra, però això no garanteix l'absència de biaix en variables no controlades.
+    referencia: |-
+      Calibratge: definició, objectius i mètodes
+    revisio: revisada
+
+  - id: E24-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Independència condicional en la fusió
+    enunciat: |-
+      En una fusió de dades, s'assumeix que dues variables mai observades conjuntament són independents donades les variables comunes. Quina afirmació sobre aquest supòsit és correcta?
+    opcions:
+      - |-
+        Es pot verificar comparant les distribucions de les variables comunes a les dues fonts.
+      - |-
+        Es compleix sempre que les variables comunes siguin nombroses.
+      - |-
+        No es pot verificar només amb aquelles dues fonts, i la fusió en depèn.
+      - |-
+        No és necessari si es fa servir un mètode de donants.
+    correcta: C
+    explicacio: |-
+      La relació entre variables mai observades conjuntament no queda determinada per les dades. La independència condicional és un supòsit habitual, però no es pot verificar només amb les dues fonts; la qualitat de la fusió depèn dels supòsits i de la capacitat informativa de les variables comunes.
+
+      Els mètodes de donants també el fan servir implícitament.
+    referencia: |-
+      Fusió de dades i acarament de registres
+    revisio: revisada
+
+  - id: E24-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Conseqüències dels errors d'enllaç
+    enunciat: |-
+      La qualitat de l'enllaç entre una enquesta i un registre és molt pitjor per a les persones estrangeres, per errors en els noms. Quin risc genera?
+    opcions:
+      - |-
+        Selecció en analitzar només els enllaçats, i associacions distorsionades.
+      - |-
+        Cap de rellevant, sempre que la taxa global d'enllaç sigui prou alta.
+      - |-
+        Només un augment de la variància, perquè els errors d'enllaç són aleatoris.
+      - |-
+        Només falsos enllaços, perquè els enllaços omesos no afecten l'anàlisi.
+    correcta: A
+    explicacio: |-
+      Els falsos enllaços i els enllaços omesos poden distorsionar les associacions. Si la qualitat de l'enllaç varia entre grups, els registres enllaçats deixen de representar la població: hi ha selecció.
+
+      Una taxa global alta no ho evita, i els enllaços omesos també afecten l'anàlisi.
+    referencia: |-
+      Fusió de dades i acarament de registres
+    revisio: revisada
+
+  - id: E24-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Propietats del GREG
+    enunciat: |-
+      Quina afirmació sobre l'estimador de regressió generalitzat (GREG) és correcta?
+    opcions:
+      - |-
+        És exactament insesgat sempre, perquè utilitza totals poblacionals coneguts.
+      - |-
+        Només és vàlid si el model de regressió és cert per a totes les unitats.
+      - |-
+        Només es pot aplicar a mostres aleatòries simples amb una variable auxiliar.
+      - |-
+        Amb coeficients estimats, sota condicions adequades és aproximadament insesgat i consistent respecte del disseny.
+    correcta: D
+    explicacio: |-
+      El GREG estén l'estimador de regressió a diverses variables i a dissenys complexos. Amb coeficients estimats no és generalment insesgat de manera exacta, però sota condicions adequades és aproximadament insesgat i consistent respecte del disseny, encara que el model no sigui exactament cert.
+    referencia: |-
+      Estimadors de raó i regressió
+    revisio: revisada
+
+  - id: E24-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Càlcul de l'estimador de raó
+    enunciat: |-
+      Amb els pesos de disseny, una enquesta estima 500 treballadors i 30 milions d'euros de facturació. El total conegut és de 600 treballadors. Quina facturació dona l'estimador de raó?
+    opcions:
+      - |-
+        30 milions.
+      - |-
+        25 milions.
+      - |-
+        36 milions.
+      - |-
+        6 milions.
+    correcta: C
+    explicacio: |-
+      \[ \hat T_R=600\cdot\frac{30}{500}=36 \]
+
+      milions: una facturació estimada de 60.000 euros per treballador aplicada al total conegut.
+
+      25 milions inverteix la raó, 30 és el total inicial i 6 milions és només la correcció.
+    referencia: |-
+      Estimadors de raó i regressió
+    revisio: revisada
+
+  - id: E24-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Factor de postestratificació
+    enunciat: |-
+      Un postestrat té 2.000 persones a la població, i la suma dels pesos inicials dels seus membres a la mostra és 1.600. Quin factor s'aplica als pesos del grup?
+    opcions:
+      - |-
+        1,25.
+      - |-
+        0,8.
+      - |-
+        400.
+      - |-
+        0,25.
+    correcta: A
+    explicacio: |-
+      \[ g_h=\frac{N_h}{\sum_{j\in s_h}d_j}=\frac{2.000}{1.600}=1{,}25. \]
+
+      0,8 és l'invers, 400 és la diferència i 0,25 és l'increment relatiu, no el factor.
+    referencia: |-
+      Postestratificació i ajustament iteratiu proporcional
+    revisio: revisada
+
+  - id: E24-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Suma dels pesos calibrats
+    enunciat: |-
+      Una població té 50.000 persones. Els pesos inicials d'una mostra de 400 sumen 48.000, i es calibra amb una constant entre les variables auxiliars. Quant sumaran els pesos calibrats?
+    opcions:
+      - |-
+        48.000.
+      - |-
+        400.
+      - |-
+        125.
+      - |-
+        50.000.
+    correcta: D
+    explicacio: |-
+      La constant imposa la restricció $\sum_{i\in s}w_i=N$, de manera que els pesos calibrats sumen 50.000. 48.000 és la suma inicial, 400 la grandària de la mostra i 125 el pes mitjà ($50.000/400$), no la suma.
+    referencia: |-
+      Calibratge: definició, objectius i mètodes
+    revisio: revisada
+
+  - id: E24-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Regressió quan la mostra sobreestima l'auxiliar
+    enunciat: |-
+      Una enquesta estima 50 milions d'euros de facturació i 2.000 treballadors, però el total conegut és de 1.800. El pendent estimat és de 20.000 euros per treballador. Quin total dona l'estimador de regressió?
+    opcions:
+      - |-
+        54 milions.
+      - |-
+        46 milions.
+      - |-
+        45 milions.
+      - |-
+        4 milions.
+    correcta: B
+    explicacio: |-
+      \[ \hat T_{\mathrm{reg}}=50+0{,}02\cdot(1.800-2.000)=50-4=46 \]
+
+      milions, amb el pendent expressat en milions per treballador. La mostra sobreestima la plantilla i la correcció és negativa.
+
+      54 suma la correcció, 45 és l'estimador de raó i 4 és només la correcció.
+    referencia: |-
+      Estimadors de raó i regressió
+    revisio: revisada
+
+  - id: E24-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Pesos postestratificats per sexe
+    enunciat: |-
+      Una mostra té 40 homes i 60 dones, tots amb pes inicial 10. La població té 500 homes i 500 dones. Quins pesos tenen homes i dones després de postestratificar per sexe?
+    opcions:
+      - |-
+        12,5 i 8,33.
+      - |-
+        8,33 i 12,5.
+      - |-
+        10 i 10.
+      - |-
+        1,25 i 0,83.
+    correcta: A
+    explicacio: |-
+      Els totals inicials són 400 i 600. Els factors són $500/400=1{,}25$ i $500/600\approx0{,}833$, i els pesos finals, $12{,}5$ i $8{,}33$.
+
+      1,25 i 0,83 són els factors, no els pesos, i la segona opció els inverteix.
+    referencia: |-
+      Postestratificació i ajustament iteratiu proporcional
+    revisio: revisada
+
+  - id: E24-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mitjana postestratificada
+    enunciat: |-
+      Una mostra té 40 homes amb mitjana 30 i 60 dones amb mitjana 20, i la població té tants homes com dones. Quina és la mitjana postestratificada per sexe?
+    opcions:
+      - |-
+        24.
+      - |-
+        26.
+      - |-
+        25.
+      - |-
+        50.
+    correcta: C
+    explicacio: |-
+      La postestratificació dona a cada grup el seu pes poblacional:
+
+      \[ 0{,}5\cdot30+0{,}5\cdot20=25. \]
+
+      24 és la mitjana sense ponderar, que sobrerepresenta les dones; 26 inverteix les proporcions mostrals.
+    referencia: |-
+      Postestratificació i ajustament iteratiu proporcional
+    revisio: revisada
+
+  - id: E24-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Primer pas del raking
+    enunciat: |-
+      Abans de fer raking, els totals ponderats són 450 homes i 550 dones, i la població en té 500 de cada. Quin factor s'aplica als homes en el primer ajust per sexe?
+    opcions:
+      - |-
+        0,91.
+      - |-
+        1,10.
+      - |-
+        50.
+      - |-
+        1,11.
+    correcta: D
+    explicacio: |-
+      El factor és $500/450\approx1{,}11$ per als homes i $500/550\approx0{,}91$ per a les dones.
+
+      1,10 seria un 10% més, que no reprodueix 500 ($450\cdot1{,}10=495$), i 50 és la diferència. Els ajustos posteriors per altres variables poden modificar de nou aquests totals.
+    referencia: |-
+      Postestratificació i ajustament iteratiu proporcional
+    revisio: revisada
+
+  - id: E24-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Enllaços omesos
+    enunciat: |-
+      Entre una enquesta i un registre hi ha 1.000 parells de registres que corresponen a la mateixa persona. L'algoritme crea 950 enllaços, dels quals 30 són falsos. Quants enllaços s'han omès?
+    opcions:
+      - |-
+        50.
+      - |-
+        80.
+      - |-
+        30.
+      - |-
+        20.
+    correcta: B
+    explicacio: |-
+      Els enllaços correctes són $950-30=920$, de manera que s'han omès $1.000-920=80$ parells.
+
+      50 no descompta els falsos enllaços, 30 és el nombre de falsos enllaços i 20 resta els falsos dels 50.
+    referencia: |-
+      Fusió de dades i acarament de registres
+    revisio: revisada
+
+  - id: E24-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Regressió amb mitjanes
+    enunciat: |-
+      En una mostra, $\bar y=50$ i $\bar x=20$. La mitjana poblacional de $x$ és 22, i el pendent estimat és $1{,}5$. Quina mitjana dona l'estimador de regressió?
+    opcions:
+      - |-
+        53.
+      - |-
+        47.
+      - |-
+        55.
+      - |-
+        51,5.
+    correcta: A
+    explicacio: |-
+      \[ \bar y_{\mathrm{reg}}=\bar y+\hat B(\bar X-\bar x)=50+1{,}5\cdot2=53. \]
+
+      47 resta la correcció, 55 és l'estimador de raó ($50\cdot22/20$) i 51,5 suma el pendent sense multiplicar-lo per la discrepància.
+    referencia: |-
+      Estimadors de raó i regressió
+    revisio: revisada
+
+  - id: E24-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Raó amb sobreestimació de l'auxiliar
+    enunciat: |-
+      Una enquesta estima 1.250 empleats i 60 milions d'euros de vendes. El total conegut d'empleats és 1.000. Quines vendes dona l'estimador de raó?
+    opcions:
+      - |-
+        75 milions.
+      - |-
+        60 milions.
+      - |-
+        48 milions.
+      - |-
+        45 milions.
+    correcta: C
+    explicacio: |-
+      \[ \hat T_R=1.000\cdot\frac{60}{1.250}=48 \]
+
+      milions: la mostra sobreestima els empleats un 25%, i l'estimador redueix les vendes en la mateixa proporció (factor 0,8).
+
+      75 inverteix la raó, 60 és el total inicial i 45 resta un 25% en lloc de dividir per 1,25.
+    referencia: |-
+      Estimadors de raó i regressió
+    revisio: revisada
+
+  - id: E24-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Total postestratificat
+    enunciat: |-
+      D'una població de 1.000 persones (600 del grup A i 400 del B) s'obté un MAS de 50. Hi ha 40 persones del grup A, amb una suma de $y$ de 120, i 10 del B, amb una suma de 50. Quin total de $y$ dona l'estimador postestratificat?
+    opcions:
+      - |-
+        3.400.
+      - |-
+        4.000.
+      - |-
+        170.
+      - |-
+        3.800.
+    correcta: D
+    explicacio: |-
+      Les mitjanes són 3 al grup A i 5 al B, i cada grup es pondera per la seva grandària:
+
+      \[ \hat T=600\cdot3+400\cdot5=1.800+2.000=3.800. \]
+
+      3.400 aplica el pes inicial 20 a tothom; 4.000 fa la mitjana simple de les dues mitjanes, i 170 és la suma mostral.
+    referencia: |-
+      Postestratificació i ajustament iteratiu proporcional
+    revisio: revisada
+
+  - id: E24-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Raking en dues dimensions
+    enunciat: |-
+      Una mostra de 100 persones, amb pes 1, es distribueix així: 20 homes joves, 30 homes grans, 30 dones joves i 20 dones grans. La població té 60 homes i 40 dones, i 50 joves i 50 grans. Després del primer ajust per sexe, quin és el total ponderat de joves?
+    opcions:
+      - |-
+        50.
+      - |-
+        48.
+      - |-
+        52.
+      - |-
+        60.
+    correcta: B
+    explicacio: |-
+      Els factors per sexe són $60/50=1{,}2$ i $40/50=0{,}8$. Els joves passen a ser
+
+      \[ 20\cdot1{,}2+30\cdot0{,}8=24+24=48. \]
+
+      Encara no és 50, de manera que cal ajustar per edat, cosa que torna a desajustar lleugerament el sexe; el procés es repeteix fins a la tolerància. 52 és el total de grans, i 60 aplica el factor dels homes també a les dones.
+    referencia: |-
+      Postestratificació i ajustament iteratiu proporcional
+    revisio: revisada
+
+  - id: E24-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Raó i regressió amb les mateixes dades
+    enunciat: |-
+      Una enquesta estima 30 milions d'euros de facturació i 1.200 treballadors; el total conegut és de 1.500, i el pendent de la regressió és de 15.000 euros per treballador. Quins totals donen l'estimador de raó i el de regressió, respectivament?
+    opcions:
+      - |-
+        34,5 i 37,5 milions.
+      - |-
+        24 i 25,5 milions.
+      - |-
+        37,5 i 34,5 milions.
+      - |-
+        37,5 i 4,5 milions.
+    correcta: C
+    explicacio: |-
+      \[ \hat T_R=1.500\cdot\frac{30}{1.200}=37{,}5, \]
+
+      \[ \hat T_{\mathrm{reg}}=30+0{,}015\cdot300=34{,}5. \]
+
+      La raó aplica la facturació mitjana per treballador (25.000 €); la regressió, el pendent (15.000 €), que no ha de coincidir amb la mitjana. 4,5 és només la correcció, i 24 i 25,5 inverteixen la raó i el signe de la correcció.
+    referencia: |-
+      Estimadors de raó i regressió
+    revisio: revisada
+
+  - id: E24-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Retallar i recalibrar
+    enunciat: |-
+      Quatre unitats tenen pesos 10, 10, 20 i 60, que sumen la població de 100. Es retallen els pesos a un màxim de 30 i després es reescalen perquè tornin a sumar 100. Quin pes final té la unitat que s'havia retallat?
+    opcions:
+      - |-
+        42,9.
+      - |-
+        30.
+      - |-
+        60.
+      - |-
+        37,5.
+    correcta: A
+    explicacio: |-
+      Després del retall, els pesos sumen $10+10+20+30=70$. El reescalat multiplica per $100/70\approx1{,}43$:
+
+      \[ 30\cdot\frac{100}{70}\approx42{,}9. \]
+
+      El recalibratge torna a superar el màxim de 30: per això cal comprovar els pesos després de recalibrar. 30 és el pes just després del retall, i 37,5 reparteix els 30 retallats a parts iguals entre les quatre unitats.
+    referencia: |-
+      Calibratge: definició, objectius i mètodes
+    revisio: revisada
+
+  - id: E24-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Falsos enllaços i associació
+    enunciat: |-
+      La correlació real entre dues variables de fonts diferents és $0{,}50$. Si el 10% dels enllaços són falsos i uneixen registres a l'atzar, quina correlació aproximada s'observarà al fitxer enllaçat?
+    opcions:
+      - |-
+        0,50.
+      - |-
+        0,55.
+      - |-
+        0,40.
+      - |-
+        0,45.
+    correcta: D
+    explicacio: |-
+      En els falsos enllaços aleatoris, les dues variables no estan relacionades. La covariància es redueix aproximadament en la proporció d'enllaços correctes, i les variàncies no canvien:
+
+      \[ r\approx0{,}9\cdot0{,}50=0{,}45. \]
+
+      Els falsos enllaços atenuen l'associació, no la mantenen ni l'augmenten. 0,40 suposaria un 20% de falsos enllaços.
+    referencia: |-
+      Fusió de dades i acarament de registres
+    revisio: revisada
+
+  - id: E24-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Postestratificació i no-resposta
+    enunciat: |-
+      Els joves són el 40% de la població, però només el 20% dels que responen. La taxa d'atur és del 20% entre els joves que responen i del 5% entre els grans. Quina taxa d'atur dona la postestratificació per edat?
+    opcions:
+      - |-
+        8%.
+      - |-
+        11%.
+      - |-
+        12,5%.
+      - |-
+        14%.
+    correcta: B
+    explicacio: |-
+      \[ 0{,}4\cdot0{,}20+0{,}6\cdot0{,}05=0{,}08+0{,}03=0{,}11. \]
+
+      8% és la taxa sense ponderar, amb els joves infrarepresentats; 12,5% fa la mitjana simple de les dues taxes i 14% inverteix les proporcions de població. L'ajust només corregeix el biaix si, dins de cada edat, els que responen s'assemblen als que no.
+    referencia: |-
+      Postestratificació i ajustament iteratiu proporcional
+    revisio: revisada
+
+  - id: E24-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fusió i informació conjunta
+    enunciat: |-
+      En un grup d'edat, el 30% té ingressos alts (font 1) i el 20% declara mala salut (font 2); cap persona no és a totes dues fonts. Quina afirmació sobre el percentatge amb totes dues característiques és correcta?
+    opcions:
+      - |-
+        És necessàriament el 6%, perquè les fonts comparteixen l'edat.
+      - |-
+        És necessàriament el 20%, el mínim dels dos percentatges.
+      - |-
+        Amb independència condicional seria el 6%, però les dades admeten qualsevol valor entre el 0% i el 20%.
+      - |-
+        Amb independència condicional seria el 50%, la suma dels dos percentatges.
+    correcta: C
+    explicacio: |-
+      Sota independència condicional donada l'edat, $0{,}3\cdot0{,}2=0{,}06$. Però les dades no observen les dues variables conjuntament: són compatibles amb qualsevol valor entre $\max(0;\,0{,}3+0{,}2-1)=0$ i $\min(0{,}3;\,0{,}2)=0{,}2$.
+
+      El 6% depèn del supòsit, no es dedueix de les dades. Una probabilitat conjunta no pot superar cap dels dos percentatges.
+    referencia: |-
+      Fusió de dades i acarament de registres
+    revisio: revisada
+
+  - id: E24-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      GREG amb dues variables auxiliars
+    enunciat: |-
+      L'estimació inicial d'un total és 100. Amb dues variables auxiliars, els coeficients estimats són 2 i $-0{,}5$, i les discrepàncies $T_x-\hat T_x$ són 10 i 20, respectivament. Quin total dona l'estimador de regressió?
+    opcions:
+      - |-
+        130.
+      - |-
+        90.
+      - |-
+        120.
+      - |-
+        110.
+    correcta: D
+    explicacio: |-
+      \[ \hat T_{\mathrm{reg}}=100+2\cdot10+(-0{,}5)\cdot20=100+20-10=110. \]
+
+      130 ignora el signe del segon coeficient, 120 només aplica la primera correcció i 90 només la segona.
+    referencia: |-
+      Estimadors de raó i regressió
+    revisio: revisada
+
+  - id: E24-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Regressió amb pendent negatiu
+    enunciat: |-
+      Una enquesta estima un total de $y$ de 500 i un total de $x$ de 80, però el total conegut de $x$ és 100. El pendent estimat de la relació és $-2$. Quin total dona l'estimador de regressió?
+    opcions:
+      - |-
+        460.
+      - |-
+        540.
+      - |-
+        625.
+      - |-
+        300.
+    correcta: A
+    explicacio: |-
+      \[ \hat T_{\mathrm{reg}}=500+(-2)\cdot(100-80)=500-40=460. \]
+
+      La mostra infraestima $x$, però el pendent és negatiu: la correcció redueix el total. 540 ignora el signe, 625 és l'estimador de raó, inadequat amb una relació negativa, i 300 multiplica el pendent pel total conegut ($500-2\cdot100$).
+    referencia: |-
+      Estimadors de raó i regressió
+    revisio: revisada
+
+  - id: E24-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Selecció per la qualitat de l'enllaç
+    enunciat: |-
+      En una enquesta, el 80% són nacionals i el 20% estrangers. La taxa d'enllaç amb un registre és del 95% per als nacionals i del 70% per als estrangers. Quin percentatge d'estrangers hi haurà entre els registres enllaçats?
+    opcions:
+      - |-
+        20%.
+      - |-
+        15,6%.
+      - |-
+        14%.
+      - |-
+        17,5%.
+    correcta: B
+    explicacio: |-
+      S'enllacen $0{,}8\cdot0{,}95=0{,}76$ i $0{,}2\cdot0{,}70=0{,}14$ de la mostra, i
+
+      \[ \frac{0{,}14}{0{,}76+0{,}14}=\frac{0{,}14}{0{,}90}\approx15{,}6\%. \]
+
+      Els estrangers queden infrarepresentats: si l'anàlisi només fa servir els enllaçats, hi ha selecció. 14% no divideix pel total enllaçat, 17,5% divideix per la proporció de nacionals, i 20% ignora les diferències d'enllaç.
+    referencia: |-
+      Fusió de dades i acarament de registres
+    revisio: revisada

@@ -27,11 +27,11 @@ preguntes:
     correcta: C
     explicacio: |-
       L'EPA és una enquesta contínua amb entrevistes distribuïdes al llarg del trimestre. La situació laboral es refereix principalment a la setmana anterior a cada entrevista. El resultat trimestral no és un recompte de l'últim dia del trimestre.
-    revisio: pendent
+    revisio: revisada
 
   - id: E38-002
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Estudis i ocupació
@@ -51,7 +51,7 @@ preguntes:
     correcta: D
     explicacio: |-
       Haver treballat remuneradament almenys una hora durant la setmana de referència compleix el criteri general d'ocupació. Estudiar no impedeix estar ocupat i no cal estar inscrit com a demandant.
-    revisio: pendent
+    revisio: revisada
 
   - id: E38-003
     tipus: teorica
@@ -75,7 +75,7 @@ preguntes:
     correcta: B
     explicacio: |-
       L'atur EPA es determina segons ocupació, cerca i disponibilitat, no segons la inscripció administrativa. Per tant, una persona pot estar aturada segons l'EPA sense constar a l'atur registrat.
-    revisio: pendent
+    revisio: revisada
 
   - id: E38-004
     tipus: teorica
@@ -98,12 +98,12 @@ preguntes:
         Tota la població de 16 anys i més.
     correcta: C
     explicacio: |-
-      La taxa de temporalitat és:
+      La taxa de temporalitat és el percentatge d'assalariats temporals ($S_T$) sobre el total d'assalariats ($S$):
 
-      \[ TT= \frac{\text{Persones assalariades temporals}} {\text{Total de persones assalariades}}\cdot100. \]
+      \[ TT=\frac{S_T}{S}\cdot100. \]
 
       El denominador no inclou els treballadors per compte propi.
-    revisio: pendent
+    revisio: revisada
 
   - id: E38-005
     tipus: teorica
@@ -127,11 +127,11 @@ preguntes:
     correcta: B
     explicacio: |-
       El cost laboral inclou el salari i altres costos de l'ocupador, com les cotitzacions empresarials. El salari net resulta de restar al brut les deduccions a càrrec del treballador.
-    revisio: pendent
+    revisio: revisada
 
   - id: E38-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Càlcul de la taxa d'atur
@@ -159,7 +159,7 @@ preguntes:
       \[ TU=\frac{150}{750}\cdot100=20\%. \]
 
       El 15% seria el percentatge d'aturats sobre tota la població de 16 anys i més, no la taxa d'atur.
-    revisio: pendent
+    revisio: revisada
 
   - id: E38-007
     tipus: practica
@@ -183,7 +183,7 @@ preguntes:
     correcta: A
     explicacio: |-
       Voler treballar no és suficient per complir el criteri general d'atur. Si no busca activament ni compleix un supòsit específic, pot quedar classificada com a inactiva. El pas de l'atur a la inactivitat pot reduir la taxa d'atur sense augmentar l'ocupació.
-    revisio: pendent
+    revisio: revisada
 
   - id: E38-008
     tipus: practica
@@ -207,7 +207,7 @@ preguntes:
     correcta: A
     explicacio: |-
       L'EPA compta persones ocupades, mentre que les afiliacions en alta poden comptar diverses relacions d'una mateixa persona. Dues afiliacions no impliquen dues persones diferents.
-    revisio: pendent
+    revisio: revisada
 
   - id: E38-009
     tipus: practica
@@ -239,11 +239,11 @@ preguntes:
       \[ C=2.200+660=2.860\text{ euros}. \]
 
       Les deduccions del treballador ja estan incloses en el salari brut i no s'han de sumar novament al cost.
-    revisio: pendent
+    revisio: revisada
 
   - id: E38-010
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Efecte de composició salarial
@@ -263,4 +263,986 @@ preguntes:
     correcta: A
     explicacio: |-
       La desaparició de llocs amb salaris baixos pot elevar la mitjana dels llocs restants sense que canviï cap salari individual. És un efecte de composició. No demostra una millora general del poder adquisitiu.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E38-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Persones i contractes
+    enunciat: |-
+      Per què el nombre de contractes d'un any no equival al nombre de persones ocupades?
+    opcions:
+      - |-
+        Perquè els contractes només compten el sector públic.
+      - |-
+        Perquè els contractes es comptabilitzen per trimestres.
+      - |-
+        Perquè cada persona ocupada té més d'un contracte.
+      - |-
+        Perquè una persona pot signar diversos contractes.
+    correcta: D
+    explicacio: |-
+      Una mateixa persona pot tenir dos llocs de treball i diversos contractes durant l'any: persones, llocs, moviments i hores són recomptes diferents. Tampoc és cert que cada persona en tingui més d'un.
+    referencia: |-
+      Fonts de l'ocupació i l'atur i EPA
+    revisio: revisada
+
+  - id: E38-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Organisme i periodicitat de l'EPA
+    enunciat: |-
+      Quin organisme elabora l'Enquesta de població activa i amb quina periodicitat principal en publica els resultats?
+    opcions:
+      - |-
+        El SEPE, amb resultats mensuals.
+      - |-
+        L'INE, amb resultats trimestrals.
+      - |-
+        La Seguretat Social, amb dades diàries.
+      - |-
+        Idescat, amb resultats anuals.
+    correcta: B
+    explicacio: |-
+      L'EPA és una enquesta contínua de l'INE amb resultats principals trimestrals, dins del marc europeu d'enquestes de força de treball. El SEPE gestiona l'atur registrat i la Seguretat Social, l'afiliació.
+    referencia: |-
+      Fonts de l'ocupació i l'atur i EPA
+    revisio: revisada
+
+  - id: E38-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Població activa
+    enunciat: |-
+      Quina és la població activa?
+    opcions:
+      - |-
+        La suma de les persones ocupades i les aturades.
+      - |-
+        La suma de les persones ocupades i les inactives.
+      - |-
+        Les persones que cotitzen a la Seguretat Social.
+      - |-
+        Totes les persones de 16 a 64 anys del territori.
+    correcta: A
+    explicacio: |-
+      La població activa és $A=O+U$: ocupats més aturats. Els inactius no compleixen els criteris d'ocupació ni d'atur, i la cotització és una relació administrativa.
+    referencia: |-
+      Població activa, ocupada, aturada i inactiva
+    revisio: revisada
+
+  - id: E38-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Criteri d'ocupació
+    enunciat: |-
+      Quant ha d'haver treballat com a mínim una persona, a canvi d'una remuneració, durant la setmana de referència per ser ocupada segons el criteri general de l'EPA?
+    opcions:
+      - |-
+        Quinze hores.
+      - |-
+        Mitja jornada.
+      - |-
+        Una hora.
+      - |-
+        Vint hores.
+    correcta: C
+    explicacio: |-
+      És ocupada una persona de 16 anys i més que durant la setmana de referència ha treballat almenys una hora a canvi d'una remuneració o benefici, o que està temporalment absent d'una ocupació. Estar ocupat no implica jornada completa.
+    referencia: |-
+      Població activa, ocupada, aturada i inactiva
+    revisio: revisada
+
+  - id: E38-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Salari net
+    enunciat: |-
+      Què és el salari net?
+    opcions:
+      - |-
+        La remuneració abans de cap cotització o retenció fiscal.
+      - |-
+        El brut menys les cotitzacions i retencions del treballador.
+      - |-
+        El cost total que suporta l'ocupador pel lloc de treball.
+      - |-
+        El salari brut més les cotitzacions a càrrec de l'empresa.
+    correcta: B
+    explicacio: |-
+      El salari net és l'import resultant després de descomptar del brut les cotitzacions a càrrec del treballador i les retencions fiscals. La remuneració abans de deduccions és el salari brut, i el cost de l'ocupador és el cost laboral.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Períodes de cerca i disponibilitat
+    enunciat: |-
+      Quins períodes utilitza l'EPA per a la cerca activa de feina i per a la disponibilitat?
+    opcions:
+      - |-
+        Les quatre setmanes anteriors i les dues següents.
+      - |-
+        Les dues setmanes anteriors i les quatre següents.
+      - |-
+        El mes anterior i el mes següent.
+      - |-
+        Les quatre setmanes anteriors i les quatre següents.
+    correcta: A
+    explicacio: |-
+      És aturada qui no té ocupació, ha buscat feina activament durant les quatre setmanes anteriors i està disponible per incorporar-s'hi en les dues setmanes següents.
+    referencia: |-
+      Població activa, ocupada, aturada i inactiva
+    revisio: revisada
+
+  - id: E38-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Rotació de la mostra de l'EPA
+    enunciat: |-
+      Quin esquema de rotació té la mostra de l'EPA?
+    opcions:
+      - |-
+        Es renova tota la mostra cada trimestre.
+      - |-
+        Es renova una quarta part i cada habitatge hi és quatre trimestres.
+      - |-
+        Es renova una sisena part i cada habitatge hi pot ser sis trimestres.
+      - |-
+        Es renova la meitat i cada habitatge hi és dos anys.
+    correcta: C
+    explicacio: |-
+      Cada trimestre es renova una sisena part de la mostra, i els habitatges poden romandre-hi sis trimestres consecutius. El mostreig és bietàpic estratificat: seccions censals i després habitatges.
+    referencia: |-
+      Fonts de l'ocupació i l'atur i EPA
+    revisio: revisada
+
+  - id: E38-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Residència i centre de treball
+    enunciat: |-
+      Quina diferència hi ha entre les dades d'afiliació segons residència i segons centre de treball?
+    opcions:
+      - |-
+        Són idèntiques quan es refereixen al mateix municipi.
+      - |-
+        Les primeres compten afiliacions i les segones, persones.
+      - |-
+        Les segones identifiquen sempre el lloc físic de treball.
+      - |-
+        Unes descriuen els residents; les altres, on és l'activitat.
+    correcta: D
+    explicacio: |-
+      Una persona pot residir en un municipi i treballar en un altre. Les dades segons residència descriuen els treballadors residents; les referides a centres de treball, la localització de l'activitat. La ubicació del compte de cotització tampoc no equival sempre al lloc físic exacte.
+    referencia: |-
+      Fonts de l'ocupació i l'atur i EPA
+    revisio: revisada
+
+  - id: E38-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Atur registrat
+    enunciat: |-
+      Quina afirmació sobre l'atur registrat és correcta?
+    opcions:
+      - |-
+        Coincideix amb les persones que cobren una prestació.
+      - |-
+        No totes les persones demandants hi compten com a aturades.
+      - |-
+        Es calcula com la mitjana setmanal del trimestre.
+      - |-
+        Inclou totes les persones que no treballen.
+    correcta: B
+    explicacio: |-
+      L'atur registrat és el recompte administratiu de demandes que compleixen els criteris estadístics corresponents, habitualment a final de mes: no totes les persones demandants d'ocupació hi compten. Cobrar una prestació és una altra situació administrativa.
+    referencia: |-
+      Fonts de l'ocupació i l'atur i EPA
+    revisio: revisada
+
+  - id: E38-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Fixos discontinus
+    enunciat: |-
+      Quina afirmació sobre els contractes fixos discontinus és correcta?
+    opcions:
+      - |-
+        Són contractes temporals de durada determinada i cíclica.
+      - |-
+        Sense activitat, sempre compten com a ocupats a l'EPA.
+      - |-
+        Són indefinits; a l'EPA es classifiquen segons els criteris.
+      - |-
+        Compten com a contractes temporals en la taxa de temporalitat.
+    correcta: C
+    explicacio: |-
+      Els fixos discontinus són indefinits. La seva classificació EPA durant els períodes sense activitat depèn dels criteris d'ocupació: no n'hi ha prou amb el nom del contracte.
+    referencia: |-
+      Població activa, ocupada, aturada i inactiva
+    revisio: revisada
+
+  - id: E38-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Relació entre taxes
+    enunciat: |-
+      Si les taxes es calculen sobre el mateix univers i en percentatge, quina relació hi ha entre la taxa d'ocupació ($TO$), la d'activitat ($TA$) i la d'atur ($TU$)?
+    opcions:
+      - |-
+        $TO=TA\,(1-TU/100)$.
+      - |-
+        $TO=TA-TU$.
+      - |-
+        $TO=TA\cdot TU/100$.
+      - |-
+        $TO=TU\,(1-TA/100)$.
+    correcta: A
+    explicacio: |-
+      $TO=TA\,(1-TU/100)$: els ocupats són els actius que no estan aturats. Restar directament les taxes barreja denominadors diferents, perquè la taxa d'atur es calcula sobre els actius.
+    referencia: |-
+      Taxes d'activitat, ocupació i atur
+    revisio: revisada
+
+  - id: E38-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Parcialitat involuntària
+    enunciat: |-
+      Quin denominador pot utilitzar una taxa de parcialitat involuntària?
+    opcions:
+      - |-
+        La població activa.
+      - |-
+        Les persones assalariades temporals.
+      - |-
+        La població de 16 anys i més.
+      - |-
+        Les persones ocupades a temps parcial.
+    correcta: D
+    explicacio: |-
+      La parcialitat general es calcula sobre els ocupats, però una taxa de parcialitat involuntària pot utilitzar com a denominador només els ocupats a temps parcial. Cal llegir-ne la definició.
+    referencia: |-
+      Taxes d'activitat, ocupació i atur
+    revisio: revisada
+
+  - id: E38-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Fonts de cost laboral
+    enunciat: |-
+      Quina font és més adequada per al seguiment conjuntural del cost laboral?
+    opcions:
+      - |-
+        L'Enquesta quadriennal d'estructura salarial.
+      - |-
+        L'Enquesta trimestral de cost laboral.
+      - |-
+        L'Enquesta de població activa.
+      - |-
+        El registre de convenis col·lectius.
+    correcta: B
+    explicacio: |-
+      L'ETCL estudia l'evolució del cost salarial, altres costos i temps de treball (cost per treballador i mes, per hora efectiva) i és especialment adequada per al seguiment conjuntural. L'EES, quadriennal, serveix per analitzar l'estructura salarial.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Atur de llarga durada
+    enunciat: |-
+      Quina diferència hi ha entre la incidència de l'atur de llarga durada i la taxa d'atur de llarga durada?
+    opcions:
+      - |-
+        La incidència es calcula sobre els actius; la taxa, sobre els aturats.
+      - |-
+        Totes dues es calculen sobre la població de 16 anys i més.
+      - |-
+        La incidència es calcula sobre els aturats; la taxa, sobre els actius.
+      - |-
+        La incidència considera sis mesos d'atur, i la taxa, dotze.
+    correcta: C
+    explicacio: |-
+      L'atur de llarga durada fa referència habitualment a dotze mesos o més. La seva incidència entre els aturats es calcula sobre els aturats, i la taxa, respecte dels actius: tenen denominadors diferents.
+    referencia: |-
+      Taxes d'activitat, ocupació i atur
+    revisio: revisada
+
+  - id: E38-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Entrada d'inactius a l'activitat
+    enunciat: |-
+      Si moltes persones inactives comencen a buscar feina i encara no en troben, què passa amb les taxes?
+    opcions:
+      - |-
+        Augmenten la d'activitat i la d'atur; la d'ocupació no varia.
+      - |-
+        Augmenta la taxa d'atur i baixa la d'ocupació.
+      - |-
+        La taxa d'atur no varia perquè no es destrueix ocupació.
+      - |-
+        Baixa la taxa d'activitat i augmenta la d'atur.
+    correcta: A
+    explicacio: |-
+      Passen d'inactius a aturats: augmenten els actius i els aturats, i per tant la taxa d'activitat i la d'atur, sense que es destrueixi ocupació. La taxa d'ocupació no varia perquè els ocupats i la població de referència són els mateixos.
+    referencia: |-
+      Taxes d'activitat, ocupació i atur
+    revisio: revisada
+
+  - id: E38-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Canvis trimestrals de l'EPA
+    enunciat: |-
+      La taxa d'atur EPA d'un territori passa del 10,2% al 10,0% d'un trimestre al següent. Quina interpretació és prudent?
+    opcions:
+      - |-
+        L'atur ha baixat necessàriament en tots els grups d'edat.
+      - |-
+        Indica que el nombre d'aturats ha baixat un 0,2%.
+      - |-
+        És un canvi segur, perquè l'EPA és un recompte exhaustiu.
+      - |-
+        La diferència pot no ser significativa per l'error de mostreig.
+    correcta: D
+    explicacio: |-
+      L'EPA és una enquesta per mostreig: una diferència entre trimestres no és necessàriament un canvi estadísticament significatiu. A més, 0,2 són punts percentuals de la taxa, no una variació del 0,2% dels aturats.
+    referencia: |-
+      Fonts de l'ocupació i l'atur i EPA
+    revisio: revisada
+
+  - id: E38-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Bretxa salarial no ajustada
+    enunciat: |-
+      Quina afirmació sobre la bretxa salarial de gènere no ajustada és correcta?
+    opcions:
+      - |-
+        Mesura directament la discriminació per una mateixa feina.
+      - |-
+        Recull diferències globals, inclosa la composició per ocupacions.
+      - |-
+        Dona el mateix valor amb salaris anuals que amb salaris per hora.
+      - |-
+        La part que expliquen les variables és sempre socialment justa.
+    correcta: B
+    explicacio: |-
+      La bretxa no ajustada resumeix diferències globals, incloent la composició per ocupacions i sectors; no equival a discriminació per una mateixa feina. Cal especificar si es fan servir salaris anuals o per hora, i la part explicada pot reflectir segregació.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Relacions laborals
+    enunciat: |-
+      Quina afirmació sobre les estadístiques de relacions laborals és correcta?
+    opcions:
+      - |-
+        L'increment salarial pactat coincideix amb l'observat.
+      - |-
+        Les jornades no treballades equivalen al nombre de vagues.
+      - |-
+        Més conflictes no impliquen per força més jornades perdudes.
+      - |-
+        Les seves fonts principals són enquestes a les llars.
+    correcta: C
+    explicacio: |-
+      En una vaga cal separar conflictes, participants i jornades no treballades: la durada i la participació poden ser diferents. L'increment pactat en conveni no és necessàriament l'observat, i les fonts principals són registres de les autoritats laborals.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Comparació de la sinistralitat
+    enunciat: |-
+      Per comparar la sinistralitat laboral entre dos sectors, què és adequat?
+    opcions:
+      - |-
+        Fer índexs sobre treballadors coberts o hores treballades.
+      - |-
+        Comparar el nombre absolut d'accidents de cada sector.
+      - |-
+        Dividir els accidents pel nombre d'empreses del sector.
+      - |-
+        Relacionar els accidents amb el valor afegit del sector.
+    correcta: A
+    explicacio: |-
+      Els accidents absoluts depenen del volum de treballadors i de l'exposició. Per comparar riscos cal utilitzar índexs amb denominadors adequats, com treballadors coberts o hores treballades. Les dades també depenen de la notificació i el reconeixement.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Discrepàncies entre fonts
+    enunciat: |-
+      L'afiliació en alta i l'EPA donen xifres d'ocupació diferents en un territori. Què és més adequat concloure?
+    opcions:
+      - |-
+        Una de les dues fonts conté necessàriament un error.
+      - |-
+        Cal fer servir sempre la mitjana de les dues fonts.
+      - |-
+        Prevalen les dades administratives, perquè són exhaustives.
+      - |-
+        Poden mesurar universos, dates i unitats diferents.
+    correcta: D
+    explicacio: |-
+      Les fonts són complementàries: les discrepàncies no impliquen necessàriament errors, perquè poden mesurar universos, dates i unitats diferents (persones o afiliacions, residència o centre de treball, mitjana o data concreta).
+    referencia: |-
+      Fonts de l'ocupació i l'atur i EPA
+    revisio: revisada
+
+  - id: E38-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Taxa d'activitat
+    enunciat: |-
+      De 1.000 persones de 16 anys i més, 550 estan ocupades, 50 aturades i 400 inactives. Quina és la taxa d'activitat?
+    opcions:
+      - |-
+        55%.
+      - |-
+        40%.
+      - |-
+        60%.
+      - |-
+        $8{,}3\%$.
+    correcta: C
+    explicacio: |-
+      $TA=(550+50)/1.000\cdot100=60\%$. 55% és la taxa d'ocupació, 40% la proporció d'inactius, i $8{,}3\%$ la taxa d'atur.
+    referencia: |-
+      Taxes d'activitat, ocupació i atur
+    revisio: revisada
+
+  - id: E38-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Cost laboral
+    enunciat: |-
+      Un treballador té un salari brut de 1.800 euros, unes deduccions al seu càrrec de 360 euros i unes cotitzacions empresarials de 540 euros. Sense altres conceptes, quin és el cost per a l'ocupador?
+    opcions:
+      - |-
+        2.340 euros.
+      - |-
+        2.700 euros.
+      - |-
+        1.440 euros.
+      - |-
+        1.980 euros.
+    correcta: A
+    explicacio: |-
+      $C=1.800+540=2.340$ euros. 2.700 torna a sumar les deduccions, que ja són dins del brut; 1.440 és el salari net, i 1.980 resta les deduccions i suma les cotitzacions.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Bretxa salarial
+    enunciat: |-
+      El salari mitjà per hora és de 25 euros per als homes i de 20 euros per a les dones. Quina és la bretxa salarial no ajustada?
+    opcions:
+      - |-
+        25%.
+      - |-
+        5%.
+      - |-
+        80%.
+      - |-
+        20%.
+    correcta: D
+    explicacio: |-
+      \[ B=\frac{25-20}{25}\cdot100=20\%. \]
+
+      25% divideix pel salari de les dones, 5 és la diferència en euros, i 80% és el quocient entre els salaris.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa d'ocupació a partir d'altres taxes
+    enunciat: |-
+      Un territori té una taxa d'activitat del 60% i una taxa d'atur del 15%. Quina és la taxa d'ocupació?
+    opcions:
+      - |-
+        45%.
+      - |-
+        51%.
+      - |-
+        9%.
+      - |-
+        $70{,}6\%$.
+    correcta: B
+    explicacio: |-
+      \[ TO=60\cdot(1-0{,}15)=51\%. \]
+
+      45% resta taxes amb denominadors diferents, 9% és la proporció d'aturats sobre la població, i $70{,}6\%$ divideix en lloc de multiplicar.
+    referencia: |-
+      Taxes d'activitat, ocupació i atur
+    revisio: revisada
+
+  - id: E38-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa de temporalitat
+    enunciat: |-
+      De 800 persones ocupades, 640 són assalariades, i 160 d'aquestes tenen contracte temporal. Quina és la taxa de temporalitat?
+    opcions:
+      - |-
+        25%.
+      - |-
+        20%.
+      - |-
+        80%.
+      - |-
+        75%.
+    correcta: A
+    explicacio: |-
+      La taxa de temporalitat es calcula sobre les persones assalariades: $160/640\cdot100=25\%$. 20% divideix pels ocupats, 80% és la taxa de salarització, i 75% la proporció d'indefinits.
+    referencia: |-
+      Taxes d'activitat, ocupació i atur
+    revisio: revisada
+
+  - id: E38-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Salari real
+    enunciat: |-
+      El salari nominal augmenta un 5% i els preus, un 3%. Quina és la variació del salari real?
+    opcions:
+      - |-
+        $2{,}00\%$.
+      - |-
+        $-1{,}90\%$.
+      - |-
+        $1{,}94\%$.
+      - |-
+        $8{,}15\%$.
+    correcta: C
+    explicacio: |-
+      \[ g_{\mathrm{real}}=\frac{1{,}05}{1{,}03}-1\approx1{,}94\%. \]
+
+      $2{,}00\%$ és l'aproximació per diferència, $-1{,}90\%$ inverteix el quocient, i $8{,}15\%$ multiplica els factors.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Parcialitat involuntària
+    enunciat: |-
+      De 1.000 persones ocupades, 150 treballen a temps parcial i 60 d'aquestes ho fan perquè no troben una feina a temps complet. Quina és la taxa de parcialitat involuntària sobre els ocupats a temps parcial?
+    opcions:
+      - |-
+        6%.
+      - |-
+        15%.
+      - |-
+        60%.
+      - |-
+        40%.
+    correcta: D
+    explicacio: |-
+      $60/150\cdot100=40\%$. 6% divideix per tots els ocupats, 15% és la taxa de parcialitat, i 60% és la proporció de parcialitat voluntària.
+    referencia: |-
+      Taxes d'activitat, ocupació i atur
+    revisio: revisada
+
+  - id: E38-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Afiliacions i persones afiliades
+    enunciat: |-
+      Un municipi té 1.080 afiliacions en alta corresponents a 1.000 persones diferents. Si ningú no en té més de dues, quantes persones tenen dues afiliacions?
+    opcions:
+      - |-
+        40.
+      - |-
+        80.
+      - |-
+        1.080.
+      - |-
+        160.
+    correcta: B
+    explicacio: |-
+      Cada persona amb dues afiliacions n'aporta una de més: $1.080-1.000=80$ persones. 40 divideix l'excés entre dos, i 160 el dobla.
+    referencia: |-
+      Fonts de l'ocupació i l'atur i EPA
+    revisio: revisada
+
+  - id: E38-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mitjana i mediana salarial
+    enunciat: |-
+      Cinc treballadors cobren 1.200, 1.400, 1.500, 1.700 i 6.200 euros mensuals. Quines són la mitjana i la mediana?
+    opcions:
+      - |-
+        2.400 i 1.500 euros.
+      - |-
+        1.500 i 2.400 euros.
+      - |-
+        2.400 i 1.700 euros.
+      - |-
+        3.700 i 1.500 euros.
+    correcta: A
+    explicacio: |-
+      La mitjana és $12.000/5=2.400$ euros i la mediana, el valor central, 1.500. La mitjana queda elevada pel salari molt alt; 3.700 és el punt mitjà entre el mínim i el màxim.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Salari anual i per hora
+    enunciat: |-
+      La persona A cobra 27.000 euros l'any per 1.800 hores, i la persona B, 15.300 euros per 900 hores. Quina afirmació és correcta?
+    opcions:
+      - |-
+        A té un salari per hora més alt, perquè cobra més a l'any.
+      - |-
+        Totes dues tenen el mateix salari per hora.
+      - |-
+        B té un salari per hora més alt, encara que cobri menys a l'any.
+      - |-
+        B cobra un 43% menys per hora que A.
+    correcta: C
+    explicacio: |-
+      A cobra $27.000/1.800=15$ euros per hora i B, $15.300/900=17$. Es pot cobrar menys a l'any per haver treballat menys hores sense tenir un salari per hora inferior; el 43% compara salaris anuals.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índex d'incidència d'accidents
+    enunciat: |-
+      El sector A té 120 accidents i 8.000 treballadors, i el sector B, 90 accidents i 4.500 treballadors. Quin té un índex d'incidència més alt?
+    opcions:
+      - |-
+        L'A, perquè té més accidents.
+      - |-
+        Tots dos tenen el mateix índex.
+      - |-
+        El B: 200 per 100.000 treballadors, davant 150.
+      - |-
+        El B: 2.000 per 100.000 treballadors, davant 1.500.
+    correcta: D
+    explicacio: |-
+      A: $120/8.000\cdot100.000=1.500$; B: $90/4.500\cdot100.000=2.000$. El nombre absolut d'accidents no compara riscos, i 200 i 150 serien els índexs per 10.000 treballadors, no per 100.000.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Inactius que passen a l'atur
+    enunciat: |-
+      Un territori té 900 persones ocupades, 100 aturades i 1.000 inactives. Si 50 inactives comencen a buscar feina sense trobar-ne, quina és la nova taxa d'atur?
+    opcions:
+      - |-
+        $15{,}0\%$.
+      - |-
+        $14{,}3\%$.
+      - |-
+        $7{,}5\%$.
+      - |-
+        $10{,}0\%$.
+    correcta: B
+    explicacio: |-
+      Els aturats passen a 150 i els actius, a 1.050:
+
+      \[ TU=\frac{150}{1.050}\cdot100\approx14{,}3\%. \]
+
+      15% no actualitza els actius, $7{,}5\%$ divideix per tota la població, i 10% ignora el canvi. L'atur augmenta sense destrucció d'ocupació.
+    referencia: |-
+      Taxes d'activitat, ocupació i atur
+    revisio: revisada
+
+  - id: E38-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Aturats que deixen de buscar
+    enunciat: |-
+      Un territori té 900 persones ocupades, 100 aturades i 1.000 inactives. Si 40 aturades deixen de buscar feina, quina és la nova taxa d'atur i què passa amb la d'ocupació?
+    opcions:
+      - |-
+        $6{,}25\%$; la d'ocupació no varia.
+      - |-
+        $6{,}0\%$; la d'ocupació no varia.
+      - |-
+        $6{,}25\%$; la d'ocupació augmenta.
+      - |-
+        $10{,}0\%$; la d'ocupació baixa.
+    correcta: A
+    explicacio: |-
+      Els aturats passen a 60 i els actius, a 960: $60/960\cdot100=6{,}25\%$. La taxa d'ocupació continua sent $900/2.000=45\%$: l'atur baixa sense crear-se llocs de treball. $6{,}0\%$ no actualitza els actius.
+    referencia: |-
+      Taxes d'activitat, ocupació i atur
+    revisio: revisada
+
+  - id: E38-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Bretxa anual i per hora
+    enunciat: |-
+      Els homes cobren de mitjana 30.000 euros per 1.750 hores l'any, i les dones, 22.500 euros per 1.500 hores. Quina és la bretxa salarial no ajustada per hora?
+    opcions:
+      - |-
+        25%.
+      - |-
+        $14{,}3\%$.
+      - |-
+        $12{,}5\%$.
+      - |-
+        $33{,}3\%$.
+    correcta: C
+    explicacio: |-
+      Per hora, els homes cobren $30.000/1.750\approx17{,}14$ euros i les dones, $22.500/1.500=15$:
+
+      \[ B=\frac{17{,}14-15}{17{,}14}\cdot100\approx12{,}5\%. \]
+
+      25% és la bretxa anual, $14{,}3\%$ divideix pel salari de les dones, i $33{,}3\%$ divideix la diferència anual pel salari anual de les dones.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Salari real en dos anys
+    enunciat: |-
+      El salari nominal augmenta un 6% en dos anys, i els preus, un 4% cada any. Quina és la variació real acumulada?
+    opcions:
+      - |-
+        $+2{,}0\%$.
+      - |-
+        $-2{,}2\%$.
+      - |-
+        $+1{,}9\%$.
+      - |-
+        $-2{,}0\%$.
+    correcta: D
+    explicacio: |-
+      Els preus pugen $1{,}04^2=1{,}0816$:
+
+      \[ \frac{1{,}06}{1{,}0816}-1\approx-2{,}0\%. \]
+
+      $+2{,}0\%$ i $+1{,}9\%$ només tenen en compte un any de preus, i $-2{,}2\%$ resta les variacions en lloc de dividir els factors.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efecte de composició
+    enunciat: |-
+      Una empresa té 60 treballadors que cobren 1.500 euros i 40 que en cobren 2.500. Desapareixen 20 llocs de 1.500 euros i cap salari individual no canvia. Quant varia el salari mitjà?
+    opcions:
+      - |-
+        0%.
+      - |-
+        $+5{,}3\%$.
+      - |-
+        $+20{,}0\%$.
+      - |-
+        $+6{,}7\%$.
+    correcta: B
+    explicacio: |-
+      La mitjana passa de $(60\cdot1.500+40\cdot2.500)/100=1.900$ a $(40\cdot1.500+40\cdot2.500)/80=2.000$ euros: un $5{,}3\%$ més per un efecte de composició. 0% confon la mitjana amb els salaris individuals, i 20% és la reducció de plantilla.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada
+
+  - id: E38-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Incidència i taxa de llarga durada
+    enunciat: |-
+      Un territori té 10.000 persones actives i 1.200 aturades, de les quals 480 fa dotze mesos o més que ho estan. Quines són la incidència de l'atur de llarga durada entre els aturats i la taxa respecte dels actius?
+    opcions:
+      - |-
+        $4{,}8\%$ i 40%.
+      - |-
+        40% i 12%.
+      - |-
+        40% i $4{,}8\%$.
+      - |-
+        $4{,}8\%$ i 12%.
+    correcta: C
+    explicacio: |-
+      Incidència: $480/1.200\cdot100=40\%$; taxa: $480/10.000\cdot100=4{,}8\%$. Tenen denominadors diferents; 12% és la taxa d'atur general.
+    referencia: |-
+      Taxes d'activitat, ocupació i atur
+    revisio: revisada
+
+  - id: E38-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Taxa d'atur d'un grup
+    enunciat: |-
+      Un territori té 10.000 persones actives i 1.000 aturades. Hi ha 400 joves de 16 a 24 anys actius, dels quals 100 estan aturats. Quina és la taxa d'atur juvenil?
+    opcions:
+      - |-
+        25%.
+      - |-
+        1%.
+      - |-
+        10%.
+      - |-
+        4%.
+    correcta: A
+    explicacio: |-
+      Les taxes per grups s'han de calcular amb numerador i denominador del mateix grup: $100/400\cdot100=25\%$. 1% divideix pels actius totals, 10% pels aturats totals, i 4% és el pes dels joves entre els actius.
+    referencia: |-
+      Taxes d'activitat, ocupació i atur
+    revisio: revisada
+
+  - id: E38-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estimació amb ponderacions
+    enunciat: |-
+      En una enquesta, l'estrat A té 200 persones entrevistades amb un factor d'elevació de 500, i 20 estan aturades; l'estrat B té 300 entrevistades amb un factor de 300, i 45 aturades. Quants aturats s'estimen?
+    opcions:
+      - |-
+        24.700.
+      - |-
+        26.000.
+      - |-
+        32.500.
+      - |-
+        23.500.
+    correcta: D
+    explicacio: |-
+      Cada estrat s'eleva amb el seu factor:
+
+      \[ 20\cdot500+45\cdot300=23.500. \]
+
+      24.700 aplica la proporció global d'aturats (65 de 500) a la població estimada de 190.000, 26.000 usa un factor mitjà de 400, i 32.500 aplica 500 a tothom.
+    referencia: |-
+      Fonts de l'ocupació i l'atur i EPA
+    revisio: revisada
+
+  - id: E38-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Temporalitat i precarietat
+    enunciat: |-
+      Un territori redueix la taxa de temporalitat del 25% al 15%, però augmenten la parcialitat involuntària i els horaris imprevisibles. Quina conclusió és adequada?
+    opcions:
+      - |-
+        La qualitat de l'ocupació ha millorat en totes les dimensions.
+      - |-
+        La temporalitat sola no resumeix la precarietat laboral.
+      - |-
+        La reducció de la temporalitat implica salaris mitjans més alts.
+      - |-
+        La parcialitat involuntària ja és dins la taxa de temporalitat.
+    correcta: B
+    explicacio: |-
+      La temporalitat és una dimensió de la qualitat laboral, però no resumeix tota la precarietat: una ocupació indefinida pot tenir poques hores, ingressos baixos o horaris imprevisibles. La parcialitat és una dimensió diferent del tipus de contracte.
+    referencia: |-
+      Salaris, costos i condicions laborals
+    revisio: revisada

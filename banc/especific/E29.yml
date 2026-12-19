@@ -31,11 +31,11 @@ preguntes:
       \[ P_L =100\frac{\sum_i p_{it}q_{i0}} {\sum_i p_{i0}q_{i0}}. \]
 
       Així aïlla el canvi de preus per a la cistella del període inicial.
-    revisio: pendent
+    revisio: revisada
 
   - id: E29-002
     tipus: teorica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Substitució i ponderacions
@@ -59,7 +59,7 @@ preguntes:
       Laspeyres conserva les quantitats inicials, mentre que Paasche utilitza les actuals. Si es redueix el consum del producte encarit, aquest té menys presència en la cistella utilitzada per Paasche.
 
       Això pot fer que Laspeyres indiqui més creixement de preus, però no és una desigualtat universal per a qualsevol conjunt de dades.
-    revisio: pendent
+    revisio: revisada
 
   - id: E29-003
     tipus: teorica
@@ -91,7 +91,7 @@ preguntes:
       En calcular quocients entre períodes, aquesta constant es cancel·la. Per tant, es conserven les taxes de variació.
 
       El canvi numèric no actualitza les ponderacions ni la cistella de productes.
-    revisio: pendent
+    revisio: revisada
 
   - id: E29-004
     tipus: teorica
@@ -119,7 +119,7 @@ preguntes:
       \[ V_t=\sum_i p_{it}q_{it}. \]
 
       La seva variació pot provenir dels preus, de les quantitats o de tots dos components. Un augment del 8% determina un índex de valor de 108, però no un índex de preus concret.
-    revisio: pendent
+    revisio: revisada
 
   - id: E29-005
     tipus: teorica
@@ -147,7 +147,7 @@ preguntes:
       L'enllaç proporcional posa els trams en una escala comuna utilitzant un factor calculat en el període compartit.
 
       Conserva les taxes internes del tram reescalat, però no elimina canvis de definició, cobertura o metodologia. La comparabilitat s'ha de valorar i documentar.
-    revisio: pendent
+    revisio: revisada
 
   - id: E29-006
     tipus: practica
@@ -177,7 +177,7 @@ preguntes:
       \[ r=\frac{126}{120}-1 =\frac6{120} =0{,}05. \]
 
       L'augment és del 5%. La diferència de 6 correspon a punts d'índex, no a un augment del 6%.
-    revisio: pendent
+    revisio: revisada
 
   - id: E29-007
     tipus: practica
@@ -211,11 +211,11 @@ preguntes:
       \[ r=\frac{99}{100}-1=-0{,}01, \]
 
       és a dir, una disminució acumulada de l'1%. La baixada del 10% s'aplica sobre 110 euros, no sobre els 100 inicials.
-    revisio: pendent
+    revisio: revisada
 
   - id: E29-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Càlcul de Laspeyres
@@ -241,11 +241,11 @@ preguntes:
       \[ P_L=100\frac{60}{50}=120. \]
 
       L'índex 120 indica un augment del 20% respecte del període inicial. Els 10 euros de diferència no són el valor de l'índex.
-    revisio: pendent
+    revisio: revisada
 
   - id: E29-009
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Índex de Fisher
@@ -271,7 +271,7 @@ preguntes:
       \[ P_F=\sqrt{P_LP_P} =\sqrt{100\cdot121} =\sqrt{12100} =110. \]
 
       El valor $110{,}5$ correspondria a la mitjana aritmètica.
-    revisio: pendent
+    revisio: revisada
 
   - id: E29-010
     tipus: practica
@@ -301,4 +301,1034 @@ preguntes:
       \[ \text{Salari real} =\frac{2420}{121/100} =\frac{2420}{1{,}21} =2000\text{ euros}. \]
 
       El resultat s'expressa en poder adquisitiu del període de referència.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E29-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Lectura d'un índex simple
+    enunciat: |-
+      Un índex simple d'una magnitud val 85 respecte d'un període de referència amb valor 100. Què indica?
+    opcions:
+      - |-
+        Que la magnitud ha augmentat un 85%.
+      - |-
+        Que la magnitud ha augmentat un 15%.
+      - |-
+        Que la magnitud ha disminuït un 85%.
+      - |-
+        Que la magnitud ha disminuït un 15%.
+    correcta: D
+    explicacio: |-
+      L'índex $I_{0t}=100\,x_t/x_0$ val 100 al període de referència. Un valor de 85 indica que la magnitud és el 85% de la inicial: ha disminuït un 15%.
+    referencia: |-
+      Taxes de variació i índexs simples
+    revisio: revisada
+
+  - id: E29-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Percentatges i punts percentuals
+    enunciat: |-
+      La taxa d'atur passa del 10% al 12%. Com es descriu correctament aquest canvi?
+    opcions:
+      - |-
+        Ha augmentat un 2%.
+      - |-
+        Ha augmentat 2 punts percentuals, un 20% en termes relatius.
+      - |-
+        Ha augmentat 20 punts percentuals.
+      - |-
+        Ha augmentat un 12%.
+    correcta: B
+    explicacio: |-
+      La diferència entre les taxes és de 2 punts percentuals. En termes relatius, l'augment és $(12-10)/10=20\%$. Dir «un 2%» confon punts percentuals i percentatges.
+    referencia: |-
+      Taxes de variació i índexs simples
+    revisio: revisada
+
+  - id: E29-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Índex de Paasche
+    enunciat: |-
+      Quina cistella utilitza l'índex de preus de Paasche?
+    opcions:
+      - |-
+        La cistella del període actual.
+      - |-
+        La cistella del període inicial.
+      - |-
+        La mitjana de les dues cistelles.
+      - |-
+        Cap cistella: compara només els preus sense ponderar.
+    correcta: A
+    explicacio: |-
+      Paasche compara el cost de la cistella actual amb preus actuals i inicials:
+
+      \[ P_P=100\frac{\sum_i p_{it}q_{it}}{\sum_i p_{i0}q_{it}}. \]
+
+      La cistella inicial és la de Laspeyres.
+    referencia: |-
+      Laspeyres, Paasche i Fisher
+    revisio: revisada
+
+  - id: E29-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Deflació
+    enunciat: |-
+      Què vol dir deflactar una magnitud monetària?
+    opcions:
+      - |-
+        Calcular-ne la taxa de variació interanual.
+      - |-
+        Canviar-ne el període de referència.
+      - |-
+        Eliminar-ne l'efecte dels preus per expressar-la en termes reals.
+      - |-
+        Sumar-hi l'efecte de la inflació.
+    correcta: C
+    explicacio: |-
+      Deflactar és eliminar l'efecte dels preus d'una magnitud monetària per expressar-la en poder adquisitiu o volum:
+
+      \[ \text{Valor real}_t=\frac{\text{Valor nominal}_t}{P_t/100}. \]
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Índex de Fisher
+    enunciat: |-
+      Com es defineix l'índex de preus de Fisher?
+    opcions:
+      - |-
+        Com la mitjana aritmètica de Laspeyres i Paasche.
+      - |-
+        Com la mitjana geomètrica de Laspeyres i Paasche.
+      - |-
+        Com el quocient entre Laspeyres i Paasche.
+      - |-
+        Com l'índex de valor dividit per 100.
+    correcta: B
+    explicacio: |-
+      L'índex de Fisher és $P_F=\sqrt{P_LP_P}$, la mitjana geomètrica dels dos índexs. No és la mitjana aritmètica, i combina informació de les cistelles inicial i actual.
+    referencia: |-
+      Laspeyres, Paasche i Fisher
+    revisio: revisada
+
+  - id: E29-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa mitjana acumulativa
+    enunciat: |-
+      Quina afirmació sobre la taxa mitjana acumulativa de diversos períodes és correcta?
+    opcions:
+      - |-
+        És la taxa constant que reproduiria el creixement total, i no és en general la mitjana aritmètica de les taxes.
+      - |-
+        És sempre igual a la mitjana aritmètica de les taxes de cada període.
+      - |-
+        És la taxa total dividida pel nombre de períodes.
+      - |-
+        Només es pot calcular si totes les taxes són iguals.
+    correcta: A
+    explicacio: |-
+      \[ g=\left(\frac{x_T}{x_0}\right)^{1/T}-1 \]
+
+      és la taxa constant que reproduiria el mateix creixement total. Com que les taxes es componen multiplicant factors, en general no coincideix amb la mitjana aritmètica de les taxes ni amb la taxa total dividida pels períodes.
+    referencia: |-
+      Taxes de variació i índexs simples
+    revisio: revisada
+
+  - id: E29-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índexs de quantitats
+    enunciat: |-
+      Com es construeix un índex de quantitats?
+    opcions:
+      - |-
+        Sumant directament les quantitats físiques de tots els productes.
+      - |-
+        Mantenint fixa una cistella de quantitats i comparant preus.
+      - |-
+        Valorant les quantitats dels dos períodes amb uns mateixos preus.
+      - |-
+        Dividint l'índex de preus per 100.
+    correcta: C
+    explicacio: |-
+      Els índexs de quantitats valoren les quantitats dels dos períodes amb uns mateixos preus, que actuen com a ponderacions. Així no se sumen directament litres, quilos i unitats. Mantenir fixa una cistella i comparar preus és el que fan els índexs de preus.
+    referencia: |-
+      Índexs de preus i quantitats
+    revisio: revisada
+
+  - id: E29-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Període de referència i ponderacions
+    enunciat: |-
+      Es canvia el període al qual s'assigna el valor 100 d'un índex, sense revisar res més. Quina afirmació és correcta?
+    opcions:
+      - |-
+        La cistella de productes s'actualitza automàticament.
+      - |-
+        Les ponderacions passen a ser les del nou període.
+      - |-
+        Canvien totes les taxes de variació.
+      - |-
+        Canvia només l'escala; el període de les ponderacions continua sent el mateix.
+    correcta: D
+    explicacio: |-
+      Cal distingir el període de referència (valor 100) del període del qual provenen les ponderacions. Canviar només la referència numèrica reescala la sèrie i conserva les taxes, però no actualitza la cistella ni les ponderacions.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índexs no ponderats
+    enunciat: |-
+      Quin problema té un índex compost que suma directament els preus de productes diferents?
+    opcions:
+      - |-
+        Que dona massa pes als productes més consumits.
+      - |-
+        Que el resultat pot dependre de les unitats de mesura i no reflecteix la importància dels productes.
+      - |-
+        Que només es pot calcular amb dos productes.
+      - |-
+        Que compleix sempre la transitivitat.
+    correcta: B
+    explicacio: |-
+      Sumar directament preus fa dependre el resultat de les unitats (per litre o per centilitre, per exemple), i els índexs no ponderats poden representar malament la importància econòmica de cada producte. Per això es ponderen amb quantitats o despeses.
+    referencia: |-
+      Laspeyres, Paasche i Fisher
+    revisio: revisada
+
+  - id: E29-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índexs encadenats
+    enunciat: |-
+      Quina afirmació sobre els índexs encadenats és correcta?
+    opcions:
+      - |-
+        Donen sempre el mateix resultat que la comparació directa entre els extrems.
+      - |-
+        Impedeixen actualitzar les ponderacions.
+      - |-
+        Faciliten actualitzar ponderacions, però el resultat pot dependre del camí seguit.
+      - |-
+        Només es poden calcular amb l'índex de Fisher.
+    correcta: C
+    explicacio: |-
+      Un índex encadenat multiplica comparacions entre períodes consecutius. Facilita actualitzar les ponderacions, però en general no coincideix amb la comparació directa entre el primer i l'últim període, perquè Laspeyres, Paasche i Fisher no compleixen la transitivitat.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Elecció del deflactor
+    enunciat: |-
+      Es vol estudiar l'evolució en volum de la producció d'una indústria. Quina afirmació sobre el deflactor és correcta?
+    opcions:
+      - |-
+        Ha de ser adequat a la magnitud; l'IPC no és necessàriament el deflactor apropiat.
+      - |-
+        Sempre s'ha de fer servir l'IPC, perquè és l'índex de preus oficial.
+      - |-
+        No cal deflactar, perquè la producció ja està en termes reals.
+      - |-
+        Qualsevol índex de preus dona el mateix resultat.
+    correcta: A
+    explicacio: |-
+      El deflactor ha de ser adequat a la magnitud. Un índex de preus de consum pot servir per estudiar el poder adquisitiu dels salaris, però no necessàriament el volum d'una producció industrial, que requereix preus d'aquella producció.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Desacceleració i deflació
+    enunciat: |-
+      La taxa interanual de l'IPC passa del 5% al 3%. Què indica?
+    opcions:
+      - |-
+        Que els preus han baixat un 2%.
+      - |-
+        Que hi ha deflació.
+      - |-
+        Que el nivell de preus és inferior al de l'any anterior.
+      - |-
+        Que els preus continuen pujant, però més a poc a poc.
+    correcta: D
+    explicacio: |-
+      Passar del 5% al 3% indica desacceleració: els preus continuen pujant respecte de l'any anterior, però a un ritme menor. Menys inflació no és el mateix que deflació, que requeriria una taxa negativa.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Agregats elementals de l'IPC
+    enunciat: |-
+      Quina fórmula es recomana per calcular els agregats elementals d'un índex de preus de consum?
+    opcions:
+      - |-
+        Carli, la mitjana aritmètica dels relatius de preus.
+      - |-
+        Jevons, la mitjana geomètrica dels relatius de preus.
+      - |-
+        Paasche, amb les quantitats actuals de cada establiment.
+      - |-
+        Fisher, amb les quantitats de cada establiment.
+    correcta: B
+    explicacio: |-
+      En els agregats elementals, els preus de diversos establiments es combinen sense ponderacions de quantitat. La fórmula recomanada és la de Jevons. Carli tendeix a sobreestimar l'augment; Dutot és el quocient de mitjanes aritmètiques de preus.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reversibilitat temporal
+    enunciat: |-
+      Quina afirmació sobre la reversibilitat temporal dels índexs de preus és correcta?
+    opcions:
+      - |-
+        Laspeyres la compleix, però Fisher no.
+      - |-
+        Tots tres índexs la compleixen sempre.
+      - |-
+        Fisher la compleix; Laspeyres i Paasche s'intercanvien en invertir els períodes.
+      - |-
+        Cap índex no la pot complir amb dos o més productes.
+    correcta: C
+    explicacio: |-
+      La reversibilitat temporal exigeix que l'índex d'anada multiplicat pel de tornada sigui 1 (10.000 en base 100). Fisher la compleix. Laspeyres i Paasche no la compleixen individualment: en invertir els períodes, Laspeyres de tornada és el recíproc de Paasche d'anada, i a l'inrevés.
+    referencia: |-
+      Laspeyres, Paasche i Fisher
+    revisio: revisada
+
+  - id: E29-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Descomposició del valor
+    enunciat: |-
+      Quina combinació d'índexs reprodueix exactament l'índex de valor $I_V$ (en base 100)?
+    opcions:
+      - |-
+        $P_LQ_P/100$, és a dir, Laspeyres de preus amb Paasche de quantitats.
+      - |-
+        $P_LQ_L/100$, és a dir, Laspeyres de preus amb Laspeyres de quantitats.
+      - |-
+        $P_PQ_P/100$, és a dir, Paasche de preus amb Paasche de quantitats.
+      - |-
+        $(P_L+Q_L)/2$, és a dir, la mitjana dels dos Laspeyres.
+    correcta: A
+    explicacio: |-
+      Es compleix
+
+      \[ I_V=\frac{P_LQ_P}{100}=\frac{P_PQ_L}{100}=\frac{P_FQ_F}{100}. \]
+
+      Laspeyres de preus es combina amb Paasche de quantitats, i a l'inrevés. Fisher compleix la reversibilitat factorial.
+    referencia: |-
+      Índexs de preus i quantitats
+    revisio: revisada
+
+  - id: E29-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Laspeyres, Paasche i cost de vida
+    enunciat: |-
+      Quina afirmació sobre la relació entre Laspeyres, Paasche i el cost de vida és correcta?
+    opcions:
+      - |-
+        Laspeyres és sempre superior a Paasche, per a qualsevol dada.
+      - |-
+        Paasche és sempre superior a Laspeyres quan hi ha substitució.
+      - |-
+        Un índex de preus de Laspeyres és, per definició, un índex exacte del cost de vida.
+      - |-
+        Amb substitució, Laspeyres tendeix a superar Paasche, però no és universal ni equival al cost de vida.
+    correcta: D
+    explicacio: |-
+      Quan els consumidors substitueixen els productes que s'encareixen, Laspeyres tendeix a donar més creixement que Paasche, però no és una desigualtat universal per a qualsevol dada. Tampoc s'ha de confondre automàticament un índex de preus amb un índex exacte del cost de vida.
+    referencia: |-
+      Laspeyres, Paasche i Fisher
+    revisio: revisada
+
+  - id: E29-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Variació mitjana anual
+    enunciat: |-
+      Què compara la variació mitjana anual d'un índex de preus mensual?
+    opcions:
+      - |-
+        El desembre d'un any amb el desembre de l'any anterior.
+      - |-
+        La mitjana dels índexs d'un any amb la de l'any anterior.
+      - |-
+        La mitjana aritmètica de les dotze taxes interanuals.
+      - |-
+        Un mes amb el mes anterior.
+    correcta: B
+    explicacio: |-
+      La variació mitjana anual compara les mitjanes dels índexs de dos anys. No equival necessàriament a la taxa de desembre sobre desembre ni a la mitjana aritmètica de les taxes interanuals mensuals. Comparar un mes amb l'anterior és la taxa intermensual.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      L'IPC com a índex de Lowe
+    enunciat: |-
+      Per què es diu tècnicament que l'IPC és un índex de Lowe encadenat i no un Laspeyres pur?
+    opcions:
+      - |-
+        Perquè fa servir les quantitats del període actual.
+      - |-
+        Perquè no fa servir ponderacions de despesa en cap nivell.
+      - |-
+        Perquè les ponderacions provenen d'un període anterior al de referència de preus.
+      - |-
+        Perquè és la mitjana geomètrica de Laspeyres i Paasche.
+    correcta: C
+    explicacio: |-
+      En l'agregació superior, l'IPC combina els índexs elementals amb ponderacions de despesa en una fórmula de tipus Laspeyres. Com que aquestes ponderacions provenen d'un període anterior al de referència de preus, tècnicament és un índex de Lowe. Les ponderacions s'actualitzen cada any i l'índex s'encadena.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reversibilitat factorial i transitivitat
+    enunciat: |-
+      L'índex de Fisher compleix la reversibilitat factorial. Què implica per a l'encadenament?
+    opcions:
+      - |-
+        No implica transitivitat: el Fisher encadenat pot diferir del directe.
+      - |-
+        Implica transitivitat: el Fisher encadenat coincideix amb el directe.
+      - |-
+        Implica que l'índex no es pot encadenar entre períodes consecutius.
+      - |-
+        Implica que coincideix amb Laspeyres en qualsevol comparació.
+    correcta: A
+    explicacio: |-
+      La reversibilitat factorial vol dir que els índexs de preus i quantitats de Fisher reprodueixen conjuntament l'índex de valor. No implica transitivitat: un Fisher encadenat pot diferir del Fisher directe entre els extrems.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Canvi de referència i revisió
+    enunciat: |-
+      Un organisme publica una sèrie amb una nova referència i, alhora, revisa ponderacions i metodologia. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Totes les taxes de variació es conserven, perquè només canvia la referència.
+      - |-
+        Les taxes es conserven si la nova referència és un any recent.
+      - |-
+        N'hi ha prou de reescalar la sèrie antiga per obtenir la nova.
+      - |-
+        El reescalat conserva les taxes, però la revisió de ponderacions o metodologia les pot modificar.
+    correcta: D
+    explicacio: |-
+      Un simple canvi de referència multiplica la sèrie per una constant i conserva les taxes. Una revisió de ponderacions o de metodologia, en canvi, pot modificar-les; per això no n'hi ha prou de reescalar la sèrie antiga, i cal documentar els canvis.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Taxa de variació
+    enunciat: |-
+      Un preu passa de 80 a 92 euros. Quina és la taxa de variació?
+    opcions:
+      - |-
+        12%.
+      - |-
+        13%.
+      - |-
+        15%.
+      - |-
+        87%.
+    correcta: C
+    explicacio: |-
+      \[ r=\frac{92-80}{80}=\frac{12}{80}=0{,}15. \]
+
+      12% confon la diferència en euros amb el percentatge, 13% divideix per 92, i 87% és el quocient invertit ($80/92$).
+    referencia: |-
+      Taxes de variació i índexs simples
+    revisio: revisada
+
+  - id: E29-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Índex simple
+    enunciat: |-
+      Una magnitud passa de 40 a 50. Quin és l'índex simple, amb base 100 al període inicial?
+    opcions:
+      - |-
+        125.
+      - |-
+        80.
+      - |-
+        110.
+      - |-
+        25.
+    correcta: A
+    explicacio: |-
+      \[ I_{0t}=100\frac{50}{40}=125. \]
+
+      80 inverteix el quocient, 110 suma la diferència a 100, i 25 és la taxa en percentatge.
+    referencia: |-
+      Taxes de variació i índexs simples
+    revisio: revisada
+
+  - id: E29-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Canvi de referència
+    enunciat: |-
+      En una sèrie d'índexs, el període $b$ val 80 i el període $t$, 96. Quin valor tindrà $t$ si es dona valor 100 al període $b$?
+    opcions:
+      - |-
+        96.
+      - |-
+        116.
+      - |-
+        83,3.
+      - |-
+        120.
+    correcta: D
+    explicacio: |-
+      \[ I_{bt}=100\frac{96}{80}=120. \]
+
+      96 manté el valor antic, 116 suma la diferència a 100, i 83,3 inverteix el quocient.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Variacions successives
+    enunciat: |-
+      Un preu augmenta un 20% i després disminueix un 20%. Quina és la variació acumulada?
+    opcions:
+      - |-
+        0%.
+      - |-
+        −4%.
+      - |-
+        +4%.
+      - |-
+        −20%.
+    correcta: B
+    explicacio: |-
+      \[ 1{,}20\cdot0{,}80=0{,}96, \]
+
+      és a dir, una disminució del 4%. La baixada s'aplica sobre un preu ja augmentat; −20% només té en compte la darrera variació.
+    referencia: |-
+      Taxes de variació i índexs simples
+    revisio: revisada
+
+  - id: E29-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa mitjana acumulativa
+    enunciat: |-
+      Un índex passa de 100 a 121 en dos anys. Quina és la taxa mitjana acumulativa anual?
+    opcions:
+      - |-
+        10%.
+      - |-
+        10,5%.
+      - |-
+        21%.
+      - |-
+        11%.
+    correcta: A
+    explicacio: |-
+      \[ g=\left(\frac{121}{100}\right)^{1/2}-1=1{,}1-1=0{,}10. \]
+
+      10,5% divideix la taxa total entre els dos anys, 21% és la taxa total, i 11% pren l'arrel de l'índex ($\sqrt{121}$) com si fos la taxa.
+    referencia: |-
+      Taxes de variació i índexs simples
+    revisio: revisada
+
+  - id: E29-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índex de Paasche
+    enunciat: |-
+      Dos productes tenen aquestes dades:
+
+      - X: $p_0=2$, $q_0=10$, $p_t=3$, $q_t=8$;
+      - Y: $p_0=5$, $q_0=4$, $p_t=5$, $q_t=5$.
+
+      Quin és l'índex de preus de Paasche?
+    opcions:
+      - |-
+        125,0.
+      - |-
+        122,5.
+      - |-
+        119,5.
+      - |-
+        102,5.
+    correcta: C
+    explicacio: |-
+      La cistella actual costa $3\cdot8+5\cdot5=49$ amb preus actuals i $2\cdot8+5\cdot5=41$ amb preus inicials:
+
+      \[ P_P=100\frac{49}{41}\approx119{,}5. \]
+
+      125,0 és Laspeyres, 122,5 l'índex de valor i 102,5 l'índex de quantitats de Laspeyres.
+    referencia: |-
+      Laspeyres, Paasche i Fisher
+    revisio: revisada
+
+  - id: E29-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Enllaç de sèries
+    enunciat: |-
+      En el període d'enllaç, la sèrie antiga val 140 i la nova, 100. Un valor posterior de la sèrie nova és 110. Quant val en l'escala de la sèrie antiga?
+    opcions:
+      - |-
+        150.
+      - |-
+        78,6.
+      - |-
+        110.
+      - |-
+        154.
+    correcta: D
+    explicacio: |-
+      El factor d'enllaç és $140/100=1{,}4$, i $110\cdot1{,}4=154$.
+
+      150 suma els 10 punts a 140 en lloc de l'augment del 10%, i 78,6 divideix per 1,4.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Creixement real d'un salari
+    enunciat: |-
+      Un salari passa de 2.000 a 2.100 euros, mentre l'índex de preus adequat passa de 100 a 105. Quin és el creixement del salari real?
+    opcions:
+      - |-
+        5%.
+      - |-
+        0%.
+      - |-
+        10%.
+      - |-
+        −4,8%.
+    correcta: B
+    explicacio: |-
+      El salari real final és $2.100/1{,}05=2.000$ euros: el mateix poder adquisitiu. El creixement real és 0%.
+
+      5% és el creixement nominal, 10% suma el creixement nominal i el dels preus, i −4,8% deflacta dues vegades ($2.100/1{,}05^2\approx1.904{,}8$).
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Canvi d'una taxa d'inflació
+    enunciat: |-
+      La inflació interanual passa del 4% al 3%. Com es descriu en punts percentuals?
+    opcions:
+      - |-
+        Una reducció d'1 punt percentual.
+      - |-
+        Una reducció de 25 punts percentuals.
+      - |-
+        Una reducció de l'1%.
+      - |-
+        Una baixada del nivell de preus d'un 1%.
+    correcta: A
+    explicacio: |-
+      La taxa baixa $4-3=1$ punt percentual; en termes relatius, la reducció és del 25% ($1/4$). Els preus continuen pujant: és una desacceleració, no una baixada del nivell.
+    referencia: |-
+      Taxes de variació i índexs simples
+    revisio: revisada
+
+  - id: E29-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índex de quantitats de Laspeyres
+    enunciat: |-
+      Dos productes tenen aquestes dades:
+
+      - X: $p_0=2$, $q_0=10$, $p_t=3$, $q_t=8$;
+      - Y: $p_0=5$, $q_0=4$, $p_t=5$, $q_t=5$.
+
+      Quin és l'índex de quantitats de Laspeyres?
+    opcions:
+      - |-
+        98,0.
+      - |-
+        122,5.
+      - |-
+        102,5.
+      - |-
+        92,9.
+    correcta: C
+    explicacio: |-
+      Es valoren les quantitats dels dos períodes amb preus inicials:
+
+      \[ Q_L=100\frac{2\cdot8+5\cdot5}{2\cdot10+5\cdot4}=100\frac{41}{40}=102{,}5. \]
+
+      98,0 és l'índex de quantitats de Paasche, 122,5 l'índex de valor, i 92,9 suma directament les quantitats ($13/14$).
+    referencia: |-
+      Índexs de preus i quantitats
+    revisio: revisada
+
+  - id: E29-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índex encadenat
+    enunciat: |-
+      Els enllaços d'un índex encadenat en tres períodes consecutius són 103, 102 i 104. Quin és l'índex respecte de l'inici?
+    opcions:
+      - |-
+        109,00.
+      - |-
+        103,00.
+      - |-
+        309,00.
+      - |-
+        109,26.
+    correcta: D
+    explicacio: |-
+      Els enllaços es multipliquen: $100\cdot1{,}03\cdot1{,}02\cdot1{,}04\approx109{,}26$. 109,00 suma les taxes, 103,00 en fa la mitjana i 309,00 suma els índexs.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Descomposició del valor
+    enunciat: |-
+      Amb les dades dels productes X ($p_0=2$, $q_0=10$, $p_t=3$, $q_t=8$) i Y ($p_0=5$, $q_0=4$, $p_t=5$, $q_t=5$), l'índex de valor és 122,5 i el de preus de Laspeyres, 125. Quin índex de quantitats completa la descomposició amb Laspeyres de preus?
+    opcions:
+      - |-
+        102,5, el de Laspeyres.
+      - |-
+        98,0, el de Paasche.
+      - |-
+        97,5, la diferència entre 122,5 i 125.
+      - |-
+        100,2, el de Fisher.
+    correcta: B
+    explicacio: |-
+      Laspeyres de preus es combina amb Paasche de quantitats:
+
+      \[ Q_P=100\frac{I_V}{P_L}=100\frac{122{,}5}{125}=98{,}0. \]
+
+      102,5 és Laspeyres de quantitats, que es combina amb Paasche de preus. 97,5 resta en lloc de dividir.
+    referencia: |-
+      Índexs de preus i quantitats
+    revisio: revisada
+
+  - id: E29-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Índex de Fisher a partir de les dades
+    enunciat: |-
+      Amb les mateixes dades (X: $p_0=2$, $q_0=10$, $p_t=3$, $q_t=8$; Y: $p_0=5$, $q_0=4$, $p_t=5$, $q_t=5$), quin és l'índex de preus de Fisher?
+    opcions:
+      - |-
+        122,23.
+      - |-
+        122,26.
+      - |-
+        122,50.
+      - |-
+        125,00.
+    correcta: A
+    explicacio: |-
+      Laspeyres és $100\cdot50/40=125$ i Paasche, $100\cdot49/41\approx119{,}51$:
+
+      \[ P_F=\sqrt{125\cdot119{,}51}\approx122{,}23. \]
+
+      122,26 és la mitjana aritmètica de tots dos, 122,50 l'índex de valor, i 125,00 Laspeyres.
+    referencia: |-
+      Laspeyres, Paasche i Fisher
+    revisio: revisada
+
+  - id: E29-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fórmules elementals
+    enunciat: |-
+      En un agregat elemental, el preu passa de 2 a 3 en un establiment i de 4 a 3 en un altre. Quin és l'índex de Jevons?
+    opcions:
+      - |-
+        112,5.
+      - |-
+        100,0.
+      - |-
+        106,1.
+      - |-
+        94,3.
+    correcta: C
+    explicacio: |-
+      Els relatius són 1,5 i 0,75. Jevons en fa la mitjana geomètrica:
+
+      \[ 100\sqrt{1{,}5\cdot0{,}75}\approx106{,}1. \]
+
+      112,5 és Carli (mitjana aritmètica dels relatius, que tendeix a sobreestimar), 100,0 és Dutot (quocient de preus mitjans, 3/3), i 94,3 inverteix els relatius ($100/1{,}061$).
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Variació mitjana anual i desembre sobre desembre
+    enunciat: |-
+      La mitjana anual d'un índex de preus passa de 110 a 114,4, mentre que el desembre passa de 112 a 115,36. Quina és la variació mitjana anual?
+    opcions:
+      - |-
+        3,0%.
+      - |-
+        3,5%.
+      - |-
+        4,4%.
+      - |-
+        4,0%.
+    correcta: D
+    explicacio: |-
+      La variació mitjana anual compara les mitjanes: $114{,}4/110-1=4{,}0\%$. La taxa de desembre sobre desembre és $115{,}36/112-1=3{,}0\%$: mesuren coses diferents. 4,4% confon els punts d'índex amb el percentatge, i 3,5% fa la mitjana de les dues taxes.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Laspeyres en sentit invers
+    enunciat: |-
+      Per a les dades dels productes X i Y, $P_L=125$ i $P_P\approx119{,}51$ en comparar el període 0 amb $t$. Quin seria l'índex de Laspeyres calculat en sentit invers (de $t$ a 0)?
+    opcions:
+      - |-
+        80,0.
+      - |-
+        83,7.
+      - |-
+        81,8.
+      - |-
+        125,0.
+    correcta: B
+    explicacio: |-
+      En sentit invers, Laspeyres pren la cistella de $t$, que és la de Paasche en sentit directe: és el recíproc de Paasche, $10.000/119{,}51\approx83{,}7$.
+
+      80,0 és el recíproc de Laspeyres i 81,8 el de Fisher. Com que $125\cdot0{,}837\neq100$, Laspeyres no compleix la reversibilitat temporal.
+    referencia: |-
+      Laspeyres, Paasche i Fisher
+    revisio: revisada
+
+  - id: E29-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Creixement real del PIB
+    enunciat: |-
+      El PIB nominal passa de 500 a 550 i el deflactor, de 100 a 104,8. Quin és el creixement real?
+    opcions:
+      - |-
+        5,0%.
+      - |-
+        5,2%.
+      - |-
+        10,0%.
+      - |-
+        14,8%.
+    correcta: A
+    explicacio: |-
+      El PIB real final és $550/1{,}048\approx524{,}8$, i el creixement real, $524{,}8/500-1\approx5{,}0\%$.
+
+      5,2% resta les taxes ($10-4{,}8$), una aproximació que no és exacta; 10,0% és el creixement nominal i 14,8% suma les taxes.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Creixement entre trams enllaçats
+    enunciat: |-
+      Una sèrie antiga val 118 el 2020 i 121 el 2021. La sèrie nova té el 2021 com a referència (100) i val 108 el 2023. Quin és el creixement entre el 2020 i el 2023?
+    opcions:
+      - |-
+        8,0%.
+      - |-
+        10,5%.
+      - |-
+        10,7%.
+      - |-
+        30,7%.
+    correcta: C
+    explicacio: |-
+      En l'escala antiga, el 2023 val $108\cdot1{,}21=130{,}68$, i
+
+      \[ \frac{130{,}68}{118}-1\approx10{,}7\%. \]
+
+      8,0% és el creixement 2021–2023 de la sèrie nova, 10,5% suma les taxes dels dos trams ($2{,}5\%+8\%$) en lloc de compondre-les, i 30,7% compara amb 100 en lloc de 118.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada
+
+  - id: E29-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Laspeyres com a mitjana ponderada
+    enunciat: |-
+      Dos productes pesen el 60% i el 40% de la despesa inicial, i els seus preus augmenten un 10% i un 25%. Quin és l'índex de preus de Laspeyres?
+    opcions:
+      - |-
+        117,5.
+      - |-
+        119,0.
+      - |-
+        115,5.
+      - |-
+        116,0.
+    correcta: D
+    explicacio: |-
+      Laspeyres és la mitjana dels relatius de preus ponderada per les participacions en la despesa inicial:
+
+      \[ 100(0{,}6\cdot1{,}10+0{,}4\cdot1{,}25)=116{,}0. \]
+
+      117,5 no pondera, 119,0 inverteix els pesos i 115,5 fa una mitjana harmònica ponderada.
+    referencia: |-
+      Laspeyres, Paasche i Fisher
+    revisio: revisada
+
+  - id: E29-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Nivell de preus amb desacceleració
+    enunciat: |-
+      Un índex de preus val 100. Durant un any la inflació és del 5% i l'any següent, del 3%. Quin és l'índex al final del segon any?
+    opcions:
+      - |-
+        98,00.
+      - |-
+        108,15.
+      - |-
+        108,00.
+      - |-
+        103,00.
+    correcta: B
+    explicacio: |-
+      \[ 100\cdot1{,}05\cdot1{,}03=108{,}15. \]
+
+      La inflació baixa 2 punts, però els preus continuen pujant. 98,00 interpreta la reducció de la taxa com una baixada de preus, 108,00 suma les taxes, i 103,00 només aplica el segon any.
+    referencia: |-
+      Base, deflació i enllaç de sèries
+    revisio: revisada

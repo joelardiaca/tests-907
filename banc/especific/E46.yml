@@ -7,7 +7,7 @@ titol: |-
 preguntes:
   - id: E46-001
     tipus: teorica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Empresa estadística i unitats legals
@@ -27,7 +27,7 @@ preguntes:
     correcta: A
     explicacio: |-
       Una empresa estadística pot estar formada per diverses unitats legals i desenvolupar l'activitat en diversos establiments. El nombre de NIF o de locals no determina directament el nombre d'empreses estadístiques.
-    revisio: pendent
+    revisio: revisada
 
   - id: E46-002
     tipus: teorica
@@ -51,7 +51,7 @@ preguntes:
     correcta: C
     explicacio: |-
       El DIRCE identifica i caracteritza empreses i unitats locals, proporciona recomptes del teixit empresarial i serveix de marc de mostreig per a les enquestes econòmiques. No conté necessàriament tota la informació econòmica detallada que recullen aquestes enquestes.
-    revisio: pendent
+    revisio: revisada
 
   - id: E46-003
     tipus: teorica
@@ -75,7 +75,7 @@ preguntes:
     correcta: A
     explicacio: |-
       Una nova unitat jurídica sorgida d'una fusió no representa necessàriament una nova activitat empresarial. La demografia harmonitzada exclou els falsos naixements derivats de reorganitzacions. Una empresa nova pot desenvolupar una activitat ja existent al mercat: no cal que sigui innovadora.
-    revisio: pendent
+    revisio: revisada
 
   - id: E46-004
     tipus: teorica
@@ -99,11 +99,11 @@ preguntes:
     correcta: C
     explicacio: |-
       Les estadístiques estructurals classifiquen les empreses segons l'activitat principal. L'Enquesta industrial de productes identifica els productes de la producció industrial dels establiments inclosos en la seva cobertura. Una mateixa empresa pot fabricar diversos productes.
-    revisio: pendent
+    revisio: revisada
 
   - id: E46-005
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Empreses sense assalariats
@@ -123,11 +123,11 @@ preguntes:
     correcta: B
     explicacio: |-
       Una empresa sense assalariats pot estar econòmicament activa i tenir persones ocupades no assalariades, com el titular autònom. L'absència d'assalariats no implica absència d'activitat ni de facturació.
-    revisio: pendent
+    revisio: revisada
 
   - id: E46-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Supervivència empresarial
@@ -151,7 +151,7 @@ preguntes:
       \[ S_3=\frac{156}{240}\cdot100=65\%. \]
 
       Les 1.200 empreses actives al final del període no són el denominador de la taxa de supervivència.
-    revisio: pendent
+    revisio: revisada
 
   - id: E46-007
     tipus: practica
@@ -183,7 +183,7 @@ preguntes:
       \[ VAB=90.000-30.000=60.000\text{ euros}. \]
 
       El volum de negoci, el marge comercial i el valor afegit són magnituds diferents.
-    revisio: pendent
+    revisio: revisada
 
   - id: E46-008
     tipus: practica
@@ -213,7 +213,7 @@ preguntes:
       El cost mitjà de personal utilitza el personal assalariat:
 
       \[ \frac{\text{Despeses de personal}}{\text{Personal assalariat}} =\frac{320.000}{8} =40.000\text{ euros per assalariat}. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E46-009
     tipus: practica
@@ -237,7 +237,7 @@ preguntes:
     correcta: D
     explicacio: |-
       Per mesurar l'activitat efectivament desenvolupada a Catalunya s'ha de considerar l'establiment de Girona. El domicili social no permet atribuir correctament tota l'activitat territorial d'una empresa amb establiments en diferents comunitats.
-    revisio: pendent
+    revisio: revisada
 
   - id: E46-010
     tipus: practica
@@ -271,4 +271,964 @@ preguntes:
       \[ \left(\frac{100}{80}-1\right)\cdot100=25\%. \]
 
       L'augment pot reflectir canvis de preus, però també una proporció superior de models cars. La quantitat venuda no canvia i no es disposa d'informació per calcular la productivitat del treball.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E46-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Estadístiques estructurals i conjunturals
+    enunciat: |-
+      Què diferencia les estadístiques estructurals d'empreses de les conjunturals?
+    opcions:
+      - |-
+        Les estructurals són mensuals i les conjunturals, anuals.
+      - |-
+        Les estructurals només compten empreses, sense dades econòmiques.
+      - |-
+        Les conjunturals descriuen el valor afegit per activitats.
+      - |-
+        Les estructurals són anuals; les conjunturals, de curt termini.
+    correcta: D
+    explicacio: |-
+      Les estructurals descriuen la dimensió, l'organització i els resultats del teixit empresarial, habitualment amb periodicitat anual. Les conjunturals segueixen l'evolució a curt termini amb indicadors mensuals o trimestrals, com l'índex de producció industrial.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Establiment
+    enunciat: |-
+      Què és un establiment o unitat local?
+    opcions:
+      - |-
+        Un conjunt d'empreses vinculades per relacions de control.
+      - |-
+        Una empresa o part d'empresa en una ubicació concreta.
+      - |-
+        Una persona física o jurídica reconeguda legalment.
+      - |-
+        La seu social on està registrada l'empresa.
+    correcta: B
+    explicacio: |-
+      L'establiment o unitat local és una empresa o part d'una empresa situada en una ubicació geogràfica concreta des de la qual desenvolupa activitats. El grup empresarial és un conjunt d'empreses vinculades per control, i la unitat legal, una persona física o jurídica.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Marc normatiu europeu
+    enunciat: |-
+      Quin és el marc europeu principal de les estadístiques empresarials?
+    opcions:
+      - |-
+        El Reglament (UE) 2019/2152.
+      - |-
+        El Reglament (UE) 549/2013.
+      - |-
+        El Reglament (CE) 223/2009.
+      - |-
+        El Reglament (UE) 2020/1197.
+    correcta: A
+    explicacio: |-
+      El marc principal és el Reglament (UE) 2019/2152 sobre estadístiques empresarials europees, desenvolupat pel Reglament d'execució (UE) 2020/1197. El 549/2013 regula el SEC 2010, i el 223/2009, les estadístiques europees en general.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Volum de negoci
+    enunciat: |-
+      Què és el volum de negoci d'una empresa?
+    opcions:
+      - |-
+        El benefici net de l'exercici.
+      - |-
+        El valor afegit menys les despeses de personal de l'any.
+      - |-
+        Els ingressos per vendes i serveis de l'activitat ordinària.
+      - |-
+        La diferència entre les vendes i les compres de mercaderies.
+    correcta: C
+    explicacio: |-
+      El volum de negoci són els ingressos per vendes i prestacions de serveis de l'activitat ordinària, nets dels ajustos corresponents. No equival al benefici; el valor afegit menys les despeses de personal és l'excedent brut d'explotació, i la diferència entre vendes i compres de mercaderies aproxima el marge comercial.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Grup empresarial
+    enunciat: |-
+      Què és un grup empresarial?
+    opcions:
+      - |-
+        Una empresa amb diversos establiments.
+      - |-
+        Un conjunt d'empreses vinculades per control.
+      - |-
+        Una associació sectorial d'empreses independents.
+      - |-
+        Una unitat legal amb diverses activitats.
+    correcta: B
+    explicacio: |-
+      Un grup empresarial és un conjunt d'empreses vinculades per relacions de control. Una empresa amb diversos establiments continua sent una sola empresa.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estocs i fluxos del DIRCE
+    enunciat: |-
+      Quina afirmació sobre els recomptes del DIRCE és correcta?
+    opcions:
+      - |-
+        El recompte a l'1 de gener és un estoc; les altes i baixes, fluxos.
+      - |-
+        El recompte a l'1 de gener inclou les actives en algun moment de l'any.
+      - |-
+        Les altes i les baixes de l'any són estocs referits a una data.
+      - |-
+        Només compta les empreses que tenen almenys un assalariat.
+    correcta: A
+    explicacio: |-
+      Els recomptes a una data, habitualment l'1 de gener, són estocs; les altes i baixes durant l'any són fluxos. No s'han de confondre amb el conjunt d'empreses actives en algun moment de l'any, i una empresa sense assalariats pot estar activa.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Activitat principal
+    enunciat: |-
+      Quin criteri determina l'activitat principal d'una empresa?
+    opcions:
+      - |-
+        L'activitat que figura a l'escriptura de constitució.
+      - |-
+        L'activitat que es fa en més establiments.
+      - |-
+        L'activitat que aporta més valor afegit.
+      - |-
+        L'activitat més antiga de l'empresa.
+    correcta: C
+    explicacio: |-
+      L'activitat principal és la que aporta més valor afegit. Si no es disposa d'aquesta informació, s'aproxima amb el volum de negoci o l'ocupació. Classificar una empresa per l'activitat principal no vol dir que només faci aquella activitat.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Morts provisionals
+    enunciat: |-
+      Per què les morts empresarials més recents es poden publicar com a provisionals?
+    opcions:
+      - |-
+        Perquè les fusions es compten com a morts.
+      - |-
+        Perquè el directori només s'actualitza cada cinc anys.
+      - |-
+        Perquè les morts s'estimen amb una mostra.
+      - |-
+        Perquè cal controlar les possibles reactivacions.
+    correcta: D
+    explicacio: |-
+      Una interrupció temporal no equival necessàriament a una mort: cal controlar les reactivacions. Per això les morts més recents poden ser provisionals. Les fusions i reorganitzacions no s'han de comptar automàticament com a morts.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Disseny de les enquestes estructurals
+    enunciat: |-
+      Una estadística estructural investiga exhaustivament les empreses més grans i fa mostreig a la resta. Com es qualifica?
+    opcions:
+      - |-
+        És un cens, perquè hi ha estrats exhaustius.
+      - |-
+        És un mostreig estratificat amb estrats exhaustius.
+      - |-
+        És un registre administratiu de base empresarial.
+      - |-
+        És un mostreig aleatori simple de les empreses.
+    correcta: B
+    explicacio: |-
+      Les estructurals utilitzen habitualment mostreig estratificat per activitat i dimensió, amb investigació exhaustiva de les unitats més grans. Que una part s'investigui exhaustivament no converteix tota l'operació en un cens; els factors d'elevació representen la població.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Compres i consums
+    enunciat: |-
+      Per què cal distingir entre compres i consums en les estadístiques estructurals?
+    opcions:
+      - |-
+        Perquè les compres inclouen les despeses de personal.
+      - |-
+        Perquè els consums inclouen les inversions de l'any.
+      - |-
+        Perquè una compra pot quedar emmagatzemada sense consumir-se.
+      - |-
+        Perquè els consums es valoren sempre a preus de venda al públic.
+    correcta: C
+    explicacio: |-
+      Una compra pot quedar emmagatzemada i no utilitzar-se durant el mateix exercici: la variació d'existències separa les compres dels consums. Les despeses de personal i la inversió són magnituds diferents.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Excedent i benefici
+    enunciat: |-
+      Per què l'excedent brut d'explotació no és el benefici net?
+    opcions:
+      - |-
+        Perquè no descompta la depreciació ni els costos financers.
+      - |-
+        Perquè encara inclou les despeses de personal.
+      - |-
+        Perquè es calcula directament sobre el volum de negoci.
+      - |-
+        Perquè descompta dues vegades els consums intermedis.
+    correcta: A
+    explicacio: |-
+      L'EBE és el VAB a cost dels factors menys les despeses de personal. Encara no descompta, entre altres elements, la depreciació i els costos financers, i per això no és el benefici net.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Facturació del comerç
+    enunciat: |-
+      Per què comparar sectors només pel volum de negoci pot ser enganyós en el cas del comerç?
+    opcions:
+      - |-
+        Perquè el comerç no té consums intermedis.
+      - |-
+        Perquè el comerç no declara volum de negoci.
+      - |-
+        Perquè la seva facturació exclou les vendes a llars.
+      - |-
+        Perquè la facturació inclou les mercaderies revenudes.
+    correcta: D
+    explicacio: |-
+      La facturació del comerç incorpora el valor de les mercaderies revenudes. Per aproximar la producció comercial és fonamental el marge comercial: una botiga pot facturar molt i generar un valor afegit relativament petit.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Cobertura dels serveis
+    enunciat: |-
+      Quin canvi va incorporar l'estadística estructural de serveis a partir de l'any de referència 2021?
+    opcions:
+      - |-
+        Va excloure el transport i l'allotjament de la cobertura.
+      - |-
+        Va incloure l'educació, la sanitat i els serveis socials.
+      - |-
+        Va passar a tenir periodicitat mensual en lloc d'anual.
+      - |-
+        Es va integrar en l'Enquesta industrial de productes.
+    correcta: B
+    explicacio: |-
+      A partir de l'any de referència 2021 es va ampliar la cobertura a l'educació i les activitats sanitàries i de serveis socials dins de l'àmbit empresarial. No s'ha de repetir l'exclusió històrica d'aquestes activitats com si fos permanent.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estadística estructural de la construcció
+    enunciat: |-
+      Quina afirmació sobre l'estadística estructural de la construcció de l'INE és correcta?
+    opcions:
+      - |-
+        Des del 2024 es basa en la unitat legal i manté la sèrie anterior.
+      - |-
+        Des del 2021 inclou l'educació i les activitats sanitàries.
+      - |-
+        Des del 2024 usa l'empresa estadística i limita la comparabilitat.
+      - |-
+        Des del 2024 suma les facturacions de contractistes com a VAB.
+    correcta: C
+    explicacio: |-
+      Des de l'any de referència 2024, l'Estadística estructural d'empreses del sector construcció substitueix l'Enquesta sobre l'estructura de la indústria de la construcció. Incorpora l'enfocament d'empresa estadística i limita la comparabilitat directa amb la sèrie anterior.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ruptura del DIRCE
+    enunciat: |-
+      Què cal tenir en compte en comparar el nombre d'empreses del DIRCE a l'1 de gener de 2022 i de 2023?
+    opcions:
+      - |-
+        Una ruptura per la nova delimitació d'unitats econòmicament actives.
+      - |-
+        Que el 2023 el DIRCE va deixar de ser el marc de mostreig.
+      - |-
+        Que el 2023 es van excloure les empreses sense assalariats.
+      - |-
+        Que el 2023 es va passar a comptar establiments en lloc d'empreses.
+    correcta: A
+    explicacio: |-
+      La introducció de la nova delimitació d'unitats econòmicament actives en els resultats referits a l'1 de gener de 2023 provoca una ruptura de sèrie. Els canvis de criteri s'han de considerar abans de comparar.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Delimitació d'empreses complexes
+    enunciat: |-
+      Per què es delimiten empreses estadístiques en organitzacions complexes, en lloc d'usar directament les unitats legals?
+    opcions:
+      - |-
+        Perquè les unitats legals no tenen identificador fiscal.
+      - |-
+        Perquè així augmenta el nombre d'empreses comptades.
+      - |-
+        Perquè la llei obliga a consolidar els comptes fiscals.
+      - |-
+        Perquè les reorganitzacions jurídiques no alterin les dades.
+    correcta: D
+    explicacio: |-
+      Analitzar l'organització i les relacions entre unitats legals permet representar millor l'activitat econòmica i evitar que les reorganitzacions jurídiques alterin artificialment les magnituds. Diverses societats poden formar una única empresa estadística.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Unitats de l'Enquesta industrial de productes
+    enunciat: |-
+      Quina característica diferencia l'Enquesta industrial de productes de les estadístiques estructurals?
+    opcions:
+      - |-
+        Selecciona les empreses per la seva activitat principal industrial.
+      - |-
+        Recull la producció d'establiments industrials d'empreses no industrials.
+      - |-
+        Només recull quantitats físiques, sense cap valor monetari.
+      - |-
+        Mesura el valor afegit generat per cada producte industrial.
+    correcta: B
+    explicacio: |-
+      La informació es refereix a la producció dels establiments industrials, i les unitats legals informants poden tenir una activitat principal industrial o no industrial. Les estadístiques estructurals, en canvi, seleccionen les empreses segons l'activitat principal. L'enquesta recull valors i quantitats de la producció venuda.
+    referencia: |-
+      Productes industrials
+    revisio: revisada
+
+  - id: E46-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Nova PRODCOM
+    enunciat: |-
+      Què cal fer abans de comparar les dades de productes industrials de 2025 amb les d'anys anteriors?
+    opcions:
+      - |-
+        Res, perquè la llista PRODCOM no es revisa.
+      - |-
+        Convertir tots els valors en quantitats físiques.
+      - |-
+        Revisar correspondències i ruptures de la nova PRODCOM.
+      - |-
+        Sumar les quantitats de les rúbriques dividides.
+    correcta: C
+    explicacio: |-
+      A partir de les dades de 2025, la difusió incorpora la nova PRODCOM vinculada a la revisió de les classificacions d'activitats. Les revisions poden crear, eliminar o dividir rúbriques; cal revisar les correspondències i les ruptures. Tampoc es poden sumar quantitats en unitats diferents.
+    referencia: |-
+      Productes industrials
+    revisio: revisada
+
+  - id: E46-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Secret estadístic
+    enunciat: |-
+      En una taula de productes industrials, una casella apareix com a confidencial. Què significa?
+    opcions:
+      - |-
+        Que no es publica per secret estadístic, no que sigui zero.
+      - |-
+        Que no hi ha hagut producció d'aquell producte.
+      - |-
+        Que la dada és provisional i es revisarà més endavant.
+      - |-
+        Que la producció és inferior a un llindar mínim fixat.
+    correcta: A
+    explicacio: |-
+      En productes fabricats per molt poques empreses, algunes dades no es publiquen per evitar revelar informació individual. Una dada confidencial no equival a una producció nul·la.
+    referencia: |-
+      Productes industrials
+    revisio: revisada
+
+  - id: E46-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Denominador de les taxes demogràfiques
+    enunciat: |-
+      Quin denominador utilitzen les taxes de naixement i de mort de la demografia empresarial?
+    opcions:
+      - |-
+        L'estoc d'empreses del directori a l'1 de gener.
+      - |-
+        Les empreses nascudes durant l'any anterior.
+      - |-
+        La població en edat de treballar del territori.
+      - |-
+        Les empreses actives durant l'any de referència.
+    correcta: D
+    explicacio: |-
+      $T_N=N_t/E_t$ i $T_D=D_t/E_t$, on $E_t$ són les empreses actives durant l'any. No és l'estoc a l'1 de gener; la cohort de naixements és el denominador de la supervivència, no de la natalitat.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dimensió mitjana
+    enunciat: |-
+      Un sector té 75 empreses, 90 establiments i 450 persones ocupades. Quina és la dimensió mitjana de les empreses?
+    opcions:
+      - |-
+        $0{,}17$ ocupats.
+      - |-
+        5 ocupats.
+      - |-
+        6 ocupats.
+      - |-
+        $1{,}2$ ocupats.
+    correcta: C
+    explicacio: |-
+      Dimensió mitjana: $450/75=6$ ocupats per empresa. 5 és per establiment, $0{,}17$ inverteix el quocient, i $1{,}2$ són establiments per empresa.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Taxa de naixement
+    enunciat: |-
+      Durant un any hi ha 15.000 empreses actives, 1.200 naixements i 900 morts. Quina és la taxa de naixement?
+    opcions:
+      - |-
+        8%.
+      - |-
+        6%.
+      - |-
+        2%.
+      - |-
+        14%.
+    correcta: A
+    explicacio: |-
+      $T_N=1.200/15.000=8\%$. 6% és la taxa de mort, 2% la diferència entre totes dues, i 14% la seva suma.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Càlcul del valor unitari
+    enunciat: |-
+      Una indústria ven 2.500 tones d'un producte per 1.750.000 euros. Quin és el valor unitari?
+    opcions:
+      - |-
+        $0{,}0014$ euros per tona.
+      - |-
+        7.000 euros per tona.
+      - |-
+        70 euros per tona.
+      - |-
+        700 euros per tona.
+    correcta: D
+    explicacio: |-
+      $1.750.000/2.500=700$ euros per tona. $0{,}0014$ inverteix el quocient, i 70 i 7.000 desplacen la coma.
+    referencia: |-
+      Productes industrials
+    revisio: revisada
+
+  - id: E46-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Càlcul de l'EBE
+    enunciat: |-
+      Una empresa té un VAB a cost dels factors de 800.000 euros, despeses de personal de 560.000, amortitzacions de 90.000 i despeses financeres de 30.000. Quin és l'excedent brut d'explotació?
+    opcions:
+      - |-
+        120.000 euros.
+      - |-
+        240.000 euros.
+      - |-
+        150.000 euros.
+      - |-
+        210.000 euros.
+    correcta: B
+    explicacio: |-
+      $EBE=800.000-560.000=240.000$ euros. L'EBE encara no descompta les amortitzacions ni les despeses financeres: 150.000 i 210.000 en resten una, i 120.000 totes dues.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Marge comercial amb existències
+    enunciat: |-
+      Una botiga compra mercaderies per 400.000 euros i les seves existències de mercaderies augmenten en 50.000. Ven per 500.000 euros i consumeix altres béns i serveis per 40.000. Sense altres ajustos, quin és el seu VAB?
+    opcions:
+      - |-
+        110.000 euros.
+      - |-
+        60.000 euros.
+      - |-
+        150.000 euros.
+      - |-
+        460.000 euros.
+    correcta: A
+    explicacio: |-
+      Les mercaderies venudes són $400.000-50.000=350.000$; el marge comercial, $500.000-350.000=150.000$; i el VAB, $150.000-40.000=110.000$. 60.000 ignora l'augment d'existències, 150.000 és el marge, i 460.000 parteix de la facturació.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Supervivència d'una cohort
+    enunciat: |-
+      El 2020 neixen 400 empreses. Continuen actives 340 el 2021, 288 el 2022 i 252 el 2023. Quina és la taxa de supervivència a tres anys?
+    opcions:
+      - |-
+        $74{,}1\%$.
+      - |-
+        $87{,}5\%$.
+      - |-
+        63%.
+      - |-
+        37%.
+    correcta: C
+    explicacio: |-
+      $S_3=252/400=63\%$: el denominador és la cohort inicial. $74{,}1\%$ divideix per les supervivents al primer any, $87{,}5\%$ és la retenció de l'últim any, i 37% és la part de la cohort que ha desaparegut.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Productivitat aparent
+    enunciat: |-
+      Una empresa té un VAB de 2,4 milions i un volum de negoci de 6 milions. Ocupa 40 persones (30 assalariades i 10 no assalariades), equivalents a 35 a temps complet. Quina és la productivitat aparent del treball?
+    opcions:
+      - |-
+        80.000 euros per ocupat.
+      - |-
+        68.571 euros per ocupat.
+      - |-
+        150.000 euros per ocupat.
+      - |-
+        60.000 euros per ocupat.
+    correcta: D
+    explicacio: |-
+      Productivitat aparent: $2.400.000/40=60.000$ euros per ocupat. 80.000 divideix només pels assalariats, 68.571 pels equivalents a temps complet, i 150.000 usa el volum de negoci en lloc del VAB.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Cost mitjà de personal
+    enunciat: |-
+      Una empresa paga 800.000 euros en salaris i 250.000 en cotitzacions socials a càrrec seu. Té 30 persones ocupades, de les quals 25 són assalariades, equivalents a 21 a temps complet. Quin és el cost mitjà de personal?
+    opcions:
+      - |-
+        35.000 euros.
+      - |-
+        42.000 euros.
+      - |-
+        50.000 euros.
+      - |-
+        32.000 euros.
+    correcta: B
+    explicacio: |-
+      Les despeses de personal inclouen salaris i cotitzacions: $1.050.000/25=42.000$ euros per assalariat. 35.000 divideix per tots els ocupats, 50.000 pels equivalents a temps complet, i 32.000 només compta els salaris.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Natalitat sobre actives durant l'any
+    enunciat: |-
+      A l'1 de gener hi ha 10.000 empreses. Durant l'any neixen 900 empreses i en moren 700; totes les existents i les nascudes han estat actives en algun moment. Quina és la taxa de naixement sobre les empreses actives durant l'any?
+    opcions:
+      - |-
+        $8{,}26\%$.
+      - |-
+        9%.
+      - |-
+        $8{,}82\%$.
+      - |-
+        2%.
+    correcta: A
+    explicacio: |-
+      Les actives durant l'any són $10.000+900=10.900$, i $900/10.900\approx8{,}26\%$. 9% divideix per l'estoc inicial, $8{,}82\%$ per l'estoc final (10.200), i 2% és el creixement net.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Volum de negoci i preus
+    enunciat: |-
+      El volum de negoci d'una empresa passa de 2,00 a 2,16 milions d'euros, i els seus preus de venda pugen un 8%. Quina és la variació de les quantitats venudes?
+    opcions:
+      - |-
+        8%.
+      - |-
+        16%.
+      - |-
+        0%.
+      - |-
+        $-8\%$.
+    correcta: C
+    explicacio: |-
+      El volum de negoci creix un 8%, igual que els preus: $1{,}08/1{,}08-1=0\%$. El creixement a preus corrents pot reflectir només inflació, sense més quantitats venudes.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Valor unitari i composició
+    enunciat: |-
+      Una fàbrica ven el model A a 60 euros i el B a 120, els dos anys amb els mateixos preus. Ven 800 A i 200 B el primer any, i 500 A i 500 B el segon. Què passa amb el valor unitari mitjà?
+    opcions:
+      - |-
+        Puja un 25% i els preus també pugen un 25%.
+      - |-
+        No canvia, perquè els preus són els mateixos.
+      - |-
+        Puja un 25%, i els preus pugen un 20%.
+      - |-
+        Puja un 25% sense cap canvi de preus.
+    correcta: D
+    explicacio: |-
+      Valor unitari: $72.000/1.000=72$ i $90.000/1.000=90$, un $+25\%$. Els preus no canvien: l'augment s'explica per la composició (més models cars). Un augment del valor unitari no demostra una pujada de preus.
+    referencia: |-
+      Productes industrials
+    revisio: revisada
+
+  - id: E46-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Subcontractació en la construcció
+    enunciat: |-
+      Un contractista factura 1.000 per una obra, en subcontracta 400 i consumeix altres inputs per 300. El subcontractista factura els 400 i consumeix inputs per 100. Quin VAB genera el conjunt?
+    opcions:
+      - |-
+        1.400.
+      - |-
+        600.
+      - |-
+        1.000.
+      - |-
+        300.
+    correcta: B
+    explicacio: |-
+      Contractista: $1.000-400-300=300$. Subcontractista: $400-100=300$. VAB conjunt: 600. Sumar les facturacions (1.400) compta dues vegades la part subcontractada, i 1.000 és la facturació del contractista.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Activitat principal i aproximacions
+    enunciat: |-
+      Una empresa fabrica i també revèn mercaderies. Fabricació: VAB 300, volum de negoci 500 i 20 ocupats. Comerç: VAB 200, volum de negoci 900 i 30 ocupats. Quina és la seva activitat principal?
+    opcions:
+      - |-
+        Fabricació; la facturació i l'ocupació apuntarien al comerç.
+      - |-
+        Comerç, perquè té més facturació i més ocupació.
+      - |-
+        Comerç, perquè genera més valor afegit.
+      - |-
+        Fabricació, i qualsevol aproximació donaria el mateix.
+    correcta: A
+    explicacio: |-
+      L'activitat principal és la que aporta més valor afegit: la fabricació (300 davant de 200). Les aproximacions per volum de negoci o per ocupació, útils quan no hi ha VAB, aquí classificarien l'empresa al comerç.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Producció fabricada i venuda
+    enunciat: |-
+      Una fàbrica produeix 12.000 unitats i en ven 10.000 per 1.500.000 euros; la resta queda en existències. Quin és el valor unitari de les vendes i quin valor tindria la producció fabricada a aquest valor unitari?
+    opcions:
+      - |-
+        125 euros i 1.500.000 euros.
+      - |-
+        150 euros i 1.500.000 euros.
+      - |-
+        150 euros i 1.800.000 euros.
+      - |-
+        125 euros i 1.800.000 euros.
+    correcta: C
+    explicacio: |-
+      Valor unitari: $1.500.000/10.000=150$ euros. Producció fabricada: $12.000\cdot150=1.800.000$ euros. 125 divideix les vendes per la producció fabricada, i 1.500.000 confon producció venuda i fabricada.
+    referencia: |-
+      Productes industrials
+    revisio: revisada
+
+  - id: E46-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Falsos naixements i reactivacions
+    enunciat: |-
+      Durant un any hi ha 20.000 empreses actives. Es registren 1.600 altes, de les quals 300 provenen de fusions sense activitat nova, i 1.200 baixes, de les quals 200 són interrupcions temporals que es reactiven. Quines són les taxes de naixement, de mort i de creixement net?
+    opcions:
+      - |-
+        8%, 6% i 2%.
+      - |-
+        $6{,}5\%$, 6% i $0{,}5\%$.
+      - |-
+        8%, 5% i 3%.
+      - |-
+        $6{,}5\%$, 5% i $1{,}5\%$.
+    correcta: D
+    explicacio: |-
+      Naixements reals: $1.600-300=1.300$ ($6{,}5\%$). Morts reals: $1.200-200=1.000$ (5%). Net: $1{,}5\%$. La primera opció no corregeix res, la segona només els naixements i la tercera només les morts.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Productivitat i facturació
+    enunciat: |-
+      Un sector comercial factura 5 milions, té un VAB de 0,8 milions i 20 ocupats. Un sector industrial factura 3 milions, té un VAB d'1,2 milions i 20 ocupats. Quin té més productivitat aparent del treball?
+    opcions:
+      - |-
+        El comerç, amb 250.000 € per ocupat davant de 150.000.
+      - |-
+        La indústria, amb 60.000 € per ocupat davant de 40.000.
+      - |-
+        La indústria, amb 150.000 € per ocupat davant de 40.000.
+      - |-
+        Tots dos igual, perquè tenen els mateixos ocupats.
+    correcta: B
+    explicacio: |-
+      Productivitat aparent = VAB/ocupats: indústria $1.200.000/20=60.000$ i comerç $800.000/20=40.000$. La primera opció usa la facturació, que en el comerç inclou les mercaderies revenudes, i la tercera barreja facturació i VAB.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mitjana i mediana de la dimensió
+    enunciat: |-
+      Un sector té 1.000 empreses: 800 sense assalariats (1 ocupat cadascuna), 190 amb 10 ocupats i 10 amb 200 ocupats. Quines són la dimensió mitjana i la dimensió de l'empresa mediana?
+    opcions:
+      - |-
+        $4{,}7$ i $4{,}7$ ocupats.
+      - |-
+        1 i $4{,}7$ ocupats.
+      - |-
+        $4{,}7$ i 1 ocupat.
+      - |-
+        $19{,}5$ i 10 ocupats.
+    correcta: C
+    explicacio: |-
+      Ocupats: $800+1.900+2.000=4.700$, i la mitjana és $4{,}7$. L'empresa mediana té 1 ocupat, perquè el 80% de les empreses en tenen un. $19{,}5$ exclou les empreses sense assalariats. Les mitjanes s'han d'interpretar amb prudència.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      VAB a partir de l'EBE
+    enunciat: |-
+      Una empresa té un excedent brut d'explotació de 180.000 euros, despeses de personal de 420.000 i 15 persones ocupades. Quins són el VAB a cost dels factors i la productivitat aparent?
+    opcions:
+      - |-
+        600.000 i 40.000 euros per ocupat.
+      - |-
+        240.000 i 16.000 euros per ocupat.
+      - |-
+        600.000 i 28.000 euros per ocupat.
+      - |-
+        420.000 i 28.000 euros per ocupat.
+    correcta: A
+    explicacio: |-
+      $VAB=EBE+\text{despeses de personal}=600.000$, i la productivitat és $600.000/15=40.000$ euros per ocupat. 240.000 resta en lloc de sumar, i 28.000 divideix les despeses de personal pels ocupats.
+    referencia: |-
+      Indústria, construcció, comerç i serveis
+    revisio: revisada
+
+  - id: E46-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Supervivència de dues cohorts
+    enunciat: |-
+      El 2019 neixen 300 empreses i 195 sobreviuen tres anys després; el 2020 en neixen 200 i en sobreviuen 110. Quina és la taxa de supervivència a tres anys de les dues cohorts conjuntament?
+    opcions:
+      - |-
+        60%.
+      - |-
+        39%.
+      - |-
+        65%.
+      - |-
+        61%.
+    correcta: D
+    explicacio: |-
+      $(195+110)/(300+200)=305/500=61\%$. 60% fa la mitjana simple de les taxes (65% i 55%), sense ponderar per la mida de cada cohort; 65% només mira la cohort del 2019, i 39% és la part que desapareix.
+    referencia: |-
+      Directoris, establiments i demografia empresarial
+    revisio: revisada
+
+  - id: E46-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Preus i composició en el valor unitari
+    enunciat: |-
+      El model A passa de 60 a 63 euros i el B de 120 a 126. Les vendes passen de 800 A i 200 B a 500 A i 500 B. El valor unitari mitjà passa de 72 a $94{,}5$ euros ($+31{,}25\%$). Quina part s'explica pels preus?
+    opcions:
+      - |-
+        Tot el $31{,}25\%$ és pujada de preus.
+      - |-
+        Els preus pugen un 5%; la resta és composició.
+      - |-
+        Els preus pugen un 25%; la resta és composició.
+      - |-
+        Cap, perquè els preus es mantenen estables.
+    correcta: B
+    explicacio: |-
+      Els dos models pugen un 5%. Amb els preus inicials, la nova composició donaria un valor unitari de 90 (+25%); $1{,}05\cdot1{,}25=1{,}3125$. Per tant, 5% és preu i el 25% és efecte composició.
+    referencia: |-
+      Productes industrials
+    revisio: revisada

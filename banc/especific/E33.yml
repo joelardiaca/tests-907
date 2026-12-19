@@ -7,7 +7,7 @@ titol: |-
 preguntes:
   - id: E33-001
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Resultats potencials
@@ -31,7 +31,7 @@ preguntes:
       \[ \tau_i=Y_i(1)-Y_i(0) \]
 
       no és directament observable.
-    revisio: pendent
+    revisio: revisada
 
   - id: E33-002
     tipus: teorica
@@ -57,7 +57,7 @@ preguntes:
       L'assignació aleatòria fa comparables els grups en expectativa, tant en característiques observades com no observades. Poden existir desequilibris per atzar en una mostra concreta.
 
       No garanteix compliment del tractament ni representativitat de la població.
-    revisio: pendent
+    revisio: revisada
 
   - id: E33-003
     tipus: teorica
@@ -83,7 +83,7 @@ preguntes:
       El control proporciona la condició de comparació: pot rebre el servei habitual, cap intervenció addicional o una alternativa. L'efecte estimat és relatiu a aquesta condició.
 
       No permet observar el contrafactual individual de cada persona tractada.
-    revisio: pendent
+    revisio: revisada
 
   - id: E33-004
     tipus: teorica
@@ -109,7 +109,7 @@ preguntes:
       Un factor de confusió influeix tant en la recepció del tractament com en el resultat. Per exemple, la motivació pot afavorir participar en un curs i trobar feina.
 
       Una comparació entre participants i no participants pot atribuir al curs diferències que ja existien.
-    revisio: pendent
+    revisio: revisada
 
   - id: E33-005
     tipus: teorica
@@ -135,11 +135,11 @@ preguntes:
       La validesa interna es refereix a la possibilitat d'atribuir les diferències a la intervenció. La validesa externa tracta la generalització a altres poblacions, contextos, moments o formes d'implementació.
 
       Una bona identificació causal dins de l'estudi no garanteix aquesta generalització.
-    revisio: pendent
+    revisio: revisada
 
   - id: E33-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Estimació de l'efecte causal
@@ -167,7 +167,7 @@ preguntes:
       és a dir, 10 punts percentuals.
 
       L'augment relatiu respecte del control és del 20%, però aquesta no és la unitat demanada.
-    revisio: pendent
+    revisio: revisada
 
   - id: E33-007
     tipus: practica
@@ -195,11 +195,11 @@ preguntes:
       L'efecte per intenció de tractar compara els grups d'assignació originals, independentment de si les persones accepten el curs.
 
       Comparar només els qui l'accepten pot reintroduir selecció per motivació o altres característiques. L'ITT estima l'efecte d'oferir el curs.
-    revisio: pendent
+    revisio: revisada
 
   - id: E33-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Pèrdua de seguiment
@@ -223,7 +223,7 @@ preguntes:
       La pèrdua selectiva de resultats pot alterar la comparabilitat creada per l'aleatorització. Si el seguiment depèn del grup i del resultat, comparar només casos complets pot produir biaix.
 
       Augmentar la mostra no elimina automàticament aquest problema.
-    revisio: pendent
+    revisio: revisada
 
   - id: E33-009
     tipus: practica
@@ -251,7 +251,7 @@ preguntes:
       L'escola és la unitat d'assignació. Els alumnes d'una mateixa escola comparteixen tractament i context, i els seus resultats poden estar correlacionats.
 
       La inferència ha de respectar aquesta estructura, mitjançant una anàlisi adequada per conglomerats.
-    revisio: pendent
+    revisio: revisada
 
   - id: E33-010
     tipus: practica
@@ -279,4 +279,1002 @@ preguntes:
       L'efecte pot variar segons la població, el territori i la implementació. La selecció de voluntaris pot limitar la generalització sense invalidar necessàriament la comparació causal dins del pilot.
 
       L'aleatorització i la significació estadística no garanteixen que l'efecte es mantingui quan el programa s'aplica a gran escala.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E33-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Efecte causal individual
+    enunciat: |-
+      En el marc dels resultats potencials, com es defineix l'efecte causal individual?
+    opcions:
+      - |-
+        Com la diferència entre la mitjana dels tractats i la dels controls.
+      - |-
+        Com la correlació entre el tractament i el resultat observat.
+      - |-
+        Com el resultat observat menys la mitjana de la població.
+      - |-
+        Com la diferència entre els dos resultats potencials de la unitat.
+    correcta: D
+    explicacio: |-
+      L'efecte causal individual és $\tau_i=Y_i(1)-Y_i(0)$, la diferència entre el resultat si la unitat rep el tractament i el resultat si no el rep. La diferència de mitjanes entre grups és un estimador d'un efecte mitjà.
+    referencia: |-
+      Resultats potencials i efecte causal
+    revisio: revisada
+
+  - id: E33-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Efecte mitjà del tractament
+    enunciat: |-
+      Com es defineix l'efecte mitjà del tractament (ATE)?
+    opcions:
+      - |-
+        $E[Y(1)]$, el resultat mitjà del grup de tractament.
+      - |-
+        $E[Y(1)-Y(0)]$, la mitjana dels efectes individuals.
+      - |-
+        $Y_i(1)-Y_i(0)$ per a una unitat concreta de la mostra.
+      - |-
+        $P(D=1)$, la proporció d'unitats que reben el tractament.
+    correcta: B
+    explicacio: |-
+      L'ATE és $E[Y(1)-Y(0)]$: la mitjana dels efectes individuals. Com que per a cada unitat només s'observa un dels dos resultats, habitualment s'estimen efectes mitjans en lloc d'individuals.
+    referencia: |-
+      Resultats potencials i efecte causal
+    revisio: revisada
+
+  - id: E33-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Associació i causalitat
+    enunciat: |-
+      Els participants en un programa tenen millors resultats que els no participants. Per què això no demostra que el programa sigui la causa?
+    opcions:
+      - |-
+        Perquè els grups poden diferir per altres motius.
+      - |-
+        Perquè la diferència sempre és deguda a l'atzar.
+      - |-
+        Perquè els programes públics no tenen efectes.
+      - |-
+        Perquè caldria que tots els participants milloressin.
+    correcta: A
+    explicacio: |-
+      Una associació entre tractament i resultat no implica causalitat: els grups poden diferir per altres motius, com la motivació. Per això cal una comparació que aproximi el contrafactual, com un experiment aleatoritzat.
+    referencia: |-
+      Resultats potencials i efecte causal
+    revisio: revisada
+
+  - id: E33-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Grup de tractament
+    enunciat: |-
+      En un experiment controlat aleatoritzat, què rep el grup de tractament?
+    opcions:
+      - |-
+        Una intervenció escollida per cada participant.
+      - |-
+        El servei habitual, sense canvis.
+      - |-
+        La intervenció que s'estudia.
+      - |-
+        Cap intervenció, per definició.
+    correcta: C
+    explicacio: |-
+      El grup de tractament rep la intervenció estudiada. El de control proporciona la comparació: pot rebre el servei habitual, cap intervenció addicional o una alternativa.
+    referencia: |-
+      Assignació aleatòria, tractament i control
+    revisio: revisada
+
+  - id: E33-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Assignació i selecció aleatòries
+    enunciat: |-
+      Quina diferència hi ha entre l'assignació aleatòria del tractament i la selecció aleatòria de la mostra?
+    opcions:
+      - |-
+        Cap: són dos noms d'un mateix procediment de mostreig.
+      - |-
+        L'assignació busca causalitat; la selecció, representativitat.
+      - |-
+        L'assignació garanteix la representativitat de la població.
+      - |-
+        La selecció és la que fa comparables els grups de l'experiment.
+    correcta: B
+    explicacio: |-
+      L'assignació aleatòria del tractament afavoreix la identificació causal; la selecció aleatòria de la mostra afavoreix la representativitat poblacional. Un experiment pot tenir bona validesa interna sense ser representatiu.
+    referencia: |-
+      Assignació aleatòria, tractament i control
+    revisio: revisada
+
+  - id: E33-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Heterogeneïtat d'efectes
+    enunciat: |-
+      Un experiment estima un efecte mitjà positiu d'un programa. Quina conclusió és correcta?
+    opcions:
+      - |-
+        Hi pot haver persones que no se'n beneficiïn.
+      - |-
+        Totes les persones tractades se n'han beneficiat.
+      - |-
+        L'efecte és el mateix per a totes les persones.
+      - |-
+        Cap persona no ha empitjorat a causa del programa.
+    correcta: A
+    explicacio: |-
+      Un efecte mitjà positiu no implica que totes les persones se'n beneficiïn: hi pot haver heterogeneïtat d'efectes, amb unitats que milloren molt, poc, gens o que empitjoren.
+    referencia: |-
+      Resultats potencials i efecte causal
+    revisio: revisada
+
+  - id: E33-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Absència d'interferència
+    enunciat: |-
+      Què exigeix el supòsit d'absència d'interferència?
+    opcions:
+      - |-
+        Que totes les unitats compleixin el tractament que tenen assignat.
+      - |-
+        Que no hi hagi factors de confusió entre els dos grups comparats.
+      - |-
+        Que el resultat de cada unitat no depengui del tractament d'altres.
+      - |-
+        Que el resultat es mesuri de la mateixa manera en tots dos grups.
+    correcta: C
+    explicacio: |-
+      L'absència d'interferència suposa que el resultat d'una unitat no depèn del tractament assignat a les altres. Si hi ha contagis o efectes indirectes, cal adaptar el disseny i l'anàlisi, per exemple assignant per grups.
+    referencia: |-
+      Resultats potencials i efecte causal
+    revisio: revisada
+
+  - id: E33-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Aleatorització per blocs
+    enunciat: |-
+      Què aporta l'aleatorització per blocs?
+    opcions:
+      - |-
+        Elimina la necessitat d'un grup de control.
+      - |-
+        Garanteix la representativitat de la població.
+      - |-
+        Permet escollir quines unitats reben el tractament.
+      - |-
+        Pot millorar l'equilibri i la precisió de l'estimació.
+    correcta: D
+    explicacio: |-
+      L'aleatorització per blocs assigna el tractament dins de grups definits per característiques prèvies rellevants. Pot millorar l'equilibri i la precisió, però no substitueix el control ni garanteix la representativitat.
+    referencia: |-
+      Assignació aleatòria, tractament i control
+    revisio: revisada
+
+  - id: E33-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dissenys factorials
+    enunciat: |-
+      Què permet un disseny experimental factorial?
+    opcions:
+      - |-
+        Assignar el tractament per conglomerats, com escoles.
+      - |-
+        Estudiar diverses intervencions i les seves interaccions.
+      - |-
+        Evitar qualsevol pèrdua de seguiment dels participants.
+      - |-
+        Estimar l'efecte sense necessitat de cap grup de comparació.
+    correcta: B
+    explicacio: |-
+      Els dissenys factorials combinen intervencions (per exemple, recordatori i incentiu en quatre braços) i permeten estudiar els seus efectes i interaccions.
+    referencia: |-
+      Assignació aleatòria, tractament i control
+    revisio: revisada
+
+  - id: E33-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ajust per covariables
+    enunciat: |-
+      En l'anàlisi d'un experiment, per quines variables és adequat ajustar?
+    opcions:
+      - |-
+        Per totes les variables disponibles, mesurades quan sigui.
+      - |-
+        Per variables afectades pel tractament, per aïllar-ne l'efecte.
+      - |-
+        Per variables prèvies, que poden millorar la precisió.
+      - |-
+        Per cap: ajustar sempre esbiaixa un experiment.
+    correcta: C
+    explicacio: |-
+      Ajustar per variables prèvies a l'assignació pot millorar la precisió. Ajustar indiscriminadament per variables afectades pel tractament pot distorsionar l'efecte que es vol estimar.
+    referencia: |-
+      Factors de confusió i validesa interna i externa
+    revisio: revisada
+
+  - id: E33-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contaminació
+    enunciat: |-
+      Què és la contaminació en un experiment?
+    opcions:
+      - |-
+        Que el control rebi components de la intervenció.
+      - |-
+        Que una part dels tractats no tingui resultat final.
+      - |-
+        Que el resultat es mesuri diferent segons el grup.
+      - |-
+        Que la mostra no representi la població objectiu.
+    correcta: A
+    explicacio: |-
+      Hi ha contaminació quan el grup de control rep components de la intervenció o és afectat pels tractats. És una amenaça a la validesa interna, com l'atrició o la mesura diferencial.
+    referencia: |-
+      Factors de confusió i validesa interna i externa
+    revisio: revisada
+
+  - id: E33-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Preespecificació i multiplicitat
+    enunciat: |-
+      Per què es recomana preespecificar les hipòtesis i els resultats principals d'una avaluació?
+    opcions:
+      - |-
+        Per garantir que el resultat sigui estadísticament significatiu.
+      - |-
+        Per evitar haver de calcular la potència de l'estudi.
+      - |-
+        Per poder afegir subgrups segons els resultats obtinguts.
+      - |-
+        Per limitar la selecció d'anàlisis segons els resultats.
+    correcta: D
+    explicacio: |-
+      Preespecificar hipòtesis i resultats limita la selecció d'anàlisis segons els resultats obtinguts. Si es contrasten molts resultats o subgrups, a més, cal considerar la multiplicitat.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comparació abans–després
+    enunciat: |-
+      Per què una comparació abans–després d'una política no n'identifica l'efecte per si sola?
+    opcions:
+      - |-
+        Perquè les dades anteriors sempre tenen més error.
+      - |-
+        Perquè no separa la política d'altres canvis temporals.
+      - |-
+        Perquè compara unitats diferents en cada moment.
+      - |-
+        Perquè exigeix un llindar d'accés a la política.
+    correcta: B
+    explicacio: |-
+      Una simple comparació abans–després no separa l'efecte de la política dels altres canvis temporals. Els dissenys de diferències en diferències afegeixen un grup de comparació, amb el supòsit de tendències paral·leles.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Consistència i versions del tractament
+    enunciat: |-
+      «Fer un curs» inclou programes molt diferents segons el centre. Quin supòsit queda compromès principalment?
+    opcions:
+      - |-
+        L'absència d'interferència entre unitats.
+      - |-
+        La independència entre assignació i resultats potencials.
+      - |-
+        La consistència, amb un tractament ben definit.
+      - |-
+        La representativitat de la mostra.
+    correcta: C
+    explicacio: |-
+      La consistència vincula el resultat observat amb el resultat potencial de la condició rebuda. Si el tractament té versions molt diferents, no hi ha necessàriament un únic tractament comparable. L'absència d'interferència es refereix als efectes sobre altres unitats.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Discontinuïtat en la regressió
+    enunciat: |-
+      Quin efecte identifica un disseny de discontinuïtat en la regressió?
+    opcions:
+      - |-
+        Un efecte local per a les unitats properes al llindar.
+      - |-
+        L'efecte mitjà per a tota la població elegible.
+      - |-
+        L'efecte entre els qui compleixen l'oferta aleatòria.
+      - |-
+        La diferència de tendències entre dos grups.
+    correcta: A
+    explicacio: |-
+      La discontinuïtat en la regressió compara unitats just a banda i banda d'un llindar d'accés i identifica un efecte local. La diferència de tendències és la lògica de diferències en diferències.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Diferències en diferències
+    enunciat: |-
+      Quin supòsit requereix un disseny de diferències en diferències?
+    opcions:
+      - |-
+        Que els dos grups tinguin el mateix nivell abans de la política.
+      - |-
+        Que l'assignació depengui d'un llindar observable.
+      - |-
+        Que hi hagi una variable que afecti només el tractament.
+      - |-
+        Que sense la política els dos grups seguissin tendències paral·leles.
+    correcta: D
+    explicacio: |-
+      Diferències en diferències compara canvis temporals i requereix tendències paral·leles: sense la política, els dos grups haurien evolucionat igual. No cal que tinguin el mateix nivell inicial. El llindar és propi de la discontinuïtat, i la variable que afecta només el tractament, dels instruments.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efecte entre complidors
+    enunciat: |-
+      L'estimador de Wald divideix l'ITT per la diferència de taxes de participació entre grups. A qui es refereix l'efecte estimat?
+    opcions:
+      - |-
+        A tota la població objectiu a qui s'adreça el programa.
+      - |-
+        Als qui participen quan se'ls ofereix el programa.
+      - |-
+        A totes les persones assignades al grup d'oferta.
+      - |-
+        Als qui no participarien en cap cas, amb oferta o sense.
+    correcta: B
+    explicacio: |-
+      L'assignació actua com a variable instrumental: el resultat és un efecte local, per a qui participa quan se li ofereix (els complidors), no necessàriament per a tota la població. L'efecte de l'oferta sobre tots els assignats és l'ITT.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Comparació segons el tractament rebut
+    enunciat: |-
+      En un experiment amb incompliment, per què és problemàtic comparar els qui reben efectivament el tractament amb els qui no el reben?
+    opcions:
+      - |-
+        Perquè redueix la mostra i, per tant, només la potència.
+      - |-
+        Perquè sempre infravalora l'efecte del tractament.
+      - |-
+        Perquè pot reintroduir biaix de selecció.
+      - |-
+        Perquè impedeix calcular l'efecte per intenció de tractar.
+    correcta: C
+    explicacio: |-
+      Rebre el tractament depèn de decisions que poden estar relacionades amb el resultat. Comparar segons el tractament rebut trenca la comparabilitat que proporcionava l'assignació i pot reintroduir biaix de selecció, en qualsevol sentit.
+    referencia: |-
+      Assignació aleatòria, tractament i control
+    revisio: revisada
+
+  - id: E33-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Braços i precisió
+    enunciat: |-
+      Amb una mostra total fixa, es passa d'un experiment de dos braços a un de quatre. Quina conseqüència és esperable?
+    opcions:
+      - |-
+        Comparacions concretes menys precises, sobretot les interaccions.
+      - |-
+        Més potència per a totes les comparacions.
+      - |-
+        La mateixa precisió per a cada comparació entre dos braços.
+      - |-
+        Detectar interaccions petites amb la mateixa mostra que efectes grans.
+    correcta: A
+    explicacio: |-
+      Amb una mostra total fixa, dividir-la entre més braços pot reduir la precisió de comparacions concretes. Detectar interaccions petites acostuma a requerir més mostra que detectar efectes principals grans. Amb variàncies i costos iguals, el repartiment equilibrat entre dos grups minimitza la variància de la diferència.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Decisió pública i evidència
+    enunciat: |-
+      Un experiment troba un efecte estadísticament significatiu d'un programa. Què més s'ha de valorar per decidir si s'implanta?
+    opcions:
+      - |-
+        Res més: la significació estadística ja justifica la implantació.
+      - |-
+        Només el valor $p$: com més petit sigui, millor és el programa.
+      - |-
+        Només si la mostra era representativa de tota la població.
+      - |-
+        La magnitud de l'efecte, els costos, l'equitat i l'escalabilitat.
+    correcta: D
+    explicacio: |-
+      La decisió pública ha de valorar la grandària de l'efecte, els intervals de confiança, els costos, l'equitat i la possibilitat d'escalar la intervenció, a més de la significació estadística.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Diferència de mitjanes
+    enunciat: |-
+      En un experiment amb compliment complet, el resultat mitjà és 75 en el grup de tractament i 70 en el control. Quin és l'efecte mitjà estimat?
+    opcions:
+      - |-
+        145.
+      - |-
+        $1{,}07$.
+      - |-
+        5.
+      - |-
+        70.
+    correcta: C
+    explicacio: |-
+      \[ \hat\tau=\bar Y_{\text{tractament}}-\bar Y_{\text{control}}=75-70=5. \]
+
+      $1{,}07$ és el quocient, 145 la suma, i 70 la mitjana del control.
+    referencia: |-
+      Assignació aleatòria, tractament i control
+    revisio: revisada
+
+  - id: E33-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Punts percentuals
+    enunciat: |-
+      La taxa de resposta és del 30% en el grup que rep un recordatori i del 24% en el control. Quin és l'efecte estimat en punts percentuals?
+    opcions:
+      - |-
+        6 punts percentuals.
+      - |-
+        25 punts percentuals.
+      - |-
+        54 punts percentuals.
+      - |-
+        $1{,}25$ punts percentuals.
+    correcta: A
+    explicacio: |-
+      L'efecte és $30-24=6$ punts percentuals. 25 és l'augment relatiu en percentatge ($6/24$), 54 suma les taxes, i $1{,}25$ és el quocient.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Resultats potencials
+    enunciat: |-
+      Una persona tindria un resultat de 12 si rebés el tractament i de 9 si no el rebés. Quin és el seu efecte causal individual?
+    opcions:
+      - |-
+        21.
+      - |-
+        $1{,}33$.
+      - |-
+        $-3$.
+      - |-
+        3.
+    correcta: D
+    explicacio: |-
+      $\tau_i=Y_i(1)-Y_i(0)=12-9=3$. $-3$ resta a l'inrevés, $1{,}33$ és el quocient i 21 la suma. A la pràctica, només s'observaria un dels dos resultats.
+    referencia: |-
+      Resultats potencials i efecte causal
+    revisio: revisada
+
+  - id: E33-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Efecte per intenció de tractar
+    enunciat: |-
+      L'ocupació és del 55% entre les persones assignades a l'oferta d'un curs i del 47% en el control. El 40% de les assignades accepta el curs. Quin és l'efecte per intenció de tractar?
+    opcions:
+      - |-
+        55 punts percentuals.
+      - |-
+        8 punts percentuals.
+      - |-
+        20 punts percentuals.
+      - |-
+        17 punts percentuals.
+    correcta: B
+    explicacio: |-
+      L'ITT compara els grups d'assignació originals: $55-47=8$ punts. 20 és l'efecte de Wald entre els complidors ($8/0{,}40$), 17 és l'augment relatiu ($8/47$), i 55 és la taxa del grup d'oferta.
+    referencia: |-
+      Assignació aleatòria, tractament i control
+    revisio: revisada
+
+  - id: E33-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estimador de Wald
+    enunciat: |-
+      L'ITT sobre l'ocupació és de 6 punts. Participa el 50% del grup d'oferta i ningú del control. Quin és l'efecte estimat entre els participants complidors?
+    opcions:
+      - |-
+        12 punts.
+      - |-
+        3 punts.
+      - |-
+        6 punts.
+      - |-
+        $0{,}12$ punts.
+    correcta: A
+    explicacio: |-
+      \[ \frac{ITT}{0{,}50-0}=\frac{6}{0{,}50}=12\text{ punts}. \]
+
+      3 multiplica en lloc de dividir, 6 és l'ITT, i $0{,}12$ divideix per 50 en lloc de per $0{,}50$.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Efecte mínim detectable
+    enunciat: |-
+      Un experiment té dos grups de 50 unitats, desviació estàndard 10, nivell del 5% bilateral i potència del 80%. Quin és aproximadament l'efecte mínim detectable?
+    opcions:
+      - |-
+        $1{,}12$.
+      - |-
+        $3{,}96$.
+      - |-
+        $5{,}6$.
+      - |-
+        $2{,}8$.
+    correcta: C
+    explicacio: |-
+      \[ MDE\approx2{,}8\cdot10\cdot\sqrt{\frac{2}{50}}=2{,}8\cdot10\cdot0{,}2=5{,}6. \]
+
+      $3{,}96$ fa servir el total de 100 unitats, $1{,}12$ oblida l'arrel, i $2{,}8$ correspon a 200 unitats per grup.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mostra i efecte mínim detectable
+    enunciat: |-
+      Un experiment té 200 unitats per grup. Quantes unitats per grup calen per detectar un efecte la meitat de gran, amb les mateixes condicions?
+    opcions:
+      - |-
+        400.
+      - |-
+        283.
+      - |-
+        1.600.
+      - |-
+        800.
+    correcta: D
+    explicacio: |-
+      L'MDE és proporcional a $1/\sqrt n$: per reduir-lo a la meitat cal quadruplicar la mostra, $4\cdot200=800$. 400 només la duplica, 283 multiplica per $\sqrt2$, i 1.600 per 8.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interacció en un factorial
+    enunciat: |-
+      Un experiment factorial té aquestes taxes de resposta:
+
+      - sense cap mesura, 30%; només recordatori, 36%;
+      - només incentiu, 40%; totes dues, 52%.
+
+      Quina és la interacció entre recordatori i incentiu, en punts?
+    opcions:
+      - |-
+        22.
+      - |-
+        6.
+      - |-
+        9.
+      - |-
+        12.
+    correcta: B
+    explicacio: |-
+      L'efecte del recordatori és $36-30=6$ sense incentiu i $52-40=12$ amb incentiu. La interacció és $12-6=6$ punts.
+
+      22 compara els extrems, 9 és l'efecte mitjà del recordatori, i 12 el seu efecte amb incentiu.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Efecte mitjà en un factorial
+    enunciat: |-
+      Un experiment factorial té aquestes taxes de resposta:
+
+      - sense cap mesura, 20%; només recordatori, 25%;
+      - només incentiu, 28%; totes dues, 35%.
+
+      Amb el mateix pes dels braços, quin és l'efecte mitjà de l'incentiu?
+    opcions:
+      - |-
+        9 punts.
+      - |-
+        8 punts.
+      - |-
+        10 punts.
+      - |-
+        15 punts.
+    correcta: A
+    explicacio: |-
+      L'efecte de l'incentiu és $28-20=8$ sense recordatori i $35-25=10$ amb recordatori. La mitjana és 9 punts.
+
+      8 i 10 són els efectes en cada condició, i 15 compara el braç combinat amb el de cap mesura.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Efecte relatiu
+    enunciat: |-
+      L'ocupació és del 60% en el grup de tractament i del 50% en el control. Quin és l'augment en termes relatius?
+    opcions:
+      - |-
+        10%.
+      - |-
+        $16{,}7\%$.
+      - |-
+        20%.
+      - |-
+        110%.
+    correcta: C
+    explicacio: |-
+      La diferència és de 10 punts percentuals; en termes relatius, $10/50=20\%$. 10% confon punts amb percentatge, i $16{,}7\%$ divideix pel grup de tractament.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Multiplicitat
+    enunciat: |-
+      Una avaluació contrasta 20 resultats independents al 5%, i el programa no té cap efecte sobre cap d'ells. Quina és la probabilitat d'obtenir almenys un resultat significatiu?
+    opcions:
+      - |-
+        5%.
+      - |-
+        100%.
+      - |-
+        36%.
+      - |-
+        64%.
+    correcta: D
+    explicacio: |-
+      \[ 1-0{,}95^{20}\approx0{,}64. \]
+
+      5% és la probabilitat per a cada contrast, 100% suma les vint probabilitats, i 36% és la probabilitat de no obtenir-ne cap.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Wald amb participació al control
+    enunciat: |-
+      L'ITT d'una oferta és de 4 punts. Participa el 70% del grup d'oferta i el 20% del control, que pot accedir al servei per altres vies. Quin és l'efecte estimat entre els complidors?
+    opcions:
+      - |-
+        $5{,}7$ punts.
+      - |-
+        8 punts.
+      - |-
+        20 punts.
+      - |-
+        2 punts.
+    correcta: B
+    explicacio: |-
+      L'ITT es divideix per la diferència de taxes de participació:
+
+      \[ \frac{4}{0{,}70-0{,}20}=8. \]
+
+      $5{,}7$ ignora la participació del control, 20 divideix per la del control, i 2 multiplica per la diferència.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efecte mínim detectable amb conglomerats
+    enunciat: |-
+      Un experiment individual tindria un MDE de $2{,}8$ punts. Si s'assignen escoles senceres amb un efecte de disseny $\operatorname{DEFF}=4$, quin és l'MDE aproximat?
+    opcions:
+      - |-
+        $5{,}6$.
+      - |-
+        $11{,}2$.
+      - |-
+        $2{,}8$.
+      - |-
+        $1{,}4$.
+    correcta: A
+    explicacio: |-
+      L'MDE es multiplica aproximadament per $\sqrt{\operatorname{DEFF}}=2$: $2{,}8\cdot2=5{,}6$. $11{,}2$ multiplica pel DEFF sense arrel, $2{,}8$ ignora els conglomerats, i $1{,}4$ divideix.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Correlació intraclasse i MDE
+    enunciat: |-
+      S'assignen escoles amb 21 alumnes cadascuna i una correlació intraclasse de $0{,}05$. Amb assignació individual l'MDE seria 3. Quin és l'MDE aproximat amb assignació per escoles?
+    opcions:
+      - |-
+        $6{,}00$.
+      - |-
+        $3{,}00$.
+      - |-
+        $4{,}24$.
+      - |-
+        $3{,}15$.
+    correcta: C
+    explicacio: |-
+      \[ \operatorname{DEFF}=1+(m-1)\rho=1+20\cdot0{,}05=2, \]
+
+      i l'MDE és $3\sqrt2\approx4{,}24$. $6{,}00$ multiplica pel DEFF sense arrel, $3{,}00$ ignora els conglomerats, i $3{,}15$ multiplica per $1+\rho$.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      ITT i comparació dels participants
+    enunciat: |-
+      S'ofereix un curs a 100 persones, i 100 més formen el control. De les 100 amb oferta, 60 l'accepten (ocupació del 70%) i 40 el rebutgen (ocupació del 40%). En el control, l'ocupació és del 50%. Quin és l'ITT?
+    opcions:
+      - |-
+        20 punts.
+      - |-
+        $13{,}3$ punts.
+      - |-
+        30 punts.
+      - |-
+        8 punts.
+    correcta: D
+    explicacio: |-
+      L'ocupació del grup d'oferta és $0{,}6\cdot70+0{,}4\cdot40=58\%$, i l'ITT, $58-50=8$ punts.
+
+      20 compara només els participants amb el control, cosa que trenca la comparabilitat; $13{,}3$ és l'efecte de Wald ($8/0{,}6$), i 30 compara participants i no participants.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Repartiment entre grups
+    enunciat: |-
+      Amb 400 unitats i la mateixa variància als dos grups, es reparteixen 300 al tractament i 100 al control en lloc de 200 i 200. Com canvia l'error estàndard de la diferència de mitjanes?
+    opcions:
+      - |-
+        Augmenta un 33%.
+      - |-
+        Augmenta un 15%.
+      - |-
+        No canvia.
+      - |-
+        Augmenta un 50%.
+    correcta: B
+    explicacio: |-
+      La variància és proporcional a $1/n_1+1/n_0$: $1/300+1/100\approx0{,}0133$ davant de $0{,}0100$, un 33% més. L'error estàndard augmenta $\sqrt{1{,}33}-1\approx15\%$.
+
+      33% és l'augment de la variància, i 50% compara la grandària dels grups ($300/200$).
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Diferències en diferències
+    enunciat: |-
+      Un indicador passa de 40 a 50 en els municipis amb una política i de 35 a 41 en els municipis de comparació. Quina és l'estimació per diferències en diferències?
+    opcions:
+      - |-
+        10.
+      - |-
+        9.
+      - |-
+        4.
+      - |-
+        5.
+    correcta: C
+    explicacio: |-
+      \[ (50-40)-(41-35)=10-6=4. \]
+
+      10 és la comparació abans–després dels tractats, 9 la diferència final entre grups, i 5 la diferència inicial. La validesa depèn de les tendències paral·leles.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Llindar d'accés
+    enunciat: |-
+      Una beca s'atorga als estudiants amb nota igual o superior a 7. Es comparen els resultats dels qui tenen 6,9 i 7,1. Quina conclusió és adequada?
+    opcions:
+      - |-
+        Estima un efecte local per als estudiants propers al llindar.
+      - |-
+        Estima l'efecte de la beca per a tots els estudiants.
+      - |-
+        És un experiment aleatoritzat amb validesa externa garantida.
+      - |-
+        Mesura l'efecte de tenir millor nota, no de la beca.
+    correcta: A
+    explicacio: |-
+      És una discontinuïtat en la regressió: compara unitats just a banda i banda del llindar i identifica un efecte local. No es pot estendre automàticament als estudiants allunyats del llindar.
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada
+
+  - id: E33-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ajust per variables posteriors
+    enunciat: |-
+      Un experiment avalua l'efecte d'un curs sobre el salari. L'analista hi afegeix com a control les hores treballades després del curs, que el curs pot haver modificat. Quin és el risc?
+    opcions:
+      - |-
+        Cap: afegir controls sempre millora la precisió de l'estimació.
+      - |-
+        Que l'efecte estimat inclogui factors de confusió previs.
+      - |-
+        Que l'aleatorització deixi de ser vàlida per a l'ITT.
+      - |-
+        Que distorsioni l'efecte, perquè depèn del tractament.
+    correcta: D
+    explicacio: |-
+      Ajustar per variables afectades pel tractament pot distorsionar l'efecte que es vol estimar: part de l'efecte del curs pot passar per les hores treballades. Ajustar per variables prèvies, en canvi, pot millorar la precisió.
+    referencia: |-
+      Factors de confusió i validesa interna i externa
+    revisio: revisada
+
+  - id: E33-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interval per a una diferència de proporcions
+    enunciat: |-
+      L'ocupació és del 60% en un grup de tractament de 400 persones i del 50% en un control de 400. Quin és aproximadament l'interval de confiança del 95% per a l'efecte, en punts?
+    opcions:
+      - |-
+        $[5{,}1;\ 14{,}9]$.
+      - |-
+        $[3{,}1;\ 16{,}9]$.
+      - |-
+        $[4{,}2;\ 15{,}8]$.
+      - |-
+        $[9{,}8;\ 10{,}2]$.
+    correcta: B
+    explicacio: |-
+      \[ SE=\sqrt{\frac{0{,}6\cdot0{,}4}{400}+\frac{0{,}5\cdot0{,}5}{400}}=0{,}035, \]
+
+      i l'interval és $10\pm1{,}96\cdot3{,}5$, aproximadament $[3{,}1;\ 16{,}9]$.
+
+      $[5{,}1;\ 14{,}9]$ fa servir 800 a cada grup, $[4{,}2;\ 15{,}8]$ és l'interval del 90%, i $[9{,}8;\ 10{,}2]$ oblida l'arrel ($1{,}96\cdot0{,}1225$).
+    referencia: |-
+      Aplicacions a les polítiques públiques
+    revisio: revisada

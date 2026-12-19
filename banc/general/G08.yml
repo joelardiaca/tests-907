@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       L'art. 150.2 CE permet a l'Estat transferir o delegar, mitjançant llei orgànica, facultats corresponents a matèries de titularitat estatal que siguin susceptibles de transferència o delegació.
     revisio: pendent
+
+  - id: G08-011
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Derogació de l'Estatut de 1979
+    origen: |-
+      test2024: tema 8, pregunta 1
+    enunciat: |-
+      Quina relació té l'Estatut d'autonomia de 2006 amb el de 1979?
+    opcions:
+      - |-
+        El deroga totalment i no en queda cap disposició vigent.
+      - |-
+        El deroga, però se'n mantenen disposicions transitòries, com la del règim electoral.
+      - |-
+        No el deroga, i el de 1979 continua vigent en tot allò que no el contradigui.
+      - |-
+        No el deroga, perquè el TC va anul·lar íntegrament l'Estatut de 2006.
+    correcta: B
+    explicacio: |-
+      L'Estatut de 2006 deroga el de 1979, sens perjudici del manteniment de determinades disposicions transitòries d'aquest (disposició transitòria segona de l'EAC), entre les quals la regulació transitòria del règim electoral del Parlament mentre no s'aprovi una llei electoral catalana. La STC 31/2010 va anul·lar o interpretar alguns preceptes, però no tot l'Estatut.
+    referencia: |-
+      L'Estatut de 2006: aprovació i vigència
+    revisio: revisada
+
+  - id: G08-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Catalunya com a nació al preàmbul
+    origen: |-
+      test2024: tema 8, pregunta 2
+    enunciat: |-
+      Quina eficàcia jurídica tenen les referències a Catalunya com a nació que conté l'Estatut?
+    opcions:
+      - |-
+        Són al preàmbul i tenen eficàcia vinculant.
+      - |-
+        Són a l'articulat i tenen eficàcia vinculant.
+      - |-
+        Són al preàmbul i no tenen eficàcia jurídica interpretativa.
+      - |-
+        No n'hi ha cap: l'Estatut només parla de nacionalitat.
+    correcta: C
+    explicacio: |-
+      Les referències a Catalunya com a nació i a la realitat nacional de Catalunya figuren al preàmbul, i la STC 31/2010 va establir que no tenen eficàcia jurídica interpretativa. L'articulat qualifica Catalunya de nacionalitat (art. 1 EAC).
+    referencia: |-
+      La STC 31/2010
+    revisio: revisada
+
+  - id: G08-013
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Composició de la Generalitat
+    origen: |-
+      test2024: tema 8, pregunta 3
+    enunciat: |-
+      L'article 2.2 de l'Estatut diu que la Generalitat la integren el Parlament, la Presidència, el Govern i les altres institucions estatutàries. Quina afirmació sobre els ens locals és correcta?
+    opcions:
+      - |-
+        Integren el sistema institucional de la Generalitat, amb la seva autonomia.
+      - |-
+        Queden fora del sistema institucional de la Generalitat per la seva autonomia.
+      - |-
+        Formen part del Govern de la Generalitat com a òrgans territorials desconcentrats.
+      - |-
+        Només les vegueries integren el sistema; els municipis en queden fora.
+    correcta: A
+    explicacio: |-
+      L'article 2.2 de l'EAC estableix que la Generalitat està integrada pel Parlament, la Presidència de la Generalitat, el Govern i les altres institucions del capítol V del títol II. L'article 2.3 afegeix que els municipis, les vegueries, les comarques i els altres ens locals també integren el sistema institucional de la Generalitat, com a ens en què s'organitza territorialment, sens perjudici de la seva autonomia.
+    referencia: |-
+      Art. 2 EAC
+    revisio: revisada
+
+  - id: G08-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Deure de conèixer el català
+    origen: |-
+      test2024: tema 8, pregunta 4
+    enunciat: |-
+      Quin abast té el deure de conèixer el català, segons la interpretació de la STC 31/2010?
+    opcions:
+      - |-
+        És equivalent al deure constitucional de conèixer el castellà.
+      - |-
+        No existeix: l'Estatut només reconeix el dret d'usar el català.
+      - |-
+        Obliga tota persona resident a acreditar-ne el coneixement.
+      - |-
+        Es limita a àmbits concrets, com l'educació o la subjecció especial.
+    correcta: D
+    explicacio: |-
+      Els ciutadans de Catalunya tenen el dret i el deure de conèixer les dues llengües oficials, però el deure de conèixer el català no és equivalent al deure general de conèixer el castellà: la STC 31/2010 el circumscriu a àmbits específics, com l'educació i determinades relacions de subjecció especial. Per tant, no implica cap obligació general d'acreditar-lo.
+    referencia: |-
+      Art. 6 EAC i STC 31/2010
+    revisio: revisada
+
+  - id: G08-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Condició política de catalans
+    origen: |-
+      test2024: tema 8, pregunta 5
+    enunciat: |-
+      Qui gaudeix de la condició política de catalans, segons l'article 7 de l'Estatut?
+    opcions:
+      - |-
+        Els ciutadans espanyols amb veïnatge administratiu a Catalunya.
+      - |-
+        Els ciutadans espanyols amb veïnatge civil català, visquin on visquin.
+      - |-
+        Totes les persones residents a Catalunya, sigui quina sigui la seva nacionalitat.
+      - |-
+        Les persones nascudes a Catalunya, encara que n'hagin perdut el veïnatge.
+    correcta: A
+    explicacio: |-
+      Tenen la condició política de catalans els ciutadans espanyols amb veïnatge administratiu a Catalunya. També gaudeixen dels drets polítics de l'Estatut els espanyols residents a l'estranger que hi han tingut el darrer veïnatge administratiu i els seus descendents que mantenen la ciutadania espanyola, si ho sol·liciten. El veïnatge civil determina el dret civil aplicable, no la condició política.
+    referencia: |-
+      Art. 7 EAC
+    revisio: revisada
+
+  - id: G08-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Títol preliminar de l'Estatut
+    origen: |-
+      test2024: tema 8, pregunta 6
+    enunciat: |-
+      Quina afirmació sobre el títol preliminar de l'Estatut és incorrecta?
+    opcions:
+      - |-
+        Els símbols són la senyera, la Diada de l'Onze de Setembre i Els segadors.
+      - |-
+        L'Aran es reconeix com una entitat territorial singular dins de Catalunya.
+      - |-
+        El Parlament i el Govern es poden reunir en qualsevol lloc de l'Estat.
+      - |-
+        Barcelona és la seu permanent del Parlament, la Presidència i el Govern.
+    correcta: C
+    explicacio: |-
+      Barcelona és la capital i la seu permanent del Parlament, la Presidència i el Govern, però el Parlament i el Govern es poden reunir en altres llocs de Catalunya, no de tot l'Estat (art. 10 EAC). Els símbols són la senyera, la Diada i Els segadors (art. 8), i l'Aran és una entitat territorial singular (art. 11).
+    referencia: |-
+      Arts. 8 a 11 EAC
+    revisio: revisada
+
+  - id: G08-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Drets estatutaris
+    origen: |-
+      test2024: tema 8, pregunta 7
+    enunciat: |-
+      Quin dels drets següents no és un dret reconegut per l'Estatut d'autonomia?
+    opcions:
+      - |-
+        El dret a viure amb dignitat el procés de la mort.
+      - |-
+        El dret a ser indemnitzat pel funcionament dels serveis públics.
+      - |-
+        El dret a un ensenyament laic a les escoles públiques.
+      - |-
+        El dret d'accedir a un habitatge digne si no es tenen recursos.
+    correcta: B
+    explicacio: |-
+      L'Estatut reconeix el dret a viure amb dignitat el procés de la mort, el caràcter laic de l'ensenyament a les escoles públiques (art. 21.2) i el dret d'accés a un habitatge digne de qui no disposa de recursos suficients. El dret a ser indemnitzat pels danys del funcionament dels serveis públics es reconeix a l'article 106.2 de la Constitució i a la legislació de responsabilitat patrimonial.
+    referencia: |-
+      Títol I EAC
+    revisio: revisada
+
+  - id: G08-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Competències exclusives
+    origen: |-
+      test2024: tema 8, pregunta 8
+    enunciat: |-
+      Què implica que l'Estatut atribueixi a la Generalitat una competència exclusiva sobre una matèria?
+    opcions:
+      - |-
+        La Generalitat té totes les potestats i l'Estat no hi pot intervenir de cap manera.
+      - |-
+        La Generalitat exerceix les potestats dins de les bases que fixi l'Estat.
+      - |-
+        La Generalitat legisla i fa reglaments, però l'execució correspon als ens locals.
+      - |-
+        La Generalitat té totes les potestats, sense excloure els títols propis de l'Estat.
+    correcta: D
+    explicacio: |-
+      En les competències exclusives corresponen a la Generalitat la potestat legislativa, la reglamentària i la funció executiva. Tanmateix, segons la STC 31/2010, l'exclusivitat no impedeix que l'Estat exerceixi els seus títols competencials sobre el mateix espai físic o objecte jurídic. Les bases estatals són pròpies de les competències compartides.
+    referencia: |-
+      Art. 110 EAC
+    revisio: revisada
+
+  - id: G08-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Definició de les bases i STC 31/2010
+    origen: |-
+      test2024: tema 8, pregunta 9
+    enunciat: |-
+      Quin incís de l'article 111 de l'Estatut, sobre les competències compartides, va declarar inconstitucional la STC 31/2010?
+    opcions:
+      - |-
+        El que definia les bases com a principis o mínim comú normatiu en normes amb rang de llei.
+      - |-
+        El que permetia a la Generalitat desplegar les bases estatals mitjançant lleis pròpies.
+      - |-
+        El que reservava a l'Estat la funció executiva en totes les matèries compartides.
+      - |-
+        El que impedia a l'Estat fixar les bases mitjançant directives de la Unió Europea.
+    correcta: A
+    explicacio: |-
+      La STC 31/2010 va anul·lar l'incís que definia les bases com a principis o mínim comú normatiu establerts en normes amb rang de llei. Segons la jurisprudència constitucional, les bases s'estableixen ordinàriament per llei, però excepcionalment poden contenir-se en reglaments i, en determinats supòsits, en actes executius. La Generalitat sí que pot desplegar les bases amb lleis pròpies i exerceix la funció executiva.
+    referencia: |-
+      Art. 111 EAC
+    revisio: revisada
+
+  - id: G08-020
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Transposició de directives
+    origen: |-
+      test2024: tema 8, pregunta 10
+    enunciat: |-
+      A qui correspon transposar una directiva europea que regula una matèria de competència de la Generalitat?
+    opcions:
+      - |-
+        Sempre a l'Estat, que és qui respon davant la Unió.
+      - |-
+        A la Generalitat, d'acord amb les seves competències.
+      - |-
+        A qui determini expressament la mateixa directiva.
+      - |-
+        A qui declari prèviament el Tribunal Constitucional.
+    correcta: B
+    explicacio: |-
+      L'existència de normativa europea no modifica la distribució interna de competències entre l'Estat i les comunitats autònomes. Per tant, la Generalitat pot transposar directives en les matèries i amb l'abast corresponents a les seves competències. Les directives no determinen quin ens intern les ha de transposar, ni cal cap declaració prèvia del TC.
+    referencia: |-
+      Art. 113 EAC
+    revisio: revisada

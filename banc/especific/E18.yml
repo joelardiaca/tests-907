@@ -7,7 +7,7 @@ titol: |-
 preguntes:
   - id: E18-001
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Densitat i probabilitat
@@ -31,11 +31,11 @@ preguntes:
       \[ P(X=x)=0. \]
 
       Les probabilitats es calculen integrant la densitat sobre intervals. La densitat pot superar 1, però la seva integral total ha de ser igual a 1.
-    revisio: pendent
+    revisio: revisada
 
   - id: E18-002
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Condicions de la distribució binomial
@@ -55,7 +55,7 @@ preguntes:
     correcta: C
     explicacio: |-
       La binomial compta els èxits en un nombre fix de $n$ assaigs Bernoulli independents amb la mateixa probabilitat d'èxit $p$. Si les probabilitats són diferents o hi ha dependència, la suma no segueix, en general, una binomial.
-    revisio: pendent
+    revisio: revisada
 
   - id: E18-003
     tipus: teorica
@@ -85,7 +85,7 @@ preguntes:
       \[ P(X>5+t\mid X>5)=P(X>t), \qquad t=0,1,\ldots \]
 
       Condicionat als cinc fracassos, el nombre d'assaigs addicionals fins a l'èxit conserva la distribució geomètrica. La probabilitat d'èxit en el següent assaig continua sent $p$.
-    revisio: pendent
+    revisio: revisada
 
   - id: E18-004
     tipus: teorica
@@ -115,7 +115,7 @@ preguntes:
       \[ \frac{\bar X_n-\mu}{\sigma/\sqrt n} \xrightarrow{d}N(0,1). \]
 
       No afirma que les observacions originals esdevinguin normals ni que la mitjana sigui exactament normal per a qualsevol $n$.
-    revisio: pendent
+    revisio: revisada
 
   - id: E18-005
     tipus: teorica
@@ -147,7 +147,7 @@ preguntes:
       \[ \frac{\bar X-\mu}{S/\sqrt n}\sim t_{n-1}. \]
 
       La t incorpora aquesta incertesa addicional amb cues més pesants que les de la normal estàndard.
-    revisio: pendent
+    revisio: revisada
 
   - id: E18-006
     tipus: practica
@@ -179,7 +179,7 @@ preguntes:
       Per tant, si $N$ és el nombre d'arribades en dues hores,
 
       \[ N\sim\operatorname{Pois}(6), \qquad E(N)=\operatorname{Var}(N)=6. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E18-007
     tipus: practica
@@ -209,7 +209,7 @@ preguntes:
       \[ P(4<X<7)=\frac{7-4}{10-2}=\frac38. \]
 
       Incloure els extrems no modifica la probabilitat, perquè la variable és contínua.
-    revisio: pendent
+    revisio: revisada
 
   - id: E18-008
     tipus: practica
@@ -241,7 +241,7 @@ preguntes:
       Per tant,
 
       \[ P(X>5)=e^{-0{,}2\cdot5} =e^{-1}\approx0{,}3679. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E18-009
     tipus: practica
@@ -277,11 +277,11 @@ preguntes:
       \[ P(38<X<62)\geq1-\frac19=\frac89 \approx0{,}8889. \]
 
       És una cota inferior, no necessàriament la probabilitat exacta.
-    revisio: pendent
+    revisio: revisada
 
   - id: E18-010
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Distribució F i graus de llibertat
@@ -311,4 +311,1122 @@ preguntes:
       \[ \frac{S_1^2}{S_2^2}\sim F_{10,15}. \]
 
       Els graus de llibertat del numerador són $11-1=10$ i els del denominador, $16-1=15$. L'ordre importa.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E18-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Propietats de la funció de distribució
+    enunciat: |-
+      Quina propietat compleix la funció de distribució $F_X(x)=P(X\leq x)$ de qualsevol variable aleatòria?
+    opcions:
+      - |-
+        És contínua en tots els punts de la recta real.
+      - |-
+        Pot prendre valors superiors a 1 si la variable és contínua.
+      - |-
+        És no decreixent, i tendeix a 0 quan $x\to-\infty$ i a 1 quan $x\to+\infty$.
+      - |-
+        És decreixent, perquè acumula la probabilitat des de la dreta.
+    correcta: C
+    explicacio: |-
+      $F_X$ és no decreixent, contínua per la dreta i té límits 0 i 1 a $-\infty$ i a $+\infty$.
+
+      No sempre és contínua: en una variable discreta fa salts. Com que és una probabilitat, mai supera 1. I acumula la probabilitat des de $-\infty$ fins a $x$, de manera que creix (o es manté) en augmentar $x$.
+    referencia: |-
+      Variables discretes i contínues i funcions de distribució
+    revisio: revisada
+
+  - id: E18-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Esperança i variància de la Poisson
+    enunciat: |-
+      Si $X\sim\operatorname{Pois}(\lambda)$, quina relació hi ha entre l'esperança i la variància de $X$?
+    opcions:
+      - |-
+        Totes dues són iguals a $\lambda$.
+      - |-
+        L'esperança és $\lambda$ i la variància, $\lambda^2$.
+      - |-
+        L'esperança és $\lambda$ i la variància, $\lambda(1-\lambda)$.
+      - |-
+        L'esperança és $\lambda$ i la variància, $\sqrt\lambda$.
+    correcta: A
+    explicacio: |-
+      En el model de Poisson,
+
+      \[ E(X)=\operatorname{Var}(X)=\lambda. \]
+
+      Per això, quan en uns recomptes la variància és molt més gran que la mitjana (sobredispersió), el model de Poisson no s'ajusta bé. $\lambda^2$ és la variància d'una exponencial de mitjana $\lambda$, $\lambda(1-\lambda)$ recorda la de la Bernoulli i $\sqrt\lambda$ és la desviació estàndard de la Poisson, no la variància.
+    referencia: |-
+      Bernoulli, binomial, Poisson i geomètrica
+    revisio: revisada
+
+  - id: E18-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Simetria de la normal
+    enunciat: |-
+      Quina afirmació sobre una distribució normal $N(\mu,\sigma^2)$ és correcta?
+    opcions:
+      - |-
+        És asimètrica cap a la dreta, com la majoria de distribucions de rendes.
+      - |-
+        La mediana és més gran que la mitjana quan $\sigma$ és gran.
+      - |-
+        La densitat assoleix el valor màxim en $\mu+\sigma$.
+      - |-
+        La mitjana, la mediana i la moda coincideixen en $\mu$.
+    correcta: D
+    explicacio: |-
+      La normal té forma de campana i és simètrica respecte de $\mu$: la mitjana, la mediana i la moda coincideixen en $\mu$, sigui quina sigui $\sigma$.
+
+      La densitat és màxima en $\mu$, no en $\mu+\sigma$ (on hi ha un punt d'inflexió). Les distribucions de rendes solen ser asimètriques cap a la dreta, precisament per això no són normals.
+    referencia: |-
+      Uniforme, exponencial i normal
+    revisio: revisada
+
+  - id: E18-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Supòsits de la desigualtat de Txebixov
+    enunciat: |-
+      Què cal saber d'una variable $X$ per poder aplicar la desigualtat de Txebixov?
+    opcions:
+      - |-
+        Que segueix una distribució normal.
+      - |-
+        Que té esperança i variància finita.
+      - |-
+        Que la seva distribució és simètrica respecte de la mitjana.
+      - |-
+        Que prové d'una mostra de grandària superior a 30.
+    correcta: B
+    explicacio: |-
+      Txebixov només demana que $X$ tingui esperança $\mu$ i variància finita $\sigma^2$:
+
+      \[ P(|X-\mu|\geq\varepsilon)\leq\frac{\sigma^2}{\varepsilon^2}. \]
+
+      No requereix normalitat ni simetria, i és una desigualtat sobre una sola variable, no un resultat per a mostres grans. A canvi, la cota pot ser poc ajustada.
+    referencia: |-
+      Txebixov i teorema central del límit
+    revisio: revisada
+
+  - id: E18-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Forma de la khi-quadrat
+    enunciat: |-
+      Quina característica té la distribució khi-quadrat $\chi^2_\nu$?
+    opcions:
+      - |-
+        És simètrica respecte de zero, com la normal estàndard.
+      - |-
+        Pren valors no negatius i és asimètrica cap a la dreta.
+      - |-
+        Pren valors en tota la recta real i té cues pesants.
+      - |-
+        La seva esperança és zero i la seva variància és $\nu$.
+    correcta: B
+    explicacio: |-
+      La $\chi^2_\nu$ és la distribució d'una suma de $\nu$ quadrats de normals estàndard independents. Per tant, només pren valors no negatius i és asimètrica cap a la dreta; l'asimetria disminueix en augmentar $\nu$.
+
+      La seva esperança és $\nu$ i la variància, $2\nu$. La simetria respecte de zero, els valors en tota la recta i les cues pesants descriuen la $t$ de Student.
+    referencia: |-
+      Distribucions khi-quadrat, t i F
+    revisio: revisada
+
+  - id: E18-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Salts de la funció de distribució
+    enunciat: |-
+      En una variable discreta, què representa el salt de la funció de distribució $F_X$ en un punt $x$?
+    opcions:
+      - |-
+        La densitat de $X$ en el punt $x$.
+      - |-
+        La probabilitat acumulada $P(X<x)$.
+      - |-
+        El pendent de $F_X$ entre $x$ i el valor possible següent.
+      - |-
+        La probabilitat puntual $P(X=x)$.
+    correcta: D
+    explicacio: |-
+      $F_X$ acumula la probabilitat en salts: el salt en $x$ és la diferència entre $F_X(x)$ i el valor just abans de $x$, que és $P(X=x)$.
+
+      $P(X<x)$ és el valor de $F_X$ just abans del salt, no el salt. La densitat només té sentit en variables contínues. Entre dos valors possibles $F_X$ és constant, de manera que el seu pendent és zero.
+    referencia: |-
+      Variables discretes i contínues i funcions de distribució
+    revisio: revisada
+
+  - id: E18-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Variància d'una transformació lineal
+    enunciat: |-
+      Si $Y=a+bX$, on $a$ i $b$ són constants, com es relaciona $\operatorname{Var}(Y)$ amb $\operatorname{Var}(X)$?
+    opcions:
+      - |-
+        $\operatorname{Var}(Y)=b^2\operatorname{Var}(X)$, i la constant $a$ no hi influeix.
+      - |-
+        $\operatorname{Var}(Y)=a+b\operatorname{Var}(X)$.
+      - |-
+        $\operatorname{Var}(Y)=a^2+b^2\operatorname{Var}(X)$.
+      - |-
+        $\operatorname{Var}(Y)=|b|\operatorname{Var}(X)$, i la constant $a$ no hi influeix.
+    correcta: A
+    explicacio: |-
+      \[ \operatorname{Var}(a+bX)=b^2\operatorname{Var}(X). \]
+
+      Sumar una constant desplaça la distribució, però no en canvia la dispersió; per això $a$ no hi apareix, ni sumant ni al quadrat. El factor $b$ entra al quadrat: multiplicar per 2 multiplica la variància per 4. El factor $|b|$ és el que s'aplica a la desviació estàndard.
+    referencia: |-
+      Variables discretes i contínues i funcions de distribució
+    revisio: revisada
+
+  - id: E18-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Esperança d'una suma de variables dependents
+    enunciat: |-
+      $X$ i $Y$ són dues variables dependents, amb esperances i variàncies finites. Quina igualtat es compleix igualment?
+    opcions:
+      - |-
+        $\operatorname{Var}(X+Y)=\operatorname{Var}(X)+\operatorname{Var}(Y)$.
+      - |-
+        $E(XY)=E(X)\,E(Y)$.
+      - |-
+        $E(X+Y)=E(X)+E(Y)$.
+      - |-
+        $\operatorname{Var}(X-Y)=\operatorname{Var}(X)-\operatorname{Var}(Y)$.
+    correcta: C
+    explicacio: |-
+      L'esperança d'una suma és la suma d'esperances encara que les variables siguin dependents.
+
+      En canvi, $\operatorname{Var}(X+Y)$ inclou el terme $2\operatorname{Cov}(X,Y)$, i $E(XY)=E(X)E(Y)+\operatorname{Cov}(X,Y)$; totes dues igualtats fallen si la covariància no és zero. Les variàncies no es resten mai:
+
+      \[ \operatorname{Var}(X-Y)=\operatorname{Var}(X)+\operatorname{Var}(Y)-2\operatorname{Cov}(X,Y). \]
+    referencia: |-
+      Variables discretes i contínues i funcions de distribució
+    revisio: revisada
+
+  - id: E18-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa i escala de l'exponencial
+    enunciat: |-
+      Una variable exponencial té paràmetre de taxa $\lambda$. Si es parametritza amb l'escala $\beta$, quina relació hi ha entre tots dos paràmetres?
+    opcions:
+      - |-
+        $\beta=1/\lambda$, i l'esperança de la variable és $\beta$.
+      - |-
+        $\beta=\lambda$, i l'esperança de la variable és $1/\beta$.
+      - |-
+        $\beta=1/\lambda$, i la variància de la variable és $\beta$.
+      - |-
+        $\beta=\lambda^2$, i l'esperança de la variable és $\lambda$.
+    correcta: A
+    explicacio: |-
+      Amb la taxa $\lambda$, $E(X)=1/\lambda$ i $\operatorname{Var}(X)=1/\lambda^2$. L'escala és $\beta=1/\lambda$, de manera que
+
+      \[ E(X)=\beta,\qquad \operatorname{Var}(X)=\beta^2. \]
+
+      La variància és $\beta^2$, no $\beta$. Confondre les dues parametritzacions (per exemple, en un programari que usa l'escala) dona esperances errònies.
+    referencia: |-
+      Uniforme, exponencial i normal
+    revisio: revisada
+
+  - id: E18-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mostreig sense reemplaçament i binomial
+    enunciat: |-
+      D'un directori de 500 empreses, 60 de les quals han presentat una declaració fora de termini, se n'extreu una mostra de 40 sense reemplaçament.
+
+      Quina afirmació sobre el nombre d'empreses fora de termini de la mostra és correcta?
+    opcions:
+      - |-
+        Segueix exactament una binomial, perquè cada empresa té probabilitat $0{,}12$ d'estar fora de termini.
+      - |-
+        Segueix una Poisson, perquè és un recompte d'esdeveniments.
+      - |-
+        No és binomial perquè el nombre d'extraccions no és fix.
+      - |-
+        No és exactament binomial perquè les extraccions són dependents.
+    correcta: D
+    explicacio: |-
+      Sense reemplaçament, cada empresa extreta modifica la composició del que queda: les extraccions són dependents i el recompte no és, en general, binomial (és hipergeomètric).
+
+      El nombre d'extraccions sí que és fix (40). La binomial només n'és una aproximació quan la fracció mostral és molt petita; aquí és del 8%. No hi ha cap motiu per a una Poisson.
+    referencia: |-
+      Uniforme, exponencial i normal
+    revisio: revisada
+
+  - id: E18-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Llei dels grans nombres i teorema central del límit
+    enunciat: |-
+      Per a variables independents i idènticament distribuïdes amb variància finita, quina diferència hi ha entre la llei feble dels grans nombres i el teorema central del límit?
+    opcions:
+      - |-
+        La llei dels grans nombres requereix normalitat i el teorema central del límit, no.
+      - |-
+        La llei descriu la concentració de $\bar X_n$ al voltant de $\mu$; el teorema, la forma de les seves fluctuacions.
+      - |-
+        La llei diu que les observacions esdevenen normals; el teorema, que $\bar X_n$ convergeix a $\mu$.
+      - |-
+        Són el mateix resultat: la mitjana mostral és exactament normal quan $n$ és gran.
+    correcta: B
+    explicacio: |-
+      La llei feble dels grans nombres diu que $\bar X_n$ convergeix en probabilitat a $\mu$: la mitjana es concentra. El teorema central del límit descriu les fluctuacions estandarditzades:
+
+      \[ \frac{\sqrt n(\bar X_n-\mu)}{\sigma}\xrightarrow{d}N(0,1). \]
+
+      Cap dels dos requereix normalitat, cap no fa normals les observacions originals, i el TCL dona una aproximació, no una normal exacta.
+    referencia: |-
+      Txebixov i teorema central del límit
+    revisio: revisada
+
+  - id: E18-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Graus de llibertat de la variància mostral
+    enunciat: |-
+      Per què la variància mostral
+
+      \[ S^2=\frac1{n-1}\sum_{i=1}^n(X_i-\bar X)^2 \]
+
+      s'associa a $n-1$ graus de llibertat?
+    opcions:
+      - |-
+        Perquè una de les $n$ observacions s'elimina per evitar valors atípics.
+      - |-
+        Perquè cal conèixer la mitjana poblacional $\mu$ per calcular-la.
+      - |-
+        Perquè les desviacions respecte de $\bar X$ sumen zero, una restricció lineal.
+      - |-
+        Perquè dividir per $n-1$ fa que la variable tingui distribució normal.
+    correcta: C
+    explicacio: |-
+      Estimar la mitjana amb $\bar X$ imposa la restricció
+
+      \[ \sum_{i=1}^n(X_i-\bar X)=0, \]
+
+      de manera que només $n-1$ desviacions són lliures. No s'elimina cap observació i no cal conèixer $\mu$: precisament es fa servir $\bar X$ perquè $\mu$ és desconeguda. El divisor no canvia la forma de la distribució.
+    referencia: |-
+      Distribucions khi-quadrat, t i F
+    revisio: revisada
+
+  - id: E18-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Aproximació de Poisson a la binomial
+    enunciat: |-
+      En quina situació es pot aproximar una binomial $\operatorname{Bin}(n,p)$ per una Poisson?
+    opcions:
+      - |-
+        Quan $n$ és gran i $p$ és petit, amb $\lambda=np$.
+      - |-
+        Quan $n$ és petit i $p$ és proper a $0{,}5$, amb $\lambda=np$.
+      - |-
+        Sempre que $n\geq30$, sigui quin sigui $p$, amb $\lambda=np$.
+      - |-
+        Quan $np$ i $n(1-p)$ són tots dos grans, amb $\lambda=np$.
+    correcta: A
+    explicacio: |-
+      La Poisson aproxima la binomial per a esdeveniments rars: $n$ gran, $p$ petit i $\lambda=np$. Llavors $np(1-p)\approx np$, i la variància s'acosta a l'esperança, com en la Poisson.
+
+      Que $np$ i $n(1-p)$ siguin grans és la condició de l'aproximació normal. Amb $p$ proper a $0{,}5$ la variància binomial és clarament inferior a l'esperança, i $n\geq30$ no és cap criteri general.
+    referencia: |-
+      Bernoulli, binomial, Poisson i geomètrica
+    revisio: revisada
+
+  - id: E18-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Independència i incorrelació
+    enunciat: |-
+      Quina afirmació sobre independència i incorrelació de dues variables amb segons moments finits és correcta?
+    opcions:
+      - |-
+        Covariància zero implica independència, i independència implica covariància zero.
+      - |-
+        Independència i incorrelació són equivalents quan les dues variables són discretes.
+      - |-
+        Covariància zero implica independència, però la independència no implica covariància zero.
+      - |-
+        Independència implica covariància zero, però covariància zero no implica independència.
+    correcta: D
+    explicacio: |-
+      Si $X$ i $Y$ són independents (amb segons moments finits), $E(XY)=E(X)E(Y)$ i la covariància és zero. La implicació inversa no és general: la covariància només mesura la relació lineal.
+
+      Per exemple, si $X$ pren els valors $-1$, $0$ i $1$ amb la mateixa probabilitat i $Y=X^2$, $\operatorname{Cov}(X,Y)=E(X^3)-E(X)E(X^2)=0$, però $Y$ depèn totalment de $X$. Aquest contraexemple és discret, de manera que l'equivalència tampoc no val per a variables discretes.
+    referencia: |-
+      Variables discretes i contínues i funcions de distribució
+    revisio: revisada
+
+  - id: E18-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Convencions de la geomètrica
+    enunciat: |-
+      $X\sim\operatorname{Geom}(p)$ compta els assaigs fins al primer èxit, i $Y=X-1$ compta els fracassos abans del primer èxit (la convenció que fa servir R). Quina afirmació és correcta?
+    opcions:
+      - |-
+        $E(Y)=1/p$ i $\operatorname{Var}(Y)=(1-p)/p^2$, iguals que les de $X$.
+      - |-
+        $E(Y)=(1-p)/p$ i $\operatorname{Var}(Y)=(1-p)/p^2-1$.
+      - |-
+        $E(Y)=(1-p)/p$ i $\operatorname{Var}(Y)=(1-p)/p^2$.
+      - |-
+        $E(Y)=1/p-1$ i $\operatorname{Var}(Y)=(1-p)^2/p^2$.
+    correcta: C
+    explicacio: |-
+      $X$ té $E(X)=1/p$ i $\operatorname{Var}(X)=(1-p)/p^2$. Restar una constant desplaça l'esperança però no canvia la variància:
+
+      \[ E(Y)=\frac1p-1=\frac{1-p}{p},\qquad \operatorname{Var}(Y)=\frac{1-p}{p^2}. \]
+
+      L'esperança no es manté igual, la variància no perd cap unitat i $(1-p)^2/p^2$ és el quadrat de l'esperança, no la variància.
+    referencia: |-
+      Bernoulli, binomial, Poisson i geomètrica
+    revisio: revisada
+
+  - id: E18-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Moments de la t de Student
+    enunciat: |-
+      Quina afirmació sobre la distribució $t_\nu$ de Student és correcta?
+    opcions:
+      - |-
+        Té variància 1 per a qualsevol $\nu$, igual que la normal estàndard.
+      - |-
+        Amb $\nu=2$ té esperança zero, però no té variància finita.
+      - |-
+        Amb $\nu=1$ té esperança zero, però no té variància finita.
+      - |-
+        Per a $\nu>2$ té variància $(\nu-2)/\nu$, inferior a 1.
+    correcta: B
+    explicacio: |-
+      La $t_\nu$ té esperança zero si $\nu>1$ i variància $\nu/(\nu-2)$ si $\nu>2$. Amb $\nu=2$, doncs, té esperança zero però la variància no és finita. Amb $\nu=1$ ni tan sols existeix l'esperança.
+
+      Per a $\nu>2$, la variància $\nu/(\nu-2)$ és més gran que 1 (cues més pesants que la normal); per exemple, la $t_6$ té variància $6/4=1{,}5$. Només s'acosta a 1 quan $\nu$ creix.
+    referencia: |-
+      Distribucions khi-quadrat, t i F
+    revisio: revisada
+
+  - id: E18-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Relacions entre t i F
+    enunciat: |-
+      Si $T\sim t_\nu$ i $F\sim F_{\nu_1,\nu_2}$, quina parella de relacions és correcta?
+    opcions:
+      - |-
+        $T^2\sim F_{\nu,1}$ i $1/F\sim F_{\nu_1,\nu_2}$.
+      - |-
+        $T^2\sim\chi^2_\nu$ i $1/F\sim F_{\nu_2,\nu_1}$.
+      - |-
+        $T^2\sim F_{1,\nu}$ i $1/F\sim F_{\nu_1,\nu_2}$.
+      - |-
+        $T^2\sim F_{1,\nu}$ i $1/F\sim F_{\nu_2,\nu_1}$.
+    correcta: D
+    explicacio: |-
+      $T=Z/\sqrt{U/\nu}$, amb $Z$ normal estàndard i $U\sim\chi^2_\nu$ independents. Elevant al quadrat, $T^2=(Z^2/1)/(U/\nu)$, amb $Z^2\sim\chi^2_1$ al numerador:
+
+      \[ T^2\sim F_{1,\nu}. \]
+
+      Invertir el quocient intercanvia numerador i denominador, i també els graus de llibertat:
+
+      \[ 1/F\sim F_{\nu_2,\nu_1}. \]
+
+      L'ordre dels graus de llibertat importa, i $T^2$ no és una khi-quadrat perquè el denominador és aleatori.
+    referencia: |-
+      Distribucions khi-quadrat, t i F
+    revisio: revisada
+
+  - id: E18-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Abast del teorema central del límit
+    enunciat: |-
+      Quina afirmació sobre l'aproximació normal de la mitjana mostral $\bar X_n$ és correcta?
+    opcions:
+      - |-
+        Si la població és normal, $\bar X_n$ és exactament normal per a qualsevol $n$.
+      - |-
+        Amb $n\geq30$ és bona per a qualsevol població amb variància finita.
+      - |-
+        Amb variància infinita, el teorema s'aplica igualment si $n$ és prou gran.
+      - |-
+        Per a $n$ gran, les observacions originals també són aproximadament normals.
+    correcta: A
+    explicacio: |-
+      Una combinació lineal de normals independents és normal; per tant, si la població és normal, $\bar X_n$ és exactament normal per a qualsevol $n$.
+
+      En altres casos, la qualitat de l'aproximació depèn de l'asimetria, les cues i la grandària mostral, sense un llindar universal com $n\geq30$. La versió del teorema que s'estudia exigeix variància finita, i el que s'aproxima a la normal és la mitjana estandarditzada, no les observacions.
+    referencia: |-
+      Txebixov i teorema central del límit
+    revisio: revisada
+
+  - id: E18-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Abast de la cota de Txebixov
+    enunciat: |-
+      Quina afirmació sobre la desigualtat $P(|X-\mu|\geq k\sigma)\leq1/k^2$ és correcta?
+    opcions:
+      - |-
+        Per a una normal i $k=2$, la cota coincideix amb la probabilitat exacta, $0{,}0455$.
+      - |-
+        Per a $k\leq1$, la cota és igual o superior a 1 i no aporta cap informació.
+      - |-
+        Només és vàlida si la distribució és simètrica respecte de la mitjana $\mu$.
+      - |-
+        Amb $k=2$, garanteix que almenys el 95% de la probabilitat és a menys de $2\sigma$.
+    correcta: B
+    explicacio: |-
+      Si $k\leq1$, $1/k^2\geq1$, i qualsevol probabilitat ja és com a màxim 1: la cota no millora el límit general.
+
+      Amb $k=2$ la cota és $1/4$: garanteix almenys el 75% a menys de $2\sigma$, no el 95%. En una normal, la probabilitat exacta fora de $\mu\pm2\sigma$ és $0{,}0455$, molt per sota de $0{,}25$: la cota és vàlida però poc ajustada. No requereix simetria.
+    referencia: |-
+      Txebixov i teorema central del límit
+    revisio: revisada
+
+  - id: E18-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Distribució de sumes de variables independents
+    enunciat: |-
+      Quina d'aquestes afirmacions sobre sumes de variables independents és correcta? A $N(\mu,\sigma^2)$, el segon paràmetre és la variància.
+    opcions:
+      - |-
+        La suma de dues variables $U(0,1)$ independents segueix una $U(0,2)$.
+      - |-
+        Si $X\sim N(10,4)$ i $Y\sim N(5,9)$, aleshores $X+Y\sim N(15,25)$.
+      - |-
+        Si $X\sim N(10,4)$ i $Y\sim N(5,9)$, aleshores $X-Y\sim N(5,13)$.
+      - |-
+        20 Bernoulli independents amb probabilitats diferents sumen una $\operatorname{Bin}(20,\bar p)$.
+    correcta: C
+    explicacio: |-
+      Una combinació lineal de normals independents és normal. Les esperances se sumen o es resten, però les variàncies sempre se sumen:
+
+      \[ E(X-Y)=10-5=5,\qquad \operatorname{Var}(X-Y)=4+9=13. \]
+
+      Per a $X+Y$, la variància també és 13; 25 surt de sumar les desviacions, $(2+3)^2$. La suma de dues uniformes té densitat triangular, no uniforme. I la suma de Bernoulli amb probabilitats diferents no és, en general, binomial.
+    referencia: |-
+      Uniforme, exponencial i normal
+    revisio: revisada
+
+  - id: E18-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Esperança i variància de la binomial
+    enunciat: |-
+      En una enquesta s'envien 200 qüestionaris, i cada llar respon, de manera independent, amb probabilitat $0{,}3$.
+
+      Quines són l'esperança i la variància del nombre de respostes?
+    opcions:
+      - |-
+        Esperança 60 i variància 42.
+      - |-
+        Esperança 60 i variància 18.
+      - |-
+        Esperança 60 i variància 60.
+      - |-
+        Esperança 140 i variància 42.
+    correcta: A
+    explicacio: |-
+      El nombre de respostes segueix una $\operatorname{Bin}(200;\,0{,}3)$:
+
+      \[ E(X)=np=200\cdot0{,}3=60, \]
+
+      \[ \operatorname{Var}(X)=np(1-p)=200\cdot0{,}3\cdot0{,}7=42. \]
+
+      18 és $np^2$; la variància 60 seria la d'una Poisson de mitjana 60, i 140 és el nombre esperat de llars que no responen.
+    referencia: |-
+      Bernoulli, binomial, Poisson i geomètrica
+    revisio: revisada
+
+  - id: E18-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Regla 68–95–99,7 de la normal
+    enunciat: |-
+      Les puntuacions d'una prova segueixen aproximadament una $N(100,15^2)$. Quin percentatge de persones té una puntuació entre 70 i 130?
+    opcions:
+      - |-
+        Aproximadament el 68,27%.
+      - |-
+        Aproximadament el 99,73%.
+      - |-
+        Aproximadament el 50%.
+      - |-
+        Aproximadament el 95,45%.
+    correcta: D
+    explicacio: |-
+      70 i 130 són a dues desviacions estàndard de la mitjana:
+
+      \[ \frac{130-100}{15}=\frac{100-70}{15}=2. \]
+
+      A $\pm2\sigma$ hi ha aproximadament el 95,45% de la probabilitat. El 68,27% correspon a $\pm1\sigma$ (85–115) i el 99,73%, a $\pm3\sigma$ (55–145).
+    referencia: |-
+      Uniforme, exponencial i normal
+    revisio: revisada
+
+  - id: E18-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Probabilitat d'un interval amb la funció de distribució
+    enunciat: |-
+      La funció de distribució d'una variable $X$ compleix $F_X(1)=0{,}25$ i $F_X(3)=0{,}70$. Quant val $P(1<X\leq3)$?
+    opcions:
+      - |-
+        $0{,}95$.
+      - |-
+        $0{,}45$.
+      - |-
+        $0{,}70$.
+      - |-
+        $0{,}30$.
+    correcta: B
+    explicacio: |-
+      \[ P(1<X\leq3)=F_X(3)-F_X(1)=0{,}70-0{,}25=0{,}45. \]
+
+      Les probabilitats acumulades no se sumen: $0{,}95$ no és cap probabilitat d'interval. $0{,}70$ és $P(X\leq3)$ i $0{,}30$ és $P(X>3)$.
+    referencia: |-
+      Variables discretes i contínues i funcions de distribució
+    revisio: revisada
+
+  - id: E18-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Probabilitat de zero esdeveniments en una Poisson
+    enunciat: |-
+      Les incidències en un servidor de dades segueixen una Poisson de mitjana 2 per dia. Quina és la probabilitat que un dia no n'hi hagi cap?
+    opcions:
+      - |-
+        $2e^{-2}\approx0{,}2707$.
+      - |-
+        $1-e^{-2}\approx0{,}8647$.
+      - |-
+        $e^{-2}\approx0{,}1353$.
+      - |-
+        $3e^{-2}\approx0{,}4060$.
+    correcta: C
+    explicacio: |-
+      \[ P(X=0)=e^{-2}\frac{2^0}{0!}=e^{-2}\approx0{,}1353. \]
+
+      $2e^{-2}$ és $P(X=1)$; $1-e^{-2}$ és la probabilitat d'almenys una incidència, i $3e^{-2}$ és $P(X\leq1)$.
+    referencia: |-
+      Bernoulli, binomial, Poisson i geomètrica
+    revisio: revisada
+
+  - id: E18-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estandardització de la normal
+    enunciat: |-
+      El temps per respondre un qüestionari en línia segueix una $N(50,10^2)$, en minuts. Quina és la probabilitat que una persona hi dediqui més de 65 minuts?
+    opcions:
+      - |-
+        $0{,}9332$.
+      - |-
+        $0{,}1336$.
+      - |-
+        $0{,}1587$.
+      - |-
+        $0{,}0668$.
+    correcta: D
+    explicacio: |-
+      \[ z=\frac{65-50}{10}=1{,}5, \]
+
+      \[ P(X>65)=1-\Phi(1{,}5)\approx0{,}0668. \]
+
+      $0{,}9332$ és $P(X\leq65)$; $0{,}1336$ suma les dues cues, i $0{,}1587$ correspondria a $z=1$.
+    referencia: |-
+      Uniforme, exponencial i normal
+    revisio: revisada
+
+  - id: E18-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Canvi d'escala i variància
+    enunciat: |-
+      La temperatura mitjana diària d'una sèrie, en graus Celsius, té variància 4. Si es converteix a graus Fahrenheit amb $F=32+1{,}8\,C$, quina és la variància en la nova escala?
+    opcions:
+      - |-
+        $12{,}96$.
+      - |-
+        $7{,}2$.
+      - |-
+        $4$.
+      - |-
+        $1.036{,}96$.
+    correcta: A
+    explicacio: |-
+      \[ \operatorname{Var}(F)=1{,}8^2\cdot\operatorname{Var}(C)=3{,}24\cdot4=12{,}96. \]
+
+      La desviació estàndard passa de 2 a $3{,}6$. $7{,}2$ multiplica la variància per $1{,}8$ en lloc de $1{,}8^2$; 4 ignora el canvi d'escala, i $1.036{,}96$ hi suma $32^2$, però la constant no afecta la dispersió.
+    referencia: |-
+      Variables discretes i contínues i funcions de distribució
+    revisio: revisada
+
+  - id: E18-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Intents fins al primer èxit
+    enunciat: |-
+      En una enquesta telefònica, cada intent de contactar una llar té èxit amb probabilitat $0{,}25$, independentment dels altres.
+
+      Quin és el nombre esperat d'intents fins al primer contacte, i quina és la probabilitat de necessitar més de 3 intents?
+    opcions:
+      - |-
+        3 intents i $0{,}4219$.
+      - |-
+        4 intents i $0{,}5781$.
+      - |-
+        4 intents i $0{,}4219$.
+      - |-
+        4 intents i $0{,}3164$.
+    correcta: C
+    explicacio: |-
+      El nombre d'intents segueix una geomètrica amb $p=0{,}25$:
+
+      \[ E(X)=\frac1p=4, \]
+
+      \[ P(X>3)=(1-p)^3=0{,}75^3\approx0{,}4219. \]
+
+      Necessitar més de 3 intents vol dir que els tres primers fallen. 3 és el nombre esperat de fracassos abans del primer èxit, $(1-p)/p$. $0{,}5781$ és $P(X\leq3)$ i $0{,}3164=0{,}75^4$ és $P(X>4)$.
+    referencia: |-
+      Bernoulli, binomial, Poisson i geomètrica
+    revisio: revisada
+
+  - id: E18-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Probabilitat puntual binomial
+    enunciat: |-
+      En una mostra de 10 llars, cadascuna té, independentment, probabilitat $0{,}2$ de no respondre. Quina és la probabilitat que exactament 2 llars no responguin?
+    opcions:
+      - |-
+        $0{,}6778$.
+      - |-
+        $0{,}3020$.
+      - |-
+        $0{,}0400$.
+      - |-
+        $0{,}6242$.
+    correcta: B
+    explicacio: |-
+      \[ P(X=2)=\binom{10}{2}0{,}2^2\,0{,}8^8=45\cdot0{,}04\cdot0{,}1678\approx0{,}3020. \]
+
+      $0{,}6778$ és $P(X\leq2)$ i $0{,}6242$, $P(X\geq2)$. $0{,}04=0{,}2^2$ oblida el coeficient binomial i la probabilitat que les altres vuit llars responguin.
+    referencia: |-
+      Bernoulli, binomial, Poisson i geomètrica
+    revisio: revisada
+
+  - id: E18-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Esperança i variància d'una variable discreta
+    enunciat: |-
+      El nombre de persones adultes d'una llar que responen una enquesta, $X$, pren els valors 0, 1 i 2 amb probabilitats $0{,}2$, $0{,}5$ i $0{,}3$. Quines són l'esperança i la variància de $X$?
+    opcions:
+      - |-
+        $E(X)=1{,}1$ i $\operatorname{Var}(X)=1{,}7$.
+      - |-
+        $E(X)=1$ i $\operatorname{Var}(X)=0{,}67$.
+      - |-
+        $E(X)=1{,}1$ i $\operatorname{Var}(X)=0{,}70$.
+      - |-
+        $E(X)=1{,}1$ i $\operatorname{Var}(X)=0{,}49$.
+    correcta: D
+    explicacio: |-
+      \[ E(X)=0\cdot0{,}2+1\cdot0{,}5+2\cdot0{,}3=1{,}1, \]
+
+      \[ E(X^2)=0\cdot0{,}2+1\cdot0{,}5+4\cdot0{,}3=1{,}7, \]
+
+      \[ \operatorname{Var}(X)=E(X^2)-[E(X)]^2=1{,}7-1{,}21=0{,}49. \]
+
+      $1{,}7$ és $E(X^2)$, no la variància; $0{,}70$ és la desviació estàndard; i $E(X)=1$ amb $0{,}67$ tractaria els tres valors com a equiprobables.
+    referencia: |-
+      Variables discretes i contínues i funcions de distribució
+    revisio: revisada
+
+  - id: E18-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estadístic t amb variància desconeguda
+    enunciat: |-
+      En una mostra aleatòria de 16 observacions d'una població normal s'obté $\bar x=52$ i $s=4$, on $s$ es calcula amb divisor $n-1$.
+
+      Si la mitjana poblacional fos 50, quin valor prendria l'estadístic estandarditzat amb $s$ i quina distribució tindria?
+    opcions:
+      - |-
+        $t=2$, amb distribució $t_{15}$.
+      - |-
+        $z=2$, amb distribució $N(0,1)$.
+      - |-
+        $t=0{,}5$, amb distribució $t_{15}$.
+      - |-
+        $t=2$, amb distribució $t_{16}$.
+    correcta: A
+    explicacio: |-
+      \[ t=\frac{\bar x-\mu}{s/\sqrt n}=\frac{52-50}{4/\sqrt{16}}=\frac21=2. \]
+
+      Sota normalitat, substituir $\sigma$ per $S$ dona una $t$ amb $n-1=15$ graus de llibertat. La $N(0,1)$ només val si $\sigma$ és coneguda; $0{,}5$ oblida dividir $s$ per $\sqrt n$, i 16 graus de llibertat no descompten l'estimació de la mitjana.
+    referencia: |-
+      Distribucions khi-quadrat, t i F
+    revisio: revisada
+
+  - id: E18-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Aproximació normal de la proporció mostral
+    enunciat: |-
+      En una població molt gran, el 40% de les persones utilitza un servei. Amb una mostra aleatòria de 600 persones, quina és, segons el teorema central del límit, la probabilitat aproximada que la proporció mostral superi el 44%?
+    opcions:
+      - |-
+        $0{,}4675$.
+      - |-
+        $0{,}0455$.
+      - |-
+        $0{,}0228$.
+      - |-
+        $0{,}9772$.
+    correcta: C
+    explicacio: |-
+      \[ \hat p\approx N\!\left(0{,}4;\ \frac{0{,}4\cdot0{,}6}{600}\right), \]
+
+      amb error estàndard $\sqrt{0{,}24/600}=0{,}02$. Per tant,
+
+      \[ z=\frac{0{,}44-0{,}40}{0{,}02}=2, \]
+
+      \[ P(\hat p>0{,}44)\approx1-\Phi(2)\approx0{,}0228. \]
+
+      $0{,}0455$ suma les dues cues i $0{,}9772$ és la probabilitat complementària. $0{,}4675$ surt d'usar $\sqrt{p(1-p)}$ sense dividir per $n$.
+    referencia: |-
+      Txebixov i teorema central del límit
+    revisio: revisada
+
+  - id: E18-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Variància d'una diferència amb covariància
+    enunciat: |-
+      Dues variables compleixen $\operatorname{Var}(X)=9$, $\operatorname{Var}(Y)=16$ i $\operatorname{Cov}(X,Y)=-6$. Quant val $\operatorname{Var}(X-Y)$?
+    opcions:
+      - |-
+        13.
+      - |-
+        37.
+      - |-
+        25.
+      - |-
+        31.
+    correcta: B
+    explicacio: |-
+      \[ \operatorname{Var}(X-Y)=\operatorname{Var}(X)+\operatorname{Var}(Y)-2\operatorname{Cov}(X,Y) \]
+
+      \[ =9+16-2(-6)=37. \]
+
+      13 és $\operatorname{Var}(X+Y)$, on la covariància negativa resta. 25 ignora la covariància, i 31 hi suma $6$ en lloc de $2\cdot6$.
+    referencia: |-
+      Variables discretes i contínues i funcions de distribució
+    revisio: revisada
+
+  - id: E18-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Correcció de continuïtat
+    enunciat: |-
+      $X\sim\operatorname{Bin}(100;\,0{,}5)$. Amb l'aproximació normal i la correcció de continuïtat, quin valor s'obté per a $P(X\leq45)$?
+    opcions:
+      - |-
+        $0{,}1841$.
+      - |-
+        $0{,}1587$.
+      - |-
+        $0{,}1357$.
+      - |-
+        $0{,}8159$.
+    correcta: A
+    explicacio: |-
+      $np=50$ i $np(1-p)=25$, de manera que $Y\sim N(50,5^2)$. Amb la correcció de continuïtat,
+
+      \[ P(X\leq45)\approx P(Y\leq45{,}5)=\Phi\!\left(\frac{45{,}5-50}{5}\right)=\Phi(-0{,}9)\approx0{,}1841. \]
+
+      La probabilitat binomial exacta també és $0{,}1841$. Sense correcció s'obté $\Phi(-1)=0{,}1587$; $0{,}1357$ resta $0{,}5$ en lloc de sumar-lo, i $0{,}8159$ és la probabilitat complementària.
+    referencia: |-
+      Txebixov i teorema central del límit
+    revisio: revisada
+
+  - id: E18-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Txebixov per a la mitjana mostral
+    enunciat: |-
+      Les observacions $X_1,\ldots,X_{100}$ són independents i idènticament distribuïdes, amb esperança $\mu$ i desviació estàndard 10, de distribució desconeguda.
+
+      Quina cota superior dona la desigualtat de Txebixov per a $P(|\bar X-\mu|\geq2)$?
+    opcions:
+      - |-
+        $0{,}0455$.
+      - |-
+        $0{,}5$.
+      - |-
+        $0{,}0025$.
+      - |-
+        $0{,}25$.
+    correcta: D
+    explicacio: |-
+      $\operatorname{Var}(\bar X)=\sigma^2/n=100/100=1$. Aplicant Txebixov a $\bar X$:
+
+      \[ P(|\bar X-\mu|\geq2)\leq\frac{\sigma^2}{n\varepsilon^2}=\frac{100}{100\cdot4}=0{,}25. \]
+
+      $0{,}0455$ és l'aproximació del TCL, que no és una cota. $0{,}5$ usa la desviació estàndard en lloc de la variància, i $0{,}0025$ divideix per $n^2$.
+    referencia: |-
+      Txebixov i teorema central del límit
+    revisio: revisada
+
+  - id: E18-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Procés de Poisson en un interval més llarg
+    enunciat: |-
+      Els errors de gravació segueixen un procés de Poisson homogeni, amb una mitjana d'1,5 errors per cada 1.000 registres. Quina és la probabilitat que en un lot de 2.000 registres n'hi hagi almenys 2?
+    opcions:
+      - |-
+        $0{,}9502$.
+      - |-
+        $0{,}8009$.
+      - |-
+        $0{,}4422$.
+      - |-
+        $0{,}1991$.
+    correcta: B
+    explicacio: |-
+      En 2.000 registres, el paràmetre és $1{,}5\cdot2=3$:
+
+      \[ P(N\geq2)=1-P(N=0)-P(N=1)=1-e^{-3}(1+3)\approx0{,}8009. \]
+
+      $0{,}9502$ és la probabilitat d'almenys un error; $0{,}4422$ fa el càlcul amb $\lambda=1{,}5$, sense escalar, i $0{,}1991$ és $P(N\leq1)$.
+    referencia: |-
+      Bernoulli, binomial, Poisson i geomètrica
+    revisio: revisada
+
+  - id: E18-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Quantil d'una normal
+    enunciat: |-
+      Els salaris mensuals d'un col·lectiu segueixen aproximadament una $N(1.800,\,300^2)$, en euros. A partir de quin salari se situa el 10% del col·lectiu amb salaris més alts?
+    opcions:
+      - |-
+        Uns 2.293 euros.
+      - |-
+        Uns 1.416 euros.
+      - |-
+        Uns 2.184 euros.
+      - |-
+        Uns 2.388 euros.
+    correcta: C
+    explicacio: |-
+      Cal el percentil 90, amb $z_{0{,}90}\approx1{,}2816$:
+
+      \[ 1.800+1{,}2816\cdot300\approx2.184. \]
+
+      2.293 usa $z=1{,}645$, que deixa el 5% per sobre, i 2.388 usa $z=1{,}96$ (el 2,5%). 1.416 és el percentil 10: el llindar del 10% amb salaris més baixos.
+    referencia: |-
+      Uniforme, exponencial i normal
+    revisio: revisada
+
+  - id: E18-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Diferència de normals independents
+    enunciat: |-
+      El temps de tramitació d'un expedient, en dies, segueix una $N(30,4^2)$ a l'oficina A i una $N(25,3^2)$ a l'oficina B. Es tria a l'atzar un expedient de cada oficina, de manera independent.
+
+      Quina és la probabilitat que el d'A es tramiti en menys temps que el de B?
+    opcions:
+      - |-
+        $0{,}1587$.
+      - |-
+        $0{,}2375$.
+      - |-
+        $0{,}0294$.
+      - |-
+        $0{,}8413$.
+    correcta: A
+    explicacio: |-
+      La diferència $D=X_A-X_B$ és normal, amb esperança $30-25=5$ i variància $16+9=25$, és a dir, desviació 5:
+
+      \[ P(D<0)=\Phi\!\left(\frac{0-5}{5}\right)=\Phi(-1)\approx0{,}1587. \]
+
+      $0{,}2375$ suma les desviacions ($4+3=7$) en lloc de les variàncies, i $0{,}0294$ tracta $4+3$ com una variància (desviació $\sqrt7$). $0{,}8413$ és la probabilitat que el d'A trigui més.
+    referencia: |-
+      Uniforme, exponencial i normal
+    revisio: revisada
+
+  - id: E18-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Extracció sense reemplaçament
+    enunciat: |-
+      D'un lot de 20 qüestionaris, 4 tenen errors. Un revisor n'examina 3 a l'atzar, sense reemplaçament. Quina és la probabilitat que cap dels tres examinats no tingui errors?
+    opcions:
+      - |-
+        $0{,}5120$.
+      - |-
+        $0{,}5088$.
+      - |-
+        $0{,}3840$.
+      - |-
+        $0{,}4912$.
+    correcta: D
+    explicacio: |-
+      Sense reemplaçament, les extraccions són dependents:
+
+      \[ \frac{16}{20}\cdot\frac{15}{19}\cdot\frac{14}{18}=\frac{\binom{16}{3}}{\binom{20}{3}}=\frac{560}{1.140}\approx0{,}4912. \]
+
+      $0{,}5120=0{,}8^3$ suposa extraccions amb reemplaçament (binomial). $0{,}5088$ és la probabilitat que almenys un tingui errors, i $0{,}3840$ és la probabilitat binomial d'exactament un.
+    referencia: |-
+      Uniforme, exponencial i normal
+    revisio: revisada
+
+  - id: E18-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Manca de memòria de l'exponencial
+    enunciat: |-
+      La durada d'un equip segueix una exponencial de mitjana 10 anys. Un equip ja ha funcionat 4 anys sense avaries. Quina és la probabilitat que funcioni almenys 6 anys més?
+    opcions:
+      - |-
+        $0{,}3679$.
+      - |-
+        $0{,}4512$.
+      - |-
+        $0{,}5488$.
+      - |-
+        $0{,}6703$.
+    correcta: C
+    explicacio: |-
+      La taxa és $\lambda=1/10=0{,}1$. Per la manca de memòria, els anys ja funcionats no compten:
+
+      \[ P(X>4+6\mid X>4)=P(X>6)=e^{-0{,}6}\approx0{,}5488. \]
+
+      $0{,}3679=e^{-1}$ és la probabilitat de durar 10 anys des de l'inici, sense condicionar. $0{,}4512$ és la probabilitat d'avaria en els 6 anys següents, i $0{,}6703=e^{-0{,}4}$ és $P(X>4)$.
+    referencia: |-
+      Uniforme, exponencial i normal
+    revisio: revisada
+
+  - id: E18-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Suma d'errors d'arrodoniment uniformes
+    enunciat: |-
+      En sumar 48 imports arrodonits a l'euro, cada error d'arrodoniment segueix una $U(-0{,}5;\,0{,}5)$, de manera independent. Segons el teorema central del límit, quina és la probabilitat aproximada que l'error total superi els 4 euros en valor absolut?
+    opcions:
+      - |-
+        $0{,}0228$.
+      - |-
+        $0{,}0455$.
+      - |-
+        $0{,}3173$.
+      - |-
+        $0{,}2500$.
+    correcta: B
+    explicacio: |-
+      Cada error té esperança 0 i variància $1^2/12$. La suma de 48 errors té variància $48/12=4$, és a dir, desviació 2:
+
+      \[ P(|S|>4)\approx P(|Z|>2)\approx0{,}0455. \]
+
+      $0{,}0228$ només compta una cua, i $0{,}3173$ pren 4 com a desviació estàndard. $0{,}25$ és la cota de Txebixov amb $k=2$, que és una cota, no l'aproximació.
+    referencia: |-
+      Txebixov i teorema central del límit
+    revisio: revisada

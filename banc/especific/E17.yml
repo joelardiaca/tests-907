@@ -27,11 +27,11 @@ preguntes:
     correcta: C
     explicacio: |-
       La incompatibilitat implica $P(A\cap B)=0$. Com que les dues probabilitats són positives, $P(A)P(B)>0$. Per tant, no es compleix la condició d'independència $P(A\cap B)=P(A)P(B)$.
-    revisio: pendent
+    revisio: revisada
 
   - id: E17-002
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Monotonia de la probabilitat
@@ -55,7 +55,7 @@ preguntes:
       \[ P(B)=P(A)+P(B\setminus A)\geq P(A). \]
 
       La desigualtat no ha de ser estricta, perquè $P(B\setminus A)$ pot ser zero.
-    revisio: pendent
+    revisio: revisada
 
   - id: E17-003
     tipus: teorica
@@ -83,11 +83,11 @@ preguntes:
       \[ P(A)=\frac{\text{nombre de resultats favorables}}{m}. \]
 
       La incompatibilitat dels resultats no garanteix l'equiprobabilitat.
-    revisio: pendent
+    revisio: revisada
 
   - id: E17-004
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Fórmula de la probabilitat total
@@ -111,7 +111,7 @@ preguntes:
       \[ P(A)=\sum_{i=1}^k P(A\cap B_i) =\sum_{i=1}^k P(A\mid B_i)P(B_i). \]
 
       La mitjana simple de les probabilitats condicionades no és una fórmula general: només és vàlida quan tots els grups tenen el mateix pes, $P(B_i)=1/k$.
-    revisio: pendent
+    revisio: revisada
 
   - id: E17-005
     tipus: teorica
@@ -139,7 +139,7 @@ preguntes:
       \[ P\left(\bigcup_{i=1}^{\infty}A_i\right) =\sum_{i=1}^{\infty}P(A_i). \]
 
       La independència no implica incompatibilitat. Si els esdeveniments se superposen, sumar-ne directament les probabilitats compta més d'una vegada les interseccions.
-    revisio: pendent
+    revisio: revisada
 
   - id: E17-006
     tipus: practica
@@ -171,7 +171,7 @@ preguntes:
       Per Bayes,
 
       \[ P(A\mid R) =\frac{P(R\mid A)P(A)}{P(R)} =\frac{0{,}75\cdot0{,}40}{0{,}60} =0{,}50. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E17-007
     tipus: practica
@@ -197,7 +197,7 @@ preguntes:
       Condicionant al fet que el primer dau és parell, hi ha $3\cdot6=18$ parells ordenats equiprobables. Sumen 8 els parells $(2,6)$, $(4,4)$ i $(6,2)$. Per tant,
 
       \[ P(\text{suma}=8\mid\text{primer dau parell}) =\frac3{18}=\frac16. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E17-008
     tipus: practica
@@ -229,11 +229,11 @@ preguntes:
       Per tant,
 
       \[ P(\text{almenys un registre vàlid}) =1-\frac1{10}=\frac9{10}. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E17-009
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Àlgebra d'esdeveniments i complements
@@ -267,7 +267,7 @@ preguntes:
       Per tant,
 
       \[ P(A^c\cup B^c)=1-P(A\cap B)=1-0{,}25=0{,}75. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E17-010
     tipus: practica
@@ -301,4 +301,1088 @@ preguntes:
       \[ P(A)P(B)=0{,}50\cdot0{,}40 =0{,}20=P(A\cap B). \]
 
       Es compleix la condició d'independència. Tenir una intersecció amb probabilitat positiva no implica dependència.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E17-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Espai mostral
+    enunciat: |-
+      En l'estudi d'un fenomen aleatori, què és l'espai mostral $\Omega$?
+    opcions:
+      - |-
+        El conjunt dels esdeveniments que tenen probabilitat positiva.
+      - |-
+        El conjunt de tots els resultats possibles del fenomen.
+      - |-
+        El resultat que s'obté en una realització concreta del fenomen.
+      - |-
+        La funció que assigna una probabilitat a cada esdeveniment.
+    correcta: B
+    explicacio: |-
+      L'espai mostral $\Omega$ és el conjunt dels resultats possibles d'un fenomen aleatori. Un resultat concret n'és un element; els esdeveniments són subconjunts d'$\Omega$ (n'hi pot haver amb probabilitat zero), i la funció que assigna les probabilitats és $P$.
+    referencia: |-
+      Fenòmens aleatoris, esdeveniments i axiomes
+    revisio: revisada
+
+  - id: E17-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Propietats que es dedueixen dels axiomes
+    enunciat: |-
+      Quina d'aquestes propietats és vàlida per a qualsevol esdeveniment $A$ i es dedueix dels axiomes de la probabilitat?
+    opcions:
+      - |-
+        $P(A^c)=1-P(A)$.
+      - |-
+        $P(A)>0$ sempre que $A$ no sigui l'esdeveniment impossible.
+      - |-
+        $P(A\cap B)=P(A)P(B)$ per a qualsevol altre esdeveniment $B$.
+      - |-
+        $P(A\cup B)=P(A)+P(B)$ per a qualsevol altre esdeveniment $B$.
+    correcta: A
+    explicacio: |-
+      $A$ i $A^c$ són incompatibles i la seva unió és $\Omega$. Per l'additivitat i $P(\Omega)=1$, $P(A)+P(A^c)=1$.
+
+      La suma de probabilitats només val per a esdeveniments incompatibles, i el producte, per a esdeveniments independents. A més, un esdeveniment no buit pot tenir probabilitat zero.
+    referencia: |-
+      Fenòmens aleatoris, esdeveniments i axiomes
+    revisio: revisada
+
+  - id: E17-013
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sigma-àlgebra d'esdeveniments
+    enunciat: |-
+      En un espai de probabilitat $(\Omega,\mathcal F,P)$, quina condició ha de complir la col·lecció d'esdeveniments $\mathcal F$?
+    opcions:
+      - |-
+        Ha de contenir només els esdeveniments amb probabilitat estrictament positiva.
+      - |-
+        Ha de contenir $\Omega$ i ser tancada respecte de complements i interseccions finites.
+      - |-
+        Ha de contenir $\Omega$ i ser tancada respecte de complements i unions numerables.
+      - |-
+        Ha d'estar formada pels resultats elementals, que han de ser equiprobables.
+    correcta: C
+    explicacio: |-
+      $\mathcal F$ és una sigma-àlgebra: conté $\Omega$ i és tancada respecte de complements i unions numerables (i, per tant, també d'interseccions numerables). Tancar-la només per operacions finites no basta per aplicar l'axioma d'additivitat numerable.
+
+      Pot contenir esdeveniments de probabilitat zero, com $\varnothing$, i no exigeix cap equiprobabilitat.
+    referencia: |-
+      Fenòmens aleatoris, esdeveniments i axiomes
+    revisio: revisada
+
+  - id: E17-014
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Lleis de De Morgan
+    enunciat: |-
+      Segons les lleis de De Morgan, a què és igual l'esdeveniment $(A\cup B)^c$?
+    opcions:
+      - |-
+        $A^c\cap B^c$.
+      - |-
+        $A^c\cup B^c$.
+      - |-
+        $A\cap B^c$.
+      - |-
+        $(A\cap B)^c$.
+    correcta: A
+    explicacio: |-
+      Que no passi «$A$ o $B$» vol dir que no passa cap dels dos: $(A\cup B)^c=A^c\cap B^c$.
+
+      L'altra llei és $(A\cap B)^c=A^c\cup B^c$, l'esdeveniment «no passen tots dos», que en general és més gran. $A\cap B^c$ és la diferència $A\setminus B$.
+    referencia: |-
+      Fenòmens aleatoris, esdeveniments i axiomes
+    revisio: revisada
+
+  - id: E17-015
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Probabilitat zero i esdeveniment impossible
+    enunciat: |-
+      Es tria un punt a l'atzar segons un model uniforme continu sobre $[0,1]$. Sigui $A$ l'esdeveniment «el punt és exactament $1/2$». Quina afirmació és correcta?
+    opcions:
+      - |-
+        $P(A)=0$ i, per tant, $A$ és l'esdeveniment impossible $\varnothing$.
+      - |-
+        $P(A)>0$, perquè $1/2$ és un dels resultats possibles.
+      - |-
+        $P(A)$ no es pot definir, perquè l'espai mostral no és finit.
+      - |-
+        $P(A)=0$, però $A$ no és l'esdeveniment impossible.
+    correcta: D
+    explicacio: |-
+      En un model continu, cada punt aïllat té probabilitat zero, encara que sigui un resultat possible: $A=\{1/2\}\neq\varnothing$. Per tant, $P(A)=0$ no implica $A=\varnothing$ (ni $P(A)=1$ implica $A=\Omega$).
+
+      La probabilitat sí que està definida en espais infinits; el que no s'hi pot aplicar és la regla de Laplace.
+    referencia: |-
+      Fenòmens aleatoris, esdeveniments i axiomes
+    revisio: revisada
+
+  - id: E17-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Subadditivitat
+    enunciat: |-
+      Quina propietat d'una probabilitat s'anomena subadditivitat?
+    opcions:
+      - |-
+        Si $A\subseteq B$, aleshores $P(A)\leq P(B)$.
+      - |-
+        Per a qualsevol successió d'esdeveniments, $P\left(\bigcup_i A_i\right)\leq\sum_i P(A_i)$.
+      - |-
+        Per a esdeveniments incompatibles dos a dos, $P\left(\bigcup_i A_i\right)=\sum_i P(A_i)$.
+      - |-
+        Per a qualsevol parell d'esdeveniments, $P(A\cap B)\leq P(A)P(B)$.
+    correcta: B
+    explicacio: |-
+      La subadditivitat diu que la probabilitat d'una unió no supera la suma de les probabilitats: si els esdeveniments se superposen, la suma compta les interseccions més d'una vegada.
+
+      La igualtat per a esdeveniments incompatibles és l'axioma d'additivitat, i $A\subseteq B\Rightarrow P(A)\leq P(B)$ és la monotonia. La desigualtat amb el producte no és cap propietat general.
+    referencia: |-
+      Fenòmens aleatoris, esdeveniments i axiomes
+    revisio: revisada
+
+  - id: E17-017
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Diferència d'esdeveniments
+    enunciat: |-
+      Quin esdeveniment és la diferència $A\setminus B$, «passa $A$ però no passa $B$»?
+    opcions:
+      - |-
+        $A\cup B^c$.
+      - |-
+        $A^c\cap B$.
+      - |-
+        $A\cap B^c$.
+      - |-
+        $(A\cap B)^c$.
+    correcta: C
+    explicacio: |-
+      Que passi $A$ i no passi $B$ és la intersecció d'$A$ amb el complement de $B$: $A\setminus B=A\cap B^c$.
+
+      $A^c\cap B$ és $B\setminus A$. $A\cup B^c$ i $(A\cap B)^c$ són esdeveniments més grans, que inclouen casos en què no passa $A$.
+    referencia: |-
+      Fenòmens aleatoris, esdeveniments i axiomes
+    revisio: revisada
+
+  - id: E17-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Principi multiplicatiu de comptatge
+    enunciat: |-
+      Quina afirmació sobre el principi multiplicatiu de comptatge és correcta?
+    opcions:
+      - |-
+        Només es pot aplicar si les dues eleccions són independents en sentit probabilístic.
+      - |-
+        Si la primera elecció té $m$ possibilitats i la segona $n$, hi ha $m+n$ resultats conjunts.
+      - |-
+        Només es pot aplicar si les dues eleccions tenen el mateix nombre de possibilitats.
+      - |-
+        És una regla de comptatge: amb $m$ opcions i, per a cadascuna, $n$ més, hi ha $mn$ resultats.
+    correcta: D
+    explicacio: |-
+      Si una elecció té $m$ possibilitats i, per a cadascuna, una segona elecció en té $n$, hi ha $mn$ resultats conjunts. És una regla per comptar resultats, no un supòsit d'independència probabilística, i no cal que $m$ i $n$ coincideixin.
+
+      $m+n$ comptaria triar una cosa o l'altra, no totes dues.
+    referencia: |-
+      Regla de Laplace i càlcul de probabilitats
+    revisio: revisada
+
+  - id: E17-019
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Combinacions amb repetició i equiprobabilitat
+    enunciat: |-
+      D'una urna amb boles de 3 colors (A, B i C), en la mateixa proporció, se n'extreuen 2 a l'atzar amb reemplaçament, i s'anota el resultat sense tenir en compte l'ordre: AA, BB, CC, AB, AC o BC. Quina afirmació sobre aquests 6 resultats és correcta?
+    opcions:
+      - |-
+        No són equiprobables: AB té probabilitat $2/9$, i AA, $1/9$.
+      - |-
+        Són equiprobables: cadascun té probabilitat $1/6$.
+      - |-
+        No són equiprobables: AA té probabilitat $2/9$, i AB, $1/9$.
+      - |-
+        Són equiprobables, perquè l'extracció es fa amb reemplaçament.
+    correcta: A
+    explicacio: |-
+      Els 9 parells ordenats (AA, AB, BA, …) sí que són equiprobables, amb probabilitat $1/9$. AB correspon a dos parells ordenats (AB i BA), i AA només a un. Per tant, $P(\text{AB})=2/9$ i $P(\text{AA})=1/9$.
+
+      Les $\binom{4}{2}=6$ combinacions amb repetició no són equiprobables: per aplicar la regla de Laplace cal comptar parells ordenats.
+    referencia: |-
+      Regla de Laplace i càlcul de probabilitats
+    revisio: revisada
+
+  - id: E17-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Seleccions ordenades sense reemplaçament
+    enunciat: |-
+      Es trien $k$ elements d'un conjunt de $n$ elements diferents, sense reemplaçament i tenint en compte l'ordre. Quants resultats possibles hi ha?
+    opcions:
+      - |-
+        $n^k$.
+      - |-
+        $\binom{n}{k}$.
+      - |-
+        $\dfrac{n!}{(n-k)!}$.
+      - |-
+        $\binom{n+k-1}{k}$.
+    correcta: C
+    explicacio: |-
+      Amb ordre i sense reemplaçament hi ha $n$ opcions per al primer element, $n-1$ per al segon, i així fins a $n-k+1$ per a l'últim: $n(n-1)\cdots(n-k+1)=n!/(n-k)!$.
+
+      $n^k$ correspon a seleccions amb ordre i amb reemplaçament; $\binom{n}{k}$, sense ordre ni reemplaçament, i $\binom{n+k-1}{k}$, sense ordre i amb reemplaçament.
+    referencia: |-
+      Regla de Laplace i càlcul de probabilitats
+    revisio: revisada
+
+  - id: E17-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Definició de probabilitat condicionada
+    enunciat: |-
+      Si $P(B)>0$, com es defineix la probabilitat condicionada $P(A\mid B)$?
+    opcions:
+      - |-
+        $P(A)P(B)$.
+      - |-
+        $\dfrac{P(A\cap B)}{P(B)}$.
+      - |-
+        $\dfrac{P(A\cap B)}{P(A)}$.
+      - |-
+        $\dfrac{P(A)}{P(B)}$.
+    correcta: B
+    explicacio: |-
+      Condicionar a $B$ restringeix l'atenció als casos en què ha passat $B$: $P(A\mid B)=P(A\cap B)/P(B)$.
+
+      Dividir per $P(A)$ dona $P(B\mid A)$, que en general és diferent. $P(A)P(B)$ només és $P(A\cap B)$ si els esdeveniments són independents.
+    referencia: |-
+      Probabilitat condicionada i independència
+    revisio: revisada
+
+  - id: E17-022
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Complements en probabilitats condicionades
+    enunciat: |-
+      Sigui $B$ un esdeveniment amb $0<P(B)<1$. Quina igualtat és certa per a qualsevol esdeveniment $A$?
+    opcions:
+      - |-
+        $P(A\mid B^c)=1-P(A\mid B)$.
+      - |-
+        $P(A\mid B)+P(B\mid A)=1$.
+      - |-
+        $P(A\mid B)=1-P(A^c\mid B^c)$.
+      - |-
+        $P(A^c\mid B)=1-P(A\mid B)$.
+    correcta: D
+    explicacio: |-
+      Per a un $B$ fix amb probabilitat positiva, $P(\cdot\mid B)$ compleix els axiomes de probabilitat. Per tant, $P(A^c\mid B)=1-P(A\mid B)$: el complement es pren sobre l'esdeveniment, no sobre la condició.
+
+      $P(A\mid B^c)$ es refereix a un altre conjunt de referència ($B^c$) i no té cap relació fixa amb $P(A\mid B)$. El mateix passa amb $P(A^c\mid B^c)$ i amb $P(B\mid A)$.
+    referencia: |-
+      Probabilitat condicionada i independència
+    revisio: revisada
+
+  - id: E17-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Regla del producte per a tres esdeveniments
+    enunciat: |-
+      Si els condicionaments estan ben definits, a què és igual $P(A\cap B\cap C)$ en general?
+    opcions:
+      - |-
+        $P(A)\,P(B\mid A)\,P(C\mid A\cap B)$.
+      - |-
+        $P(A)\,P(B)\,P(C)$.
+      - |-
+        $P(A)\,P(B\mid A)\,P(C\mid B)$.
+      - |-
+        $P(A\mid B)\,P(B\mid C)\,P(C\mid A)$.
+    correcta: A
+    explicacio: |-
+      Aplicant dues vegades la regla del producte:
+
+      \[ P(A\cap B\cap C)=P(A\cap B)\,P(C\mid A\cap B)=P(A)\,P(B\mid A)\,P(C\mid A\cap B). \]
+
+      El producte de les tres probabilitats només val si els esdeveniments són mútuament independents. Condicionar $C$ només a $B$ ignora la informació d'$A$.
+    referencia: |-
+      Probabilitat condicionada i independència
+    revisio: revisada
+
+  - id: E17-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Independència i complements
+    enunciat: |-
+      Siguin $A$ i $B$ dos esdeveniments independents. Quina afirmació és necessàriament certa?
+    opcions:
+      - |-
+        $P(A\cup B)=P(A)+P(B)$, perquè l'un no aporta informació sobre l'altre.
+      - |-
+        $P(A\mid B^c)=1-P(A)$, perquè $B^c$ és el contrari de $B$.
+      - |-
+        $A^c$ i $B^c$ també són independents, sense cap condició addicional.
+      - |-
+        $A^c$ i $B$ només són independents si $P(A)=1/2$.
+    correcta: C
+    explicacio: |-
+      Si $A$ i $B$ són independents, també ho són $(A^c,B)$, $(A,B^c)$ i $(A^c,B^c)$, sense cap condició sobre les probabilitats. Per exemple,
+
+      \[ P(A^c\cap B^c)=1-P(A\cup B)=1-P(A)-P(B)+P(A)P(B)=\bigl(1-P(A)\bigr)\bigl(1-P(B)\bigr). \]
+
+      La probabilitat de la unió només és la suma si són incompatibles, i $P(A\mid B^c)=P(A)$, no $1-P(A)$.
+    referencia: |-
+      Probabilitat condicionada i independència
+    revisio: revisada
+
+  - id: E17-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Independència mútua de tres esdeveniments
+    enunciat: |-
+      Quina condició és necessària i suficient perquè tres esdeveniments $A$, $B$ i $C$ siguin mútuament independents?
+    opcions:
+      - |-
+        Que les tres parelles $(A,B)$, $(A,C)$ i $(B,C)$ siguin independents.
+      - |-
+        Que les tres parelles siguin independents i, a més, $P(A\cap B\cap C)=P(A)P(B)P(C)$.
+      - |-
+        Que es compleixi $P(A\cap B\cap C)=P(A)P(B)P(C)$, encara que no ho facin les parelles.
+      - |-
+        Que siguin incompatibles dos a dos i tinguin tots tres probabilitat positiva.
+    correcta: B
+    explicacio: |-
+      La independència mútua exigeix que la probabilitat de la intersecció de qualsevol subgrup sigui el producte de les probabilitats: les tres igualtats de les parelles i la de la terna.
+
+      La independència dos a dos no basta (vegeu l'exemple de les dues monedes del temari), i la igualtat de la terna tota sola tampoc. Esdeveniments incompatibles amb probabilitat positiva no poden ser independents.
+    referencia: |-
+      Probabilitat condicionada i independència
+    revisio: revisada
+
+  - id: E17-026
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interpretació de la probabilitat total
+    enunciat: |-
+      Si $B_1,\ldots,B_k$ formen una partició amb $P(B_i)>0$, com s'interpreta la fórmula de la probabilitat total per a $P(A)$?
+    opcions:
+      - |-
+        Com la mitjana simple de les probabilitats condicionades $P(A\mid B_i)$.
+      - |-
+        Com la suma de les probabilitats a posteriori $P(B_i\mid A)$.
+      - |-
+        Com una mitjana ponderada de les $P(B_i\mid A)$, amb pesos $P(A\mid B_i)$.
+      - |-
+        Com una mitjana ponderada de les $P(A\mid B_i)$, amb pesos $P(B_i)$.
+    correcta: D
+    explicacio: |-
+      $P(A)=\sum_i P(A\mid B_i)P(B_i)$: és una mitjana de les probabilitats condicionades de cada grup, ponderada pel pes de cada grup.
+
+      La mitjana simple només coincideix amb $P(A)$ si tots els grups pesen igual. La suma de les $P(B_i\mid A)$ sempre val 1.
+    referencia: |-
+      Probabilitat total i teorema de Bayes
+    revisio: revisada
+
+  - id: E17-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Probabilitat a priori i a posteriori
+    enunciat: |-
+      En el teorema de Bayes amb una partició $B_1,\ldots,B_k$ i un esdeveniment observat $A$, què representa $P(B_j\mid A)$?
+    opcions:
+      - |-
+        La probabilitat a posteriori de $B_j$, actualitzada després d'observar $A$.
+      - |-
+        La probabilitat a priori de $B_j$, abans d'observar $A$.
+      - |-
+        La probabilitat d'observar $A$ quan es pertany al grup $B_j$.
+      - |-
+        La probabilitat total d'$A$, sumant les contribucions de tots els grups.
+    correcta: A
+    explicacio: |-
+      $P(B_j)$ és la probabilitat inicial o a priori, i $P(B_j\mid A)$, la probabilitat actualitzada o a posteriori, després d'observar $A$.
+
+      $P(A\mid B_j)$ és la probabilitat d'$A$ dins del grup $B_j$, i $P(A)$, la probabilitat total.
+    referencia: |-
+      Probabilitat total i teorema de Bayes
+    revisio: revisada
+
+  - id: E17-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fal·làcia de la taxa base
+    enunciat: |-
+      Una prova de detecció de frau té una sensibilitat i una especificitat altes. En què consisteix la fal·làcia de la taxa base en interpretar-ne un resultat positiu?
+    opcions:
+      - |-
+        A fixar-se en la sensibilitat i oblidar l'especificitat, que és la que determina els falsos positius.
+      - |-
+        A calcular la prevalença a partir de la mostra analitzada en lloc de fer-ho amb tota la població.
+      - |-
+        A ignorar la prevalença del frau i prendre $P(\text{positiu}\mid\text{frau})$ per $P(\text{frau}\mid\text{positiu})$.
+      - |-
+        A suposar que el resultat de la prova i el frau són independents quan la prevalença és baixa.
+    correcta: C
+    explicacio: |-
+      Amb una prevalença baixa, la majoria dels positius poden venir dels molts casos correctes, encara que la prova sigui bona. La fal·làcia de la taxa base consisteix a ignorar aquesta probabilitat inicial i confondre la sensibilitat, $P(\text{positiu}\mid\text{frau})$, amb la probabilitat que interessa, $P(\text{frau}\mid\text{positiu})$, que s'obté amb el teorema de Bayes.
+
+      L'especificitat també influeix en el resultat, però oblidar-la no és el que defineix aquesta fal·làcia.
+    referencia: |-
+      Probabilitat total i teorema de Bayes
+    revisio: revisada
+
+  - id: E17-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sensibilitat i especificitat
+    enunciat: |-
+      En una prova de detecció de registres fraudulents, què és l'especificitat?
+    opcions:
+      - |-
+        La proporció de registres fraudulents que donen positiu, $P(\text{positiu}\mid\text{frau})$.
+      - |-
+        La proporció de registres correctes que donen negatiu, $P(\text{negatiu}\mid\text{correcte})$.
+      - |-
+        La proporció de negatius que són registres correctes, $P(\text{correcte}\mid\text{negatiu})$.
+      - |-
+        La proporció de positius que són registres fraudulents, $P(\text{frau}\mid\text{positiu})$.
+    correcta: B
+    explicacio: |-
+      L'especificitat és la probabilitat que la prova doni negatiu en un registre correcte. La sensibilitat és $P(\text{positiu}\mid\text{frau})$.
+
+      Les probabilitats condicionades al resultat de la prova, $P(\text{frau}\mid\text{positiu})$ i $P(\text{correcte}\mid\text{negatiu})$, són els valors predictius, que depenen també de la prevalença.
+    referencia: |-
+      Probabilitat total i teorema de Bayes
+    revisio: revisada
+
+  - id: E17-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Simetria de la independència
+    enunciat: |-
+      Siguin $A$ i $B$ esdeveniments amb $P(A)>0$ i $P(B)>0$, i suposem que $P(A\mid B)=P(A)$. Quina afirmació és necessàriament certa?
+    opcions:
+      - |-
+        $P(A\cap B)=0$.
+      - |-
+        $P(B\mid A)=P(A)$.
+      - |-
+        $P(A\mid B^c)\neq P(A)$.
+      - |-
+        $P(B\mid A)=P(B)$.
+    correcta: D
+    explicacio: |-
+      $P(A\mid B)=P(A)$ equival a $P(A\cap B)=P(A)P(B)$: $A$ i $B$ són independents. La independència és simètrica:
+
+      \[ P(B\mid A)=\frac{P(A\cap B)}{P(A)}=P(B). \]
+
+      A més, $A$ i $B^c$ també són independents, de manera que $P(A\mid B^c)=P(A)$. La intersecció té probabilitat $P(A)P(B)>0$.
+    referencia: |-
+      Probabilitat condicionada i independència
+    revisio: revisada
+
+  - id: E17-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Regla de Laplace amb dos daus
+    enunciat: |-
+      Es llancen dos daus equilibrats i independents. Quina és la probabilitat que la suma sigui 10?
+    opcions:
+      - |-
+        $\dfrac16$.
+      - |-
+        $\dfrac{5}{36}$.
+      - |-
+        $\dfrac{1}{12}$.
+      - |-
+        $\dfrac{1}{11}$.
+    correcta: C
+    explicacio: |-
+      Els 36 parells ordenats són equiprobables. Sumen 10 els parells $(4,6)$, $(5,5)$ i $(6,4)$:
+
+      \[ P(\text{suma}=10)=\frac{3}{36}=\frac{1}{12}. \]
+
+      $1/11$ suposaria que les 11 sumes possibles són equiprobables, i no ho són; $1/6$ és la probabilitat de la suma 7, i $5/36$, la de la suma 8.
+    referencia: |-
+      Regla de Laplace i càlcul de probabilitats
+    revisio: revisada
+
+  - id: E17-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Unió d'esdeveniments incompatibles
+    enunciat: |-
+      En una enquesta, $A$ és «la persona té 65 anys o més» i $B$, «la persona té menys de 16 anys», amb $P(A)=0{,}30$ i $P(B)=0{,}25$. Quina és la probabilitat que una persona triada a l'atzar pertanyi a algun dels dos grups?
+    opcions:
+      - |-
+        $0{,}55$.
+      - |-
+        $0{,}475$.
+      - |-
+        $0{,}075$.
+      - |-
+        $0{,}45$.
+    correcta: A
+    explicacio: |-
+      Els dos grups són incompatibles (ningú no pot tenir alhora 65 anys o més i menys de 16), i per tant $P(A\cap B)=0$:
+
+      \[ P(A\cup B)=0{,}30+0{,}25=0{,}55. \]
+
+      $0{,}475$ resultaria de restar $0{,}30\cdot0{,}25=0{,}075$ com si fossin independents, i $0{,}45$ és la probabilitat de no pertànyer a cap dels dos grups.
+    referencia: |-
+      Fenòmens aleatoris, esdeveniments i axiomes
+    revisio: revisada
+
+  - id: E17-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Seleccions ordenades amb reemplaçament
+    enunciat: |-
+      Un codi d'accés té 4 xifres, del 0 al 9, i les xifres es poden repetir. Quants codis diferents hi ha?
+    opcions:
+      - |-
+        5.040.
+      - |-
+        210.
+      - |-
+        40.
+      - |-
+        10.000.
+    correcta: D
+    explicacio: |-
+      Importa l'ordre i hi ha reemplaçament: $10^4=10.000$ codis.
+
+      5.040 són els codis sense xifres repetides ($10\cdot9\cdot8\cdot7$), i 210, les maneres de triar 4 xifres diferents sense tenir en compte l'ordre, $\binom{10}{4}$.
+    referencia: |-
+      Regla de Laplace i càlcul de probabilitats
+    revisio: revisada
+
+  - id: E17-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Combinacions sense repetició
+    enunciat: |-
+      S'han de triar 3 municipis, d'una llista de 8, per fer-hi una prova pilot. L'ordre no importa. Quantes seleccions diferents hi ha?
+    opcions:
+      - |-
+        336.
+      - |-
+        56.
+      - |-
+        512.
+      - |-
+        28.
+    correcta: B
+    explicacio: |-
+      Sense ordre ni reemplaçament:
+
+      \[ \binom83=\frac{8\cdot7\cdot6}{3!}=56. \]
+
+      336 comptaria cada selecció en els $3!=6$ ordres possibles; 512 ($8^3$) permetria repetir municipi i tindria en compte l'ordre, i 28 ($\binom82$) correspon a triar-ne només 2.
+    referencia: |-
+      Regla de Laplace i càlcul de probabilitats
+    revisio: revisada
+
+  - id: E17-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Assignació de càrrecs
+    enunciat: |-
+      Entre 6 persones s'han d'assignar la presidència, la secretaria i una vocalia, i ningú no pot ocupar dos càrrecs. De quantes maneres es poden assignar els tres càrrecs?
+    opcions:
+      - |-
+        120.
+      - |-
+        20.
+      - |-
+        216.
+      - |-
+        720.
+    correcta: A
+    explicacio: |-
+      Importa l'ordre (cada càrrec és diferent) i no hi ha reemplaçament: $6\cdot5\cdot4=120$.
+
+      20 ($\binom63$) només compta quines tres persones formen la mesa, sense assignar-los els càrrecs; 216 ($6^3$) permetria que una persona tingués més d'un càrrec, i 720 ($6!$) ordena les 6 persones.
+    referencia: |-
+      Regla de Laplace i càlcul de probabilitats
+    revisio: revisada
+
+  - id: E17-036
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Coincidències pel complementari
+    enunciat: |-
+      Quatre persones neixen en mesos independents i equiprobables (12 mesos). Quina és, aproximadament, la probabilitat que almenys dues hagin nascut el mateix mes?
+    opcions:
+      - |-
+        $0{,}57$.
+      - |-
+        $0{,}50$.
+      - |-
+        $0{,}43$.
+      - |-
+        $0{,}33$.
+    correcta: C
+    explicacio: |-
+      Passem pel complementari, «tots quatre en mesos diferents». Hi ha $12^4$ assignacions equiprobables, i $12\cdot11\cdot10\cdot9$ amb tots els mesos diferents:
+
+      \[ P(\text{tots diferents})=\frac{11.880}{20.736}\approx0{,}573. \]
+
+      La probabilitat demanada és $1-0{,}573\approx0{,}43$. $0{,}57$ és el complementari; $0{,}50$ surt de $\binom42/12$, que compta més d'una vegada els casos amb diverses coincidències, i $0{,}33$ és $4/12$.
+    referencia: |-
+      Regla de Laplace i càlcul de probabilitats
+    revisio: revisada
+
+  - id: E17-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Probabilitat condicionada amb recomptes
+    enunciat: |-
+      D'un cens de 400 empreses, 160 exporten i 100 han innovat. Hi ha 40 empreses que exporten i han innovat. Si es tria a l'atzar una de les empreses que han innovat, quina és la probabilitat que exporti?
+    opcions:
+      - |-
+        $0{,}25$.
+      - |-
+        $0{,}10$.
+      - |-
+        $0{,}63$.
+      - |-
+        $0{,}40$.
+    correcta: D
+    explicacio: |-
+      El conjunt de referència són les 100 empreses que han innovat:
+
+      \[ P(\text{exporta}\mid\text{innova})=\frac{40}{100}=0{,}40. \]
+
+      $0{,}25=40/160$ és la probabilitat inversa, $P(\text{innova}\mid\text{exporta})$; $0{,}10=40/400$ és la probabilitat conjunta, i $0{,}63\approx100/160$ divideix dos totals marginals.
+    referencia: |-
+      Probabilitat total i teorema de Bayes
+    revisio: revisada
+
+  - id: E17-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comprovació de la independència
+    enunciat: |-
+      En una població, $P(A)=0{,}60$, $P(B)=0{,}30$ i $P(A\cap B)=0{,}15$. Són independents $A$ i $B$?
+    opcions:
+      - |-
+        Sí, perquè $P(A\cap B)$ és positiva.
+      - |-
+        No, perquè $P(A\mid B)=0{,}50$ i $P(A)=0{,}60$.
+      - |-
+        No, perquè són incompatibles.
+      - |-
+        Sí, perquè $P(A\mid B)=0{,}60=P(A)$.
+    correcta: B
+    explicacio: |-
+      Si fossin independents, $P(A\cap B)=0{,}60\cdot0{,}30=0{,}18$, però val $0{,}15$. Equivalentment,
+
+      \[ P(A\mid B)=\frac{0{,}15}{0{,}30}=0{,}50\neq0{,}60. \]
+
+      Una intersecció positiva no implica independència, i com que $P(A\cap B)>0$, no són incompatibles.
+    referencia: |-
+      Probabilitat condicionada i independència
+    revisio: revisada
+
+  - id: E17-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Almenys un error amb fonts independents
+    enunciat: |-
+      Dues fonts administratives independents tenen una probabilitat d'error de $0{,}20$ i $0{,}30$, respectivament, en un mateix registre. Quina és la probabilitat que almenys una de les dues fonts tingui error en aquest registre?
+    opcions:
+      - |-
+        $0{,}44$.
+      - |-
+        $0{,}50$.
+      - |-
+        $0{,}56$.
+      - |-
+        $0{,}06$.
+    correcta: A
+    explicacio: |-
+      Pel complementari: per independència, cap de les dues no té error amb probabilitat $0{,}80\cdot0{,}70=0{,}56$. Per tant,
+
+      \[ P(\text{almenys un error})=1-0{,}56=0{,}44. \]
+
+      També: $0{,}20+0{,}30-0{,}20\cdot0{,}30=0{,}44$. $0{,}50$ suma sense restar la intersecció, i $0{,}06$ és la probabilitat que fallin totes dues.
+    referencia: |-
+      Probabilitat condicionada i independència
+    revisio: revisada
+
+  - id: E17-040
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Regla del producte sense reemplaçament
+    enunciat: |-
+      D'un fitxer de 10 registres, 7 són vàlids. Se n'extreuen 3, un darrere l'altre, a l'atzar i sense reemplaçament. Quina és, aproximadament, la probabilitat que tots tres siguin vàlids?
+    opcions:
+      - |-
+        $0{,}34$.
+      - |-
+        $0{,}21$.
+      - |-
+        $0{,}29$.
+      - |-
+        $0{,}71$.
+    correcta: C
+    explicacio: |-
+      Per la regla del producte,
+
+      \[ P=\frac{7}{10}\cdot\frac{6}{9}\cdot\frac{5}{8}=\frac{210}{720}\approx0{,}29, \]
+
+      que coincideix amb $\binom73/\binom{10}{3}=35/120$. $0{,}34$ ($0{,}7^3$) correspondria a extraccions amb reemplaçament; $0{,}21$ ($0{,}7\cdot0{,}6\cdot0{,}5$) redueix la proporció en una dècima a cada pas en lloc de recomptar, i $0{,}71$ és el complementari.
+    referencia: |-
+      Probabilitat condicionada i independència
+    revisio: revisada
+
+  - id: E17-041
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Teorema de Bayes amb tres grups
+    enunciat: |-
+      Una enquesta es fa per web (el 50% de les entrevistes), per telèfon (el 30%) i presencialment (el 20%). La proporció d'entrevistes amb errors és del 2%, el 5% i el 10%, respectivament. Si una entrevista triada a l'atzar té errors, quina és, aproximadament, la probabilitat que sigui presencial?
+    opcions:
+      - |-
+        $0{,}20$.
+      - |-
+        $0{,}10$.
+      - |-
+        $0{,}33$.
+      - |-
+        $0{,}44$.
+    correcta: D
+    explicacio: |-
+      Sigui $E$ «l'entrevista té errors». Per la probabilitat total,
+
+      \[ P(E)=0{,}5\cdot0{,}02+0{,}3\cdot0{,}05+0{,}2\cdot0{,}10=0{,}045. \]
+
+      Pel teorema de Bayes,
+
+      \[ P(\text{pres.}\mid E)=\frac{0{,}2\cdot0{,}10}{0{,}045}=\frac{0{,}020}{0{,}045}\approx0{,}44. \]
+
+      $0{,}20$ és la probabilitat a priori; $0{,}10$ és $P(E\mid\text{pres.})$, i $0{,}33$ és la probabilitat a posteriori de l'entrevista telefònica.
+    referencia: |-
+      Probabilitat total i teorema de Bayes
+    revisio: revisada
+
+  - id: E17-042
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Probabilitat total de no-resposta
+    enunciat: |-
+      Una població es divideix en tres zones que representen el 60%, el 25% i el 15% de les persones. La taxa de no-resposta d'una enquesta és del 10%, el 20% i el 30%, respectivament. Quina és la taxa de no-resposta del conjunt de la població?
+    opcions:
+      - |-
+        20,0%.
+      - |-
+        15,5%.
+      - |-
+        24,5%.
+      - |-
+        10,0%.
+    correcta: B
+    explicacio: |-
+      Sigui $N$ «no respondre». Per la fórmula de la probabilitat total,
+
+      \[ P(N)=0{,}60\cdot0{,}10+0{,}25\cdot0{,}20+0{,}15\cdot0{,}30=0{,}155. \]
+
+      El 20% és la mitjana simple de les tres taxes, que ignora el pes de cada zona; el 24,5% aplica els pesos a les taxes en l'ordre invers, i el 10% és només la taxa de la zona més gran.
+    referencia: |-
+      Probabilitat total i teorema de Bayes
+    revisio: revisada
+
+  - id: E17-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Valor predictiu positiu
+    enunciat: |-
+      Una prova detecta registres fraudulents. La prevalença del frau és del 2%, la sensibilitat de la prova és del 95% i l'especificitat, del 90%. Si un registre dona positiu, quina és, aproximadament, la probabilitat que sigui fraudulent?
+    opcions:
+      - |-
+        $0{,}019$.
+      - |-
+        $0{,}117$.
+      - |-
+        $0{,}162$.
+      - |-
+        $0{,}021$.
+    correcta: C
+    explicacio: |-
+      Pensem en 10.000 registres: 200 són fraus, i en donen positiu $0{,}95\cdot200=190$; dels 9.800 correctes, en donen positiu $0{,}10\cdot9.800=980$. Hi ha 1.170 positius:
+
+      \[ P(\text{frau}\mid\text{positiu})=\frac{190}{1.170}\approx0{,}162. \]
+
+      $0{,}019$ és $P(\text{frau}\cap\text{positiu})$; $0{,}117$ és $P(\text{positiu})$, i $0{,}021$ resulta de fer servir l'especificitat ($0{,}90$) com si fos la probabilitat de positiu dels registres correctes.
+    referencia: |-
+      Probabilitat total i teorema de Bayes
+    revisio: revisada
+
+  - id: E17-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Valor predictiu negatiu
+    enunciat: |-
+      La prevalença d'un error en un fitxer és del 10%. Un control el detecta amb una sensibilitat del 80% i una especificitat del 90%. Si un registre dona negatiu, quina és, aproximadament, la probabilitat que sigui correcte?
+    opcions:
+      - |-
+        97,6%.
+      - |-
+        90,0%.
+      - |-
+        81,0%.
+      - |-
+        83,0%.
+    correcta: A
+    explicacio: |-
+      Els negatius provenen dels registres correctes que el control no marca ($0{,}90\cdot0{,}90=0{,}81$) i dels erronis que se li escapen ($0{,}10\cdot0{,}20=0{,}02$):
+
+      \[ P(\text{correcte}\mid\text{negatiu})=\frac{0{,}81}{0{,}81+0{,}02}=\frac{0{,}81}{0{,}83}\approx0{,}976. \]
+
+      El 90% és l'especificitat, $P(\text{negatiu}\mid\text{correcte})$; el 81% és $P(\text{correcte}\cap\text{negatiu})$, i el 83%, $P(\text{negatiu})$.
+    referencia: |-
+      Probabilitat total i teorema de Bayes
+    revisio: revisada
+
+  - id: E17-045
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Condicionar canvia el conjunt de referència
+    enunciat: |-
+      En una població, $P(A)=0{,}40$, $P(B)=0{,}20$ i $P(A\cap B)=0{,}12$. Quant valen $P(A\mid B)$ i $P(B\mid A)$?
+    opcions:
+      - |-
+        $P(A\mid B)=0{,}30$ i $P(B\mid A)=0{,}60$.
+      - |-
+        $P(A\mid B)=0{,}12$ i $P(B\mid A)=0{,}12$.
+      - |-
+        $P(A\mid B)=0{,}60$ i $P(B\mid A)=0{,}60$.
+      - |-
+        $P(A\mid B)=0{,}60$ i $P(B\mid A)=0{,}30$.
+    correcta: D
+    explicacio: |-
+      El numerador és el mateix, però canvia el conjunt de referència:
+
+      \[ P(A\mid B)=\frac{0{,}12}{0{,}20}=0{,}60,\qquad P(B\mid A)=\frac{0{,}12}{0{,}40}=0{,}30. \]
+
+      Intercanviar-les és confondre el condicionament, i $0{,}12$ és la probabilitat conjunta.
+    referencia: |-
+      Probabilitat total i teorema de Bayes
+    revisio: revisada
+
+  - id: E17-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Independència dos a dos sense independència mútua
+    enunciat: |-
+      Es llancen dues monedes equilibrades i independents. Siguin $A$ «la primera surt cara», $B$ «la segona surt cara» i $C$ «surt exactament una cara». Quina afirmació és correcta?
+    opcions:
+      - |-
+        Són mútuament independents, perquè cada parella ho és.
+      - |-
+        Són independents dos a dos, però no mútuament independents.
+      - |-
+        $A$ i $C$ no són independents, perquè $C$ depèn de la primera moneda.
+      - |-
+        No són independents dos a dos, perquè $A\cap B\cap C=\varnothing$.
+    correcta: B
+    explicacio: |-
+      Cada esdeveniment té probabilitat $1/2$. $A\cap B$ és (cara, cara); $A\cap C$, (cara, creu), i $B\cap C$, (creu, cara). Cadascun té probabilitat $1/4=(1/2)^2$, i per tant les tres parelles són independents. En canvi, si surten dues cares no pot sortir exactament una cara:
+
+      \[ P(A\cap B\cap C)=0\neq\frac18=P(A)P(B)P(C). \]
+
+      Que $C$ «depengui» de la primera moneda no impedeix que $P(A\cap C)=P(A)P(C)$.
+    referencia: |-
+      Probabilitat condicionada i independència
+    revisio: revisada
+
+  - id: E17-047
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Unió a partir d'una probabilitat condicionada
+    enunciat: |-
+      En una població, $P(A)=0{,}30$, $P(B)=0{,}50$ i $P(B\mid A)=0{,}40$. Quina és $P(A\cup B)$?
+    opcions:
+      - |-
+        $0{,}65$.
+      - |-
+        $0{,}80$.
+      - |-
+        $0{,}68$.
+      - |-
+        $0{,}70$.
+    correcta: C
+    explicacio: |-
+      Per la regla del producte, $P(A\cap B)=P(B\mid A)P(A)=0{,}40\cdot0{,}30=0{,}12$. Aleshores
+
+      \[ P(A\cup B)=0{,}30+0{,}50-0{,}12=0{,}68. \]
+
+      $0{,}65$ suposa independència ($P(A\cap B)=0{,}15$), $0{,}80$ no resta la intersecció, i $0{,}70$ suma $P(A)$ i $P(B\mid A)$.
+    referencia: |-
+      Probabilitat condicionada i independència
+    revisio: revisada
+
+  - id: E17-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Màxim de dos daus
+    enunciat: |-
+      Es llancen dos daus equilibrats i independents. Quina és la probabilitat que el resultat més alt dels dos sigui exactament 4?
+    opcions:
+      - |-
+        $\dfrac16$.
+      - |-
+        $\dfrac19$.
+      - |-
+        $\dfrac29$.
+      - |-
+        $\dfrac{7}{36}$.
+    correcta: D
+    explicacio: |-
+      El màxim és 4 o menys en $4^2=16$ parells, i 3 o menys en $3^2=9$. Per tant, és exactament 4 en $16-9=7$ parells: $(4,1)$, $(4,2)$, $(4,3)$, $(1,4)$, $(2,4)$, $(3,4)$ i $(4,4)$.
+
+      \[ P(\max=4)=\frac{7}{36}. \]
+
+      $2/9=8/36$ compta dues vegades el parell $(4,4)$; $1/9=4/36$ només té en compte els casos en què el primer dau és 4, i $1/6$ és la probabilitat que un dau concret surti 4.
+    referencia: |-
+      Regla de Laplace i càlcul de probabilitats
+    revisio: revisada
+
+  - id: E17-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Condicionament a «almenys un»
+    enunciat: |-
+      Es llancen dos daus equilibrats i independents. Sabem que almenys un dels dos ha sortit 6. Quina és la probabilitat que tots dos hagin sortit 6?
+    opcions:
+      - |-
+        $\dfrac{1}{11}$.
+      - |-
+        $\dfrac16$.
+      - |-
+        $\dfrac{1}{36}$.
+      - |-
+        $\dfrac{11}{36}$.
+    correcta: A
+    explicacio: |-
+      La condició «almenys un 6» deixa $36-25=11$ parells ordenats equiprobables, i només un és $(6,6)$:
+
+      \[ P(\text{dos 6}\mid\text{almenys un 6})=\frac{1/36}{11/36}=\frac{1}{11}. \]
+
+      $1/6$ seria la resposta si sabéssim que un dau concret (per exemple, el primer) ha sortit 6; $1/36$ ignora la condició, i $11/36$ és la probabilitat de la condició.
+    referencia: |-
+      Probabilitat condicionada i independència
+    revisio: revisada
+
+  - id: E17-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mostra sense reemplaçament: exactament un erroni
+    enunciat: |-
+      D'un fitxer de 12 registres, 3 són erronis. Se'n revisen 3 a l'atzar, sense reemplaçament. Quina és, aproximadament, la probabilitat que exactament un dels revisats sigui erroni?
+    opcions:
+      - |-
+        $0{,}38$.
+      - |-
+        $0{,}49$.
+      - |-
+        $0{,}42$.
+      - |-
+        $0{,}62$.
+    correcta: B
+    explicacio: |-
+      Hi ha $\binom{12}{3}=220$ mostres equiprobables. Les favorables trien 1 dels 3 erronis i 2 dels 9 correctes:
+
+      \[ P=\frac{\binom31\binom92}{\binom{12}{3}}=\frac{3\cdot36}{220}=\frac{108}{220}\approx0{,}49. \]
+
+      $0{,}38=84/220$ és la probabilitat que cap no sigui erroni; $0{,}62$, la que n'hi hagi almenys un, i $0{,}42$ ($3\cdot0{,}25\cdot0{,}75^2$) suposaria extraccions amb reemplaçament.
+    referencia: |-
+      Regla de Laplace i càlcul de probabilitats
+    revisio: revisada

@@ -7,7 +7,7 @@ titol: |-
 preguntes:
   - id: E47-001
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Criteris d'R+D
@@ -27,7 +27,7 @@ preguntes:
     correcta: C
     explicacio: |-
       El desenvolupament i la prova d'un material nou poden reunir novetat, creativitat, incertesa, sistematicitat i transferibilitat o reproductibilitat. Les compres ordinàries d'equipament, els controls rutinaris i la formació habitual no constitueixen R+D per si mateixos.
-    revisio: pendent
+    revisio: revisada
 
   - id: E47-002
     tipus: teorica
@@ -51,7 +51,7 @@ preguntes:
     correcta: B
     explicacio: |-
       La innovació requereix una diferència significativa respecte dels productes o processos anteriors de l'empresa i la seva introducció efectiva al mercat o posada en ús. Pot ser nova per a l'empresa sense ser una novetat mundial.
-    revisio: pendent
+    revisio: revisada
 
   - id: E47-003
     tipus: teorica
@@ -75,7 +75,7 @@ preguntes:
     correcta: C
     explicacio: |-
       Cal separar qui executa l'activitat de qui la finança. Les universitats es classifiquen en ensenyament superior, també quan són públiques. L'Administració aporta el finançament, però no executa aquesta recerca.
-    revisio: pendent
+    revisio: revisada
 
   - id: E47-004
     tipus: teorica
@@ -99,7 +99,7 @@ preguntes:
     correcta: D
     explicacio: |-
       El Manual d'Oslo 2018 distingeix innovacions de producte i de processos de negoci. Aquest segon grup incorpora funcions que la classificació anterior tractava separadament, com organització i comercialització. No s'exclouen pel fet de no ser estrictament tecnològiques.
-    revisio: pendent
+    revisio: revisada
 
   - id: E47-005
     tipus: teorica
@@ -123,7 +123,7 @@ preguntes:
     correcta: A
     explicacio: |-
       Els indicadors poden referir-se a llars, persones o empreses, amb grups d'edat i períodes diferents. L'accés de la llar no implica ús de tots els membres, i les dades de persones de 16 a 74 anys no cobreixen automàticament tota la població.
-    revisio: pendent
+    revisio: revisada
 
   - id: E47-006
     tipus: practica
@@ -151,11 +151,11 @@ preguntes:
       \[ 300.000+100.000=400.000\text{ euros}. \]
 
       Els 100.000 euros pagats a la universitat són despesa externa per a l'empresa i financen l'execució de la universitat. Tornar-los a sumar duplicaria la mateixa activitat.
-    revisio: pendent
+    revisio: revisada
 
   - id: E47-007
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Personal en equivalència a jornada completa
@@ -181,11 +181,11 @@ preguntes:
       El temps dedicat a R+D en equivalència a jornada completa és:
 
       \[ EJC=8\cdot1+6\cdot0,5=11. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E47-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Activitats i intensitat d'innovació
@@ -209,7 +209,7 @@ preguntes:
       \[ I=\frac{200.000}{5.000.000}\cdot100=4\%. \]
 
       L'empresa ha fet activitats innovadores, però encara no ha implementat cap innovació. La despesa orientada a innovar no implica necessàriament haver obtingut una innovació durant el període.
-    revisio: pendent
+    revisio: revisada
 
   - id: E47-009
     tipus: practica
@@ -241,7 +241,7 @@ preguntes:
       \[ \frac{15}{50}\cdot100=30\%. \]
 
       El primer indicador compta empreses; el segon relaciona imports de facturació.
-    revisio: pendent
+    revisio: revisada
 
   - id: E47-010
     tipus: practica
@@ -265,4 +265,964 @@ preguntes:
     correcta: B
     explicacio: |-
       Els 10.000 tràmits mesuren operacions; les 4.000 persones, usuaris diferents, i el 90%, disponibilitat de procediments digitals. No es pot deduir el percentatge de residents usuaris sense conèixer la població i la residència dels usuaris, ni atribuir tota la manca d'ús als procediments no digitalitzats.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E47-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Manual de Frascati
+    enunciat: |-
+      Quin és el referent internacional de les estadístiques d'R+D?
+    opcions:
+      - |-
+        El Manual d'Oslo de l'OCDE.
+      - |-
+        El Manual de Canberra de l'OCDE.
+      - |-
+        El SEC 2010 d'Eurostat.
+      - |-
+        El Manual de Frascati de l'OCDE.
+    correcta: D
+    explicacio: |-
+      El referent de l'R+D és el Manual de Frascati de l'OCDE. El Manual d'Oslo (OCDE i Eurostat) és el de la innovació, i el SEC 2010 és el marc de la comptabilitat nacional.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Novetat de la innovació
+    enunciat: |-
+      Segons el Manual d'Oslo, per a qui ha de ser nou un producte o procés perquè sigui una innovació?
+    opcions:
+      - |-
+        Per al mercat mundial.
+      - |-
+        Almenys per a l'empresa que l'introdueix.
+      - |-
+        Per a tot el sector d'activitat de l'Estat.
+      - |-
+        Per al conjunt del mercat europeu.
+    correcta: B
+    explicacio: |-
+      La novetat pot ser-ho per a l'empresa, sense ser una novetat mundial: una empresa innova si implanta un procés significativament millor que el seu anterior, encara que altres ja l'utilitzin.
+    referencia: |-
+      Innovació tecnològica
+    revisio: revisada
+
+  - id: E47-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Bretxa digital
+    enunciat: |-
+      Què és la bretxa digital?
+    opcions:
+      - |-
+        La desigualtat en accés, competències, usos i beneficis digitals.
+      - |-
+        La diferència de velocitat entre connexions fixes i mòbils.
+      - |-
+        El percentatge de llars que no tenen cap ordinador.
+      - |-
+        La diferència entre les empreses TIC i les no TIC.
+    correcta: A
+    explicacio: |-
+      La bretxa digital és la desigualtat en l'accés, les competències, els usos i els beneficis de les tecnologies. No es limita a l'equipament: també compta saber-les utilitzar i poder completar activitats.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Edats de l'Enquesta TIC a les llars
+    enunciat: |-
+      A quin grup d'edat es refereixen els principals resultats europeus comparables de l'Enquesta TIC a les llars?
+    opcions:
+      - |-
+        De 18 a 65 anys.
+      - |-
+        De 10 a 74 anys.
+      - |-
+        De 16 a 74 anys.
+      - |-
+        De 16 anys o més.
+    correcta: C
+    explicacio: |-
+      Els principals resultats comparables es refereixen a persones de 16 a 74 anys i a habitatges amb almenys una persona d'aquest grup. Hi ha informació específica sobre menors de 10 a 15 anys, però un indicador de 16 a 74 anys no cobreix tota la població.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Definició de comerç electrònic
+    enunciat: |-
+      Què defineix principalment el comerç electrònic en les estadístiques TIC d'empreses?
+    opcions:
+      - |-
+        El pagament amb targeta o mitjans digitals.
+      - |-
+        El procediment utilitzat per fer la comanda.
+      - |-
+        El lliurament del producte a domicili.
+      - |-
+        La venda de productes digitals.
+    correcta: B
+    explicacio: |-
+      El comerç electrònic es defineix principalment pel procediment de la comanda (webs, aplicacions o sistemes automatitzats). El pagament i el lliurament poden ser presencials.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Criteris de Frascati
+    enunciat: |-
+      Quin conjunt correspon als cinc criteris del Manual de Frascati per considerar una activitat com a R+D?
+    opcions:
+      - |-
+        Novetat, creativitat, incertesa, sistematicitat i transferibilitat.
+      - |-
+        Novetat, rendibilitat, incertesa, sistematicitat i patentabilitat.
+      - |-
+        Creativitat, utilitat, rendibilitat, eficiència i difusió.
+      - |-
+        Novetat, implantació, diferència, mercat i ús efectiu.
+    correcta: A
+    explicacio: |-
+      Els cinc criteris són novetat, creativitat, incertesa, sistematicitat i transferibilitat o reproductibilitat. La rendibilitat o la patent no són requisits, i la implantació efectiva és un requisit de la innovació, no de l'R+D.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Àmbit de l'R+D
+    enunciat: |-
+      Quina afirmació sobre l'àmbit de l'R+D és correcta?
+    opcions:
+      - |-
+        Es limita als laboratoris i a l'enginyeria.
+      - |-
+        Només la poden executar empreses i universitats.
+      - |-
+        També es pot fer en ciències socials i humanitats.
+      - |-
+        Exclou la recerca sense aplicació pràctica immediata.
+    correcta: C
+    explicacio: |-
+      L'R+D no es limita a laboratoris i enginyeria: també pot desenvolupar-se en ciències socials i humanitats. La recerca bàsica, sense aplicació immediata, és R+D, i hi ha quatre sectors d'execució.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Recerca aplicada
+    enunciat: |-
+      Investigar com evitar la degradació d'un material en un tipus d'envàs concret és:
+    opcions:
+      - |-
+        Recerca bàsica.
+      - |-
+        Desenvolupament experimental.
+      - |-
+        Innovació de procés.
+      - |-
+        Recerca aplicada.
+    correcta: D
+    explicacio: |-
+      És recerca aplicada perquè busca coneixement orientat a un objectiu pràctic específic. Estudiar com es degrada el material per comprendre el fenomen seria recerca bàsica, i construir i provar prototips de l'envàs, desenvolupament experimental.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Despesa interna
+    enunciat: |-
+      Què és la despesa interna en R+D d'una unitat?
+    opcions:
+      - |-
+        La que la unitat finança, l'executi qui l'executi.
+      - |-
+        L'executada dins la unitat, la financi qui la financi.
+      - |-
+        La que la unitat encarrega a altres unitats.
+      - |-
+        Només la despesa en personal investigador.
+    correcta: B
+    explicacio: |-
+      La despesa interna correspon a l'activitat executada dins de la unitat, independentment de qui la finança, i inclou despesa corrent (personal i funcionament) i de capital. L'R+D encarregada a altres unitats és despesa externa.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Personal d'R+D
+    enunciat: |-
+      Quina afirmació sobre el personal d'R+D és correcta?
+    opcions:
+      - |-
+        Tot el personal d'R+D és personal investigador.
+      - |-
+        Les persones físiques i els EJC coincideixen sempre.
+      - |-
+        Inclou personal investigador, tècnic i de suport.
+      - |-
+        Els EJC compten persones, no temps dedicat.
+    correcta: C
+    explicacio: |-
+      Es distingeixen personal investigador, tècnic i altre personal de suport. Les persones físiques compten persones, i l'EJC, el temps efectivament dedicat a R+D en jornades completes.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Empresa innovadora i activitats innovadores
+    enunciat: |-
+      Una empresa ha fet activitats orientades a innovar que encara no han culminat en cap innovació. Com es classifica?
+    opcions:
+      - |-
+        Amb activitats innovadores, però no innovadora.
+      - |-
+        Empresa innovadora del període de referència.
+      - |-
+        Empresa sense cap activitat d'innovació.
+      - |-
+        Empresa del sector d'R+D.
+    correcta: A
+    explicacio: |-
+      Una empresa innovadora ha introduït una innovació durant el període; una empresa amb activitats innovadores n'ha fet, encara que no hagin culminat en cap innovació.
+    referencia: |-
+      Innovació tecnològica
+    revisio: revisada
+
+  - id: E47-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Períodes de l'enquesta d'innovació
+    enunciat: |-
+      Quina afirmació sobre els períodes de referència de l'Enquesta sobre innovació a les empreses és correcta?
+    opcions:
+      - |-
+        Tota la informació es refereix a l'any de referència.
+      - |-
+        Tota la informació es refereix a un període de tres anys.
+      - |-
+        És una enquesta mensual des de l'any 2020.
+      - |-
+        Les innovacions abasten tres anys; la despesa, un.
+    correcta: D
+    explicacio: |-
+      La informació sobre innovacions es refereix habitualment a un període de tres anys, i la despesa, a l'any de referència. Des de 2020 l'enquesta és biennal.
+    referencia: |-
+      Innovació tecnològica
+    revisio: revisada
+
+  - id: E47-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Empreses TIC i empreses usuàries
+    enunciat: |-
+      Un restaurant que gestiona les reserves en línia, com es considera en les estadístiques TIC?
+    opcions:
+      - |-
+        Com una empresa del sector TIC.
+      - |-
+        Com una empresa usuària de TIC.
+      - |-
+        Com una empresa de comerç electrònic, sempre.
+      - |-
+        Fora de l'àmbit de les estadístiques TIC.
+    correcta: B
+    explicacio: |-
+      Cal distingir les empreses que produeixen béns i serveis TIC de les que en fan ús. Un restaurant amb reserves en línia utilitza TIC, però no es converteix en una empresa del sector TIC.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interpretació de la intensitat d'R+D
+    enunciat: |-
+      La intensitat d'R+D d'un territori augmenta sense que n'hagi augmentat la despesa interna. Quina explicació és possible?
+    opcions:
+      - |-
+        Que hagi augmentat el nombre de patents.
+      - |-
+        Que hagi augmentat el personal en EJC.
+      - |-
+        Que hagi disminuït el PIB del territori.
+      - |-
+        Que hagin augmentat les innovacions.
+    correcta: C
+    explicacio: |-
+      La intensitat és despesa interna/PIB: amb la despesa constant, només pot augmentar si baixa el PIB. A més, mesura recursos destinats a R+D, no resultats com patents o innovacions.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sectors d'execució
+    enunciat: |-
+      Quins són els sectors d'execució de l'Estadística sobre activitats d'R+D?
+    opcions:
+      - |-
+        Empreses, Administració, ensenyament superior i IPSFL.
+      - |-
+        Sector públic i sector privat, segons la titularitat.
+      - |-
+        Empreses, llars, Administració i resta del món.
+      - |-
+        Indústria, serveis, universitats i hospitals.
+    correcta: A
+    explicacio: |-
+      Els quatre sectors són empreses, Administració pública, ensenyament superior i institucions privades sense finalitat de lucre, segons les definicions de Frascati. No s'identifiquen amb la titularitat: una universitat pública és ensenyament superior.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Límits del desenvolupament experimental
+    enunciat: |-
+      Quina afirmació sobre el desenvolupament experimental és correcta?
+    opcions:
+      - |-
+        Inclou totes les tasques de fabricació i comercialització.
+      - |-
+        No genera cap coneixement addicional, només l'aplica.
+      - |-
+        És recerca sense cap aplicació pràctica concreta.
+      - |-
+        Pot incloure prototips, però no tota la fabricació posterior.
+    correcta: D
+    explicacio: |-
+      El desenvolupament experimental utilitza coneixements i en genera d'addicionals per obtenir o millorar productes i processos (per exemple, construir i provar prototips). No inclou automàticament les tasques posteriors de fabricació o comercialització.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ruptura del Manual d'Oslo 2018
+    enunciat: |-
+      Què va suposar l'aplicació del Manual d'Oslo 2018 per a les sèries d'innovació?
+    opcions:
+      - |-
+        Cap canvi, perquè les definicions no van variar.
+      - |-
+        Una ruptura de sèrie respecte de les definicions anteriors.
+      - |-
+        L'exclusió de la innovació organitzativa i comercial.
+      - |-
+        El pas de periodicitat biennal a periodicitat anual.
+    correcta: B
+    explicacio: |-
+      El Manual d'Oslo 2018 reorganitza la classificació en innovació de producte i de processos de negoci, cosa que va generar una ruptura de sèrie. Les funcions organitzatives i comercials s'integren en els processos de negoci; no s'exclouen.
+    referencia: |-
+      Innovació tecnològica
+    revisio: revisada
+
+  - id: E47-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Període de les vendes electròniques
+    enunciat: |-
+      En l'Enquesta sobre l'ús de TIC i del comerç electrònic a les empreses, a quin període es refereixen les vendes electròniques?
+    opcions:
+      - |-
+        Al primer trimestre de l'any de recollida.
+      - |-
+        Als darrers tres mesos abans de l'entrevista.
+      - |-
+        A l'any anterior al de la recollida.
+      - |-
+        A l'any complet en què es recullen les dades.
+    correcta: C
+    explicacio: |-
+      Les vendes electròniques i altres fluxos es refereixen a l'any anterior; algunes variables de situació descriuen el primer trimestre de l'any de recollida. Cal comprovar el període de cada indicador.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Enquesta territorial TIC
+    enunciat: |-
+      Com obté resultats per a petits àmbits territorials l'Enquesta territorial TIC a les llars d'Idescat?
+    opcions:
+      - |-
+        Pot fer servir tècniques d'estimació de petites àrees.
+      - |-
+        Amb un cens anual de totes les llars del territori.
+      - |-
+        Amb les dades de les operadores de telecomunicacions.
+      - |-
+        Aplicant els percentatges de Catalunya a cada municipi.
+    correcta: A
+    explicacio: |-
+      L'Enquesta territorial TIC a les llars complementa l'enquesta de l'INE amb estimacions territorials i, per obtenir resultats de petits àmbits, pot utilitzar tècniques d'estimació de petites àrees.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Índex de maduresa digital
+    enunciat: |-
+      Quina afirmació sobre l'Índex de maduresa digital de l'AOC és correcta?
+    opcions:
+      - |-
+        Mesura el percentatge de residents que fan tràmits en línia.
+      - |-
+        Es refereix a l'Administració General de l'Estat.
+      - |-
+        És un simple recompte dels tràmits electrònics fets.
+      - |-
+        És compost i depèn de les dimensions i ponderacions.
+    correcta: D
+    explicacio: |-
+      L'AOC elabora l'Índex de maduresa digital de les administracions locals: és un indicador compost, i la puntuació depèn de les dimensions i ponderacions de la metodologia. Els informes REINA es refereixen a l'Administració General de l'Estat.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Càlcul de la intensitat d'R+D
+    enunciat: |-
+      La despesa interna en R+D d'un territori és de 4.500 milions d'euros i el seu PIB, de 300.000 milions. Quina és la intensitat d'R+D?
+    opcions:
+      - |-
+        15%.
+      - |-
+        $0{,}15\%$.
+      - |-
+        $1{,}5\%$.
+      - |-
+        $66{,}7\%$.
+    correcta: C
+    explicacio: |-
+      $4.500/300.000\cdot100=1{,}5\%$. 15% i $0{,}15\%$ desplacen la coma, i $66{,}7$ inverteix el quocient.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Càlcul d'EJC
+    enunciat: |-
+      Deu persones dediquen cadascuna el 30% de la seva jornada anual a R+D. Quantes EJC representen?
+    opcions:
+      - |-
+        3 EJC.
+      - |-
+        10 EJC.
+      - |-
+        30 EJC.
+      - |-
+        $0{,}3$ EJC.
+    correcta: A
+    explicacio: |-
+      $10\cdot0{,}30=3$ EJC. 10 són les persones físiques, i 30 i $0{,}3$ no fan bé el càlcul del percentatge.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Percentatge d'empreses innovadores
+    enunciat: |-
+      D'un àmbit de 4.500 empreses, 1.800 han fet activitats innovadores i 1.350 han introduït alguna innovació. Quin és el percentatge d'empreses innovadores?
+    opcions:
+      - |-
+        40%.
+      - |-
+        75%.
+      - |-
+        70%.
+      - |-
+        30%.
+    correcta: D
+    explicacio: |-
+      $1.350/4.500=30\%$. 40% són les empreses amb activitats innovadores, 75% divideix per aquestes empreses, i 70% són les que no han innovat.
+    referencia: |-
+      Innovació tecnològica
+    revisio: revisada
+
+  - id: E47-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Despesa interna d'un territori
+    enunciat: |-
+      Una empresa executa R+D per 500 i paga 150 a una universitat perquè en faci. La universitat executa en total 400 (inclosos aquests 150), dels quals 200 els finança l'Administració, que a més executa R+D pròpia per 100. Quina és la despesa interna total del territori?
+    opcions:
+      - |-
+        1.150.
+      - |-
+        1.000.
+      - |-
+        1.350.
+      - |-
+        900.
+    correcta: B
+    explicacio: |-
+      S'agrega la despesa interna dels executors: $500+400+100=1.000$. Afegir els 150 encarregats (1.150) o també el finançament públic (1.350) duplicaria imports, i 900 oblida l'R+D executada per l'Administració.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Despesa corrent i de capital
+    enunciat: |-
+      Un centre dedica a R+D 600 en personal, 250 en altres costos de funcionament i 150 en equips. Quina és la despesa interna i quina part és corrent?
+    opcions:
+      - |-
+        1.000 i 85%.
+      - |-
+        850 i 100%.
+      - |-
+        1.000 i 60%.
+      - |-
+        1.000 i 15%.
+    correcta: A
+    explicacio: |-
+      Despesa interna: $600+250+150=1.000$. La corrent (personal i funcionament) és 850, un 85%. 60% només compta el personal, 15% és la despesa de capital, i 850 exclou els equips de la despesa interna.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Càlcul de la intensitat d'innovació
+    enunciat: |-
+      Una empresa té un volum de negoci de 12 milions i una despesa en activitats innovadores de 360.000 euros, dels quals 200.000 són R+D interna. Quina és la seva intensitat d'innovació?
+    opcions:
+      - |-
+        $1{,}67\%$.
+      - |-
+        30%.
+      - |-
+        3%.
+      - |-
+        $4{,}67\%$.
+    correcta: C
+    explicacio: |-
+      $360.000/12.000.000=3\%$. L'R+D ja forma part de les activitats innovadores: $1{,}67\%$ només la compta a ella, i $4{,}67\%$ la suma dues vegades. 30% desplaça la coma.
+    referencia: |-
+      Innovació tecnològica
+    revisio: revisada
+
+  - id: E47-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Persones físiques i EJC
+    enunciat: |-
+      Un grup té 5 persones dedicades íntegrament a R+D, 4 a mitja jornada i 10 que hi dediquen un 10% del temps. Quin personal representa?
+    opcions:
+      - |-
+        19 persones i 19 EJC.
+      - |-
+        8 persones i 19 EJC.
+      - |-
+        19 persones i 7 EJC.
+      - |-
+        19 persones i 8 EJC.
+    correcta: D
+    explicacio: |-
+      Persones físiques: $5+4+10=19$. EJC: $5+4\cdot0{,}5+10\cdot0{,}1=8$. 7 EJC oblida les deu persones del 10%.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Llars connectades i persones usuàries
+    enunciat: |-
+      En una mostra de 1.000 llars, 920 tenen internet. Hi viuen 2.400 persones de 16 a 74 anys, de les quals 2.016 l'han utilitzat en els darrers tres mesos. Quin percentatge de persones usuàries s'obté?
+    opcions:
+      - |-
+        92%.
+      - |-
+        84%.
+      - |-
+        $201{,}6\%$.
+      - |-
+        8%.
+    correcta: B
+    explicacio: |-
+      $2.016/2.400=84\%$ de persones usuàries. 92% és el percentatge de llars connectades, que mesura una altra cosa; $201{,}6\%$ divideix persones per llars, i 8% és la diferència entre tots dos percentatges.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Empreses i imports de comerç electrònic
+    enunciat: |-
+      De 600 empreses, 150 venen electrònicament. Facturen en conjunt 1.200 milions, dels quals 90 són vendes electròniques. Quins són el percentatge d'empreses que venen electrònicament i el pes d'aquestes vendes?
+    opcions:
+      - |-
+        25% i $7{,}5\%$.
+      - |-
+        $7{,}5\%$ i 25%.
+      - |-
+        25% i 25%.
+      - |-
+        $7{,}5\%$ i $7{,}5\%$.
+    correcta: A
+    explicacio: |-
+      Empreses: $150/600=25\%$. Pes monetari: $90/1.200=7{,}5\%$. El primer indicador compta empreses i el segon pondera per imports; poden donar resultats molt diferents.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Bretxa digital per edat
+    enunciat: |-
+      Utilitzen internet el 99% de les persones de 16 a 24 anys i el 60% de les de 65 a 74. Quina és la diferència absoluta i relativa entre els dos grups?
+    opcions:
+      - |-
+        39 punts i 39%.
+      - |-
+        39% i 65 punts.
+      - |-
+        39 punts i 65%.
+      - |-
+        65 punts i 39%.
+    correcta: C
+    explicacio: |-
+      Diferència absoluta: $99-60=39$ punts percentuals. Diferència relativa: $99/60-1=65\%$. Confondre punts i percentatge relatiu porta a les altres opcions.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tràmits i persones usuàries
+    enunciat: |-
+      Un municipi de 40.000 habitants registra 18.000 tràmits electrònics en un any, fets per 6.000 persones residents diferents. Quin percentatge de residents usuaris i quants tràmits per usuari s'obtenen?
+    opcions:
+      - |-
+        45% i 3.
+      - |-
+        15% i $0{,}33$.
+      - |-
+        45% i $0{,}33$.
+      - |-
+        15% i 3.
+    correcta: D
+    explicacio: |-
+      Residents usuaris: $6.000/40.000=15\%$. Tràmits per usuari: $18.000/6.000=3$. 45% divideix tràmits per habitants: 18.000 tràmits no són 18.000 persones.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Execució i finançament de l'R+D
+    enunciat: |-
+      Executen R+D: empreses, 1.200 (1.000 amb fons propis i 200 de l'Administració); ensenyament superior, 600 (400 de l'Administració, 150 d'empreses i 50 de l'estranger); Administració, 300 (fons propis); IPSFL, 100 (fons propis). Quin percentatge de la despesa interna finança l'Administració i quin n'executa?
+    opcions:
+      - |-
+        $13{,}6\%$ i $40{,}9\%$.
+      - |-
+        $40{,}9\%$ i $13{,}6\%$.
+      - |-
+        $40{,}9\%$ i $40{,}9\%$.
+      - |-
+        $52{,}3\%$ i $13{,}6\%$.
+    correcta: B
+    explicacio: |-
+      Despesa interna total: 2.200. Finança l'Administració $200+400+300=900$ ($40{,}9\%$) i n'executa 300 ($13{,}6\%$). La primera opció intercanvia execució i finançament, i $52{,}3\%$ és el finançament de les empreses.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Investigadors per mil ocupats
+    enunciat: |-
+      Un territori té 12.000 investigadors (persones físiques), que equivalen a 7.800 EJC, i 3,9 milions d'ocupats. Quants investigadors en EJC hi ha per cada 1.000 ocupats?
+    opcions:
+      - |-
+        $2{,}0$.
+      - |-
+        $3{,}08$.
+      - |-
+        $0{,}2$.
+      - |-
+        20.
+    correcta: A
+    explicacio: |-
+      $7.800/3.900.000\cdot1.000=2{,}0$. $3{,}08$ usa les persones físiques en lloc dels EJC, i $0{,}2$ i 20 s'equivoquen d'escala.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Llindar de dimensió
+    enunciat: |-
+      Una enquesta d'innovació d'empreses de 10 o més ocupats estima 6.000 innovadores sobre 20.000 empreses (30%). El territori té 600.000 empreses en total. Quina interpretació és correcta?
+    opcions:
+      - |-
+        El 30% de les 600.000 empreses són innovadores.
+      - |-
+        Només l'1% de les empreses del territori innoven.
+      - |-
+        El 30% es refereix a les de 10 o més ocupats.
+      - |-
+        Cal ponderar per volum de negoci per obtenir el 30%.
+    correcta: C
+    explicacio: |-
+      El 30% es refereix a l'àmbit de l'enquesta (10 o més ocupats) i no representa automàticament les microempreses. Estendre'l a 600.000 empreses o dividir 6.000 entre 600.000 (1%) ignora la cobertura.
+    referencia: |-
+      Innovació tecnològica
+    revisio: revisada
+
+  - id: E47-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Agregació per grups de dimensió
+    enunciat: |-
+      Venen electrònicament el 15% de les 1.000 empreses de 10 a 49 ocupats i el 40% de les 200 empreses de 50 o més. Quin percentatge d'empreses de 10 o més ocupats ven electrònicament?
+    opcions:
+      - |-
+        $27{,}5\%$.
+      - |-
+        40%.
+      - |-
+        15%.
+      - |-
+        $19{,}2\%$.
+    correcta: D
+    explicacio: |-
+      $(150+80)/1.200\approx19{,}2\%$. $27{,}5\%$ fa la mitjana simple dels percentatges sense ponderar pel nombre d'empreses de cada grup.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mitjana i grups en la bretxa digital
+    enunciat: |-
+      El 90% de la població de 16 a 74 anys usa internet. El grup de 65 a 74 anys, que és el 15% d'aquesta població, té un ús del 60%. Quin és l'ús de la resta de la població de 16 a 74 anys?
+    opcions:
+      - |-
+        90%.
+      - |-
+        $95{,}3\%$.
+      - |-
+        81%.
+      - |-
+        120%.
+    correcta: B
+    explicacio: |-
+      $0{,}90=0{,}15\cdot0{,}60+0{,}85\cdot x$, d'on $x=0{,}81/0{,}85\approx95{,}3\%$. 81% oblida dividir per 0,85, i 120% no pondera. Una mitjana elevada pot amagar problemes en grups concrets.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Despesa interna i externa d'una empresa
+    enunciat: |-
+      Una empresa executa R+D amb 500 de personal, 200 d'altres costos corrents i 100 d'equips, i encarrega a altres unitats R+D per 300. Quina és la seva despesa interna i quina part és de capital?
+    opcions:
+      - |-
+        1.100 i $9{,}1\%$.
+      - |-
+        800 i $37{,}5\%$.
+      - |-
+        800 i $12{,}5\%$.
+      - |-
+        700 i $14{,}3\%$.
+    correcta: C
+    explicacio: |-
+      Despesa interna: $500+200+100=800$; la de capital (equips) és $100/800=12{,}5\%$. Els 300 encarregats són despesa externa: 1.100 els suma. 700 exclou els equips, i $37{,}5\%$ divideix la despesa externa per la interna.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Intensitat i pes territorial
+    enunciat: |-
+      Catalunya té una despesa interna en R+D de 3.300 milions i un PIB de 250.000 milions; Espanya, 19.000 milions i 1.500.000 milions. Quines són la intensitat d'R+D de Catalunya i el seu pes en la despesa estatal?
+    opcions:
+      - |-
+        $1{,}32\%$ i $17{,}4\%$.
+      - |-
+        $1{,}27\%$ i $16{,}7\%$.
+      - |-
+        $1{,}32\%$ i $16{,}7\%$.
+      - |-
+        $17{,}4\%$ i $1{,}32\%$.
+    correcta: A
+    explicacio: |-
+      Intensitat: $3.300/250.000=1{,}32\%$. Pes en la despesa: $3.300/19.000\approx17{,}4\%$. $1{,}27\%$ és la intensitat d'Espanya i $16{,}7\%$ el pes de Catalunya en el PIB.
+    referencia: |-
+      Estadístiques d'R+D
+    revisio: revisada
+
+  - id: E47-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Delimitació del comerç electrònic
+    enunciat: |-
+      Una empresa ven: 40.000 euros per comandes al web pagades en recollir-les; 25.000 per comandes presencials pagades amb targeta; 60.000 per comandes automàtiques entre sistemes; i 15.000 per comandes telefòniques pagades en línia. Quines vendes són comerç electrònic?
+    opcions:
+      - |-
+        140.000 euros.
+      - |-
+        115.000 euros.
+      - |-
+        65.000 euros.
+      - |-
+        100.000 euros.
+    correcta: D
+    explicacio: |-
+      Compta el procediment de la comanda: web (40.000) i sistemes automatitzats (60.000) sumen 100.000. Pagar amb targeta o en línia no converteix en electrònica una comanda presencial o telefònica.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada
+
+  - id: E47-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Grup d'edat i població total
+    enunciat: |-
+      El 85% dels 5,8 milions de persones de 16 a 74 anys d'un territori usa internet. La població total és de 7,9 milions. Quin percentatge de la població total representen aquests usuaris?
+    opcions:
+      - |-
+        85%.
+      - |-
+        $62{,}4\%$.
+      - |-
+        $73{,}4\%$.
+      - |-
+        15%.
+    correcta: B
+    explicacio: |-
+      Usuaris: $0{,}85\cdot5{,}8=4{,}93$ milions, un $62{,}4\%$ de 7,9 milions. 85% es refereix al grup de 16 a 74 anys, no a tota la població; $73{,}4\%$ és el pes d'aquest grup en la població.
+    referencia: |-
+      Equipament i ús de TIC a llars, empreses i administració
+    revisio: revisada

@@ -1,10 +1,10 @@
 # Tanca la revisió d'un tema:
 #   1. Fixa la dificultat de les preguntes indicades (la resta es queda com està).
-#   2. Marca com a revisades totes les preguntes del tema.
+#   2. Marca com a revisades totes les preguntes del tema (no ho fa amb --sense-revisio).
 #   3. Si existeix banc/_staging/<TEMA>-esborrany.yml, n'afegeix les preguntes al final del fitxer
 #      del tema i el reanomena a .integrat (per no afegir-lo dues vegades).
 #
-# Ús: Rscript scripts/integra_tema.R E01 [--baixa 001,004] [--mitjana 002] [--alta 005]
+# Ús: Rscript scripts/integra_tema.R E01 [--baixa 001,004] [--mitjana 002] [--alta 005] [--sense-revisio]
 # Edita per línies: conserva el format, els comentaris i els blocs literals del YAML.
 
 args <- commandArgs(trailingOnly = TRUE)
@@ -41,8 +41,11 @@ for (k in seq_along(linies)) {
 }
 falten <- setdiff(names(noves_dif), regmatches(linies, regexpr("(?<=^  - id: )\\S+$", linies, perl = TRUE)))
 if (length(falten)) stop("Ids inexistents: ", paste(falten, collapse = ", "))
-n_rev <- sum(linies == "    revisio: pendent")
-linies[linies == "    revisio: pendent"] <- "    revisio: revisada"
+n_rev <- 0L
+if (!("--sense-revisio" %in% args)) {
+  n_rev <- sum(linies == "    revisio: pendent")
+  linies[linies == "    revisio: pendent"] <- "    revisio: revisada"
+}
 
 n_nous <- 0L
 if (file.exists(esborrany)) {

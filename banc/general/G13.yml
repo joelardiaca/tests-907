@@ -226,3 +226,523 @@ preguntes:
     explicacio: |-
       La Llei 26/2010 exigeix una antelació mínima de 48 hores, llevat d'urgència apreciada per la presidència (art. 17.1). El vot particular en 72 hores (art. 20.2), la regla de l'art. 17.4 de la Llei 40/2015 i el quòrum supletori d'un terç amb un mínim de tres (art. 17.6 Llei 26/2010) són correctes.
     revisio: pendent
+
+  - id: G13-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Àmbit del dret administratiu
+    origen: |-
+      test2024: tema 13, pregunta 1
+    enunciat: |-
+      Quina afirmació sobre l'àmbit d'aplicació del dret administratiu és correcta?
+    opcions:
+      - |-
+        Regeix en exclusiva tota l'actuació de les administracions públiques.
+      - |-
+        Només s'aplica a les administracions territorials, no a les instrumentals.
+      - |-
+        També s'aplica a actes de personal d'òrgans constitucionals i estatutaris.
+      - |-
+        Les administracions se sotmeten al dret comú, sense cap especialitat.
+    correcta: C
+    explicacio: |-
+      Les administracions se sotmeten preferentment al dret administratiu, però també poden actuar sotmeses al dret privat (contractes privats, béns patrimonials). A més, el dret administratiu s'aplica a determinades actuacions d'institucions que no són administració, com els actes de personal i de gestió patrimonial dels òrgans constitucionals i estatutaris (art. 1.3 LJCA).
+    referencia: |-
+      Art. 1.3 LJCA
+    revisio: revisada
+
+  - id: G13-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Administracions públiques i sector públic
+    origen: |-
+      test2024: tema 13, pregunta 2
+    enunciat: |-
+      Segons l'article 2 de la Llei 40/2015, quina és la situació d'una entitat de dret privat vinculada a l'Administració de la Generalitat?
+    opcions:
+      - |-
+        És Administració pública i forma part del sector públic institucional.
+      - |-
+        Forma part del sector públic institucional, però no és Administració pública.
+      - |-
+        És Administració pública, però no forma part del sector públic.
+      - |-
+        No és Administració pública ni forma part del sector públic.
+    correcta: B
+    explicacio: |-
+      Són administracions públiques les territorials i els organismes públics i entitats de dret públic que en depenen. El sector públic institucional inclou, a més, les entitats de dret privat vinculades o dependents i les universitats públiques. Per tant, una entitat de dret privat vinculada forma part del sector públic, però no és Administració pública.
+    referencia: |-
+      Art. 2 Llei 40/2015
+    revisio: revisada
+
+  - id: G13-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Corporacions de dret públic
+    origen: |-
+      test2024: tema 13, pregunta 3
+    enunciat: |-
+      Quina d'aquestes entitats no forma part del sector públic institucional, segons la Llei 40/2015?
+    opcions:
+      - |-
+        Una universitat pública.
+      - |-
+        Un organisme públic vinculat a un ajuntament.
+      - |-
+        Un col·legi professional.
+      - |-
+        Una entitat de dret privat dependent d'una comunitat autònoma.
+    correcta: C
+    explicacio: |-
+      Els col·legis professionals i les cambres de comerç són corporacions de dret públic i no formen part del sector públic institucional: es regeixen per la seva normativa en l'exercici de les funcions públiques que tenen atribuïdes, amb aplicació supletòria de la Llei 39/2015. Les universitats públiques, els organismes públics i les entitats de dret privat vinculades sí que en formen part.
+    referencia: |-
+      Art. 2 Llei 40/2015
+    revisio: revisada
+
+  - id: G13-014
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Principis de les relacions interadministratives
+    origen: |-
+      test2024: tema 13, pregunta 4
+    enunciat: |-
+      Quin d'aquests principis no regeix les relacions entre administracions públiques diferents?
+    opcions:
+      - |-
+        La lleialtat institucional.
+      - |-
+        La jerarquia.
+      - |-
+        La solidaritat interterritorial.
+      - |-
+        L'adequació a l'ordre competencial.
+    correcta: B
+    explicacio: |-
+      La jerarquia ordena la direcció entre òrgans d'una mateixa administració i no s'aplica en les relacions entre administracions diferents. L'article 140 de la Llei 40/2015 hi inclou, entre altres, la lleialtat institucional, l'adequació a l'ordre competencial, la col·laboració, la cooperació, la coordinació i la solidaritat interterritorial.
+    referencia: |-
+      Art. 140 Llei 40/2015
+    revisio: revisada
+
+  - id: G13-015
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Vinculació positiva a l'ordenament
+    origen: |-
+      test2024: tema 13, pregunta 5
+    enunciat: |-
+      Què implica que l'Administració estigui vinculada positivament a l'ordenament jurídic?
+    opcions:
+      - |-
+        Que necessita una atribució prèvia de l'ordenament per actuar.
+      - |-
+        Que pot fer tot allò que la llei no li prohibeix expressament.
+      - |-
+        Que només la vinculen les normes amb rang de llei.
+      - |-
+        Que pot apartar-se dels seus reglaments en un acte singular.
+    correcta: A
+    explicacio: |-
+      L'Administració només pot fer allò que la norma li permet: necessita una atribució prèvia per actuar. Els particulars, en canvi, poden fer tot allò que la llei no prohibeix. La vinculació s'estén a tot l'ordenament, inclosos els reglaments, i un acte singular no pot vulnerar una disposició general (inderogabilitat singular, art. 37 Llei 39/2015).
+    referencia: |-
+      Arts. 9.1 i 103.1 CE
+    revisio: revisada
+
+  - id: G13-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Supremacia general i especial
+    origen: |-
+      test2024: tema 13, pregunta 6
+    enunciat: |-
+      Quina d'aquestes potestats s'exerceix en el marc d'una relació de supremacia general?
+    opcions:
+      - |-
+        La disciplinària sobre el personal funcionari.
+      - |-
+        La que s'exerceix sobre l'alumnat d'un centre públic.
+      - |-
+        La disciplinària sobre els interns d'un centre penitenciari.
+      - |-
+        La sancionadora en matèria de trànsit sobre els conductors.
+    correcta: D
+    explicacio: |-
+      Les potestats de supremacia general s'exerceixen sobre la ciutadania en general, com una sanció de trànsit o una inspecció de salut pública. Les de supremacia especial deriven d'una relació particular amb l'Administració, com la que hi tenen el personal funcionari, l'alumnat d'un centre públic o les persones internes en un centre penitenciari.
+    referencia: |-
+      Classes de potestats administratives
+    revisio: revisada
+
+  - id: G13-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Anul·lació judicial d'actes discrecionals
+    origen: |-
+      test2024: tema 13, pregunta 7
+    enunciat: |-
+      Què pot fer un tribunal quan anul·la un acte dictat en exercici d'una potestat discrecional?
+    opcions:
+      - |-
+        Fixar ell mateix el contingut discrecional del nou acte.
+      - |-
+        No pot determinar-ne el contingut discrecional.
+      - |-
+        Ordenar un nou acte amb el contingut que el tribunal indiqui.
+      - |-
+        Res: els actes discrecionals no es poden anul·lar.
+    correcta: B
+    explicacio: |-
+      Si el tribunal anul·la un acte discrecional, no pot determinar el contingut discrecional de l'acte anul·lat (art. 71.2 LJCA): normalment ordena la retroacció de les actuacions perquè l'Administració dicti un nou acte. Els actes discrecionals sí que es poden anul·lar, per exemple per vulneració dels elements reglats o per desviació de poder.
+    referencia: |-
+      Art. 71.2 LJCA
+    revisio: revisada
+
+  - id: G13-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Dret d'accés a la informació pública
+    origen: |-
+      test2024: tema 13, pregunta 8
+    enunciat: |-
+      El dret d'accés a la informació pública, arxius i registres figura entre els drets de les persones en les seves relacions amb les administracions (art. 13 Llei 39/2015)?
+    opcions:
+      - |-
+        Sí, d'acord amb la legislació de transparència.
+      - |-
+        No, perquè el regula només la legislació de transparència.
+      - |-
+        Sí, però es regeix per la legislació d'arxius històrics.
+      - |-
+        No, perquè és un dret fonamental de la Constitució.
+    correcta: A
+    explicacio: |-
+      L'article 13 de la Llei 39/2015 inclou el dret a l'accés a la informació pública, arxius i registres, d'acord amb el que estableixen la Llei 19/2013 i la resta de l'ordenament jurídic. La remissió a la legislació de transparència no l'exclou del catàleg.
+    referencia: |-
+      Art. 13.d Llei 39/2015
+    revisio: revisada
+
+  - id: G13-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Drets de la Llei 26/2010
+    origen: |-
+      test2024: tema 13, pregunta 9
+    enunciat: |-
+      Quin d'aquests drets no és un dels que la Llei 26/2010 reconeix a totes les persones en les seves relacions amb les administracions?
+    opcions:
+      - |-
+        El dret a esmenar errors, en els termes i amb els límits de la norma.
+      - |-
+        El dret a uns serveis públics de qualitat i a formular-hi queixes.
+      - |-
+        El dret a presentar sol·licituds i documents.
+      - |-
+        El dret a recórrer en via administrativa qualsevol actuació.
+    correcta: D
+    explicacio: |-
+      La Llei 26/2010 reconeix, entre altres, la no-discriminació i l'atenció adequada (art. 21), la bona administració (art. 22), el dret a esmenar errors (art. 22 bis), els serveis públics de qualitat (art. 23) i la presentació de sol·licituds i documents (art. 25). No hi ha un dret a impugnar amb recurs administratiu qualsevol actuació: els recursos només procedeixen contra els actes i en els supòsits que preveu la llei.
+    referencia: |-
+      Arts. 21 a 25 Llei 26/2010
+    revisio: revisada
+
+  - id: G13-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Contingut de la citació a comparèixer
+    origen: |-
+      test2024: tema 13, pregunta 10
+    enunciat: |-
+      Quin contingut ha de tenir la citació per comparèixer davant una oficina pública (art. 19 Llei 39/2015)?
+    opcions:
+      - |-
+        Lloc, data, hora, mitjà, objecte i conseqüències de no atendre-la.
+      - |-
+        Lloc, data i hora; l'objecte es comunica en la mateixa compareixença.
+      - |-
+        Només l'objecte i la norma que habilita la compareixença.
+      - |-
+        Lloc, data, hora i el recurs que s'hi pot interposar.
+    correcta: A
+    explicacio: |-
+      La compareixença només és obligatòria si ho preveu una norma amb rang de llei, i la citació ha d'indicar el lloc, la data, l'hora, el mitjà, l'objecte i les conseqüències de no atendre-la. A petició de la persona, se li lliura una certificació de la compareixença.
+    referencia: |-
+      Art. 19 Llei 39/2015
+    revisio: revisada
+
+  - id: G13-021
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Concepte d'òrgan col·legiat
+    origen: |-
+      test2024: tema 13bis, pregunta 1
+    enunciat: |-
+      Què caracteritza un òrgan col·legiat?
+    opcions:
+      - |-
+        Que la representació l'exerceixen diverses persones alhora.
+      - |-
+        Que la titularitat de l'òrgan correspon a una pluralitat de persones.
+      - |-
+        Que hi participen diverses persones, però la titularitat és de la presidència.
+      - |-
+        Que adopta els acords sempre per unanimitat dels membres.
+    correcta: B
+    explicacio: |-
+      Un òrgan col·legiat és aquell la titularitat del qual correspon a una pluralitat de persones, que formen la voluntat de l'òrgan per mitjà de la deliberació i la votació. La representació correspon a la presidència, i els acords s'adopten, en general, per majoria simple.
+    referencia: |-
+      Òrgans col·legiats: concepte
+    revisio: revisada
+
+  - id: G13-022
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Quòrum en primera convocatòria
+    origen: |-
+      test2024: tema 13bis, pregunta 2
+    enunciat: |-
+      Quin quòrum de constitució s'exigeix a un òrgan col·legiat en primera convocatòria (art. 17.2 Llei 40/2015)?
+    opcions:
+      - |-
+        La presidència i almenys la meitat dels membres, sense la secretaria.
+      - |-
+        La presidència, la secretaria i almenys un terç dels membres.
+      - |-
+        La presidència, la secretaria i almenys la meitat dels membres.
+      - |-
+        La majoria absoluta dels membres, sigui qui sigui qui hi assisteixi.
+    correcta: C
+    explicacio: |-
+      El quòrum de constitució és el nombre de persones que han d'estar presents perquè l'òrgan es consideri vàlidament constituït. En primera convocatòria cal la presència de la presidència i la secretaria, o de qui les supleixi, i de la meitat, com a mínim, dels membres. El terç, amb un mínim de tres, és la regla supletòria de la segona convocatòria a la Llei 26/2010.
+    referencia: |-
+      Art. 17.2 Llei 40/2015
+    revisio: revisada
+
+  - id: G13-023
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Règim jurídic dels òrgans col·legiats
+    origen: |-
+      test2024: tema 13bis, pregunta 3
+    enunciat: |-
+      Quina normativa regula els òrgans col·legiats de l'Administració de la Generalitat?
+    opcions:
+      - |-
+        Els arts. 15 a 18 de la Llei 40/2015, bàsics, i els arts. 13 a 20 de la Llei 26/2010.
+      - |-
+        La Llei 39/2015, en matèria de procediment, i la Llei 26/2010.
+      - |-
+        Exclusivament la Llei 26/2010, perquè és una qüestió organitzativa pròpia.
+      - |-
+        Exclusivament la legislació estatal, perquè l'Estat hi té competència exclusiva.
+    correcta: A
+    explicacio: |-
+      El règim és doble: els articles 15 a 18 de la Llei 40/2015, que són bàsics, i els articles 13 a 20 de la Llei 26/2010, aplicables als òrgans col·legiats de les administracions catalanes. S'hi afegeixen la norma de creació i les normes de funcionament de cada òrgan.
+    referencia: |-
+      Arts. 15–18 Llei 40/2015 i 13–20 Llei 26/2010
+    revisio: revisada
+
+  - id: G13-024
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Sessions a distància
+    origen: |-
+      test2024: tema 13bis, pregunta 4
+    enunciat: |-
+      Com es poden celebrar les sessions d'un òrgan col·legiat?
+    opcions:
+      - |-
+        Sempre de manera presencial, a la seu de l'òrgan.
+      - |-
+        A distància, només si ho autoritzen expressament les seves normes.
+      - |-
+        Presencials, a distància o mixtes, llevat que el reglament ho exclogui.
+      - |-
+        A distància, només si ho acorden els membres per majoria absoluta.
+    correcta: C
+    explicacio: |-
+      Les sessions poden ser presencials, a distància o mixtes, llevat que el reglament intern ho exclogui. A distància cal garantir la identitat dels membres, la comunicació en temps real i la disponibilitat dels mitjans, i el lloc de la sessió és la seu de l'òrgan.
+    referencia: |-
+      Art. 17.1 Llei 40/2015
+    revisio: revisada
+
+  - id: G13-025
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Suplència de la secretaria
+    origen: |-
+      test2024: tema 13bis, pregunta 5
+    enunciat: |-
+      Segons la Llei 26/2010, qui substitueix la persona titular de la secretaria d'un òrgan col·legiat?
+    opcions:
+      - |-
+        El vocal amb més antiguitat a l'òrgan.
+      - |-
+        El vocal de més edat.
+      - |-
+        La persona que designi la presidència entre el personal.
+      - |-
+        El vocal més jove.
+    correcta: D
+    explicacio: |-
+      La secretaria és substituïda pel vocal més jove (art. 16.4 Llei 26/2010); si la supleix un membre de l'òrgan, conserva tots els seus drets com a membre. El vocal de més antiguitat, i en igualtat el de més edat, és qui substitueix la presidència quan no hi ha vicepresidència.
+    referencia: |-
+      Art. 16.4 Llei 26/2010
+    revisio: revisada
+
+  - id: G13-026
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Funcions de la presidència
+    origen: |-
+      test2024: tema 13bis, pregunta 6
+    enunciat: |-
+      Quina d'aquestes funcions no correspon a la presidència d'un òrgan col·legiat, sinó a la secretaria?
+    opcions:
+      - |-
+        Exercir la representació de l'òrgan.
+      - |-
+        Ordenar la convocatòria de les sessions.
+      - |-
+        Expedir els certificats dels acords.
+      - |-
+        Dirimir els empats amb el seu vot.
+    correcta: C
+    explicacio: |-
+      A la presidència li corresponen la representació, ordenar la convocatòria i fixar l'ordre del dia, presidir i moderar les sessions, dirimir els empats amb el seu vot i visar les actes (art. 15.1 Llei 26/2010). Expedir certificats, estendre l'acta i custodiar-la són funcions de la secretaria (art. 15.2).
+    referencia: |-
+      Art. 15 Llei 26/2010
+    revisio: revisada
+
+  - id: G13-027
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Nomenament de la presidència i la vicepresidència
+    origen: |-
+      test2024: tema 13bis, pregunta 7
+    enunciat: |-
+      Si la norma de creació no disposa una altra cosa, com es nomenen la presidència i la vicepresidència d'un òrgan col·legiat (art. 16.1 Llei 26/2010)?
+    opcions:
+      - |-
+        Les dues, per l'òrgan, per majoria absoluta en una única votació.
+      - |-
+        Les dues, per l'òrgan, per majoria absoluta en 1a votació i simple en 2a.
+      - |-
+        Presidència, per l'òrgan (absoluta en totes les votacions); vicepresidència, per la presidència.
+      - |-
+        Presidència, per l'òrgan (absoluta en 1a, simple en 2a); vicepresidència, per la presidència.
+    correcta: D
+    explicacio: |-
+      La presidència i la secretaria les nomena l'òrgan col·legiat per majoria absoluta en primera votació o per majoria simple en segona, si la norma de creació no disposa una altra cosa. La vicepresidència la nomena la presidència entre els vocals.
+    referencia: |-
+      Art. 16.1 Llei 26/2010
+    revisio: revisada
+
+  - id: G13-028
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Constitució sense convocatòria vàlida
+    origen: |-
+      test2024: tema 13bis, pregunta 8
+    enunciat: |-
+      Si no s'han complert els requisits formals de la convocatòria, es pot constituir vàlidament l'òrgan col·legiat?
+    opcions:
+      - |-
+        No, en cap cas, i els acords que adopti seran nuls.
+      - |-
+        Sí, si hi són tots els membres i la secretaria i ho decideixen tots.
+      - |-
+        Sí, si la presidència hi aprecia urgència en la mateixa reunió.
+      - |-
+        Sí, si hi és la majoria dels membres: és una irregularitat no invalidant.
+    correcta: B
+    explicacio: |-
+      L'òrgan es pot constituir sense convocatòria prèvia, celebrar la sessió i adoptar acords si hi són presents tots els membres i la secretaria, o qui els supleixi, i així ho decideixen tots (art. 17.2 Llei 40/2015). Fora d'aquest cas, la urgència apreciada per la presidència només permet reduir l'antelació, i ha de constar a la convocatòria.
+    referencia: |-
+      Art. 17.2 Llei 40/2015
+    revisio: revisada
+
+  - id: G13-029
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Exempció de responsabilitat
+    origen: |-
+      test2024: tema 13bis, pregunta 9
+    enunciat: |-
+      Una vocal s'absté en la votació d'un acord de l'òrgan col·legiat del qual després deriva responsabilitat. Quina és la seva situació?
+    opcions:
+      - |-
+        En queda exempta, perquè s'hi ha abstingut.
+      - |-
+        N'és responsable, perquè només eximeix el vot en contra.
+      - |-
+        En queda exempta només si l'acta recull expressament l'exempció.
+      - |-
+        N'és responsable, perquè la responsabilitat de l'acord és col·legiada.
+    correcta: A
+    explicacio: |-
+      Els membres que voten en contra o s'abstenen queden exempts de la responsabilitat que pugui derivar dels acords (art. 17.6 Llei 40/2015), sense cap requisit addicional. Els membres discrepants també poden formular un vot particular per escrit en el termini de 72 hores.
+    referencia: |-
+      Art. 17.6 Llei 40/2015
+    revisio: revisada
+
+  - id: G13-030
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Gravació de les sessions
+    origen: |-
+      test2024: tema 13bis, pregunta 10
+    enunciat: |-
+      Si es grava una sessió d'un òrgan col·legiat, quin efecte té en l'acta (art. 18.1 Llei 40/2015)?
+    opcions:
+      - |-
+        La gravació substitueix l'acta, que la secretaria ja no ha d'estendre.
+      - |-
+        Cal transcriure íntegrament la gravació a l'acta abans d'aprovar-la.
+      - |-
+        La gravació només és vàlida si ho acorda la majoria dels membres presents.
+      - |-
+        El fitxer certificat pot acompanyar l'acta sense recollir-hi les deliberacions.
+    correcta: D
+    explicacio: |-
+      Les sessions es poden gravar. El fitxer resultant, amb la certificació de la secretaria sobre la seva autenticitat i integritat, pot acompanyar l'acta sense necessitat de recollir-hi els punts principals de les deliberacions. L'acta s'ha d'estendre igualment, amb els assistents, l'ordre del dia i el contingut dels acords.
+    referencia: |-
+      Art. 18.1 Llei 40/2015
+    revisio: revisada

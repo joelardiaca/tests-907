@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       Els delegats territorials del Govern tenen rang de secretari general als efectes de protocol (art. 25 Llei 13/2008) i rang de director general als efectes orgànics (art. 2 Decret 223/2004). Són nomenats i cessats per decret del Govern.
     revisio: pendent
+
+  - id: G10-011
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Límit a la creació d'òrgans
+    origen: |-
+      test2024: tema 10, pregunta 1
+    enunciat: |-
+      Quin límit estableix la Llei 40/2015 a la creació d'òrgans administratius?
+    opcions:
+      - |-
+        No se'n poden crear sense nomenar-ne alhora la persona titular.
+      - |-
+        No poden duplicar òrgans existents sense restringir-ne les competències.
+      - |-
+        No se'n poden crear si comporten un increment de la despesa pública.
+      - |-
+        No se'n poden crear sense l'autorització prèvia del Parlament.
+    correcta: B
+    explicacio: |-
+      No es poden crear òrgans que dupliquin altres òrgans existents si simultàniament no se suprimeixen o restringeixen les competències d'aquests, i cal comprovar prèviament que cap altre òrgan exerceix la mateixa funció sobre el mateix territori i població. El nomenament del titular no és un requisit de creació, l'increment de despesa no ho impedeix (si es doten els crèdits) i no cal autorització parlamentària.
+    referencia: |-
+      Art. 5 Llei 40/2015
+    revisio: revisada
+
+  - id: G10-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Conseller primer i vicepresident
+    origen: |-
+      test2024: tema 10, pregunta 2
+    enunciat: |-
+      Entre els òrgans superiors de l'Administració de la Generalitat hi ha el conseller primer i el vicepresident. Quina relació hi ha entre aquestes dues figures?
+    opcions:
+      - |-
+        Són obligatòries i compatibles entre si.
+      - |-
+        El vicepresident és obligatori; el conseller primer, optatiu.
+      - |-
+        Són compatibles, però el conseller primer té preferència.
+      - |-
+        Són optatives i mútuament excloents.
+    correcta: D
+    explicacio: |-
+      Són òrgans superiors el president, el Govern, el conseller primer, el vicepresident i els consellers. El conseller primer i el vicepresident són figures optatives i mútuament excloents: no és obligatori nomenar-los ni poden coexistir.
+    referencia: |-
+      Art. 5 Llei 13/1989
+    revisio: revisada
+
+  - id: G10-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Alts càrrecs i unitats administratives
+    origen: |-
+      test2024: tema 10, pregunta 3
+    enunciat: |-
+      Quina d'aquestes figures té la consideració d'alt càrrec de l'Administració de la Generalitat?
+    opcions:
+      - |-
+        El subdirector general.
+      - |-
+        El director de serveis.
+      - |-
+        El cap de servei.
+      - |-
+        El cap de secció.
+    correcta: B
+    explicacio: |-
+      Són alts càrrecs els secretaris generals i sectorials, el secretari general adjunt de la Presidència, els directors generals, els directors de serveis, el secretari del Govern i els comissionats. Les subdireccions generals, els serveis, les seccions i els negociats són unitats administratives, no alts càrrecs.
+    referencia: |-
+      Els alts càrrecs
+    revisio: revisada
+
+  - id: G10-014
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Nomenament dels alts càrrecs
+    origen: |-
+      test2024: tema 10, pregunta 4
+    enunciat: |-
+      Com es nomenen, amb caràcter general, els alts càrrecs de la Generalitat?
+    opcions:
+      - |-
+        Per decret del Govern, a proposta del president o del conseller.
+      - |-
+        Per decret del president de la Generalitat, en tots els casos.
+      - |-
+        Per ordre del conseller competent, entre funcionaris de carrera.
+      - |-
+        Per decret del Govern, a proposta de cada secretari general.
+    correcta: A
+    explicacio: |-
+      Amb caràcter general, els alts càrrecs són nomenats i cessats per decret del Govern, a proposta del president de la Generalitat o del conseller competent, amb criteris de confiança política. L'excepció principal és el secretari del Govern, que el nomena el president. L'ordre del conseller s'utilitza per als titulars de les unitats administratives.
+    referencia: |-
+      Els alts càrrecs
+    revisio: revisada
+
+  - id: G10-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Adscripció i denominació dels comissionats
+    origen: |-
+      test2024: tema 10, pregunta 5
+    enunciat: |-
+      Quan pot adscriure's un comissionat al Departament de la Presidència i quina denominació pot rebre?
+    opcions:
+      - |-
+        Quan el seu àmbit afecta més d'un departament; viceconseller.
+      - |-
+        Sempre, perquè depèn del president; conseller delegat.
+      - |-
+        Mai, perquè s'adscriu al departament de la matèria; cap.
+      - |-
+        Quan ho acorda el Parlament; secretari de la Presidència.
+    correcta: A
+    explicacio: |-
+      El Govern nomena els comissionats per a un àmbit específic i els adscriu al departament corresponent; si l'àmbit afecta les competències de més d'un departament, poden adscriure's al Departament de la Presidència. Si hi estan adscrits (o al del vicepresident), poden rebre la denominació de viceconsellers. Assisteixen al Govern només quan hi són convocats per informar.
+    referencia: |-
+      Art. 24 Llei 13/2008
+    revisio: revisada
+
+  - id: G10-016
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Rang de les secretaries sectorials
+    origen: |-
+      test2024: tema 10, pregunta 6
+    enunciat: |-
+      Quin caràcter i quin rang orgànic tenen les secretaries sectorials dels departaments?
+    opcions:
+      - |-
+        Obligatòries, amb rang de direcció general.
+      - |-
+        Optatives, amb rang de direcció general.
+      - |-
+        Optatives, amb rang de secretaria general.
+      - |-
+        Obligatòries, amb rang de secretaria general.
+    correcta: C
+    explicacio: |-
+      Les secretaries sectorials són d'existència optativa, amb rang orgànic de secretaria general, i es poden crear quan l'especificitat o la complexitat d'un àmbit ho justifiqui. En cada departament són obligatòries la secretaria general i les direccions generals; les direccions de serveis i els comissionats també són optatius.
+    referencia: |-
+      Estructura dels departaments
+    revisio: revisada
+
+  - id: G10-017
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Creació de negociats
+    origen: |-
+      test2024: tema 10, pregunta 7
+    enunciat: |-
+      A qui correspon crear, modificar i suprimir els negociats d'un departament?
+    opcions:
+      - |-
+        Al Govern, mitjançant decret.
+      - |-
+        Al president de la Generalitat.
+      - |-
+        Al secretari general del departament.
+      - |-
+        Al conseller competent.
+    correcta: D
+    explicacio: |-
+      El Govern, per decret, crea, modifica i suprimeix els òrgans ocupats per alts càrrecs i les unitats administratives fins al nivell de secció inclòs. La creació, modificació i supressió dels negociats correspon al conseller competent.
+    referencia: |-
+      Competències organitzatives
+    revisio: revisada
+
+  - id: G10-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Provisió de la titularitat de les unitats
+    origen: |-
+      test2024: tema 10, pregunta 8
+    enunciat: |-
+      Com es nomena, amb caràcter general, la persona titular d'una secció d'un departament?
+    opcions:
+      - |-
+        El Govern la nomena per decret, amb criteris de confiança.
+      - |-
+        La nomena l'òrgan superior jeràrquic immediat de la secció.
+      - |-
+        El conseller, entre funcionaris de carrera, per provisió.
+      - |-
+        La nomena el secretari general, per lliure designació.
+    correcta: C
+    explicacio: |-
+      Els titulars dels òrgans i unitats que no són alts càrrecs els nomena el conseller del departament entre funcionaris de carrera, pels procediments de provisió ordinària o extraordinària de la legislació de funció pública. Per tant, la creació d'una secció correspon al Govern, però el nomenament del titular correspon al conseller.
+    referencia: |-
+      Nomenament dels titulars
+    revisio: revisada
+
+  - id: G10-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Membres nats de la Comissió Jurídica Assessora
+    origen: |-
+      test2024: tema 10, pregunta 9
+    enunciat: |-
+      La Comissió Jurídica Assessora és l'alt òrgan consultiu del Govern. Qui en són els membres nats?
+    opcions:
+      - |-
+        Els titulars del Gabinet Jurídic i de l'Institut d'Estudis de l'Autogovern.
+      - |-
+        El conseller de Justícia i el secretari del Govern.
+      - |-
+        El president del TSJC i el degà del Col·legi d'Advocats de Barcelona.
+      - |-
+        El president del Consell de Garanties Estatutàries i el síndic de greuges.
+    correcta: A
+    explicacio: |-
+      La CJA (art. 72.1 EAC i Llei 5/2005) té 15 membres: tretze juristes de reconegut prestigi i dos membres nats, els titulars de la direcció del Gabinet Jurídic de la Generalitat i de l'Institut d'Estudis de l'Autogovern. Els nomena el Govern, i el mandat dels electius és de sis anys, renovable una vegada.
+    referencia: |-
+      La Comissió Jurídica Assessora
+    revisio: revisada
+
+  - id: G10-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Coordinació de les delegacions territorials
+    origen: |-
+      test2024: tema 10, pregunta 10
+    enunciat: |-
+      A qui correspon coordinar i supervisar les delegacions territorials del Govern?
+    opcions:
+      - |-
+        Sempre al Departament de la Presidència, sense excepció.
+      - |-
+        Al conseller primer o vicepresident, o bé al departament competent.
+      - |-
+        A cada departament, segons la matèria de cada actuació.
+      - |-
+        Al delegat del Govern de l'Estat a la demarcació corresponent.
+    correcta: B
+    explicacio: |-
+      La coordinació i supervisió de les delegacions territorials correspon al conseller primer, si n'hi ha; al vicepresident, si n'hi ha, o, si no, al departament que tingui atribuïda aquesta competència. Quan exerceixen funcions d'altres departaments, en depenen funcionalment. Els delegats territorials tenen rang de director general als efectes orgànics i de secretari general als de protocol.
+    referencia: |-
+      Les delegacions territorials del Govern
+    revisio: revisada

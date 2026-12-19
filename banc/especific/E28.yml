@@ -27,7 +27,7 @@ preguntes:
     correcta: B
     explicacio: |-
       El model factorial explica les relacions entre variables mitjançant factors comuns latents i separa variància comuna i específica. L'ACP construeix combinacions lineals de les variables observades per resumir la variància total.
-    revisio: pendent
+    revisio: revisada
 
   - id: E28-002
     tipus: teorica
@@ -53,7 +53,7 @@ preguntes:
       En una matriu de correlacions, els uns de la diagonal representen tota la variància de cada variable estandarditzada.
 
       Substituir-los per comunalitats estimades permet extreure factors a partir de la part de variància atribuïble als factors comuns, en lloc de la total.
-    revisio: pendent
+    revisio: revisada
 
   - id: E28-003
     tipus: teorica
@@ -77,11 +77,11 @@ preguntes:
     correcta: A
     explicacio: |-
       La formulació habitual assumeix normalitat multivariant. Sota condicions adequades, permet estimar càrregues i unicitats, obtenir errors estàndard i contrastar si el model amb un nombre determinat de factors reprodueix adequadament les covariàncies observades.
-    revisio: pendent
+    revisio: revisada
 
   - id: E28-004
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Rotació obliqua
@@ -105,7 +105,7 @@ preguntes:
       Les rotacions obliqües, com oblimin, permeten correlació entre factors. Les rotacions ortogonals, com varimax, mantenen els factors incorrelacionats.
 
       Dues dimensions conceptualment diferents poden estar relacionades sense ser una mateixa dimensió.
-    revisio: pendent
+    revisio: revisada
 
   - id: E28-005
     tipus: teorica
@@ -131,7 +131,7 @@ preguntes:
       LDA assumeix una matriu de covariàncies comuna entre grups i genera fronteres lineals. QDA permet una matriu pròpia per a cada grup i fronteres quadràtiques.
 
       QDA necessita estimar més paràmetres i disposar de prou dades en cada grup. Tots dos models permeten mitjanes diferents i es poden aplicar a més de dos grups.
-    revisio: pendent
+    revisio: revisada
 
   - id: E28-006
     tipus: practica
@@ -163,7 +163,7 @@ preguntes:
       Com que la variable està estandarditzada, la unicitat és
 
       \[ \psi=1-h^2=1-0{,}73=0{,}27. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E28-007
     tipus: practica
@@ -203,11 +203,11 @@ preguntes:
       \[ 1{,}1<1{,}2,\qquad 0{,}7<1{,}1. \]
 
       El criteri suggereix retenir dos factors. Cal revisar també l'ajust i la interpretació substantiva.
-    revisio: pendent
+    revisio: revisada
 
   - id: E28-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Classificació de dues poblacions
@@ -233,11 +233,11 @@ preguntes:
       \[ c=\frac{10+14}{2}=12. \]
 
       Com que $13>12$, la peça s'assigna a B. Aquesta decisió no garanteix que provingui realment de B, perquè les distribucions se superposen.
-    revisio: pendent
+    revisio: revisada
 
   - id: E28-009
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Probabilitats a priori
@@ -267,7 +267,7 @@ preguntes:
       Com que $\pi_A/\pi_B=4$, el terme afegit és positiu. Si $\sigma=2$, com en l'exemple anterior,
 
       \[ c=12+\frac4{14-10}\log4 \simeq13{,}39\text{ grams}. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E28-010
     tipus: practica
@@ -295,4 +295,1006 @@ preguntes:
       Assignar totes les unitats a A classifica correctament el 90% de la mostra perquè aquesta és la freqüència del grup majoritari.
 
       Tanmateix, l'encert dins d'A és del 100% i dins de B és del 0%. El resultat iguala la regla senzilla d'assignar sempre el grup majoritari. Cal examinar la matriu de confusió i els errors per grup, no només l'encert global.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E28-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Discriminant i agrupament
+    enunciat: |-
+      Què diferencia l'anàlisi discriminant de l'anàlisi de conglomerats?
+    opcions:
+      - |-
+        L'anàlisi discriminant no necessita cap variable observada.
+      - |-
+        L'anàlisi de conglomerats parteix de grups coneguts.
+      - |-
+        Totes dues busquen factors latents que expliquin les correlacions.
+      - |-
+        L'anàlisi discriminant parteix de grups ja definits i aprèn a classificar-hi unitats.
+    correcta: D
+    explicacio: |-
+      L'anàlisi discriminant disposa d'una mostra d'entrenament amb grup conegut i aprèn quines variables permeten distingir els grups. En l'agrupament, els grups no estan definits prèviament. Buscar factors latents és propi de l'anàlisi factorial.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Comunalitat
+    enunciat: |-
+      En l'anàlisi factorial, què és la comunalitat d'una variable?
+    opcions:
+      - |-
+        La part de la seva variància que no expliquen els factors comuns.
+      - |-
+        La part de la seva variància explicada pels factors comuns.
+      - |-
+        La seva correlació amb la variable resposta.
+      - |-
+        El nombre de factors en què té càrregues altes.
+    correcta: B
+    explicacio: |-
+      La comunalitat és la part de la variància d'una variable explicada pels factors comuns. La variància restant és la unicitat, que inclou components específics i error de mesura.
+    referencia: |-
+      Factor principal i màxima versemblança
+    revisio: revisada
+
+  - id: E28-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Càrregues factorials
+    enunciat: |-
+      Què indica una càrrega factorial gran en valor absolut?
+    opcions:
+      - |-
+        Una relació forta entre la variable i el factor.
+      - |-
+        Que la variable té molta unicitat.
+      - |-
+        Que la variable s'ha d'eliminar del model.
+      - |-
+        Que el factor és observable directament.
+    correcta: A
+    explicacio: |-
+      Una càrrega gran en valor absolut indica una relació forta amb el factor. El signe indica el sentit de la relació, però l'orientació global del factor és arbitrària. Els factors són latents, no observats.
+    referencia: |-
+      Factor principal i màxima versemblança
+    revisio: revisada
+
+  - id: E28-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Rotació varimax
+    enunciat: |-
+      Quin tipus de rotació és varimax?
+    opcions:
+      - |-
+        Una rotació obliqua que permet factors correlacionats.
+      - |-
+        Un mètode d'extracció de factors.
+      - |-
+        Una rotació ortogonal, que manté els factors incorrelacionats.
+      - |-
+        Un criteri per decidir el nombre de factors.
+    correcta: C
+    explicacio: |-
+      Varimax és una rotació ortogonal: manté els factors incorrelacionats. Les rotacions obliqües, com oblimin o promax, permeten factors correlacionats.
+    referencia: |-
+      Nombre de factors i rotació
+    revisio: revisada
+
+  - id: E28-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Matriu de confusió
+    enunciat: |-
+      Què compara la matriu de confusió d'un classificador?
+    opcions:
+      - |-
+        Les càrregues dels factors abans i després de rotar.
+      - |-
+        Els grups reals amb els grups predits.
+      - |-
+        Les variàncies de les variables en cada grup.
+      - |-
+        Els valors propis observats amb els de dades aleatòries.
+    correcta: B
+    explicacio: |-
+      La matriu de confusió creua els grups reals amb els predits. Permet calcular l'encert global i, sobretot, els errors de cada grup, importants si les freqüències són molt desiguals.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Unicitat
+    enunciat: |-
+      Quina afirmació sobre la unicitat d'una variable estandarditzada en el model factorial és correcta?
+    opcions:
+      - |-
+        Inclou components específics i error de mesura, i sumada a la comunalitat dona 1.
+      - |-
+        És la part de la variància compartida amb les altres variables.
+      - |-
+        Sempre és zero si el model té prou factors.
+      - |-
+        És igual a la suma de les càrregues al quadrat.
+    correcta: A
+    explicacio: |-
+      La unicitat és la variància no explicada pels factors comuns: inclou components específics i error de mesura. Si la variable està estandarditzada, comunalitat i unicitat sumen 1. La suma de càrregues al quadrat (amb factors ortogonals) és la comunalitat.
+    referencia: |-
+      Factor principal i màxima versemblança
+    revisio: revisada
+
+  - id: E28-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Supòsits del model factorial
+    enunciat: |-
+      Quin supòsit fa el model factorial habitual sobre els errors específics?
+    opcions:
+      - |-
+        Que estan perfectament correlacionats amb els factors comuns.
+      - |-
+        Que tenen la mateixa variància que els factors.
+      - |-
+        Que són incorrelacionats amb els factors i entre si, de manera que les covariàncies provenen dels factors.
+      - |-
+        Que segueixen sempre una distribució uniforme.
+    correcta: C
+    explicacio: |-
+      El model habitual suposa que els factors estan incorrelacionats amb els errors específics i que aquests estan incorrelacionats entre si. Així, les covariàncies entre variables s'expliquen pels factors comuns.
+    referencia: |-
+      Factor principal i màxima versemblança
+    revisio: revisada
+
+  - id: E28-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Anàlisi paral·lela
+    enunciat: |-
+      En què consisteix l'anàlisi paral·lela per decidir el nombre de factors?
+    opcions:
+      - |-
+        Repetir l'anàlisi amb dos mètodes d'extracció i comparar-ne les càrregues.
+      - |-
+        Conservar tots els factors amb valor propi superior a 1.
+      - |-
+        Rotar els factors fins que les càrregues siguin paral·leles.
+      - |-
+        Comparar els valors propis observats amb els de dades aleatòries comparables.
+    correcta: D
+    explicacio: |-
+      L'anàlisi paral·lela compara els valors propis observats amb els obtinguts en dades aleatòries comparables i conserva els que els superen. El criteri de valors propis superiors a 1 és un altre criteri, només orientatiu.
+    referencia: |-
+      Nombre de factors i rotació
+    revisio: revisada
+
+  - id: E28-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Què fa la rotació
+    enunciat: |-
+      Quina afirmació sobre la rotació dels factors és correcta?
+    opcions:
+      - |-
+        Afegeix factors nous per millorar l'ajust.
+      - |-
+        Busca una representació més interpretable sense afegir factors ni millorar l'ajust.
+      - |-
+        Redueix les comunalitats de totes les variables.
+      - |-
+        Només es pot aplicar a l'ACP.
+    correcta: B
+    explicacio: |-
+      La rotació busca una estructura simple, amb càrregues altes en alguns factors i baixes en els altres. Reorganitza la representació: no afegeix factors ni millora per si sola l'ajust del mateix model. Amb rotació ortogonal, les comunalitats es mantenen.
+    referencia: |-
+      Nombre de factors i rotació
+    revisio: revisada
+
+  - id: E28-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Puntuacions factorials
+    enunciat: |-
+      Quina diferència hi ha entre les puntuacions factorials i les puntuacions de l'ACP?
+    opcions:
+      - |-
+        Cap: totes dues s'obtenen exactament de les dades observades.
+      - |-
+        Les factorials no es poden calcular per a cap persona.
+      - |-
+        Les factorials són estimacions de factors latents i depenen del mètode.
+      - |-
+        Les de l'ACP són estimacions, i les factorials són exactes.
+    correcta: C
+    explicacio: |-
+      Les components de l'ACP són combinacions de variables observades i les seves puntuacions es calculen directament. Els factors latents no s'observen: les puntuacions factorials són estimacions i depenen del mètode utilitzat.
+    referencia: |-
+      Nombre de factors i rotació
+    revisio: revisada
+
+  - id: E28-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Probabilitats a priori
+    enunciat: |-
+      En l'anàlisi discriminant, què passa si un grup és molt més freqüent que l'altre?
+    opcions:
+      - |-
+        Les probabilitats a priori modifiquen el llindar de classificació a favor d'aquell grup.
+      - |-
+        No canvia res, perquè només compten les mitjanes i les variàncies.
+      - |-
+        S'han d'eliminar observacions del grup més freqüent.
+      - |-
+        El model passa a ser quadràtic.
+    correcta: A
+    explicacio: |-
+      La classificació depèn també de les probabilitats a priori: si un grup és molt més freqüent, el llindar es desplaça i cal més evidència per assignar una unitat a l'altre grup. Les probabilitats a priori poden canviar la decisió encara que les mitjanes i les variàncies no canviïn.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Validació del classificador
+    enunciat: |-
+      Per què no n'hi ha prou amb l'error de classificació calculat sobre la mostra d'entrenament?
+    opcions:
+      - |-
+        Perquè sempre és més alt que l'error en dades noves.
+      - |-
+        Perquè no es pot calcular amb grups coneguts.
+      - |-
+        Perquè només és vàlid amb tres grups o més.
+      - |-
+        Perquè acostuma a ser massa optimista; cal validar amb dades noves o validació creuada.
+    correcta: D
+    explicacio: |-
+      L'error calculat sobre la mateixa mostra d'entrenament acostuma a ser massa optimista, perquè el model s'ha ajustat a aquelles dades. La qualitat s'ha d'avaluar amb dades no utilitzades per ajustar el model o mitjançant validació creuada.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Eixos discriminants
+    enunciat: |-
+      Amb $p$ variables i $G$ grups, quants eixos discriminants es poden construir com a màxim?
+    opcions:
+      - |-
+        $p$.
+      - |-
+        $\min(p,\,G-1)$.
+      - |-
+        $G$.
+      - |-
+        $p\cdot G$.
+    correcta: B
+    explicacio: |-
+      Es poden construir fins a $\min(p,G-1)$ eixos discriminants. Amb tres grups, com a màxim dos, encara que hi hagi moltes variables. Aquests eixos busquen separar els grups coneguts, no recollir la màxima variància total.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Matriu de patró i d'estructura
+    enunciat: |-
+      Després d'una rotació obliqua, quina diferència hi ha entre la matriu de patró i la d'estructura?
+    opcions:
+      - |-
+        Són idèntiques, perquè la rotació obliqua manté els factors incorrelacionats.
+      - |-
+        La de patró conté correlacions variable–factor, i la d'estructura, contribucions controlant els altres factors.
+      - |-
+        La de patró descriu contribucions controlant els altres factors; la d'estructura, correlacions variable–factor.
+      - |-
+        La d'estructura només existeix en rotacions ortogonals.
+    correcta: C
+    explicacio: |-
+      Amb rotació obliqua, la matriu de patró conté les contribucions de cada factor controlant els altres, i la d'estructura, les correlacions variable–factor. Coincideixen si els factors són incorrelacionats; amb factors correlacionats, difereixen.
+    referencia: |-
+      Nombre de factors i rotació
+    revisio: revisada
+
+  - id: E28-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Solucions inadequades
+    enunciat: |-
+      Una estimació factorial per màxima versemblança dona una unicitat negativa per a una variable. Què cal fer?
+    opcions:
+      - |-
+        Revisar la solució (nombre de factors, dades, model) en lloc d'interpretar-la directament.
+      - |-
+        Interpretar-la com una variable explicada més del 100% pels factors.
+      - |-
+        Acceptar-la, perquè la màxima versemblança sempre dona solucions vàlides.
+      - |-
+        Canviar el signe de la unicitat i continuar.
+    correcta: A
+    explicacio: |-
+      Una variància no pot ser negativa. Una unicitat negativa és una solució inadequada que cal revisar (per exemple, el nombre de factors o les dades) en lloc d'interpretar-la directament.
+    referencia: |-
+      Factor principal i màxima versemblança
+    revisio: revisada
+
+  - id: E28-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mètode del factor principal
+    enunciat: |-
+      Quina afirmació sobre el mètode del factor principal (eixos principals) és correcta?
+    opcions:
+      - |-
+        Requereix normalitat multivariant per extreure els factors.
+      - |-
+        Dona sempre el mateix resultat, sigui quin sigui el nombre de factors escollit.
+      - |-
+        Treballa amb la matriu de correlacions completa, amb uns a la diagonal.
+      - |-
+        No requereix normalitat, però les comunalitats inicials i el nombre de factors influeixen.
+    correcta: D
+    explicacio: |-
+      El mètode del factor principal substitueix els uns de la diagonal per comunalitats estimades, extreu els factors i pot iterar fins a estabilitzar-les. No requereix normalitat multivariant per a l'extracció, però les comunalitats inicials i el nombre de factors escollit poden influir en el resultat.
+    referencia: |-
+      Factor principal i màxima versemblança
+    revisio: revisada
+
+  - id: E28-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Variància i separació de grups
+    enunciat: |-
+      Es vol separar tres grups coneguts. Quina afirmació sobre la primera component principal i el primer eix discriminant és correcta?
+    opcions:
+      - |-
+        Coincideixen sempre, perquè tots dos maximitzen la variància total.
+      - |-
+        La component maximitza la variància total; l'eix discriminant separa els grups.
+      - |-
+        L'eix discriminant recull la màxima variància total, sense tenir en compte els grups.
+      - |-
+        Cap dels dos no pot separar grups, perquè no fan servir les etiquetes.
+    correcta: B
+    explicacio: |-
+      L'ACP busca direccions de màxima variància total; l'anàlisi discriminant busca separar grups coneguts respecte de la variabilitat dins dels grups. Un eix que explica molta variància no és necessàriament el que millor separa els grups.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      LDA o QDA
+    enunciat: |-
+      Amb pocs casos per grup i moltes variables, es dubta entre LDA i QDA. Quina afirmació és correcta?
+    opcions:
+      - |-
+        La QDA és sempre millor, perquè és més flexible.
+      - |-
+        La LDA permet fronteres corbes, i la QDA només lineals.
+      - |-
+        La QDA estima més paràmetres; la flexibilitat no garanteix classificar millor dades noves.
+      - |-
+        Totes dues estimen el mateix nombre de paràmetres.
+    correcta: C
+    explicacio: |-
+      La QDA estima una matriu de covariàncies per a cada grup i permet fronteres corbes, però necessita més paràmetres i prou observacions per grup. Una major flexibilitat no garanteix millor classificació en dades noves. La LDA, amb covariància comuna, dona fronteres lineals.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Paper de les covariàncies en la LDA
+    enunciat: |-
+      Per què la LDA té en compte la matriu de covariàncies, i no només les diferències de mitjanes?
+    opcions:
+      - |-
+        Per tenir en compte escales i redundància entre variables correlacionades.
+      - |-
+        Perquè les mitjanes dels grups han de ser iguals per aplicar-la.
+      - |-
+        Perquè la covariància substitueix les probabilitats a priori del model.
+      - |-
+        Perquè així la frontera entre grups passa a ser quadràtica.
+    correcta: A
+    explicacio: |-
+      La regla combina les variables tenint en compte les covariàncies: així considera les escales i la redundància entre variables. Dues mesures molt correlacionades no aporten la mateixa informació que dues d'independents. Amb covariància comuna, la frontera és lineal.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Comunalitat amb factors oblics
+    enunciat: |-
+      Després d'una rotació obliqua, una variable té càrregues de patró $0{,}6$ i $0{,}4$. Es pot calcular la comunalitat com $0{,}6^2+0{,}4^2$?
+    opcions:
+      - |-
+        Sí, perquè la comunalitat sempre és la suma dels quadrats de les càrregues.
+      - |-
+        Sí, però només si les càrregues són positives.
+      - |-
+        No, perquè la comunalitat amb factors oblics és sempre 1.
+      - |-
+        No en general, perquè també hi intervenen les correlacions entre factors.
+    correcta: D
+    explicacio: |-
+      La suma simple de quadrats de les càrregues és la comunalitat amb factors ortogonals de variància 1. Amb factors oblics no és la fórmula general, perquè també hi intervenen les correlacions entre factors. El signe de les càrregues no hi influeix, perquè s'eleven al quadrat.
+    referencia: |-
+      Nombre de factors i rotació
+    revisio: revisada
+
+  - id: E28-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Unicitat a partir de la comunalitat
+    enunciat: |-
+      Una variable estandarditzada té comunalitat $0{,}6$. Quina és la seva unicitat?
+    opcions:
+      - |-
+        0,6.
+      - |-
+        0,36.
+      - |-
+        0,4.
+      - |-
+        1,6.
+    correcta: C
+    explicacio: |-
+      Amb una variable estandarditzada, comunalitat i unicitat sumen 1: $\psi=1-0{,}6=0{,}4$. 0,36 eleva la comunalitat al quadrat, i 1,6 les suma en lloc de restar.
+    referencia: |-
+      Factor principal i màxima versemblança
+    revisio: revisada
+
+  - id: E28-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Encert global
+    enunciat: |-
+      Un classificador encerta 40 de les 50 unitats del grup A i 30 de les 50 del grup B. Quin és l'encert global?
+    opcions:
+      - |-
+        70%.
+      - |-
+        80%.
+      - |-
+        60%.
+      - |-
+        35%.
+    correcta: A
+    explicacio: |-
+      \[ \frac{40+30}{100}=0{,}70. \]
+
+      80% és l'encert dins d'A, 60% dins de B, i 35% divideix per 200.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Llindar amb probabilitats iguals
+    enunciat: |-
+      Una variable segueix distribucions normals amb mitjanes 20 i 30 i la mateixa desviació estàndard en dos grups igualment probables, amb costos iguals. Quin és el llindar de classificació?
+    opcions:
+      - |-
+        20.
+      - |-
+        30.
+      - |-
+        10.
+      - |-
+        25.
+    correcta: D
+    explicacio: |-
+      Amb variàncies, probabilitats a priori i costos iguals, el llindar és el punt mitjà: $(20+30)/2=25$. 10 és la diferència entre mitjanes.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comunalitat amb tres factors
+    enunciat: |-
+      Una variable estandarditzada té càrregues $0{,}6$, $0{,}5$ i $-0{,}2$ en tres factors incorrelacionats de variància 1. Quina és la seva comunalitat?
+    opcions:
+      - |-
+        0,57.
+      - |-
+        0,65.
+      - |-
+        0,90.
+      - |-
+        0,35.
+    correcta: B
+    explicacio: |-
+      \[ h^2=0{,}6^2+0{,}5^2+(-0{,}2)^2=0{,}36+0{,}25+0{,}04=0{,}65. \]
+
+      Una càrrega negativa també contribueix positivament. 0,57 resta el quadrat de la càrrega negativa, 0,90 suma les càrregues sense elevar-les, i 0,35 és la unicitat.
+    referencia: |-
+      Factor principal i màxima versemblança
+    revisio: revisada
+
+  - id: E28-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Anàlisi paral·lela
+    enunciat: |-
+      Els quatre primers valors propis observats són 4,1; 1,8; 1,25 i 0,9, i els llindars de l'anàlisi paral·lela, 1,5; 1,4; 1,3 i 1,2. Quants factors suggereix conservar?
+    opcions:
+      - |-
+        2.
+      - |-
+        3.
+      - |-
+        1.
+      - |-
+        4.
+    correcta: A
+    explicacio: |-
+      Els dos primers superen els llindars ($4{,}1>1{,}5$ i $1{,}8>1{,}4$), però el tercer no ($1{,}25<1{,}3$). Es conserven dos factors.
+
+      3 és el que donaria el criteri de valors propis superiors a 1. Després cal revisar la interpretació i les correlacions residuals.
+    referencia: |-
+      Nombre de factors i rotació
+    revisio: revisada
+
+  - id: E28-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comunalitat abans i després de rotar
+    enunciat: |-
+      Abans de rotar, la pregunta sobre el parlament té càrregues $0{,}57$ i $0{,}57$ en dos factors ortogonals. Després d'una rotació ortogonal, quina comunalitat tindrà, aproximadament?
+    opcions:
+      - |-
+        1,14.
+      - |-
+        0,81.
+      - |-
+        0,65.
+      - |-
+        0,32.
+    correcta: C
+    explicacio: |-
+      La comunalitat inicial és $0{,}57^2+0{,}57^2\approx0{,}65$, i una rotació ortogonal no la canvia. Per exemple, unes càrregues rotades de $0{,}81$ i $0$ donen $0{,}81^2\approx0{,}66$, igual llevat de l'arrodoniment.
+
+      1,14 suma les càrregues, 0,81 és una càrrega rotada, no la comunalitat, i 0,32 és la contribució d'un sol factor.
+    referencia: |-
+      Nombre de factors i rotació
+    revisio: revisada
+
+  - id: E28-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Variància explicada per un factor
+    enunciat: |-
+      En una anàlisi de quatre variables estandarditzades amb factors ortogonals, el primer factor té càrregues 0,81; 0,71; 0 i 0. Quin percentatge de la variància total explica?
+    opcions:
+      - |-
+        38%.
+      - |-
+        116%.
+      - |-
+        58%.
+      - |-
+        29%.
+    correcta: D
+    explicacio: |-
+      La variància explicada pel factor és la suma dels quadrats de les seves càrregues: $0{,}81^2+0{,}71^2\approx1{,}16$. Sobre una variància total de 4, és un 29%.
+
+      38% suma les càrregues sense elevar-les i divideix per 4, 116% no divideix per 4, i 58% divideix només per les dues variables amb càrrega.
+    referencia: |-
+      Nombre de factors i rotació
+    revisio: revisada
+
+  - id: E28-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Probabilitats posteriors
+    enunciat: |-
+      Amb costos iguals, un model discriminant de tres grups dona per a una peça probabilitats posteriors 0,15; 0,70 i 0,15. Quina és la classificació i quina probabilitat atribueix el model als altres grups?
+    opcions:
+      - |-
+        Segon grup, amb certesa.
+      - |-
+        Segon grup, i un 30% als altres dos.
+      - |-
+        Primer grup, perquè és el primer de la llista.
+      - |-
+        Cap grup, perquè cap probabilitat no supera 0,9.
+    correcta: B
+    explicacio: |-
+      S'assigna al grup amb probabilitat posterior més alta, el segon. No és una classificació segura: el model atribueix un $0{,}15+0{,}15=30\%$ als altres grups.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Encert per grup
+    enunciat: |-
+      En una mostra de validació, hi ha 20 unitats del grup B i el classificador n'assigna correctament 12. Quin és l'encert dins del grup B?
+    opcions:
+      - |-
+        60%.
+      - |-
+        12%.
+      - |-
+        40%.
+      - |-
+        80%.
+    correcta: A
+    explicacio: |-
+      L'encert dins de B és $12/20=60\%$, i l'error, el 40%. Es llegeix per files, és a dir, per grup real. 12% confon el recompte amb el percentatge.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Nombre d'eixos discriminants
+    enunciat: |-
+      Una anàlisi discriminant fa servir 5 variables per distingir 4 grups. Quants eixos discriminants es poden obtenir com a màxim?
+    opcions:
+      - |-
+        4.
+      - |-
+        5.
+      - |-
+        3.
+      - |-
+        20.
+    correcta: C
+    explicacio: |-
+      El màxim és $\min(p,G-1)=\min(5,3)=3$. 5 és el nombre de variables, 4 el de grups i 20 el seu producte.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comparar amb una regla senzilla
+    enunciat: |-
+      Un classificador encerta 95 de 100 peces d'entrenament i 80 de 100 peces noves. El 80% de les peces són de la línia A. Quin encert tindria la regla d'assignar-les totes a A?
+    opcions:
+      - |-
+        95%.
+      - |-
+        20%.
+      - |-
+        50%.
+      - |-
+        80%, el mateix que el model en dades noves.
+    correcta: D
+    explicacio: |-
+      Assignar totes les peces a A encerta el 80%, la proporció d'A: el mateix que el model en dades noves. El 95% de l'entrenament era optimista, i l'encert global s'ha de complementar amb els errors de cada grup.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Probabilitat posterior amb una variable
+    enunciat: |-
+      El pes segueix normals de mitjanes 10 (línia A) i 14 (línia B) amb desviació estàndard 2, i les dues línies són igualment probables. Per a una peça de 13 grams, la raó de densitats $f_B/f_A$ és $e^{1}\approx2{,}72$. Quina és la probabilitat posterior que provingui de B?
+    opcions:
+      - |-
+        0,50.
+      - |-
+        0,73.
+      - |-
+        0,27.
+      - |-
+        1,00.
+    correcta: B
+    explicacio: |-
+      Amb probabilitats a priori iguals,
+
+      \[ P(B\mid x)=\frac{2{,}72}{1+2{,}72}\approx0{,}73. \]
+
+      S'assigna a B, però amb un 27% de probabilitat d'A: les distribucions se superposen. 0,50 ignora el pes observat.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Llindar amb probabilitats a priori desiguals
+    enunciat: |-
+      Amb mitjanes 10 (A) i 14 (B), desviació estàndard comuna 2 i costos iguals, ara el 20% de les peces són d'A i el 80% de B. Fent servir
+
+      \[ c=\frac{\mu_A+\mu_B}{2}+\frac{\sigma^2}{\mu_B-\mu_A}\log\frac{\pi_A}{\pi_B}, \]
+
+      quin és el llindar?
+    opcions:
+      - |-
+        10,61.
+      - |-
+        13,39.
+      - |-
+        12,00.
+      - |-
+        8,00.
+    correcta: A
+    explicacio: |-
+      \[ c=12+\frac44\log\frac{0{,}2}{0{,}8}=12-1{,}39\approx10{,}61. \]
+
+      Com que B és més freqüent, el llindar baixa i n'hi ha prou amb un pes menor per assignar a B. 13,39 correspon a la situació inversa (80% d'A), i 12 ignora les probabilitats a priori.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Posterior amb probabilitats a priori
+    enunciat: |-
+      Amb les mateixes línies (mitjanes 10 i 14, desviació 2), el 80% de les peces són d'A. Per a una peça de 13 grams, $f_B/f_A\approx2{,}72$. Quina és la probabilitat posterior de B, i a quina línia s'assigna?
+    opcions:
+      - |-
+        0,73: s'assigna a B.
+      - |-
+        0,20: s'assigna a A.
+      - |-
+        0,40: s'assigna a A.
+      - |-
+        0,60: s'assigna a B.
+    correcta: C
+    explicacio: |-
+      Les odds posteriors de B són la raó de densitats per la raó de probabilitats a priori:
+
+      \[ 2{,}72\cdot\frac{0{,}2}{0{,}8}=0{,}68, \]
+
+      i $P(B\mid x)=0{,}68/1{,}68\approx0{,}40<0{,}5$: s'assigna a A.
+
+      0,73 ignora les probabilitats a priori, 0,20 ignora el pes observat, i 0,60 és la probabilitat d'A.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Costos de classificació desiguals
+    enunciat: |-
+      Amb mitjanes 10 (A) i 14 (B), desviació 2 i probabilitats iguals, classificar com a A una peça de B costa el doble que l'error contrari. S'assigna a B si $f_B/f_A>1/2$. Quin és el llindar?
+    opcions:
+      - |-
+        12,69.
+      - |-
+        12,00.
+      - |-
+        10,61.
+      - |-
+        11,31.
+    correcta: D
+    explicacio: |-
+      Amb aquestes normals, $\log(f_B/f_A)=x-12$, de manera que la condició és $x-12>\log(1/2)=-0{,}69$:
+
+      \[ c=12-0{,}69\approx11{,}31. \]
+
+      Com que l'error d'oblidar un B és més car, n'hi ha prou amb un pes menor per assignar a B. 12,69 desplaça el llindar en sentit contrari, 12,00 ignora els costos i 10,61 correspon a una raó de costos de 4.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Matriu de confusió amb tres grups
+    enunciat: |-
+      Una matriu de confusió té, per files de grup real: A (50 unitats) 45, 5 i 0; B (30) 6, 20 i 4; C (20) 2, 8 i 10, on les columnes són els grups predits A, B i C. Quins són l'encert global i l'encert dins de C?
+    opcions:
+      - |-
+        75% i 71%.
+      - |-
+        75% i 50%.
+      - |-
+        90% i 50%.
+      - |-
+        50% i 75%.
+    correcta: B
+    explicacio: |-
+      Els encerts són la diagonal: $45+20+10=75$ de 100, és a dir, un 75%. Dins de C, $10/20=50\%$.
+
+      71% divideix 10 per la columna de C predit (14), que és una altra mesura; 90% és l'encert dins d'A.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Correlació reproduïda pel model factorial
+    enunciat: |-
+      Dues variables estandarditzades tenen càrregues $(0{,}8;\ 0{,}3)$ i $(0{,}7;\ -0{,}2)$ en dos factors ortogonals de variància 1. Quina correlació reprodueix el model entre elles?
+    opcions:
+      - |-
+        0,50.
+      - |-
+        0,56.
+      - |-
+        0,62.
+      - |-
+        1,60.
+    correcta: A
+    explicacio: |-
+      Amb factors ortogonals, la covariància reproduïda és la suma dels productes de càrregues:
+
+      \[ 0{,}8\cdot0{,}7+0{,}3\cdot(-0{,}2)=0{,}56-0{,}06=0{,}50. \]
+
+      0,56 només té en compte el primer factor, 0,62 ignora el signe negatiu, i 1,60 suma totes les càrregues.
+    referencia: |-
+      Factor principal i màxima versemblança
+    revisio: revisada
+
+  - id: E28-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Càrrega després d'una rotació ortogonal
+    enunciat: |-
+      Una variable té càrregues 0,6 i 0,6 en dos factors ortogonals. Després d'una rotació ortogonal, la càrrega en el primer factor és 0,84. Quin és el valor absolut de la càrrega en el segon?
+    opcions:
+      - |-
+        0,36.
+      - |-
+        0,24.
+      - |-
+        0,12.
+      - |-
+        0,00.
+    correcta: C
+    explicacio: |-
+      La rotació ortogonal conserva la comunalitat, $0{,}6^2+0{,}6^2=0{,}72$:
+
+      \[ \sqrt{0{,}72-0{,}84^2}=\sqrt{0{,}0144}=0{,}12. \]
+
+      0,24 resta les càrregues ($0{,}84-0{,}6$), 0,36 és el quadrat d'una càrrega inicial, i 0,00 suposaria que la comunalitat ha canviat.
+    referencia: |-
+      Nombre de factors i rotació
+    revisio: revisada
+
+  - id: E28-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Paràmetres de covariància en LDA i QDA
+    enunciat: |-
+      Amb 4 variables i 3 grups, quants paràmetres de variàncies i covariàncies cal estimar en la QDA?
+    opcions:
+      - |-
+        10.
+      - |-
+        16.
+      - |-
+        48.
+      - |-
+        30.
+    correcta: D
+    explicacio: |-
+      Una matriu de covariàncies de 4 variables té $4\cdot5/2=10$ paràmetres diferents. La LDA n'estima una de comuna (10); la QDA, una per grup: $3\cdot10=30$.
+
+      16 compta tots els elements de la matriu, inclosos els repetits, i 48 multiplica aquests 16 per 3.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada
+
+  - id: E28-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Encert global i grup minoritari
+    enunciat: |-
+      En dades de validació hi ha 80 unitats d'A i 20 de B. El classificador n'encerta 76 d'A i 6 de B. Quina valoració és correcta?
+    opcions:
+      - |-
+        Encert global del 82% i bon rendiment en tots dos grups.
+      - |-
+        Encert global del 82%, però només un 30% dins de B, i poc millor que assignar-ho tot a A.
+      - |-
+        Encert global del 95%, perquè A té un 95% d'encert.
+      - |-
+        Encert global del 30%, perquè és el grup amb pitjor rendiment.
+    correcta: B
+    explicacio: |-
+      L'encert global és $(76+6)/100=82\%$, però dins de B només és $6/20=30\%$. Assignar-ho tot a A ja donaria un 80%. L'encert global pot amagar un mal rendiment en el grup minoritari: cal llegir la matriu de confusió per grup real.
+    referencia: |-
+      Classificació discriminant de dues o més poblacions
+    revisio: revisada

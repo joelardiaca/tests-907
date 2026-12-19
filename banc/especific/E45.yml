@@ -27,7 +27,7 @@ preguntes:
     correcta: C
     explicacio: |-
       La taula d'origen mostra l'oferta de productes procedent de la producció interior i les importacions. La de destinació mostra com s'utilitzen aquests productes en consums intermedis i usos finals.
-    revisio: pendent
+    revisio: revisada
 
   - id: E45-002
     tipus: teorica
@@ -51,11 +51,11 @@ preguntes:
     correcta: A
     explicacio: |-
       El bloc intermedi és quadrat i utilitza les mateixes categories en files i columnes: productes per productes o branques per branques. Això no implica que les transaccions siguin simètriques en sentit matemàtic: en general, \(z_{ij}\) pot ser diferent de \(z_{ji}\).
-    revisio: pendent
+    revisio: revisada
 
   - id: E45-003
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Inputs primaris
@@ -75,7 +75,7 @@ preguntes:
     correcta: A
     explicacio: |-
       La remuneració dels assalariats forma part del valor afegit i és un input primari. L'electricitat, la farina i el transport contractat són consums intermedis quan s'utilitzen en la producció.
-    revisio: pendent
+    revisio: revisada
 
   - id: E45-004
     tipus: teorica
@@ -99,7 +99,7 @@ preguntes:
     correcta: B
     explicacio: |-
       L'efecte induït prové del consum finançat amb les rendes addicionals generades. El model obert bàsic calcula efectes directes i indirectes, però no incorpora automàticament aquesta resposta del consum de les llars.
-    revisio: pendent
+    revisio: revisada
 
   - id: E45-005
     tipus: teorica
@@ -123,11 +123,11 @@ preguntes:
     correcta: C
     explicacio: |-
       Els comptes satèl·lit amplien la descripció d'un àmbit mantenint-ne la connexió amb els comptes nacionals. Poden travessar diverses branques i superposar-se: una visita turística a un museu pot tenir dimensió turística i cultural. Els seus resultats no s'han de sumar automàticament entre si ni al PIB.
-    revisio: pendent
+    revisio: revisada
 
   - id: E45-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Coeficient tècnic
@@ -151,11 +151,11 @@ preguntes:
       \[ a_{AB}=\frac{z_{AB}}{x_B} =\frac{30}{100}=0,30. \]
 
       B necessita 0,30 euros d'inputs d'A per cada euro de producció.
-    revisio: pendent
+    revisio: revisada
 
   - id: E45-007
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Encadenaments cap enrere
@@ -180,14 +180,18 @@ preguntes:
     explicacio: |-
       Els multiplicadors de producció són les sumes de columna de \(L\):
 
-      \[ m_1=1,2+0,3=1,5, \qquad m_2=0,4+1,5=1,9. \]
+      \[ m_1=1,2+0,3=1,5, \]
+
+      \[ m_2=0,4+1,5=1,9. \]
 
       La mitjana és \((1,5+1,9)/2=1,7\). Per tant:
 
-      \[ BL_1=\frac{1,5}{1,7}\approx0,88, \qquad BL_2=\frac{1,9}{1,7}\approx1,12. \]
+      \[ BL_1=\frac{1,5}{1,7}\approx0,88, \]
+
+      \[ BL_2=\frac{1,9}{1,7}\approx1,12. \]
 
       El sector 2 té l'encadenament cap enrere superior a la mitjana. Els valors 1,6 i 1,8 són sumes de fila, que s'associen als encadenaments cap endavant.
-    revisio: pendent
+    revisio: revisada
 
   - id: E45-008
     tipus: practica
@@ -223,7 +227,7 @@ preguntes:
       \[ \Delta x=L\Delta y = \begin{pmatrix} 1,2 & 0,4\\ 0,3 & 1,5 \end{pmatrix} \begin{pmatrix} 0\\10 \end{pmatrix} = \begin{pmatrix} 4\\15 \end{pmatrix}. \]
 
       Com que només augmenta la demanda final del segon sector, es multiplica la segona columna per 10.
-    revisio: pendent
+    revisio: revisada
 
   - id: E45-009
     tipus: practica
@@ -255,7 +259,7 @@ preguntes:
       \[ m=\frac{32}{20}=1,6. \]
 
       No és un multiplicador del PIB: per estimar l'efecte sobre el valor afegit cal aplicar els coeficients de VAB corresponents.
-    revisio: pendent
+    revisio: revisada
 
   - id: E45-010
     tipus: practica
@@ -279,4 +283,998 @@ preguntes:
     correcta: B
     explicacio: |-
       Cal identificar la demanda addicional respecte de la situació sense programa i separar les importacions. Per estimar els efectes interiors s'han d'utilitzar relacions productives representatives de Catalunya, distingint els inputs interiors dels importats. Aplicar un multiplicador a tota la despesa anunciada pot sobreestimar l'impacte.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E45-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Taula d'origen
+    enunciat: |-
+      A quina pregunta respon la taula d'origen?
+    opcions:
+      - |-
+        Qui utilitza els productes i per a què?
+      - |-
+        Quin valor afegit genera cada sector?
+      - |-
+        Quina ocupació requereix cada branca?
+      - |-
+        D'on provenen els productes disponibles?
+    correcta: D
+    explicacio: |-
+      La taula d'origen mostra d'on provenen els productes: la producció de les branques i les importacions. Qui els utilitza i per a què ho respon la taula de destinació.
+    referencia: |-
+      Taules d'origen i destinació i taula input-output
+    revisio: revisada
+
+  - id: E45-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Lectura per files
+    enunciat: |-
+      En el bloc intermedi d'una taula input-output, què mostra la lectura per files?
+    opcions:
+      - |-
+        Quins inputs compra cada sector per produir.
+      - |-
+        A qui ven cada sector la seva producció.
+      - |-
+        El valor afegit que genera cada sector.
+      - |-
+        El consum final de les llars per sectors.
+    correcta: B
+    explicacio: |-
+      La lectura per files indica a qui ven el sector; la lectura per columnes, quins inputs compra per produir. El valor afegit apareix a sota del bloc intermedi.
+    referencia: |-
+      Inputs primaris i demandes intermèdia i final
+    revisio: revisada
+
+  - id: E45-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Demanda final
+    enunciat: |-
+      Quins components formen la demanda final en el marc input-output?
+    opcions:
+      - |-
+        Consum final, formació bruta de capital i exportacions.
+      - |-
+        Consums intermedis, consum final i exportacions.
+      - |-
+        Remuneració, excedent i impostos nets sobre la producció.
+      - |-
+        Producció interior i importacions de cada producte.
+    correcta: A
+    explicacio: |-
+      La demanda final comprèn el consum final, la formació bruta de capital (inclosa la variació d'existències) i les exportacions. Els consums intermedis són demanda intermèdia, la remuneració i l'excedent són inputs primaris, i la producció i les importacions són recursos.
+    referencia: |-
+      Inputs primaris i demandes intermèdia i final
+    revisio: revisada
+
+  - id: E45-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Classificació segons l'ús
+    enunciat: |-
+      Una llar compra farina per cuinar a casa. Com es classifica aquesta compra?
+    opcions:
+      - |-
+        Consum intermedi, perquè la farina és un input.
+      - |-
+        Input primari, perquè és un producte agrari.
+      - |-
+        Demanda final, perquè la classificació depèn de l'ús.
+      - |-
+        Importació, perquè la llar no la produeix.
+    correcta: C
+    explicacio: |-
+      La farina comprada per una fleca és consum intermedi; la comprada per una llar per al seu consum és demanda final. La classificació depèn de l'ús, no només del producte.
+    referencia: |-
+      Taules d'origen i destinació i taula input-output
+    revisio: revisada
+
+  - id: E45-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Inversa de Leontief
+    enunciat: |-
+      Què recull la inversa de Leontief, $(I-A)^{-1}$?
+    opcions:
+      - |-
+        Només els requeriments directes d'inputs de cada sector.
+      - |-
+        Els requeriments directes i indirectes acumulats.
+      - |-
+        Els efectes induïts pel consum de les llars residents.
+      - |-
+        Els preus relatius entre els sectors.
+    correcta: B
+    explicacio: |-
+      La inversa de Leontief recull els requeriments productius acumulats, incloses les successives rondes de compres entre sectors. Els requeriments directes són els coeficients de $A$, i els efectes induïts requereixen tancar el model respecte de les llars.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Equilibri per producte
+    enunciat: |-
+      Quin equilibri s'ha de complir per a cada producte, amb valoracions coherents, en les taules d'origen i destinació?
+    opcions:
+      - |-
+        Producció + importacions = usos intermedis + usos finals.
+      - |-
+        Producció interior = usos intermedis + exportacions netes.
+      - |-
+        Producció + usos finals = importacions + usos intermedis.
+      - |-
+        Importacions = exportacions, per a cada producte i període.
+    correcta: A
+    explicacio: |-
+      Per a cada producte, els recursos (producció interior i importacions) han de coincidir amb els usos (intermedis i finals), sempre que els dos costats estiguin valorats de manera coherent.
+    referencia: |-
+      Taules d'origen i destinació i taula input-output
+    revisio: revisada
+
+  - id: E45-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Preus bàsics i preus d'adquisició
+    enunciat: |-
+      Què cal considerar per comparar una oferta valorada a preus bàsics amb uns usos valorats a preus d'adquisició?
+    opcions:
+      - |-
+        Només els impostos sobre la producció i les importacions.
+      - |-
+        La remuneració dels assalariats i l'excedent.
+      - |-
+        Els marges, i els impostos i subvencions sobre productes.
+      - |-
+        El consum de capital fix de cada branca productora.
+    correcta: C
+    explicacio: |-
+      Per passar de preus bàsics a preus d'adquisició cal considerar els marges comercials i de transport, els impostos sobre els productes i les subvencions sobre els productes. Sense aquests ajustos, la comparació no és vàlida.
+    referencia: |-
+      Taules d'origen i destinació i taula input-output
+    revisio: revisada
+
+  - id: E45-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tecnologia de producte
+    enunciat: |-
+      Què suposa la hipòtesi de tecnologia de producte?
+    opcions:
+      - |-
+        Que l'estructura d'inputs depèn de la branca productora.
+      - |-
+        Que tots els productes tenen el mateix preu bàsic en totes les branques.
+      - |-
+        Que cada branca produeix un únic producte, sense produccions secundàries.
+      - |-
+        Que cada producte té els seus inputs, sigui quina sigui la branca.
+    correcta: D
+    explicacio: |-
+      La tecnologia de producte suposa que cada producte té una estructura d'inputs característica, independentment de la branca que el produeixi. Si l'estructura depèn de la branca productora, és tecnologia de branca.
+    referencia: |-
+      Taules d'origen i destinació i taula input-output
+    revisio: revisada
+
+  - id: E45-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Denominador del coeficient tècnic
+    enunciat: |-
+      En el coeficient tècnic $a_{ij}=z_{ij}/x_j$, què representa $x_j$?
+    opcions:
+      - |-
+        La producció del sector venedor.
+      - |-
+        La producció del sector comprador.
+      - |-
+        La demanda final del sector $j$.
+      - |-
+        El valor afegit del sector $j$.
+    correcta: B
+    explicacio: |-
+      $x_j$ és la producció total del sector comprador $j$: el denominador correspon a la columna compradora. Així, $a_{ij}$ indica quantes unitats del sector $i$ necessita $j$ per produir-ne una.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Multiplicador de producció
+    enunciat: |-
+      Com s'obté el multiplicador de producció del sector $j$?
+    opcions:
+      - |-
+        Sumant la fila $j$ de la inversa de Leontief.
+      - |-
+        Sumant la columna $j$ de la matriu $A$.
+      - |-
+        Sumant la columna $j$ de la inversa de Leontief.
+      - |-
+        Prenent l'element diagonal $l_{jj}$ de la inversa.
+    correcta: C
+    explicacio: |-
+      El multiplicador de producció del sector $j$ és la suma de la columna $j$ de $L=(I-A)^{-1}$: la producció total necessària per satisfer una unitat de demanda final de $j$. La suma de la columna de $A$ només recull els requeriments directes.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Encadenaments cap endavant
+    enunciat: |-
+      Quin model s'utilitza avui més habitualment per mesurar els encadenaments cap endavant?
+    opcions:
+      - |-
+        El de Ghosh, amb coeficients de destinació.
+      - |-
+        El de Leontief tancat respecte de les llars.
+      - |-
+        El model de preus, amb el vector de VAB.
+      - |-
+        El mètode RAS d'ajust biproporcional.
+    correcta: A
+    explicacio: |-
+      Els encadenaments cap endavant es poden mesurar amb la suma de la fila de $L$ (Rasmussen) o, més habitualment avui, amb la inversa del model de Ghosh, basat en coeficients de destinació $b_{ij}=z_{ij}/x_i$.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tipologia de sectors
+    enunciat: |-
+      Un sector té un índex d'encadenament cap enrere inferior a 1 i un de cap endavant superior a 1. Com es classifica?
+    opcions:
+      - |-
+        Sector clau.
+      - |-
+        Sector impulsor.
+      - |-
+        Sector independent.
+      - |-
+        Sector base o estratègic.
+    correcta: D
+    explicacio: |-
+      Amb cap enrere $<1$ i cap endavant $>1$, és un sector base o estratègic: sobretot proveïdor. Clau: tots dos $>1$; impulsor: cap enrere $>1$ i cap endavant $<1$; independent: tots dos $<1$.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Compte satèl·lit del turisme
+    enunciat: |-
+      En un compte satèl·lit del turisme, com es tracta la producció d'un restaurant?
+    opcions:
+      - |-
+        Es considera íntegrament turística.
+      - |-
+        S'atribueix al turisme la part que serveix visitants.
+      - |-
+        S'exclou, perquè la restauració no és turística.
+      - |-
+        Es compta dues vegades: turisme i restauració.
+    correcta: B
+    explicacio: |-
+      No tota la producció d'un restaurant és turística: també serveix residents que no actuen com a visitants. Cal identificar la part atribuïble al turisme, que ja forma part del PIB i no s'ha de tornar a sumar.
+    referencia: |-
+      Comptes satèl·lit
+    revisio: revisada
+
+  - id: E45-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Model tancat
+    enunciat: |-
+      Com es tanca el model de Leontief respecte de les llars per obtenir multiplicadors tipus II?
+    opcions:
+      - |-
+        Eliminant el consum de les llars del vector de demanda final $y$.
+      - |-
+        Substituint els coeficients tècnics pels coeficients de destinació.
+      - |-
+        Afegint una fila de remuneració i una columna de consum de les llars.
+      - |-
+        Multiplicant els tipus I per la propensió marginal a consumir.
+    correcta: C
+    explicacio: |-
+      S'afegeix una fila amb la remuneració del treball per unitat de producció i una columna amb l'estructura del consum de les llars; la nova inversa recull les rondes producció → renda → consum. Els multiplicadors tipus II són més grans, però depenen de més hipòtesis.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Coeficients interiors
+    enunciat: |-
+      Per mesurar l'impacte d'una demanda dins del territori, quina matriu de coeficients s'ha d'utilitzar?
+    opcions:
+      - |-
+        La de coeficients interiors, $A^d=A-A^m$, amb multiplicadors més petits.
+      - |-
+        La de coeficients totals, $A$, perquè inclou tots els inputs utilitzats.
+      - |-
+        La de coeficients importats, $A^m$, perquè recull les fuites.
+      - |-
+        La de coeficients interiors, $A^d=A-A^m$, amb multiplicadors més grans.
+    correcta: A
+    explicacio: |-
+      Una compra a l'exterior no genera producció dins del territori. Per això s'utilitza $A^d=A-A^m$, que exclou els inputs importats; els seus multiplicadors són més petits que els calculats amb $A$. A Catalunya, les importacions inclouen les compres a la resta de l'Estat.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Derivació de la taula simètrica
+    enunciat: |-
+      Quina afirmació sobre la transformació de les taules d'origen i destinació en una taula simètrica és correcta?
+    opcions:
+      - |-
+        És una simple operació de presentació de les mateixes dades.
+      - |-
+        No requereix cap informació addicional a les dues taules.
+      - |-
+        Elimina les produccions secundàries de les branques.
+      - |-
+        Requereix hipòtesis de tecnologia que poden alterar els resultats.
+    correcta: D
+    explicacio: |-
+      La transformació requereix informació complementària i hipòtesis (tecnologia de producte o de branca) per tractar les produccions secundàries. Aquestes hipòtesis poden modificar els resultats: no és una simple operació de presentació.
+    referencia: |-
+      Taules d'origen i destinació i taula input-output
+    revisio: revisada
+
+  - id: E45-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Model de preus
+    enunciat: |-
+      Què permet el model de preus input-output, $p'=v'(I-A)^{-1}$?
+    opcions:
+      - |-
+        Estimar la inflació de consum amb les ponderacions de l'IPC.
+      - |-
+        Estimar el trasllat d'un encariment d'inputs, si és íntegre.
+      - |-
+        Determinar els preus d'equilibri entre oferta i demanda.
+      - |-
+        Calcular el deflactor del PIB amb volums encadenats.
+    correcta: B
+    explicacio: |-
+      El model de preus estima com es transmet als preus un encariment dels inputs (per exemple, l'energia), suposant que es trasllada íntegrament. No és un model d'equilibri de mercat ni substitueix els índexs de preus.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mètode RAS
+    enunciat: |-
+      En què consisteix el mètode RAS?
+    opcions:
+      - |-
+        En calcular els multiplicadors tipus II del model tancat.
+      - |-
+        En separar els inputs importats dels produïts a l'interior.
+      - |-
+        En ajustar biproporcionalment una matriu antiga als nous totals.
+      - |-
+        En transformar les taules d'origen i destinació en simètriques.
+    correcta: C
+    explicacio: |-
+      El RAS ajusta biproporcionalment una matriu antiga perquè les seves files i columnes sumin els nous totals coneguts. Serveix per actualitzar taules entre edicions completes; cal comprovar sempre l'any de referència de la taula.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Hipòtesis del model obert
+    enunciat: |-
+      Quina d'aquestes és una hipòtesi del model obert de quantitats de Leontief?
+    opcions:
+      - |-
+        Els inputs creixen en proporció a la producció, sense substitució.
+      - |-
+        Els preus s'ajusten per equilibrar l'oferta i la demanda.
+      - |-
+        La capacitat productiva limita la resposta a la demanda.
+      - |-
+        Les llars ajusten el consum a la renda que genera la producció.
+    correcta: A
+    explicacio: |-
+      El model suposa coeficients tècnics fixos (els inputs augmenten proporcionalment a la producció), sense substitució, sense restriccions d'oferta i sense resposta explícita dels preus. La resposta del consum de les llars només entra si es tanca el model.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interpretació d'un sector clau
+    enunciat: |-
+      Un sector té índexs de Rasmussen–Hirschman superiors a 1 cap enrere i cap endavant. Què se'n pot concloure?
+    opcions:
+      - |-
+        Que és el sector més gran de l'economia.
+      - |-
+        Que s'ha de prioritzar en la política econòmica.
+      - |-
+        Que té la productivitat més alta de tots.
+      - |-
+        Que és clau, però els índexs ignoren la seva dimensió.
+    correcta: D
+    explicacio: |-
+      És un sector clau, però això no vol dir que sigui el més gran ni el que s'hauria de prioritzar: els índexs no tenen en compte la dimensió del sector, la seva productivitat ni els efectes ambientals o socials.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      PIB d'una taula de dos sectors
+    enunciat: |-
+      En una economia sense importacions ni impostos (milions d'euros), el sector 1 ven 60 al sector 1, 20 al sector 2 i 120 a la demanda final; el sector 2 ven 20 al sector 1, 40 al sector 2 i 40 a la demanda final. Quin és el PIB?
+    opcions:
+      - |-
+        300.
+      - |-
+        140.
+      - |-
+        160.
+      - |-
+        120.
+    correcta: C
+    explicacio: |-
+      Les produccions són 200 i 100, i els consums intermedis, $60+20=80$ i $20+40=60$. $PIB=(200-80)+(100-60)=160$, igual que la demanda final $120+40$. 300 és la producció total, 140 els consums intermedis i 120 el VAB del sector 1.
+    referencia: |-
+      Inputs primaris i demandes intermèdia i final
+    revisio: revisada
+
+  - id: E45-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Càlcul d'un coeficient tècnic
+    enunciat: |-
+      El sector 2 ven 20 milions d'inputs al sector 1. La producció del sector 1 és de 200 milions, i la del sector 2, de 100. Quin és el coeficient tècnic $a_{21}$?
+    opcions:
+      - |-
+        $0{,}10$.
+      - |-
+        $0{,}20$.
+      - |-
+        $0{,}25$.
+      - |-
+        $0{,}50$.
+    correcta: A
+    explicacio: |-
+      $a_{21}=z_{21}/x_1=20/200=0{,}10$: el denominador és la producció del sector comprador. $0{,}20$ divideix per la producció del venedor.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Producció, inputs i VAB
+    enunciat: |-
+      Una branca té una producció de 250 milions i compra inputs intermedis per 90. La remuneració dels seus assalariats és de 100. Quin és el seu VAB?
+    opcions:
+      - |-
+        100.
+      - |-
+        340.
+      - |-
+        60.
+      - |-
+        160.
+    correcta: D
+    explicacio: |-
+      $VAB=250-90=160$. La remuneració (100) n'és només una part; la resta (60) correspon a l'excedent, la renda mixta i els impostos nets sobre la producció.
+    referencia: |-
+      Inputs primaris i demandes intermèdia i final
+    revisio: revisada
+
+  - id: E45-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Efectes directe i indirecte
+    enunciat: |-
+      La inversa de Leontief d'una economia de dos sectors és:
+
+      \[ L=\begin{pmatrix} 1{,}5 & 0{,}5\\ 0{,}25 & 1{,}75 \end{pmatrix}. \]
+
+      Si la demanda final del sector 2 augmenta en 10 milions, quins són l'augment total de producció i l'efecte indirecte?
+    opcions:
+      - |-
+        Total $17{,}5$ i indirecte $7{,}5$.
+      - |-
+        Total $22{,}5$ i indirecte $12{,}5$.
+      - |-
+        Total $22{,}5$ i indirecte 10.
+      - |-
+        Total 20 i indirecte 10.
+    correcta: B
+    explicacio: |-
+      $\Delta x=L\,(0;\,10)'=(5;\,17{,}5)$, amb un total de $22{,}5$. L'efecte directe és 10 i l'indirecte, $22{,}5-10=12{,}5$. $17{,}5$ només mira el sector 2, i 20 suma la fila en lloc de la columna.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índex d'encadenament cap enrere
+    enunciat: |-
+      La inversa de Leontief d'una economia de dos sectors és:
+
+      \[ L=\begin{pmatrix} 1{,}5 & 0{,}5\\ 0{,}25 & 1{,}75 \end{pmatrix}. \]
+
+      Quin és l'índex de Rasmussen–Hirschman d'encadenament cap enrere del sector 2?
+    opcions:
+      - |-
+        $1{,}125$.
+      - |-
+        $1{,}0$.
+      - |-
+        $2{,}25$.
+      - |-
+        $0{,}875$.
+    correcta: A
+    explicacio: |-
+      Les sumes de columna són $1{,}75$ i $2{,}25$, amb una mitjana de 2: $BL_2=2{,}25/2=1{,}125$. $2{,}25$ és el multiplicador sense normalitzar, $0{,}875$ és l'índex del sector 1, i $1{,}0$ correspon a la fila (cap endavant).
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Columna de coeficients tècnics
+    enunciat: |-
+      El sector 2 produeix 100 milions i compra 20 milions al sector 1 i 40 al mateix sector 2. El sector 1 produeix 200 milions. Quina és la columna de coeficients tècnics del sector 2 $(a_{12};\,a_{22})$?
+    opcions:
+      - |-
+        $(0{,}1;\,0{,}2)$.
+      - |-
+        $(0{,}2;\,0{,}2)$.
+      - |-
+        $(0{,}2;\,0{,}4)$.
+      - |-
+        $(0{,}33;\,0{,}67)$.
+    correcta: C
+    explicacio: |-
+      Es divideix per la producció del comprador, el sector 2: $20/100=0{,}2$ i $40/100=0{,}4$. $(0{,}1;\,0{,}2)$ divideix per la producció del sector 1, i $(0{,}33;\,0{,}67)$ són pesos dins dels consums intermedis.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Càlcul de la inversa
+    enunciat: |-
+      La matriu de coeficients tècnics d'una economia de dos sectors és:
+
+      \[ A=\begin{pmatrix} 0{,}3 & 0{,}2\\ 0{,}1 & 0{,}4 \end{pmatrix}. \]
+
+      Quin és l'element $l_{22}$ de la inversa de Leontief?
+    opcions:
+      - |-
+        $0{,}6$.
+      - |-
+        $1{,}67$.
+      - |-
+        $2{,}5$.
+      - |-
+        $1{,}75$.
+    correcta: D
+    explicacio: |-
+      $\det(I-A)=0{,}7\cdot0{,}6-0{,}2\cdot0{,}1=0{,}40$, i $l_{22}=0{,}7/0{,}40=1{,}75$. $0{,}6$ és l'element de $I-A$, $1{,}67$ és $1/0{,}6$, i $2{,}5$ és $1/\det$.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Impacte sobre l'ocupació
+    enunciat: |-
+      Una demanda addicional genera augments de producció de 5 milions al sector 1 i de 17,5 al sector 2. L'ocupació per milió de producció és de 2 llocs al sector 1 i de 5 al sector 2. Quants llocs de treball implica?
+    opcions:
+      - |-
+        45.
+      - |-
+        $97{,}5$.
+      - |-
+        $87{,}5$.
+      - |-
+        $157{,}5$.
+    correcta: B
+    explicacio: |-
+      $\Delta L=2\cdot5+5\cdot17{,}5=97{,}5$ llocs. $87{,}5$ només compta el sector 2, 45 aplica els 2 llocs del sector 1 a tota la producció i $157{,}5$ hi aplica la suma dels dos coeficients (7). Cal precisar si es mesuren persones, llocs o equivalents a temps complet.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Equilibri recursos-usos
+    enunciat: |-
+      Per a un producte, amb valoració coherent, la producció interior és de 500, les importacions de 120 i els usos intermedis de 230. Quins són els usos finals?
+    opcions:
+      - |-
+        390.
+      - |-
+        270.
+      - |-
+        850.
+      - |-
+        620.
+    correcta: A
+    explicacio: |-
+      Recursos = usos: $500+120=230+\text{usos finals}$, d'on els usos finals són 390. 270 oblida les importacions, 620 són els recursos totals, i 850 ho suma tot.
+    referencia: |-
+      Taules d'origen i destinació i taula input-output
+    revisio: revisada
+
+  - id: E45-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Primera ronda i efecte total
+    enunciat: |-
+      Amb els coeficients tècnics i la inversa de Leontief:
+
+      \[ A=\begin{pmatrix} 0{,}3 & 0{,}2\\ 0{,}1 & 0{,}4 \end{pmatrix}, \]
+
+      \[ L=\begin{pmatrix} 1{,}5 & 0{,}5\\ 0{,}25 & 1{,}75 \end{pmatrix}. \]
+
+      La demanda final del sector 1 augmenta en 100. Quina és la primera ronda de compres als proveïdors i l'augment total de producció?
+    opcions:
+      - |-
+        40 i 140.
+      - |-
+        30 i 175.
+      - |-
+        40 i 175.
+      - |-
+        75 i 175.
+    correcta: C
+    explicacio: |-
+      Primera ronda: $A\cdot(100;\,0)'=(30;\,10)$, en total 40. Efecte total: $L\cdot(100;\,0)'=(150;\,25)$, en total 175. 140 s'atura a la primera ronda, i 75 és tot l'efecte indirecte, no només la primera ronda.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Producció turística i PIB
+    enunciat: |-
+      Un restaurant produeix per valor de 800, i el 35% correspon a despesa de visitants. Quina producció atribueix al turisme el compte satèl·lit i com es relaciona amb el PIB?
+    opcions:
+      - |-
+        800, que s'afegeix al PIB.
+      - |-
+        280, que s'afegeix al PIB.
+      - |-
+        520, ja inclosa en el PIB.
+      - |-
+        280, ja inclosa en el PIB.
+    correcta: D
+    explicacio: |-
+      La part turística és $0{,}35\cdot800=280$. El compte satèl·lit identifica producció que ja està inclosa en el PIB: no s'ha de tornar a sumar. 520 és la part que serveix residents.
+    referencia: |-
+      Comptes satèl·lit
+    revisio: revisada
+
+  - id: E45-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Multiplicador de VAB
+    enunciat: |-
+      En una economia sense importacions ni impostos, els coeficients de VAB són $v=(0{,}6;\,0{,}4)$ i la inversa de Leontief és:
+
+      \[ L=\begin{pmatrix} 1{,}5 & 0{,}5\\ 0{,}25 & 1{,}75 \end{pmatrix}. \]
+
+      Quin és el multiplicador de VAB del sector 2?
+    opcions:
+      - |-
+        $2{,}25$.
+      - |-
+        $1{,}0$.
+      - |-
+        $0{,}4$.
+      - |-
+        $0{,}7$.
+    correcta: B
+    explicacio: |-
+      $v'L$, columna 2: $0{,}6\cdot0{,}5+0{,}4\cdot1{,}75=1{,}0$. Sense importacions ni impostos, tota la demanda final acaba convertida en VAB. $2{,}25$ és el multiplicador de producció, $0{,}4$ el coeficient directe, i $0{,}7$ només compta el sector 2.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Multiplicador interior
+    enunciat: |-
+      En una economia d'un sol sector, el coeficient tècnic total és 0,4, del qual 0,15 correspon a inputs importats. Quin és el multiplicador de producció interior?
+    opcions:
+      - |-
+        $1{,}33$.
+      - |-
+        $1{,}67$.
+      - |-
+        $1{,}18$.
+      - |-
+        $0{,}75$.
+    correcta: A
+    explicacio: |-
+      El coeficient interior és $0{,}4-0{,}15=0{,}25$, i el multiplicador, $1/(1-0{,}25)\approx1{,}33$. $1{,}67$ usa el coeficient total, $1{,}18$ usa el coeficient importat, i $0{,}75$ és $1-0{,}25$.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Trasllat de costos
+    enunciat: |-
+      Amb el model de preus $p'=v'L$, els preus inicials són 1 i:
+
+      \[ L=\begin{pmatrix} 1{,}5 & 0{,}5\\ 0{,}25 & 1{,}75 \end{pmatrix}. \]
+
+      Si el cost primari per unitat del sector 1 augmenta en 0,1 i es trasllada íntegrament, quant augmenten els preus dels sectors 1 i 2?
+    opcions:
+      - |-
+        10% i 0%.
+      - |-
+        15% i 0%.
+      - |-
+        15% i 5%.
+      - |-
+        10% i 5%.
+    correcta: C
+    explicacio: |-
+      $\Delta p'=(0{,}1;\,0)\,L=(0{,}15;\,0{,}05)$: el sector 1 puja un 15% i el sector 2, un 5%, perquè compra inputs al sector 1. Un 10% ignora les rondes de compres, i 0% al sector 2 ignora la transmissió.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Multiplicadors tipus I i II
+    enunciat: |-
+      El multiplicador de producció tipus I d'un sector és 2,25 i el tipus II, 2,90. La demanda final del sector augmenta en 10 milions. Quins són els efectes directe, indirecte i induït?
+    opcions:
+      - |-
+        10; $22{,}5$ i 29.
+      - |-
+        10; $12{,}5$ i 29.
+      - |-
+        0; $22{,}5$ i $6{,}5$.
+      - |-
+        10; $12{,}5$ i $6{,}5$.
+    correcta: D
+    explicacio: |-
+      Directe: 10. Indirecte: $10\cdot2{,}25-10=12{,}5$. Induït: $10\cdot(2{,}90-2{,}25)=6{,}5$. Les xifres $22{,}5$ i 29 són els totals acumulats, no els efectes separats.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Coeficients tècnics i de destinació
+    enunciat: |-
+      El sector 1 (producció 200) ven 20 al sector 2 (producció 100). Quins són el coeficient tècnic $a_{12}$ i el coeficient de destinació de Ghosh $b_{12}$?
+    opcions:
+      - |-
+        $a_{12}=0{,}1$ i $b_{12}=0{,}2$.
+      - |-
+        $a_{12}=0{,}2$ i $b_{12}=0{,}1$.
+      - |-
+        $a_{12}=0{,}2$ i $b_{12}=0{,}2$.
+      - |-
+        $a_{12}=0{,}1$ i $b_{12}=0{,}1$.
+    correcta: B
+    explicacio: |-
+      El coeficient tècnic divideix per la producció del comprador: $a_{12}=20/100=0{,}2$. El de destinació divideix per la del venedor: $b_{12}=20/200=0{,}1$. La primera opció els intercanvia.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Classificació amb Rasmussen–Hirschman
+    enunciat: |-
+      La inversa de Leontief d'una economia de dos sectors és:
+
+      \[ L=\begin{pmatrix} 1{,}4 & 0{,}6\\ 0{,}2 & 1{,}2 \end{pmatrix}. \]
+
+      Segons els índexs de Rasmussen–Hirschman, com es classifiquen els sectors?
+    opcions:
+      - |-
+        1 clau i 2 independent.
+      - |-
+        1 impulsor i 2 base o estratègic.
+      - |-
+        1 base o estratègic i 2 impulsor.
+      - |-
+        1 impulsor i 2 independent.
+    correcta: C
+    explicacio: |-
+      La mitjana és $3{,}4/2=1{,}7$. Cap enrere (columnes): $1{,}6/1{,}7\approx0{,}94$ i $1{,}8/1{,}7\approx1{,}06$. Cap endavant (files): $2{,}0/1{,}7\approx1{,}18$ i $1{,}4/1{,}7\approx0{,}82$. El sector 1 és base o estratègic i el 2, impulsor; intercanviar files i columnes dona la segona opció.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Demanda addicional i importacions
+    enunciat: |-
+      Un programa de despesa de 50 milions substitueix un 20% de compres ja previstes. De la resta, un 30% s'adquireix fora del territori. Amb un multiplicador interior d'1,6, quin és l'impacte sobre la producció interior?
+    opcions:
+      - |-
+        $44{,}8$ milions.
+      - |-
+        80 milions.
+      - |-
+        64 milions.
+      - |-
+        56 milions.
+    correcta: A
+    explicacio: |-
+      Demanda addicional: $50\cdot0{,}8=40$. Part interior: $40\cdot0{,}7=28$. Impacte: $28\cdot1{,}6=44{,}8$. 80 aplica el multiplicador a tota la despesa anunciada, 64 no descompta les importacions, i 56 no descompta la substitució.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Impacte de dues demandes
+    enunciat: |-
+      La inversa de Leontief d'una economia de dos sectors és:
+
+      \[ L=\begin{pmatrix} 1{,}5 & 0{,}5\\ 0{,}25 & 1{,}75 \end{pmatrix}. \]
+
+      La demanda final augmenta en 20 al sector 1 i en 10 al sector 2. Quina és la variació de la producció de cada sector?
+    opcions:
+      - |-
+        40 i 20.
+      - |-
+        $32{,}5$ i $27{,}5$.
+      - |-
+        35 i $17{,}5$.
+      - |-
+        35 i $22{,}5$.
+    correcta: D
+    explicacio: |-
+      $\Delta x_1=1{,}5\cdot20+0{,}5\cdot10=35$ i $\Delta x_2=0{,}25\cdot20+1{,}75\cdot10=22{,}5$. $32{,}5$ i $27{,}5$ usen la matriu transposada, 40 i 20 apliquen les sumes de fila, i $17{,}5$ oblida l'efecte de la demanda del sector 1.
+    referencia: |-
+      Anàlisi d'impacte econòmic
+    revisio: revisada
+
+  - id: E45-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Superposició de comptes satèl·lit
+    enunciat: |-
+      El PIB és de 1.000. El compte satèl·lit del turisme identifica un VAB de 120 i el de la cultura, de 50; 15 corresponen a activitats comunes (visites turístiques a museus). Quin pes té el conjunt sobre el PIB?
+    opcions:
+      - |-
+        17%.
+      - |-
+        $15{,}5\%$.
+      - |-
+        $18{,}5\%$.
+      - |-
+        $13{,}4\%$.
+    correcta: B
+    explicacio: |-
+      Sense duplicar la part comuna: $120+50-15=155$, i $155/1.000=15{,}5\%$. 17% compta dues vegades les activitats comunes, $18{,}5\%$ les suma un altre cop, i $13{,}4\%$ afegeix el VAB al PIB, quan ja hi és inclòs.
+    referencia: |-
+      Comptes satèl·lit
+    revisio: revisada

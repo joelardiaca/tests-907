@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       El CGPJ és l'òrgan de govern del poder judicial i està integrat pel president del Tribunal Suprem i 20 vocals: 12 jutges o magistrats i 8 advocats o altres juristes de competència reconeguda amb més de 15 anys d'exercici professional.
     revisio: pendent
+
+  - id: G07-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Principis de l'article 9.3 CE
+    origen: |-
+      test2024: tema 7, pregunta 1
+    enunciat: |-
+      Quin dels principis següents no és un dels que garanteix l'article 9.3 de la Constitució?
+    opcions:
+      - |-
+        La publicitat de les normes.
+      - |-
+        La responsabilitat dels poders públics.
+      - |-
+        La interdicció de l'arbitrarietat.
+      - |-
+        La desconcentració de funcions.
+    correcta: D
+    explicacio: |-
+      L'article 9.3 garanteix la legalitat, la jerarquia normativa, la publicitat de les normes, la irretroactivitat de les disposicions sancionadores no favorables o restrictives de drets individuals, la seguretat jurídica, la responsabilitat i la interdicció de l'arbitrarietat dels poders públics. La desconcentració és un principi d'organització de l'Administració de l'article 103.1.
+    referencia: |-
+      Art. 9.3 CE
+    revisio: revisada
+
+  - id: G07-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Suspensió individual de drets
+    origen: |-
+      test2024: tema 7, pregunta 2
+    enunciat: |-
+      Quins drets pot afectar la suspensió individual prevista a l'article 55.2 de la Constitució per a investigacions sobre bandes armades o elements terroristes?
+    opcions:
+      - |-
+        Inviolabilitat del domicili, secret de les comunicacions i llibertat d'expressió.
+      - |-
+        Inviolabilitat del domicili, llibertat d'expressió i durada de la detenció.
+      - |-
+        Durada de la detenció, inviolabilitat del domicili i secret de les comunicacions.
+      - |-
+        Secret de les comunicacions, durada de la detenció, reunió i vaga.
+    correcta: C
+    explicacio: |-
+      Una llei orgànica pot determinar la suspensió individual dels drets dels articles 17.2 (durada màxima de la detenció preventiva), 18.2 (inviolabilitat del domicili) i 18.3 (secret de les comunicacions), amb intervenció judicial i control parlamentari. La llibertat d'expressió, el dret de reunió i el de vaga no s'hi poden suspendre individualment.
+    referencia: |-
+      Art. 55.2 CE
+    revisio: revisada
+
+  - id: G07-013
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Contrasignatura dels actes del rei
+    origen: |-
+      test2024: tema 7, pregunta 3
+    enunciat: |-
+      Quina afirmació sobre els actes del rei és correcta?
+    opcions:
+      - |-
+        Es contrasignen, excepte el nomenament de la Casa del Rei i la distribució del seu pressupost.
+      - |-
+        Tots són actes deguts i sotmesos a contrasignatura, sense cap excepció.
+      - |-
+        Sanciona i promulga les lleis, però en pot vetar una si la considera inconstitucional.
+      - |-
+        Només es contrasignen els actes relatius a les relacions internacionals.
+    correcta: A
+    explicacio: |-
+      Els actes del rei han de ser contrasignats, amb caràcter general, pel president del Govern o els ministres competents (o pel president del Congrés en els casos de l'article 99). No requereixen contrasignatura el nomenament i el relleu dels membres civils i militars de la Casa del Rei ni la lliure distribució de la quantitat que rep per a la seva Família i Casa (art. 65). El rei sanciona i promulga les lleis, sense dret de veto.
+    referencia: |-
+      Arts. 56, 64 i 65 CE
+    revisio: revisada
+
+  - id: G07-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Senadors de Catalunya
+    origen: |-
+      test2024: tema 7, pregunta 4
+    enunciat: |-
+      Com es determina el nombre de senadors que corresponen a Catalunya?
+    opcions:
+      - |-
+        Quatre per província, sense senadors de designació autonòmica.
+      - |-
+        Quatre per província, més un per la comunitat i un per cada milió d'habitants.
+      - |-
+        Quatre per província, més un per la comunitat i un per tenir més d'un milió d'habitants.
+      - |-
+        Quatre per província, més un per cada milió d'habitants de cada província.
+    correcta: B
+    explicacio: |-
+      Cada província elegeix 4 senadors per sufragi directe. A més, cada comunitat autònoma designa un senador i un altre per cada milió d'habitants del seu territori (art. 69.5 CE); a Catalunya els designa el Parlament. El criteri de població es refereix al conjunt de la comunitat, no a cada província, i és un senador per cada milió.
+    referencia: |-
+      Art. 69 CE
+    revisio: revisada
+
+  - id: G07-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Principis de l'article 103.1 CE
+    origen: |-
+      test2024: tema 7, pregunta 5
+    enunciat: |-
+      Quins principis de l'actuació de l'Administració pública recull l'article 103.1 de la Constitució?
+    opcions:
+      - |-
+        Eficàcia, eficiència, jerarquia, descentralització i coordinació.
+      - |-
+        Eficàcia, jerarquia normativa, descentralització i coordinació.
+      - |-
+        Eficàcia, jerarquia, descentralització, desconcentració i coordinació.
+      - |-
+        Eficàcia, jerarquia, descentralització, cooperació i coordinació.
+    correcta: C
+    explicacio: |-
+      L'article 103.1 estableix que l'Administració actua d'acord amb els principis d'eficàcia, jerarquia, descentralització, desconcentració i coordinació, amb submissió plena a la llei i al dret. L'eficiència i la cooperació no hi figuren, i la jerarquia normativa és un principi de l'article 9.3, no un principi organitzatiu de l'Administració.
+    referencia: |-
+      Art. 103.1 CE
+    revisio: revisada
+
+  - id: G07-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Naturalesa del Tribunal Constitucional
+    origen: |-
+      test2024: tema 7, pregunta 6
+    enunciat: |-
+      Quina afirmació sobre el Tribunal Constitucional és correcta?
+    opcions:
+      - |-
+        És el màxim intèrpret de la Constitució i no forma part del poder judicial.
+      - |-
+        És el màxim intèrpret de la Constitució i culmina l'organització judicial.
+      - |-
+        El seu president presideix també el Consell General del Poder Judicial.
+      - |-
+        Té 12 membres a més del president, que té vot de qualitat en cas d'empat.
+    correcta: A
+    explicacio: |-
+      El Tribunal Constitucional és el màxim intèrpret de la Constitució i el garant de la seva supremacia, i no forma part del poder judicial: l'òrgan jurisdiccional superior és el Tribunal Suprem, el president del qual presideix també el CGPJ. El TC té 12 membres en total, incloent-hi el president.
+    referencia: |-
+      El Tribunal Constitucional
+    revisio: revisada
+
+  - id: G07-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Legitimació per al recurs d'inconstitucionalitat
+    origen: |-
+      test2024: tema 7, pregunta 7
+    enunciat: |-
+      Una llei de les Corts Generals podria vulnerar l'Estatut d'autonomia de Catalunya. Qui dels següents no està legitimat per interposar-hi recurs d'inconstitucionalitat?
+    opcions:
+      - |-
+        El Govern de la Generalitat de Catalunya.
+      - |-
+        El Consell de Garanties Estatutàries.
+      - |-
+        El Defensor del Poble, com a alt comissionat.
+      - |-
+        El Parlament de Catalunya, com a assemblea.
+    correcta: B
+    explicacio: |-
+      Estan legitimats el president del Govern de l'Estat, el Defensor del Poble, 50 diputats, 50 senadors i els òrgans col·legiats executius i les assemblees de les comunitats autònomes (a Catalunya, el Govern i el Parlament). El Consell de Garanties Estatutàries és un òrgan consultiu que dictamina, però no té legitimació per interposar el recurs.
+    referencia: |-
+      Art. 162 CE
+    revisio: revisada
+
+  - id: G07-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Supervisió del Defensor del Poble
+    origen: |-
+      test2024: tema 7, pregunta 8
+    enunciat: |-
+      Quina activitat pot supervisar el Defensor del Poble?
+    opcions:
+      - |-
+        Només la de l'Administració General de l'Estat.
+      - |-
+        La de l'Estat, i la de les autonòmiques només si ho demana el comissionat autonòmic.
+      - |-
+        La de totes les administracions, llevat de les que tenen un comissionat propi.
+      - |-
+        La de totes les administracions públiques, inclosa l'autonòmica.
+    correcta: D
+    explicacio: |-
+      El Defensor del Poble, alt comissionat de les Corts Generals per defensar els drets del títol I, pot supervisar l'activitat de l'Administració (art. 54 CE i Llei orgànica 3/1981), cosa que inclou totes les administracions públiques. L'existència d'un comissionat autonòmic, com el Síndic de Greuges, comporta coordinació i cooperació, però no exclou la seva competència.
+    referencia: |-
+      Art. 54 CE
+    revisio: revisada
+
+  - id: G07-019
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Presidència i mandat del CGPJ
+    origen: |-
+      test2024: tema 7, pregunta 9
+    enunciat: |-
+      Qui presideix el Consell General del Poder Judicial i per a quin període es nomenen els seus vocals?
+    opcions:
+      - |-
+        El president del Tribunal Suprem; els vocals, per cinc anys.
+      - |-
+        El ministre de Justícia; els vocals, per cinc anys.
+      - |-
+        El president del Tribunal Constitucional; els vocals, per nou anys.
+      - |-
+        El president del Tribunal Suprem; els vocals, per nou anys.
+    correcta: A
+    explicacio: |-
+      El CGPJ està integrat pel president del Tribunal Suprem, que també el presideix, i 20 vocals nomenats pel rei per un període de 5 anys. Els nou anys corresponen al mandat dels magistrats del Tribunal Constitucional, i ni el ministre de Justícia ni el president del TC no presideixen el CGPJ.
+    referencia: |-
+      Art. 122 CE
+    revisio: revisada
+
+  - id: G07-020
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Funcions del poder judicial
+    origen: |-
+      test2024: tema 7, pregunta 10
+    enunciat: |-
+      Quina de les funcions següents no correspon al poder judicial?
+    opcions:
+      - |-
+        Jutjar els assumptes sotmesos als jutjats i tribunals.
+      - |-
+        Declarar inconstitucionals les normes amb rang de llei.
+      - |-
+        Fer executar les sentències i resolucions que es dicten.
+      - |-
+        Controlar la legalitat de l'actuació administrativa.
+    correcta: B
+    explicacio: |-
+      La potestat jurisdiccional consisteix a jutjar i fer executar allò jutjat, i els tribunals controlen la potestat reglamentària i la legalitat de l'actuació administrativa (art. 106 CE). Declarar la inconstitucionalitat de les normes amb rang de llei correspon al Tribunal Constitucional, que no forma part del poder judicial.
+    referencia: |-
+      Art. 117 CE
+    revisio: revisada

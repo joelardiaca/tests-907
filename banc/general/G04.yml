@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       Segons l'article 42 de l'LTC, quan la denegació de l'accés es fonamenta en la protecció de dades personals, la GAIP ha de demanar un informe a l'APDCAT, que s'ha d'emetre en el termini de 15 dies.
     revisio: pendent
+
+  - id: G04-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Avaluació externa del compliment de l'LTC
+    origen: |-
+      test2024: tema 4, pregunta 1
+    enunciat: |-
+      El sistema de garanties de l'LTC es completa amb l'avaluació externa del compliment de la llei. A quina institució correspon?
+    opcions:
+      - |-
+        A la Comissió de Garantia del Dret d'Accés (GAIP).
+      - |-
+        A la Sindicatura de Comptes.
+      - |-
+        Al Síndic de Greuges.
+      - |-
+        A l'Oficina Antifrau de Catalunya.
+    correcta: C
+    explicacio: |-
+      El sistema de garanties de l'LTC (títol VII) comprèn un règim de recursos i reclamacions, la intervenció d'institucions externes de control i un règim sancionador, i es completa amb l'avaluació externa del compliment de la llei, atribuïda al Síndic de Greuges. La GAIP resol reclamacions en matèria d'accés; la Sindicatura de Comptes i l'Oficina Antifrau poden instar procediments sancionadors.
+    referencia: |-
+      Sistema de garanties de la transparència
+    revisio: revisada
+
+  - id: G04-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Responsables de les infraccions
+    origen: |-
+      test2024: tema 4, pregunta 2
+    enunciat: |-
+      Un departament de la Generalitat no publica al portal una informació obligatòria. Qui pot ser responsable de la infracció, segons l'article 80 de l'LTC?
+    opcions:
+      - |-
+        Tant els alts càrrecs com el personal de l'Administració.
+      - |-
+        Només els alts càrrecs que dirigeixen el departament.
+      - |-
+        Només el personal que tenia encarregada la publicació.
+      - |-
+        Únicament la persona titular del departament afectat.
+    correcta: A
+    explicacio: |-
+      L'article 80 de l'LTC preveu que poden ser responsables de les infraccions els alts càrrecs, el personal al servei de les administracions i altres organismes obligats, i, en els supòsits previstos, les persones privades subjectes a la llei. La responsabilitat no es limita, doncs, als alts càrrecs, al personal o a la persona titular del departament.
+    referencia: |-
+      Art. 80 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-013
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Sancions lleus dels alts càrrecs
+    origen: |-
+      test2024: tema 4, pregunta 3
+    enunciat: |-
+      Quines sancions preveu l'article 81 de l'LTC per a les infraccions lleus dels alts càrrecs?
+    opcions:
+      - |-
+        Amonestació i declaració d'incompliment sense publicitat.
+      - |-
+        Amonestació i declaració d'incompliment amb publicitat.
+      - |-
+        Amonestació i multa d'entre 6.001 i 12.000 euros.
+      - |-
+        Amonestació i suspensió temporal en el càrrec.
+    correcta: B
+    explicacio: |-
+      Les infraccions lleus dels alts càrrecs se sancionen amb amonestació o declaració d'incompliment amb publicitat. La multa d'entre 6.001 i 12.000 euros, la destitució, la pèrdua de la pensió indemnitzatòria i la inhabilitació d'1 a 5 anys corresponen a les molt greus, i la suspensió temporal pot substituir la destitució en les greus. La declaració d'incompliment sense publicitat no és al catàleg.
+    referencia: |-
+      Art. 81 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Institucions que poden instar el procediment sancionador
+    origen: |-
+      test2024: tema 4, pregunta 4
+    enunciat: |-
+      Quines institucions poden instar la incoació del procediment sancionador de l'LTC si coneixen fets que poden constituir infraccions greus o molt greus?
+    opcions:
+      - |-
+        La GAIP, l'Autoritat Catalana de Protecció de Dades i el Síndic.
+      - |-
+        Només el Síndic de Greuges, com a avaluador extern de la llei.
+      - |-
+        Qualsevol persona, amb efectes vinculants per a l'òrgan competent.
+      - |-
+        El Síndic de Greuges, la Sindicatura de Comptes i l'Oficina Antifrau.
+    correcta: D
+    explicacio: |-
+      L'article 87 de l'LTC permet al Síndic de Greuges, a la Sindicatura de Comptes i a l'Oficina Antifrau instar la incoació del procediment. Si l'òrgan competent decideix no incoar-lo, ha de dictar una resolució expressa i motivada; per tant, la petició no és vinculant. Ni la GAIP ni l'APDCAT figuren en aquesta previsió, i el Síndic no hi és l'única institució.
+    referencia: |-
+      Art. 87 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-015
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Titularitat del dret d'accés
+    origen: |-
+      test2024: tema 4, pregunta 5
+    enunciat: |-
+      Quins requisits exigeix l'LTC per exercir el dret d'accés a la informació pública?
+    opcions:
+      - |-
+        Tenir 16 anys, sense acreditar cap interès ni motivar la sol·licitud.
+      - |-
+        Tenir 16 anys i acreditar un interès legítim en la informació.
+      - |-
+        Tenir 18 anys, sense acreditar cap interès ni motivar la sol·licitud.
+      - |-
+        Tenir 16 anys i motivar la sol·licitud, encara que sense interès.
+    correcta: A
+    explicacio: |-
+      El dret d'accés es pot exercir a partir dels 16 anys, sense acreditar cap interès, sense motivar la sol·licitud i sense invocar cap norma. L'edat no és de 18 anys, i ni l'interès legítim ni la motivació no són requisits.
+    referencia: |-
+      Titularitat del dret d'accés
+    revisio: revisada
+
+  - id: G04-016
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Límits de l'article 21 de l'LTC
+    origen: |-
+      test2024: tema 4, pregunta 6
+    enunciat: |-
+      Quin dels supòsits següents figura expressament entre els límits del dret d'accés de l'article 21.1 de l'LTC?
+    opcions:
+      - |-
+        La política pressupostària.
+      - |-
+        La política econòmica i monetària.
+      - |-
+        Els drets dels menors d'edat.
+      - |-
+        Els interessos econòmics i comercials.
+    correcta: C
+    explicacio: |-
+      L'article 21.1 de l'LTC inclou, entre altres, la seguretat pública, la investigació de les infraccions, el secret dels procediments establert per llei, la igualtat de les parts en els processos judicials, els drets dels menors, la intimitat i el secret professional. La política econòmica i monetària i els interessos econòmics i comercials són límits de l'LTE, però no apareixen a l'article 21.1 de l'LTC, i la política pressupostària tampoc.
+    referencia: |-
+      Art. 21 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Dades personals no identificatives
+    origen: |-
+      test2024: tema 4, pregunta 7
+    enunciat: |-
+      La informació sol·licitada conté dades personals que no són merament identificatives ni especialment protegides. Què ha de fer l'òrgan competent?
+    opcions:
+      - |-
+        Donar-hi accés sense cap excepció ni ponderació.
+      - |-
+        Ponderar l'interès públic i els drets de les persones afectades.
+      - |-
+        Denegar-hi l'accés en tots els casos, sense ponderar.
+      - |-
+        Facilitar-la només amb el consentiment exprés dels afectats.
+    correcta: B
+    explicacio: |-
+      L'article 24.2 de l'LTC exigeix una ponderació raonada entre l'interès públic en la divulgació i els drets de les persones afectades. Per a les dades merament identificatives relacionades amb l'activitat pública la regla és l'accés (art. 24.1), i el consentiment exprés és propi de les dades especialment protegides (art. 23).
+    referencia: |-
+      Art. 24 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Òrgan competent per resoldre
+    origen: |-
+      test2024: tema 4, pregunta 8
+    enunciat: |-
+      A l'Administració de la Generalitat, quin òrgan és competent per resoldre les sol·licituds d'accés a la informació pública?
+    opcions:
+      - |-
+        La unitat d'informació del departament.
+      - |-
+        L'òrgan o la unitat administrativa que disposa de la informació.
+      - |-
+        La persona titular del departament al qual pertany la unitat.
+      - |-
+        L'òrgan superior jeràrquic de qui disposa de la informació.
+    correcta: D
+    explicacio: |-
+      L'article 32 de l'LTC atribueix la competència, a la Generalitat, als òrgans superiors jeràrquics dels serveis o unitats que disposen de la informació. Les unitats d'informació fan funcions de coordinació, suport i tramitació, però no resolen; la competència no correspon a la unitat que té la informació ni, en general, a la persona titular del departament.
+    referencia: |-
+      Art. 32 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Silenci i límits del dret d'accés
+    origen: |-
+      test2024: tema 4, pregunta 9
+    enunciat: |-
+      Una persona sol·licita una informació afectada per un límit legal i l'Administració no resol dins del termini. Quina és la conseqüència?
+    opcions:
+      - |-
+        No s'adquireix l'accés per silenci, perquè hi concorre un límit legal.
+      - |-
+        S'adquireix l'accés per silenci, perquè la regla general és estimatòria.
+      - |-
+        S'entén desestimada perquè l'LTC estableix el silenci desestimatori.
+      - |-
+        La GAIP ha de declarar, d'ofici, l'efecte del silenci en cada cas.
+    correcta: A
+    explicacio: |-
+      L'article 35 de l'LTC estableix el silenci estimatori, llevat que una norma amb rang de llei prevegi un efecte desestimatori o que en la informació hi concorri algun límit legal. Per tant, no es pot adquirir per silenci el dret d'accés a informació afectada per un límit. El silenci desestimatori és el règim de l'LTE, i la GAIP no declara d'ofici els efectes del silenci.
+    referencia: |-
+      Art. 35 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Vies d'impugnació en matèria d'accés
+    origen: |-
+      test2024: tema 4, pregunta 10
+    enunciat: |-
+      Un òrgan d'un departament de la Generalitat desestima una sol·licitud d'accés. Quines vies d'impugnació té la persona sol·licitant?
+    opcions:
+      - |-
+        Recurs d'alçada o de reposició, segons si s'exhaureix la via, i contenciós.
+      - |-
+        Només la reclamació davant la GAIP, prèvia a qualsevol altra via.
+      - |-
+        Reposició potestativa, reclamació davant la GAIP o recurs contenciós.
+      - |-
+        Reclamació davant la GAIP o contenciós, però no la reposició.
+    correcta: C
+    explicacio: |-
+      Les resolucions en matèria d'accés exhaureixen la via administrativa i es poden impugnar amb recurs potestatiu de reposició (art. 38 LTC), reclamació gratuïta i potestativa davant la GAIP (art. 39 LTC) o recurs contenciós administratiu. No hi escau el recurs d'alçada, la reclamació no és obligatòria i la reposició sí que és possible.
+    referencia: |-
+      Arts. 38 i 39 Llei 19/2014
+    revisio: revisada

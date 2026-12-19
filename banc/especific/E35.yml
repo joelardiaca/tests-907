@@ -27,7 +27,7 @@ preguntes:
     correcta: D
     explicacio: |-
       Per calcular una taxa referida a la població resident, cal assignar els naixements segons la residència de la mare. El municipi on es troba l'hospital pot ser diferent i no proporciona un numerador coherent amb aquella població.
-    revisio: pendent
+    revisio: revisada
 
   - id: E35-002
     tipus: teorica
@@ -51,7 +51,7 @@ preguntes:
     correcta: B
     explicacio: |-
       Les taxes de primera nupcialitat poden relacionar les persones que es casen per primera vegada amb tota la població del mateix sexe i edat o només amb les persones que encara no s'han casat. El segon denominador identifica la població exposada al primer matrimoni.
-    revisio: pendent
+    revisio: revisada
 
   - id: E35-003
     tipus: teorica
@@ -75,7 +75,7 @@ preguntes:
     correcta: B
     explicacio: |-
       $m_x$ és una taxa que relaciona defuncions amb temps d'exposició. $q_x$ és la probabilitat de morir dins de l'interval d'edat, condicionada a haver arribat viu al seu inici. No són magnituds equivalents.
-    revisio: pendent
+    revisio: revisada
 
   - id: E35-004
     tipus: teorica
@@ -99,7 +99,7 @@ preguntes:
     correcta: A
     explicacio: |-
       Una persona pot protagonitzar diversos moviments durant el mateix període. Comparar residències inicials i finals no identifica necessàriament els moviments intermedis, i una diferència d'estocs no equival al flux d'immigració.
-    revisio: pendent
+    revisio: revisada
 
   - id: E35-005
     tipus: teorica
@@ -123,11 +123,11 @@ preguntes:
     correcta: B
     explicacio: |-
       L'ICF combina les taxes de fecunditat per edat d'un període i les aplica a una dona hipotètica durant tota la vida reproductiva. La descendència final, en canvi, correspon a l'experiència d'una generació real.
-    revisio: pendent
+    revisio: revisada
 
   - id: E35-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Part, naixement i mort fetal
@@ -147,11 +147,11 @@ preguntes:
     correcta: C
     explicacio: |-
       Hi ha un únic part amb dos productes. Un es comptabilitza com a mort fetal tardana. L'altre presenta signes de vida: és un naixement viu i, en morir dos dies després, també genera una defunció. Aquesta defunció és neonatal precoç.
-    revisio: pendent
+    revisio: revisada
 
   - id: E35-007
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Defuncions i supervivents
@@ -177,11 +177,11 @@ preguntes:
       Els supervivents a l'edat exacta de 61 anys són:
 
       \[ l_{61}=l_{60}-d_{60} =60.000-1.500 =58.500. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E35-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Esperança de vida
@@ -205,7 +205,7 @@ preguntes:
       \[ e_{50}=\frac{T_{50}}{l_{50}} =\frac{1.800.000}{60.000} =30\text{ anys}. \]
 
       Són anys addicionals a partir dels 50. L'edat mitjana de defunció implícita en aquestes condicions seria de 80 anys, però l'esperança de vida als 50 és de 30.
-    revisio: pendent
+    revisio: revisada
 
   - id: E35-009
     tipus: practica
@@ -228,12 +228,12 @@ preguntes:
         0,33 fills per dona.
     correcta: A
     explicacio: |-
-      Les taxes estan expressades per mil i corresponen a intervals de cinc anys:
+      Les taxes estan expressades per mil i corresponen a intervals de cinc anys. La suma de les taxes és $10+50+90+100+60+20+0=330$, i
 
-      \[ ICF= \frac{5(10+50+90+100+60+20+0)}{1.000} =\frac{5\cdot330}{1.000} =1,65\text{ fills per dona}. \]
+      \[ ICF=\frac{5\cdot330}{1.000}=1{,}65 \]
 
-      El resultat 0,33 omet l'amplada dels intervals quinquennals.
-    revisio: pendent
+      fills per dona. El resultat 0,33 omet l'amplada dels intervals quinquennals.
+    revisio: revisada
 
   - id: E35-010
     tipus: practica
@@ -265,4 +265,992 @@ preguntes:
       \[ IE=\frac{200}{1.000}\cdot100=20\%. \]
 
       El saldo positiu representa el 20% del volum d'entrades i sortides. L'indicador mesura el desequilibri dels intercanvis, no una taxa respecte de la població resident.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E35-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Moviment natural de la població
+    enunciat: |-
+      Quines estadístiques comprèn el moviment natural de la població (MNP)?
+    opcions:
+      - |-
+        Immigracions, emigracions i canvis de residència.
+      - |-
+        Naixements, defuncions i migracions internes.
+      - |-
+        Altes i baixes del padró municipal.
+      - |-
+        Naixements, matrimonis i defuncions.
+    correcta: D
+    explicacio: |-
+      El MNP comprèn les estadístiques de naixements, matrimonis i defuncions. Les migracions no en formen part: tenen fonts i estadístiques pròpies.
+    referencia: |-
+      Naixements, fecunditat i conceptes de part i mort fetal
+    revisio: revisada
+
+  - id: E35-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Nascut viu
+    enunciat: |-
+      Quan es considera que s'ha produït un naixement viu?
+    opcions:
+      - |-
+        Quan l'infant sobreviu almenys 24 hores després del part.
+      - |-
+        Quan, separat de la mare, mostra signes de vida.
+      - |-
+        Quan la gestació ha durat almenys 22 setmanes.
+      - |-
+        Quan l'infant pesa almenys 500 grams en néixer.
+    correcta: B
+    explicacio: |-
+      Un naixement viu es produeix quan, després de la separació completa del cos de la mare, el producte de la concepció respira o mostra altres signes de vida. No cal sobreviure un temps mínim. Els llindars de 500 g o 22 setmanes són criteris de mort fetal tardana.
+    referencia: |-
+      Naixements, fecunditat i conceptes de part i mort fetal
+    revisio: revisada
+
+  - id: E35-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte de migració
+    enunciat: |-
+      Què implica una migració?
+    opcions:
+      - |-
+        Un canvi de residència habitual entre territoris.
+      - |-
+        Qualsevol desplaçament fora del municipi de residència.
+      - |-
+        Una estada llarga de vacances en un altre país.
+      - |-
+        Un desplaçament diari per anar a treballar a fora.
+    correcta: A
+    explicacio: |-
+      Una migració implica un canvi de residència habitual entre àmbits territorials diferents. La mobilitat espacial és més àmplia: inclou desplaçaments quotidians o temporals sense canvi de residència.
+    referencia: |-
+      Migració i mobilitat: fonts, indicadors i models
+    revisio: revisada
+
+  - id: E35-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Mobilitat quotidiana
+    enunciat: |-
+      Una persona viu a Girona i va cada dia a treballar a Barcelona. Com es classifica aquest desplaçament?
+    opcions:
+      - |-
+        Com una migració intermunicipal.
+      - |-
+        Com una migració internacional.
+      - |-
+        Com a mobilitat quotidiana.
+      - |-
+        Com una migració de retorn.
+    correcta: C
+    explicacio: |-
+      Anar diàriament a treballar a un altre municipi és mobilitat quotidiana: no hi ha canvi de residència habitual. Traslladar la residència de Girona a Barcelona sí que seria una migració intermunicipal.
+    referencia: |-
+      Migració i mobilitat: fonts, indicadors i models
+    revisio: revisada
+
+  - id: E35-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Funció l_x
+    enunciat: |-
+      En una taula de vida, què representa $l_x$?
+    opcions:
+      - |-
+        Les defuncions entre les edats $x$ i $x+1$.
+      - |-
+        Els supervivents de la cohort a l'edat exacta $x$.
+      - |-
+        La probabilitat de morir abans de l'edat $x+1$.
+      - |-
+        Els anys que falten per viure a partir de $x$.
+    correcta: B
+    explicacio: |-
+      $l_x$ és el nombre de persones de la cohort que arriben vives a l'edat exacta $x$, a partir d'una arrel convencional com $l_0=100.000$. Les defuncions són $d_x$, la probabilitat de morir $q_x$, i l'esperança de vida $e_x$.
+    referencia: |-
+      Defuncions, mortalitat i taules de vida
+    revisio: revisada
+
+  - id: E35-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Matrimonis i població
+    enunciat: |-
+      Per què els matrimonis no entren en el càlcul del saldo natural?
+    opcions:
+      - |-
+        Perquè per si mateixos no modifiquen la població.
+      - |-
+        Perquè no s'inscriuen al Registre Civil com els naixements.
+      - |-
+        Perquè només es compten en els censos de població.
+      - |-
+        Perquè formen part del saldo migratori del territori.
+    correcta: A
+    explicacio: |-
+      Els matrimonis descriuen la formació legal d'unions, però no modifiquen per si mateixos el nombre d'habitants. El saldo natural és $N-D$.
+    referencia: |-
+      Naixements, fecunditat i conceptes de part i mort fetal
+    revisio: revisada
+
+  - id: E35-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mort fetal tardana
+    enunciat: |-
+      Quin criteri utilitza la metodologia del MNP de l'INE per a la mort fetal tardana?
+    opcions:
+      - |-
+        Qualsevol mort fetal, sigui quina sigui la durada de la gestació.
+      - |-
+        La mort d'un nascut viu durant els seus primers set dies.
+      - |-
+        Un pes de 500 g o més, o 22 setmanes de gestació si no hi ha pes.
+      - |-
+        Una gestació de 28 setmanes o més, sense considerar el pes.
+    correcta: C
+    explicacio: |-
+      En la metodologia del MNP de l'INE, el criteri és un pes de 500 grams o més; si no es disposa del pes, una edat gestacional d'almenys 22 setmanes. La mort durant els primers set dies d'un nascut viu és una defunció neonatal precoç.
+    referencia: |-
+      Naixements, fecunditat i conceptes de part i mort fetal
+    revisio: revisada
+
+  - id: E35-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Descendència final
+    enunciat: |-
+      Què mesura la descendència final?
+    opcions:
+      - |-
+        Els fills per dona segons les taxes per edat d'un any concret.
+      - |-
+        Els naixements de l'any per cada mil habitants del territori.
+      - |-
+        Els naixements per cada mil dones de 15 a 49 anys d'edat.
+      - |-
+        Els fills mitjans d'una generació real en acabar la vida fèrtil.
+    correcta: D
+    explicacio: |-
+      La descendència final és el nombre mitjà de fills d'una generació real en completar la vida reproductiva: és un indicador longitudinal. Els fills per dona amb les taxes d'un any són l'ICF, un indicador de període.
+    referencia: |-
+      Naixements, fecunditat i conceptes de part i mort fetal
+    revisio: revisada
+
+  - id: E35-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa neta de reproducció
+    enunciat: |-
+      Què afegeix la taxa neta de reproducció respecte de la bruta?
+    opcions:
+      - |-
+        Els fills de tots dos sexes, no només les filles nascudes.
+      - |-
+        La supervivència femenina fins a les edats reproductives.
+      - |-
+        Les migracions de les dones en edat fèrtil del territori.
+      - |-
+        Els naixements de mares de fora de l'interval de 15–49 anys.
+    correcta: B
+    explicacio: |-
+      La taxa bruta resumeix les filles que tindria una dona hipotètica; la neta incorpora, a més, la supervivència femenina fins a les edats reproductives. Una taxa neta d'1 correspon al reemplaçament generacional en les condicions considerades.
+    referencia: |-
+      Naixements, fecunditat i conceptes de part i mort fetal
+    revisio: revisada
+
+  - id: E35-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Llindar de reemplaçament
+    enunciat: |-
+      Quina afirmació sobre el valor de 2,1 fills per dona és correcta?
+    opcions:
+      - |-
+        És una constant universal per a qualsevol població.
+      - |-
+        Garanteix que la població es mantingui estable.
+      - |-
+        És una referència aproximada en poblacions de baixa mortalitat.
+      - |-
+        És el valor de la taxa neta de reproducció al reemplaçament.
+    correcta: C
+    explicacio: |-
+      2,1 fills per dona és una referència aproximada en poblacions de baixa mortalitat, no una constant universal ni una garantia d'estabilitat. El reemplaçament correspon a una taxa neta de reproducció d'1.
+    referencia: |-
+      Naixements, fecunditat i conceptes de part i mort fetal
+    revisio: revisada
+
+  - id: E35-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa de mortalitat infantil
+    enunciat: |-
+      Per què la taxa de mortalitat infantil habitual és una mesura de període?
+    opcions:
+      - |-
+        Perquè els infants morts l'any no han nascut tots aquell any.
+      - |-
+        Perquè segueix una cohort de nascuts fins al primer aniversari.
+      - |-
+        Perquè el denominador és la població mitjana total.
+      - |-
+        Perquè inclou les morts fetals tardanes del període.
+    correcta: A
+    explicacio: |-
+      La TMI relaciona les defuncions de menors d'un any del període amb els nascuts vius del mateix període. Els infants morts aquell any no han nascut necessàriament tots durant aquell any, de manera que no segueix una cohort.
+    referencia: |-
+      Defuncions, mortalitat i taules de vida
+    revisio: revisada
+
+  - id: E35-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mortalitat neonatal i postneonatal
+    enunciat: |-
+      Quina classificació de la mortalitat infantil és correcta?
+    opcions:
+      - |-
+        Neonatal: primer any; postneonatal: del primer al cinquè any.
+      - |-
+        Neonatal: primers 7 dies; postneonatal: de 7 a 28 dies.
+      - |-
+        Neonatal: primers 28 dies; perinatal: des dels 28 dies fins a l'any.
+      - |-
+        Neonatal: menys de 28 dies; postneonatal: dels 28 dies fins a l'any.
+    correcta: D
+    explicacio: |-
+      La mortalitat neonatal es produeix abans dels 28 dies de vida, i la postneonatal, des dels 28 dies fins abans del primer aniversari. La neonatal precoç correspon als primers set dies (0 a 6 dies complerts).
+    referencia: |-
+      Defuncions, mortalitat i taules de vida
+    revisio: revisada
+
+  - id: E35-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mortalitat perinatal
+    enunciat: |-
+      Quins esdeveniments combina la mortalitat perinatal?
+    opcions:
+      - |-
+        Totes les defuncions de menors d'un any del període.
+      - |-
+        Morts fetals tardanes i defuncions neonatals precoces.
+      - |-
+        Defuncions neonatals i postneonatals de l'any.
+      - |-
+        Morts fetals de qualsevol durada de gestació i pes.
+    correcta: B
+    explicacio: |-
+      La mortalitat perinatal combina morts fetals tardanes i defuncions neonatals precoces. El denominador inclou nascuts vius i morts fetals considerades; per comparar fonts cal comprovar els llindars de gestació o pes.
+    referencia: |-
+      Defuncions, mortalitat i taules de vida
+    revisio: revisada
+
+  - id: E35-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Denominadors de la primera nupcialitat
+    enunciat: |-
+      Quin denominador representa la població exposada a casar-se per primera vegada?
+    opcions:
+      - |-
+        La població total mitjana del territori de referència.
+      - |-
+        Tota la població del mateix sexe i edat, casada o no.
+      - |-
+        Les persones del mateix sexe i edat encara solteres.
+      - |-
+        Els matrimonis celebrats l'any anterior al territori.
+    correcta: C
+    explicacio: |-
+      Les taxes de primers matrimonis es poden calcular respecte de tota la població del mateix sexe i edat o respecte de les persones que encara no s'han casat. El segon denominador representa la població exposada a casar-se per primera vegada.
+    referencia: |-
+      Matrimonis i nupcialitat
+    revisio: revisada
+
+  - id: E35-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ràtio de divorcis
+    enunciat: |-
+      Un any hi ha 40 divorcis per cada 100 matrimonis. Quina interpretació és correcta?
+    opcions:
+      - |-
+        No és una probabilitat: els divorcis són d'unions anteriors.
+      - |-
+        El 40% dels matrimonis d'aquell any acabaran en divorci.
+      - |-
+        El 40% de les persones casades es divorcien cada any.
+      - |-
+        La taxa bruta de nupcialitat del territori és del 40 per mil.
+    correcta: A
+    explicacio: |-
+      Una ràtio de divorcis respecte dels matrimonis del mateix any no és la probabilitat que aquells matrimonis acabin en divorci: els divorcis corresponen a unions de cohorts anteriors.
+    referencia: |-
+      Matrimonis i nupcialitat
+    revisio: revisada
+
+  - id: E35-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Edat mitjana a la maternitat
+    enunciat: |-
+      Per què l'edat mitjana a la maternitat calculada amb les taxes per edat pot diferir de la mitjana d'edat de les mares dels naixements observats?
+    opcions:
+      - |-
+        Perquè la primera només considera els naixements de primer ordre.
+      - |-
+        Perquè la segona exclou sempre les mares de més de 40 anys.
+      - |-
+        Perquè la primera es calcula a partir de les defuncions de l'any.
+      - |-
+        Perquè la segona depèn també de l'estructura d'edats femenina.
+    correcta: D
+    explicacio: |-
+      L'indicador sintètic pondera les edats per les taxes de fecunditat; la mitjana sobre els naixements observats pondera, a més, pel nombre de dones de cada edat. Per això no s'han de confondre automàticament. L'edat al primer fill es restringeix als naixements de primer ordre.
+    referencia: |-
+      Naixements, fecunditat i conceptes de part i mort fetal
+    revisio: revisada
+
+  - id: E35-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mètode de Sullivan
+    enunciat: |-
+      Com es calcula habitualment l'esperança de vida en bona salut amb el mètode de Sullivan?
+    opcions:
+      - |-
+        Restant l'edat mitjana de les defuncions a l'esperança de vida.
+      - |-
+        Multiplicant $L_x$ per la proporció sense limitació i acumulant.
+      - |-
+        Multiplicant $l_x$ per la probabilitat de morir $q_x$.
+      - |-
+        Dividint l'esperança de vida per la taxa de discapacitat.
+    correcta: B
+    explicacio: |-
+      Es multiplica $L_x$ per la proporció de persones d'aquella edat sense limitació, segons una enquesta, i s'acumula com en el càlcul de $e_x$. L'indicador europeu (Healthy Life Years) utilitza la limitació en les activitats habituals.
+    referencia: |-
+      Defuncions, mortalitat i taules de vida
+    revisio: revisada
+
+  - id: E35-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reglament (CE) 862/2007
+    enunciat: |-
+      Quin criteri de durada utilitza el Reglament (CE) 862/2007 per definir la immigració i l'emigració?
+    opcions:
+      - |-
+        Una estada de qualsevol durada en un altre país.
+      - |-
+        Un canvi de residència d'almenys tres mesos.
+      - |-
+        Un canvi de residència habitual d'almenys dotze mesos.
+      - |-
+        L'obtenció d'una autorització de residència.
+    correcta: C
+    explicacio: |-
+      El Reglament (CE) 862/2007, sobre estadístiques de migració i protecció internacional, harmonitza definicions: la immigració i l'emigració impliquen un canvi de residència habitual d'almenys dotze mesos. També cobreix població estrangera, adquisicions de nacionalitat, permisos i protecció internacional.
+    referencia: |-
+      Migració i mobilitat: fonts, indicadors i models
+    revisio: revisada
+
+  - id: E35-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Canvi de font migratòria
+    enunciat: |-
+      Quina precaució cal tenir amb les sèries de Moviments migratoris d'Idescat al voltant de 2021?
+    opcions:
+      - |-
+        Que canvien de font (EMCR) i cal comparar amb cautela.
+      - |-
+        Que des de 2021 només es publiquen saldos, no fluxos.
+      - |-
+        Que des de 2021 la font són les autoritzacions de residència.
+      - |-
+        Cap: la font i la metodologia no han canviat des de 2015.
+    correcta: A
+    explicacio: |-
+      Des de l'any de referència 2021, Idescat utilitza l'Estadística de migracions i canvis de residència (EMCR) de l'INE; fins al 2020, l'Estadística de variacions residencials. El canvi de font exigeix precaució, especialment en els fluxos amb l'estranger.
+    referencia: |-
+      Migració i mobilitat: fonts, indicadors i models
+    revisio: revisada
+
+  - id: E35-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Model de Rogers–Castro
+    enunciat: |-
+      Quins components té el perfil de migració per edat del model de Rogers–Castro?
+    opcions:
+      - |-
+        Només un pic a l'edat de la jubilació, sense nivell de base.
+      - |-
+        Una taxa constant a totes les edats, sense cap pic.
+      - |-
+        Taxes que creixen amb l'edat de manera contínua, sense pics.
+      - |-
+        Pic infantil, pic adult jove, pic a la jubilació i nivell de base.
+    correcta: D
+    explicacio: |-
+      Rogers–Castro descriu la corba de taxes de migració per edat com una suma de components: un pic infantil (els infants migren amb els pares), un pic principal en l'edat adulta jove, de vegades un pic a la jubilació, i un nivell de base constant.
+    referencia: |-
+      Migració i mobilitat: fonts, indicadors i models
+    revisio: revisada
+
+  - id: E35-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Parts i nascuts
+    enunciat: |-
+      En un hospital es produeixen tres parts: un de simple, un de bessons i un de trigèmins, tots amb nascuts vius. Quants nascuts vius hi ha?
+    opcions:
+      - |-
+        3.
+      - |-
+        2.
+      - |-
+        6.
+      - |-
+        9.
+    correcta: C
+    explicacio: |-
+      Part i infant són unitats diferents: $1+2+3=6$ nascuts vius en 3 parts. 3 compta parts, i 2 només els parts múltiples.
+    referencia: |-
+      Naixements, fecunditat i conceptes de part i mort fetal
+    revisio: revisada
+
+  - id: E35-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Taxa general de fecunditat
+    enunciat: |-
+      Un municipi té una població mitjana de 20.000 habitants, 4.800 dones de 15 a 49 anys i 240 naixements de mares d'aquestes edats. Quina és la taxa general de fecunditat?
+    opcions:
+      - |-
+        50 per mil.
+      - |-
+        12 per mil.
+      - |-
+        240 per mil.
+      - |-
+        24 per mil.
+    correcta: A
+    explicacio: |-
+      \[ TFG=\frac{240}{4.800}\cdot1.000=50. \]
+
+      12 per mil és la taxa bruta de natalitat (denominador de 20.000), i 24 divideix per 10.000.
+    referencia: |-
+      Naixements, fecunditat i conceptes de part i mort fetal
+    revisio: revisada
+
+  - id: E35-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Saldo natural
+    enunciat: |-
+      Un territori registra 820 naixements i 950 defuncions en un any. Quin és el saldo natural?
+    opcions:
+      - |-
+        1.770.
+      - |-
+        130.
+      - |-
+        $0{,}86$.
+      - |-
+        $-130$.
+    correcta: D
+    explicacio: |-
+      $SN=N-D=820-950=-130$. 130 té el signe canviat, 1.770 suma, i $0{,}86$ és el quocient.
+    referencia: |-
+      Naixements, fecunditat i conceptes de part i mort fetal
+    revisio: revisada
+
+  - id: E35-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mortalitat infantil
+    enunciat: |-
+      Un any hi ha 6.000 nascuts vius i 18 defuncions de menors d'un any. Quina és la taxa de mortalitat infantil?
+    opcions:
+      - |-
+        $0{,}3$ per mil.
+      - |-
+        $3{,}0$ per mil.
+      - |-
+        333 per mil.
+      - |-
+        18 per mil.
+    correcta: B
+    explicacio: |-
+      \[ TMI=\frac{18}{6.000}\cdot1.000=3{,}0. \]
+
+      $0{,}3$ és el resultat per cent, 333 inverteix el quocient, i 18 són les defuncions.
+    referencia: |-
+      Defuncions, mortalitat i taules de vida
+    revisio: revisada
+
+  - id: E35-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      De la taxa a la probabilitat
+    enunciat: |-
+      La taxa de mortalitat a una edat és $m_x=0{,}05$. Amb defuncions uniformes dins de l'interval anual, quina és la probabilitat $q_x$?
+    opcions:
+      - |-
+        $0{,}0488$.
+      - |-
+        $0{,}0500$.
+      - |-
+        $0{,}0513$.
+      - |-
+        $0{,}0250$.
+    correcta: A
+    explicacio: |-
+      \[ q_x\simeq\frac{m_x}{1+0{,}5m_x}=\frac{0{,}05}{1{,}025}\approx0{,}0488. \]
+
+      $0{,}0500$ confon taxa i probabilitat, $0{,}0513$ resta al denominador en lloc de sumar, i $0{,}0250$ és $0{,}5m_x$.
+    referencia: |-
+      Defuncions, mortalitat i taules de vida
+    revisio: revisada
+
+  - id: E35-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Anys viscuts a l'interval
+    enunciat: |-
+      En una taula de vida, $l_{70}=80.000$ i $l_{71}=78.400$. Amb defuncions uniformes, quant val $L_{70}$?
+    opcions:
+      - |-
+        80.000.
+      - |-
+        1.600.
+      - |-
+        79.200.
+      - |-
+        158.400.
+    correcta: C
+    explicacio: |-
+      \[ L_{70}\simeq\frac{80.000+78.400}{2}=79.200 \]
+
+      persones-any. 1.600 són les defuncions $d_{70}$, 80.000 és $l_{70}$, i 158.400 suma sense dividir.
+    referencia: |-
+      Defuncions, mortalitat i taules de vida
+    revisio: revisada
+
+  - id: E35-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Anys en bona salut
+    enunciat: |-
+      En una taula de vida, $L_x=95.000$ i el 80% de les persones d'aquella edat declara no tenir limitacions. Quantes persones-any en bona salut s'hi comptabilitzen amb el mètode de Sullivan?
+    opcions:
+      - |-
+        95.000.
+      - |-
+        19.000.
+      - |-
+        118.750.
+      - |-
+        76.000.
+    correcta: D
+    explicacio: |-
+      $95.000\cdot0{,}80=76.000$ persones-any en bona salut. 19.000 són les persones-any amb limitació, i 118.750 divideix en lloc de multiplicar.
+    referencia: |-
+      Defuncions, mortalitat i taules de vida
+    revisio: revisada
+
+  - id: E35-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índex d'efectivitat migratòria
+    enunciat: |-
+      Un territori registra 300 immigracions i 700 emigracions. Quin és l'índex d'efectivitat $IE=(I-E)/(I+E)\cdot100$?
+    opcions:
+      - |-
+        $-57{,}1$.
+      - |-
+        $-40{,}0$.
+      - |-
+        $40{,}0$.
+      - |-
+        $42{,}9$.
+    correcta: B
+    explicacio: |-
+      \[ IE=\frac{300-700}{1.000}\cdot100=-40. \]
+
+      $-57{,}1$ divideix el saldo per les emigracions, 40 oblida el signe, i $42{,}9$ és $300/700$.
+    referencia: |-
+      Migració i mobilitat: fonts, indicadors i models
+    revisio: revisada
+
+  - id: E35-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa d'immigració
+    enunciat: |-
+      Un municipi amb una població mitjana de 60.000 habitants registra 1.200 immigracions. Quina és la taxa bruta d'immigració?
+    opcions:
+      - |-
+        20 per mil.
+      - |-
+        2 per mil.
+      - |-
+        50 per mil.
+      - |-
+        $0{,}02$ per mil.
+    correcta: A
+    explicacio: |-
+      $1.200/60.000\cdot1.000=20$ per mil. És una mesura d'entrades respecte de la població receptora, no la probabilitat d'immigrar d'aquella població. 50 inverteix el quocient i $0{,}02$ oblida multiplicar per 1.000.
+    referencia: |-
+      Migració i mobilitat: fonts, indicadors i models
+    revisio: revisada
+
+  - id: E35-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Residència en dues dates
+    enunciat: |-
+      Una persona viu a Reus l'1 de gener, es trasllada a Tarragona al març i torna a Reus a l'octubre. Què mostra la comparació de la residència a l'inici i al final de l'any?
+    opcions:
+      - |-
+        Dues migracions, perquè hi ha dos trasllats.
+      - |-
+        Una migració de retorn entre Reus i Tarragona.
+      - |-
+        Cap canvi, encara que hi ha hagut dos moviments.
+      - |-
+        Una migració, perquè la persona ha tornat.
+    correcta: C
+    explicacio: |-
+      Comparar la residència inicial i final no reconstrueix els moviments intermedis: la persona apareix al mateix lloc en les dues dates, encara que ha fet dos canvis de residència. Per això cal especificar si es mesuren moviments o residències entre dates.
+    referencia: |-
+      Migració i mobilitat: fonts, indicadors i models
+    revisio: revisada
+
+  - id: E35-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Model gravitatori
+    enunciat: |-
+      En un model gravitatori $F_{ij}=K\,P_iP_j/d_{ij}^2$, què passa amb el flux si la distància es duplica i la resta es manté?
+    opcions:
+      - |-
+        Es redueix a la meitat.
+      - |-
+        Es duplica.
+      - |-
+        No canvia.
+      - |-
+        Es redueix a una quarta part.
+    correcta: D
+    explicacio: |-
+      Amb exponent 2, duplicar la distància divideix el flux per $2^2=4$. Reduir-se a la meitat correspondria a un exponent 1. És un model, no una llei exacta.
+    referencia: |-
+      Migració i mobilitat: fonts, indicadors i models
+    revisio: revisada
+
+  - id: E35-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Esperança de vida
+    enunciat: |-
+      En una taula de vida, $l_{80}=50.000$, $L_{80}=47.500$ i $T_{81}=300.000$. Quina és l'esperança de vida als 80 anys?
+    opcions:
+      - |-
+        $6{,}00$ anys.
+      - |-
+        $6{,}95$ anys.
+      - |-
+        $7{,}32$ anys.
+      - |-
+        $86{,}95$ anys.
+    correcta: B
+    explicacio: |-
+      $T_{80}=L_{80}+T_{81}=347.500$, i
+
+      \[ e_{80}=\frac{347.500}{50.000}=6{,}95 \]
+
+      anys addicionals. $6{,}00$ oblida $L_{80}$, $7{,}32$ divideix per $L_{80}$, i $86{,}95$ és una edat, no els anys restants.
+    referencia: |-
+      Defuncions, mortalitat i taules de vida
+    revisio: revisada
+
+  - id: E35-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Comparació de fluxos gravitatoris
+    enunciat: |-
+      Amb $F_{ij}=K\,P_iP_j/d_{ij}^2$: A (100.000 hab.) dista 50 km de B (200.000 hab.) i 100 km de C (400.000 hab.). Quina és la raó entre el flux A–C i el flux A–B?
+    opcions:
+      - |-
+        $0{,}5$.
+      - |-
+        1.
+      - |-
+        2.
+      - |-
+        4.
+    correcta: A
+    explicacio: |-
+      La població de destinació es duplica (factor 2) i la distància també (factor $1/4$):
+
+      \[ \frac{F_{AC}}{F_{AB}}=2\cdot\frac14=0{,}5. \]
+
+      1 suposa exponent 1 de la distància, 2 ignora la distància, i 4 multiplica pel quadrat en lloc de dividir.
+    referencia: |-
+      Migració i mobilitat: fonts, indicadors i models
+    revisio: revisada
+
+  - id: E35-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efectivitat i volum migratori
+    enunciat: |-
+      Dos municipis de 100.000 habitants tenen un saldo de $+200$. A té 5.000 immigracions i 4.800 emigracions; B, 500 i 300. Quins són els índexs d'efectivitat d'A i de B?
+    opcions:
+      - |-
+        25,0 i 2,0.
+      - |-
+        2,0 i 2,0.
+      - |-
+        2,0 i 25,0.
+      - |-
+        4,2 i 66,7.
+    correcta: C
+    explicacio: |-
+      $IE_A=200/9.800\cdot100\approx2{,}0$ i $IE_B=200/800\cdot100=25{,}0$. Amb el mateix saldo, B és molt més efectiu perquè té menys volum de moviments.
+
+      «2,0 i 2,0» és la taxa de saldo per mil, igual en tots dos; «4,2 i 66,7» divideix per les emigracions.
+    referencia: |-
+      Migració i mobilitat: fonts, indicadors i models
+    revisio: revisada
+
+  - id: E35-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Edat mitjana a la maternitat
+    enunciat: |-
+      Les taxes anuals de fecunditat (per dona) són 0,04 als 20–24 anys, 0,10 als 25–29, 0,08 als 30–34 i 0,03 als 35–39. Amb els punts mitjans dels grups, quina és l'edat mitjana a la maternitat?
+    opcions:
+      - |-
+        $30{,}0$ anys.
+      - |-
+        $27{,}0$ anys.
+      - |-
+        $1{,}25$ anys.
+      - |-
+        $29{,}5$ anys.
+    correcta: D
+    explicacio: |-
+      La suma dels punts mitjans ponderats per les taxes és $0{,}9+2{,}75+2{,}6+1{,}125=7{,}375$, i la suma de les taxes, $0{,}25$:
+
+      \[ EMM=\frac{7{,}375}{0{,}25}=29{,}5. \]
+
+      30 és la mitjana no ponderada dels punts mitjans, 27 fa servir els límits inferiors, i $1{,}25$ és l'ICF.
+    referencia: |-
+      Naixements, fecunditat i conceptes de part i mort fetal
+    revisio: revisada
+
+  - id: E35-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Taxa de mortalitat perinatal
+    enunciat: |-
+      Un any hi ha 6.000 nascuts vius, 12 morts fetals tardanes i 9 defuncions neonatals precoces. Quina expressió dona la taxa de mortalitat perinatal per mil?
+    opcions:
+      - |-
+        $\dfrac{12+9}{6.000}\cdot1.000$.
+      - |-
+        $\dfrac{12+9}{6.000+12}\cdot1.000$.
+      - |-
+        $\dfrac{9}{6.000}\cdot1.000$.
+      - |-
+        $\dfrac{12}{6.000+12}\cdot1.000$.
+    correcta: B
+    explicacio: |-
+      La mortalitat perinatal combina morts fetals tardanes i defuncions neonatals precoces, i el denominador inclou nascuts vius i morts fetals considerades: $(12+9)/6.012\cdot1.000\approx3{,}49$.
+
+      La primera oblida les morts fetals al denominador, la tercera és la neonatal precoç, i la quarta, la mortinatalitat tardana.
+    referencia: |-
+      Defuncions, mortalitat i taules de vida
+    revisio: revisada
+
+  - id: E35-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Matrimonis i persones
+    enunciat: |-
+      Un territori amb una població mitjana de 100.000 habitants registra 400 matrimonis. Quina és la taxa bruta de nupcialitat?
+    opcions:
+      - |-
+        $8{,}0$ per mil.
+      - |-
+        $0{,}4$ per mil.
+      - |-
+        $4{,}0$ per mil.
+      - |-
+        $2{,}0$ per mil.
+    correcta: C
+    explicacio: |-
+      La TBNup compta matrimonis, no persones: $400/100.000\cdot1.000=4{,}0$ per mil. $8{,}0$ compta els 800 cònjuges, $2{,}0$ divideix els matrimonis per 2, i $0{,}4$ és el resultat per cent.
+    referencia: |-
+      Matrimonis i nupcialitat
+    revisio: revisada
+
+  - id: E35-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estocs i fluxos migratoris
+    enunciat: |-
+      Els residents nascuts a l'estranger passen de 50.000 a 53.000 en un any. Quina afirmació és correcta?
+    opcions:
+      - |-
+        3.000 és la variació de l'estoc; les immigracions poden ser més.
+      - |-
+        Hi ha hagut exactament 3.000 immigracions de l'estranger.
+      - |-
+        Hi ha hagut 53.000 immigracions de l'estranger durant l'any.
+      - |-
+        El saldo migratori total del territori és exactament de 3.000.
+    correcta: A
+    explicacio: |-
+      La diferència entre dos estocs no equival automàticament al nombre d'immigracions: també intervenen emigracions, defuncions i altres components. Els residents nascuts a l'estranger són un estoc; les arribades d'un any, un flux.
+    referencia: |-
+      Migració i mobilitat: fonts, indicadors i models
+    revisio: revisada
+
+  - id: E35-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Territori de referència
+    enunciat: |-
+      Una persona trasllada la residència habitual de Lleida a Saragossa. Com es classifica aquest moviment?
+    opcions:
+      - |-
+        Com una migració interna dins de Catalunya.
+      - |-
+        Com una migració internacional, perquè canvia de comunitat.
+      - |-
+        Com a mobilitat quotidiana entre dues ciutats.
+      - |-
+        Com una sortida de Catalunya i migració interna d'Espanya.
+    correcta: D
+    explicacio: |-
+      La classificació depèn del territori de referència: el moviment és una sortida des del punt de vista de Catalunya, però una migració interna des del d'Espanya.
+    referencia: |-
+      Migració i mobilitat: fonts, indicadors i models
+    revisio: revisada
+
+  - id: E35-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Encadenament de la taula de vida
+    enunciat: |-
+      En una taula de vida, $l_0=100.000$, $q_0=0{,}003$ i $q_1=0{,}0005$. Quant val aproximadament $l_2$?
+    opcions:
+      - |-
+        99.700.
+      - |-
+        99.650.
+      - |-
+        99.950.
+      - |-
+        350.
+    correcta: B
+    explicacio: |-
+      $l_1=100.000\cdot0{,}997=99.700$ i $l_2=99.700\cdot0{,}9995\approx99.650$.
+
+      99.700 és $l_1$, 99.950 només aplica $q_1$, i 350 són les defuncions acumulades.
+    referencia: |-
+      Defuncions, mortalitat i taules de vida
+    revisio: revisada

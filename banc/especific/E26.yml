@@ -7,7 +7,7 @@ titol: |-
 preguntes:
   - id: E26-001
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Variables fictícies
@@ -29,7 +29,7 @@ preguntes:
       Amb terme independent, una variable de $K$ categories es representa habitualment amb $K-1$ indicadors. La categoria de referència correspon al cas en què tots els indicadors valen zero.
 
       Incloure els quatre indicadors i el terme independent genera multicol·linealitat perfecta, perquè la suma dels indicadors és sempre 1.
-    revisio: pendent
+    revisio: revisada
 
   - id: E26-002
     tipus: teorica
@@ -57,7 +57,7 @@ preguntes:
       \[ H_0:\mu_1=\mu_2=\mu_3. \]
 
       Rebutjar-la indica que no totes les mitjanes són iguals. No implica que totes les parelles difereixin ni identifica quin grup té la mitjana més alta. Per concretar les diferències calen comparacions addicionals, controlant la multiplicitat.
-    revisio: pendent
+    revisio: revisada
 
   - id: E26-003
     tipus: teorica
@@ -87,11 +87,11 @@ preguntes:
       \[ E(Y\mid D,X)=\beta_0+\beta_1D+\beta_2X. \]
 
       Les rectes dels dos grups són paral·leles i la diferència ajustada és $\beta_1$ per a qualsevol valor de $X$. No cal que les mitjanes inicials dels grups siguin iguals.
-    revisio: pendent
+    revisio: revisada
 
   - id: E26-004
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Resposta multinomial
@@ -113,7 +113,7 @@ preguntes:
       La preferència entre quatre partits és una resposta amb diverses categories sense un ordre natural. El lògit multinomial modelitza les seves probabilitats respecte d'una categoria de referència.
 
       El salari és quantitatiu; el temps fins a abandonar un panel és una variable de supervivència. Si es vol aprofitar l'ordre de la satisfacció, és més directe utilitzar un model ordinal.
-    revisio: pendent
+    revisio: revisada
 
   - id: E26-005
     tipus: teorica
@@ -141,7 +141,7 @@ preguntes:
       \[ \log m_{ab} =\lambda+\lambda^A_a+\lambda^B_b \]
 
       representa independència entre les dues variables. Els efectes separats permeten totals marginals diferents, però no una associació entre educació i situació laboral. La interacció permet representar aquesta associació.
-    revisio: pendent
+    revisio: revisada
 
   - id: E26-006
     tipus: practica
@@ -179,7 +179,7 @@ preguntes:
       \[ \hat Y_1=10+2\cdot2+5+3\cdot2=25. \]
 
       La diferència és $25-14=11$ punts. Equivalentment, la diferència entre grups és $5+3X$, que per a $X=2$ dona 11.
-    revisio: pendent
+    revisio: revisada
 
   - id: E26-007
     tipus: practica
@@ -213,7 +213,7 @@ preguntes:
       \[ p_1=\frac{0{,}50}{1+0{,}50}=\frac13. \]
 
       Duplicar les odds no implica duplicar la probabilitat.
-    revisio: pendent
+    revisio: revisada
 
   - id: E26-008
     tipus: practica
@@ -245,7 +245,7 @@ preguntes:
       \[ \Phi(0{,}5)-\Phi(0) \simeq0{,}691-0{,}50 =0{,}191. \]
 
       Això equival a $19{,}1$ punts percentuals. El coeficient $0{,}5$ actua sobre el predictor, no directament sobre la probabilitat.
-    revisio: pendent
+    revisio: revisada
 
   - id: E26-009
     tipus: practica
@@ -275,11 +275,11 @@ preguntes:
       \[ \hat S =\left(1-\frac1{10}\right) \left(1-\frac18\right) =\frac9{10}\cdot\frac78 =\frac{63}{80} =0{,}7875. \]
 
       La censura no fa baixar directament la corba, però redueix el conjunt en risc per als moments posteriors.
-    revisio: pendent
+    revisio: revisada
 
   - id: E26-010
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Interpretació del model de Cox
@@ -303,4 +303,1022 @@ preguntes:
       La raó de riscos $1{,}5$ indica una taxa instantània de trobar feina un 50% superior per als participants, mantenint constants les altres covariables i condicionant a continuar sense feina.
 
       No és una raó de probabilitats acumulades, d'odds ni de temps fins a trobar feina. Aquesta associació ajustada tampoc té una interpretació causal automàtica.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E26-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Variable fictícia
+    enunciat: |-
+      Què és una variable fictícia o indicadora?
+    opcions:
+      - |-
+        Una variable que no s'ha observat i s'imputa a partir de les altres.
+      - |-
+        Una variable quantitativa transformada amb logaritmes.
+      - |-
+        Una variable que pren el valor de la categoria de referència.
+      - |-
+        Una variable que val 1 si l'observació pertany a una categoria i 0 altrament.
+    correcta: D
+    explicacio: |-
+      Una variable fictícia pren el valor 1 si l'observació pertany a una categoria i 0 altrament. Permet incorporar atributs qualitatius, com el territori, en un predictor lineal.
+    referencia: |-
+      Variables fictícies i interaccions
+    revisio: revisada
+
+  - id: E26-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Model per a una resposta binària
+    enunciat: |-
+      Es vol modelitzar si una persona respon o no una enquesta. Quins models són habituals?
+    opcions:
+      - |-
+        L'ANOVA i l'ANCOVA.
+      - |-
+        Els models lògit i pròbit.
+      - |-
+        El model de Cox.
+      - |-
+        Els models log-lineals de recomptes.
+    correcta: B
+    explicacio: |-
+      Amb una resposta binària són habituals els models lògit i pròbit. L'ANOVA i l'ANCOVA tenen resposta quantitativa, el model de Cox estudia temps fins a un esdeveniment i els log-lineals, recomptes de cel·les.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Censura per la dreta
+    enunciat: |-
+      En un estudi sobre el temps fins a trobar feina, una persona encara no n'ha trobat quan acaba el seguiment. Què és aquesta observació?
+    opcions:
+      - |-
+        Una observació censurada per la dreta: el seu temps és superior a l'observat.
+      - |-
+        Una observació sense informació, que s'ha d'eliminar.
+      - |-
+        Un esdeveniment ocorregut al final del seguiment.
+      - |-
+        Una observació censurada per l'esquerra.
+    correcta: A
+    explicacio: |-
+      És censura per la dreta: no se'n coneix el temps exacte, però sí que és superior al temps observat. No és una observació sense informació i no s'ha d'eliminar automàticament; tampoc no es compta com un esdeveniment.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Funció de supervivència
+    enunciat: |-
+      Què indica $S(6)=0{,}70$, si el temps es mesura en mesos?
+    opcions:
+      - |-
+        Que el 70% ha experimentat l'esdeveniment abans dels sis mesos.
+      - |-
+        Que el risc instantani als sis mesos és $0{,}70$.
+      - |-
+        Que el 70% encara no ha experimentat l'esdeveniment als sis mesos.
+      - |-
+        Que el temps mitjà fins a l'esdeveniment és de 0,7 mesos.
+    correcta: C
+    explicacio: |-
+      La funció de supervivència és $S(t)=P(T>t)$: $S(6)=0{,}70$ vol dir que el 70% encara no ha experimentat l'esdeveniment als sis mesos. El 30% sí que l'ha experimentat. No és una funció de risc.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Odds
+    enunciat: |-
+      En el model logístic, què són les odds de la categoria 1?
+    opcions:
+      - |-
+        La probabilitat $p$ de la categoria 1.
+      - |-
+        El quocient $p/(1-p)$.
+      - |-
+        La diferència $p-(1-p)$.
+      - |-
+        El logaritme de $p$.
+    correcta: B
+    explicacio: |-
+      Les odds són $p/(1-p)$, no la probabilitat. Si $p=0{,}75$, les odds són 3: la categoria 1 és tres vegades tan probable com la 0. El model logístic relaciona el logaritme de les odds amb el predictor lineal.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Coeficients d'una variable fictícia
+    enunciat: |-
+      En el model $Y_i=\beta_0+\beta_1D_i+\varepsilon_i$, amb $D_i=1$ per al grup B i 0 per al grup A, quina afirmació és correcta?
+    opcions:
+      - |-
+        $\beta_0$ és la mitjana d'A i $\beta_1$ la diferència B − A; canviar la referència no altera els ajustats.
+      - |-
+        $\beta_0$ és la mitjana global i $\beta_1$ la mitjana de B.
+      - |-
+        $\beta_1$ és la mitjana de B, i canviar la referència canvia els valors ajustats.
+      - |-
+        $\beta_0$ és la mitjana de B i $\beta_1$ la diferència A − B.
+    correcta: A
+    explicacio: |-
+      $\beta_0$ és la mitjana del grup de referència A i $\beta_1$, la diferència de mitjanes entre B i A. Canviar la categoria de referència modifica els coeficients, però no els valors ajustats.
+    referencia: |-
+      Variables fictícies i interaccions
+    revisio: revisada
+
+  - id: E26-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Per què s'anomena anàlisi de la variància
+    enunciat: |-
+      Si l'ANOVA compara mitjanes, per què s'anomena anàlisi de la variància?
+    opcions:
+      - |-
+        Perquè contrasta si les variàncies dels grups són iguals.
+      - |-
+        Perquè només es pot aplicar a variables amb variància coneguda.
+      - |-
+        Perquè compara la variació entre grups amb la variació dins dels grups.
+      - |-
+        Perquè estima la variància de cada individu.
+    correcta: C
+    explicacio: |-
+      L'ANOVA compara dues fonts de variació: entre grups (quant difereixen les mitjanes) i dins dels grups (dispersió al voltant de la mitjana de cada grup). Si la primera és gran respecte de la segona, hi ha evidència contra la igualtat de mitjanes. No contrasta la igualtat de variàncies.
+    referencia: |-
+      ANOVA i ANCOVA com a models lineals
+    revisio: revisada
+
+  - id: E26-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Variàncies desiguals i comparacions
+    enunciat: |-
+      En una ANOVA d'un factor, les variàncies dels grups són clarament diferents i, a més, es vol saber quins grups difereixen. Què és adequat?
+    opcions:
+      - |-
+        L'ANOVA clàssica i contrastos t per parelles sense ajust.
+      - |-
+        Una regressió logística dels grups sobre la resposta.
+      - |-
+        Un model log-lineal de la taula de grups.
+      - |-
+        L'ANOVA de Welch i comparacions posteriors que controlin la multiplicitat.
+    correcta: D
+    explicacio: |-
+      Amb variàncies desiguals, l'ANOVA de Welch és una alternativa per a un factor. Per saber quins grups difereixen calen comparacions posteriors, com les de Tukey, que controlin la multiplicitat; fer contrastos per parelles sense ajust augmenta els falsos positius.
+    referencia: |-
+      ANOVA i ANCOVA com a models lineals
+    revisio: revisada
+
+  - id: E26-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Regressió lineal amb resposta binària
+    enunciat: |-
+      Quin problema té fer una regressió lineal directa d'una resposta binària 0/1?
+    opcions:
+      - |-
+        No es pot estimar per mínims quadrats.
+      - |-
+        Pot predir probabilitats inferiors a 0 o superiors a 1.
+      - |-
+        Obliga a fer servir una sola variable explicativa.
+      - |-
+        Dona sempre probabilitats iguals a 0,5.
+    correcta: B
+    explicacio: |-
+      Una regressió lineal directa pot predir valors fora de $[0,1]$, que no són probabilitats vàlides. Els models lògit i pròbit transformen el predictor lineal en una probabilitat entre 0 i 1.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interpretació del pròbit
+    enunciat: |-
+      En un model pròbit, quina afirmació és correcta?
+    opcions:
+      - |-
+        Els coeficients són raons d'odds.
+      - |-
+        Un coeficient de 0,3 augmenta la probabilitat 30 punts percentuals.
+      - |-
+        $p=\Phi(\eta)$: amb $\eta=0$ la probabilitat és $0{,}5$, i els coeficients no són punts percentuals.
+      - |-
+        Amb un predictor negatiu, la probabilitat és negativa.
+    correcta: C
+    explicacio: |-
+      El pròbit transforma el predictor amb la funció de distribució normal estàndard, $p=\Phi(\eta)$. Per a $\eta=0$, $p=0{,}5$; un predictor negatiu dona una probabilitat inferior a $0{,}5$, però positiva.
+
+      Un coeficient augmenta la propensió latent, però no representa directament punts percentuals ni una raó d'odds.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Funció de risc
+    enunciat: |-
+      Quina afirmació sobre la funció de risc és correcta?
+    opcions:
+      - |-
+        És una taxa instantània entre els que continuen en risc: pot superar 1 i depèn de la unitat de temps.
+      - |-
+        És la probabilitat acumulada d'experimentar l'esdeveniment fins a $t$.
+      - |-
+        És una probabilitat i, per tant, no pot superar 1.
+      - |-
+        Es refereix a tota la població inicial, inclosos els que ja han experimentat l'esdeveniment.
+    correcta: A
+    explicacio: |-
+      La funció de risc és una taxa instantània entre les unitats que encara no han experimentat l'esdeveniment. No és una probabilitat: pot superar 1 i depèn de la unitat de temps. En un interval molt curt, la probabilitat condicional és aproximadament $h(t)\Delta t$.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contrast log-rank
+    enunciat: |-
+      Què permet el contrast log-rank?
+    opcions:
+      - |-
+        Estimar la raó de riscos ajustada per diverses covariables.
+      - |-
+        Contrastar la independència en una taula de contingència.
+      - |-
+        Comprovar que la censura és no informativa.
+      - |-
+        Comparar les funcions de supervivència de diversos grups.
+    correcta: D
+    explicacio: |-
+      El contrast log-rank compara les corbes de supervivència entre grups, contrastant-ne la igualtat. Compara els esdeveniments observats amb els esperats en cada grup sota la hipòtesi nul·la. Les raons de riscos ajustades s'obtenen amb el model de Cox.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Model log-lineal saturat
+    enunciat: |-
+      En una taula de dues variables, què fa el model log-lineal amb la interacció completa?
+    opcions:
+      - |-
+        Imposa independència entre les dues variables.
+      - |-
+        Reprodueix exactament les freqüències observades: és saturat.
+      - |-
+        Iguala totes les freqüències esperades.
+      - |-
+        Converteix una de les variables en resposta.
+    correcta: B
+    explicacio: |-
+      Amb dues variables, el model amb la interacció completa és saturat: té tants paràmetres com cel·les i reprodueix les freqüències observades. El model sense interacció representa independència. En els log-lineals no cal escollir cap variable com a resposta.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interacció entre dos indicadors
+    enunciat: |-
+      En el model $Y=\beta_0+\beta_1D+\beta_2G+\beta_3DG+\varepsilon$, què representa $\beta_3$?
+    opcions:
+      - |-
+        La diferència entre $D=1$ i $D=0$ quan $G=1$, ajustada per $G$.
+      - |-
+        La mitjana del grup amb $D=1$ i $G=1$ respecte de la referència.
+      - |-
+        Quant canvia la diferència associada a $D$ en passar de $G=0$ a $G=1$.
+      - |-
+        L'efecte causal de $D$ un cop s'ha controlat l'efecte de $G$.
+    correcta: C
+    explicacio: |-
+      La diferència entre $D=1$ i $D=0$ és $\beta_1$ quan $G=0$ i $\beta_1+\beta_3$ quan $G=1$. Per tant, $\beta_3$ és una diferència de diferències entre les mitjanes dels quatre grups.
+
+      La diferència quan $G=1$ és $\beta_1+\beta_3$, no $\beta_3$, i el coeficient no té interpretació causal automàtica.
+    referencia: |-
+      Variables fictícies i interaccions
+    revisio: revisada
+
+  - id: E26-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Coeficients del lògit multinomial
+    enunciat: |-
+      En un lògit multinomial, una variable té coeficient positiu a l'equació de la categoria $j$ respecte de la referència. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Augmenta $P(Y=j)/P(Y=0)$, però no necessàriament la probabilitat absoluta de $j$.
+      - |-
+        Augmenta necessàriament la probabilitat absoluta de la categoria $j$.
+      - |-
+        Redueix necessàriament la probabilitat de totes les altres categories.
+      - |-
+        Indica que la categoria $j$ passa a ser la més probable.
+    correcta: A
+    explicacio: |-
+      Cada equació modelitza la raó de probabilitats d'una categoria respecte de la referència. Un coeficient positiu augmenta aquesta raó, però la probabilitat absoluta de $j$ pot no augmentar, perquè també canvien les altres alternatives. Les probabilitats finals sumen 1.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Independència d'alternatives irrellevants
+    enunciat: |-
+      Un lògit multinomial estàndard modelitza l'elecció entre cotxe, autobús vermell i autobús blau, que són pràcticament idèntics. Quin supòsit pot ser problemàtic?
+    opcions:
+      - |-
+        La proporcionalitat dels riscos en el temps.
+      - |-
+        L'ordre natural entre les alternatives.
+      - |-
+        La normalitat de la propensió latent.
+      - |-
+        La independència d'alternatives irrellevants.
+    correcta: D
+    explicacio: |-
+      El model estàndard implica que la raó de probabilitats entre dues alternatives no depèn de les altres disponibles (independència d'alternatives irrellevants). Aquest supòsit pot ser inadequat quan algunes alternatives són molt semblants, com els dos autobusos.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Separació perfecta
+    enunciat: |-
+      En un lògit, una variable indicadora separa perfectament els casos: tots els que la tenen valen $Y=1$ i tots els altres, $Y=0$. Què pot passar en estimar per màxima versemblança?
+    opcions:
+      - |-
+        El coeficient s'estima amb un error estàndard especialment petit.
+      - |-
+        Els estimadors habituals poden no ser finits.
+      - |-
+        El model passa a ser equivalent a un pròbit.
+      - |-
+        La raó d'odds estimada és exactament 1.
+    correcta: B
+    explicacio: |-
+      Si els regressors separen perfectament els casos amb $Y=1$ dels de $Y=0$, la versemblança augmenta indefinidament amb el coeficient: els estimadors habituals poden no ser finits. Una raó d'odds d'1 indicaria absència d'associació, el contrari de la situació descrita.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Comparar lògit i pròbit
+    enunciat: |-
+      Amb les mateixes dades, un lògit i un pròbit donen probabilitats predites molt semblants, però coeficients diferents. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Un dels dos models està mal especificat, perquè els coeficients haurien de coincidir.
+      - |-
+        Els coeficients del pròbit són raons d'odds, i els del lògit, punts percentuals.
+      - |-
+        Els coeficients tenen escales diferents i no s'han de comparar directament.
+      - |-
+        Cal escollir el model amb coeficients més grans, perquè és més precís.
+    correcta: C
+    explicacio: |-
+      Lògit i pròbit solen donar probabilitats semblants, però els coeficients tenen escales diferents i no s'han de comparar directament. Per interpretar-los són útils les probabilitats predites i els efectes marginals.
+
+      En el lògit, $e^{\beta}$ és una raó d'odds; en el pròbit, el coeficient actua sobre una propensió latent normal.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Censura informativa
+    enunciat: |-
+      En un estudi de temps fins a trobar feina, les persones que abandonen el seguiment són sobretot les que estan a punt de trobar-ne, per motius no recollits. Quin és el risc?
+    opcions:
+      - |-
+        Kaplan–Meier i Cox poden estar esbiaixats, perquè la censura és informativa.
+      - |-
+        Cap, perquè Kaplan–Meier tracta correctament qualsevol censura.
+      - |-
+        Només es perd precisió, sense biaix.
+      - |-
+        La corba de supervivència baixa de manera exagerada a cada censura.
+    correcta: A
+    explicacio: |-
+      Kaplan–Meier i Cox requereixen una censura no informativa. Si abandonar el seguiment depèn de factors relacionats amb el temps fins a l'esdeveniment, les estimacions poden estar esbiaixades; aquí, la supervivència sense feina tendiria a sobreestimar-se.
+
+      La censura no fa baixar directament la corba: redueix el conjunt en risc.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Riscos proporcionals
+    enunciat: |-
+      Què estableix el supòsit de riscos proporcionals del model de Cox?
+    opcions:
+      - |-
+        Que el risc basal es manté constant al llarg de tot el seguiment.
+      - |-
+        Que la probabilitat acumulada és proporcional a les covariables.
+      - |-
+        Que la censura és proporcional al temps de seguiment de cada unitat.
+      - |-
+        Que la raó de riscos és constant en el temps, encara que el basal canviï.
+    correcta: D
+    explicacio: |-
+      El supòsit de riscos proporcionals estableix que la raó de riscos entre dues unitats amb covariables fixes es manté constant en el temps. El risc basal $h_0(t)$ pot variar lliurement; el model no n'imposa una forma paramètrica.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Odds a partir d'una probabilitat
+    enunciat: |-
+      Si la probabilitat de respondre és $0{,}75$, quines són les odds de respondre?
+    opcions:
+      - |-
+        $0{,}75$.
+      - |-
+        $0{,}33$.
+      - |-
+        3.
+      - |-
+        $0{,}25$.
+    correcta: C
+    explicacio: |-
+      \[ \frac{p}{1-p}=\frac{0{,}75}{0{,}25}=3. \]
+
+      0,75 és la probabilitat, 0,33 són les odds de no respondre i 0,25 és la probabilitat de no respondre.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Mitjana d'un grup amb una variable fictícia
+    enunciat: |-
+      En el model $\hat Y=1.500+200D$, on $D=1$ per al grup B i 0 per al grup A, quina és la mitjana estimada del grup B?
+    opcions:
+      - |-
+        1.700.
+      - |-
+        200.
+      - |-
+        1.500.
+      - |-
+        1.300.
+    correcta: A
+    explicacio: |-
+      Per al grup B, $D=1$: $1.500+200=1.700$. 1.500 és la mitjana del grup A, de referència, i 200 és la diferència entre grups.
+    referencia: |-
+      Variables fictícies i interaccions
+    revisio: revisada
+
+  - id: E26-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Freqüència esperada sota independència
+    enunciat: |-
+      En una taula de contingència amb 200 persones, una fila suma 60 i una columna suma 50. Quina és la freqüència esperada de la cel·la sota independència?
+    opcions:
+      - |-
+        110.
+      - |-
+        3.000.
+      - |-
+        30.
+      - |-
+        15.
+    correcta: D
+    explicacio: |-
+      \[ m=\frac{n_{a+}\,n_{+b}}{n}=\frac{60\cdot50}{200}=15. \]
+
+      3.000 no divideix pel total, 110 suma els totals marginals i 30 divideix per 100.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Probabilitat a partir del predictor lògit
+    enunciat: |-
+      En un model logístic, el predictor lineal d'una persona val $\log 4$. Quina és la probabilitat predita?
+    opcions:
+      - |-
+        4.
+      - |-
+        $0{,}80$.
+      - |-
+        $0{,}25$.
+      - |-
+        $0{,}75$.
+    correcta: B
+    explicacio: |-
+      El predictor és el logaritme de les odds, de manera que les odds són 4:
+
+      \[ p=\frac{4}{1+4}=0{,}80. \]
+
+      4 són les odds, no la probabilitat; 0,25 és $1/4$ i 0,75 correspon a odds 3.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Raó d'odds amb coeficient negatiu
+    enunciat: |-
+      En un lògit sense interaccions, un regressor té coeficient $-0{,}5$ ($e^{-0{,}5}\approx0{,}61$). Què passa amb les odds en augmentar-lo una unitat?
+    opcions:
+      - |-
+        Es redueixen un 39%.
+      - |-
+        Es redueixen un 50%.
+      - |-
+        Es redueixen un 61%.
+      - |-
+        La probabilitat es redueix 50 punts percentuals.
+    correcta: A
+    explicacio: |-
+      La raó d'odds és $e^{-0{,}5}\approx0{,}61$: les odds es multipliquen per 0,61, és a dir, es redueixen un 39%.
+
+      El 50% llegeix el coeficient com un percentatge, i el 61% confon el factor multiplicador amb la reducció. El coeficient no expressa punts percentuals de probabilitat.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Raó de riscos per a diverses unitats
+    enunciat: |-
+      En un model de Cox, l'edat té coeficient $0{,}2$ per any, sense interaccions. Quina és la raó de riscos entre dues persones que es porten 5 anys, amb les altres covariables iguals?
+    opcions:
+      - |-
+        1,22.
+      - |-
+        1,00.
+      - |-
+        2,72.
+      - |-
+        6,11.
+    correcta: C
+    explicacio: |-
+      \[ HR=e^{0{,}2\cdot5}=e^{1}\approx2{,}72. \]
+
+      1,22 és la raó per a un sol any, i 6,11 multiplica aquesta raó per 5 en lloc d'elevar-la a la cinquena. 1,00 seria l'absència d'efecte.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Diferència ajustada en l'ANCOVA
+    enunciat: |-
+      Un model ANCOVA és $\hat Y=20+5D+0{,}8X$, on $X$ és la puntuació inicial. La mitjana inicial és 50 al grup $D=0$ i 60 al grup $D=1$. Quina és la diferència ajustada entre grups?
+    opcions:
+      - |-
+        13.
+      - |-
+        8.
+      - |-
+        0,8.
+      - |-
+        5.
+    correcta: D
+    explicacio: |-
+      La diferència ajustada, per a un mateix valor de la puntuació inicial, és el coeficient de $D$: 5.
+
+      13 és la diferència entre les mitjanes predites dels grups ($5+0{,}8\cdot10$), que inclou els 8 punts deguts a la diferència inicial. 0,8 és el pendent de la covariable.
+    referencia: |-
+      ANOVA i ANCOVA com a models lineals
+    revisio: revisada
+
+  - id: E26-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Coeficient d'interacció a partir de mitjanes
+    enunciat: |-
+      Les mitjanes de quatre grups són: 10 amb $D=0,G=0$; 14 amb $D=1,G=0$; 12 amb $D=0,G=1$, i 20 amb $D=1,G=1$. En el model amb $D$, $G$ i $DG$, quin és el coeficient de la interacció?
+    opcions:
+      - |-
+        8.
+      - |-
+        4.
+      - |-
+        10.
+      - |-
+        2.
+    correcta: B
+    explicacio: |-
+      L'efecte de $D$ és $14-10=4$ quan $G=0$ i $20-12=8$ quan $G=1$. La interacció és la diferència de diferències: $8-4=4$.
+
+      8 és l'efecte de $D$ quan $G=1$, 10 és la diferència entre els grups extrems, i 2 és l'efecte de $G$ quan $D=0$.
+    referencia: |-
+      Variables fictícies i interaccions
+    revisio: revisada
+
+  - id: E26-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Kaplan–Meier amb censures
+    enunciat: |-
+      Vint persones estan en risc. En el primer moment amb esdeveniments n'hi ha 2; després es censuren 3 persones, i en el moment següent n'hi ha 15 en risc i 3 esdeveniments. Quina és la supervivència estimada?
+    opcions:
+      - |-
+        0,72.
+      - |-
+        0,75.
+      - |-
+        0,60.
+      - |-
+        0,90.
+    correcta: A
+    explicacio: |-
+      \[ \hat S=\frac{18}{20}\cdot\frac{12}{15}=0{,}9\cdot0{,}8=0{,}72. \]
+
+      0,75 calcula $1-5/20$ ignorant la censura, 0,60 compta les censures com a esdeveniments, i 0,90 només fa el primer pas.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      De la taxa de risc a una probabilitat
+    enunciat: |-
+      La funció de risc d'abandonar un panel és $0{,}04$ per dia en un moment determinat. Quina és la probabilitat condicional aproximada d'abandonar en el mig dia següent, entre els que continuen?
+    opcions:
+      - |-
+        0,04.
+      - |-
+        0,08.
+      - |-
+        0,02.
+      - |-
+        0,50.
+    correcta: C
+    explicacio: |-
+      En un interval curt, la probabilitat és aproximadament $h(t)\Delta t=0{,}04\cdot0{,}5=0{,}02$.
+
+      0,04 correspon a un dia sencer, 0,08 divideix per l'interval en lloc de multiplicar i 0,50 és la durada de l'interval.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Probabilitats en el lògit multinomial
+    enunciat: |-
+      En un lògit multinomial amb tres categories i referència 0, per a una persona $P(1)/P(0)=2$ i $P(2)/P(0)=1$. Quina és la probabilitat de la categoria 1?
+    opcions:
+      - |-
+        2/3.
+      - |-
+        0,25.
+      - |-
+        1/3.
+      - |-
+        0,50.
+    correcta: D
+    explicacio: |-
+      Les probabilitats sumen 1: $P(0)(1+2+1)=1$, de manera que $P(0)=0{,}25$ i $P(1)=2\cdot0{,}25=0{,}50$.
+
+      2/3 ignora la categoria 2, 0,25 és $P(0)$ i 1/3 suposa probabilitats iguals.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Aplicar una raó d'odds
+    enunciat: |-
+      La probabilitat predita inicial és $0{,}40$, i una variable amb raó d'odds 3 passa de 0 a 1. Quina és la nova probabilitat?
+    opcions:
+      - |-
+        0,55.
+      - |-
+        0,67.
+      - |-
+        1,20.
+      - |-
+        0,75.
+    correcta: B
+    explicacio: |-
+      Les odds inicials són $0{,}4/0{,}6\approx0{,}667$; multiplicades per 3 passen a 2:
+
+      \[ p=\frac{2}{1+2}\approx0{,}67. \]
+
+      0,55 tracta la probabilitat com si fossin odds ($1{,}2/2{,}2$), 1,20 multiplica la probabilitat (i no és vàlida), i 0,75 correspon a odds 3.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efecte en el pròbit segons el punt de partida
+    enunciat: |-
+      En un pròbit, un indicador té coeficient $0{,}5$. Per a una persona amb predictor inicial 1, quant augmenta la probabilitat quan l'indicador passa de 0 a 1? ($\Phi(1)\approx0{,}841$; $\Phi(1{,}5)\approx0{,}933$.)
+    opcions:
+      - |-
+        Uns 9,2 punts percentuals.
+      - |-
+        Uns 19,1 punts percentuals.
+      - |-
+        Uns 50 punts percentuals.
+      - |-
+        Uns 93,3 punts percentuals.
+    correcta: A
+    explicacio: |-
+      \[ \Phi(1{,}5)-\Phi(1)\approx0{,}933-0{,}841=0{,}092. \]
+
+      19,1 punts és l'efecte si el predictor inicial fos 0: el mateix coeficient produeix canvis diferents segons el punt de partida. 50 llegeix el coeficient com a punts percentuals, i 93,3 és la probabilitat final.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Rectes amb interacció
+    enunciat: |-
+      Un model estimat és $\hat Y=1.000+40X+300D-10XD$. Per a quin valor de $X$ la diferència predita entre els grups $D=1$ i $D=0$ és zero?
+    opcions:
+      - |-
+        10.
+      - |-
+        7,5.
+      - |-
+        30.
+      - |-
+        40.
+    correcta: C
+    explicacio: |-
+      La diferència entre grups és $300-10X$, que s'anul·la per a $X=30$. El grup $D=1$ té intercept 1.300 i pendent 30; el de referència, 1.000 i 40.
+
+      7,5 divideix 300 per 40, i 10 i 40 són coeficients del model.
+    referencia: |-
+      Variables fictícies i interaccions
+    revisio: revisada
+
+  - id: E26-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ajust del model d'independència
+    enunciat: |-
+      Una taula $2\times2$ té freqüències 40 i 10 a la primera fila, i 20 i 30 a la segona. Quin és el khi-quadrat de Pearson del model log-lineal d'independència, sense correcció de continuïtat?
+    opcions:
+      - |-
+        8,33.
+      - |-
+        15,04.
+      - |-
+        20,83.
+      - |-
+        16,67.
+    correcta: D
+    explicacio: |-
+      Les files sumen 50 i 50, i les columnes, 60 i 40. Les freqüències esperades són 30 i 20 a cada fila:
+
+      \[ \chi^2=2\left(\frac{10^2}{30}+\frac{10^2}{20}\right)=2(3{,}33+5)\approx16{,}67. \]
+
+      8,33 només suma una fila, 15,04 aplica la correcció de continuïtat de Yates i 20,83 divideix per les freqüències observades en lloc de les esperades.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Probabilitat condicional amb la supervivència
+    enunciat: |-
+      Una corba de supervivència val $S(6)=0{,}70$ i $S(12)=0{,}49$. Entre els que encara no han experimentat l'esdeveniment als 6 mesos, quina proporció l'experimenta abans dels 12?
+    opcions:
+      - |-
+        0,21.
+      - |-
+        0,30.
+      - |-
+        0,51.
+      - |-
+        0,70.
+    correcta: B
+    explicacio: |-
+      \[ 1-\frac{S(12)}{S(6)}=1-\frac{0{,}49}{0{,}70}=0{,}30. \]
+
+      0,21 és la proporció de tota la població inicial que l'experimenta entre els 6 i els 12 mesos, 0,51 és la proporció acumulada fins als 12 mesos, i 0,70 la supervivència als 6.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Raó de riscos amb dues covariables
+    enunciat: |-
+      En un model de Cox sense interaccions, l'edat té coeficient $0{,}03$ per any i un programa, $0{,}4$. Quina és la raó de riscos d'un participant 10 anys més gran respecte d'un no participant?
+    opcions:
+      - |-
+        0,70.
+      - |-
+        1,84.
+      - |-
+        2,01.
+      - |-
+        1,49.
+    correcta: C
+    explicacio: |-
+      Els efectes se sumen al predictor lineal i es multipliquen en la raó de riscos:
+
+      \[ e^{0{,}03\cdot10+0{,}4}=e^{0{,}7}\approx2{,}01. \]
+
+      0,70 és el predictor sense exponenciar, 1,84 suma les dues raons de riscos ($1{,}35+1{,}49-1$), i 1,49 només considera el programa.
+    referencia: |-
+      Models log-lineals i anàlisi de supervivència
+    revisio: revisada
+
+  - id: E26-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efecte marginal en el lògit
+    enunciat: |-
+      En un lògit, un regressor quantitatiu té coeficient $0{,}8$, i per a una persona la probabilitat predita és $0{,}25$. Quin és l'efecte marginal aproximat d'augmentar-lo una mica, per unitat?
+    opcions:
+      - |-
+        0,80.
+      - |-
+        0,20.
+      - |-
+        2,23.
+      - |-
+        0,15.
+    correcta: D
+    explicacio: |-
+      En el lògit, l'efecte marginal és $\beta\,p(1-p)$:
+
+      \[ 0{,}8\cdot0{,}25\cdot0{,}75=0{,}15, \]
+
+      uns 15 punts per unitat, com a canvi local. 0,80 és el coeficient, 0,20 oblida el factor $1-p$, i 2,23 és la raó d'odds $e^{0{,}8}$.
+    referencia: |-
+      Models lògit, pròbit i multinomials
+    revisio: revisada
+
+  - id: E26-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estadístic F de l'ANOVA
+    enunciat: |-
+      Una ANOVA compara tres grups de 5 observacions. La suma de quadrats entre grups és 60 i la suma dins dels grups, 120. Quin és l'estadístic F, i es rebutja la igualtat de mitjanes al 5% ($F_{0{,}95;2,12}=3{,}89$)?
+    opcions:
+      - |-
+        $F=3$: no es rebutja.
+      - |-
+        $F=0{,}5$: no es rebutja.
+      - |-
+        $F=3$: es rebutja.
+      - |-
+        $F=6$: es rebutja.
+    correcta: A
+    explicacio: |-
+      Hi ha $3-1=2$ graus de llibertat entre grups i $15-3=12$ dins:
+
+      \[ F=\frac{60/2}{120/12}=\frac{30}{10}=3<3{,}89. \]
+
+      No es rebutja la igualtat de mitjanes. 0,5 divideix les sumes sense graus de llibertat, i 6 divideix 60 per 10 sense dividir pels graus de llibertat entre grups.
+    referencia: |-
+      ANOVA i ANCOVA com a models lineals
+    revisio: revisada
+
+  - id: E26-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Canvi de la categoria de referència
+    enunciat: |-
+      Amb la categoria A com a referència, un model estima terme independent 20 i coeficients 5 per a B i $-3$ per a C. Quin coeficient tindria B si la referència fos C?
+    opcions:
+      - |-
+        5.
+      - |-
+        8.
+      - |-
+        2.
+      - |-
+        3.
+    correcta: B
+    explicacio: |-
+      Les mitjanes són 20 (A), 25 (B) i 17 (C). Amb C com a referència, el coeficient de B és $25-17=8$, i el d'A, $20-17=3$; el terme independent passa a ser 17.
+
+      5 és el coeficient amb A com a referència, 2 suma $5+(-3)$ i 3 és el nou coeficient d'A. Els valors ajustats no canvien.
+    referencia: |-
+      Variables fictícies i interaccions
+    revisio: revisada

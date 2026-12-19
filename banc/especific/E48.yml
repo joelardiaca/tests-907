@@ -27,11 +27,11 @@ preguntes:
     correcta: A
     explicacio: |-
       L'IPI mesura l'evolució de la producció en volum, sense l'efecte dels preus. La facturació és monetària i pot augmentar per un encariment dels productes, encara que la quantitat i la qualitat produïdes es mantinguin.
-    revisio: pendent
+    revisio: revisada
 
   - id: E48-002
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Preus industrials
@@ -51,7 +51,7 @@ preguntes:
     correcta: A
     explicacio: |-
       L'IPRI mesura els preus de venda a sortida de fàbrica dels productes industrials venuts al mercat interior. No mesura els preus dels inputs ni els preus finals de consum amb marges comercials i IVA.
-    revisio: pendent
+    revisio: revisada
 
   - id: E48-003
     tipus: teorica
@@ -75,7 +75,7 @@ preguntes:
     correcta: D
     explicacio: |-
       El volum de negoci correspon a facturació i incorpora l'efecte dels preus. Els indicadors de producció en volum busquen eliminar aquest efecte. En el comerç, les vendes inclouen el valor de les mercaderies revenudes i no equivalen al valor afegit.
-    revisio: pendent
+    revisio: revisada
 
   - id: E48-004
     tipus: teorica
@@ -99,7 +99,7 @@ preguntes:
     correcta: A
     explicacio: |-
       Els visats i les llicències corresponen a projectes i autoritzacions. No garanteixen que les obres s'iniciïn o s'executin immediatament. La licitació precedeix l'execució, i els habitatges acabats poden haver-se iniciat en anys anteriors.
-    revisio: pendent
+    revisio: revisada
 
   - id: E48-005
     tipus: teorica
@@ -123,11 +123,11 @@ preguntes:
     correcta: C
     explicacio: |-
       L'ICEH és un índex referenciat a un període base igual a 100. Un valor de 115 indica un nivell superior al del període base. No equival a un saldo de +15 punts ni a una previsió de creixement de la producció.
-    revisio: pendent
+    revisio: revisada
 
   - id: E48-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Deflació de les vendes
@@ -151,7 +151,7 @@ preguntes:
       \[ g_{\mathrm{volum}} =\left(\frac{1,12}{1,05}-1\right)\cdot100 \approx6,67\%. \]
 
       Restar \(12\%-5\%=7\%\) és una aproximació, no el resultat exacte.
-    revisio: pendent
+    revisio: revisada
 
   - id: E48-007
     tipus: practica
@@ -187,11 +187,11 @@ preguntes:
       \[ \left(\frac{9.000}{6.000}-1\right)\cdot100=50\%. \]
 
       El pes transportat es manté, però augmenta la distància recorreguda.
-    revisio: pendent
+    revisio: revisada
 
   - id: E48-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Saldo d'expectatives
@@ -215,7 +215,7 @@ preguntes:
       \[ S=30-20=+10\text{ punts percentuals}. \]
 
       Les respostes neutres formen part del denominador dels percentatges, però no entren directament en la resta.
-    revisio: pendent
+    revisio: revisada
 
   - id: E48-009
     tipus: practica
@@ -239,7 +239,7 @@ preguntes:
     correcta: C
     explicacio: |-
       La mitjana depèn dels preus i de les característiques dels habitatges venuts. Una proporció superior d'habitatges grans o situats en zones cares pot elevar-la sense que augmenti el preu d'habitatges comparables. Els ajustos de característiques busquen separar aquests efectes.
-    revisio: pendent
+    revisio: revisada
 
   - id: E48-010
     tipus: practica
@@ -263,4 +263,964 @@ preguntes:
     correcta: B
     explicacio: |-
       Els contractes formalitzats durant el trimestre són un flux. El conjunt de contractes vigents és un estoc. Ni el nombre de nous contractes ni la seva renda mitjana determinen directament el parc total, el seu augment net o la renda mitjana de tots els lloguers vigents.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E48-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Què mesura l'IPI
+    enunciat: |-
+      Què mesura l'Índex de producció industrial (IPI)?
+    opcions:
+      - |-
+        El nombre d'empreses industrials actives.
+      - |-
+        La facturació industrial a preus corrents.
+      - |-
+        Els preus de venda a sortida de fàbrica.
+      - |-
+        L'evolució de la producció industrial en volum.
+    correcta: D
+    explicacio: |-
+      L'IPI mesura l'evolució mensual de l'activitat productiva industrial en volum, sense l'efecte dels preus. No és un recompte d'empreses ni un índex de facturació; els preus a sortida de fàbrica els mesura l'IPRI.
+    referencia: |-
+      Producció i preus industrials
+    revisio: revisada
+
+  - id: E48-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Comerç al detall i a l'engròs
+    enunciat: |-
+      Què distingeix el comerç al detall del comerç a l'engròs?
+    opcions:
+      - |-
+        El detall ven a empreses; l'engròs, a les llars.
+      - |-
+        El detall ven al consumidor; l'engròs, a empreses.
+      - |-
+        El detall només ven productes d'alimentació.
+      - |-
+        L'engròs només opera amb clients de l'exterior.
+    correcta: B
+    explicacio: |-
+      El comerç al detall ven principalment al consumidor final; el comerç a l'engròs ven principalment a altres empreses o professionals.
+    referencia: |-
+      Serveis, comerç i transport
+    revisio: revisada
+
+  - id: E48-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Tones-quilòmetre
+    enunciat: |-
+      Què mesuren les tones-quilòmetre?
+    opcions:
+      - |-
+        Les tones transportades per la distància recorreguda.
+      - |-
+        Les tones transportades per cada vehicle utilitzat.
+      - |-
+        La distància mitjana recorreguda per viatge.
+      - |-
+        El nombre de viatges de mercaderies que s'han fet.
+    correcta: A
+    explicacio: |-
+      Les tones-quilòmetre són les tones transportades multiplicades per la distància recorreguda. Les mateixes tones poden generar més activitat de transport si augmenta la distància.
+    referencia: |-
+      Serveis, comerç i transport
+    revisio: revisada
+
+  - id: E48-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Font de l'estadística del lloguer
+    enunciat: |-
+      En què es basa l'estadística del lloguer a Catalunya?
+    opcions:
+      - |-
+        En els anuncis dels portals immobiliaris.
+      - |-
+        En les escriptures notarials de compravenda.
+      - |-
+        En les fiances dipositades a l'Incasòl.
+      - |-
+        En el darrer cens d'habitatges.
+    correcta: C
+    explicacio: |-
+      L'estadística del lloguer es basa en les fiances dipositades a l'Incasòl. Els anuncis dels portals no equivalen a contractes efectivament signats.
+    referencia: |-
+      Construcció i habitatge
+    revisio: revisada
+
+  - id: E48-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Saldo de resposta
+    enunciat: |-
+      Com es calcula el saldo d'una pregunta qualitativa d'una enquesta empresarial?
+    opcions:
+      - |-
+        Les positives sobre el total de respostes no neutres.
+      - |-
+        Percentatge de positives menys percentatge de negatives.
+      - |-
+        La mitjana de les respostes codificades d'1 a 3.
+      - |-
+        Percentatge de respostes neutres sobre el total.
+    correcta: B
+    explicacio: |-
+      El saldo és $S=p^{+}-p^{-}$, amb percentatges calculats sobre el total de respostes. Les neutres no entren en la resta, però formen part del denominador. Pot anar de $-100$ a $+100$.
+    referencia: |-
+      Expectatives empresarials
+    revisio: revisada
+
+  - id: E48-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comparació de mesos consecutius
+    enunciat: |-
+      Per comparar mesos consecutius d'un indicador conjuntural, quines dades s'utilitzen habitualment?
+    opcions:
+      - |-
+        Dades corregides d'estacionalitat i calendari.
+      - |-
+        Dades originals, sense cap mena d'ajust.
+      - |-
+        Mitjanes mòbils dels darrers dotze mesos.
+      - |-
+        Dades a preus corrents de cada mes.
+    correcta: A
+    explicacio: |-
+      Per comparar mesos consecutius s'utilitzen habitualment dades corregides d'estacionalitat i calendari. La taxa interanual compara el mateix mes de l'any anterior, però també pot estar afectada pel calendari i per valors excepcionals.
+    referencia: |-
+      Producció i preus industrials
+    revisio: revisada
+
+  - id: E48-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      IPRI i IPC
+    enunciat: |-
+      L'IPRI augmenta un 6%. Què se'n pot concloure sobre l'IPC?
+    opcions:
+      - |-
+        Que l'IPC augmentarà exactament un 6% el mes següent.
+      - |-
+        Que l'IPC no es veurà afectat perquè té una altra cobertura.
+      - |-
+        Que hi pot haver pressions, però no un trasllat automàtic.
+      - |-
+        Que l'IPC del mateix mes ja inclou aquest augment del 6%.
+    correcta: C
+    explicacio: |-
+      Una pujada de l'IPRI pot anticipar pressions sobre altres preus, però no es trasllada necessàriament de manera íntegra o immediata a l'IPC. Entre la fàbrica i el consumidor hi ha distribució, marges i impostos, i les cobertures són diferents.
+    referencia: |-
+      Producció i preus industrials
+    revisio: revisada
+
+  - id: E48-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ponderacions de l'IPI
+    enunciat: |-
+      Dues branques industrials augmenten la producció un 10%. Quina tindrà més incidència en l'IPI general?
+    opcions:
+      - |-
+        La que té més empreses.
+      - |-
+        La que té més establiments.
+      - |-
+        Totes dues per igual.
+      - |-
+        La que té més ponderació.
+    correcta: D
+    explicacio: |-
+      Els resultats agregats utilitzen ponderacions: una variació en una branca de gran pes té més incidència que la mateixa variació en una branca petita. El nombre d'empreses no determina el pes.
+    referencia: |-
+      Producció i preus industrials
+    revisio: revisada
+
+  - id: E48-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índex de xifra de negocis
+    enunciat: |-
+      Quin indicador de l'INE segueix mensualment la facturació industrial, desagregada per mercat interior i exterior?
+    opcions:
+      - |-
+        L'Índex de producció industrial (IPI).
+      - |-
+        L'Índex de xifra de negocis en la indústria.
+      - |-
+        L'Índex de preus industrials (IPRI).
+      - |-
+        L'Índex de preus d'exportació industrial.
+    correcta: B
+    explicacio: |-
+      L'Índex de xifra de negocis en la indústria (ICN) segueix mensualment la facturació industrial, amb desagregació per mercat interior i exterior. L'IPI mesura producció en volum, i l'IPRI, preus.
+    referencia: |-
+      Producció i preus industrials
+    revisio: revisada
+
+  - id: E48-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Producció del sector serveis
+    enunciat: |-
+      Com aproxima Idescat l'evolució en volum del sector serveis a Catalunya?
+    opcions:
+      - |-
+        Amb el volum de negoci a preus corrents.
+      - |-
+        Amb l'ocupació afiliada a la Seguretat Social.
+      - |-
+        Amb un índex de producció basat en el VAB deflactat.
+      - |-
+        Amb les vendes del comerç sense deflactar.
+    correcta: C
+    explicacio: |-
+      L'índex de producció del sector serveis d'Idescat aproxima l'evolució en volum a partir del VAB deflactat; en el comerç considera els marges. El volum de negoci és monetari, i l'ocupació no ha d'evolucionar igual que la producció.
+    referencia: |-
+      Serveis, comerç i transport
+    revisio: revisada
+
+  - id: E48-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Compravendes
+    enunciat: |-
+      Què mesura l'estadística de compravendes d'habitatges?
+    opcions:
+      - |-
+        Transmissions d'habitatges.
+      - |-
+        Habitatges nous construïts.
+      - |-
+        Compradors diferents.
+      - |-
+        Hipoteques constituïdes.
+    correcta: A
+    explicacio: |-
+      Les compravendes mesuren transmissions, no construcció nova ni nombre de compradors diferents. Cal distingir habitatge nou i de segona mà, i el moment que registra la font (signatura notarial o inscripció registral).
+    referencia: |-
+      Construcció i habitatge
+    revisio: revisada
+
+  - id: E48-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Font de l'IPV
+    enunciat: |-
+      Quina és la font de l'Índex de preus de l'habitatge (IPV) de l'INE?
+    opcions:
+      - |-
+        Les taxacions fetes per encàrrec dels bancs.
+      - |-
+        Els preus d'oferta dels portals immobiliaris.
+      - |-
+        El registre de fiances dels contractes de lloguer.
+      - |-
+        Informació notarial de compravendes d'habitatge lliure.
+    correcta: D
+    explicacio: |-
+      L'IPV és trimestral i utilitza informació notarial sobre compravendes d'habitatge lliure adquirit per persones físiques, amb ajustos per característiques. El valor de taxació i el preu d'oferta són conceptes diferents del preu de transacció.
+    referencia: |-
+      Construcció i habitatge
+    revisio: revisada
+
+  - id: E48-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Habitatges buits
+    enunciat: |-
+      Un cens classifica un habitatge com a buit. Què implica?
+    opcions:
+      - |-
+        Que està disponible per llogar o vendre immediatament.
+      - |-
+        Que és no principal, però pot no estar disponible.
+      - |-
+        Que és un habitatge d'ús turístic registrat com a tal.
+      - |-
+        Que està en ruïna i no es pot habitar de cap manera.
+    correcta: B
+    explicacio: |-
+      Un habitatge buit en un cens no està necessàriament disponible per llogar: pot estar en obres, en herència o a l'espera de venda. Els habitatges d'ús turístic tenen un registre propi.
+    referencia: |-
+      Construcció i habitatge
+    revisio: revisada
+
+  - id: E48-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      ICEH i saldos
+    enunciat: |-
+      L'ICEH d'un trimestre supera 100, però el saldo d'expectatives és negatiu. És possible?
+    opcions:
+      - |-
+        No, perquè un ICEH superior a 100 implica saldos positius.
+      - |-
+        No, perquè l'ICEH és directament el saldo d'expectatives.
+      - |-
+        Sí: compara amb el període base i no indica el signe dels saldos.
+      - |-
+        Sí, però només si el saldo de situació és exactament igual a zero.
+    correcta: C
+    explicacio: |-
+      L'ICEH combina els saldos de situació i expectatives i s'expressa com a índex respecte del període base. Un valor superior a 100 indica més confiança que en el període base, no necessàriament un saldo d'expectatives positiu.
+    referencia: |-
+      Expectatives empresarials
+    revisio: revisada
+
+  - id: E48-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Índex de referència del lloguer
+    enunciat: |-
+      Quina afirmació sobre l'índex de referència del preu del lloguer de la Llei 12/2023 és correcta?
+    opcions:
+      - |-
+        És una estimació per a un habitatge tipus, no el preu mitjà observat.
+      - |-
+        És el preu mitjà observat de tots els contractes de lloguer vigents.
+      - |-
+        És el preu mitjà dels anuncis dels portals immobiliaris.
+      - |-
+        S'aplica automàticament a tots els municipis de l'Estat.
+    correcta: A
+    explicacio: |-
+      L'índex de referència és una estimació estadística per a un habitatge amb determinades característiques; no és el preu mitjà observat. Limita els contractes nous a les zones de mercat residencial tensionat declarades.
+    referencia: |-
+      Construcció i habitatge
+    revisio: revisada
+
+  - id: E48-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Passatgers d'un aeroport
+    enunciat: |-
+      Un aeroport registra 50 milions de passatgers en un any. Quina interpretació és correcta?
+    opcions:
+      - |-
+        Han volat 50 milions de persones diferents.
+      - |-
+        Tots tenen origen o destinació final al territori.
+      - |-
+        Mesura directament la mobilitat dels residents.
+      - |-
+        Són viatges, amb trànsits i persones repetides.
+    correcta: D
+    explicacio: |-
+      El nombre de viatges no equival al de persones diferents, i el trànsit d'una infraestructura no coincideix amb la mobilitat dels residents: hi pot haver passatgers en connexió sense origen ni destinació final al territori.
+    referencia: |-
+      Serveis, comerç i transport
+    revisio: revisada
+
+  - id: E48-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Referència dels índexs PMI
+    enunciat: |-
+      Quin valor separa l'expansió de la contracció en un índex PMI?
+    opcions:
+      - |-
+        100.
+      - |-
+        50.
+      - |-
+        0.
+      - |-
+        200.
+    correcta: B
+    explicacio: |-
+      En els PMI, un valor superior a 50 indica expansió respecte del mes anterior. L'indicador de sentiment econòmic de la Comissió Europea té, en canvi, una mitjana a llarg termini de 100.
+    referencia: |-
+      Expectatives empresarials
+    revisio: revisada
+
+  - id: E48-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Hipoteques i compravendes
+    enunciat: |-
+      Per què el nombre d'hipoteques sobre habitatges no coincideix amb el de compravendes?
+    opcions:
+      - |-
+        Perquè les hipoteques només es comptabilitzen un cop l'any.
+      - |-
+        Perquè totes les compravendes es financen amb hipoteca.
+      - |-
+        Perquè hi ha compres sense hipoteca i hipoteques d'altres operacions.
+      - |-
+        Perquè les compravendes també inclouen els contractes de lloguer.
+    correcta: C
+    explicacio: |-
+      Hi ha compres sense finançament hipotecari, una hipoteca pot correspondre a altres operacions o immobles, i la constitució i la compravenda poden registrar-se en moments diferents.
+    referencia: |-
+      Construcció i habitatge
+    revisio: revisada
+
+  - id: E48-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fonts de l'edificació residencial
+    enunciat: |-
+      Quines fonts utilitza l'estadística d'edificació residencial de Catalunya per aproximar els habitatges iniciats i els acabats?
+    opcions:
+      - |-
+        Visats per als iniciats i certificats finals d'obra per als acabats.
+      - |-
+        Llicències per als acabats i compravendes d'obra nova per als iniciats.
+      - |-
+        Licitacions per als iniciats i adjudicacions per als acabats.
+      - |-
+        Hipoteques per als iniciats i fiances de lloguer per als acabats.
+    correcta: A
+    explicacio: |-
+      A Catalunya s'utilitzen visats per aproximar els habitatges iniciats i certificats finals d'obra per als acabats, amb altres fonts de contrast. La licitació i l'adjudicació corresponen a la contractació d'obra pública.
+    referencia: |-
+      Construcció i habitatge
+    revisio: revisada
+
+  - id: E48-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Nivell i variació d'un saldo
+    enunciat: |-
+      El saldo d'expectatives passa de $-20$ a $-8$ punts. Quina interpretació és correcta?
+    opcions:
+      - |-
+        Ara hi ha més optimistes que pessimistes.
+      - |-
+        Les vendes augmentaran un 12% el trimestre vinent.
+      - |-
+        La situació empitjora cada vegada més ràpidament.
+      - |-
+        Millora, però encara hi ha més pessimistes.
+    correcta: D
+    explicacio: |-
+      Cal distingir nivell i variació: el saldo millora 12 punts, però continua sent negatiu (més respostes negatives que positives). Un saldo no és una previsió quantitativa de vendes.
+    referencia: |-
+      Expectatives empresarials
+    revisio: revisada
+
+  - id: E48-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Variació mensual d'un índex
+    enunciat: |-
+      Un IPI (base 100) val 118 aquest mes i valia 116 el mes anterior. Quina és la variació mensual?
+    opcions:
+      - |-
+        18%.
+      - |-
+        2%.
+      - |-
+        $1{,}72\%$.
+      - |-
+        $1{,}69\%$.
+    correcta: C
+    explicacio: |-
+      $(118/116-1)\cdot100\approx1{,}72\%$. 18% és la diferència respecte de la base, 2 són punts d'índex, i $1{,}69\%$ divideix pel valor actual.
+    referencia: |-
+      Producció i preus industrials
+    revisio: revisada
+
+  - id: E48-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Càlcul de tones-quilòmetre
+    enunciat: |-
+      Un camió transporta 25 tones al llarg de 320 km. Quantes tones-quilòmetre genera?
+    opcions:
+      - |-
+        8.000.
+      - |-
+        345.
+      - |-
+        $12{,}8$.
+      - |-
+        80.000.
+    correcta: A
+    explicacio: |-
+      $25\cdot320=8.000$ tones-quilòmetre. 345 suma en lloc de multiplicar, $12{,}8$ divideix, i 80.000 desplaça la coma.
+    referencia: |-
+      Serveis, comerç i transport
+    revisio: revisada
+
+  - id: E48-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Càlcul d'un saldo
+    enunciat: |-
+      El 45% de les empreses preveu una millora, el 30% estabilitat i el 25% un empitjorament. Quin és el saldo?
+    opcions:
+      - |-
+        $+45$ punts.
+      - |-
+        $+70$ punts.
+      - |-
+        $+15$ punts.
+      - |-
+        $+20$ punts.
+    correcta: D
+    explicacio: |-
+      $S=45-25=+20$ punts percentuals. Les respostes neutres no entren en la resta: $+15$ resta l'estabilitat, i $+70$ suma positives i negatives.
+    referencia: |-
+      Expectatives empresarials
+    revisio: revisada
+
+  - id: E48-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa interanual
+    enunciat: |-
+      Un índex mensual val 104 aquest mes, 103 el mes anterior i 98 el mateix mes de l'any anterior. Quina és la taxa interanual?
+    opcions:
+      - |-
+        $0{,}97\%$.
+      - |-
+        $6{,}12\%$.
+      - |-
+        6%.
+      - |-
+        4%.
+    correcta: B
+    explicacio: |-
+      $(104/98-1)\cdot100\approx6{,}12\%$. $0{,}97\%$ és la taxa mensual, 6 són punts d'índex, i 4% és la diferència respecte de la base 100.
+    referencia: |-
+      Producció i preus industrials
+    revisio: revisada
+
+  - id: E48-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Deflació del comerç al detall
+    enunciat: |-
+      Les vendes del comerç al detall a preus corrents creixen un 6% i el deflactor adequat, un 2%. Quin és el creixement exacte en volum?
+    opcions:
+      - |-
+        $3{,}92\%$.
+      - |-
+        4%.
+      - |-
+        $8{,}12\%$.
+      - |-
+        $3{,}77\%$.
+    correcta: A
+    explicacio: |-
+      $(1{,}06/1{,}02-1)\cdot100\approx3{,}92\%$. 4% és l'aproximació per diferència, $8{,}12\%$ multiplica els factors, i $3{,}77\%$ divideix la diferència per $1{,}06$.
+    referencia: |-
+      Serveis, comerç i transport
+    revisio: revisada
+
+  - id: E48-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Viatgers-quilòmetre
+    enunciat: |-
+      Una línia transporta 2.000 viatgers en trajectes de 15 km i 500 en trajectes de 120 km. Quins són els viatgers-quilòmetre i la distància mitjana per viatger?
+    opcions:
+      - |-
+        90.000 i $67{,}5$ km.
+      - |-
+        2.500 i 36 km.
+      - |-
+        90.000 i 36 km.
+      - |-
+        300.000 i 120 km.
+    correcta: C
+    explicacio: |-
+      $2.000\cdot15+500\cdot120=90.000$ viatgers-km, i $90.000/2.500=36$ km. $67{,}5$ km és la mitjana simple de les dues distàncies sense ponderar, i 2.500 són els viatgers.
+    referencia: |-
+      Serveis, comerç i transport
+    revisio: revisada
+
+  - id: E48-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Esforç en habitatge
+    enunciat: |-
+      Una llar paga 900 euros mensuals de lloguer i 150 de subministraments, i té una renda disponible anual de 36.000 euros. Quin és l'esforç si la despesa d'habitatge inclou lloguer i subministraments?
+    opcions:
+      - |-
+        $2{,}9\%$.
+      - |-
+        30%.
+      - |-
+        $285{,}7\%$.
+      - |-
+        35%.
+    correcta: D
+    explicacio: |-
+      Amb períodes coherents: $1.050/(36.000/12)=1.050/3.000=35\%$. 30% només compta el lloguer, $2{,}9\%$ barreja una despesa mensual amb una renda anual, i $285{,}7\%$ inverteix el quocient.
+    referencia: |-
+      Construcció i habitatge
+    revisio: revisada
+
+  - id: E48-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contractes nous i vigents
+    enunciat: |-
+      Hi ha 50.000 contractes de lloguer vigents amb una renda mitjana de 800 euros. En un trimestre, 2.000 contractes antics de 800 euros se substitueixen per contractes nous de 1.000 euros. Quina és la nova renda mitjana dels contractes vigents?
+    opcions:
+      - |-
+        1.000 euros.
+      - |-
+        808 euros.
+      - |-
+        900 euros.
+      - |-
+        800 euros.
+    correcta: B
+    explicacio: |-
+      $(48.000\cdot800+2.000\cdot1.000)/50.000=808$ euros. La renda dels nous contractes (flux) no representa la de tots els contractes vigents (estoc). 900 fa la mitjana simple de 800 i 1.000.
+    referencia: |-
+      Construcció i habitatge
+    revisio: revisada
+
+  - id: E48-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Hipoteques i compravendes
+    enunciat: |-
+      Hi ha 10.000 compravendes d'habitatges, de les quals 6.000 es financen amb hipoteca. A més, es constitueixen 1.500 hipoteques sobre habitatges per altres operacions. Quantes hipoteques hi ha i quin percentatge de compravendes té hipoteca?
+    opcions:
+      - |-
+        7.500 i 60%.
+      - |-
+        6.000 i 60%.
+      - |-
+        7.500 i 75%.
+      - |-
+        10.000 i 100%.
+    correcta: A
+    explicacio: |-
+      Hipoteques: $6.000+1.500=7.500$. Compravendes amb hipoteca: $6.000/10.000=60\%$. 75% divideix totes les hipoteques per les compravendes, com si totes corresponguessin a compres.
+    referencia: |-
+      Construcció i habitatge
+    revisio: revisada
+
+  - id: E48-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      PMI i ESI
+    enunciat: |-
+      Un mes, el PMI manufacturer és de $48{,}5$ i l'indicador de sentiment econòmic (ESI), de 102. Quina interpretació és correcta?
+    opcions:
+      - |-
+        Tots dos indicadors assenyalen expansió.
+      - |-
+        Tots dos indicadors assenyalen contracció.
+      - |-
+        PMI: contracció mensual; ESI: per sobre de la seva mitjana.
+      - |-
+        PMI: expansió mensual; ESI: per sota de la seva mitjana.
+    correcta: C
+    explicacio: |-
+      Un PMI inferior a 50 indica contracció respecte del mes anterior; un ESI de 102 és superior a la seva mitjana a llarg termini (100). Cal saber quin valor de referència separa millora i empitjorament en cada cas.
+    referencia: |-
+      Expectatives empresarials
+    revisio: revisada
+
+  - id: E48-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Saldo amb respostes neutres
+    enunciat: |-
+      De 500 empreses, 120 responen «augment», 300 «estabilitat» i 80 «disminució». Quin és el saldo?
+    opcions:
+      - |-
+        $+40$ punts.
+      - |-
+        $+20$ punts.
+      - |-
+        $+24$ punts.
+      - |-
+        $+8$ punts.
+    correcta: D
+    explicacio: |-
+      $p^{+}=120/500=24\%$ i $p^{-}=80/500=16\%$: $S=24-16=+8$. Les neutres formen part del denominador: $+20$ les exclou, $+40$ resta recomptes, i $+24$ només compta les positives.
+    referencia: |-
+      Expectatives empresarials
+    revisio: revisada
+
+  - id: E48-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Càlcul de l'ICEH
+    enunciat: |-
+      El saldo de situació és $+10$ i el d'expectatives, $-5$. Amb $CE=\sqrt{(S+200)(E+200)}-200$ i un $CE$ del període base de $-10$, quin és l'ICEH?
+    opcions:
+      - |-
+        $2{,}36$.
+      - |-
+        $106{,}5$.
+      - |-
+        $101{,}2$.
+      - |-
+        $93{,}9$.
+    correcta: B
+    explicacio: |-
+      $CE=\sqrt{210\cdot195}-200\approx2{,}36$, i $ICEH=(2{,}36+200)/(-10+200)\cdot100\approx106{,}5$. $2{,}36$ és la confiança abans d'expressar-la com a índex, $101{,}2$ ignora el període base, i $93{,}9$ inverteix el quocient.
+    referencia: |-
+      Expectatives empresarials
+    revisio: revisada
+
+  - id: E48-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Agregació ponderada de l'IPI
+    enunciat: |-
+      Un IPI té dues branques amb ponderacions de 0,6 i 0,4. Els seus índexs valen 105 i 90. Quin és l'índex general?
+    opcions:
+      - |-
+        99.
+      - |-
+        $97{,}5$.
+      - |-
+        96.
+      - |-
+        195.
+    correcta: A
+    explicacio: |-
+      $0{,}6\cdot105+0{,}4\cdot90=99$. $97{,}5$ és la mitjana sense ponderar, 96 inverteix les ponderacions, i 195 suma els índexs.
+    referencia: |-
+      Producció i preus industrials
+    revisio: revisada
+
+  - id: E48-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Deflactor específic
+    enunciat: |-
+      Les vendes d'un tipus de comerç passen de 500 a 540 milions. Els preus dels productes que ven pugen un 5% i l'IPC general, un 3%. Quin és el creixement en volum amb el deflactor adequat?
+    opcions:
+      - |-
+        $4{,}85\%$.
+      - |-
+        8%.
+      - |-
+        $2{,}86\%$.
+      - |-
+        3%.
+    correcta: C
+    explicacio: |-
+      Amb el deflactor dels productes venuts: $540/1{,}05/500-1\approx2{,}86\%$. $4{,}85\%$ usa l'IPC general sense comprovar-ne la cobertura, 8% és el creixement nominal, i 3% és l'aproximació per diferència.
+    referencia: |-
+      Serveis, comerç i transport
+    revisio: revisada
+
+  - id: E48-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Saldo zero
+    enunciat: |-
+      En l'enquesta 1, el 45% preveu millora, el 10% estabilitat i el 45% empitjorament. En l'enquesta 2, el 5%, el 90% i el 5%. Què se'n dedueix?
+    opcions:
+      - |-
+        Saldos de 0 i 0: totes dues indiquen el mateix.
+      - |-
+        Saldos de 90 i 10, respectivament.
+      - |-
+        Saldos de $-45$ i $+85$, respectivament.
+      - |-
+        Saldos de 0 i 0, amb opinions molt diferents.
+    correcta: D
+    explicacio: |-
+      Tots dos saldos són $45-45=0$ i $5-5=0$, però la primera enquesta mostra opinions polaritzades i la segona, estabilitat generalitzada. Un saldo zero no implica unanimitat d'estabilitat.
+    referencia: |-
+      Expectatives empresarials
+    revisio: revisada
+
+  - id: E48-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Preu mitjà i índex ajustat
+    enunciat: |-
+      Els habitatges de 80 m² de la zona A passen de 2.000 a 2.100 €/m² i els de la zona B, de 4.000 a 4.200. Les vendes passen d'un 70% a la zona A i un 30% a la B a un 50% a cada zona. Quant augmenta el preu mitjà i quant un índex amb composició fixa?
+    opcions:
+      - |-
+        $21{,}2\%$ i $21{,}2\%$.
+      - |-
+        $21{,}2\%$ i 5%.
+      - |-
+        5% i $21{,}2\%$.
+      - |-
+        $15{,}4\%$ i 5%.
+    correcta: B
+    explicacio: |-
+      Preu mitjà: de $80\cdot2.600=208.000$ a $80\cdot3.150=252.000$ euros, un $+21{,}2\%$. Amb composició fixa, els preus pugen un 5%. $15{,}4\%$ és només l'efecte de la composició.
+    referencia: |-
+      Construcció i habitatge
+    revisio: revisada
+
+  - id: E48-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Viatges i persones
+    enunciat: |-
+      Un servei d'autobusos registra 1.200.000 validacions en un mes, fetes per 60.000 persones diferents, en un municipi de 300.000 habitants. Quants viatges per usuari i quin percentatge de la població l'utilitza?
+    opcions:
+      - |-
+        20 viatges i 400%.
+      - |-
+        $0{,}05$ viatges i 20%.
+      - |-
+        20 viatges i 20%.
+      - |-
+        4 viatges i 20%.
+    correcta: C
+    explicacio: |-
+      $1.200.000/60.000=20$ viatges per usuari, i $60.000/300.000=20\%$ de la població. 4 i 400% tracten les validacions com si fossin persones.
+    referencia: |-
+      Serveis, comerç i transport
+    revisio: revisada
+
+  - id: E48-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Esforç amb períodes coherents
+    enunciat: |-
+      Una llar paga una quota hipotecària de 750 euros mensuals i un IBI de 600 euros anuals. La seva renda disponible anual és de 30.000 euros. Quin és l'esforç, amb la despesa d'habitatge formada per la quota i l'IBI?
+    opcions:
+      - |-
+        32%.
+      - |-
+        30%.
+      - |-
+        $2{,}5\%$.
+      - |-
+        $4{,}5\%$.
+    correcta: A
+    explicacio: |-
+      Despesa anual: $750\cdot12+600=9.600$, i $9.600/30.000=32\%$. 30% oblida l'IBI, i $2{,}5\%$ i $4{,}5\%$ barregen imports mensuals amb una renda anual.
+    referencia: |-
+      Construcció i habitatge
+    revisio: revisada
+
+  - id: E48-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Índex de preus nou i de segona mà
+    enunciat: |-
+      Un índex de preus de l'habitatge pondera l'habitatge nou amb 0,2 i el de segona mà amb 0,8. Els preus pugen un 8% i un 3%, respectivament. Quina és la variació de l'índex general?
+    opcions:
+      - |-
+        $5{,}5\%$.
+      - |-
+        7%.
+      - |-
+        11%.
+      - |-
+        4%.
+    correcta: D
+    explicacio: |-
+      $0{,}2\cdot8+0{,}8\cdot3=4\%$. $5{,}5\%$ és la mitjana sense ponderar, 7% inverteix les ponderacions, i 11% suma les variacions.
+    referencia: |-
+      Construcció i habitatge
+    revisio: revisada
+
+  - id: E48-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Trànsit i residents
+    enunciat: |-
+      Un aeroport té 40 milions de passatgers. El 25% són en connexió i, dels altres, el 40% resideixen al territori. Quants passatgers corresponen a residents amb origen o destinació al territori?
+    opcions:
+      - |-
+        16 milions.
+      - |-
+        12 milions.
+      - |-
+        30 milions.
+      - |-
+        18 milions.
+    correcta: B
+    explicacio: |-
+      Sense connexions queden $40\cdot0{,}75=30$ milions, i el 40% són residents: 12 milions de passatgers (viatges, no persones diferents). 16 no descompta les connexions, i 18 són els no residents.
+    referencia: |-
+      Serveis, comerç i transport
+    revisio: revisada

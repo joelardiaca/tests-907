@@ -31,7 +31,7 @@ preguntes:
       \[ \rho_{XY} =\frac{\operatorname{Cov}(X,Y)}{\sigma_X\sigma_Y}. \]
 
       Si les variàncies són positives i finites, el denominador és positiu. Per tant, correlació zero implica covariància zero, però no necessàriament independència: poden existir relacions no lineals.
-    revisio: pendent
+    revisio: revisada
 
   - id: E25-002
     tipus: teorica
@@ -55,7 +55,7 @@ preguntes:
     correcta: B
     explicacio: |-
       L'aleatorietat dels regressors no invalida els MQO. Les propietats es poden estudiar condicionant als seus valors. La qüestió essencial és l'exogeneïtat, $E(\varepsilon\mid X)=0$, juntament amb els altres supòsits corresponents. Els errors estàndard robustos no corregeixen l'endogeneïtat.
-    revisio: pendent
+    revisio: revisada
 
   - id: E25-003
     tipus: teorica
@@ -79,11 +79,11 @@ preguntes:
     correcta: B
     explicacio: |-
       Amb exogeneïtat i rang complet, l'heteroscedasticitat no provoca per si sola biaix dels coeficients dels MQO. Tanmateix, els errors estàndard clàssics poden ser incorrectes i es perd la garantia d'eficiència de Gauss–Markov. Es poden utilitzar errors estàndard robustos sota condicions adequades.
-    revisio: pendent
+    revisio: revisada
 
   - id: E25-004
     tipus: teorica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Test de Chow
@@ -103,7 +103,7 @@ preguntes:
     correcta: D
     explicacio: |-
       El test de Chow contrasta la igualtat dels coeficients entre dos grups o períodes amb una separació coneguda. Compara un model amb coeficients comuns amb models separats. La normalitat i la variància comuna dels errors són supòsits de la versió clàssica, no la hipòtesi principal que es contrasta.
-    revisio: pendent
+    revisio: revisada
 
   - id: E25-005
     tipus: teorica
@@ -127,11 +127,11 @@ preguntes:
     correcta: A
     explicacio: |-
       L'interval de confiança de la resposta mitjana reflecteix la incertesa dels coeficients estimats. L'interval de predicció individual incorpora, a més, la variabilitat de l'error de la nova observació. Per això és més ample al mateix nivell de confiança.
-    revisio: pendent
+    revisio: revisada
 
   - id: E25-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Interpretació dels coeficients
@@ -161,7 +161,7 @@ preguntes:
       \[ \Delta\widehat{\text{salari}}=80\cdot3=240 \text{ euros mensuals}. \]
 
       El terme independent i el terme de formació es cancel·len en calcular la diferència. Aquesta associació no té necessàriament una interpretació causal.
-    revisio: pendent
+    revisio: revisada
 
   - id: E25-007
     tipus: practica
@@ -191,11 +191,11 @@ preguntes:
       \[ t=\frac{0{,}60-0}{0{,}20}=3. \]
 
       Com que $|t|=3>2{,}05$, es rebutja la hipòtesi nul·la en el contrast bilateral indicat.
-    revisio: pendent
+    revisio: revisada
 
   - id: E25-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Bondat de l'ajust
@@ -221,7 +221,7 @@ preguntes:
       \[ R^2 =1-\frac{\mathrm{SCR}}{\mathrm{SCT}} =1-\frac{40}{100} =0{,}60. \]
 
       El model explica el 60% de la variabilitat mostral de la resposta. Això no garanteix causalitat ni bona predicció fora de la mostra.
-    revisio: pendent
+    revisio: revisada
 
   - id: E25-009
     tipus: practica
@@ -251,7 +251,7 @@ preguntes:
       \[ F =\frac{(110-90)/2}{90/(50-5)} =\frac{10}{2} =5. \]
 
       El numerador mesura l'increment de la suma residual per restricció; el denominador estima la variància de l'error amb el model no restringit.
-    revisio: pendent
+    revisio: revisada
 
   - id: E25-010
     tipus: practica
@@ -279,4 +279,1034 @@ preguntes:
       La correlació de Spearman utilitza rangs i mesura associació monòtona, sense exigir normalitat bivariant. És adequada per a aquestes dues variables ordinals.
 
       El coeficient W de Kendall mesura concordança entre diversos ordenaments; Chow contrasta estabilitat dels coeficients i Breusch–Pagan, heteroscedasticitat.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E25-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Rang de la correlació de Pearson
+    enunciat: |-
+      Entre quins valors pot prendre la correlació de Pearson, si les variàncies són positives i finites?
+    opcions:
+      - |-
+        Entre 0 i 1.
+      - |-
+        Entre 0 i $+\infty$.
+      - |-
+        Entre $-\infty$ i $+\infty$.
+      - |-
+        Entre $-1$ i 1.
+    correcta: D
+    explicacio: |-
+      La correlació de Pearson pren valors entre $-1$ i 1: el signe indica el sentit de l'associació lineal i el valor absolut, la intensitat. Pot ser negativa, de manera que no està limitada a l'interval entre 0 i 1.
+    referencia: |-
+      Correlació i models simple i múltiple
+    revisio: revisada
+
+  - id: E25-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Residu i error
+    enunciat: |-
+      En una regressió, quina diferència hi ha entre el residu $e_i$ i l'error $\varepsilon_i$?
+    opcions:
+      - |-
+        Són el mateix concepte amb noms diferents.
+      - |-
+        El residu $e_i=Y_i-\hat Y_i$ és observable; l'error del model no ho és.
+      - |-
+        L'error és observable; el residu és un paràmetre desconegut.
+      - |-
+        El residu és la diferència entre dos coeficients estimats.
+    correcta: B
+    explicacio: |-
+      El residu és la diferència entre el valor observat i l'ajustat, $e_i=Y_i-\hat Y_i$, i es pot calcular. L'error $\varepsilon_i$ forma part del model teòric i no s'observa.
+    referencia: |-
+      Mínims quadrats, ajust i inferència t i F
+    revisio: revisada
+
+  - id: E25-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Criteri dels MQO
+    enunciat: |-
+      Quin criteri fan servir els mínims quadrats ordinaris per escollir els coeficients?
+    opcions:
+      - |-
+        Minimitzar la suma dels residus al quadrat.
+      - |-
+        Minimitzar la suma dels residus, sense elevar-los al quadrat.
+      - |-
+        Maximitzar el nombre de residus iguals a zero.
+      - |-
+        Maximitzar la correlació entre els regressors.
+    correcta: A
+    explicacio: |-
+      Els MQO escullen els coeficients que minimitzen $\sum_i e_i^2$. La suma dels residus sense elevar al quadrat pot ser zero amb ajustos molt dolents, perquè els positius i els negatius es compensen.
+    referencia: |-
+      Mínims quadrats, ajust i inferència t i F
+    revisio: revisada
+
+  - id: E25-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Multicol·linealitat
+    enunciat: |-
+      Quan hi ha multicol·linealitat en una regressió?
+    opcions:
+      - |-
+        Quan els errors de diferents observacions estan correlacionats.
+      - |-
+        Quan la variància dels errors no és constant.
+      - |-
+        Quan els regressors estan fortament relacionats entre si.
+      - |-
+        Quan la resposta no segueix una distribució normal.
+    correcta: C
+    explicacio: |-
+      La multicol·linealitat és dependència entre regressors, com l'edat i els anys d'experiència. La correlació entre errors és autocorrelació, i la variància no constant dels errors és heteroscedasticitat.
+    referencia: |-
+      Autocorrelació, heteroscedasticitat i multicol·linealitat
+    revisio: revisada
+
+  - id: E25-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Residus en forma de ventall
+    enunciat: |-
+      En un gràfic de residus davant dels valors ajustats, la dispersió augmenta clarament en forma de ventall. Què suggereix?
+    opcions:
+      - |-
+        Multicol·linealitat perfecta.
+      - |-
+        Heteroscedasticitat.
+      - |-
+        Un $R^2$ igual a 1.
+      - |-
+        Que la correlació entre $X$ i $Y$ és nul·la.
+    correcta: B
+    explicacio: |-
+      Una dispersió dels residus que creix amb els valors ajustats indica que la variància dels errors no és constant: heteroscedasticitat. La multicol·linealitat afecta els regressors, no la dispersió dels residus.
+    referencia: |-
+      Autocorrelació, heteroscedasticitat i multicol·linealitat
+    revisio: revisada
+
+  - id: E25-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Linealitat en els paràmetres
+    enunciat: |-
+      El model $Y_i=\beta_0+\beta_1X_i+\beta_2X_i^2+\varepsilon_i$ és un model de regressió lineal?
+    opcions:
+      - |-
+        Sí, perquè la linealitat es refereix als paràmetres, no als regressors.
+      - |-
+        No, perquè inclou una potència de $X$.
+      - |-
+        Només si $\beta_2=0$.
+      - |-
+        No, perquè els MQO no es poden aplicar a termes quadràtics.
+    correcta: A
+    explicacio: |-
+      La linealitat es refereix als paràmetres: el model és una combinació lineal de $\beta_0$, $\beta_1$ i $\beta_2$, encara que inclogui $X^2$. Es pot estimar per MQO, i el terme quadràtic permet recollir una curvatura.
+    referencia: |-
+      Correlació i models simple i múltiple
+    revisio: revisada
+
+  - id: E25-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Paper de la normalitat
+    enunciat: |-
+      Per a què és necessària la normalitat dels errors en el model de regressió clàssic?
+    opcions:
+      - |-
+        Per poder calcular els coeficients per mínims quadrats.
+      - |-
+        Perquè els estimadors MQO siguin insesgats.
+      - |-
+        Perquè la inferència t i F sigui exacta en mostres finites.
+      - |-
+        Perquè es compleixi el teorema de Gauss–Markov.
+    correcta: C
+    explicacio: |-
+      La normalitat permet la inferència exacta amb les distribucions t i F en mostres finites. No és necessària per estimar els coeficients, per a l'insesgament (que depèn de l'exogeneïtat) ni per a Gauss–Markov (que requereix homoscedasticitat i errors no correlacionats).
+    referencia: |-
+      Correlació i models simple i múltiple
+    revisio: revisada
+
+  - id: E25-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      R² i R² ajustat
+    enunciat: |-
+      S'afegeix un regressor irrellevant a un model amb terme independent. Què passa amb el $R^2$ i el $R^2$ ajustat?
+    opcions:
+      - |-
+        Tots dos disminueixen necessàriament.
+      - |-
+        El $R^2$ disminueix i el $R^2$ ajustat augmenta.
+      - |-
+        Tots dos es mantenen exactament iguals.
+      - |-
+        El $R^2$ no disminueix; l'ajustat penalitza el paràmetre addicional i pot baixar.
+    correcta: D
+    explicacio: |-
+      Afegir regressors no redueix mai el $R^2$, perquè la suma de residus al quadrat no pot augmentar. El $R^2$ ajustat penalitza el nombre de paràmetres i pot disminuir si el nou regressor aporta poc.
+    referencia: |-
+      Mínims quadrats, ajust i inferència t i F
+    revisio: revisada
+
+  - id: E25-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Teorema de Gauss–Markov
+    enunciat: |-
+      Què estableix el teorema de Gauss–Markov?
+    opcions:
+      - |-
+        Que els MQO són els estimadors de menor variància entre tots els estimadors possibles.
+      - |-
+        Que, amb homoscedasticitat i errors no correlacionats, els MQO tenen la menor variància entre els lineals insesgats.
+      - |-
+        Que els MQO són insesgats encara que hi hagi endogeneïtat.
+      - |-
+        Que els errors segueixen una distribució normal si la mostra és gran.
+    correcta: B
+    explicacio: |-
+      Sota exogeneïtat i rang complet, amb homoscedasticitat i errors no correlacionats, els MQO són els de menor variància entre els estimadors lineals insesgats. El resultat no compara amb tots els estimadors possibles i no diu res sobre la normalitat.
+    referencia: |-
+      Mínims quadrats, ajust i inferència t i F
+    revisio: revisada
+
+  - id: E25-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Conseqüències de l'autocorrelació
+    enunciat: |-
+      En una regressió amb sèries temporals, els errors presenten autocorrelació positiva, però es manté l'exogeneïtat. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Els coeficients MQO són necessàriament esbiaixats.
+      - |-
+        El model no es pot estimar per MQO.
+      - |-
+        Els MQO són insesgats, però els errors estàndard habituals poden ser incorrectes.
+      - |-
+        Els errors estàndard habituals continuen sent vàlids.
+    correcta: C
+    explicacio: |-
+      Amb exogeneïtat, l'autocorrelació no introdueix biaix als MQO, però en fa perdre l'eficiència clàssica i els errors estàndard habituals poden ser incorrectes. Amb dependència positiva, sovint s'actua com si la mostra aportés més informació independent de la real; es poden fer servir errors HAC.
+    referencia: |-
+      Autocorrelació, heteroscedasticitat i multicol·linealitat
+    revisio: revisada
+
+  - id: E25-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mínims quadrats ponderats
+    enunciat: |-
+      En els mínims quadrats ponderats per corregir l'heteroscedasticitat, a què responen els pesos?
+    opcions:
+      - |-
+        A la variància dels errors: menys pes a les observacions amb més variància.
+      - |-
+        A les probabilitats de selecció de l'enquesta.
+      - |-
+        A la grandària dels residus: més pes a les observacions amb residus grans.
+      - |-
+        Al nombre de regressors de cada observació.
+    correcta: A
+    explicacio: |-
+      Els mínims quadrats ponderats donen menys pes a les observacions amb més variància de l'error i poden millorar la precisió si es coneix o s'estima bé l'estructura de variàncies. Aquests pesos no són els pesos de disseny d'una enquesta.
+    referencia: |-
+      Autocorrelació, heteroscedasticitat i multicol·linealitat
+    revisio: revisada
+
+  - id: E25-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Spearman i Kendall
+    enunciat: |-
+      Quina afirmació sobre la correlació de Spearman i la tau de Kendall és correcta?
+    opcions:
+      - |-
+        Totes dues exigeixen normalitat bivariant.
+      - |-
+        Totes dues mesuren només associació lineal entre valors originals.
+      - |-
+        Una associació nul·la segons aquestes mesures implica independència.
+      - |-
+        Spearman usa rangs i mesura associació monòtona; Kendall es basa en parelles concordants i discordants.
+    correcta: D
+    explicacio: |-
+      La correlació de Spearman utilitza rangs i mesura associació monòtona, que no ha de ser lineal. La tau de Kendall compara parelles concordants i discordants. No exigeixen normalitat bivariant, però una associació nul·la no equival, en general, a independència.
+    referencia: |-
+      Restriccions, predicció i proves d'associació
+    revisio: revisada
+
+  - id: E25-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Freqüències esperades petites
+    enunciat: |-
+      En una taula $2\times2$, algunes freqüències esperades sota independència són molt petites. Quin procediment és adequat?
+    opcions:
+      - |-
+        Aplicar igualment l'aproximació khi-quadrat, perquè sempre és vàlida.
+      - |-
+        Un procediment exacte, com el test de Fisher.
+      - |-
+        La correlació de Pearson entre les freqüències observades.
+      - |-
+        El test de Chow.
+    correcta: B
+    explicacio: |-
+      Amb freqüències esperades petites, l'aproximació khi-quadrat pot ser poc fiable. Cal considerar procediments exactes, com el test de Fisher en taules $2\times2$, o aproximacions per simulació.
+    referencia: |-
+      Restriccions, predicció i proves d'associació
+    revisio: revisada
+
+  - id: E25-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Multicol·linealitat elevada
+    enunciat: |-
+      Un model té un $R^2$ alt i un contrast F global molt significatiu, però cap coeficient individual no és significatiu. Els regressors estan molt correlacionats. Quina interpretació és correcta?
+    opcions:
+      - |-
+        Els coeficients són esbiaixats per la multicol·linealitat.
+      - |-
+        Cal eliminar sempre els regressors no significatius, encara que siguin rellevants.
+      - |-
+        Els regressors expliquen conjuntament la resposta, però costa separar l'efecte de cadascun.
+      - |-
+        Els errors estàndard són petits, però els coeficients no es poden estimar.
+    correcta: C
+    explicacio: |-
+      La multicol·linealitat elevada no introdueix biaix per si sola, però infla els errors estàndard dels coeficients individuals. Pot haver-hi un bon ajust global i poca precisió per separar els efectes.
+
+      Eliminar una variable rellevant només per reduir-la pot crear un problema d'especificació. Si la relació fos perfecta, els coeficients no es podrien identificar.
+    referencia: |-
+      Autocorrelació, heteroscedasticitat i multicol·linealitat
+    revisio: revisada
+
+  - id: E25-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Endogeneïtat i errors robustos
+    enunciat: |-
+      En una regressió del salari sobre la formació, una capacitat no observada influeix en totes dues variables. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Hi ha endogeneïtat: els MQO poden ser esbiaixats i inconsistents, i els errors robustos no ho corregeixen.
+      - |-
+        Hi ha endogeneïtat, però els errors robustos a heteroscedasticitat la corregeixen.
+      - |-
+        Els MQO són insesgats, perquè els regressors aleatoris no afecten les seves propietats.
+      - |-
+        N'hi ha prou d'augmentar la grandària de la mostra per eliminar el biaix.
+    correcta: A
+    explicacio: |-
+      La capacitat no observada queda dins de l'error i està relacionada amb la formació: falla $E(\varepsilon\mid X)=0$. Els MQO poden ser esbiaixats i inconsistents, de manera que una mostra més gran no ho resol.
+
+      Canviar els errors estàndard no corregeix l'endogeneïtat: cal revisar el model o l'estratègia d'identificació.
+    referencia: |-
+      Especificació, canvi estructural i test de Chow
+    revisio: revisada
+
+  - id: E25-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Variables omeses i irrellevants
+    enunciat: |-
+      Quina afirmació sobre els errors d'especificació és correcta?
+    opcions:
+      - |-
+        Ometre qualsevol variable que afecta la resposta genera sempre biaix en tots els coeficients.
+      - |-
+        Incloure una variable irrellevant genera sempre biaix en els altres coeficients.
+      - |-
+        Ometre una variable rellevant no genera biaix si el $R^2$ és alt.
+      - |-
+        Ometre-la genera biaix si afecta la resposta i es relaciona amb els inclosos; una irrellevant pot restar precisió.
+    correcta: D
+    explicacio: |-
+      L'omissió genera biaix quan la variable omesa afecta la resposta i està relacionada amb els regressors inclosos; si no hi està relacionada, no esbiaixa aquells coeficients. Incloure variables irrellevants no provoca necessàriament biaix, però pot reduir la precisió.
+
+      Un $R^2$ alt no garanteix una especificació correcta.
+    referencia: |-
+      Especificació, canvi estructural i test de Chow
+    revisio: revisada
+
+  - id: E25-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Contrast RESET
+    enunciat: |-
+      El contrast RESET d'un model rebutja la hipòtesi nul·la. Què se'n pot concloure?
+    opcions:
+      - |-
+        Que falta exactament el terme quadràtic de la primera variable del model.
+      - |-
+        Que l'especificació pot ser inadequada, sense indicar què hi falta.
+      - |-
+        Que els errors són heteroscedàstics i cal usar errors robustos.
+      - |-
+        Que hi ha un canvi estructural en una data coneguda de la mostra.
+    correcta: B
+    explicacio: |-
+      El RESET comprova si afegir potències dels valors ajustats aporta informació addicional. Un rebuig indica que l'especificació pot ser inadequada, però no identifica quina variable, curvatura o interacció falta.
+
+      L'heteroscedasticitat es contrasta amb Breusch–Pagan o White, i el canvi estructural amb Chow.
+    referencia: |-
+      Especificació, canvi estructural i test de Chow
+    revisio: revisada
+
+  - id: E25-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Chow amb variàncies diferents
+    enunciat: |-
+      Es vol contrastar si els coeficients són iguals abans i després d'una reforma, però la variància dels errors és clarament diferent en els dos períodes. Quina afirmació és correcta?
+    opcions:
+      - |-
+        El test de Chow clàssic continua sent vàlid, perquè només compara coeficients.
+      - |-
+        Cal contrastar primer la normalitat i, si es compleix, aplicar el Chow clàssic.
+      - |-
+        Cal contrastar la igualtat dels coeficients amb un procediment robust adequat.
+      - |-
+        No es pot contrastar la igualtat dels coeficients en aquest cas.
+    correcta: C
+    explicacio: |-
+      La versió clàssica del test de Chow requereix errors independents, normals i amb variància comuna entre grups. Si les variàncies difereixen, cal contrastar la igualtat dels coeficients amb un procediment robust adequat; el contrast continua sent possible.
+    referencia: |-
+      Especificació, canvi estructural i test de Chow
+    revisio: revisada
+
+  - id: E25-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Palanca, residu i influència
+    enunciat: |-
+      Una observació té valors dels regressors molt allunyats de la resta, però el seu residu és petit. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Té palanca elevada; pot ser influent o no, i la distància de Cook combina residu i palanca.
+      - |-
+        No pot ser influent, perquè el seu residu és petit.
+      - |-
+        És necessàriament un valor atípic en la resposta i cal eliminar-la.
+      - |-
+        Té palanca baixa, perquè la palanca depèn del residu.
+    correcta: A
+    explicacio: |-
+      La palanca depèn de com de poc habituals són els regressors; el residu, de com s'allunya la resposta de la predita. La influència és quant canvia l'ajust en retirar l'observació.
+
+      No són sinònims: la distància de Cook combina residu i palanca per ajudar a detectar casos influents. Un residu petit no descarta la influència, i una observació inusual no s'elimina automàticament.
+    referencia: |-
+      Restriccions, predicció i proves d'associació
+    revisio: revisada
+
+  - id: E25-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Detecció i tractament de l'autocorrelació
+    enunciat: |-
+      Es vol examinar si els errors d'un model trimestral estan correlacionats amb els de fins a quatre trimestres anteriors. Quina opció és la més adequada?
+    opcions:
+      - |-
+        El contrast de Breusch–Pagan, que examina la correlació serial a diversos retards.
+      - |-
+        El contrast de Durbin–Watson, que està pensat per a diversos retards alhora.
+      - |-
+        El test de Chow, perquè compara els coeficients de dos períodes.
+      - |-
+        El contrast de Breusch–Godfrey, que permet examinar diversos retards; i, si cal, errors HAC.
+    correcta: D
+    explicacio: |-
+      El contrast de Breusch–Godfrey busca evidència de correlació serial i permet examinar diversos retards; el de Durbin–Watson s'associa habitualment al primer retard. Si hi ha dependència, es pot modelitzar o fer servir errors HAC.
+
+      Breusch–Pagan contrasta heteroscedasticitat, i Chow, canvi estructural.
+    referencia: |-
+      Autocorrelació, heteroscedasticitat i multicol·linealitat
+    revisio: revisada
+
+  - id: E25-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Estadístic t
+    enunciat: |-
+      Un coeficient estimat és $1{,}2$ amb un error estàndard de $0{,}4$. Quin és l'estadístic t per contrastar que el coeficient és zero?
+    opcions:
+      - |-
+        $0{,}33$.
+      - |-
+        $0{,}48$.
+      - |-
+        3.
+      - |-
+        $1{,}6$.
+    correcta: C
+    explicacio: |-
+      \[ t=\frac{1{,}2-0}{0{,}4}=3. \]
+
+      0,33 inverteix el quocient, 0,48 multiplica i 1,6 suma el coeficient i l'error estàndard.
+    referencia: |-
+      Mínims quadrats, ajust i inferència t i F
+    revisio: revisada
+
+  - id: E25-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Valor ajustat
+    enunciat: |-
+      La recta estimada és $\hat Y=5+2X$. Quin és el valor ajustat per a $X=10$?
+    opcions:
+      - |-
+        25.
+      - |-
+        20.
+      - |-
+        70.
+      - |-
+        17.
+    correcta: A
+    explicacio: |-
+      \[ \hat Y=5+2\cdot10=25. \]
+
+      20 oblida el terme independent, 70 multiplica $(5+2)\cdot10$ i 17 suma els tres valors.
+    referencia: |-
+      Correlació i models simple i múltiple
+    revisio: revisada
+
+  - id: E25-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Correlació a partir de la covariància
+    enunciat: |-
+      Dues variables tenen covariància 12 i desviacions estàndard 3 i 5. Quina és la correlació de Pearson?
+    opcions:
+      - |-
+        $0{,}48$.
+      - |-
+        $1{,}5$.
+      - |-
+        $2{,}4$.
+      - |-
+        $0{,}8$.
+    correcta: D
+    explicacio: |-
+      \[ \rho=\frac{12}{3\cdot5}=0{,}8. \]
+
+      0,48 divideix per la variància de la segona variable (25), 1,5 divideix per la suma de les desviacions, i 2,4 només per una d'elles. Una correlació no pot superar 1.
+    referencia: |-
+      Correlació i models simple i múltiple
+    revisio: revisada
+
+  - id: E25-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Canvi d'unitats d'un regressor
+    enunciat: |-
+      Amb $X$ en metres, $\hat\beta_1=2$ amb error estàndard $0{,}5$. Si es passa $X$ a centímetres, quins són el nou coeficient i el seu estadístic t?
+    opcions:
+      - |-
+        200 i 400.
+      - |-
+        $0{,}02$ i 4.
+      - |-
+        $0{,}02$ i $0{,}04$.
+      - |-
+        2 i 4.
+    correcta: B
+    explicacio: |-
+      Un centímetre és una centèsima de metre: el coeficient i el seu error estàndard es divideixen per 100 ($0{,}02$ i $0{,}005$). L'estadístic t es manté:
+
+      \[ t=\frac{0{,}02}{0{,}005}=4. \]
+
+      Les prediccions i la significació tampoc no canvien.
+    referencia: |-
+      Mínims quadrats, ajust i inferència t i F
+    revisio: revisada
+
+  - id: E25-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      R² ajustat
+    enunciat: |-
+      Un model amb terme independent i 4 regressors, estimat amb 50 observacions, té $R^2=0{,}60$. Quin és el $R^2$ ajustat?
+    opcions:
+      - |-
+        $0{,}56$.
+      - |-
+        $0{,}60$.
+      - |-
+        $0{,}64$.
+      - |-
+        $0{,}57$.
+    correcta: A
+    explicacio: |-
+      Amb $k=5$ coeficients,
+
+      \[ R^2_{\text{aj}}=1-0{,}40\cdot\frac{49}{45}\approx0{,}56. \]
+
+      El $R^2$ ajustat penalitza el nombre de paràmetres i és inferior al $R^2$; 0,64 l'augmentaria. 0,57 usa $k=4$, sense comptar el terme independent ($1-0{,}40\cdot49/46$).
+    referencia: |-
+      Mínims quadrats, ajust i inferència t i F
+    revisio: revisada
+
+  - id: E25-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Relació entre F i t
+    enunciat: |-
+      En un contrast d'una sola restricció, l'estadístic t bilateral és $2{,}5$. Quin és l'estadístic F equivalent?
+    opcions:
+      - |-
+        $2{,}5$.
+      - |-
+        $1{,}58$.
+      - |-
+        $6{,}25$.
+      - |-
+        5.
+    correcta: C
+    explicacio: |-
+      Per a una sola restricció, $F=t^2=2{,}5^2=6{,}25$. 1,58 és l'arrel de $2{,}5$, i 5 en dobla el valor.
+    referencia: |-
+      Mínims quadrats, ajust i inferència t i F
+    revisio: revisada
+
+  - id: E25-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interval de confiança d'un coeficient
+    enunciat: |-
+      Un coeficient estimat és $0{,}8$ amb error estàndard $0{,}25$, i hi ha 20 graus de llibertat residuals ($t_{0{,}975,20}=2{,}086$). Quin és l'interval de confiança del 95%?
+    opcions:
+      - |-
+        $[0{,}31;\ 1{,}29]$.
+      - |-
+        $[0{,}55;\ 1{,}05]$.
+      - |-
+        $[0{,}67;\ 0{,}93]$.
+      - |-
+        $[0{,}28;\ 1{,}32]$.
+    correcta: D
+    explicacio: |-
+      La semiamplada és $2{,}086\cdot0{,}25\approx0{,}52$, i l'interval, $0{,}8\pm0{,}52=[0{,}28;\ 1{,}32]$.
+
+      $[0{,}31;\ 1{,}29]$ usa $z=1{,}96$ malgrat els pocs graus de llibertat, $[0{,}55;\ 1{,}05]$ suma i resta l'error estàndard sense multiplicar-lo, i $[0{,}67;\ 0{,}93]$ multiplica el quantil per la variància ($0{,}25^2$) en lloc de l'error estàndard.
+    referencia: |-
+      Mínims quadrats, ajust i inferència t i F
+    revisio: revisada
+
+  - id: E25-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      F global a partir del R²
+    enunciat: |-
+      Un model amb terme independent i 3 regressors, estimat amb 54 observacions, té $R^2=0{,}40$. Quin és l'estadístic F del contrast global?
+    opcions:
+      - |-
+        9,00.
+      - |-
+        11,11.
+      - |-
+        0,67.
+      - |-
+        33,33.
+    correcta: B
+    explicacio: |-
+      Amb $q=3$ i $n-k=54-4=50$:
+
+      \[ F=\frac{0{,}40/3}{0{,}60/50}=\frac{0{,}1333}{0{,}012}\approx11{,}11. \]
+
+      9,00 usa 4 i 54 graus de llibertat (comptant el terme independent i oblidant de restar), 0,67 és $0{,}40/0{,}60$ i 33,33 no divideix per $q$.
+    referencia: |-
+      Mínims quadrats, ajust i inferència t i F
+    revisio: revisada
+
+  - id: E25-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Test de Chow
+    enunciat: |-
+      Un model amb 3 coeficients s'estima amb 60 observacions. La suma de quadrats residuals del model conjunt és 120, i la dels dos models separats per períodes, 40 i 50. Quin és l'estadístic F de Chow?
+    opcions:
+      - |-
+        6.
+      - |-
+        10.
+      - |-
+        1,33.
+      - |-
+        18.
+    correcta: A
+    explicacio: |-
+      Els models separats sumen $\mathrm{SCR}_U=90$, amb $q=3$ restriccions i $n-2k=54$ graus de llibertat:
+
+      \[ F=\frac{(120-90)/3}{90/54}=\frac{10}{1{,}667}=6. \]
+
+      10 és només el numerador, 1,33 és $120/90$ i 18 no divideix per $q$.
+    referencia: |-
+      Especificació, canvi estructural i test de Chow
+    revisio: revisada
+
+  - id: E25-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Factor d'inflació de la variància
+    enunciat: |-
+      Quan es fa la regressió d'un regressor sobre la resta, s'obté $R_j^2=0{,}8$. Quin és el seu factor d'inflació de la variància?
+    opcions:
+      - |-
+        $1{,}25$.
+      - |-
+        $0{,}2$.
+      - |-
+        5.
+      - |-
+        $2{,}24$.
+    correcta: C
+    explicacio: |-
+      \[ VIF_j=\frac{1}{1-R_j^2}=\frac{1}{0{,}2}=5. \]
+
+      La variància del coeficient és 5 vegades la que tindria sense relació amb els altres regressors; l'error estàndard ho és $\sqrt5\approx2{,}24$. 1,25 és $1/0{,}8$, i 0,2 és $1-R_j^2$ (la tolerància).
+    referencia: |-
+      Autocorrelació, heteroscedasticitat i multicol·linealitat
+    revisio: revisada
+
+  - id: E25-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Valor ajustat i residu
+    enunciat: |-
+      El model estimat és $\widehat{\text{salari}}=1.200+80\,\text{exp}+150\,\text{form}$. Una persona amb 5 anys d'experiència i 2 de formació cobra 2.000 €. Quin és el seu residu?
+    opcions:
+      - |-
+        $-100$.
+      - |-
+        1.900.
+      - |-
+        800.
+      - |-
+        100.
+    correcta: D
+    explicacio: |-
+      El valor ajustat és $1.200+80\cdot5+150\cdot2=1.900$, i el residu, $e=Y-\hat Y=2.000-1.900=100$.
+
+      $-100$ calcula $\hat Y-Y$, 1.900 és el valor ajustat i 800 resta el terme independent del salari.
+    referencia: |-
+      Mínims quadrats, ajust i inferència t i F
+    revisio: revisada
+
+  - id: E25-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Durbin–Watson i autocorrelació
+    enunciat: |-
+      La correlació de primer ordre dels residus d'una sèrie llarga és $0{,}6$. Amb l'aproximació $DW\approx2(1-\hat r)$, quin valor té l'estadístic de Durbin–Watson i què indica?
+    opcions:
+      - |-
+        $3{,}2$: autocorrelació positiva.
+      - |-
+        $0{,}8$: autocorrelació positiva.
+      - |-
+        $1{,}2$: absència d'autocorrelació.
+      - |-
+        $0{,}8$: autocorrelació negativa.
+    correcta: B
+    explicacio: |-
+      \[ DW\approx2(1-0{,}6)=0{,}8. \]
+
+      Valors propers a 2 indiquen absència d'autocorrelació de primer ordre; per sota, autocorrelació positiva, i per sobre, negativa. 3,2 correspondria a $\hat r=-0{,}6$, i 1,2 és $2\cdot0{,}6$.
+    referencia: |-
+      Autocorrelació, heteroscedasticitat i multicol·linealitat
+    revisio: revisada
+
+  - id: E25-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Biaix per variable omesa
+    enunciat: |-
+      El model correcte és $Y=80X_1+50X_2+\varepsilon$, amb errors exògens, i en la població $X_2=0{,}4X_1+u$, amb $u$ no correlacionat amb $X_1$. Si s'omet $X_2$, cap a quin valor tendeix el coeficient de $X_1$?
+    opcions:
+      - |-
+        100.
+      - |-
+        80.
+      - |-
+        130.
+      - |-
+        60.
+    correcta: A
+    explicacio: |-
+      El coeficient de la regressió curta recull també la part de $X_2$ associada a $X_1$:
+
+      \[ 80+50\cdot0{,}4=100. \]
+
+      80 suposaria que l'omissió no esbiaixa, 130 suma els dos coeficients, i 60 resta el biaix en lloc de sumar-lo.
+    referencia: |-
+      Especificació, canvi estructural i test de Chow
+    revisio: revisada
+
+  - id: E25-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interval de predicció individual
+    enunciat: |-
+      L'error estàndard residual és 10, i l'error estàndard de la resposta mitjana estimada en un punt és 3. Amb un quantil de $2{,}00$, quina és la semiamplada aproximada de l'interval de predicció d'una nova observació en aquell punt?
+    opcions:
+      - |-
+        6,0.
+      - |-
+        26,0.
+      - |-
+        20,9.
+      - |-
+        20,0.
+    correcta: C
+    explicacio: |-
+      La variància de l'error de predicció suma la de la mitjana estimada i la de la nova observació:
+
+      \[ 2\sqrt{10^2+3^2}=2\sqrt{109}\approx20{,}9. \]
+
+      6,0 és l'interval de la resposta mitjana, 26,0 suma els errors estàndard en lloc de les variàncies, i 20,0 ignora la incertesa dels coeficients.
+    referencia: |-
+      Restriccions, predicció i proves d'associació
+    revisio: revisada
+
+  - id: E25-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tau de Kendall
+    enunciat: |-
+      Cinc elements tenen rangs 1, 2, 3, 4 i 5 segons una variable, i 2, 1, 4, 3 i 5 segons una altra. Quina és la tau de Kendall?
+    opcions:
+      - |-
+        $0{,}8$.
+      - |-
+        $0{,}2$.
+      - |-
+        1.
+      - |-
+        $0{,}6$.
+    correcta: D
+    explicacio: |-
+      De les 10 parelles, només dues són discordants: (1,2) i (3,4). Les altres 8 són concordants:
+
+      \[ \tau=\frac{8-2}{10}=0{,}6. \]
+
+      0,8 és la correlació de Spearman de les mateixes dades, i 0,2 és la proporció de parelles discordants.
+    referencia: |-
+      Restriccions, predicció i proves d'associació
+    revisio: revisada
+
+  - id: E25-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Khi-quadrat d'independència
+    enunciat: |-
+      Una taula $2\times2$ té freqüències observades 30 i 20 a la primera fila, i 20 i 30 a la segona. Quin és l'estadístic khi-quadrat d'independència (sense correcció de continuïtat), i què es conclou al 5% ($\chi^2_{0{,}95,1}=3{,}84$)?
+    opcions:
+      - |-
+        $\chi^2=1$: no es rebutja la independència.
+      - |-
+        $\chi^2=4$: es rebutja la independència.
+      - |-
+        $\chi^2=4$: no es rebutja la independència.
+      - |-
+        $\chi^2=20$: es rebutja la independència.
+    correcta: B
+    explicacio: |-
+      Totes les freqüències esperades són $50\cdot50/100=25$, i cada cel·la aporta $(\pm5)^2/25=1$:
+
+      \[ \chi^2=1+1+1+1=4>3{,}84. \]
+
+      Es rebutja la independència. 1 és l'aportació d'una sola cel·la, i 20 suma les diferències absolutes.
+    referencia: |-
+      Restriccions, predicció i proves d'associació
+    revisio: revisada
+
+  - id: E25-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Canvi estructural amb variable indicadora
+    enunciat: |-
+      Un model estimat és $\widehat{\text{salari}}=1.000+50\,\text{exp}+200D+30\,D\cdot\text{exp}$, on $D=1$ després d'una reforma. Per a 10 anys d'experiència, quina diferència de salari predit hi ha entre després i abans de la reforma?
+    opcions:
+      - |-
+        200.
+      - |-
+        230.
+      - |-
+        500.
+      - |-
+        800.
+    correcta: C
+    explicacio: |-
+      La diferència és $200+30\cdot10=500$: canvien tant el terme independent com el pendent, que passa de 50 a 80.
+
+      200 només té en compte el canvi de terme independent, 230 suma el coeficient de la interacció sense multiplicar-lo, i 800 és l'efecte de l'experiència després de la reforma ($80\cdot10$).
+    referencia: |-
+      Especificació, canvi estructural i test de Chow
+    revisio: revisada
+
+  - id: E25-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Correlació entre regressors i error estàndard
+    enunciat: |-
+      Un model té dos regressors amb correlació $0{,}9$. Respecte del cas de regressors no correlacionats, per quin factor aproximat es multiplica l'error estàndard de cada coeficient?
+    opcions:
+      - |-
+        $2{,}29$.
+      - |-
+        $5{,}26$.
+      - |-
+        $1{,}11$.
+      - |-
+        10.
+    correcta: A
+    explicacio: |-
+      Amb dos regressors, $R_j^2=0{,}9^2=0{,}81$ i
+
+      \[ VIF=\frac{1}{1-0{,}81}\approx5{,}26. \]
+
+      El VIF multiplica la variància; l'error estàndard es multiplica per $\sqrt{5{,}26}\approx2{,}29$. 1,11 és $1/0{,}9$, i 10 és $1/(1-0{,}9)$, que no eleva la correlació al quadrat.
+    referencia: |-
+      Autocorrelació, heteroscedasticitat i multicol·linealitat
+    revisio: revisada
+
+  - id: E25-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efecte marginal amb terme quadràtic
+    enunciat: |-
+      El model estimat és $\widehat{\text{salari}}=1.000+60\,\text{exp}-1{,}5\,\text{exp}^2$. Quin és l'increment aproximat del salari predit per un any més d'experiència quan $\text{exp}=10$?
+    opcions:
+      - |-
+        60.
+      - |-
+        45.
+      - |-
+        15.
+      - |-
+        30.
+    correcta: D
+    explicacio: |-
+      L'efecte marginal és la derivada:
+
+      \[ 60-2\cdot1{,}5\cdot10=30. \]
+
+      60 ignora el terme quadràtic, 45 oblida el factor 2 de la derivada, i 15 multiplica per 3 en lloc de per 2. L'efecte es va reduint i s'anul·la als 20 anys.
+    referencia: |-
+      Especificació, canvi estructural i test de Chow
+    revisio: revisada
+
+  - id: E25-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Contrast amb un valor diferent de zero
+    enunciat: |-
+      Una elasticitat estimada és $1{,}3$ amb error estàndard $0{,}12$. Quin és l'estadístic t per contrastar que l'elasticitat és igual a 1?
+    opcions:
+      - |-
+        $10{,}83$.
+      - |-
+        $2{,}50$.
+      - |-
+        $8{,}33$.
+      - |-
+        $0{,}30$.
+    correcta: B
+    explicacio: |-
+      \[ t=\frac{1{,}3-1}{0{,}12}=2{,}5. \]
+
+      10,83 contrasta el valor 0 en lloc d'1, 8,33 és $1/0{,}12$, i 0,30 és la diferència sense dividir per l'error estàndard.
+    referencia: |-
+      Mínims quadrats, ajust i inferència t i F
+    revisio: revisada

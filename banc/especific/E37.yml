@@ -27,7 +27,7 @@ preguntes:
     correcta: B
     explicacio: |-
       L'índex d'igualtat de gènere combina les dimensions de treball, diners, coneixement, temps, poder i salut. És un indicador compost: la puntuació no és el percentatge de dones que no pateixen discriminació.
-    revisio: pendent
+    revisio: revisada
 
   - id: E37-002
     tipus: teorica
@@ -51,7 +51,7 @@ preguntes:
     correcta: D
     explicacio: |-
       L'IST resumeix diverses característiques socioeconòmiques del territori amb referència Catalunya = 100. Un valor de 120 indica una situació relativa més favorable segons l'índex. No equival a una renda un 20% superior ni descriu individualment tots els residents.
-    revisio: pendent
+    revisio: revisada
 
   - id: E37-003
     tipus: teorica
@@ -75,11 +75,11 @@ preguntes:
     correcta: B
     explicacio: |-
       L'EPF estudia la quantitat i la distribució de la despesa de consum de les llars, incloent determinats consums no monetaris. L'IPC mesura l'evolució dels preus. Són fenòmens relacionats, però diferents.
-    revisio: pendent
+    revisio: revisada
 
   - id: E37-004
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Protecció social
@@ -99,7 +99,7 @@ preguntes:
     correcta: D
     explicacio: |-
       La protecció social inclou prestacions monetàries i en espècie davant de riscos o necessitats com malaltia, discapacitat, vellesa, atur o exclusió social. És més àmplia que els serveis socials i inclou les pensions.
-    revisio: pendent
+    revisio: revisada
 
   - id: E37-005
     tipus: teorica
@@ -123,7 +123,7 @@ preguntes:
     correcta: C
     explicacio: |-
       Els registres descriuen principalment sol·licituds, reconeixements i atencions gestionades administrativament. No totes les necessitats generen un expedient o un reconeixement. Tampoc el nombre de prestacions equival necessàriament al de persones.
-    revisio: pendent
+    revisio: revisada
 
   - id: E37-006
     tipus: practica
@@ -155,11 +155,11 @@ preguntes:
       \[ y^{\mathrm{eq}}=\frac{36.000}{1,8}=20.000\text{ euros}, \]
 
       i s'assigna a cadascun dels tres membres. Dividir entre tres persones (12.000 euros) ignora les economies d'escala; 18.000 euros resultaria de ponderar l'infant amb 0,5, i 24.000 euros, d'ignorar-lo.
-    revisio: pendent
+    revisio: revisada
 
   - id: E37-007
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Temps social
@@ -183,7 +183,7 @@ preguntes:
       \[ \text{Temps social} =0,40\cdot5 =2\text{ hores per persona}. \]
 
       Les cinc hores corresponen només a les persones participants.
-    revisio: pendent
+    revisio: revisada
 
   - id: E37-008
     tipus: practica
@@ -207,11 +207,11 @@ preguntes:
     correcta: C
     explicacio: |-
       Una persona pot rebre diverses prestacions. Per això, les 1.200 prestacions poden correspondre a 1.000 beneficiaris sense que hi hagi errors de duplicació. No es pot calcular la cobertura de les necessitats sense conèixer la població que necessita suport.
-    revisio: pendent
+    revisio: revisada
 
   - id: E37-009
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Components de l'AROPE
@@ -231,7 +231,7 @@ preguntes:
     correcta: A
     explicacio: |-
       L'AROPE considera les persones que compleixen almenys una de les condicions. És la unió dels tres grups, no la suma directa dels percentatges. Cal tenir en compte els solapaments per no comptar una persona més d'una vegada.
-    revisio: pendent
+    revisio: revisada
 
   - id: E37-010
     tipus: practica
@@ -255,4 +255,998 @@ preguntes:
     correcta: A
     explicacio: |-
       Les places mesuren capacitat, mentre que les persones diferents ateses mesuren usuaris durant un període. Una plaça pot ser utilitzada successivament per diverses persones al llarg de l'any. El quocient entre usuaris anuals i places no és una taxa d'ocupació simultània.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E37-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Benestar i renda
+    enunciat: |-
+      Quina afirmació sobre el benestar és correcta?
+    opcions:
+      - |-
+        Equival a la renda disponible de la llar, ajustada per preus.
+      - |-
+        Només inclou les valoracions subjectives de satisfacció vital.
+      - |-
+        Es mesura exclusivament amb el PIB per habitant del territori.
+      - |-
+        Inclou dimensions objectives i subjectives, no només la renda.
+    correcta: D
+    explicacio: |-
+      El benestar és més ampli que la renda: inclou dimensions objectives, com disposar d'un habitatge adequat, i subjectives, com la satisfacció amb la pròpia vida. No es redueix a la renda ni al PIB, ni només a valoracions subjectives.
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Llindar de risc de pobresa
+    enunciat: |-
+      Quin llindar utilitza habitualment la taxa de risc de pobresa?
+    opcions:
+      - |-
+        El 50% de la mitjana de la renda per persona.
+      - |-
+        El 60% de la mediana de la renda disponible equivalent.
+      - |-
+        El 60% de la mitjana de la renda bruta de la llar.
+      - |-
+        El 40% de la mediana de la renda per persona.
+    correcta: B
+    explicacio: |-
+      La taxa de risc de pobresa utilitza habitualment un llindar del 60% de la mediana de la renda disponible equivalent, que ajusta els recursos segons la dimensió i la composició de la llar. No es basa en la mitjana, la renda bruta ni la renda per persona.
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Escala de l'OCDE modificada
+    enunciat: |-
+      Quins pesos assigna l'escala de l'OCDE modificada al primer adult, a cada persona addicional de 14 anys o més i a cada menor de 14 anys?
+    opcions:
+      - |-
+        1; 0,5 i 0,3.
+      - |-
+        1; 0,7 i 0,5.
+      - |-
+        1; 1 i 0,5.
+      - |-
+        1; 0,5 i 0,5.
+    correcta: A
+    explicacio: |-
+      L'escala de l'OCDE modificada assigna 1 al primer adult, 0,5 a cada persona addicional de 14 anys o més i 0,3 a cada menor de 14 anys. Els pesos 1; 0,7 i 0,5 corresponen a l'escala de l'OCDE antiga.
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Temps social
+    enunciat: |-
+      En una enquesta d'usos del temps, què és el temps social d'una activitat?
+    opcions:
+      - |-
+        La durada mitjana entre les persones que fan l'activitat.
+      - |-
+        El percentatge de la població que fa l'activitat en un dia.
+      - |-
+        La durada mitjana de tota la població, també qui no la fa.
+      - |-
+        El temps total acumulat per tota la població en un any.
+    correcta: C
+    explicacio: |-
+      El temps social és la durada mitjana de tota la població, incloent qui no fa l'activitat. La durada entre qui la fa és el temps mitjà dels participants, i el percentatge que la fa és la participació.
+    referencia: |-
+      Pressupostos familiars, IPC i usos del temps
+    revisio: revisada
+
+  - id: E37-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Protecció social i serveis socials
+    enunciat: |-
+      Quina relació hi ha entre protecció social i serveis socials?
+    opcions:
+      - |-
+        Són dos noms del mateix conjunt de prestacions públiques.
+      - |-
+        La protecció social és més àmplia: inclou pensions i sanitat.
+      - |-
+        Els serveis socials són més amplis i inclouen la protecció social.
+      - |-
+        La protecció social exclou les prestacions en espècie.
+    correcta: B
+    explicacio: |-
+      La protecció social és un concepte més ampli que els serveis socials: també inclou àmbits com les pensions, la sanitat i la protecció per desocupació. Comprèn prestacions monetàries i en espècie.
+    referencia: |-
+      Protecció social i serveis socials
+    revisio: revisada
+
+  - id: E37-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Condicions de l'AROPE
+    enunciat: |-
+      Quines condicions considera l'indicador AROPE?
+    opcions:
+      - |-
+        Risc de pobresa, privació material i social severa i treball molt baix a la llar.
+      - |-
+        Risc de pobresa, atur de llarga durada a la llar i privació severa d'habitatge.
+      - |-
+        Pobresa severa, nivell d'estudis baix i intensitat de treball baixa a la llar.
+      - |-
+        Risc de pobresa, privació material i social severa i mala salut percebuda.
+    correcta: A
+    explicacio: |-
+      L'AROPE considera les persones en risc de pobresa, amb privació material i social severa o que viuen en una llar amb intensitat de treball molt baixa. N'hi ha prou de complir-ne almenys una; l'atur de llarga durada, els estudis o la salut no en formen part.
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Gini i S80/S20
+    enunciat: |-
+      Quina diferència hi ha entre l'índex de Gini i la ràtio S80/S20?
+    opcions:
+      - |-
+        El Gini se centra en els extrems i la S80/S20, en tota la distribució.
+      - |-
+        La S80/S20 no depèn de l'escala d'equivalència utilitzada.
+      - |-
+        El Gini és sensible a tota la distribució; la S80/S20, als extrems.
+      - |-
+        Tots dos valen 0 quan la desigualtat és màxima.
+    correcta: C
+    explicacio: |-
+      Són complementaris: el Gini és sensible a tota la distribució i la S80/S20 se centra en els extrems (el quintil superior i l'inferior). Tots dos depenen de la definició de renda i de l'escala d'equivalència, i el Gini val 0 amb igualtat perfecta.
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Revisió de l'IIG
+    enunciat: |-
+      Què implica la revisió metodològica de 2025 de l'índex d'igualtat de gènere?
+    opcions:
+      - |-
+        Que l'escala de l'índex passa a anar de 0 a 1.
+      - |-
+        Que s'eliminen les dimensions de temps i de poder.
+      - |-
+        Que els resultats anteriors són directament comparables.
+      - |-
+        Un trencament: cal comparar amb metodologia compatible.
+    correcta: D
+    explicacio: |-
+      La revisió de 2025 utilitza 27 indicadors i 13 subdimensions i introdueix un trencament respecte de la metodologia anterior: les comparacions temporals s'han de fer amb resultats calculats amb una metodologia compatible. L'escala continua anant de 0 a 100 i manté les sis dimensions.
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Construcció de l'IST
+    enunciat: |-
+      Quina tècnica utilitza l'índex socioeconòmic territorial d'Idescat per sintetitzar els seus indicadors?
+    opcions:
+      - |-
+        Una mitjana aritmètica simple dels indicadors.
+      - |-
+        L'anàlisi de components principals.
+      - |-
+        Una regressió de la renda sobre els indicadors.
+      - |-
+        L'anàlisi de conglomerats jeràrquica.
+    correcta: B
+    explicacio: |-
+      L'IST integra sis indicadors d'origen administratiu i utilitza l'anàlisi de components principals per sintetitzar-los. S'expressa amb referència Catalunya = 100.
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Despesa de consum a l'EPF
+    enunciat: |-
+      Quin d'aquests elements s'inclou en la despesa de consum de l'Enquesta de pressupostos familiars?
+    opcions:
+      - |-
+        Els impostos directes sobre la renda.
+      - |-
+        L'estalvi dipositat en comptes bancaris.
+      - |-
+        El lloguer imputat de l'habitatge propi.
+      - |-
+        La compra de títols financers.
+    correcta: C
+    explicacio: |-
+      El consum no es limita als pagaments efectuats: pot incloure autoconsum, salari en espècie o lloguer imputat de l'habitatge propi o cedit, que valora el servei d'habitatge consumit. Els impostos, l'estalvi i els actius financers no són despesa de consum.
+    referencia: |-
+      Pressupostos familiars, IPC i usos del temps
+    revisio: revisada
+
+  - id: E37-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Abast de l'IPC
+    enunciat: |-
+      Quina afirmació sobre l'IPC és correcta?
+    opcions:
+      - |-
+        Mesura l'evolució temporal dels preus, no el nivell entre territoris.
+      - |-
+        És una mitjana simple de les variacions de tots els productes.
+      - |-
+        Permet comparar directament el nivell de preus entre comunitats.
+      - |-
+        Mesura la despesa total de consum de les llars residents.
+    correcta: A
+    explicacio: |-
+      L'IPC mesura l'evolució temporal dels preus d'una cistella amb ponderacions segons la importància dels consums: no és una mitjana simple ni compara directament el nivell de preus entre territoris. La despesa de consum l'estudia l'EPF.
+    referencia: |-
+      Pressupostos familiars, IPC i usos del temps
+    revisio: revisada
+
+  - id: E37-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Variació acumulada de l'IPC
+    enunciat: |-
+      Respecte de quin període es calcula la variació acumulada de l'IPC?
+    opcions:
+      - |-
+        Respecte del mes anterior.
+      - |-
+        Respecte del mateix mes de l'any anterior.
+      - |-
+        Respecte del gener de l'any en curs.
+      - |-
+        Respecte del desembre de l'any anterior.
+    correcta: D
+    explicacio: |-
+      La variació acumulada es calcula respecte del desembre de l'any anterior. La mensual es calcula respecte del mes anterior, i la interanual, respecte del mateix mes de l'any anterior.
+    referencia: |-
+      Pressupostos familiars, IPC i usos del temps
+    revisio: revisada
+
+  - id: E37-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Funcions del SEEPROS
+    enunciat: |-
+      Quina de les funcions següents forma part de la classificació de prestacions del SEEPROS (ESSPROS)?
+    opcions:
+      - |-
+        Educació.
+      - |-
+        Habitatge.
+      - |-
+        Transport públic.
+      - |-
+        Cultura i lleure.
+    correcta: B
+    explicacio: |-
+      El SEEPROS classifica les prestacions en vuit funcions: malaltia i assistència sanitària, discapacitat, vellesa, supervivència, família i fills, atur, habitatge i exclusió social no classificada en altres funcions. L'educació, el transport i la cultura no en formen part.
+    referencia: |-
+      Protecció social i serveis socials
+    revisio: revisada
+
+  - id: E37-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Grau de discapacitat del 33%
+    enunciat: |-
+      Quina afirmació sobre el grau de discapacitat del 33% és correcta?
+    opcions:
+      - |-
+        Identifica totes les persones amb limitacions funcionals.
+      - |-
+        És el llindar que dona accés a la dependència de grau I.
+      - |-
+        És rellevant per al reconeixement, però no cobreix tota limitació.
+      - |-
+        És el criteri de les enquestes per a la discapacitat declarada.
+    correcta: C
+    explicacio: |-
+      El llindar del 33% és rellevant per al reconeixement previst en la legislació, però no identifica totes les persones amb limitacions o necessitats de suport. La dependència es valora amb un procediment propi, i les enquestes mesuren discapacitat declarada o limitacions funcionals.
+    referencia: |-
+      Discapacitat, dependència, gent gran i infància
+    revisio: revisada
+
+  - id: E37-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Graus de dependència
+    enunciat: |-
+      Segons la Llei 39/2006, quina correspondència entre graus i denominacions de la dependència és correcta?
+    opcions:
+      - |-
+        Grau I, moderada; grau II, severa; grau III, gran dependència.
+      - |-
+        Grau I, lleu; grau II, moderada; grau III, severa.
+      - |-
+        Grau I, gran dependència; grau II, severa; grau III, moderada.
+      - |-
+        Grau I, moderada; grau II, gran dependència; grau III, total.
+    correcta: A
+    explicacio: |-
+      La Llei 39/2006 distingeix el grau I (dependència moderada), el grau II (dependència severa) i el grau III (gran dependència). L'ordre creix amb la necessitat de suport, i no hi ha cap grau «lleu» ni «total».
+    referencia: |-
+      Discapacitat, dependència, gent gran i infància
+    revisio: revisada
+
+  - id: E37-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sol·licituds pendents
+    enunciat: |-
+      Per què una reducció de les sol·licituds de dependència pendents no implica necessàriament més atenció?
+    opcions:
+      - |-
+        Perquè les sol·licituds pendents no consten al registre.
+      - |-
+        Perquè el PIA s'elabora abans de presentar la sol·licitud.
+      - |-
+        Perquè l'estoc pendent sempre creix amb l'envelliment.
+      - |-
+        Perquè també baixa per desistiments o defuncions.
+    correcta: D
+    explicacio: |-
+      Una reducció de sol·licituds pendents pot tenir causes diferents: resolucions, desistiments o defuncions. Cal examinar els fluxos, no només l'estoc final. El PIA concreta l'atenció després del reconeixement del grau.
+    referencia: |-
+      Discapacitat, dependència, gent gran i infància
+    revisio: revisada
+
+  - id: E37-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Discapacitat i dependència
+    enunciat: |-
+      Quina relació hi ha entre discapacitat i dependència?
+    opcions:
+      - |-
+        Són sinònims en la Llei 39/2006 i en el RDL 1/2013.
+      - |-
+        Són conceptes diferents, encara que puguin coincidir.
+      - |-
+        Tota persona amb discapacitat reconeguda és dependent.
+      - |-
+        La dependència és el grau màxim de discapacitat.
+    correcta: B
+    explicacio: |-
+      Discapacitat i dependència són conceptes diferents, encara que puguin coincidir en una persona i hi hagi equivalències de reconeixement previstes legalment. La dependència és una necessitat permanent de suports per a les activitats de la vida diària, i té graus propis.
+    referencia: |-
+      Discapacitat, dependència, gent gran i infància
+    revisio: revisada
+
+  - id: E37-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Titularitat i finançament
+    enunciat: |-
+      En l'estadística econòmica de centres i entitats de serveis socials, quina precaució és adequada?
+    opcions:
+      - |-
+        Classificar com a públic tot centre amb finançament públic.
+      - |-
+        Sumar les transferències i la despesa final que financen.
+      - |-
+        Separar titular, prestador i finançador, sense duplicar.
+      - |-
+        Comptar cada professional com un lloc a jornada completa.
+    correcta: C
+    explicacio: |-
+      Un centre privat pot rebre finançament públic: cal separar qui presta el servei, qui n'és titular i qui el finança, i evitar duplicar una transferència i la despesa final que finança. Dos professionals a mitja jornada equivalen a un lloc a temps complet.
+    referencia: |-
+      Protecció social i serveis socials
+    revisio: revisada
+
+  - id: E37-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      AROPE infantil
+    enunciat: |-
+      Com es calcula la taxa AROPE infantil?
+    opcions:
+      - |-
+        Per a la població de 0 a 17 anys, segons la seva llar.
+      - |-
+        Amb els ingressos propis de la població menor de 18 anys.
+      - |-
+        Per a la població de 0 a 14 anys, amb la renda per càpita.
+      - |-
+        Només per a les llars monoparentals amb infants a càrrec.
+    correcta: A
+    explicacio: |-
+      La pobresa infantil s'atribueix als infants segons els recursos de la seva llar, no amb ingressos propis. La taxa AROPE infantil es calcula per a la població de 0 a 17 anys a partir de la situació de les llars on viuen.
+    referencia: |-
+      Discapacitat, dependència, gent gran i infància
+    revisio: revisada
+
+  - id: E37-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Persones sense llar
+    enunciat: |-
+      Per què les persones sense llar requereixen operacions estadístiques específiques?
+    opcions:
+      - |-
+        Perquè l'ECV les inclou amb un factor d'elevació propi.
+      - |-
+        Perquè el padró les registra en establiments col·lectius.
+      - |-
+        Perquè un recompte nocturn ja cobreix totes les situacions.
+      - |-
+        Perquè queden fora de les enquestes de llars.
+    correcta: D
+    explicacio: |-
+      Les persones sense llar queden fora de les enquestes de llars, com l'ECV. Per això calen operacions específiques, com l'enquesta de l'INE a persones sense llar que utilitzen centres assistencials, i recomptes nocturns locals; cada mètode cobreix situacions diferents.
+    referencia: |-
+      Discapacitat, dependència, gent gran i infància
+    revisio: revisada
+
+  - id: E37-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Variació de l'IPC
+    enunciat: |-
+      L'IPC passa de 120 a 123 entre dos períodes. Quina és la variació?
+    opcions:
+      - |-
+        3%.
+      - |-
+        $2{,}4\%$.
+      - |-
+        $2{,}5\%$.
+      - |-
+        $3{,}5\%$.
+    correcta: C
+    explicacio: |-
+      \[ v=\left(\frac{123}{120}-1\right)\cdot100=2{,}5\%. \]
+
+      3% és la diferència en punts, no en percentatge, i $2{,}4\%$ divideix per l'índex final.
+    referencia: |-
+      Pressupostos familiars, IPC i usos del temps
+    revisio: revisada
+
+  - id: E37-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Temps social
+    enunciat: |-
+      El 25% de la població fa una activitat i hi dedica dues hores de mitjana entre els participants. Quin és el temps social?
+    opcions:
+      - |-
+        30 minuts.
+      - |-
+        2 hores.
+      - |-
+        8 hores.
+      - |-
+        1 hora i mitja.
+    correcta: A
+    explicacio: |-
+      El temps social inclou tota la població: $0{,}25\cdot2=0{,}5$ hores, és a dir, 30 minuts. Dues hores és el temps mitjà dels participants, i 8 hores divideix en lloc de multiplicar.
+    referencia: |-
+      Pressupostos familiars, IPC i usos del temps
+    revisio: revisada
+
+  - id: E37-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Unitats de consum
+    enunciat: |-
+      Una llar té dos adults, un jove de 15 anys i un infant de 5 anys. Quantes unitats de consum té amb l'escala de l'OCDE modificada?
+    opcions:
+      - |-
+        $2{,}1$.
+      - |-
+        4.
+      - |-
+        $2{,}5$.
+      - |-
+        $2{,}3$.
+    correcta: D
+    explicacio: |-
+      \[ 1+0{,}5+0{,}5+0{,}3=2{,}3. \]
+
+      El jove de 15 anys compta 0,5 (14 anys o més). $2{,}1$ el compta com a infant, $2{,}5$ dona 0,5 a l'infant, i 4 és el nombre de membres.
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ràtio S80/S20
+    enunciat: |-
+      El 20% de la població amb més renda acumula el 38% de la renda equivalent total, i el 20% amb menys renda, el $7{,}6\%$. Quina és la ràtio S80/S20?
+    opcions:
+      - |-
+        4.
+      - |-
+        5.
+      - |-
+        $0{,}2$.
+      - |-
+        $30{,}4$.
+    correcta: B
+    explicacio: |-
+      \[ S80/S20=\frac{38}{7{,}6}=5. \]
+
+      El 20% més ric disposa de cinc vegades la renda del 20% més pobre. $0{,}2$ inverteix el quocient, $30{,}4$ resta els percentatges, i 4 divideix 80 entre 20.
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Renda equivalent d'una llar monoparental
+    enunciat: |-
+      Una llar formada per un adult i dos infants de 3 i 9 anys té una renda disponible de 24.000 euros. Quina renda equivalent s'assigna a cada membre amb l'escala de l'OCDE modificada?
+    opcions:
+      - |-
+        15.000 euros.
+      - |-
+        8.000 euros.
+      - |-
+        12.000 euros.
+      - |-
+        13.856 euros.
+    correcta: A
+    explicacio: |-
+      Les unitats de consum són $1+0{,}3+0{,}3=1{,}6$, i $24.000/1{,}6=15.000$ euros.
+
+      8.000 divideix entre els membres, 12.000 dona 0,5 a cada infant, i 13.856 aplica l'escala de l'arrel quadrada ($\sqrt3$).
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Variació acumulada i interanual
+    enunciat: |-
+      L'IPC val 118,0 el juny de 2025, 120,0 el desembre de 2025 i 122,4 el juny de 2026. Quina és la variació acumulada el juny de 2026?
+    opcions:
+      - |-
+        $3{,}7\%$.
+      - |-
+        $1{,}7\%$.
+      - |-
+        $2{,}0\%$.
+      - |-
+        $2{,}4\%$.
+    correcta: C
+    explicacio: |-
+      La variació acumulada es calcula respecte del desembre anterior: $(122{,}4/120-1)\cdot100=2\%$.
+
+      $3{,}7\%$ és la variació interanual (respecte del juny de 2025), $1{,}7\%$ compara desembre amb juny de 2025, i $2{,}4$ és la diferència en punts.
+    referencia: |-
+      Pressupostos familiars, IPC i usos del temps
+    revisio: revisada
+
+  - id: E37-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Variació real dels ingressos
+    enunciat: |-
+      Els ingressos d'una llar augmenten un 2% i els preus, un 4%. Quina és la variació real dels ingressos?
+    opcions:
+      - |-
+        $-2{,}00\%$.
+      - |-
+        $-1{,}96\%$.
+      - |-
+        $-6{,}00\%$.
+      - |-
+        $-1{,}92\%$.
+    correcta: D
+    explicacio: |-
+      \[ \left(\frac{1{,}02}{1{,}04}-1\right)\cdot100\approx-1{,}92\%. \]
+
+      $-2\%$ és l'aproximació per diferència, $-1{,}96\%$ inverteix el quocient ($1-1{,}04/1{,}02$), i $-6\%$ suma les dues variacions.
+    referencia: |-
+      Pressupostos familiars, IPC i usos del temps
+    revisio: revisada
+
+  - id: E37-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Despesa per llar i per persona
+    enunciat: |-
+      Una llar de quatre persones gasta 40.000 euros l'any i una llar unipersonal, 16.000. Quina afirmació és correcta?
+    opcions:
+      - |-
+        La llar de quatre gasta més per persona.
+      - |-
+        La llar unipersonal gasta més per persona.
+      - |-
+        Totes dues gasten el mateix per persona.
+      - |-
+        La llar de quatre gasta 2,5 vegades més per persona.
+    correcta: B
+    explicacio: |-
+      Per persona, la llar de quatre gasta $40.000/4=10.000$ euros i la unipersonal, 16.000. Una llar gran pot gastar més en total i menys per persona; el quocient 2,5 compara despeses totals.
+    referencia: |-
+      Pressupostos familiars, IPC i usos del temps
+    revisio: revisada
+
+  - id: E37-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Treball equivalent a temps complet
+    enunciat: |-
+      Una entitat de serveis socials té 10 professionals: 6 a jornada completa i 4 a mitja jornada. Quants llocs equivalents a temps complet representen?
+    opcions:
+      - |-
+        8.
+      - |-
+        10.
+      - |-
+        6.
+      - |-
+        2.
+    correcta: A
+    explicacio: |-
+      $6+4\cdot0{,}5=8$ llocs equivalents. 10 és el nombre de professionals, 6 omet les mitges jornades, i 2 només compta l'equivalent de les mitges jornades.
+    referencia: |-
+      Protecció social i serveis socials
+    revisio: revisada
+
+  - id: E37-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Despesa en percentatge del PIB
+    enunciat: |-
+      La despesa en protecció social és de 30.000 milions d'euros i el PIB, de 150.000 milions. Si l'any següent la despesa no canvia i el PIB cau un 5%, quin percentatge del PIB representa la despesa?
+    opcions:
+      - |-
+        $20{,}0\%$.
+      - |-
+        $19{,}0\%$.
+      - |-
+        $21{,}1\%$.
+      - |-
+        $25{,}0\%$.
+    correcta: C
+    explicacio: |-
+      \[ \frac{30.000}{150.000\cdot0{,}95}\cdot100\approx21{,}1\%. \]
+
+      Passa del 20% al 21,1% només per la caiguda del denominador, sense més cobertura. 19% aplica la caiguda al numerador, i 25% suma 5 punts.
+    referencia: |-
+      Protecció social i serveis socials
+    revisio: revisada
+
+  - id: E37-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Cobertura d'un servei
+    enunciat: |-
+      Un servei d'atenció domiciliària atén 1.200 persones de 80 anys i més en un territori amb 15.000 persones d'aquesta edat. Quina és la cobertura?
+    opcions:
+      - |-
+        $12{,}5\%$.
+      - |-
+        $0{,}8\%$.
+      - |-
+        $7{,}4\%$.
+      - |-
+        $8{,}0\%$.
+    correcta: D
+    explicacio: |-
+      La cobertura relaciona les persones ateses amb la població definida: $1.200/15.000\cdot100=8\%$. $12{,}5$ inverteix el quocient, $7{,}4\%$ suma les ateses al denominador, i $0{,}8\%$ desplaça la coma.
+    referencia: |-
+      Protecció social i serveis socials
+    revisio: revisada
+
+  - id: E37-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      AROPE amb solapaments
+    enunciat: |-
+      En un territori, el 18% de la població és en risc de pobresa, el 7% té privació material i social severa i el 6% viu en llars amb intensitat de treball molt baixa. Les interseccions de dues condicions són el 3% (pobresa i privació), el 2% (pobresa i treball) i l'1% (privació i treball), i el $0{,}5\%$ compleix les tres. Quina és la taxa AROPE?
+    opcions:
+      - |-
+        $31{,}0\%$.
+      - |-
+        $25{,}5\%$.
+      - |-
+        $25{,}0\%$.
+      - |-
+        $24{,}5\%$.
+    correcta: B
+    explicacio: |-
+      L'AROPE és la unió dels tres grups:
+
+      \[ 18+7+6-3-2-1+0{,}5=25{,}5\%. \]
+
+      31% suma sense restar solapaments, 25% oblida tornar a sumar el grup que compleix les tres condicions, i $24{,}5\%$ el resta en lloc de sumar-lo.
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Gini a partir de la corba de Lorenz
+    enunciat: |-
+      En una població, el 50% amb menys renda acumula el 20% de la renda. Si la corba de Lorenz és lineal entre els punts $(0;\ 0)$, $(0{,}5;\ 0{,}2)$ i $(1;\ 1)$, quin és l'índex de Gini?
+    opcions:
+      - |-
+        $0{,}30$.
+      - |-
+        $0{,}35$.
+      - |-
+        $0{,}70$.
+      - |-
+        $0{,}15$.
+    correcta: A
+    explicacio: |-
+      L'àrea sota la corba és $0{,}5\cdot0{,}1+0{,}5\cdot0{,}6=0{,}35$, i
+
+      \[ G=1-2\cdot0{,}35=0{,}30. \]
+
+      $0{,}35$ és l'àrea sota la corba, $0{,}15$ l'àrea entre la diagonal i la corba (sense doblar), i $0{,}70$ és el doble de l'àrea sota la corba.
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Risc de pobresa d'una llar
+    enunciat: |-
+      La mediana de la renda disponible equivalent és de 18.000 euros. Una llar de dos adults i dos infants de 5 i 9 anys té 24.000 euros de renda disponible. Amb l'escala de l'OCDE modificada, està en risc de pobresa?
+    opcions:
+      - |-
+        Sí: els 6.000 euros per persona són inferiors al llindar.
+      - |-
+        Sí: amb pesos 1; 0,7 i 0,5 queda per sota del llindar.
+      - |-
+        No: la renda equivalent supera el llindar de 10.800 euros.
+      - |-
+        Sí: la renda equivalent és inferior al 70% de la mediana.
+    correcta: C
+    explicacio: |-
+      El llindar és $0{,}6\cdot18.000=10.800$ euros. La llar té $1+0{,}5+0{,}3+0{,}3=2{,}1$ unitats de consum:
+
+      \[ y^{\mathrm{eq}}=\frac{24.000}{2{,}1}\approx11.429\text{ euros}, \]
+
+      per sobre del llindar. Dividir per persona (6.000) sobreestima la pobresa de les llars grans; els pesos 1; 0,7 i 0,5 són l'escala antiga, i el 70% no és el llindar habitual.
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Temps mitjà dels participants
+    enunciat: |-
+      Dones i homes són cadascun la meitat de la població. El 80% de les dones fa tasques domèstiques, amb 3 hores de mitjana entre les participants, i el 50% dels homes, amb 2 hores. Quin és el temps mitjà dels participants per al conjunt?
+    opcions:
+      - |-
+        $2{,}50$ hores.
+      - |-
+        $1{,}70$ hores.
+      - |-
+        $3{,}40$ hores.
+      - |-
+        $2{,}62$ hores.
+    correcta: D
+    explicacio: |-
+      El temps social és $0{,}5\cdot0{,}8\cdot3+0{,}5\cdot0{,}5\cdot2=1{,}7$ hores i la participació, $0{,}5\cdot0{,}8+0{,}5\cdot0{,}5=0{,}65$:
+
+      \[ \frac{1{,}7}{0{,}65}\approx2{,}62\text{ hores}. \]
+
+      $2{,}50$ fa la mitjana simple de 3 i 2, $1{,}70$ és el temps social, i $3{,}40$ suma els temps socials de cada sexe sense ponderar.
+    referencia: |-
+      Pressupostos familiars, IPC i usos del temps
+    revisio: revisada
+
+  - id: E37-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fluxos de sol·licituds pendents
+    enunciat: |-
+      A l'inici de l'any hi ha 5.000 sol·licituds de dependència pendents. Durant l'any entren 3.000 sol·licituds noves i se'n tanquen 4.000 per resolució, 300 per desistiment i 700 per defunció. Quantes en queden pendents?
+    opcions:
+      - |-
+        4.000.
+      - |-
+        3.000.
+      - |-
+        1.000.
+      - |-
+        3.700.
+    correcta: B
+    explicacio: |-
+      Pendents finals = inicials + entrades − sortides: $5.000+3.000=8.000$ i $8.000-4.000-300-700=3.000$.
+
+      La reducció de 2.000 pendents no s'explica només per resolucions: 1.000 sortides són desistiments i defuncions. 4.000 només resta les resolucions, 3.700 oblida les defuncions, i 1.000 ignora les entrades.
+    referencia: |-
+      Discapacitat, dependència, gent gran i infància
+    revisio: revisada
+
+  - id: E37-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Prestacions compatibles
+    enunciat: |-
+      Un sistema registra 800 persones amb servei d'atenció domiciliària i 500 amb teleassistència; 300 persones reben tots dos serveis. Quantes persones beneficiàries i quantes prestacions hi ha?
+    opcions:
+      - |-
+        1.300 persones i 1.300 prestacions.
+      - |-
+        1.000 persones i 1.000 prestacions.
+      - |-
+        1.000 persones i 1.300 prestacions.
+      - |-
+        1.300 persones i 1.600 prestacions.
+    correcta: C
+    explicacio: |-
+      Les prestacions són $800+500=1.300$, i les persones diferents, $1.300-300=1.000$. El nombre de prestacions pot superar el de beneficiaris quan una persona en rep més d'una de compatible; 1.600 torna a sumar les 300 persones.
+    referencia: |-
+      Discapacitat, dependència, gent gran i infància
+    revisio: revisada
+
+  - id: E37-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Variació d'un IPC ponderat
+    enunciat: |-
+      Un IPC simplificat té tres grups: aliments (ponderació $0{,}25$, variació $+8\%$), energia ($0{,}15$, $-10\%$) i resta ($0{,}60$, $+3\%$). Quina és la variació del conjunt?
+    opcions:
+      - |-
+        $2{,}3\%$.
+      - |-
+        $0{,}3\%$.
+      - |-
+        $3{,}8\%$.
+      - |-
+        $5{,}3\%$.
+    correcta: A
+    explicacio: |-
+      \[ 0{,}25\cdot8+0{,}15\cdot(-10)+0{,}60\cdot3=2{,}3\%. \]
+
+      $0{,}3\%$ és la mitjana simple sense ponderacions, $3{,}8\%$ omet l'energia, i $5{,}3\%$ en canvia el signe.
+    referencia: |-
+      Pressupostos familiars, IPC i usos del temps
+    revisio: revisada
+
+  - id: E37-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interpretació de l'IST
+    enunciat: |-
+      Dos barris tenen un índex socioeconòmic territorial de 120 i de 85 (Catalunya = 100). Quina conclusió és correcta?
+    opcions:
+      - |-
+        La renda mitjana del primer barri és un 35% superior a la del segon.
+      - |-
+        Cada resident del primer barri viu millor que qualsevol del segon.
+      - |-
+        Si el segon barri passa a 90, ha millorat en termes absoluts.
+      - |-
+        El primer té millor situació relativa, però no per força cada resident.
+    correcta: D
+    explicacio: |-
+      L'IST combina diverses característiques: no és una renda, i atribuir la situació mitjana a cada resident seria una fal·làcia ecològica. Com que la referència és Catalunya en cada any, una millora relativa no equival necessàriament a una millora absoluta.
+    referencia: |-
+      Benestar, índex d'igualtat de gènere i índex socioeconòmic
+    revisio: revisada
+
+  - id: E37-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Gent gran que viu sola
+    enunciat: |-
+      Una enquesta de llars indica que el 25% de les persones de 80 anys i més hi viuen soles. En el territori, el 10% d'aquesta població resideix en residències. Quin percentatge de tota la població de 80 anys i més viu sola?
+    opcions:
+      - |-
+        25%.
+      - |-
+        $22{,}5\%$.
+      - |-
+        $27{,}8\%$.
+      - |-
+        15%.
+    correcta: B
+    explicacio: |-
+      L'enquesta de llars deixa fora les persones que viuen en institucions: el 25% s'aplica al 90% restant, $0{,}25\cdot0{,}9=22{,}5\%$. $27{,}8\%$ divideix en lloc de multiplicar, i 15% resta punts. A més, viure sol no equival a sentir soledat no desitjada.
+    referencia: |-
+      Discapacitat, dependència, gent gran i infància
+    revisio: revisada

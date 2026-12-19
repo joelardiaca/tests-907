@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       El termini màxim per expedir el certificat de les condicions de reutilització de la informació pública és de 15 dies hàbils, no naturals, a comptar de la recepció de la sol·licitud en el registre electrònic de l'Administració pública.
     revisio: pendent
+
+  - id: G01-011
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Concepte de bon govern
+    origen: |-
+      test2024: tema 1, pregunta 1
+    enunciat: |-
+      Quina definició de bon govern recull l'article 2 de la Llei 19/2014 (LTC)?
+    opcions:
+      - |-
+        Les regles d'accés a la informació pública i de publicitat activa de l'Administració.
+      - |-
+        Les regles de qualitat i funcionament de l'Administració i l'ètica del seu personal.
+      - |-
+        Els mecanismes de participació ciutadana en la definició de les polítiques públiques.
+      - |-
+        El règim d'incompatibilitats i sancions aplicable exclusivament als alts càrrecs.
+    correcta: B
+    explicacio: |-
+      L'article 2 de la LTC defineix el bon govern com els principis, les obligacions i les regles sobre la qualitat dels serveis i el funcionament de l'Administració, i els principis ètics i les bones pràctiques dels alts càrrecs, els càrrecs directius i la resta de personal, amb la finalitat de garantir la màxima transparència, qualitat i equitat, amb retiment de comptes. L'accés a la informació és l'àmbit de la transparència; la participació ciutadana, el del govern obert, i les incompatibilitats són només una de les concrecions del bon govern.
+    referencia: |-
+      Art. 2 Llei 19/2014
+    revisio: revisada
+
+  - id: G01-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Estructura del títol V de la LTC
+    origen: |-
+      test2024: tema 1, pregunta 2
+    enunciat: |-
+      En quins tres capítols s'estructura el títol V de la LTC, dedicat al bon govern?
+    opcions:
+      - |-
+        Conducta dels alts càrrecs, bona administració i cartes de serveis.
+      - |-
+        Conducta dels alts càrrecs, avaluació dels serveis i qualitat normativa.
+      - |-
+        Incompatibilitats dels alts càrrecs, bona administració i qualitat normativa.
+      - |-
+        Conducta dels alts càrrecs, bona administració i qualitat normativa.
+    correcta: D
+    explicacio: |-
+      El títol V de la LTC té tres capítols: codi de conducta dels alts càrrecs; dret a una bona administració i a uns serveis públics de qualitat; i millora de la qualitat normativa. Les cartes de serveis i l'avaluació permanent dels serveis s'inclouen dins del capítol de bona administració, i el règim d'incompatibilitats no hi constitueix un capítol propi.
+    referencia: |-
+      Títol V Llei 19/2014
+    revisio: revisada
+
+  - id: G01-013
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Ètica pública
+    origen: |-
+      test2024: tema 1, pregunta 3
+    enunciat: |-
+      Amb quin dels conceptes següents està vinculada directament l'ètica pública?
+    opcions:
+      - |-
+        El bon govern.
+      - |-
+        La reutilització de dades.
+      - |-
+        L'administració digital.
+      - |-
+        La simplificació de tràmits.
+    correcta: A
+    explicacio: |-
+      L'ètica pública, l'aplicació d'un sistema de valors a l'actuació administrativa per evitar l'ús arbitrari del poder i reforçar la confiança ciutadana, forma part del bon govern, que inclou els principis ètics i les bones pràctiques del personal públic. La reutilització de dades, l'administració digital i la simplificació de tràmits són àmbits diferents.
+    referencia: |-
+      L'ètica pública
+    revisio: revisada
+
+  - id: G01-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Àmbit del Codi ètic del servei públic
+    origen: |-
+      test2024: tema 1, pregunta 4
+    enunciat: |-
+      A qui s'adreça el Codi ètic del servei públic de Catalunya?
+    opcions:
+      - |-
+        Només al personal funcionari de carrera de les administracions catalanes.
+      - |-
+        Al personal de les administracions i del seu sector públic, i a ningú més.
+      - |-
+        Al personal públic i al d'entitats privades que gestionen serveis públics per encàrrec.
+      - |-
+        A tot el sector públic i a qualsevol empresa privada, presti o no serveis públics.
+    correcta: C
+    explicacio: |-
+      El Codi ètic és un marc comú per a les persones que integren el servei públic: el personal de les administracions públiques i dels seus sectors públics, i també el de les organitzacions privades i entitats que fan efectius serveis públics per compte de les administracions. No es limita al personal funcionari ni al sector públic, però tampoc s'estén a empreses privades que no prestin serveis públics.
+    referencia: |-
+      Codi ètic del servei públic de Catalunya
+    revisio: revisada
+
+  - id: G01-015
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Reconeixement del dret a una bona administració
+    origen: |-
+      test2024: tema 1, pregunta 5
+    enunciat: |-
+      Quin és el reconeixement normatiu del dret a una bona administració?
+    opcions:
+      - |-
+        És una construcció doctrinal sense reconeixement en cap norma.
+      - |-
+        Només el reconeix la jurisprudència dels tribunals.
+      - |-
+        Només el reconeix la legislació catalana (EAC i LTC).
+      - |-
+        El reconeixen normes europees, estatutàries i legals.
+    correcta: D
+    explicacio: |-
+      El dret a una bona administració es reconeix a diversos nivells normatius: l'article 41 de la Carta dels drets fonamentals de la UE, l'article 30 de l'Estatut d'autonomia, l'article 58 de la LTC i els articles 22 i 23 de la Llei 26/2010. Per tant, no és només doctrinal ni jurisprudencial, ni exclusiu de la legislació catalana.
+    referencia: |-
+      Dret a una bona administració: reconeixement normatiu
+    revisio: revisada
+
+  - id: G01-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Obligats a tenir cartes de serveis
+    origen: |-
+      test2024: tema 1, pregunta 6
+    enunciat: |-
+      En l'Administració de la Generalitat, quin rang mínim han de tenir les unitats orgàniques obligades a disposar de cartes dels serveis finalistes que presten?
+    opcions:
+      - |-
+        Direcció general.
+      - |-
+        Subdirecció general.
+      - |-
+        Servei.
+      - |-
+        Secretaria general.
+    correcta: A
+    explicacio: |-
+      Les unitats orgàniques amb rang mínim de direcció general han de disposar de cartes dels serveis finalistes que presten. Les subdireccions generals i els serveis són unitats de rang inferior, i el criteri no és el de secretaria general.
+    referencia: |-
+      Art. 23 Llei 26/2010
+    revisio: revisada
+
+  - id: G01-017
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Valors inherents al servei públic
+    origen: |-
+      test2024: tema 1, pregunta 7
+    enunciat: |-
+      Quin dels enunciats següents no és un dels valors inherents al servei públic que recull el Codi ètic del servei públic de Catalunya?
+    opcions:
+      - |-
+        Centralitat de les persones.
+      - |-
+        Obertura i accessibilitat.
+      - |-
+        Obediència i disciplina jeràrquica.
+      - |-
+        Objectivitat i imparcialitat.
+    correcta: C
+    explicacio: |-
+      Els valors inherents al servei públic del Codi ètic són: responsabilitat envers el bé comú; centralitat de les persones; objectivitat i imparcialitat; professionalitat, eficàcia i eficiència; lideratge, innovació, col·laboració, participació i retiment de comptes; i obertura i accessibilitat. L'obediència jeràrquica no hi figura.
+    referencia: |-
+      Codi ètic del servei públic de Catalunya
+    revisio: revisada
+
+  - id: G01-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Relació amb els càrrecs polítics
+    origen: |-
+      test2024: tema 1, pregunta 8
+    enunciat: |-
+      Segons el Codi ètic del servei públic de Catalunya, quins valors han d'orientar la relació dels servidors públics amb els càrrecs polítics i el personal directiu?
+    opcions:
+      - |-
+        Lleialtat institucional, respecte competencial i neutralitat política.
+      - |-
+        Alineament amb les polítiques, assistència tècnica, imparcialitat i discreció.
+      - |-
+        Objectivitat, prevenció de conflictes d'interès i constància dels contactes.
+      - |-
+        Respecte, atenció, igualtat de tracte i orientació a les necessitats.
+    correcta: B
+    explicacio: |-
+      En la relació amb els càrrecs polítics i el personal directiu, el Codi demana alineament amb les polítiques públiques, assistència tècnica, professionalitat, imparcialitat i discreció. La lleialtat institucional i la neutralitat corresponen a les relacions dins i entre organitzacions; la prevenció de conflictes d'interès, a les relacions amb els grups d'interès, i el respecte i la igualtat de tracte, a la relació amb la ciutadania.
+    referencia: |-
+      Codi ètic del servei públic de Catalunya
+    revisio: revisada
+
+  - id: G01-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Principis del govern obert
+    origen: |-
+      test2024: tema 1, pregunta 9
+    enunciat: |-
+      Quin dels principis següents no figura entre els principis del govern obert de l'article 65 de la LTC?
+    opcions:
+      - |-
+        El diàleg permanent entre l'Administració i la ciutadania.
+      - |-
+        La millora continuada de la qualitat dels serveis.
+      - |-
+        El retiment de comptes i l'assumpció de responsabilitats.
+      - |-
+        La simplificació i la reducció de les càrregues normatives.
+    correcta: D
+    explicacio: |-
+      L'article 65 de la LTC inclou el diàleg permanent amb la ciutadania, la presa de decisions tenint en compte les seves preferències, la participació i col·laboració ciutadana, la transparència com a marc de referència, la millora continuada de la qualitat dels serveis, l'avaluació permanent i el retiment de comptes. La simplificació normativa és una concreció del bon govern (millora de la qualitat normativa), no un principi del govern obert.
+    referencia: |-
+      Art. 65 Llei 19/2014
+    revisio: revisada
+
+  - id: G01-020
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Principis de les dades obertes
+    origen: |-
+      test2024: tema 1, pregunta 10
+    enunciat: |-
+      Quin dels següents no és un dels sis principis de les dades obertes assumits per la Generalitat?
+    opcions:
+      - |-
+        Motivades i justificades.
+      - |-
+        Obertes per defecte.
+      - |-
+        Comparables i interoperables.
+      - |-
+        Actualitzades i comprensibles.
+    correcta: A
+    explicacio: |-
+      Els sis principis són: obertes per defecte; actualitzades i comprensibles; accessibles i fàcils d'utilitzar; comparables i interoperables; orientades a la millora de la governança i la participació; i orientades a la innovació i el desenvolupament inclusiu. La motivació no és un principi; el que cal justificar, segons el principi d'obertura per defecte, és mantenir les dades tancades.
+    referencia: |-
+      Concepte i principis de les dades obertes
+    revisio: revisada

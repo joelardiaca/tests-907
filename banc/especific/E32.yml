@@ -7,7 +7,7 @@ titol: |-
 preguntes:
   - id: E32-001
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Informació utilitzada pels efectes fixos
@@ -29,7 +29,7 @@ preguntes:
       L'estimador d'efectes fixos individuals utilitza la variació dins de cada persona. La transformació within resta les mitjanes individuals i elimina les diferències constants entre persones.
 
       Per tant, el pendent dels ingressos s'identifica a partir dels seus canvis intraindividuals.
-    revisio: pendent
+    revisio: revisada
 
   - id: E32-002
     tipus: teorica
@@ -59,7 +59,7 @@ preguntes:
       Això exclou una relació sistemàtica entre l'heterogeneïtat individual no observada i els regressors de qualsevol període.
 
       Els efectes fixos permeten aquesta relació. En tots dos casos, l'intercept individual bàsic es manté constant en el temps.
-    revisio: pendent
+    revisio: revisada
 
   - id: E32-003
     tipus: teorica
@@ -85,7 +85,7 @@ preguntes:
       Els indicadors temporals recullen desplaçaments comuns a totes les unitats en un període, com una baixada general de satisfacció durant una crisi.
 
       No controlen totes les circumstàncies particulars que canvien entre persones i períodes, ni eliminen necessàriament la dependència residual.
-    revisio: pendent
+    revisio: revisada
 
   - id: E32-004
     tipus: teorica
@@ -113,7 +113,7 @@ preguntes:
       Sota la hipòtesi nul·la i les condicions del contrast, els dos estimadors haurien de donar coeficients compatibles.
 
       Una discrepància significativa aporta evidència contra el model convencional d'efectes aleatoris, mantenint els supòsits que justifiquen la consistència dels efectes fixos. No demostra que aquests últims identifiquin efectes causals.
-    revisio: pendent
+    revisio: revisada
 
   - id: E32-005
     tipus: teorica
@@ -139,11 +139,11 @@ preguntes:
       Els errors estàndard agrupats permeten heteroscedasticitat i dependència residual entre observacions d'una mateixa persona.
 
       Modifiquen el càlcul de la incertesa, no els coeficients estimats. No resolen l'endogeneïtat ni l'atrició selectiva, i no permeten identificar variables sense variació intraindividual en un model d'efectes fixos.
-    revisio: pendent
+    revisio: revisada
 
   - id: E32-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Transformació intraindividual
@@ -173,7 +173,7 @@ preguntes:
       \[ 1-3=-2,\qquad 2-3=-1,\qquad 6-3=3. \]
 
       Les desviacions sumen zero, com correspon a la centració respecte de la mitjana.
-    revisio: pendent
+    revisio: revisada
 
   - id: E32-007
     tipus: practica
@@ -210,11 +210,11 @@ preguntes:
       \[ \hat\beta =\frac{\sum_i\Delta X_i\Delta Y_i} {\sum_i(\Delta X_i)^2} =\frac{2\cdot1+2\cdot1}{2^2+2^2} =\frac48 =0{,}5. \]
 
       La diferència estable de nivell entre A i B queda absorbida pels efectes individuals.
-    revisio: pendent
+    revisio: revisada
 
   - id: E32-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Nombre de coeficients amb indicadors
@@ -247,7 +247,7 @@ preguntes:
       \[ 1+1+3+2=7 \]
 
       coeficients. Ometre una referència de cada tipus evita les dependències lineals amb l'intercept.
-    revisio: pendent
+    revisio: revisada
 
   - id: E32-009
     tipus: practica
@@ -281,7 +281,7 @@ preguntes:
       \[ E(Y_{it}\mid X_{it}=2,a_i=-0{,}5) =4+0{,}5\cdot2-0{,}5 =4{,}5. \]
 
       L'intercept propi d'aquesta persona és $3{,}5$, al qual s'afegeix la contribució del regressor.
-    revisio: pendent
+    revisio: revisada
 
   - id: E32-010
     tipus: practica
@@ -315,4 +315,1002 @@ preguntes:
       El terme $\bar X_i$ compara els nivells mitjans d'ingressos de persones diferents: el coeficient $0{,}8$ descriu l'associació entre persones.
 
       Els coeficients no s'han de sumar per interpretar un canvi intraindividual.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E32-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dades de panell
+    enunciat: |-
+      Què caracteritza les dades de panell?
+    opcions:
+      - |-
+        Observen unitats diferents en cada un dels períodes.
+      - |-
+        Observen moltes unitats en un únic moment del temps.
+      - |-
+        Observen una sola unitat al llarg de molts períodes.
+      - |-
+        Observen les mateixes unitats en diversos moments.
+    correcta: D
+    explicacio: |-
+      Les dades de panell observen les mateixes unitats (persones, empreses, municipis…) en diferents moments. Unitats diferents a cada període formen seccions creuades repetides; una sola unitat en molts períodes és una sèrie temporal.
+    referencia: |-
+      Estructura i supòsits de les dades de panell
+    revisio: revisada
+
+  - id: E32-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Panell equilibrat
+    enunciat: |-
+      Quan es diu que un panell és equilibrat?
+    opcions:
+      - |-
+        Quan té el mateix nombre d'unitats que de períodes.
+      - |-
+        Quan totes les unitats s'observen en tots els períodes.
+      - |-
+        Quan les unitats tenen valors mitjans semblants.
+      - |-
+        Quan no hi ha valors atípics en cap període.
+    correcta: B
+    explicacio: |-
+      Un panell és equilibrat si totes les unitats s'observen en tots els períodes, i desequilibrat si algunes tenen menys observacions. Cal examinar si aquesta absència està relacionada amb les variables estudiades.
+    referencia: |-
+      Estructura i supòsits de les dades de panell
+    revisio: revisada
+
+  - id: E32-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Efectes de període
+    enunciat: |-
+      En el model $Y_{it}=\beta_0+\mathbf{x}_{it}^{\mathsf T}\boldsymbol{\beta}+a_i+\lambda_t+\varepsilon_{it}$, què representa $\lambda_t$?
+    opcions:
+      - |-
+        Efectes de període comuns a totes les unitats.
+      - |-
+        Una característica pròpia de cada unitat.
+      - |-
+        L'error idiosincràtic de cada observació.
+      - |-
+        El pendent comú dels regressors.
+    correcta: A
+    explicacio: |-
+      $\lambda_t$ representa efectes de període comuns a totes les unitats, com una crisi econòmica. La característica pròpia i estable de cada unitat és $a_i$, i $\varepsilon_{it}$ recull la resta de factors no observats.
+    referencia: |-
+      Estructura i supòsits de les dades de panell
+    revisio: revisada
+
+  - id: E32-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Efecte individual
+    enunciat: |-
+      En un model de panell, què representa el terme $a_i$?
+    opcions:
+      - |-
+        Un xoc que afecta totes les persones en un any concret.
+      - |-
+        Una circumstància puntual d'una persona en un any.
+      - |-
+        Un tret propi de la persona que no canvia en el temps.
+      - |-
+        El pendent dels ingressos específic de cada persona.
+    correcta: C
+    explicacio: |-
+      $a_i$ és una característica pròpia de la persona, constant en el temps, que desplaça el seu nivell; per exemple, una predisposició estable a declarar més satisfacció. Els xocs comuns d'un any són $\lambda_t$ i les circumstàncies puntuals, $\varepsilon_{it}$.
+    referencia: |-
+      Estructura i supòsits de les dades de panell
+    revisio: revisada
+
+  - id: E32-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Estimador within
+    enunciat: |-
+      En què consisteix l'estimador within d'efectes fixos?
+    opcions:
+      - |-
+        En fer una regressió amb les mitjanes de cada persona.
+      - |-
+        En restar a cada variable la seva mitjana dins de la persona.
+      - |-
+        En ajuntar totes les observacions sense intercepts individuals.
+      - |-
+        En restar a cada variable la mitjana de tot el panell.
+    correcta: B
+    explicacio: |-
+      L'estimador within resta a cada variable la seva mitjana dins de la persona. L'intercept individual desapareix perquè és constant, i el resultat equival als MQO amb indicadors individuals.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Variables constants amb efectes fixos
+    enunciat: |-
+      Per què un model d'efectes fixos individuals no pot estimar el coeficient del lloc de naixement?
+    opcions:
+      - |-
+        Perquè és constant dins de cada persona i queda absorbit pels efectes.
+      - |-
+        Perquè és una variable qualitativa i el model només admet quantitatives.
+      - |-
+        Perquè està sempre correlacionat amb l'error idiosincràtic.
+      - |-
+        Perquè el panell hauria de ser desequilibrat.
+    correcta: A
+    explicacio: |-
+      Les variables constants dins de cada persona no tenen un coeficient separat: queden absorbides pels efectes individuals. Els regressors poden ser indicadors de categories; el problema és la manca de variació intraindividual.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Límits dels efectes fixos
+    enunciat: |-
+      Quin tipus de factor omès pot continuar esbiaixant un model d'efectes fixos individuals?
+    opcions:
+      - |-
+        Una característica estable, com la personalitat.
+      - |-
+        Un xoc comú a totes les persones, si s'inclouen indicadors temporals.
+      - |-
+        Un factor que canvia en el temps i està relacionat amb els regressors.
+      - |-
+        Qualsevol característica constant que no s'hagi mesurat.
+    correcta: C
+    explicacio: |-
+      Els efectes fixos controlen característiques no observades constants en el temps. No eliminen factors omesos que canvien: per exemple, un canvi de salut que afecti ingressos i satisfacció. Els xocs comuns es controlen amb indicadors temporals.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Significat d'efecte aleatori
+    enunciat: |-
+      Què vol dir que l'intercept individual sigui «aleatori» en un model d'efectes aleatoris?
+    opcions:
+      - |-
+        Que l'intercept de cada persona canvia a cada observació.
+      - |-
+        Que les persones s'han seleccionat per mostreig aleatori.
+      - |-
+        Que l'intercept no té cap efecte sobre la resposta.
+      - |-
+        Que els intercepts provenen d'una distribució comuna.
+    correcta: D
+    explicacio: |-
+      «Aleatori» no significa que l'intercept canviï a cada observació: les diferències es mantenen al llarg del temps. Significa que els intercepts individuals es modelitzen com a realitzacions d'una distribució comuna, amb $E(a_i)=0$ i $\operatorname{Var}(a_i)=\sigma_a^2$.
+    referencia: |-
+      Efectes aleatoris i heterogeneïtat entre unitats
+    revisio: revisada
+
+  - id: E32-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dependència dins de la persona
+    enunciat: |-
+      En el model bàsic d'efectes aleatoris, amb errors $\varepsilon_{it}$ incorrelacionats i independents de $a_i$, quina és la covariància residual entre dues observacions de la mateixa persona?
+    opcions:
+      - |-
+        Zero, perquè els errors són incorrelacionats.
+      - |-
+        $\sigma_a^2$, la variància de l'efecte individual.
+      - |-
+        $\sigma_a^2+\sigma_\varepsilon^2$, la variància total.
+      - |-
+        $\sigma_\varepsilon^2$, la variància de l'error idiosincràtic.
+    correcta: B
+    explicacio: |-
+      Dues observacions de la mateixa persona comparteixen $a_i$. Amb aquests supòsits, la seva covariància residual és $\sigma_a^2$. La suma $\sigma_a^2+\sigma_\varepsilon^2$ és la variància de cada observació.
+    referencia: |-
+      Efectes aleatoris i heterogeneïtat entre unitats
+    revisio: revisada
+
+  - id: E32-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Avantatges dels efectes aleatoris
+    enunciat: |-
+      Quin avantatge té el model d'efectes aleatoris respecte del d'efectes fixos, si els seus supòsits són correctes?
+    opcions:
+      - |-
+        Que és consistent encara que l'efecte individual depengui dels regressors.
+      - |-
+        Que elimina els factors omesos que canvien en el temps.
+      - |-
+        Que pot estimar coeficients de variables constants i ser més eficient.
+      - |-
+        Que no necessita cap supòsit sobre l'efecte individual.
+    correcta: C
+    explicacio: |-
+      Els efectes aleatoris combinen variació dins i entre persones: poden ser més eficients i permeten estimar coeficients de variables constants. Però exigeixen que l'efecte individual no estigui relacionat amb els regressors; si ho està, l'estimador pot ser inconsistent.
+    referencia: |-
+      Efectes aleatoris i heterogeneïtat entre unitats
+    revisio: revisada
+
+  - id: E32-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Conseqüències d'ignorar l'efecte individual
+    enunciat: |-
+      Quins problemes pot causar ignorar l'efecte individual $a_i$ en un model de panell?
+    opcions:
+      - |-
+        Confusió amb diferències estables i dependència ignorada.
+      - |-
+        Cap, sempre que el panell sigui equilibrat i prou llarg.
+      - |-
+        Només una pèrdua de precisió, sense biaix en els pendents.
+      - |-
+        Que els regressors deixin de variar dins de les persones.
+    correcta: A
+    explicacio: |-
+      Si ignorem $a_i$, podem confondre diferències estables entre persones amb l'associació que volem estudiar. A més, les observacions d'una persona comparteixen aquest component i no són independents.
+    referencia: |-
+      Estructura i supòsits de les dades de panell
+    revisio: revisada
+
+  - id: E32-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Relació amb models multinivell
+    enunciat: |-
+      A quin tipus de model multinivell correspon el model bàsic d'efectes aleatoris?
+    opcions:
+      - |-
+        A un model de pendents aleatoris per a cada persona.
+      - |-
+        A un model amb un intercept fix per a cada persona.
+      - |-
+        A un model sense cap agrupació de les observacions.
+      - |-
+        A un model d'intercept aleatori, agrupat per persones.
+    correcta: D
+    explicacio: |-
+      És un model d'intercept aleatori, amb observacions temporals agrupades dins de persones; la mateixa idea s'aplica a alumnes dins d'escoles. Els pendents aleatoris pertanyen a models més generals.
+    referencia: |-
+      Efectes aleatoris i heterogeneïtat entre unitats
+    revisio: revisada
+
+  - id: E32-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Model pooled
+    enunciat: |-
+      Quin és el principal risc del model pooled, que ajusta totes les observacions sense intercepts individuals?
+    opcions:
+      - |-
+        Que no pot incloure regressors que canviïn amb el temps.
+      - |-
+        Que l'heterogeneïtat lligada a X pot esbiaixar els pendents.
+      - |-
+        Que només aprofita la variació dins de cada una de les unitats.
+      - |-
+        Que no es pot estimar si el panell és desequilibrat.
+    correcta: B
+    explicacio: |-
+      El pooled no inclou intercepts individuals. Ometre una heterogeneïtat correlacionada amb els regressors pot esbiaixar els pendents. La variació dins de les unitats és la que fan servir els efectes fixos.
+    referencia: |-
+      Comparació de models i aplicacions
+    revisio: revisada
+
+  - id: E32-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Exogeneïtat estricta
+    enunciat: |-
+      Què exigeix el supòsit d'exogeneïtat estricta del model d'efectes fixos estàtic?
+    opcions:
+      - |-
+        Esperança zero de l'error donats els regressors del mateix període.
+      - |-
+        Que l'efecte individual no estigui relacionat amb els regressors.
+      - |-
+        Esperança zero de l'error donats els regressors de tots els períodes.
+      - |-
+        Que els regressors es mantinguin constants al llarg del temps.
+    correcta: C
+    explicacio: |-
+      Condicionant a l'efecte individual, l'error de cada període ha de tenir esperança zero donats els regressors de tots els períodes. Això exclou determinades formes de causalitat inversa i retroalimentació. La independència entre efecte i regressors és un supòsit dels efectes aleatoris.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Primeres diferències i within
+    enunciat: |-
+      Quina relació hi ha entre l'estimador de primeres diferències i el within en el model lineal estàtic?
+    opcions:
+      - |-
+        Amb dos períodes donen els mateixos pendents; amb més, en general no.
+      - |-
+        Donen sempre els mateixos pendents, per a qualsevol nombre de períodes.
+      - |-
+        No coincideixen mai, ni tan sols amb dos períodes.
+      - |-
+        Les primeres diferències eliminen també els factors que canvien.
+    correcta: A
+    explicacio: |-
+      Amb dos períodes, les primeres diferències donen els mateixos pendents que el within; amb més períodes, en general ja no són equivalents. En tots dos casos, un factor omès que canvia en el temps i està relacionat amb els regressors pot continuar introduint biaix.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Límits del contrast de Hausman
+    enunciat: |-
+      Quina afirmació sobre el contrast de Hausman és correcta?
+    opcions:
+      - |-
+        Si no rebutja, demostra que els efectes aleatoris són correctes.
+      - |-
+        La versió clàssica és vàlida amb qualsevol heteroscedasticitat.
+      - |-
+        Compara les variàncies residuals dels dos models estimats.
+      - |-
+        No rebutjar-lo no prova que els efectes aleatoris siguin correctes.
+    correcta: D
+    explicacio: |-
+      Hausman compara els coeficients dels dos estimadors. No rebutjar no demostra que el model d'efectes aleatoris sigui correcte. Amb heteroscedasticitat o dependència, cal un procediment de comparació adequat, no la versió clàssica automàticament.
+    referencia: |-
+      Comparació de models i aplicacions
+    revisio: revisada
+
+  - id: E32-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Errors estàndard agrupats
+    enunciat: |-
+      Quina afirmació sobre els errors estàndard agrupats per unitat és correcta?
+    opcions:
+      - |-
+        Corregeixen el biaix dels coeficients per endogeneïtat.
+      - |-
+        Modifiquen la incertesa estimada, però no els coeficients.
+      - |-
+        Resolen qualsevol dependència entre unitats diferents.
+      - |-
+        Són fiables encara que hi hagi molt poques unitats.
+    correcta: B
+    explicacio: |-
+      Els errors agrupats permeten heteroscedasticitat i dependència dins de cada unitat. Modifiquen la incertesa estimada, no els coeficients ni una possible endogeneïtat. Requereixen prou unitats independents i no resolen la dependència entre unitats.
+    referencia: |-
+      Comparació de models i aplicacions
+    revisio: revisada
+
+  - id: E32-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Eficiència i consistència
+    enunciat: |-
+      L'estimador d'efectes aleatoris dona errors estàndard més petits que el d'efectes fixos, però l'efecte individual està relacionat amb els regressors. Quina conclusió és correcta?
+    opcions:
+      - |-
+        Cal preferir els efectes aleatoris, perquè són més precisos.
+      - |-
+        Tots dos són inconsistents en la mateixa mesura.
+      - |-
+        La precisió no compensa que l'estimador pugui ser inconsistent.
+      - |-
+        La relació només afecta els errors estàndard, no els coeficients.
+    correcta: C
+    explicacio: |-
+      Si l'efecte individual està relacionat amb els regressors, l'estimador convencional d'efectes aleatoris pot ser inconsistent. Una estimació aparentment més precisa no resol aquest problema; els efectes fixos permeten aquesta relació.
+    referencia: |-
+      Efectes aleatoris i heterogeneïtat entre unitats
+    revisio: revisada
+
+  - id: E32-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Panells dinàmics
+    enunciat: |-
+      S'inclou la resposta retardada $Y_{i,t-1}$ com a regressor en un panell amb pocs períodes. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Els efectes fixos habituals poden ser esbiaixats en panells curts.
+      - |-
+        Els resultats del model estàtic s'hi traslladen sense canvis.
+      - |-
+        Els efectes fixos eliminen qualsevol biaix del retard.
+      - |-
+        El model dinàmic exigeix que el panell sigui desequilibrat.
+    correcta: A
+    explicacio: |-
+      Incloure la resposta retardada dona un model dinàmic. En panells curts, els efectes fixos habituals poden ser esbiaixats, i els resultats del model estàtic no s'hi traslladen automàticament.
+    referencia: |-
+      Comparació de models i aplicacions
+    revisio: revisada
+
+  - id: E32-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Criteris d'elecció entre efectes fixos i aleatoris
+    enunciat: |-
+      Quina afirmació sobre l'elecció entre efectes fixos i aleatoris és correcta?
+    opcions:
+      - |-
+        Si la mostra és aleatòria, cal usar efectes aleatoris.
+      - |-
+        Un panell equilibrat justifica els efectes aleatoris.
+      - |-
+        Molts períodes compensen la manca de variació dins de les unitats.
+      - |-
+        Depèn de la relació de l'efecte individual amb els regressors.
+    correcta: D
+    explicacio: |-
+      La diferència central és si l'efecte individual pot estar relacionat amb els regressors. L'elecció no depèn de si la mostra és aleatòria ni de si el panell és equilibrat, i molts períodes no compensen una absència de variació intraindividual.
+    referencia: |-
+      Comparació de models i aplicacions
+    revisio: revisada
+
+  - id: E32-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Nombre d'observacions
+    enunciat: |-
+      Un panell equilibrat segueix 200 persones durant 5 anys. Quantes observacions persona-any té?
+    opcions:
+      - |-
+        205.
+      - |-
+        40.
+      - |-
+        1.000.
+      - |-
+        200.
+    correcta: C
+    explicacio: |-
+      Cada fila és una combinació de persona i any: $200\cdot5=1.000$. 205 suma, 40 divideix, i 200 compta només les persones.
+    referencia: |-
+      Estructura i supòsits de les dades de panell
+    revisio: revisada
+
+  - id: E32-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Intercept amb efectes aleatoris
+    enunciat: |-
+      En un model d'efectes aleatoris, l'intercept general és $\beta_0=5$ i una persona té $a_i=0{,}8$. Quin és el seu intercept?
+    opcions:
+      - |-
+        $5{,}8$.
+      - |-
+        $4{,}2$.
+      - |-
+        $0{,}8$.
+      - |-
+        $4{,}0$.
+    correcta: A
+    explicacio: |-
+      L'intercept de la persona és $\beta_0+a_i=5+0{,}8=5{,}8$. $4{,}2$ resta la desviació, $0{,}8$ n'és només la desviació, i $4{,}0$ multiplica.
+    referencia: |-
+      Efectes aleatoris i heterogeneïtat entre unitats
+    revisio: revisada
+
+  - id: E32-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Interpretació del pendent
+    enunciat: |-
+      En un model d'efectes fixos, $\hat\beta_1=0{,}4$ i els ingressos estan en milers d'euros mensuals. Quina variació de satisfacció s'associa a un augment intraindividual de 500 euros mensuals?
+    opcions:
+      - |-
+        $0{,}4$ punts.
+      - |-
+        200 punts.
+      - |-
+        $0{,}8$ punts.
+      - |-
+        $0{,}2$ punts.
+    correcta: D
+    explicacio: |-
+      500 euros són 0,5 unitats d'ingressos: $0{,}4\cdot0{,}5=0{,}2$ punts. $0{,}4$ correspon a 1.000 euros, 200 multiplica pels euros sense convertir, i $0{,}8$ divideix per 0,5.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Transformació within
+    enunciat: |-
+      La satisfacció d'una persona en tres onades és 4, 6 i 8. Quins valors pren després de la transformació within?
+    opcions:
+      - |-
+        4, 6 i 8.
+      - |-
+        $-2$, 0 i 2.
+      - |-
+        0, 2 i 4.
+      - |-
+        $-1$, 0 i 1.
+    correcta: B
+    explicacio: |-
+      La mitjana individual és 6 i els valors transformats són $4-6$, $6-6$ i $8-6$: $-2$, 0 i 2. «0, 2 i 4» resta el primer valor, i «$-1$, 0 i 1» divideix a més per 2.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Indicadors individuals
+    enunciat: |-
+      Un model d'efectes fixos amb intercept s'estima amb indicadors individuals sobre un panell de 50 persones i 5 anys. Quants indicadors individuals s'inclouen?
+    opcions:
+      - |-
+        49.
+      - |-
+        50.
+      - |-
+        51.
+      - |-
+        250.
+    correcta: A
+    explicacio: |-
+      Hi ha un indicador per persona excepte la de referència: $50-1=49$. Amb 50 indicadors i intercept hi hauria col·linealitat perfecta; 250 compta observacions, no persones.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Primeres diferències amb dos períodes
+    enunciat: |-
+      Un panell de dues onades té aquestes dades:
+
+      - Persona A: $X$ passa de 2 a 5 i $Y$ de 10 a $13{,}6$.
+      - Persona B: $X$ passa d'1 a 2 i $Y$ de 5 a $6{,}2$.
+
+      Quin pendent estima el model de primeres diferències (sense constant)?
+    opcions:
+      - |-
+        $2{,}04$.
+      - |-
+        $0{,}83$.
+      - |-
+        $1{,}2$.
+      - |-
+        $4{,}8$.
+    correcta: C
+    explicacio: |-
+      Els canvis són $\Delta X=3$ i 1, $\Delta Y=3{,}6$ i $1{,}2$; en tots dos casos el quocient és $1{,}2$:
+
+      \[ \hat\beta=\frac{3\cdot3{,}6+1\cdot1{,}2}{3^2+1^2}=1{,}2. \]
+
+      $2{,}04$ és el pendent del pooled en nivells, $0{,}83$ inverteix el quocient, i $4{,}8$ suma els canvis de $Y$.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Correlació dins de la persona
+    enunciat: |-
+      En un model d'efectes aleatoris bàsic, $\sigma_a^2=4$ i $\sigma_\varepsilon^2=6$. Quina és la correlació residual entre dues observacions de la mateixa persona?
+    opcions:
+      - |-
+        4.
+      - |-
+        $0{,}67$.
+      - |-
+        $0{,}6$.
+      - |-
+        $0{,}4$.
+    correcta: D
+    explicacio: |-
+      La covariància és $\sigma_a^2=4$ i la variància de cada observació, $4+6=10$:
+
+      \[ \rho=\frac{4}{10}=0{,}4. \]
+
+      4 és la covariància, $0{,}67$ divideix per $\sigma_\varepsilon^2$, i $0{,}6$ és la part idiosincràtica.
+    referencia: |-
+      Efectes aleatoris i heterogeneïtat entre unitats
+    revisio: revisada
+
+  - id: E32-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Coeficients amb efectes individuals i temporals
+    enunciat: |-
+      Un panell té 10 persones i 4 anys. El model inclou intercept, 2 regressors, indicadors individuals i indicadors d'any, ometent una persona i un any de referència. Quants coeficients s'estimen?
+    opcions:
+      - |-
+        12.
+      - |-
+        15.
+      - |-
+        17.
+      - |-
+        6.
+    correcta: B
+    explicacio: |-
+      Intercept (1), regressors (2), indicadors individuals ($10-1=9$) i d'any ($4-1=3$): $1+2+9+3=15$.
+
+      12 oblida els indicadors d'any, 17 no omet les referències, i 6 oblida els indicadors individuals.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Predicció amb Mundlak
+    enunciat: |-
+      Un model de Mundlak estima $\hat Y_{it}=2+0{,}3(X_{it}-\bar X_i)+0{,}9\bar X_i$. Una persona té $\bar X_i=4$ i, en una onada, $X_{it}=5$. Quin és el valor predit?
+    opcions:
+      - |-
+        $5{,}9$.
+      - |-
+        $6{,}5$.
+      - |-
+        $3{,}5$.
+      - |-
+        $4{,}1$.
+    correcta: A
+    explicacio: |-
+      La desviació és $5-4=1$:
+
+      \[ \hat Y=2+0{,}3\cdot1+0{,}9\cdot4=5{,}9. \]
+
+      $6{,}5$ aplica 0,9 a tot $X_{it}$, $3{,}5$ hi aplica 0,3, i $4{,}1$ intercanvia els dos coeficients.
+    referencia: |-
+      Comparació de models i aplicacions
+    revisio: revisada
+
+  - id: E32-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Lectura d'un contrast de Hausman
+    enunciat: |-
+      L'efecte dels ingressos és $0{,}40$ amb efectes fixos i $0{,}75$ amb efectes aleatoris. El contrast de Hausman, aplicat en condicions adequades, dona $p=0{,}001$. Quina conclusió és correcta?
+    opcions:
+      - |-
+        Cal preferir els efectes aleatoris, perquè donen un efecte més gran.
+      - |-
+        La diferència prova que els efectes fixos identifiquen la causalitat.
+      - |-
+        Hi ha evidència contra el model convencional d'efectes aleatoris.
+      - |-
+        Els dos estimadors són compatibles, perquè tots dos són positius.
+    correcta: C
+    explicacio: |-
+      Una discrepància significativa entre els dos estimadors aporta evidència contra el model convencional d'efectes aleatoris. No prova que els efectes fixos identifiquin un efecte causal.
+    referencia: |-
+      Comparació de models i aplicacions
+    revisio: revisada
+
+  - id: E32-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Pendent within
+    enunciat: |-
+      Un panell de dues onades té aquestes dades:
+
+      - Persona A: $X$ passa d'1 a 3 i $Y$ de 2 a 6.
+      - Persona B: $X$ passa de 4 a 6 i $Y$ de 9 a 11.
+
+      Quin pendent estima el model d'efectes fixos?
+    opcions:
+      - |-
+        2.
+      - |-
+        1.
+      - |-
+        $1{,}85$.
+      - |-
+        $1{,}5$.
+    correcta: D
+    explicacio: |-
+      Les desviacions respecte de la mitjana són $\pm1$ per a $X$ en totes dues persones, i $\pm2$ (A) i $\pm1$ (B) per a $Y$:
+
+      \[ \hat\beta=\frac{2+2+1+1}{4}=1{,}5. \]
+
+      2 és el pendent de la persona A, 1 el de la B, i $1{,}85$ el del pooled, que barreja diferències entre persones.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pooled i efectes fixos
+    enunciat: |-
+      En un panell, el pendent dels ingressos sobre la satisfacció és $0{,}9$ amb MQO pooled i $0{,}3$ amb efectes fixos. Quina interpretació és més adequada?
+    opcions:
+      - |-
+        Els efectes fixos subestimen l'efecte perquè perden informació.
+      - |-
+        Trets estables lligats als ingressos poden inflar el pooled.
+      - |-
+        La diferència es deu només a l'error de mostreig aleatori.
+      - |-
+        El pooled és preferible perquè fa servir més variació.
+    correcta: B
+    explicacio: |-
+      El pooled barreja diferències entre persones i canvis dins de cada persona. Si una característica estable no observada està relacionada amb els ingressos i la satisfacció, pot inflar-ne el pendent. Els efectes fixos fan servir només la variació intraindividual i controlen aquest component.
+    referencia: |-
+      Comparació de models i aplicacions
+    revisio: revisada
+
+  - id: E32-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Variància de l'error compost
+    enunciat: |-
+      En un model d'efectes aleatoris bàsic, $\sigma_a^2=2$ i $\sigma_\varepsilon^2=3$. Quines són la variància de l'error compost $a_i+\varepsilon_{it}$ i la covariància entre dos períodes de la mateixa persona?
+    opcions:
+      - |-
+        5 i 2.
+      - |-
+        5 i 0.
+      - |-
+        3 i 2.
+      - |-
+        2 i 3.
+    correcta: A
+    explicacio: |-
+      La variància és $\sigma_a^2+\sigma_\varepsilon^2=5$, i la covariància entre períodes de la mateixa persona, $\sigma_a^2=2$. «5 i 0» ignora l'efecte compartit; «3 i 2» oblida $\sigma_a^2$ en la variància, i «2 i 3» intercanvia els components.
+    referencia: |-
+      Efectes aleatoris i heterogeneïtat entre unitats
+    revisio: revisada
+
+  - id: E32-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Graus de llibertat residuals
+    enunciat: |-
+      Un model d'efectes fixos individuals amb 2 regressors s'estima sobre un panell equilibrat de 100 persones i 3 períodes. Quants graus de llibertat residuals té?
+    opcions:
+      - |-
+        297.
+      - |-
+        200.
+      - |-
+        198.
+      - |-
+        98.
+    correcta: C
+    explicacio: |-
+      Hi ha $NT=300$ observacions, i s'estimen 100 intercepts individuals i 2 pendents: $300-100-2=198$.
+
+      297 ignora els efectes individuals, 200 oblida els pendents, i 98 resta els pendents al nombre de persones.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pocs grups en errors agrupats
+    enunciat: |-
+      Un panell segueix 8 regions durant 20 anys, i s'agrupen els errors estàndard per regió. Quin és el problema principal?
+    opcions:
+      - |-
+        Que l'agrupació canvia els coeficients estimats.
+      - |-
+        Que l'agrupació elimina l'efecte de les variables endògenes.
+      - |-
+        Que 20 anys són massa pocs per estimar cap pendent.
+      - |-
+        Que amb només 8 grups la justificació habitual és feble.
+    correcta: D
+    explicacio: |-
+      La justificació habitual dels errors agrupats requereix prou unitats independents; amb 8 grups és feble. L'agrupació modifica la incertesa estimada, no els coeficients ni una possible endogeneïtat.
+    referencia: |-
+      Comparació de models i aplicacions
+    revisio: revisada
+
+  - id: E32-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Primeres diferències amb tres períodes
+    enunciat: |-
+      Una persona té $X=1$, 2 i 4 i $Y=1$, 3 i 4 en tres períodes. Quin pendent dona l'estimador de primeres diferències (sense constant)?
+    opcions:
+      - |-
+        $0{,}93$.
+      - |-
+        $0{,}80$.
+      - |-
+        $1{,}25$.
+      - |-
+        $1{,}00$.
+    correcta: B
+    explicacio: |-
+      Els canvis són $\Delta X=1$ i 2, $\Delta Y=2$ i 1:
+
+      \[ \hat\beta=\frac{1\cdot2+2\cdot1}{1^2+2^2}=0{,}80. \]
+
+      $0{,}93$ és el within: amb tres períodes els dos estimadors ja no coincideixen. $1{,}25$ fa la mitjana dels quocients i $1{,}00$ compara només els extrems.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mundlak i efectes aleatoris
+    enunciat: |-
+      Un model de Mundlak dona $\hat\beta_W=0{,}2$ i $\hat\beta_B=0{,}8$, i la diferència és clarament significativa. Quina conclusió és adequada?
+    opcions:
+      - |-
+        L'associació intraindividual és 0,8 i la d'entre persones, 0,2.
+      - |-
+        Cal fer servir l'efecte combinat 0,5 com a efecte causal.
+      - |-
+        Contradiu el supòsit dels efectes aleatoris convencionals.
+      - |-
+        La diferència confirma el model d'efectes aleatoris.
+    correcta: C
+    explicacio: |-
+      Els efectes aleatoris convencionals imposen la mateixa associació dins i entre persones. Una diferència significativa indica que l'efecte individual està relacionat amb les mitjanes dels regressors, contra aquest supòsit. L'associació intraindividual és $\beta_W=0{,}2$.
+    referencia: |-
+      Comparació de models i aplicacions
+    revisio: revisada
+
+  - id: E32-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Trampa dels indicadors
+    enunciat: |-
+      Un analista estima un model amb intercept i un indicador per a cadascuna de les 30 persones del panell. Què passa?
+    opcions:
+      - |-
+        Hi ha col·linealitat perfecta: cal ometre una persona de referència.
+      - |-
+        S'obtenen 31 intercepts identificats sense cap problema.
+      - |-
+        Els indicadors substitueixen els regressors que canvien en el temps.
+      - |-
+        El model passa a ser d'efectes aleatoris automàticament.
+    correcta: A
+    explicacio: |-
+      La suma dels 30 indicadors és igual a la columna de l'intercept: hi ha col·linealitat perfecta. Cal ometre una persona de referència (29 indicadors), o bé ometre l'intercept.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada
+
+  - id: E32-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Atrició selectiva
+    enunciat: |-
+      Un panell comença amb 1.000 persones i a la tercera onada en queden 700. Els qui l'abandonen tenien una satisfacció més baixa. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Els efectes fixos corregeixen automàticament aquesta selecció.
+      - |-
+        Els efectes aleatoris eliminen el biaix de l'abandonament.
+      - |-
+        Només cal ponderar per l'any de l'onada.
+      - |-
+        Cal analitzar l'atrició, perquè cap dels models la corregeix sol.
+    correcta: D
+    explicacio: |-
+      Els efectes fixos o aleatoris no corregeixen automàticament la selecció per abandonament. Cal revisar l'atrició selectiva i examinar si l'absència està relacionada amb les variables estudiades.
+    referencia: |-
+      Comparació de models i aplicacions
+    revisio: revisada
+
+  - id: E32-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Predicció amb indicadors individuals
+    enunciat: |-
+      Un model d'efectes fixos amb indicadors estima $\hat\beta_0=3$, $\hat\alpha_2=1{,}5$ per a la persona 2 i $\hat\beta_1=0{,}4$. Quin és el valor predit per a la persona 2 amb $X=5$?
+    opcions:
+      - |-
+        $5{,}0$.
+      - |-
+        $6{,}5$.
+      - |-
+        $4{,}5$.
+      - |-
+        $2{,}0$.
+    correcta: B
+    explicacio: |-
+      $\beta_0$ és l'intercept de la persona de referència i $\alpha_2$ la diferència de la persona 2:
+
+      \[ 3+1{,}5+0{,}4\cdot5=6{,}5. \]
+
+      $5{,}0$ és la predicció per a la persona de referència, $4{,}5$ oblida el regressor, i $2{,}0$ és només la contribució del pendent.
+    referencia: |-
+      Efectes fixos i variació intraindividual
+    revisio: revisada

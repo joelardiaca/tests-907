@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       El patronat és l'òrgan col·legiat de govern, administració i representació de la fundació. El Protectorat és l'òrgan administratiu que exerceix funcions d'assessorament, supervisió i registre, respectant l'autonomia de gestió de la fundació.
     revisio: pendent
+
+  - id: G11-011
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Fonament del sector públic institucional
+    origen: |-
+      test2024: tema 11, pregunta 1
+    enunciat: |-
+      De quin principi és conseqüència l'existència del sector públic institucional?
+    opcions:
+      - |-
+        De la desconcentració.
+      - |-
+        De la jerarquia administrativa.
+      - |-
+        De la descentralització funcional.
+      - |-
+        De la coordinació.
+    correcta: C
+    explicacio: |-
+      El sector públic institucional és el conjunt d'entitats amb personalitat jurídica pròpia vinculades o dependents d'una administració, i la seva existència és conseqüència de la descentralització funcional. La desconcentració transfereix competències a òrgans sense personalitat pròpia dins de la mateixa administració.
+    referencia: |-
+      Sector públic institucional: concepte
+    revisio: revisada
+
+  - id: G11-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Naturalesa de FGC i l'Incasòl
+    origen: |-
+      test2024: tema 11, pregunta 2
+    enunciat: |-
+      Ferrocarrils de la Generalitat de Catalunya i l'Institut Català del Sòl actuen habitualment d'acord amb el dret privat. Quina naturalesa jurídica tenen?
+    opcions:
+      - |-
+        Són entitats de dret públic, tot i actuar amb dret privat.
+      - |-
+        Són societats mercantils de capital íntegrament públic.
+      - |-
+        Són fundacions del sector públic de la Generalitat.
+      - |-
+        Són entitats de dret privat vinculades a la Generalitat.
+    correcta: A
+    explicacio: |-
+      Actuar habitualment d'acord amb el dret privat no implica tenir personalitat jurídica privada. FGC i l'Incasòl són entitats de dret públic sotmeses a l'ordenament privat; en canvi, una fundació del sector públic, com la Fundació TIC Salut Social, és una entitat de dret privat.
+    referencia: |-
+      Classificació de les entitats del sector públic institucional
+    revisio: revisada
+
+  - id: G11-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Relació amb l'Administració matriu
+    origen: |-
+      test2024: tema 11, pregunta 3
+    enunciat: |-
+      Quina relació hi ha entre una administració territorial i les entitats del seu sector públic institucional?
+    opcions:
+      - |-
+        Una relació de jerarquia.
+      - |-
+        Una relació de dependència o tutela.
+      - |-
+        Una relació de simple col·laboració.
+      - |-
+        Cap, perquè tenen personalitat jurídica pròpia.
+    correcta: B
+    explicacio: |-
+      Entre l'administració matriu i l'entitat instrumental hi ha una relació de dependència o tutela administrativa, però no de jerarquia, perquè l'entitat té personalitat jurídica pròpia. Aquesta personalitat no exclou el control de l'administració matriu.
+    referencia: |-
+      Sector públic institucional: característiques
+    revisio: revisada
+
+  - id: G11-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Gestió de l'Inventari d'entitats
+    origen: |-
+      test2024: tema 11, pregunta 4
+    enunciat: |-
+      A qui correspon la integració i la gestió de l'Inventari d'entitats del sector públic institucional de la Llei 40/2015?
+    opcions:
+      - |-
+        A cada comunitat autònoma, per a les seves entitats.
+      - |-
+        Al Tribunal de Comptes, com a òrgan fiscalitzador.
+      - |-
+        A l'Institut Nacional d'Estadística.
+      - |-
+        A la Intervenció General de l'Administració de l'Estat.
+    correcta: D
+    explicacio: |-
+      L'Inventari (arts. 82 i 83 de la Llei 40/2015) és un registre públic de totes les entitats del sector públic institucional estatal, autonòmic i local, i la seva integració i gestió corresponen a la Intervenció General de l'Administració de l'Estat. Conté, entre altres dades, la naturalesa jurídica, el finançament, l'estructura de domini i la condició de mitjà propi.
+    referencia: |-
+      Arts. 82 i 83 Llei 40/2015
+    revisio: revisada
+
+  - id: G11-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Concepte estricte d'empresa de la Generalitat
+    origen: |-
+      test2024: tema 11, pregunta 5
+    enunciat: |-
+      Quines entitats regulades pel Decret legislatiu 2/2002 queden fora del concepte estricte d'empresa de la Generalitat?
+    opcions:
+      - |-
+        Les entitats autònomes comercials, industrials o financeres.
+      - |-
+        Les entitats de dret públic sotmeses a l'ordenament privat.
+      - |-
+        Les societats amb participació majoritària de la Generalitat.
+      - |-
+        Les societats amb participació majoritària indirecta.
+    correcta: A
+    explicacio: |-
+      En sentit jurídic estricte, l'empresa de la Generalitat comprèn les entitats de dret públic sotmeses al dret privat i les societats amb participació majoritària, directa o indirecta. No comprèn les entitats autònomes comercials, industrials o financeres, tot i que el mateix Decret legislatiu també les regula.
+    referencia: |-
+      Art. 1 Decret legislatiu 2/2002
+    revisio: revisada
+
+  - id: G11-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Nomenament dels òrgans de govern de les EDP
+    origen: |-
+      test2024: tema 11, pregunta 6
+    enunciat: |-
+      A qui correspon nomenar els òrgans de govern i el personal directiu de les entitats de dret públic sotmeses a l'ordenament jurídic privat?
+    opcions:
+      - |-
+        Al conseller del departament d'adscripció.
+      - |-
+        Al conseller competent en matèria d'economia.
+      - |-
+        Al president de la Generalitat.
+      - |-
+        Al Govern de la Generalitat.
+    correcta: D
+    explicacio: |-
+      El nomenament dels òrgans de govern i del personal directiu d'aquestes entitats correspon al Govern de la Generalitat, d'acord amb el Decret legislatiu 2/2002. La seva creació requereix una llei del Parlament, i els estatuts en concreten l'organització.
+    referencia: |-
+      Entitats de dret públic sotmeses a l'ordenament jurídic privat
+    revisio: revisada
+
+  - id: G11-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Actes impugnables per via administrativa
+    origen: |-
+      test2024: tema 11, pregunta 7
+    enunciat: |-
+      Quines actuacions d'una entitat de dret públic sotmesa al dret privat es poden impugnar amb recurs administratiu davant el conseller d'adscripció?
+    opcions:
+      - |-
+        Qualsevol actuació, també les sotmeses al dret privat.
+      - |-
+        Només els actes subjectes al dret administratiu.
+      - |-
+        Cap: només hi cap la via de la jurisdicció civil.
+      - |-
+        Només els actes relatius al seu personal laboral.
+    correcta: B
+    explicacio: |-
+      Contra els actes subjectes al dret administratiu d'aquestes entitats es pot interposar recurs administratiu davant la persona titular del departament a què són adscrites (art. 43 del Decret legislatiu 2/2002). Les actuacions sotmeses al dret privat no tenen aquesta via, i els actes de les societats mercantils tampoc no són impugnables en via administrativa.
+    referencia: |-
+      Art. 43 Decret legislatiu 2/2002
+    revisio: revisada
+
+  - id: G11-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Membres dels consorcis
+    origen: |-
+      test2024: tema 11, pregunta 8
+    enunciat: |-
+      Segons l'article 113 de la Llei 26/2010, amb qui poden constituir consorcis les administracions públiques de Catalunya?
+    opcions:
+      - |-
+        Només amb altres administracions i entitats públiques.
+      - |-
+        Amb administracions, entitats públiques i privades amb o sense ànim de lucre.
+      - |-
+        Amb administracions, entitats públiques i privades sense ànim de lucre.
+      - |-
+        Només amb altres administracions i entitats privades sense ànim de lucre.
+    correcta: C
+    explicacio: |-
+      L'article 113 de la Llei 26/2010 permet constituir consorcis amb altres administracions, organismes o entitats públiques i entitats privades sense ànim de lucre, amb finalitats d'interès públic concurrents. L'article 118 de la Llei 40/2015, bàsic, no exigeix expressament que les entitats privades siguin sense ànim de lucre, però en tot cas el consorci no en pot tenir.
+    referencia: |-
+      Art. 113 Llei 26/2010
+    revisio: revisada
+
+  - id: G11-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Règim del personal dels consorcis
+    origen: |-
+      test2024: tema 11, pregunta 9
+    enunciat: |-
+      Quin règim jurídic i retributiu té el personal dels consorcis, segons l'article 121 de la Llei 40/2015?
+    opcions:
+      - |-
+        El de l'administració d'adscripció, sense superar-ne les retribucions.
+      - |-
+        El que fixin els estatuts del consorci, amb retribucions pròpies.
+      - |-
+        El de l'administració que hi aporta més personal, amb les seves retribucions.
+      - |-
+        El laboral comú, amb retribucions pactades en un conveni propi.
+    correcta: A
+    explicacio: |-
+      El personal dels consorcis, funcionari o laboral i procedent com a regla general de les administracions participants, té el règim jurídic de l'administració d'adscripció, i les seves retribucions no poden superar les dels llocs equivalents d'aquesta administració. Només excepcionalment es pot autoritzar la contractació directa.
+    referencia: |-
+      Art. 121 Llei 40/2015
+    revisio: revisada
+
+  - id: G11-020
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Fundacions constituïdes per persones públiques
+    origen: |-
+      test2024: tema 11, pregunta 10
+    enunciat: |-
+      Segons el Codi civil de Catalunya, poden les persones jurídiques públiques constituir fundacions?
+    opcions:
+      - |-
+        No, només en poden constituir les persones privades.
+      - |-
+        Sí, però només conjuntament amb persones privades.
+      - |-
+        Sí, soles o amb altres persones, sense cap límit.
+      - |-
+        Sí, però només amb autorització del Parlament.
+    correcta: B
+    explicacio: |-
+      L'article 331-2 del Codi civil de Catalunya permet constituir fundacions a persones físiques i jurídiques, públiques i privades; les persones jurídiques públiques, però, només ho poden fer conjuntament amb persones privades. La fundació adquireix personalitat jurídica definitiva amb la inscripció de la carta fundacional al Registre de Fundacions.
+    referencia: |-
+      Art. 331-2 Codi civil de Catalunya
+    revisio: revisada

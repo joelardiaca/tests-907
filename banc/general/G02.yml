@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       El Registre de consentiments creat pel Decret 76/2020 recull i centralitza les dades relatives al consentiment de les persones destinatàries de serveis proactius i personalitzats. És diferent del registre electrònic de representació (REPRESENTA) i del Registre de funcionaris habilitats.
     revisio: pendent
+
+  - id: G02-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Característiques de les dades obertes
+    origen: |-
+      test2024: tema 2, pregunta 1
+    enunciat: |-
+      Quina de les afirmacions següents sobre les dades obertes és incorrecta?
+    opcions:
+      - |-
+        Qualsevol persona o organització les ha de poder utilitzar i reutilitzar.
+      - |-
+        No han de tenir restriccions de privacitat o seguretat, llevat de les legals.
+      - |-
+        Les administracions les ofereixen a la ciutadania previ pagament d'una taxa.
+      - |-
+        No han d'estar sotmeses a drets o patents que en restringeixin la reutilització.
+    correcta: C
+    explicacio: |-
+      Les dades obertes s'han de poder utilitzar, reutilitzar i redistribuir lliurement; han de ser accessibles sense barreres i, segons els principis assumits per la Generalitat, gratuïtes. Les altres afirmacions corresponen a les característiques de dades públiques (sense restriccions de privacitat o seguretat, llevat de les legals) i lliures (sense drets o patents que en restringeixin la reutilització).
+    referencia: |-
+      Característiques de les dades obertes
+    revisio: revisada
+
+  - id: G02-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Pla de desplegament de l'Administració digital
+    origen: |-
+      test2024: tema 2, pregunta 2
+    enunciat: |-
+      Amb quina periodicitat han d'elaborar els subjectes obligats pel Decret 76/2020 el pla de desplegament de l'Administració digital?
+    opcions:
+      - |-
+        Anual.
+      - |-
+        Semestral.
+      - |-
+        Biennal.
+      - |-
+        Quinquennal.
+    correcta: A
+    explicacio: |-
+      L'article 9 del Decret 76/2020 obliga a elaborar un pla anual de desplegament de l'Administració digital, a comunicar els serveis digitals no previstos en aquesta planificació anual i a elaborar un informe anual d'avaluació de l'impacte dels serveis implantats.
+    referencia: |-
+      Art. 9 Decret 76/2020
+    revisio: revisada
+
+  - id: G02-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Dades automatitzades
+    origen: |-
+      test2024: tema 2, pregunta 3
+    enunciat: |-
+      Quina característica de les dades obertes exigeix que estiguin estructurades en formats que permetin processar-les automàticament?
+    opcions:
+      - |-
+        Detallades.
+      - |-
+        Actualitzades.
+      - |-
+        Sense registre.
+      - |-
+        Automatitzades.
+    correcta: D
+    explicacio: |-
+      Les dades automatitzades estan estructurades per permetre'n el processament automàtic. Les detallades són dades primàries i sense processar; les actualitzades es publiquen amb una freqüència que en mantingui el valor, i les dades sense registre no exigeixen identificació prèvia.
+    referencia: |-
+      Característiques de les dades obertes
+    revisio: revisada
+
+  - id: G02-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Actors de l'administració digital
+    origen: |-
+      test2024: tema 2, pregunta 4
+    enunciat: |-
+      Quin dels actors de l'administració digital s'encarrega de la implantació de les TIC, les eines comunes de tramitació, la interoperabilitat i la gestió d'identitats a les administracions públiques catalanes?
+    opcions:
+      - |-
+        El Centre de Telecomunicacions i Tecnologies de la Informació (CTTI).
+      - |-
+        El Consorci Administració Oberta de Catalunya (Consorci AOC).
+      - |-
+        L'Agència de Ciberseguretat de Catalunya.
+      - |-
+        La Direcció General de Serveis Digitals i Experiència Ciutadana.
+    correcta: B
+    explicacio: |-
+      El Consorci AOC impulsa la implantació de les TIC, les eines comunes de tramitació, la interoperabilitat i la gestió d'identitats a les administracions catalanes. El CTTI gestiona i modernitza les telecomunicacions i els sistemes d'informació de la Generalitat; l'Agència de Ciberseguretat presta els serveis de ciberseguretat, i la Direcció General de Serveis Digitals s'ocupa de la modernització i la digitalització dels serveis.
+    referencia: |-
+      Model català d'administració digital: principals actors
+    revisio: revisada
+
+  - id: G02-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Protocol de govern de les dades
+    origen: |-
+      test2024: tema 2, pregunta 5
+    enunciat: |-
+      Quin dels elements següents forma part del contingut mínim del Protocol de govern de les dades (article 11 del Decret 76/2020)?
+    opcions:
+      - |-
+        El pla anual de desplegament de l'Administració digital.
+      - |-
+        El registre de consentiments dels serveis proactius.
+      - |-
+        El cicle de vida de les dades, de la captura a l'eliminació.
+      - |-
+        L'inventari d'equips i llicències de programari.
+    correcta: C
+    explicacio: |-
+      L'article 11 estableix nou elements mínims: rols i responsabilitats; qualitat; cicle de vida (de la generació o captura fins a l'arxivament o eliminació); modelització i arquitectura; seguretat i control d'accés; metadades; catàleg de dades; analítica de dades, i sistemes d'avaluació i seguiment. El pla anual de desplegament és una obligació de l'article 9, el registre de consentiments és propi dels serveis proactius i l'inventari d'equips no hi figura.
+    referencia: |-
+      Art. 11 Decret 76/2020
+    revisio: revisada
+
+  - id: G02-016
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Consell Estratègic d'Administració Digital
+    origen: |-
+      test2024: tema 2, pregunta 6
+    enunciat: |-
+      A quin òrgan correspon el lideratge i la coordinació estratègica de les polítiques transversals de desplegament de l'Administració digital?
+    opcions:
+      - |-
+        Al Consell Estratègic d'Administració Digital.
+      - |-
+        A la Comissió Tècnica del Consell Estratègic.
+      - |-
+        A la Comissió de Desplegament de l'Administració Digital.
+      - |-
+        A la Comissió Interdepartamental de Govern Obert.
+    correcta: A
+    explicacio: |-
+      El Decret 228/2019 atribueix al Consell Estratègic d'Administració Digital (CeAD) el lideratge i la coordinació estratègica. La Comissió Tècnica decideix els aspectes no estratègics i exerceix la coordinació tàctica i operativa; la Comissió de Desplegament (CodAD) coordina el desplegament i l'alineament amb els serveis finalistes, i la Comissió Interdepartamental de Govern Obert no és un òrgan d'administració digital.
+    referencia: |-
+      Art. 5 Decret 228/2019
+    revisio: revisada
+
+  - id: G02-017
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Neutralitat d'Internet
+    origen: |-
+      test2024: tema 2, pregunta 7
+    enunciat: |-
+      Què garanteix el dret a la neutralitat d'Internet reconegut a la Llei orgànica 3/2018?
+    opcions:
+      - |-
+        Un accés assequible, de qualitat i no discriminatori per a tothom.
+      - |-
+        La protecció de les comunicacions davant dels atacs informàtics.
+      - |-
+        La supressió, a petició pròpia, de continguts personals a la xarxa.
+      - |-
+        Una oferta transparent, sense discriminacions tècniques o econòmiques.
+    correcta: D
+    explicacio: |-
+      L'article 80 de la LOPDGDD obliga els proveïdors de serveis d'Internet a oferir els seus serveis de manera transparent i sense discriminacions per motius tècnics o econòmics. L'accés assequible, de qualitat i no discriminatori és el contingut del dret d'accés universal (article 81); la protecció davant atacs correspon a la seguretat digital, i la supressió de continguts, al dret a l'oblit.
+    referencia: |-
+      Art. 80 Llei orgànica 3/2018
+    revisio: revisada
+
+  - id: G02-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Obligació de relacionar-se electrònicament
+    origen: |-
+      test2024: tema 2, pregunta 8
+    enunciat: |-
+      Segons la Llei 39/2015, quina afirmació sobre l'obligació de les persones físiques de relacionar-se electrònicament amb les administracions és correcta?
+    opcions:
+      - |-
+        Totes les persones físiques hi estan obligades.
+      - |-
+        Algunes persones físiques hi estan obligades.
+      - |-
+        Cap persona física no hi està obligada.
+      - |-
+        Només les persones jurídiques hi estan obligades.
+    correcta: B
+    explicacio: |-
+      Les persones físiques poden triar el mitjà de relació, però l'article 14.2 n'obliga algunes, com els professionals amb col·legiació obligatòria en l'exercici de la seva activitat o el personal empleat públic en les actuacions per raó de la seva condició, i l'article 14.3 permet ampliar l'obligació per reglament. Per tant, no hi estan obligades totes ni cap, i l'obligació no es limita a les persones jurídiques.
+    referencia: |-
+      Art. 14 Llei 39/2015
+    revisio: revisada
+
+  - id: G02-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Model català d'Administració electrònica
+    origen: |-
+      test2024: tema 2, pregunta 9
+    enunciat: |-
+      Quina norma estableix l'anomenat model català d'Administració electrònica?
+    opcions:
+      - |-
+        La Llei 29/2010, de l'ús dels mitjans electrònics al sector públic de Catalunya.
+      - |-
+        El Decret 76/2020, d'Administració digital.
+      - |-
+        La Llei 26/2010, de règim jurídic i de procediment de les administracions públiques de Catalunya.
+      - |-
+        La Llei 40/2015, de règim jurídic del sector públic.
+    correcta: A
+    explicacio: |-
+      L'article 5 de la Llei 29/2010 defineix el model català d'Administració electrònica, basat en la incorporació dels mitjans electrònics a l'activitat ordinària, la cooperació institucional per crear infraestructures i serveis comuns i el desenvolupament comú de polítiques. El Decret 76/2020 regula l'Administració digital i el govern de les dades; la Llei 26/2010 i la Llei 40/2015 són normes de règim jurídic.
+    referencia: |-
+      Art. 5 Llei 29/2010
+    revisio: revisada
+
+  - id: G02-020
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Serveis públics proactius
+    origen: |-
+      test2024: tema 2, pregunta 10
+    enunciat: |-
+      Què implica que els serveis públics digitals siguin proactius?
+    opcions:
+      - |-
+        Que l'Administració ha de complir les obligacions de publicitat activa.
+      - |-
+        Que l'Administració respon proactivament del compliment de les seves obligacions.
+      - |-
+        Que s'informa les persones, de manera anticipada, dels serveis als quals poden accedir.
+      - |-
+        Que els serveis només s'ofereixen a les persones que els han sol·licitat.
+    correcta: C
+    explicacio: |-
+      Els serveis proactius informen les persones, amb el seu consentiment, de manera predictiva i anticipada dels serveis als quals poden accedir; el Registre de consentiments centralitza aquestes autoritzacions. La publicitat activa és una obligació de transparència, la responsabilitat proactiva és un principi de protecció de dades, i oferir els serveis només a qui els sol·licita és justament el contrari de la proactivitat.
+    referencia: |-
+      Serveis públics digitals, proactius i personalitzats
+    revisio: revisada

@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       En el marc de la Llei 2/2023, l'OAC exerceix les funcions d'Autoritat Independent de Protecció de l'Informant. El canal extern admet comunicacions anònimes i no exigeix haver utilitzat prèviament el canal intern.
     revisio: pendent
+
+  - id: G06-011
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Funció del Síndic de Greuges
+    origen: |-
+      test2024: tema 6, pregunta 1
+    enunciat: |-
+      Quina és la funció principal del Síndic de Greuges?
+    opcions:
+      - |-
+        Defensar només els drets i les llibertats reconeguts a l'Estatut.
+      - |-
+        Defensar els drets i les llibertats constitucionals i estatutaris.
+      - |-
+        Defensar només els drets fonamentals enumerats a la Constitució.
+      - |-
+        Defensar essencialment els drets i les llibertats dels infants.
+    correcta: B
+    explicacio: |-
+      El Síndic de Greuges és una institució estatutària que té com a funció principal la protecció i defensa dels drets i les llibertats reconeguts per la Constitució i l'Estatut d'autonomia. No es limita als drets estatutaris ni als fonamentals de la Constitució, i la defensa dels infants n'és només un dels àmbits.
+    referencia: |-
+      El Síndic de Greuges: naturalesa i marc normatiu
+    revisio: revisada
+
+  - id: G06-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Mandat del Síndic
+    origen: |-
+      test2024: tema 6, pregunta 2
+    enunciat: |-
+      Quin mandat té el síndic o síndica de greuges i pot ser reelegit per al mandat següent?
+    opcions:
+      - |-
+        Sis anys, sense reelecció per al mandat immediatament posterior.
+      - |-
+        Cinc anys, renovables una sola vegada, com la direcció de l'APDCAT.
+      - |-
+        Sis anys, renovables sense límit si s'obtenen tres cinquenes parts.
+      - |-
+        Nou anys, en un mandat únic que no es pot renovar mai.
+    correcta: A
+    explicacio: |-
+      El síndic o síndica és elegit pel Parlament per majoria de tres cinquenes parts dels seus membres, amb un mandat de 6 anys i sense possibilitat de reelecció per al mandat immediatament posterior. Els cinc anys renovables una vegada corresponen a la direcció de l'APDCAT.
+    referencia: |-
+      El Síndic de Greuges: elecció i mandat
+    revisio: revisada
+
+  - id: G06-013
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Legitimació per presentar queixes al Síndic
+    origen: |-
+      test2024: tema 6, pregunta 3
+    enunciat: |-
+      Qui no pot presentar una queixa davant el Síndic de Greuges?
+    opcions:
+      - |-
+        Una persona estrangera que no resideix a Catalunya ni a Espanya.
+      - |-
+        Una persona menor d'edat que invoca un interès legítim.
+      - |-
+        Una persona internada en un centre penitenciari.
+      - |-
+        Una autoritat administrativa, sobre la seva pròpia competència.
+    correcta: D
+    explicacio: |-
+      Poden presentar queixes les persones físiques i jurídiques que invoquin un dret o un interès legítim, i ni la nacionalitat, ni la residència, ni l'edat, ni la situació d'internament o privació de llibertat no hi poden ser un impediment. En canvi, les autoritats administratives no poden presentar queixes en assumptes de la seva competència.
+    referencia: |-
+      El Síndic de Greuges: inici de les actuacions i legitimació
+    revisio: revisada
+
+  - id: G06-014
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Incompliment de les resolucions del Síndic
+    origen: |-
+      test2024: tema 6, pregunta 4
+    enunciat: |-
+      Quina de les mesures següents pot adoptar el Síndic quan una administració incompleix les seves resolucions?
+    opcions:
+      - |-
+        Impugnar l'incompliment davant la jurisdicció contenciosa.
+      - |-
+        Anul·lar l'acte administratiu que va originar la queixa.
+      - |-
+        Fer públics els suggeriments formulats i els incompliments.
+      - |-
+        Imposar multes coercitives a l'administració incomplidora.
+    correcta: C
+    explicacio: |-
+      Davant l'incompliment, el Síndic pot requerir l'administració perquè compleixi, presentar un informe especial davant la Comissió del Síndic i fer públics els suggeriments i les recomanacions i els incompliments. No pot impugnar l'incompliment davant la jurisdicció contenciosa, no té potestat per anul·lar o modificar actes i no pot imposar multes.
+    referencia: |-
+      El Síndic de Greuges: efectes de les resolucions
+    revisio: revisada
+
+  - id: G06-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Àmbit de l'APDCAT
+    origen: |-
+      test2024: tema 6, pregunta 5
+    enunciat: |-
+      Quin dels tractaments de dades següents pot supervisar l'Autoritat Catalana de Protecció de Dades (APDCAT)?
+    opcions:
+      - |-
+        El d'una concessionària municipal, respecte de les dades del servei.
+      - |-
+        El d'una escola privada no concertada, en la seva gestió ordinària.
+      - |-
+        El d'una empresa privada sense cap vinculació amb el sector públic.
+      - |-
+        El d'una entitat bancària privada que té la seu social a Barcelona.
+    correcta: A
+    explicacio: |-
+      L'APDCAT supervisa els tractaments del sector públic de Catalunya, com els del Síndic de Greuges o d'un ajuntament, i els d'empreses concessionàries de serveis públics pel que fa a les dades vinculades al servei. Els tractaments ordinaris d'una escola privada no concertada o d'empreses privades sense vinculació amb el sector públic corresponen, amb caràcter general, a l'AEPD.
+    referencia: |-
+      Autoritat Catalana de Protecció de Dades: àmbit
+    revisio: revisada
+
+  - id: G06-016
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Direcció de l'APDCAT
+    origen: |-
+      test2024: tema 6, pregunta 6
+    enunciat: |-
+      Com s'elegeix la persona titular de la direcció de l'APDCAT i quin mandat té?
+    opcions:
+      - |-
+        La designa el Govern; cinc anys, renovables una sola vegada.
+      - |-
+        La tria el Parlament per 3/5; sis anys, sense reelecció immediata.
+      - |-
+        La tria el Parlament per 3/5 o absoluta; sis anys, no renovables.
+      - |-
+        La tria el Parlament per 3/5 o absoluta; cinc anys, renovables un cop.
+    correcta: D
+    explicacio: |-
+      La direcció de l'APDCAT l'elegeix el Parlament per majoria de 3/5 en primera votació o majoria absoluta en la segona, amb un mandat de 5 anys renovable una sola vegada. Els sis anys sense reelecció immediata corresponen al Síndic, i els sis anys no renovables, a la direcció de l'Oficina Antifrau.
+    referencia: |-
+      Autoritat Catalana de Protecció de Dades: elecció i mandat
+    revisio: revisada
+
+  - id: G06-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Personal inspector de l'APDCAT
+    origen: |-
+      test2024: tema 6, pregunta 7
+    enunciat: |-
+      Quina condició té el personal inspector de l'APDCAT en l'exercici de les seves funcions?
+    opcions:
+      - |-
+        La de policia judicial, sense deure de secret.
+      - |-
+        La d'autoritat pública, sotmesa al deure de secret.
+      - |-
+        La de personal laboral amb funcions auxiliars.
+      - |-
+        La d'autoritat pública, però sense deure de secret.
+    correcta: B
+    explicacio: |-
+      El personal inspector té la condició d'autoritat pública en l'exercici de les seves funcions i està sotmès al deure de secret. Els llocs amb funcions d'inspecció estan reservats al personal funcionari, i responsables i encarregats tenen el deure de col·laborar amb les inspeccions.
+    referencia: |-
+      Autoritat Catalana de Protecció de Dades: potestat d'inspecció
+    revisio: revisada
+
+  - id: G06-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Finalitats de l'Oficina Antifrau
+    origen: |-
+      test2024: tema 6, pregunta 8
+    enunciat: |-
+      Quina d'aquestes funcions no correspon a l'Oficina Antifrau de Catalunya?
+    opcions:
+      - |-
+        Prevenir i investigar l'ús il·legal de fons públics.
+      - |-
+        Assessorar i recomanar mesures contra la corrupció.
+      - |-
+        Anul·lar actes administratius dictats amb desviació de poder.
+      - |-
+        Impulsar la integritat i la transparència en el sector públic.
+    correcta: C
+    explicacio: |-
+      L'Oficina Antifrau té funcions preventives i investigadores, d'assessorament i de foment de la integritat, la transparència i l'ètica pública. No substitueix els òrgans administratius o judicials: no té potestat per anul·lar actes administratius ni per determinar responsabilitats penals.
+    referencia: |-
+      Oficina Antifrau de Catalunya: finalitats
+    revisio: revisada
+
+  - id: G06-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Àmbit d'investigació de l'Oficina Antifrau
+    origen: |-
+      test2024: tema 6, pregunta 9
+    enunciat: |-
+      Quin d'aquests organismes pot investigar l'Oficina Antifrau sense que el mateix organisme ho sol·liciti?
+    opcions:
+      - |-
+        La Direcció General de la Policia.
+      - |-
+        La Mesa del Parlament de Catalunya.
+      - |-
+        La institució del Síndic de Greuges.
+      - |-
+        La Sindicatura de Comptes de Catalunya.
+    correcta: A
+    explicacio: |-
+      Les competències de l'Oficina Antifrau s'estenen a organismes com l'APDCAT o la Direcció General de la Policia. En canvi, respecte del Parlament i de les institucions estatutàries, com el Síndic de Greuges o la Sindicatura de Comptes, només pot actuar a sol·licitud de les institucions mateixes.
+    referencia: |-
+      Oficina Antifrau de Catalunya: àmbit d'actuació
+    revisio: revisada
+
+  - id: G06-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Direcció de l'Oficina Antifrau
+    origen: |-
+      test2024: tema 6, pregunta 10
+    enunciat: |-
+      A proposta de qui elegeix el Parlament la direcció de l'Oficina Antifrau, i amb quin mandat?
+    opcions:
+      - |-
+        Del president de la Generalitat; nou anys, no renovables.
+      - |-
+        Del president de la Generalitat; sis anys, no renovables.
+      - |-
+        De la presidència del Parlament; sis anys, no renovables.
+      - |-
+        Del president de la Generalitat; cinc anys, renovables un cop.
+    correcta: B
+    explicacio: |-
+      La direcció de l'Oficina Antifrau l'elegeix el Parlament a proposta del president o presidenta de la Generalitat, després de comparèixer davant la comissió parlamentària, per majoria de 3/5 en primera votació o absoluta en la segona. El mandat és de 6 anys, no renovable. Els cinc anys renovables un cop són propis de la direcció de l'APDCAT.
+    referencia: |-
+      Oficina Antifrau de Catalunya: elecció i mandat
+    revisio: revisada

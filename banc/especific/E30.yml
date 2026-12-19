@@ -7,7 +7,7 @@ titol: |-
 preguntes:
   - id: E30-001
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Estacionarietat feble
@@ -31,7 +31,7 @@ preguntes:
       \[ E(Y_t)=\mu,\qquad \operatorname{Cov}(Y_t,Y_{t-h})=\gamma(h). \]
 
       La sèrie pot fluctuar i presentar dependència temporal. No cal que les observacions siguin independents.
-    revisio: pendent
+    revisio: revisada
 
   - id: E30-002
     tipus: teorica
@@ -57,7 +57,7 @@ preguntes:
       L'ergodicitat permet relacionar els promitjos temporals d'una trajectòria amb característiques del procés, sota les condicions corresponents.
 
       Això justifica estimar aquestes característiques amb una realització llarga. No elimina l'autocorrelació ni la incertesa predictiva.
-    revisio: pendent
+    revisio: revisada
 
   - id: E30-003
     tipus: teorica
@@ -87,7 +87,7 @@ preguntes:
       L'MA(1) combina la innovació actual amb la del període anterior. Una innovació $\varepsilon_t$ contribueix a $Y_t$ amb coeficient 1 i a $Y_{t+1}$ amb coeficient $\theta$, però no als períodes posteriors.
 
       No és una mitjana aritmètica de valors observats, ni una autoregressió sobre $Y_{t-1}$.
-    revisio: pendent
+    revisio: revisada
 
   - id: E30-004
     tipus: teorica
@@ -113,11 +113,11 @@ preguntes:
       ADF té com a hipòtesi nul·la una arrel unitària. KPSS té com a nul·la l'estacionarietat, al voltant d'un nivell o d'una tendència segons l'especificació.
 
       La manca de rebuig no prova la hipòtesi nul·la. Cal valorar els termes deterministes, els retards i la potència dels contrasts.
-    revisio: pendent
+    revisio: revisada
 
   - id: E30-005
     tipus: teorica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Identificació en un VAR estructural
@@ -141,7 +141,7 @@ preguntes:
       Les innovacions del VAR reduït poden combinar diversos xocs estructurals. Per separar-los calen restriccions addicionals justificades, com restriccions contemporànies, de llarg termini o de signe.
 
       La interpretació econòmica i causal depèn de la validesa d'aquestes restriccions, no només de l'ajust o la predicció del model.
-    revisio: pendent
+    revisio: revisada
 
   - id: E30-006
     tipus: practica
@@ -175,11 +175,11 @@ preguntes:
       \[ \hat Y_{t+1\mid t} =10+0{,}8(15-10) =10+4 =14. \]
 
       La desviació predita es redueix, però cal tornar a sumar la mitjana.
-    revisio: pendent
+    revisio: revisada
 
   - id: E30-007
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Diferència estacional
@@ -209,7 +209,7 @@ preguntes:
       \[ 130-100=30. \]
 
       És una diferència en les unitats originals, no una taxa de variació ni un quocient.
-    revisio: pendent
+    revisio: revisada
 
   - id: E30-008
     tipus: practica
@@ -237,7 +237,7 @@ preguntes:
       En un AR(1) estacionari, la FAC decau geomètricament i la FACP es talla després del primer retard.
 
       En un MA(1), el tall es produeix en la FAC. Aquests són patrons poblacionals: en una mostra, les funcions estimades presenten fluctuacions.
-    revisio: pendent
+    revisio: revisada
 
   - id: E30-009
     tipus: practica
@@ -271,7 +271,7 @@ preguntes:
       \[ Y_t-2X_t=z_t. \]
 
       Això defineix una relació de cointegració. Les sèries poden tenir tendències estocàstiques, mentre que la desviació respecte de la relació de llarg termini és estacionària.
-    revisio: pendent
+    revisio: revisada
 
   - id: E30-010
     tipus: practica
@@ -309,4 +309,1021 @@ preguntes:
       El model prediu una disminució d'una unitat de $Y$.
 
       El valor 4 correspondria a la desviació posterior si la relació de llarg termini és estable, $X$ no canvia i només actua aquesta correcció. No és el canvi de $Y$ que es demana.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E30-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Soroll blanc
+    enunciat: |-
+      Quines propietats té un soroll blanc $\varepsilon_t$?
+    opcions:
+      - |-
+        Una tendència lineal i una variància que creix amb el temps.
+      - |-
+        Autocorrelació positiva i constant a tots els retards.
+      - |-
+        Esperança diferent de zero i autocovariàncies que decauen.
+      - |-
+        Esperança zero, variància constant i sense autocorrelació.
+    correcta: D
+    explicacio: |-
+      Un soroll blanc té esperança zero, variància constant i autocovariàncies nul·les per a retards diferents de zero. Representa innovacions sense dependència lineal temporal.
+    referencia: |-
+      Estacionarietat, ergodicitat i autocovariàncies
+    revisio: revisada
+
+  - id: E30-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Passeig aleatori
+    enunciat: |-
+      En un passeig aleatori $Y_t=Y_{t-1}+\varepsilon_t$, quin efecte té un xoc sobre el nivell de la sèrie?
+    opcions:
+      - |-
+        Desapareix al període següent.
+      - |-
+        És permanent, perquè els xocs s'acumulen.
+      - |-
+        Decau geomètricament fins a desaparèixer.
+      - |-
+        Només afecta la variància, no el nivell.
+    correcta: B
+    explicacio: |-
+      El passeig aleatori té una arrel unitària: els xocs s'acumulen i tenen efectes permanents sobre el nivell. La seva primera diferència, $\Delta Y_t=\varepsilon_t$, és soroll blanc. El decaïment geomètric correspon a un AR(1) estacionari.
+    referencia: |-
+      Tendències, arrels unitàries i canvi estructural
+    revisio: revisada
+
+  - id: E30-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Ordres d'un ARIMA
+    enunciat: |-
+      En un model ARIMA($p,d,q$), què indica $d$?
+    opcions:
+      - |-
+        El nombre de diferenciacions aplicades a la sèrie.
+      - |-
+        El nombre de retards autoregressius del model.
+      - |-
+        El nombre d'innovacions passades que inclou el model.
+      - |-
+        La periodicitat estacional de les dades de la sèrie.
+    correcta: A
+    explicacio: |-
+      Un ARIMA($p,d,q$) aplica un ARMA($p,q$) a la sèrie diferenciada $d$ vegades. $p$ és l'ordre autoregressiu i $q$ el de la mitjana mòbil; la periodicitat estacional apareix en els SARIMA.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Notació SARIMA
+    enunciat: |-
+      En un model $\operatorname{SARIMA}(p,d,q)(P,D,Q)_s$ per a dades mensuals, què representa $s$?
+    opcions:
+      - |-
+        L'ordre de diferenciació ordinària.
+      - |-
+        El nombre de paràmetres estacionals.
+      - |-
+        La periodicitat estacional, normalment 12.
+      - |-
+        El nombre d'anys de la sèrie.
+    correcta: C
+    explicacio: |-
+      Les minúscules descriuen la part ordinària, les majúscules la part estacional, i $s$ és la periodicitat: 12 en dades mensuals, 4 en trimestrals.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Validació de prediccions
+    enunciat: |-
+      Com s'ha de validar la capacitat predictiva d'un model de sèries temporals?
+    opcions:
+      - |-
+        Barrejant aleatòriament les observacions en grups d'entrenament i prova.
+      - |-
+        Estimant amb el passat i predint períodes posteriors.
+      - |-
+        Comprovant només l'ajust dins de la mostra.
+      - |-
+        Predint els primers períodes amb els darrers.
+    correcta: B
+    explicacio: |-
+      La validació ha de respectar l'ordre temporal: entrenar amb el passat i predir períodes posteriors. Barrejar aleatòriament passat i futur pot donar una avaluació massa optimista.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estacionarietat estricta i feble
+    enunciat: |-
+      Quina relació hi ha entre l'estacionarietat estricta i la feble?
+    opcions:
+      - |-
+        L'estricta implica la feble si existeixen els segons moments.
+      - |-
+        La feble implica sempre l'estricta, perquè és més general.
+      - |-
+        Són equivalents quan la sèrie no té tendència determinista.
+      - |-
+        L'estricta només exigeix mitjana i variància constants.
+    correcta: A
+    explicacio: |-
+      L'estacionarietat estricta exigeix que totes les distribucions conjuntes siguin invariants a desplaçaments temporals. Si existeixen els segons moments, implica la feble. La feble, que només imposa condicions sobre mitjana, variància i covariàncies, no implica l'estricta en general.
+    referencia: |-
+      Estacionarietat, ergodicitat i autocovariàncies
+    revisio: revisada
+
+  - id: E30-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Autocorrelació parcial
+    enunciat: |-
+      Què mesura la funció d'autocorrelació parcial (FACP) al retard $h$?
+    opcions:
+      - |-
+        La correlació entre $Y_t$ i $Y_{t-h}$ sense controlar cap altre retard.
+      - |-
+        La suma de les autocorrelacions des del retard 1 fins al $h$.
+      - |-
+        La relació amb $Y_{t-h}$ després de controlar els retards intermedis.
+      - |-
+        La variància de la sèrie un cop diferenciada $h$ vegades.
+    correcta: C
+    explicacio: |-
+      La FACP mesura la relació amb un retard després de controlar els retards intermedis. La correlació sense controlar res és la FAC.
+    referencia: |-
+      Estacionarietat, ergodicitat i autocovariàncies
+    revisio: revisada
+
+  - id: E30-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Invertibilitat
+    enunciat: |-
+      Què garanteix la condició d'invertibilitat d'un model MA?
+    opcions:
+      - |-
+        Que el model sigui estacionari, amb independència dels coeficients.
+      - |-
+        Que la FAC decaigui geomètricament en lloc de tallar-se.
+      - |-
+        Que la sèrie no tingui cap arrel unitària autoregressiva.
+      - |-
+        Que es puguin recuperar les innovacions a partir de la sèrie.
+    correcta: D
+    explicacio: |-
+      Un MA($q$) amb coeficients finits ja és estacionari. La invertibilitat permet recuperar les innovacions a partir dels valors de la sèrie; en l'MA(1) s'imposa habitualment $|\theta|<1$.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Soroll blanc i independència
+    enunciat: |-
+      Un soroll blanc té autocovariàncies nul·les. Implica que les seves observacions són independents?
+    opcions:
+      - |-
+        Sí: covariàncies nul·les equivalen sempre a independència.
+      - |-
+        No necessàriament; sí sota gaussianitat conjunta.
+      - |-
+        No: un soroll blanc sempre té alguna dependència lineal.
+      - |-
+        Sí, sempre que la mitjana sigui exactament zero.
+    correcta: B
+    explicacio: |-
+      El soroll blanc no té dependència lineal temporal, però això no implica necessàriament independència. Sota gaussianitat conjunta, covariàncies nul·les sí que impliquen independència.
+    referencia: |-
+      Estacionarietat, ergodicitat i autocovariàncies
+    revisio: revisada
+
+  - id: E30-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contrast de Ljung–Box
+    enunciat: |-
+      El contrast de Ljung–Box sobre els residus d'un model no rebutja la hipòtesi nul·la. Què es pot concloure?
+    opcions:
+      - |-
+        Que el model és correcte i que les prediccions seran fiables.
+      - |-
+        Que els residus són independents i segueixen una llei normal.
+      - |-
+        No s'hi detecta autocorrelació, però això no prova el model.
+      - |-
+        Que la sèrie original no tenia cap autocorrelació temporal.
+    correcta: C
+    explicacio: |-
+      Ljung–Box comprova conjuntament les autocorrelacions residuals fins a diversos retards. No rebutjar-lo indica que els residus són compatibles amb soroll blanc, però no demostra que el model sigui correcte.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tendència determinista i estocàstica
+    enunciat: |-
+      Una sèrie té una arrel unitària. Què passa si se li resta una tendència lineal estimada?
+    opcions:
+      - |-
+        No s'elimina l'arrel unitària: cal diferenciar la sèrie.
+      - |-
+        La sèrie resultant passa a ser estacionària al voltant de zero.
+      - |-
+        Els xocs passen a tenir efectes transitoris sobre el nivell.
+      - |-
+        L'arrel unitària queda convertida en una estacionalitat.
+    correcta: A
+    explicacio: |-
+      Una tendència determinista i una d'estocàstica poden produir gràfics semblants, però requereixen tractaments diferents. Restar una recta no elimina una arrel unitària; la diferenciació sí que pot donar una sèrie estacionària.
+    referencia: |-
+      Tendències, arrels unitàries i canvi estructural
+    revisio: revisada
+
+  - id: E30-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Causalitat de Granger
+    enunciat: |-
+      Què indica que una variable $X$ «causi en el sentit de Granger» una variable $Y$?
+    opcions:
+      - |-
+        Que $X$ és la causa substantiva dels canvis de $Y$.
+      - |-
+        Que $X$ i $Y$ estan cointegrades a llarg termini.
+      - |-
+        Que el passat de $Y$ millora la predicció de $X$.
+      - |-
+        Que el passat de $X$ millora la predicció de $Y$.
+    correcta: D
+    explicacio: |-
+      La causalitat de Granger és una noció predictiva: el passat d'una variable millora la predicció d'una altra, condicionant a la informació inclosa. No demostra causalitat substantiva ni cointegració.
+    referencia: |-
+      Models VAR i impuls–resposta
+    revisio: revisada
+
+  - id: E30-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Regressió espúria
+    enunciat: |-
+      Dues sèries $I(1)$ independents tenen una correlació molt alta en nivells. Quina és la interpretació adequada?
+    opcions:
+      - |-
+        La correlació alta demostra que les sèries estan cointegrades.
+      - |-
+        Pot ser una regressió espúria: la correlació no és suficient.
+      - |-
+        La correlació alta indica una relació causal entre les dues.
+      - |-
+        Cal concloure que les dues sèries són estacionàries en nivells.
+    correcta: B
+    explicacio: |-
+      Regressar sèries no estacionàries sense una relació adequada pot produir regressions espúries. La cointegració exigeix que una combinació lineal sigui estacionària; una correlació alta entre nivells no és suficient.
+    referencia: |-
+      Cointegració i correcció de l'error
+    revisio: revisada
+
+  - id: E30-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Combinació d'ADF i KPSS
+    enunciat: |-
+      Sobre una sèrie, l'ADF rebutja la hipòtesi nul·la i el KPSS no la rebutja. Quina conclusió és adequada?
+    opcions:
+      - |-
+        És compatible amb una arrel unitària en la sèrie en nivells.
+      - |-
+        Els contrastos es contradiuen i, per tant, no aporten informació.
+      - |-
+        És compatible amb estacionarietat, amb les especificacions usades.
+      - |-
+        Prova, sense cap incertesa, que la sèrie és estacionària.
+    correcta: C
+    explicacio: |-
+      L'ADF té com a nul·la una arrel unitària i el KPSS, l'estacionarietat. Rebutjar l'ADF i no rebutjar el KPSS és compatible amb estacionarietat sota les especificacions utilitzades. No són proves que certifiquin una propietat sense incertesa.
+    referencia: |-
+      Tendències, arrels unitàries i canvi estructural
+    revisio: revisada
+
+  - id: E30-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Valors crítics d'Engle–Granger
+    enunciat: |-
+      En el segon pas d'Engle–Granger es contrasta l'estacionarietat dels residus. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Cal valors crítics específics, perquè els residus provenen d'una relació estimada.
+      - |-
+        Es fan servir els valors crítics de l'ADF ordinari sobre dades observades.
+      - |-
+        La hipòtesi nul·la és l'existència de cointegració.
+      - |-
+        El procediment identifica conjuntament totes les relacions de cointegració.
+    correcta: A
+    explicacio: |-
+      La nul·la del contrast residual és absència de cointegració. Calen valors crítics específics, no els d'un ADF ordinari, perquè els residus provenen d'una relació estimada. Engle–Granger no identifica conjuntament diverses relacions; per això es fa servir Johansen.
+    referencia: |-
+      Cointegració i correcció de l'error
+    revisio: revisada
+
+  - id: E30-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Rang de cointegració
+    enunciat: |-
+      En un sistema de $K$ variables $I(1)$, quina afirmació sobre el rang de cointegració és correcta?
+    opcions:
+      - |-
+        És el nombre de parelles de variables molt correlacionades.
+      - |-
+        Pot valer entre 1 i $K$, perquè sempre n'hi ha almenys una.
+      - |-
+        Sempre val $K-1$, perquè cada variable s'ajusta a les altres.
+      - |-
+        Compta relacions independents i pot valer entre 0 i $K-1$.
+    correcta: D
+    explicacio: |-
+      Amb $K$ variables $I(1)$ pot haver-hi entre 0 i $K-1$ relacions de cointegració independents. El rang compta relacions independents, no parelles amb correlació alta. Johansen el determina amb els contrastos de traça i de màxim valor propi.
+    referencia: |-
+      Cointegració i correcció de l'error
+    revisio: revisada
+
+  - id: E30-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Identificació recursiva
+    enunciat: |-
+      En un SVAR identificat recursivament amb la descomposició de Cholesky, quina afirmació és correcta?
+    opcions:
+      - |-
+        Els resultats no depenen de l'ordre de les variables.
+      - |-
+        L'ordre de les variables pot modificar els resultats.
+      - |-
+        La descomposició demostra la causalitat entre variables.
+      - |-
+        Només es pot aplicar si les variables estan cointegrades.
+    correcta: B
+    explicacio: |-
+      La identificació de Cholesky imposa un ordre entre les variables, i aquest ordre pot modificar els resultats. La interpretació causal depèn de la validesa de les restriccions, i la identificació és una qüestió diferent de la cointegració.
+    referencia: |-
+      Cointegració i correcció de l'error
+    revisio: revisada
+
+  - id: E30-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Canvi estructural i arrel unitària
+    enunciat: |-
+      Una sèrie estacionària té un canvi permanent de nivell no modelitzat. Quin risc hi ha en aplicar-hi un contrast d'arrel unitària?
+    opcions:
+      - |-
+        Cap: els contrastos d'arrel unitària són robustos a les ruptures.
+      - |-
+        Que el contrast rebutgi sempre l'arrel unitària.
+      - |-
+        Que la sèrie sembli tenir una arrel unitària.
+      - |-
+        Que la ruptura es confongui amb una observació atípica estacionària.
+    correcta: C
+    explicacio: |-
+      Ignorar un canvi estructural pot deteriorar la predicció i fer que una sèrie sembli tenir una arrel unitària. Es poden considerar indicadors de ruptura i contrastos amb data coneguda o desconeguda, i cal distingir una ruptura persistent d'una observació atípica puntual.
+    referencia: |-
+      Tendències, arrels unitàries i canvi estructural
+    revisio: revisada
+
+  - id: E30-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sèries cointegrades en diferències
+    enunciat: |-
+      Dues sèries estan cointegrades i es modelitzen amb un VAR només en primeres diferències. Què es perd?
+    opcions:
+      - |-
+        La informació de llarg termini i el mecanisme de correcció.
+      - |-
+        Res: amb sèries $I(1)$ diferenciar sempre és la millor opció.
+      - |-
+        La dinàmica de curt termini de les dues sèries del sistema.
+      - |-
+        L'estacionarietat de les dues sèries un cop diferenciades.
+    correcta: A
+    explicacio: |-
+      Diferenciar totes les sèries sense incorporar la correcció de l'error pot perdre la informació de llarg termini. El VECM inclou les relacions de cointegració, les velocitats d'ajust i els retards dels canvis de curt termini. Imposar una cointegració inexistent també seria un error.
+    referencia: |-
+      Cointegració i correcció de l'error
+    revisio: revisada
+
+  - id: E30-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sobrediferenciació
+    enunciat: |-
+      Es diferencia una sèrie que ja era soroll blanc. Quina conseqüència té?
+    opcions:
+      - |-
+        La sèrie diferenciada continua sent un soroll blanc.
+      - |-
+        La sèrie diferenciada té una arrel unitària autoregressiva.
+      - |-
+        La variància de la sèrie diferenciada es redueix a la meitat.
+      - |-
+        Apareix un MA(1) amb $\theta=-1$, no invertible.
+    correcta: D
+    explicacio: |-
+      Cal evitar diferenciar innecessàriament, perquè pot introduir dependència artificial. Si $Y_t=\varepsilon_t$, aleshores $\Delta Y_t=\varepsilon_t-\varepsilon_{t-1}$: un MA(1) amb $\theta=-1$, que no és invertible i té el doble de variància.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      FAC d'un AR(1)
+    enunciat: |-
+      Un AR(1) estacionari té $\phi=0{,}8$. Quant val l'autocorrelació al retard 2?
+    opcions:
+      - |-
+        $0{,}80$.
+      - |-
+        $1{,}60$.
+      - |-
+        $0{,}64$.
+      - |-
+        $0{,}40$.
+    correcta: C
+    explicacio: |-
+      En un AR(1) estacionari, $\rho(h)=\phi^h$:
+
+      \[ \rho(2)=0{,}8^2=0{,}64. \]
+
+      $1{,}60$ multiplica per 2 en lloc d'elevar al quadrat, i $0{,}40$ divideix per 2.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Primera diferència
+    enunciat: |-
+      Una sèrie val 115 al període $t-1$ i 120 al període $t$. Quant val la primera diferència $\Delta Y_t$?
+    opcions:
+      - |-
+        5.
+      - |-
+        $-5$.
+      - |-
+        235.
+      - |-
+        $1{,}04$.
+    correcta: A
+    explicacio: |-
+      \[ \Delta Y_t=Y_t-Y_{t-1}=120-115=5. \]
+
+      $-5$ resta a l'inrevés, i $1{,}04$ és el quocient, no la diferència.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Autocorrelació a partir d'autocovariàncies
+    enunciat: |-
+      Una sèrie estacionària té $\gamma(0)=4$ i $\gamma(1)=2$. Quant val $\rho(1)$?
+    opcions:
+      - |-
+        2.
+      - |-
+        1.
+      - |-
+        8.
+      - |-
+        $0{,}50$.
+    correcta: D
+    explicacio: |-
+      \[ \rho(1)=\frac{\gamma(1)}{\gamma(0)}=\frac24=0{,}50. \]
+
+      2 és l'autocovariància sense estandarditzar, 8 en fa el producte, i 1 divideix per la desviació típica ($\sqrt4=2$) en lloc de la variància.
+    referencia: |-
+      Estacionarietat, ergodicitat i autocovariàncies
+    revisio: revisada
+
+  - id: E30-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mitjana d'un AR(1) amb intercept
+    enunciat: |-
+      Una sèrie segueix $Y_t=2+0{,}6Y_{t-1}+\varepsilon_t$. Quina és la seva mitjana?
+    opcions:
+      - |-
+        2.
+      - |-
+        5.
+      - |-
+        $3{,}33$.
+      - |-
+        $1{,}25$.
+    correcta: B
+    explicacio: |-
+      La mitjana no és l'intercept:
+
+      \[ \mu=\frac{c}{1-\phi}=\frac{2}{0{,}4}=5. \]
+
+      $3{,}33$ divideix per $\phi$, i $1{,}25$ divideix per $1+\phi$.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Variància d'un AR(1)
+    enunciat: |-
+      Un AR(1) estacionari té $\phi=0{,}6$ i innovacions amb variància 1. Quina és la variància del procés?
+    opcions:
+      - |-
+        $1{,}5625$.
+      - |-
+        $2{,}5$.
+      - |-
+        1.
+      - |-
+        $0{,}64$.
+    correcta: A
+    explicacio: |-
+      \[ \gamma(0)=\frac{\sigma^2}{1-\phi^2}=\frac{1}{0{,}64}=1{,}5625. \]
+
+      $2{,}5$ divideix per $1-\phi$, 1 és la variància de les innovacions, i $0{,}64$ és el denominador.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      FAC d'un MA(1)
+    enunciat: |-
+      Una sèrie segueix $Y_t=\mu+\varepsilon_t+0{,}5\varepsilon_{t-1}$. Quant val l'autocorrelació al retard 1?
+    opcions:
+      - |-
+        $0{,}50$.
+      - |-
+        $0{,}33$.
+      - |-
+        $0{,}40$.
+      - |-
+        $0{,}25$.
+    correcta: C
+    explicacio: |-
+      En un MA(1),
+
+      \[ \rho(1)=\frac{\theta}{1+\theta^2}=\frac{0{,}5}{1{,}25}=0{,}40. \]
+
+      $0{,}50$ és $\theta$, $0{,}33$ divideix per $1+\theta$, i $0{,}25$ és $\theta^2$. Als retards superiors a 1, la FAC és zero.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Predicció a dos períodes
+    enunciat: |-
+      Una sèrie segueix $Y_t-10=0{,}5(Y_{t-1}-10)+\varepsilon_t$ i l'últim valor és 18. Quina és la predicció dos períodes endavant?
+    opcions:
+      - |-
+        14.
+      - |-
+        2.
+      - |-
+        10.
+      - |-
+        12.
+    correcta: D
+    explicacio: |-
+      La desviació actual és 8 i es redueix multiplicant per $0{,}5$ a cada període:
+
+      \[ \hat Y_{t+2\mid t}=10+0{,}5^2\cdot8=12. \]
+
+      14 és la predicció a un període, 2 oblida sumar la mitjana, i 10 és la predicció a llarg termini.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Observacions perdudes en diferenciar
+    enunciat: |-
+      A una sèrie mensual s'hi aplica una diferència ordinària i una diferència estacional de periodicitat 12. Quantes observacions inicials es perden?
+    opcions:
+      - |-
+        2.
+      - |-
+        13.
+      - |-
+        12.
+      - |-
+        24.
+    correcta: B
+    explicacio: |-
+      La diferència estacional $\Delta_{12}$ perd 12 observacions i la diferència ordinària, una més: $d+D\cdot s=1+12=13$.
+
+      2 compta les diferències, 12 oblida la diferència ordinària, i 24 comptaria dues diferències estacionals.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Model de correcció de l'error
+    enunciat: |-
+      Un ECM estableix $\Delta Y_t=0{,}5\Delta X_t-0{,}25z_{t-1}+\varepsilon_t$, on $z$ és la desviació respecte de l'equilibri. Si $\Delta X_t=2$ i $z_{t-1}=8$, quin canvi esperat de $Y$ prediu?
+    opcions:
+      - |-
+        $-1$.
+      - |-
+        $+3$.
+      - |-
+        $-2$.
+      - |-
+        $+1$.
+    correcta: A
+    explicacio: |-
+      \[ 0{,}5\cdot2-0{,}25\cdot8=1-2=-1. \]
+
+      $+3$ suma la correcció en lloc de restar-la, $-2$ oblida el terme de curt termini, i $+1$ oblida la correcció.
+    referencia: |-
+      Cointegració i correcció de l'error
+    revisio: revisada
+
+  - id: E30-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Passeig aleatori amb deriva
+    enunciat: |-
+      Una sèrie segueix $Y_t=0{,}5+Y_{t-1}+\varepsilon_t$ i l'últim valor és 100. Quina és la predicció quatre períodes endavant?
+    opcions:
+      - |-
+        $100{,}0$.
+      - |-
+        $100{,}5$.
+      - |-
+        $102{,}0$.
+      - |-
+        $102{,}5$.
+    correcta: C
+    explicacio: |-
+      Les innovacions futures tenen esperança zero i la deriva s'acumula: $100+4\cdot0{,}5=102$.
+
+      $100{,}0$ oblida la deriva, $100{,}5$ només fa un pas, i $102{,}5$ suma cinc derives.
+    referencia: |-
+      Tendències, arrels unitàries i canvi estructural
+    revisio: revisada
+
+  - id: E30-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contrast de Johansen
+    enunciat: |-
+      En un sistema de tres variables $I(1)$, el contrast de traça de Johansen rebutja $r=0$, rebutja $r\le1$ i no rebutja $r\le2$. Quin rang de cointegració se selecciona?
+    opcions:
+      - |-
+        1.
+      - |-
+        3.
+      - |-
+        0.
+      - |-
+        2.
+    correcta: D
+    explicacio: |-
+      Els contrastos es fan seqüencialment fins al primer que no rebutja: s'escull $r=2$, que és el màxim possible amb tres variables ($K-1$).
+
+      1 s'aturaria massa aviat; 3 no és possible amb variables $I(1)$, perquè implicaria que totes fossin estacionàries.
+    referencia: |-
+      Cointegració i correcció de l'error
+    revisio: revisada
+
+  - id: E30-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estacionarietat d'un AR(2)
+    enunciat: |-
+      Una sèrie segueix $Y_t=1{,}2Y_{t-1}-0{,}35Y_{t-2}+\varepsilon_t$. És estacionària?
+    opcions:
+      - |-
+        No, perquè el primer coeficient, 1,2, és superior a 1.
+      - |-
+        Sí: les arrels, 2 i 1,43, són fora del cercle unitat.
+      - |-
+        No, perquè una de les arrels, 1,43, és més gran que 1.
+      - |-
+        No: amb $\phi_1+\phi_2=0{,}85$, és a prop d'un passeig aleatori.
+    correcta: B
+    explicacio: |-
+      El polinomi autoregressiu és $1-1{,}2z+0{,}35z^2$, amb arrels
+
+      \[ z=\frac{1{,}2\pm0{,}2}{0{,}7}, \]
+
+      és a dir, 2 i 1,43. Totes dues tenen mòdul més gran que 1: el procés és estacionari. Un coeficient superior a 1 no ho impedeix en un AR(2), i la condició exigeix arrels fora del cercle unitat.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Persistència d'un xoc
+    enunciat: |-
+      En un AR(1) amb $\phi=0{,}9$, quants períodes han de passar perquè l'efecte d'un xoc quedi per sota de la meitat del seu impacte inicial?
+    opcions:
+      - |-
+        7.
+      - |-
+        6.
+      - |-
+        10.
+      - |-
+        5.
+    correcta: A
+    explicacio: |-
+      L'efecte després de $h$ períodes és $0{,}9^h$: $0{,}9^6\approx0{,}531$ i $0{,}9^7\approx0{,}478$. Per tant, calen 7 períodes ($h=\ln0{,}5/\ln0{,}9\approx6{,}58$).
+
+      6 arrodoneix avall, 10 és $1/(1-\phi)$, l'efecte acumulat, i 5 suposa un decaïment lineal de 0,1 per període.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Predicció d'un MA(1)
+    enunciat: |-
+      Una sèrie segueix $Y_t=20+\varepsilon_t+0{,}6\varepsilon_{t-1}$, i l'última innovació estimada és 5. Quines són les prediccions a un i a dos períodes?
+    opcions:
+      - |-
+        23 i 21,8.
+      - |-
+        25 i 20.
+      - |-
+        23 i 20.
+      - |-
+        23 i 23.
+    correcta: C
+    explicacio: |-
+      A un període, $\hat Y=20+0{,}6\cdot5=23$. A dos períodes, totes les innovacions rellevants són futures i la predicció torna a la mitjana, 20.
+
+      21,8 tracta el model com un AR ($0{,}6^2\cdot5$), 25 suma la innovació sencera, i 23 i 23 suposa un efecte permanent.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Engle–Granger i ECM
+    enunciat: |-
+      La relació de llarg termini estimada és $Y=2+0{,}5X$. En el període anterior, $X=40$ i $Y=25$. L'ECM és $\Delta Y_t=0{,}4\Delta X_t-0{,}3z_{t-1}+\varepsilon_t$. Si $\Delta X_t=1$, quin canvi esperat de $Y$ prediu?
+    opcions:
+      - |-
+        $+1{,}3$.
+      - |-
+        $-0{,}9$.
+      - |-
+        $-1{,}1$.
+      - |-
+        $-0{,}5$.
+    correcta: D
+    explicacio: |-
+      La desviació anterior és $z=25-2-0{,}5\cdot40=3$, i
+
+      \[ \Delta Y=0{,}4\cdot1-0{,}3\cdot3=-0{,}5. \]
+
+      $+1{,}3$ suma la correcció, $-0{,}9$ oblida el curt termini, i $-1{,}1$ oblida l'intercept en calcular la desviació ($z=5$).
+    referencia: |-
+      Cointegració i correcció de l'error
+    revisio: revisada
+
+  - id: E30-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Graus de llibertat de Ljung–Box
+    enunciat: |-
+      S'aplica el contrast de Ljung–Box fins al retard 12 als residus d'un ARMA(1,1). Quants graus de llibertat té la distribució de referència?
+    opcions:
+      - |-
+        12.
+      - |-
+        10.
+      - |-
+        11.
+      - |-
+        14.
+    correcta: B
+    explicacio: |-
+      Sobre residus d'un ARMA($p,q$), els graus de llibertat es redueixen pels paràmetres estimats: $12-p-q=12-1-1=10$.
+
+      12 no ajusta, 11 només descompta un paràmetre, i 14 suma els paràmetres en lloc de restar-los.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Paràmetres d'un VAR
+    enunciat: |-
+      Un VAR(4) de tres variables inclou una constant a cada equació. Quants coeficients de regressió s'estimen en total?
+    opcions:
+      - |-
+        36.
+      - |-
+        13.
+      - |-
+        39.
+      - |-
+        12.
+    correcta: C
+    explicacio: |-
+      Cada equació té una constant i 4 retards de 3 variables: $1+3\cdot4=13$ coeficients. Amb tres equacions, $3\cdot13=39$.
+
+      36 oblida les constants, 13 compta una sola equació, i 12 una equació sense constant. Per això els paràmetres creixen ràpidament amb variables i retards.
+    referencia: |-
+      Models VAR i impuls–resposta
+    revisio: revisada
+
+  - id: E30-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interpretació d'ADF i KPSS
+    enunciat: |-
+      Sobre una sèrie en nivells, l'ADF dona un valor $p=0{,}40$ i el KPSS, $p=0{,}01$. Amb $\alpha=0{,}05$, què s'ha de concloure?
+    opcions:
+      - |-
+        És compatible amb no-estacionarietat; cal mirar les diferències.
+      - |-
+        Hi ha evidència d'estacionarietat, perquè l'ADF no rebutja.
+      - |-
+        Probablement falta potència, perquè els resultats discrepen.
+      - |-
+        Prova que la sèrie és $I(1)$ sense cap incertesa.
+    correcta: A
+    explicacio: |-
+      L'ADF no rebutja l'arrel unitària i el KPSS rebutja l'estacionarietat: és compatible amb no-estacionarietat. No prova res sense incertesa. La manca de potència és la lectura quan cap dels dos rebutja.
+    referencia: |-
+      Tendències, arrels unitàries i canvi estructural
+    revisio: revisada
+
+  - id: E30-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Diferència ordinària i estacional
+    enunciat: |-
+      Una sèrie mensual té aquests valors:
+
+      - $Y_t=150$ i $Y_{t-1}=140$;
+      - $Y_{t-12}=120$ i $Y_{t-13}=115$.
+
+      Quant val $\Delta\Delta_{12}Y_t$?
+    opcions:
+      - |-
+        30.
+      - |-
+        10.
+      - |-
+        55.
+      - |-
+        5.
+    correcta: D
+    explicacio: |-
+      \[ \Delta\Delta_{12}Y_t=(Y_t-Y_{t-12})-(Y_{t-1}-Y_{t-13}). \]
+
+      Per tant, $30-25=5$. 30 és només la diferència estacional, 10 només l'ordinària, i 55 suma les dues diferències estacionals.
+    referencia: |-
+      Models ARMA, ARIMA i SARIMA
+    revisio: revisada
+
+  - id: E30-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Impuls–resposta d'un AR(1)
+    enunciat: |-
+      En un AR(1) amb $\phi=0{,}7$, es produeix un xoc unitari. Quin és l'efecte tres períodes després i l'efecte acumulat a llarg termini?
+    opcions:
+      - |-
+        2,1 i 3,33.
+      - |-
+        0,343 i 3,33.
+      - |-
+        0,343 i 2,33.
+      - |-
+        0,49 i 3,33.
+    correcta: B
+    explicacio: |-
+      L'efecte als $h$ períodes és $0{,}7^h$, i $0{,}7^3=0{,}343$. L'acumulat és
+
+      \[ \sum_{h\ge0}0{,}7^h=\frac{1}{1-0{,}7}\approx3{,}33. \]
+
+      2,1 multiplica en lloc d'elevar, 2,33 exclou el període de l'impacte, i 0,49 compta dos períodes.
+    referencia: |-
+      Models VAR i impuls–resposta
+    revisio: revisada

@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       El CGE està integrat per nou membres nomenats pel president de la Generalitat. Sis són proposats pel Parlament per majoria de tres cinquenes parts i tres pel Govern, un dels quals a proposta del Consell de Governs Locals. El mandat és de sis anys i no és renovable.
     revisio: pendent
+
+  - id: G09-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Institucions de la Generalitat
+    origen: |-
+      test2024: tema 9, pregunta 1
+    enunciat: |-
+      Quin d'aquests organismes forma part de les institucions que integren la Generalitat de Catalunya?
+    opcions:
+      - |-
+        La Comissió Jurídica Assessora.
+      - |-
+        El Tribunal Superior de Justícia de Catalunya.
+      - |-
+        La Sindicatura de Comptes.
+      - |-
+        L'Administració de la Generalitat.
+    correcta: C
+    explicacio: |-
+      La Generalitat està integrada pel Parlament, la Presidència, el Govern i les altres institucions estatutàries: el Consell de Garanties Estatutàries, el Síndic de Greuges, la Sindicatura de Comptes i el Consell de l'Audiovisual. El TSJC forma part del poder judicial; la Comissió Jurídica Assessora és un òrgan consultiu del Govern, i l'Administració de la Generalitat depèn del Govern, però no és una institució estatutària.
+    referencia: |-
+      Art. 2 EAC
+    revisio: revisada
+
+  - id: G09-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Majoria de la llei electoral
+    origen: |-
+      test2024: tema 9, pregunta 2
+    enunciat: |-
+      En un Parlament de 135 diputats, la llei electoral catalana obté 85 vots favorables en la votació final sobre el conjunt del text. S'aprova?
+    opcions:
+      - |-
+        No, perquè calen almenys 90 vots, dos terços dels diputats.
+      - |-
+        Sí, perquè supera la majoria absoluta, que és de 68 vots.
+      - |-
+        Sí, perquè supera les tres cinquenes parts, que són 81 vots.
+      - |-
+        Sí, perquè n'hi ha prou amb la majoria simple dels presents.
+    correcta: A
+    explicacio: |-
+      L'Estatut exigeix aprovar la llei electoral en una votació final sobre el conjunt del text per majoria de dos terços dels diputats: $135\cdot2/3=90$ vots. Amb 85 vots se supera la majoria absoluta (68) i les tres cinquenes parts (81), però no els dos terços.
+    referencia: |-
+      Art. 56.2 EAC
+    revisio: revisada
+
+  - id: G09-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Compatibilitats dels diputats
+    origen: |-
+      test2024: tema 9, pregunta 3
+    enunciat: |-
+      Amb quina d'aquestes condicions és compatible la de diputat o diputada al Parlament de Catalunya?
+    opcions:
+      - |-
+        Senador o senadora d'elecció popular.
+      - |-
+        Diputat o diputada al Congrés.
+      - |-
+        Personal funcionari en servei actiu.
+      - |-
+        Membre del Govern de la Generalitat.
+    correcta: D
+    explicacio: |-
+      La condició de diputat és compatible amb la de càrrec electe municipal, la de senador per designació autonòmica i la de membre del Govern. És incompatible amb la de diputat al Congrés o senador d'elecció popular i, amb caràcter general, amb altres càrrecs o funcions públiques en servei actiu.
+    referencia: |-
+      El Parlament: estatut dels diputats
+    revisio: revisada
+
+  - id: G09-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Composició de la Mesa del Parlament
+    origen: |-
+      test2024: tema 9, pregunta 4
+    enunciat: |-
+      Com està integrada la Mesa del Parlament de Catalunya?
+    opcions:
+      - |-
+        President, quatre vicepresidents i quatre secretaris.
+      - |-
+        President, dos vicepresidents i quatre secretaris.
+      - |-
+        President, quatre vicepresidents i dos secretaris.
+      - |-
+        President, dos vicepresidents i dos secretaris.
+    correcta: B
+    explicacio: |-
+      La Mesa, òrgan rector col·legiat del Parlament, té set membres: el president o presidenta, dos vicepresidents i quatre secretaris. La composició de president, dos vicepresidents i dos secretaris correspon a la Mesa de la Diputació Permanent, i les comissions tenen una Mesa de president, vicepresident i secretari.
+    referencia: |-
+      El Parlament: la Mesa
+    revisio: revisada
+
+  - id: G09-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Cap de l'oposició
+    origen: |-
+      test2024: tema 9, pregunta 5
+    enunciat: |-
+      Qui declara la condició de cap de l'oposició i qui ha d'exercir-la?
+    opcions:
+      - |-
+        El president del Parlament; el president del grup de l'oposició amb més escons.
+      - |-
+        El president de la Generalitat; el president del grup de l'oposició amb més escons.
+      - |-
+        La Mesa del Parlament; el diputat de l'oposició amb més vots a les eleccions.
+      - |-
+        La Junta de Portaveus; el president de qualsevol grup que no doni suport al Govern.
+    correcta: A
+    explicacio: |-
+      La condició de cap de l'oposició la declara el president del Parlament, i correspon al diputat que presideix el grup parlamentari de l'oposició amb més escons. Ha de ser consultat, a iniciativa del president de la Generalitat, sobre els assumptes de més importància per a Catalunya i pot formular propostes de millora de l'acció de govern.
+    referencia: |-
+      El Parlament: el cap de l'oposició
+    revisio: revisada
+
+  - id: G09-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Creació dels departaments
+    origen: |-
+      test2024: tema 9, pregunta 6
+    enunciat: |-
+      Qui determina el nombre, la denominació i l'àmbit de competències dels departaments de la Generalitat?
+    opcions:
+      - |-
+        El Govern, mitjançant un decret aprovat en el seu si.
+      - |-
+        El Parlament, mitjançant una llei d'organització.
+      - |-
+        El president de la Generalitat, mitjançant un decret.
+      - |-
+        Cada conseller, per ordre, pel que fa a les competències.
+    correcta: C
+    explicacio: |-
+      El president de la Generalitat determina per decret el nombre, la denominació i l'àmbit de competències dels departaments. No ho fa el Govern com a òrgan col·legiat ni el Parlament, i els consellers dirigeixen els departaments, però no en fixen les competències.
+    referencia: |-
+      El Govern: els consellers
+    revisio: revisada
+
+  - id: G09-017
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Secret de les deliberacions del Govern
+    origen: |-
+      test2024: tema 9, pregunta 7
+    enunciat: |-
+      Quin règim tenen les deliberacions i els vots emesos en les reunions del Govern de la Generalitat?
+    opcions:
+      - |-
+        Es publiquen al Portal de la Transparència.
+      - |-
+        Es faciliten als mitjans de comunicació.
+      - |-
+        S'han de lliurar a qui les demani pel dret d'accés.
+      - |-
+        Són secrets, també després del cessament.
+    correcta: D
+    explicacio: |-
+      Les deliberacions i els vots emesos en les reunions del Govern són secrets, i el deure de secret es manté després del cessament. Per això no es publiquen ni es faciliten als mitjans ni per la via del dret d'accés.
+    referencia: |-
+      El Govern: funcionament
+    revisio: revisada
+
+  - id: G09-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Cessament dels membres del Govern
+    origen: |-
+      test2024: tema 9, pregunta 8
+    enunciat: |-
+      En quin d'aquests casos cessen els membres del Govern?
+    opcions:
+      - |-
+        Quan ho acorda la majoria absoluta dels membres del Govern.
+      - |-
+        Quan cessa el president o presidenta de la Generalitat.
+      - |-
+        Quan presenten la dimissió, encara que no sigui acceptada.
+      - |-
+        Quan el Parlament els reprova en una moció.
+    correcta: B
+    explicacio: |-
+      El Govern cessa quan cessa el president de la Generalitat. Individualment, els membres cessen per dimissió acceptada pel president, revocació del nomenament, defunció o sentència ferma que els inhabiliti. No cessen per acord dels altres membres del Govern, la dimissió ha de ser acceptada, i el Parlament no els pot fer cessar individualment.
+    referencia: |-
+      El Govern: cessament
+    revisio: revisada
+
+  - id: G09-019
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Representació de la Generalitat i de l'Estat
+    origen: |-
+      test2024: tema 9, pregunta 9
+    enunciat: |-
+      A qui correspon la més alta representació de la Generalitat i la representació ordinària de l'Estat a Catalunya?
+    opcions:
+      - |-
+        Al president o presidenta de la Generalitat.
+      - |-
+        Al president o presidenta del Parlament.
+      - |-
+        Al delegat del Govern de l'Estat a Catalunya.
+      - |-
+        Al rei o reina, com a cap de l'Estat.
+    correcta: A
+    explicacio: |-
+      El president de la Generalitat exerceix la més alta representació de la Generalitat, la representació ordinària de l'Estat a Catalunya i la direcció i coordinació de l'acció del Govern. El delegat del Govern dirigeix l'Administració de l'Estat al territori, però no té aquesta representació ordinària.
+    referencia: |-
+      La Presidència de la Generalitat
+    revisio: revisada
+
+  - id: G09-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Mandat dels membres del Consell de Garanties Estatutàries
+    origen: |-
+      test2024: tema 9, pregunta 10
+    enunciat: |-
+      Quin mandat tenen els membres del Consell de Garanties Estatutàries?
+    opcions:
+      - |-
+        Cinc anys, renovable una sola vegada.
+      - |-
+        Sis anys, no renovable.
+      - |-
+        Nou anys, no renovable.
+      - |-
+        El de la legislatura del Parlament.
+    correcta: B
+    explicacio: |-
+      El mandat dels consellers és de sis anys i no és renovable. Els proposats pel Parlament es renoven per meitats cada tres anys i els proposats pel Govern, individualment cada dos anys; per això el mandat no està vinculat a la legislatura.
+    referencia: |-
+      El Consell de Garanties Estatutàries: mandat
+    revisio: revisada

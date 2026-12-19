@@ -27,7 +27,7 @@ preguntes:
     correcta: B
     explicacio: |-
       El nivell assolit correspon als estudis completats satisfactòriament. Cursar un grau universitari no implica haver assolit aquest nivell; en aquest cas, el nivell completat és el batxillerat.
-    revisio: pendent
+    revisio: revisada
 
   - id: E40-002
     tipus: teorica
@@ -51,7 +51,7 @@ preguntes:
     correcta: B
     explicacio: |-
       L'enquesta estudia el finançament i la despesa dels centres privats. La titularitat privada és compatible amb rebre recursos públics. La despesa per alumne no equival necessàriament a la quota pagada per les famílies.
-    revisio: pendent
+    revisio: revisada
 
   - id: E40-003
     tipus: teorica
@@ -74,10 +74,12 @@ preguntes:
         Totes dues tenen el mateix denominador i només difereixen en el període de referència.
     correcta: A
     explicacio: |-
-      Les dues taxes comparteixen el numerador, però tenen denominadors diferents:
+      Les dues taxes comparteixen el numerador (crèdits superats, $S$), però tenen denominadors diferents: els crèdits presentats a avaluació ($P$) i els matriculats ($M$).
 
-      \[ \text{Èxit} =\frac{\text{Crèdits superats}}{\text{Crèdits presentats}}\cdot100, \qquad \text{Rendiment} =\frac{\text{Crèdits superats}}{\text{Crèdits matriculats}}\cdot100. \]
-    revisio: pendent
+      \[ \text{Èxit}=\frac{S}{P}\cdot100, \]
+
+      \[ \text{Rendiment}=\frac{S}{M}\cdot100. \]
+    revisio: revisada
 
   - id: E40-004
     tipus: teorica
@@ -101,11 +103,11 @@ preguntes:
     correcta: B
     explicacio: |-
       L'absència d'afiliació observada no permet classificar automàticament la persona com a aturada o inactiva. Pot treballar fora del territori o de la cobertura de la font.
-    revisio: pendent
+    revisio: revisada
 
   - id: E40-005
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Coneixement i ús lingüístic
@@ -125,7 +127,7 @@ preguntes:
     correcta: D
     explicacio: |-
       El coneixement mesura competències lingüístiques i l'ús habitual mesura la llengua emprada més sovint. Cap d'aquestes dues dades determina necessàriament la llengua inicial o d'identificació.
-    revisio: pendent
+    revisio: revisada
 
   - id: E40-006
     tipus: practica
@@ -150,10 +152,12 @@ preguntes:
     explicacio: |-
       La taxa neta inclou només l'alumnat amb l'edat teòrica corresponent; la bruta inclou tot l'alumnat del nivell:
 
-      \[ T_{\mathrm{neta}}=\frac{960}{1.000}\cdot100=96\%, \qquad T_{\mathrm{bruta}}=\frac{1.200}{1.000}\cdot100=120\%. \]
+      \[ T_{\mathrm{neta}}=\frac{960}{1.000}\cdot100=96\%, \]
+
+      \[ T_{\mathrm{bruta}}=\frac{1.200}{1.000}\cdot100=120\%. \]
 
       La taxa bruta pot superar el 100% perquè inclou alumnat d'altres edats.
-    revisio: pendent
+    revisio: revisada
 
   - id: E40-007
     tipus: practica
@@ -181,11 +185,11 @@ preguntes:
       \[ A=\frac{80}{500}\cdot100=16\%. \]
 
       La situació laboral no és un criteri d'exclusió: també s'hi compten les persones que treballen.
-    revisio: pendent
+    revisio: revisada
 
   - id: E40-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Professorat equivalent a temps complet
@@ -213,7 +217,7 @@ preguntes:
       \[ R=\frac{240}{15}=16, \]
 
       és a dir, 16 alumnes per docent equivalent a temps complet.
-    revisio: pendent
+    revisio: revisada
 
   - id: E40-009
     tipus: practica
@@ -243,11 +247,11 @@ preguntes:
       Amb pesos iguals, el percentatge és:
 
       \[ \frac{750}{1.000}\cdot100=75\%. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E40-010
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Llicències i pràctica esportiva
@@ -267,4 +271,966 @@ preguntes:
     correcta: C
     explicacio: |-
       Una persona pot tenir diverses llicències i es pot practicar esport sense estar federat. Les 1.500 llicències addicionals no impliquen exactament 1.500 persones amb dues llicències, perquè algunes en podrien tenir tres o més.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E40-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Titulació
+    enunciat: |-
+      En les estadístiques educatives, què és una titulació?
+    opcions:
+      - |-
+        L'ensenyament que una persona segueix ara.
+      - |-
+        El nivell més alt que ha completat una persona.
+      - |-
+        El nombre d'anys que ha estat escolaritzada.
+      - |-
+        La credencial obtinguda en acabar uns estudis.
+    correcta: D
+    explicacio: |-
+      La titulació és la credencial obtinguda en finalitzar uns estudis determinats. L'ensenyament que se segueix són els estudis en curs, i el nivell més alt completat és el nivell d'estudis assolit.
+    referencia: |-
+      Alumnat, professorat i estudis de la població
+    revisio: revisada
+
+  - id: E40-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Matrícules i alumnes
+    enunciat: |-
+      Per què el nombre de matrícules pot ser superior al nombre d'alumnes?
+    opcions:
+      - |-
+        Perquè les matrícules també compten el professorat.
+      - |-
+        Perquè una persona pot estar inscrita en més d'un ensenyament.
+      - |-
+        Perquè els alumnes es compten per centre i per grup.
+      - |-
+        Perquè cada alumne genera una matrícula per assignatura.
+    correcta: B
+    explicacio: |-
+      La matrícula és la inscripció en un ensenyament, i una persona pot generar-ne més d'una. Comptar persones i comptar matrícules pot donar resultats diferents.
+    referencia: |-
+      Alumnat, professorat i estudis de la població
+    revisio: revisada
+
+  - id: E40-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Titularitat d'un centre
+    enunciat: |-
+      Què identifica la titularitat d'un centre educatiu?
+    opcions:
+      - |-
+        Qui és responsable del centre.
+      - |-
+        L'origen dels recursos que el financen.
+      - |-
+        El nombre d'alumnes que hi estudien.
+      - |-
+        El nivell educatiu més alt que imparteix.
+    correcta: A
+    explicacio: |-
+      La titularitat identifica qui és responsable del centre; el finançament, l'origen dels recursos. Un centre de titularitat privada pot rebre finançament públic mitjançant concerts o subvencions.
+    referencia: |-
+      Ensenyament privat i universitari i inserció laboral
+    revisio: revisada
+
+  - id: E40-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Ràtio i mida de classe
+    enunciat: |-
+      Per què la ràtio d'alumnat per professor no és la mida mitjana de les classes?
+    opcions:
+      - |-
+        Perquè només compta el professorat a jornada completa.
+      - |-
+        Perquè inclou l'alumnat matriculat en altres centres.
+      - |-
+        Perquè el professorat també fa desdoblaments i suport.
+      - |-
+        Perquè la mida de les classes es calcula amb matrícules.
+    correcta: C
+    explicacio: |-
+      La ràtio d'alumnat per professor no és la mida mitjana de les classes: el professorat també pot fer desdoblaments, suport o altres tasques. Cal indicar si el denominador compta persones o equivalents a temps complet.
+    referencia: |-
+      Alumnat, professorat i estudis de la població
+    revisio: revisada
+
+  - id: E40-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Abandonament prematur
+    enunciat: |-
+      Quin grup d'edat considera l'indicador d'abandonament prematur dels estudis?
+    opcions:
+      - |-
+        De 16 a 18 anys.
+      - |-
+        De 18 a 24 anys.
+      - |-
+        De 15 a 29 anys.
+      - |-
+        De 20 a 24 anys.
+    correcta: B
+    explicacio: |-
+      L'abandonament prematur és el percentatge de població de 18 a 24 anys que té com a màxim la primera etapa d'educació secundària (CINE 0–2) i no ha seguit educació ni formació durant les quatre setmanes anteriors.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      CINE
+    enunciat: |-
+      Quina distinció fa la Classificació internacional normalitzada de l'educació (CINE o ISCED)?
+    opcions:
+      - |-
+        Entre el nivell de l'ensenyament i el camp d'estudi.
+      - |-
+        Entre els centres públics i els centres privats.
+      - |-
+        Entre l'alumnat resident i l'alumnat matriculat.
+      - |-
+        Entre els estudis presencials i els estudis a distància.
+    correcta: A
+    explicacio: |-
+      La CINE permet comparar nivells educatius entre sistemes diferents i distingeix el nivell (grau de complexitat de l'ensenyament) i el camp d'estudi (àmbit de coneixement, com salut, educació o enginyeria).
+    referencia: |-
+      Alumnat, professorat i estudis de la població
+    revisio: revisada
+
+  - id: E40-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Criteri territorial
+    enunciat: |-
+      Per què l'alumnat dels centres d'un municipi pot no coincidir amb l'alumnat que hi resideix?
+    opcions:
+      - |-
+        Perquè els centres privats no declaren el seu alumnat.
+      - |-
+        Perquè l'alumnat es compta segons el lloc de naixement.
+      - |-
+        Per la mobilitat per estudis entre municipis.
+      - |-
+        Perquè els residents es compten amb les matrícules.
+    correcta: C
+    explicacio: |-
+      L'alumnat dels centres d'un municipi no coincideix necessàriament amb l'alumnat que hi resideix: per estudiar les necessitats educatives dels residents cal tenir en compte la mobilitat per estudis.
+    referencia: |-
+      Alumnat, professorat i estudis de la població
+    revisio: revisada
+
+  - id: E40-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Enquesta de l'ensenyament privat
+    enunciat: |-
+      Quina periodicitat i quin disseny té l'Enquesta del finançament i la despesa de l'ensenyament privat?
+    opcions:
+      - |-
+        Anual i exhaustiva per a tots els centres privats.
+      - |-
+        Biennal i limitada a les universitats privades.
+      - |-
+        Quinquennal i mostral per a tots els nivells.
+      - |-
+        Quinquennal; mostral i censal per a universitats.
+    correcta: D
+    explicacio: |-
+      L'enquesta és quinquennal i comprèn ensenyament infantil, no universitari i universitari. Combina un disseny mostral estratificat per a llars d'infants i centres no universitaris amb una recollida censal per als centres universitaris privats.
+    referencia: |-
+      Ensenyament privat i universitari i inserció laboral
+    revisio: revisada
+
+  - id: E40-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Seguiment de cohorts
+    enunciat: |-
+      Per què dividir els titulats d'un any entre els nous matriculats d'aquell any no dona la proporció d'estudiants que acaben la titulació?
+    opcions:
+      - |-
+        Perquè els titulats no consten a les dades administratives.
+      - |-
+        Perquè habitualment són persones de cohorts diferents.
+      - |-
+        Perquè els nous matriculats inclouen el professorat.
+      - |-
+        Perquè la proporció s'ha de calcular amb crèdits.
+    correcta: B
+    explicacio: |-
+      Els titulats d'un any i els nous matriculats del mateix any són habitualment persones de cohorts diferents. La proporció que acaba els estudis s'obté seguint una cohort, és a dir, persones que van començar el mateix curs.
+    referencia: |-
+      Ensenyament privat i universitari i inserció laboral
+    revisio: revisada
+
+  - id: E40-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estadística administrativa d'inserció
+    enunciat: |-
+      Quina informació enllaça l'estadística administrativa d'inserció laboral d'Idescat i AQU Catalunya?
+    opcions:
+      - |-
+        Les respostes dels titulats amb les seves valoracions.
+      - |-
+        La matrícula universitària amb l'atur registrat.
+      - |-
+        La titulació amb les afiliacions a la Seguretat Social.
+      - |-
+        Les notes d'accés amb els salaris declarats a Hisenda.
+    correcta: C
+    explicacio: |-
+      Enllaça informació de titulació amb afiliacions a la Seguretat Social per estudiar la inserció a Catalunya durant l'any de titulació i els cinc anys posteriors. Les valoracions dels titulats provenen de les enquestes d'AQU.
+    referencia: |-
+      Ensenyament privat i universitari i inserció laboral
+    revisio: revisada
+
+  - id: E40-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa bruta d'escolarització
+    enunciat: |-
+      Per què la taxa bruta d'escolarització d'un nivell pot superar el 100%?
+    opcions:
+      - |-
+        Perquè inclou alumnat d'edats diferents de la teòrica.
+      - |-
+        Perquè compta matrícules en lloc de persones.
+      - |-
+        Perquè el denominador és la població total del territori.
+      - |-
+        Perquè hi compta dues vegades l'alumnat repetidor.
+    correcta: A
+    explicacio: |-
+      La taxa bruta inclou tot l'alumnat del nivell, tingui l'edat que tingui, però el denominador és la població amb l'edat teòrica. Per això pot superar el 100%.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa d'idoneïtat
+    enunciat: |-
+      Què mesura la taxa d'idoneïtat?
+    opcions:
+      - |-
+        L'alumnat que promociona al curs següent en acabar.
+      - |-
+        L'alumnat que obté el títol en acabar l'etapa.
+      - |-
+        La proporció d'alumnes repetidors de cada curs.
+      - |-
+        L'alumnat d'una edat que és al curs que li toca.
+    correcta: D
+    explicacio: |-
+      La taxa d'idoneïtat és el percentatge d'alumnat d'una edat matriculat en el curs que li correspon teòricament. Una idoneïtat baixa no es pot atribuir tota a repeticions: hi poden intervenir incorporacions tardanes o trajectòries diferents.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Enquesta de participació cultural
+    enunciat: |-
+      A quina població s'adreça l'Enquesta de participació cultural de Catalunya?
+    opcions:
+      - |-
+        A la població de 15 anys i més.
+      - |-
+        A la població de 14 anys i més.
+      - |-
+        A la població de 16 anys i més.
+      - |-
+        A la població de 18 anys i més.
+    correcta: B
+    explicacio: |-
+      L'Enquesta de participació cultural de Catalunya s'adreça a la població de 14 anys i més. La de 15 anys i més és la població de l'Enquesta d'usos lingüístics.
+    referencia: |-
+      Pràctiques culturals, usos lingüístics i esport
+    revisio: revisada
+
+  - id: E40-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Numerador de l'abandonament prematur
+    enunciat: |-
+      Quina d'aquestes persones de 22 anys forma part del numerador de l'abandonament prematur dels estudis?
+    opcions:
+      - |-
+        Una que no té l'ESO, però fa un curs de formació aquest mes.
+      - |-
+        Una que té el batxillerat acabat i està a l'atur.
+      - |-
+        Una que té l'ESO, treballa i no segueix cap formació.
+      - |-
+        Una que té el batxillerat i va deixar un grau a primer.
+    correcta: C
+    explicacio: |-
+      Cal tenir com a màxim la primera etapa de secundària (CINE 0–2) i no haver seguit formació les quatre setmanes anteriors. No exigeix estar a l'atur: qui treballa també compta. Qui fa formació, o té el batxillerat (CINE 3), en queda fora.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Llengua inicial, d'identificació i habitual
+    enunciat: |-
+      Una persona va parlar primer castellà a casa, considera el català la seva llengua i utilitza habitualment totes dues. Quina afirmació és correcta?
+    opcions:
+      - |-
+        La inicial és el castellà, i la d'identificació, el català.
+      - |-
+        La llengua inicial és el català, perquè s'hi identifica.
+      - |-
+        La llengua habitual ha de coincidir amb la d'identificació.
+      - |-
+        La d'identificació és la que va aprendre primer a casa.
+    correcta: A
+    explicacio: |-
+      La llengua inicial és la que la persona va parlar primer a casa; la d'identificació, la que considera seva; i l'habitual, la que utilitza més sovint. No han de coincidir.
+    referencia: |-
+      Pràctiques culturals, usos lingüístics i esport
+    revisio: revisada
+
+  - id: E40-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Enquesta d'usos lingüístics
+    enunciat: |-
+      Quina afirmació sobre l'Enquesta d'usos lingüístics de la població és correcta?
+    opcions:
+      - |-
+        És anual i s'adreça a la població de 14 anys i més.
+      - |-
+        És decennal i forma part del cens de població.
+      - |-
+        És quinquennal i només estudia la llengua inicial.
+      - |-
+        És quinquennal i s'adreça a la població de 15 anys i més.
+    correcta: D
+    explicacio: |-
+      L'Enquesta d'usos lingüístics de la població, d'Idescat i el departament competent en política lingüística, és quinquennal i estudia la població de 15 anys i més. Distingeix llengua inicial, d'identificació i habitual, i els usos segons els àmbits.
+    referencia: |-
+      Pràctiques culturals, usos lingüístics i esport
+    revisio: revisada
+
+  - id: E40-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Canvis agregats en l'ús lingüístic
+    enunciat: |-
+      L'ús habitual del català baixa entre dues edicions d'una enquesta. Quina interpretació és adequada?
+    opcions:
+      - |-
+        Indica que les mateixes persones han deixat de parlar català.
+      - |-
+        Pot reflectir canvis d'hàbits o de composició de la població.
+      - |-
+        Demostra que ha baixat el coneixement del català a la població.
+      - |-
+        Ha de ser un error de l'enquesta, perquè el coneixement no ha canviat.
+    correcta: B
+    explicacio: |-
+      Els canvis agregats poden reflectir tant canvis d'hàbits com canvis en la composició demogràfica de la població. Per distingir-los cal analitzar edat, origen i altres característiques. Coneixement i ús són dimensions diferents.
+    referencia: |-
+      Pràctiques culturals, usos lingüístics i esport
+    revisio: revisada
+
+  - id: E40-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Resultats entre centres
+    enunciat: |-
+      Un centre educatiu obté millors resultats que un altre. Què se'n pot concloure?
+    opcions:
+      - |-
+        Que el centre amb millors resultats ensenya millor.
+      - |-
+        Que la diferència es deu només a la composició de l'alumnat.
+      - |-
+        Que no demostra per si sola un efecte causal del centre.
+      - |-
+        Que la diferència és significativa si la mostra és gran.
+    correcta: C
+    explicacio: |-
+      Les diferències entre centres poden estar relacionades amb la composició de l'alumnat i altres factors. Una diferència de resultats, per si sola, no demostra un efecte causal del centre, però tampoc s'explica necessàriament només per la composició.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Taxa de graduació
+    enunciat: |-
+      Per què cal revisar sempre el denominador d'una taxa de graduació?
+    opcions:
+      - |-
+        Perquè pot ser l'alumnat avaluat, una cohort o una edat.
+      - |-
+        Perquè sempre és la població total del territori de referència.
+      - |-
+        Perquè sempre coincideix amb la taxa de promoció del curs.
+      - |-
+        Perquè es calcula sempre amb els crèdits matriculats.
+    correcta: A
+    explicacio: |-
+      El denominador d'una taxa de graduació pot referir-se a l'alumnat avaluat, a una cohort inicial o a una població d'edat determinada. La graduació és la finalització d'una etapa amb el títol; la promoció, el pas al curs següent.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Enquestes d'inserció laboral
+    enunciat: |-
+      Quina limitació tenen les enquestes d'inserció laboral d'AQU Catalunya?
+    opcions:
+      - |-
+        No permeten conèixer l'adequació entre estudis i feina.
+      - |-
+        Només cobreixen els titulats que treballen a Catalunya.
+      - |-
+        No recullen les valoracions dels mateixos titulats.
+      - |-
+        Estan subjectes a error mostral i a manca de resposta.
+    correcta: D
+    explicacio: |-
+      Les enquestes d'AQU permeten conèixer la situació laboral, l'adequació entre estudis i feina i les valoracions dels titulats, però estan subjectes a error mostral i manca de resposta. L'estadística administrativa, basada en afiliacions, té la limitació de la cobertura territorial.
+    referencia: |-
+      Ensenyament privat i universitari i inserció laboral
+    revisio: revisada
+
+  - id: E40-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Taxa específica d'escolarització
+    enunciat: |-
+      Un territori té 5.000 persones de 17 anys, de les quals 4.250 estan escolaritzades. Quina és la taxa específica d'escolarització a aquesta edat?
+    opcions:
+      - |-
+        $117{,}6\%$.
+      - |-
+        $8{,}5\%$.
+      - |-
+        85%.
+      - |-
+        15%.
+    correcta: C
+    explicacio: |-
+      $T_{17}=4.250/5.000\cdot100=85\%$. $117{,}6\%$ inverteix el quocient, $8{,}5\%$ desplaça la coma, i 15% és la proporció de no escolaritzats.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Taxa de rendiment
+    enunciat: |-
+      Un estudiant matricula 60 crèdits i en supera 45. Quina és la seva taxa de rendiment?
+    opcions:
+      - |-
+        75%.
+      - |-
+        $133{,}3\%$.
+      - |-
+        25%.
+      - |-
+        45%.
+    correcta: A
+    explicacio: |-
+      Rendiment $=45/60\cdot100=75\%$. $133{,}3\%$ inverteix el quocient, 25% és la proporció no superada, i 45 és el nombre de crèdits superats.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Despesa per alumne
+    enunciat: |-
+      Un centre té una despesa considerada de 2,4 milions d'euros i 400 alumnes. Quina és la despesa per alumne?
+    opcions:
+      - |-
+        600 euros.
+      - |-
+        60.000 euros.
+      - |-
+        $166{,}7$ euros.
+      - |-
+        6.000 euros.
+    correcta: D
+    explicacio: |-
+      $2.400.000/400=6.000$ euros per alumne. 600 i 60.000 desplacen la coma, i $166{,}7$ inverteix el quocient. No és necessàriament el que paga cada família.
+    referencia: |-
+      Ensenyament privat i universitari i inserció laboral
+    revisio: revisada
+
+  - id: E40-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxes neta i bruta
+    enunciat: |-
+      Un nivell té 950 alumnes, dels quals 855 tenen l'edat teòrica corresponent. La població d'aquest grup d'edat és de 900 persones. Quines són les taxes neta i bruta?
+    opcions:
+      - |-
+        Neta: 90%; bruta: 100%.
+      - |-
+        Neta: 95%; bruta: $105{,}6\%$.
+      - |-
+        Neta: $105{,}6\%$; bruta: 95%.
+      - |-
+        Neta: 90%; bruta: $105{,}6\%$.
+    correcta: B
+    explicacio: |-
+      Neta: $855/900\cdot100=95\%$; bruta: $950/900\cdot100\approx105{,}6\%$. El 90% divideix l'alumnat d'edat teòrica pel total d'alumnes, en lloc de la població d'aquella edat.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Rendiment i èxit
+    enunciat: |-
+      En una titulació es matriculen 120 crèdits, se'n presenten 96 a avaluació i se'n superen 72. Quines són la taxa de rendiment i la d'èxit, respectivament?
+    opcions:
+      - |-
+        60% i 75%.
+      - |-
+        75% i 60%.
+      - |-
+        80% i 75%.
+      - |-
+        60% i 80%.
+    correcta: A
+    explicacio: |-
+      Rendiment: $72/120\cdot100=60\%$; èxit: $72/96\cdot100=75\%$. El 80% és la proporció de crèdits presentats sobre els matriculats.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Càlcul de l'abandonament prematur
+    enunciat: |-
+      Un territori té 1.200 joves de 18 a 24 anys. D'aquests, 150 tenen com a màxim l'ESO, i 40 d'aquests 150 han fet un curs de formació les quatre setmanes anteriors. Quina és la taxa d'abandonament prematur?
+    opcions:
+      - |-
+        $12{,}5\%$.
+      - |-
+        $73{,}3\%$.
+      - |-
+        $9{,}2\%$.
+      - |-
+        $3{,}3\%$.
+    correcta: C
+    explicacio: |-
+      Compleixen les dues condicions $150-40=110$ persones: $110/1.200\cdot100\approx9{,}2\%$. $12{,}5\%$ no exclou qui segueix formació, $73{,}3\%$ divideix pels 150, i $3{,}3\%$ compta els que fan formació.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Visites i visitants
+    enunciat: |-
+      Un museu registra 12.000 visites en un any. Una enquesta indica que cada visitant hi ha anat una mitjana d'1,5 vegades. Quants visitants diferents ha rebut aproximadament?
+    opcions:
+      - |-
+        12.000.
+      - |-
+        18.000.
+      - |-
+        1.500.
+      - |-
+        8.000.
+    correcta: D
+    explicacio: |-
+      $12.000/1{,}5=8.000$ visitants diferents. Una visita no equival a una persona: 12.000 són visites, i 18.000 multiplica en lloc de dividir.
+    referencia: |-
+      Pràctiques culturals, usos lingüístics i esport
+    revisio: revisada
+
+  - id: E40-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa d'idoneïtat
+    enunciat: |-
+      Hi ha 2.000 alumnes de 15 anys, dels quals 1.640 estan matriculats al curs que els correspon teòricament. Quina és la taxa d'idoneïtat?
+    opcions:
+      - |-
+        18%.
+      - |-
+        82%.
+      - |-
+        $121{,}9\%$.
+      - |-
+        $8{,}2\%$.
+    correcta: B
+    explicacio: |-
+      $1.640/2.000\cdot100=82\%$. 18% són els que no estan al curs teòric (que no tots són repetidors), $121{,}9\%$ inverteix el quocient, i $8{,}2\%$ desplaça la coma.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Llicències i persones
+    enunciat: |-
+      Un territori té 9.000 llicències federatives corresponents a 7.200 persones. Ningú no té més de tres llicències, i 600 persones en tenen tres. Quantes persones en tenen dues?
+    opcions:
+      - |-
+        600.
+      - |-
+        1.800.
+      - |-
+        1.200.
+      - |-
+        900.
+    correcta: A
+    explicacio: |-
+      L'excés de llicències sobre persones és $9.000-7.200=1.800$. Les 600 persones amb tres en aporten 1.200, i les que en tenen dues, una cadascuna: $1.800-1.200=600$. 1.800 suposa que ningú no en té tres.
+    referencia: |-
+      Pràctiques culturals, usos lingüístics i esport
+    revisio: revisada
+
+  - id: E40-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Despesa corrent i inversió
+    enunciat: |-
+      Un centre privat té 3,6 milions d'euros de despesa corrent i 0,9 milions d'inversió, amb 500 alumnes. Quines són la despesa corrent per alumne i la despesa per alumne incloent-hi la inversió?
+    opcions:
+      - |-
+        9.000 i 7.200 euros.
+      - |-
+        7.200 i 1.800 euros.
+      - |-
+        7.200 i 9.000 euros.
+      - |-
+        9.000 i 10.800 euros.
+    correcta: C
+    explicacio: |-
+      Despesa corrent: $3.600.000/500=7.200$ euros; amb inversió: $4.500.000/500=9.000$ euros. 1.800 és només la inversió per alumne. Cal especificar sempre si l'indicador inclou la inversió.
+    referencia: |-
+      Ensenyament privat i universitari i inserció laboral
+    revisio: revisada
+
+  - id: E40-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Competències lingüístiques
+    enunciat: |-
+      D'una mostra de 1.000 persones, 950 entenen català i 800 el saben parlar; totes les que el parlen també l'entenen. Quin percentatge de les persones que l'entenen el saben parlar?
+    opcions:
+      - |-
+        80%.
+      - |-
+        $118{,}8\%$.
+      - |-
+        $15{,}8\%$.
+      - |-
+        $84{,}2\%$.
+    correcta: D
+    explicacio: |-
+      $800/950\cdot100\approx84{,}2\%$. 80% divideix per tota la mostra, $118{,}8\%$ inverteix el quocient, i $15{,}8\%$ és la proporció que l'entén però no el parla.
+    referencia: |-
+      Pràctiques culturals, usos lingüístics i esport
+    revisio: revisada
+
+  - id: E40-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Persones i matrícules en una taxa
+    enunciat: |-
+      Hi ha 4.000 persones de 16 anys. Consten 3.400 matrícules d'ensenyaments reglats d'aquesta edat, corresponents a 3.200 persones diferents. Quina és la taxa específica d'escolarització?
+    opcions:
+      - |-
+        85%.
+      - |-
+        80%.
+      - |-
+        $94{,}1\%$.
+      - |-
+        $117{,}6\%$.
+    correcta: B
+    explicacio: |-
+      La taxa compta persones escolaritzades: $3.200/4.000\cdot100=80\%$. 85% compta matrícules, $94{,}1\%$ relaciona persones amb matrícules, i $117{,}6\%$ divideix la població per les matrícules.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Abandonament amb situacions laborals
+    enunciat: |-
+      Hi ha 2.000 joves de 18 a 24 anys; 300 tenen com a màxim l'ESO i, d'aquests, 60 han seguit formació les quatre setmanes anteriors. Dels 240 restants, 90 treballen, 100 estan aturats i 50 són inactius. A més, 50 joves amb el batxillerat no estudien. Quina és la taxa d'abandonament prematur?
+    opcions:
+      - |-
+        12%.
+      - |-
+        15%.
+      - |-
+        $7{,}5\%$.
+      - |-
+        $14{,}5\%$.
+    correcta: A
+    explicacio: |-
+      Compleixen les dues condicions 240 persones, treballin o no: $240/2.000\cdot100=12\%$. 15% no exclou qui segueix formació, $7{,}5\%$ exclou qui treballa, i $14{,}5\%$ hi afegeix joves amb el batxillerat (CINE 3), que no compten.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Èxit alt i rendiment baix
+    enunciat: |-
+      La titulació A matricula 1.000 crèdits, en presenta 600 i en supera 540. La B matricula 1.000, en presenta 900 i en supera 720. Quina afirmació és correcta?
+    opcions:
+      - |-
+        A supera B tant en èxit com en rendiment.
+      - |-
+        B supera A tant en èxit com en rendiment.
+      - |-
+        A té més èxit (90%), però B té més rendiment (72%).
+      - |-
+        Tenen el mateix rendiment perquè matriculen igual.
+    correcta: C
+    explicacio: |-
+      A: èxit $540/600=90\%$ i rendiment $540/1.000=54\%$. B: èxit $720/900=80\%$ i rendiment 72%. Una taxa d'èxit elevada pot coexistir amb un rendiment baix si molts crèdits matriculats no s'avaluen.
+    referencia: |-
+      Indicadors educatius
+    revisio: revisada
+
+  - id: E40-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Graduació d'una cohort
+    enunciat: |-
+      L'any 2019 van començar una titulació 800 estudiants, i 520 d'aquests s'hi han titulat fins al 2024. L'any 2024 s'hi han titulat 700 persones de diverses cohorts i s'hi han matriculat 900 de nou ingrés. Quina és la taxa de graduació de la cohort de 2019?
+    opcions:
+      - |-
+        $77{,}8\%$.
+      - |-
+        $87{,}5\%$.
+      - |-
+        $57{,}8\%$.
+      - |-
+        65%.
+    correcta: D
+    explicacio: |-
+      Cal seguir la cohort: $520/800\cdot100=65\%$. $77{,}8\%$ divideix titulats i nous matriculats del 2024 (cohorts diferents), $87{,}5\%$ barreja titulats de diverses cohorts amb la de 2019, i $57{,}8\%$ divideix per l'ingrés de 2024.
+    referencia: |-
+      Ensenyament privat i universitari i inserció laboral
+    revisio: revisada
+
+  - id: E40-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Comparació de cohorts d'inserció
+    enunciat: |-
+      Els titulats de 2022 tenen un 70% d'afiliació un any després de titular-se, i els de 2018, un 85% cinc anys després. Quina conclusió és adequada?
+    opcions:
+      - |-
+        La inserció ha empitjorat 15 punts entre cohorts.
+      - |-
+        No són comparables: hi ha passat un temps diferent.
+      - |-
+        La cohort de 2022 té 15 punts més d'atur que la de 2018.
+      - |-
+        La diferència es deu a la manca de resposta de l'enquesta.
+    correcta: B
+    explicacio: |-
+      Cal comparar cohorts amb el mateix temps transcorregut des de la titulació. A més, no observar una afiliació no equival a observar atur, i l'estadística administrativa no depèn de la resposta dels titulats.
+    referencia: |-
+      Ensenyament privat i universitari i inserció laboral
+    revisio: revisada
+
+  - id: E40-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Participació en tres activitats
+    enunciat: |-
+      El 60% de la població ha llegit llibres, el 45% ha anat al cinema i el 30% a concerts. Han fet lectura i cinema el 25%; lectura i concerts, el 15%; cinema i concerts, el 12%; i totes tres, el 8%. Quin percentatge ha fet almenys una activitat?
+    opcions:
+      - |-
+        135%.
+      - |-
+        83%.
+      - |-
+        91%.
+      - |-
+        60%.
+    correcta: C
+    explicacio: |-
+      \[ 60+45+30-25-15-12+8=91\%. \]
+
+      135% suma sense restar solapaments, 83% oblida tornar a sumar qui fa les tres, i 60% és només el mínim possible (la lectura).
+    referencia: |-
+      Pràctiques culturals, usos lingüístics i esport
+    revisio: revisada
+
+  - id: E40-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Equipaments i capacitat
+    enunciat: |-
+      El territori X té 12 biblioteques de 400 m² de mitjana i 240.000 habitants; el Y, 6 biblioteques de 150 m² i 90.000 habitants. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Y té més biblioteques per habitant; X, més superfície per habitant.
+      - |-
+        Y supera X tant en biblioteques com en superfície per habitant.
+      - |-
+        X supera Y tant en biblioteques com en superfície per habitant.
+      - |-
+        Tots dos tenen la mateixa dotació relativa de biblioteques.
+    correcta: A
+    explicacio: |-
+      Per 100.000 habitants, X té 5 biblioteques i Y, $6{,}7$. Per 1.000 habitants, X té $12\cdot400/240=20$ m² i Y, $6\cdot150/90=10$ m². Comptar equipaments no basta: cal considerar-ne la capacitat.
+    referencia: |-
+      Pràctiques culturals, usos lingüístics i esport
+    revisio: revisada
+
+  - id: E40-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efecte de composició en l'ús lingüístic
+    enunciat: |-
+      Els nascuts a Catalunya (70% de la població) usen habitualment el català en un 50%, i els nascuts fora (30%), en un 10%. Si la composició passa a 60% i 40% i les proporcions de cada grup no varien, quin percentatge d'ús habitual resulta?
+    opcions:
+      - |-
+        34%, perquè cada grup parla menys català.
+      - |-
+        38%, perquè cap grup no canvia el seu ús.
+      - |-
+        30%, per un canvi de composició.
+      - |-
+        34%, només per un canvi de composició.
+    correcta: D
+    explicacio: |-
+      Abans: $0{,}7\cdot50+0{,}3\cdot10=38\%$; després: $0{,}6\cdot50+0{,}4\cdot10=34\%$. La baixada s'explica per la composició, no per canvis d'hàbits dins dels grups.
+    referencia: |-
+      Pràctiques culturals, usos lingüístics i esport
+    revisio: revisada
+
+  - id: E40-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Esport federat i pràctica habitual
+    enunciat: |-
+      Un territori té 15.000 llicències federatives de 11.000 persones, i una enquesta estima 40.000 practicants habituals. Si totes les persones federades practiquen habitualment, quina part dels practicants té almenys una llicència?
+    opcions:
+      - |-
+        $37{,}5\%$.
+      - |-
+        $27{,}5\%$.
+      - |-
+        $73{,}3\%$.
+      - |-
+        $72{,}5\%$.
+    correcta: B
+    explicacio: |-
+      $11.000/40.000\cdot100=27{,}5\%$. $37{,}5\%$ compta llicències en lloc de persones, $73{,}3\%$ divideix persones per llicències, i $72{,}5\%$ és la part sense llicència. L'esport federat no representa tota la pràctica.
+    referencia: |-
+      Pràctiques culturals, usos lingüístics i esport
+    revisio: revisada

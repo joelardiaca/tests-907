@@ -27,11 +27,11 @@ preguntes:
     correcta: B
     explicacio: |-
       El valor p es calcula sota $H_0$ i expressa la probabilitat d'un resultat tan extrem o més que l'observat, segons l'estadístic i l'alternativa. No és la probabilitat que $H_0$ sigui certa ni una mesura de la importància pràctica de l'efecte.
-    revisio: pendent
+    revisio: revisada
 
   - id: E21-002
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Error de tipus II i potència
@@ -55,7 +55,7 @@ preguntes:
       La potència és el complement de la probabilitat d'error de tipus II en el valor considerat:
 
       \[ \pi(\theta)=1-\beta(\theta) =1-0{,}20=0{,}80. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E21-003
     tipus: teorica
@@ -83,7 +83,7 @@ preguntes:
       \[ \frac{L(\theta_1;\mathbf x)}{L(\theta_0;\mathbf x)}, \]
 
       amb el llindar adequat i, si cal, aleatorització a la frontera. No garanteix un contrast uniformement més potent per a qualsevol alternativa composta.
-    revisio: pendent
+    revisio: revisada
 
   - id: E21-004
     tipus: teorica
@@ -113,11 +113,11 @@ preguntes:
       \[ H_0:\mu_1=\mu_2=\mu_3=\mu_4. \]
 
       Rebutjar indica que no totes les mitjanes són iguals, però no identifica les parelles que difereixen. Calen comparacions posteriors amb control de multiplicitat.
-    revisio: pendent
+    revisio: revisada
 
   - id: E21-005
     tipus: teorica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Prova dels signes i Wilcoxon
@@ -139,7 +139,7 @@ preguntes:
       La prova dels signes utilitza només si les diferències són positives o negatives. Wilcoxon incorpora els rangs dels seus valors absoluts.
 
       Per interpretar el Wilcoxon de rangs amb signe com un contrast d'un centre de posició, cal simetria. Sense aquesta condició, no és un contrast general de la mediana.
-    revisio: pendent
+    revisio: revisada
 
   - id: E21-006
     tipus: practica
@@ -175,7 +175,7 @@ preguntes:
       \[ Z=\frac{105-100}{2}=2{,}5. \]
 
       Com que $|Z|>1{,}96$, es rebutja $H_0$ en el contrast bilateral del 5%.
-    revisio: pendent
+    revisio: revisada
 
   - id: E21-007
     tipus: practica
@@ -207,11 +207,11 @@ preguntes:
       \[ Q=\frac{(60-50)^2}{50} +\frac{(40-50)^2}{50} =2+2=4. \]
 
       Hi ha $2-1=1$ grau de llibertat. Com que $4>3{,}841$, es rebutja $H_0$ al nivell del 5%.
-    revisio: pendent
+    revisio: revisada
 
   - id: E21-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Recompte de ratxes
@@ -239,7 +239,7 @@ preguntes:
       \[ (++),\qquad(---),\qquad(++),\qquad(-). \]
 
       Per tant, hi ha quatre ratxes: tres canvis de signe més la ratxa inicial.
-    revisio: pendent
+    revisio: revisada
 
   - id: E21-009
     tipus: practica
@@ -265,7 +265,7 @@ preguntes:
     correcta: C
     explicacio: |-
       Kruskal–Wallis compara globalment els rangs de diversos grups independents. Mann–Whitney compara dos grups; Wilcoxon de rangs amb signe estudia una mostra o diferències aparellades; la prova de ratxes estudia l'ordenació d'una successió.
-    revisio: pendent
+    revisio: revisada
 
   - id: E21-010
     tipus: practica
@@ -303,4 +303,1058 @@ preguntes:
       \[ 5>3{,}841, \]
 
       es rebutja $H_0$ al nivell aproximat del 5%.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E21-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Error de tipus I
+    enunciat: |-
+      En un contrast d'hipòtesis, en què consisteix l'error de tipus I?
+    opcions:
+      - |-
+        En no rebutjar la hipòtesi nul·la quan és falsa.
+      - |-
+        En obtenir un valor $p$ superior al nivell de significació.
+      - |-
+        En rebutjar la hipòtesi nul·la quan és certa.
+      - |-
+        En triar una alternativa unilateral quan calia una de bilateral.
+    correcta: C
+    explicacio: |-
+      L'error de tipus I és rebutjar una hipòtesi nul·la certa; un contrast de nivell $\alpha$ limita aquesta probabilitat a $\alpha$.
+
+      No rebutjar una nul·la falsa és l'error de tipus II. Un valor $p$ gran porta a no rebutjar, i l'elecció de l'alternativa és una decisió de disseny, no un tipus d'error.
+    referencia: |-
+      Errors, potència i hipòtesis simples i compostes
+    revisio: revisada
+
+  - id: E21-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Hipòtesis simples i compostes
+    enunciat: |-
+      En una població normal amb $\sigma$ coneguda, quina d'aquestes hipòtesis sobre la mitjana és composta?
+    opcions:
+      - |-
+        $\mu>100$.
+      - |-
+        $\mu=100$.
+      - |-
+        $\mu=105$.
+      - |-
+        $\mu=95$.
+    correcta: A
+    explicacio: |-
+      Una hipòtesi és simple si especifica completament la distribució, i composta si n'inclou diverses. Amb $\sigma$ coneguda, $\mu=100$, $\mu=105$ i $\mu=95$ determinen cadascuna una única normal; $\mu>100$ inclou infinites distribucions.
+    referencia: |-
+      Errors, potència i hipòtesis simples i compostes
+    revisio: revisada
+
+  - id: E21-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      No rebutjar la hipòtesi nul·la
+    enunciat: |-
+      Un contrast no rebutja la hipòtesi nul·la. Què se'n pot concloure?
+    opcions:
+      - |-
+        Que la hipòtesi nul·la és certa.
+      - |-
+        Que la hipòtesi alternativa és falsa amb probabilitat $1-\alpha$.
+      - |-
+        Que l'efecte estudiat és exactament zero.
+      - |-
+        Que les dades no aporten prou evidència contra la nul·la, cosa que no la demostra.
+    correcta: D
+    explicacio: |-
+      No rebutjar vol dir que les dades són compatibles amb $H_0$, però no la demostra: amb poca potència, un efecte real pot passar desapercebut. El contrast tampoc no assigna probabilitats a les hipòtesis.
+    referencia: |-
+      Errors, potència i hipòtesis simples i compostes
+    revisio: revisada
+
+  - id: E21-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dades aparellades
+    enunciat: |-
+      Es mesura el temps de resposta de 50 persones abans i després d'una formació. Com s'han de tractar les dades per contrastar si el temps ha canviat?
+    opcions:
+      - |-
+        Com dues mostres independents de 50 persones.
+      - |-
+        Com 50 parelles: s'analitzen les diferències de cada persona.
+      - |-
+        Com una mostra de 100 observacions independents.
+      - |-
+        Com dues mostres independents, amb la $t$ de Welch.
+    correcta: B
+    explicacio: |-
+      Les dues mesures de cada persona estan relacionades: són 50 parelles, no dos grups independents. S'analitzen les diferències amb el contrast d'una mitjana (o amb signes o Wilcoxon, segons els supòsits). Tractar-les com a independents ignora la correlació i, en general, fa perdre potència.
+    referencia: |-
+      Poblacions normals i ANOVA
+    revisio: revisada
+
+  - id: E21-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Regla de decisió amb el valor p
+    enunciat: |-
+      Amb un nivell de significació $\alpha$, quan es rebutja la hipòtesi nul·la a partir del valor $p$?
+    opcions:
+      - |-
+        Quan $p\leq\alpha$.
+      - |-
+        Quan $p\geq1-\alpha$.
+      - |-
+        Quan $p>\alpha$.
+      - |-
+        Quan $p\leq1-\alpha$.
+    correcta: A
+    explicacio: |-
+      Es rebutja $H_0$ si $p\leq\alpha$: un valor $p$ petit indica que un resultat tan extrem seria poc probable si $H_0$ fos certa. Les regles amb $1-\alpha$ confonen el nivell de significació amb el de confiança.
+    referencia: |-
+      Errors, potència i hipòtesis simples i compostes
+    revisio: revisada
+
+  - id: E21-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Factors que afecten la potència
+    enunciat: |-
+      Mantenint la resta igual, quin canvi tendeix a augmentar la potència d'un contrast?
+    opcions:
+      - |-
+        Reduir el nivell de significació del 5% a l'1%.
+      - |-
+        Que l'efecte real sigui més petit.
+      - |-
+        Que la variabilitat de les dades sigui més gran.
+      - |-
+        Augmentar la grandària de la mostra.
+    correcta: D
+    explicacio: |-
+      Més mostra redueix l'error estàndard i facilita detectar un efecte real: augmenta la potència. Un efecte més gran també l'augmenta.
+
+      Reduir $\alpha$ fa més exigent el rebuig i acostuma a reduir la potència; un efecte més petit o més variabilitat també la redueixen.
+    referencia: |-
+      Errors, potència i hipòtesis simples i compostes
+    revisio: revisada
+
+  - id: E21-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Significació estadística i importància pràctica
+    enunciat: |-
+      En una mostra de 200.000 registres, una diferència de 0,1 punts entre dues mitjanes resulta estadísticament significativa ($p<0{,}001$). Quina conclusió és adequada?
+    opcions:
+      - |-
+        La diferència és necessàriament important a la pràctica.
+      - |-
+        Hi ha evidència d'una diferència, però cal valorar si 0,1 punts té importància pràctica.
+      - |-
+        La probabilitat que no hi hagi cap diferència és inferior al 0,1%.
+      - |-
+        El resultat és un error de tipus I, perquè la diferència és petita.
+    correcta: B
+    explicacio: |-
+      Amb mostres molt grans, diferències molt petites poden ser significatives. La significació estadística indica evidència contra $H_0$, no importància pràctica, que s'ha de valorar amb la magnitud de l'efecte.
+
+      El valor $p$ no és la probabilitat que $H_0$ sigui certa, i un efecte petit no implica un error de tipus I.
+    referencia: |-
+      Errors, potència i hipòtesis simples i compostes
+    revisio: revisada
+
+  - id: E21-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contrastos i intervals de confiança
+    enunciat: |-
+      Amb un contrast bilateral i un interval de confiança coherents, quan es rebutja $H_0:\theta=\theta_0$ al nivell del 5%?
+    opcions:
+      - |-
+        Quan $\theta_0$ és dins de l'interval de confiança del 95%.
+      - |-
+        Quan l'interval de confiança del 95% conté l'estimació puntual.
+      - |-
+        Quan $\theta_0$ queda fora de l'interval de confiança del 95%.
+      - |-
+        Quan $\theta_0$ queda fora de l'interval de confiança del 5%.
+    correcta: C
+    explicacio: |-
+      Un contrast bilateral de nivell $\alpha$ rebutja $\theta_0$ si aquest valor queda fora de l'interval de confiança de nivell $1-\alpha$. Els valors dins de l'interval són els que no es rebutgen.
+
+      L'interval sempre conté l'estimació puntual, i el nivell de l'interval és $1-\alpha$, no $\alpha$.
+    referencia: |-
+      Errors, potència i hipòtesis simples i compostes
+    revisio: revisada
+
+  - id: E21-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dues mitjanes: t combinada i Welch
+    enunciat: |-
+      Es comparen les mitjanes de dues mostres normals independents, i no es vol assumir que les variàncies poblacionals siguin iguals. Quina prova és adequada?
+    opcions:
+      - |-
+        La $t$ de Welch, amb graus de llibertat aproximats.
+      - |-
+        La $t$ amb variància combinada, amb $n_1+n_2-2$ graus de llibertat.
+      - |-
+        La $t$ de les diferències aparellades, amb $n-1$ graus de llibertat.
+      - |-
+        La $F$ d'igualtat de variàncies, amb $n_1-1$ i $n_2-1$ graus de llibertat.
+    correcta: A
+    explicacio: |-
+      Sense assumir variàncies iguals s'utilitza la $t$ de Welch, amb graus de llibertat aproximats. La $t$ amb variància combinada suposa variàncies iguals.
+
+      La $t$ aparellada és per a dues mesures de les mateixes unitats, no per a mostres independents, i la $F$ contrasta variàncies, no mitjanes.
+    referencia: |-
+      Poblacions normals i ANOVA
+    revisio: revisada
+
+  - id: E21-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Homogeneïtat i independència
+    enunciat: |-
+      Es pren una mostra separada de persones a cadascuna de tres comarques per saber si la distribució de la situació laboral (ocupada, aturada, inactiva) és la mateixa a les tres. Quin contrast és adequat i amb quants graus de llibertat?
+    opcions:
+      - |-
+        Independència, amb 9 graus de llibertat.
+      - |-
+        Ajustament, amb 2 graus de llibertat.
+      - |-
+        Homogeneïtat, amb 9 graus de llibertat.
+      - |-
+        Homogeneïtat, amb 4 graus de llibertat.
+    correcta: D
+    explicacio: |-
+      Es compara la distribució d'una variable categòrica entre poblacions mostrejades per separat: és un contrast d'homogeneïtat. En una taula de $3\times3$, els graus de llibertat són
+
+      \[ (3-1)(3-1)=4. \]
+
+      El càlcul és el mateix que en un contrast d'independència, però el plantejament i el disseny mostral són diferents. 9 és el nombre de cel·les.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Kolmogorov-Smirnov amb paràmetres estimats
+    enunciat: |-
+      Es vol comprovar amb Kolmogorov-Smirnov si unes dades són normals, i la mitjana i la desviació estàndard de la normal s'estimen amb la mateixa mostra. Quina afirmació és correcta?
+    opcions:
+      - |-
+        El contrast és vàlid amb els valors crítics estàndard, perquè la normal és contínua.
+      - |-
+        Els valors crítics estàndard no són directament aplicables, perquè la distribució no està completament especificada.
+      - |-
+        Kolmogorov-Smirnov només es pot aplicar a variables discretes.
+      - |-
+        Cal agrupar les dades en categories i comparar freqüències observades i esperades.
+    correcta: B
+    explicacio: |-
+      Kolmogorov-Smirnov compara la funció de distribució empírica amb una distribució contínua completament especificada. Si els paràmetres s'estimen amb la mateixa mostra, la distribució de referència s'acosta a les dades i els valors crítics estàndard deixen de ser vàlids.
+
+      La prova és per a distribucions contínues, i agrupar en categories correspon al khi-quadrat d'ajustament.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Prova de ratxes
+    enunciat: |-
+      En una prova de ratxes sobre una successió de dues categories, què pot indicar un nombre de ratxes molt inferior a l'esperat sota ordenació aleatòria?
+    opcions:
+      - |-
+        Alternança excessiva entre les dues categories.
+      - |-
+        Que la successió és aleatòria amb seguretat.
+      - |-
+        Agrupament: els valors iguals tendeixen a aparèixer junts.
+      - |-
+        Que una categoria és més freqüent que l'altra.
+    correcta: C
+    explicacio: |-
+      Poques ratxes vol dir blocs llargs de la mateixa categoria: agrupament. Massa ratxes indiquen alternança excessiva.
+
+      La prova compara el nombre de ratxes amb l'esperat donades les freqüències de cada categoria, de manera que no contrasta si una és més freqüent. I no rebutjar no demostra l'absència de dependència.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Prova per rangs per a dues mostres independents
+    enunciat: |-
+      Quina prova per rangs s'utilitza per comparar dues mostres independents?
+    opcions:
+      - |-
+        Mann-Whitney, equivalent al Wilcoxon de suma de rangs.
+      - |-
+        Wilcoxon de rangs amb signe.
+      - |-
+        La prova de ratxes.
+      - |-
+        La prova dels signes.
+    correcta: A
+    explicacio: |-
+      Mann-Whitney compara dues mostres independents amb els rangs conjunts i és equivalent al Wilcoxon de suma de rangs.
+
+      El Wilcoxon de rangs amb signe i la prova dels signes són per a una mostra o per a diferències aparellades, i la prova de ratxes estudia l'ordre d'una successió.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Raó de versemblances generalitzada
+    enunciat: |-
+      Quina afirmació sobre el contrast de raó de versemblances generalitzada és correcta?
+    opcions:
+      - |-
+        Es rebutja per valors grans de $\Lambda$, perquè indiquen que $H_0$ s'ajusta pitjor.
+      - |-
+        Es rebutja per valors grans de $-2\log\Lambda$, amb una khi-quadrat de tants graus com la diferència de dimensions.
+      - |-
+        $-2\log\Lambda$ segueix exactament una $\chi^2_q$ per a qualsevol grandària mostral i qualsevol model.
+      - |-
+        L'aproximació khi-quadrat es manté encara que el paràmetre de la nul·la sigui a la frontera.
+    correcta: B
+    explicacio: |-
+      $\Lambda$ divideix el millor ajust sota $H_0$ pel millor ajust general, de manera que $0\leq\Lambda\leq1$. Es rebutja per valors petits de $\Lambda$, o grans de $-2\log\Lambda$: imposar $H_0$ empitjora l'ajust.
+
+      Sota $H_0$ i condicions de regularitat, $-2\log\Lambda\xrightarrow{d}\chi^2_q$, on $q$ és la diferència de dimensions. És una aproximació asimptòtica que pot fallar amb paràmetres a la frontera o manca d'identificabilitat.
+    referencia: |-
+      Neyman–Pearson i raó de versemblances
+    revisio: revisada
+
+  - id: E21-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Procediments de comparacions múltiples
+    enunciat: |-
+      Quina afirmació sobre els procediments de comparacions múltiples és correcta?
+    opcions:
+      - |-
+        Holm controla la taxa de falsos descobriments (FDR), i Benjamini-Hochberg la probabilitat d'algun fals positiu.
+      - |-
+        Bonferroni és menys conservador que Holm, perquè aplica un únic llindar a tots els contrastos.
+      - |-
+        Tukey compara només cada grup amb un grup de control, després d'un ANOVA.
+      - |-
+        Holm controla el mateix error que Bonferroni amb més potència; Benjamini-Hochberg controla la FDR.
+    correcta: D
+    explicacio: |-
+      Bonferroni i Holm controlen la probabilitat d'almenys un fals positiu; Holm, amb llindars successius, rebutja sempre almenys tant com Bonferroni i té més potència. Benjamini-Hochberg controla la proporció esperada de falsos descobriments entre els rebutjos (FDR).
+
+      Tukey compara totes les parelles de mitjanes després d'un ANOVA, no només amb un control.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Hipòtesi de Mann-Whitney
+    enunciat: |-
+      Quina afirmació sobre la prova de Mann-Whitney és correcta?
+    opcions:
+      - |-
+        Contrasta sempre la igualtat de medianes, sigui quina sigui la forma de les distribucions.
+      - |-
+        És equivalent al Wilcoxon de rangs amb signe aplicat a les dues mostres conjuntament.
+      - |-
+        La nul·la habitual és la igualtat de distribucions; només amb formes iguals s'interpreta com a contrast de posició.
+      - |-
+        Requereix que les dues mostres siguin normals, però no que tinguin la mateixa variància.
+    correcta: C
+    explicacio: |-
+      La nul·la habitual de Mann-Whitney és que les dues distribucions són iguals. Si tenen la mateixa forma i només difereixen en localització, es pot interpretar com a contrast de posició; en general, no és simplement un contrast d'igualtat de medianes.
+
+      És equivalent al Wilcoxon de suma de rangs, no al de rangs amb signe, i no requereix normalitat.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Absència d'evidència i equivalència
+    enunciat: |-
+      Dos estudis estimen la mateixa diferència, 3 punts, però amb errors estàndard 1 i 4. Només el primer és significatiu. Quina conclusió és correcta?
+    opcions:
+      - |-
+        El segon és compatible amb un ventall molt ampli d'efectes i no permet concloure equivalència.
+      - |-
+        El segon demostra que la diferència real és zero, perquè el resultat no és significatiu.
+      - |-
+        Els dos estudis aporten la mateixa evidència, perquè estimen exactament la mateixa diferència.
+      - |-
+        El primer té més probabilitat d'error de tipus I, perquè el seu error estàndard és més petit.
+    correcta: A
+    explicacio: |-
+      Amb error estàndard 1, la diferència de 3 punts proporciona evidència clara contra una diferència nul·la. Amb error estàndard 4, les dades són compatibles tant amb efectes nuls com amb efectes grans: un resultat no significatiu no permet concloure equivalència.
+
+      La mateixa estimació amb errors estàndard diferents no aporta la mateixa evidència, i la probabilitat d'error de tipus I la fixa $\alpha$, no l'error estàndard.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Potència i efecte planificat
+    enunciat: |-
+      Un estudi es va dissenyar amb una potència del 80% per detectar una diferència de 5 punts. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Té també una potència del 80% per detectar una diferència de 2 punts.
+      - |-
+        Si no troba una diferència significativa, demostra que la diferència real és inferior a 5 punts.
+      - |-
+        La seva probabilitat d'error de tipus I és del 20%, el complement de la potència.
+      - |-
+        Per a una diferència real de 2 punts, la potència és, en general, inferior al 80%.
+    correcta: D
+    explicacio: |-
+      La potència es planifica per a un efecte concret i disminueix quan l'efecte real és més petit: el disseny no té necessàriament un 80% de potència per a 2 punts.
+
+      Un resultat no significatiu no demostra que l'efecte sigui inferior a 5 punts. El 20% és la probabilitat d'error de tipus II per a 5 punts; la de tipus I és $\alpha$.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Contrast F d'igualtat de variàncies
+    enunciat: |-
+      Quina afirmació sobre el contrast $F$ d'igualtat de variàncies de dues poblacions normals és correcta?
+    opcions:
+      - |-
+        Només es rebutja per valors grans de l'estadístic, com en l'ANOVA d'un factor.
+      - |-
+        Amb alternativa bilateral es rebutja per valors massa petits o massa grans, i és sensible a la manca de normalitat.
+      - |-
+        És robust a la manca de normalitat, perquè només compara un quocient de variàncies.
+      - |-
+        Sota $H_0$, el quocient $S_1^2/S_2^2$ segueix una distribució $F_{n_1,n_2}$.
+    correcta: B
+    explicacio: |-
+      Sota $H_0:\sigma_1^2=\sigma_2^2$,
+
+      \[ F=\frac{S_1^2}{S_2^2}\sim F_{n_1-1,n_2-1}. \]
+
+      Amb alternativa bilateral, tant un quocient molt petit com un de molt gran són evidència en contra. A diferència de l'ANOVA, que només rebutja per valors grans, aquí hi ha dues cues. El contrast és sensible a la manca de normalitat.
+    referencia: |-
+      Poblacions normals i ANOVA
+    revisio: revisada
+
+  - id: E21-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Graus de llibertat de l'ajustament amb paràmetres estimats
+    enunciat: |-
+      S'ajusta una distribució de Poisson a uns recomptes agrupats en 6 categories, i el paràmetre $\lambda$ s'estima adequadament amb les mateixes dades. Quina afirmació sobre el contrast khi-quadrat d'ajustament és correcta?
+    opcions:
+      - |-
+        Té 5 graus de llibertat, perquè són $k-1$ encara que s'estimi $\lambda$.
+      - |-
+        Té 6 graus de llibertat, un per categoria, i cal que les freqüències observades siguin grans.
+      - |-
+        Té habitualment 4 graus de llibertat, i cal que les freqüències esperades siguin prou grans.
+      - |-
+        Té 3 graus de llibertat, perquè es resta un grau per $\lambda$ i un altre per la mitjana.
+    correcta: C
+    explicacio: |-
+      Amb $k$ categories i $r$ paràmetres estimats adequadament, habitualment hi ha $k-1-r=6-1-1=4$ graus de llibertat. En la Poisson, $\lambda$ és la mitjana: no s'estima res més.
+
+      L'aproximació requereix freqüències esperades prou grans; amb cel·les escasses poden caldre mètodes exactes o de simulació.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Falsos positius esperats
+    enunciat: |-
+      Un equip fa 200 contrastos independents al nivell del 5% i, en tots, la hipòtesi nul·la és certa. Quants rebutjos (falsos positius) s'esperen?
+    opcions:
+      - |-
+        Cap, perquè totes les nul·les són certes.
+      - |-
+        5.
+      - |-
+        1.
+      - |-
+        10.
+    correcta: D
+    explicacio: |-
+      Cada contrast rebutja una nul·la certa amb probabilitat $0{,}05$; el nombre esperat de falsos positius és
+
+      \[ 200\cdot0{,}05=10. \]
+
+      Que totes les nul·les siguin certes no impedeix rebutjar-ne algunes per atzar; 5 confon el percentatge amb el recompte.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Recompte de la prova dels signes
+    enunciat: |-
+      Les diferències d'unes dades aparellades són $+3$, $-1$, $+2$, $0$, $+5$, $+1$, $-2$ i $+4$. Per a la prova dels signes, quina és la grandària efectiva i quants signes positius hi ha?
+    opcions:
+      - |-
+        $n=8$ i 5 positius.
+      - |-
+        $n=7$ i 5 positius.
+      - |-
+        $n=7$ i 2 positius.
+      - |-
+        $n=8$ i 6 positius.
+    correcta: B
+    explicacio: |-
+      El zero s'exclou habitualment: queden 7 diferències no nul·les, 5 positives i 2 negatives. Sota la hipòtesi nul·la, $N_+\sim\operatorname{Bin}(7,\,1/2)$.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Graus de llibertat de l'ANOVA
+    enunciat: |-
+      Un ANOVA d'un factor compara 4 grups amb 10 observacions cadascun. Quina distribució té l'estadístic $F$ sota la hipòtesi nul·la?
+    opcions:
+      - |-
+        $F_{4,40}$.
+      - |-
+        $F_{3,39}$.
+      - |-
+        $F_{3,36}$.
+      - |-
+        $F_{36,3}$.
+    correcta: C
+    explicacio: |-
+      Amb $k=4$ grups i $N=40$ observacions, $F\sim F_{k-1,N-k}=F_{3,36}$. Els graus del numerador corresponen a la variació entre grups i els del denominador, a la variació dins dels grups; l'ordre importa.
+    referencia: |-
+      Poblacions normals i ANOVA
+    revisio: revisada
+
+  - id: E21-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contrast t d'una mitjana
+    enunciat: |-
+      Una mostra i.i.d. normal de 16 observacions té mitjana $52{,}4$ i desviació estàndard $s=6$. Es contrasta $H_0:\mu=50$ contra $H_1:\mu\neq50$ al 5%, amb $t_{0{,}975,15}=2{,}131$. Quina decisió correspon?
+    opcions:
+      - |-
+        No rebutjar $H_0$, perquè $T=1{,}6$.
+      - |-
+        Rebutjar $H_0$, perquè $T=6{,}4$.
+      - |-
+        No rebutjar $H_0$, perquè $T=0{,}4$.
+      - |-
+        Rebutjar $H_0$, perquè $T=2{,}4$.
+    correcta: A
+    explicacio: |-
+      \[ T=\frac{52{,}4-50}{6/\sqrt{16}}=\frac{2{,}4}{1{,}5}=1{,}6. \]
+
+      Com que $|T|<2{,}131$, no es rebutja $H_0$. $6{,}4$ divideix $s$ per $n$, $0{,}4$ no divideix per $\sqrt n$ i $2{,}4$ és la diferència sense estandarditzar.
+    referencia: |-
+      Poblacions normals i ANOVA
+    revisio: revisada
+
+  - id: E21-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contrast d'una proporció
+    enunciat: |-
+      En una mostra de 400 persones, 230 estan d'acord amb una proposta. Es contrasta $H_0:p=0{,}5$ contra $H_1:p\neq0{,}5$ al 5% ($z_{0{,}975}=1{,}96$). Quin valor té l'estadístic i quina decisió correspon?
+    opcions:
+      - |-
+        $Z=0{,}15$; no es rebutja $H_0$.
+      - |-
+        $Z=3$; es rebutja $H_0$.
+      - |-
+        $Z=1{,}5$; no es rebutja $H_0$.
+      - |-
+        $Z=3$; no es rebutja $H_0$.
+    correcta: B
+    explicacio: |-
+      $\hat p=230/400=0{,}575$ i, sota $H_0$, l'error estàndard és $\sqrt{0{,}5\cdot0{,}5/400}=0{,}025$:
+
+      \[ Z=\frac{0{,}575-0{,}5}{0{,}025}=3>1{,}96. \]
+
+      Es rebutja $H_0$. $0{,}15$ no divideix per $n$ dins de l'arrel, $1{,}5$ fa servir $n=100$, i amb $Z=3$ no rebutjar seria una decisió incoherent.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Freqüència esperada sota independència
+    enunciat: |-
+      En una taula de contingència de 100 persones, la fila «dones» té 60 persones i la columna «sí» en té 70. Sota independència, quina és la freqüència esperada de dones que responen «sí»?
+    opcions:
+      - |-
+        60.
+      - |-
+        70.
+      - |-
+        18.
+      - |-
+        42.
+    correcta: D
+    explicacio: |-
+      \[ E=\frac{\text{total fila}\cdot\text{total columna}}{n}=\frac{60\cdot70}{100}=42. \]
+
+      18 és l'esperada de dones que responen «no» ($60\cdot30/100$); 60 i 70 són els totals marginals.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contrast t aparellat
+    enunciat: |-
+      Nou persones fan una prova abans i després d'una formació. Les diferències (després menys abans) tenen mitjana 2 i desviació estàndard 3. Amb $t_{0{,}975,8}=2{,}306$, quina és la decisió del contrast bilateral al 5% de diferència mitjana nul·la?
+    opcions:
+      - |-
+        Rebutjar, perquè $T=6$.
+      - |-
+        Rebutjar, perquè $T=2>1{,}96$.
+      - |-
+        No rebutjar, perquè $T=2<2{,}306$.
+      - |-
+        No rebutjar, perquè $T=0{,}67$.
+    correcta: C
+    explicacio: |-
+      S'aplica el contrast d'una mitjana a les diferències, amb $n-1=8$ graus de llibertat:
+
+      \[ T=\frac{2}{3/\sqrt9}=2<2{,}306. \]
+
+      No es rebutja. $T=6$ divideix per $n$; comparar amb $1{,}96$ ignora que cal la $t$; i $0{,}67$ no divideix per $\sqrt n$.
+    referencia: |-
+      Poblacions normals i ANOVA
+    revisio: revisada
+
+  - id: E21-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Probabilitat d'algun fals positiu
+    enunciat: |-
+      Es fan 5 contrastos independents al nivell del 5%, i totes les hipòtesis nul·les són certes. Quina és la probabilitat d'obtenir almenys un fals positiu?
+    opcions:
+      - |-
+        $0{,}2262$.
+      - |-
+        $0{,}25$.
+      - |-
+        $0{,}05$.
+      - |-
+        $0{,}7738$.
+    correcta: A
+    explicacio: |-
+      \[ 1-0{,}95^5\approx1-0{,}7738=0{,}2262. \]
+
+      $0{,}25=5\cdot0{,}05$ és la cota de Bonferroni, no la probabilitat exacta. $0{,}05$ correspon a un sol contrast i $0{,}7738$ és la probabilitat de no tenir cap fals positiu.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Correcció de Bonferroni
+    enunciat: |-
+      Es fan 8 contrastos, amb valors $p$ de 0,003; 0,006; 0,009; 0,012; 0,020; 0,030; 0,041 i 0,049. Amb Bonferroni i $\alpha=0{,}05$ global, quants es rebutgen?
+    opcions:
+      - |-
+        8.
+      - |-
+        2.
+      - |-
+        1.
+      - |-
+        4.
+    correcta: B
+    explicacio: |-
+      Cada contrast es fa al nivell $0{,}05/8=0{,}00625$. Només $0{,}003$ i $0{,}006$ queden per sota: es rebutgen 2. Sense ajust es rebutjarien els 8.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contrast d'una variància
+    enunciat: |-
+      Una mostra i.i.d. normal de 21 observacions té $S^2=30$. Es contrasta $H_0:\sigma^2=20$ amb alternativa bilateral al 5%; els quantils de la $\chi^2_{20}$ són $9{,}59$ (2,5%) i $34{,}17$ (97,5%). Quina decisió correspon?
+    opcions:
+      - |-
+        $Q=31{,}5$; no es rebutja $H_0$.
+      - |-
+        $Q=1{,}5$; es rebutja $H_0$, perquè queda per sota de $9{,}59$.
+      - |-
+        $Q=30$; es rebutja $H_0$, perquè supera el valor nul 20.
+      - |-
+        $Q=30$; no es rebutja $H_0$, perquè és entre $9{,}59$ i $34{,}17$.
+    correcta: D
+    explicacio: |-
+      \[ Q=\frac{(n-1)S^2}{\sigma_0^2}=\frac{20\cdot30}{20}=30. \]
+
+      Com que $9{,}59<30<34{,}17$, no es rebutja. $31{,}5$ multiplica per $n$ en lloc de $n-1$, $1{,}5$ oblida el factor $n-1$, i $Q$ s'ha de comparar amb els quantils, no amb $\sigma_0^2$.
+    referencia: |-
+      Poblacions normals i ANOVA
+    revisio: revisada
+
+  - id: E21-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ajustament a unes proporcions especificades
+    enunciat: |-
+      Es contrasta si tres categories tenen probabilitats $0{,}5$, $0{,}3$ i $0{,}2$. En 200 observacions s'obtenen 90, 70 i 40 casos. Amb el valor crític $\chi^2_{0{,}95,2}=5{,}991$, quina és la decisió?
+    opcions:
+      - |-
+        $Q\approx2{,}67$; no es rebutja $H_0$.
+      - |-
+        $Q=200$; es rebutja $H_0$.
+      - |-
+        $Q\approx0{,}013$; no es rebutja $H_0$.
+      - |-
+        $Q\approx2{,}67$; cal comparar-lo amb $\chi^2_{0{,}95,3}=7{,}815$.
+    correcta: A
+    explicacio: |-
+      Les freqüències esperades són 100, 60 i 40:
+
+      \[ Q=\frac{10^2}{100}+\frac{10^2}{60}+\frac{0^2}{40}\approx1+1{,}67+0=2{,}67. \]
+
+      Amb $k-1=2$ graus de llibertat, $2{,}67<5{,}991$: no es rebutja. 200 no divideix per les esperades, $0{,}013$ fa el càlcul amb proporcions en lloc de freqüències, i hi ha 2 graus de llibertat, no 3.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Càlcul de la potència
+    enunciat: |-
+      Es contrasta $H_0:\mu=100$ contra $H_1:\mu>100$ al 5% en una població normal amb $\sigma=10$ i $n=25$; es rebutja si $\bar x>103{,}29$. Quina és la potència si la mitjana real és 105?
+    opcions:
+      - |-
+        $0{,}1962$.
+      - |-
+        $0{,}0500$.
+      - |-
+        $0{,}8038$.
+      - |-
+        $0{,}7054$.
+    correcta: C
+    explicacio: |-
+      L'error estàndard és $10/\sqrt{25}=2$. Si $\mu=105$,
+
+      \[ P(\bar X>103{,}29)=P\!\left(Z>\frac{103{,}29-105}{2}\right)=P(Z>-0{,}855)\approx0{,}8038. \]
+
+      $0{,}1962$ és la probabilitat d'error de tipus II, $0{,}05$ és el nivell i $0{,}7054$ seria la potència del contrast bilateral, amb valors crítics a $\pm1{,}96$ errors estàndard.
+    referencia: |-
+      Errors, potència i hipòtesis simples i compostes
+    revisio: revisada
+
+  - id: E21-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Bonferroni i Holm
+    enunciat: |-
+      Quatre contrastos donen els valors $p$ 0,010; 0,015; 0,020 i 0,040. Amb $\alpha=0{,}05$, quantes hipòtesis rebutja Bonferroni i quantes Holm?
+    opcions:
+      - |-
+        Bonferroni 1 i Holm 1.
+      - |-
+        Bonferroni 1 i Holm 4.
+      - |-
+        Bonferroni 4 i Holm 4.
+      - |-
+        Bonferroni 1 i Holm 3.
+    correcta: B
+    explicacio: |-
+      Bonferroni usa $0{,}05/4=0{,}0125$: només rebutja $0{,}010$.
+
+      Holm compara els valors ordenats amb $0{,}05/4$, $0{,}05/3$, $0{,}05/2$ i $0{,}05$, i s'atura en el primer que no supera:
+
+      \[ 0{,}010\leq0{,}0125,\quad 0{,}015\leq0{,}0167,\quad 0{,}020\leq0{,}025,\quad 0{,}040\leq0{,}05. \]
+
+      Rebutja les 4, amb el mateix control d'error que Bonferroni.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Benjamini-Hochberg
+    enunciat: |-
+      Vuit contrastos donen els valors $p$ ordenats 0,001; 0,008; 0,039; 0,041; 0,042; 0,060; 0,074 i 0,205. Amb el procediment de Benjamini-Hochberg i una FDR del 5%, quantes hipòtesis es rebutgen?
+    opcions:
+      - |-
+        2.
+      - |-
+        1.
+      - |-
+        5.
+      - |-
+        0.
+    correcta: A
+    explicacio: |-
+      Es compara cada $p_{(k)}$ amb $k\cdot0{,}05/8=0{,}00625\,k$ i es rebutgen les hipòtesis fins al $k$ més gran que compleix la condició:
+
+      \[ 0{,}001\leq0{,}00625,\qquad 0{,}008\leq0{,}0125,\qquad 0{,}039>0{,}01875, \]
+
+      i cap dels següents no compleix $p_{(k)}\leq0{,}00625\,k$. Es rebutgen 2. Bonferroni ($0{,}00625$) en rebutjaria 1 i, sense ajust, se'n rebutjarien 5.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Contrast de dues proporcions
+    enunciat: |-
+      En el grup A, 60 de 200 persones utilitzen un servei; en el grup B, 45 de 200. Amb la proporció combinada sota $H_0:p_A=p_B$, quin és l'estadístic $Z$ i la decisió del contrast bilateral al 5%?
+    opcions:
+      - |-
+        $Z\approx2{,}41$; es rebutja $H_0$.
+      - |-
+        $Z\approx1{,}71$; es rebutja $H_0$.
+      - |-
+        $Z\approx0{,}075$; no es rebutja $H_0$.
+      - |-
+        $Z\approx1{,}71$; no es rebutja $H_0$.
+    correcta: D
+    explicacio: |-
+      $\hat p_A=0{,}30$, $\hat p_B=0{,}225$ i la proporció combinada és $105/400=0{,}2625$:
+
+      \[ \operatorname{SE}=\sqrt{0{,}2625\cdot0{,}7375\cdot\frac{2}{200}}\approx0{,}044, \]
+
+      \[ Z=\frac{0{,}075}{0{,}044}\approx1{,}71<1{,}96. \]
+
+      No es rebutja. $2{,}41$ usa $1/200$ en lloc de $1/200+1/200$, i $0{,}075$ és la diferència sense estandarditzar.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Equivalència entre Z i khi-quadrat
+    enunciat: |-
+      El contrast de dues proporcions amb proporció combinada dona $Z=1{,}70$. Si s'analitzen les mateixes dades amb el khi-quadrat de la taula $2\times2$, sense correcció de continuïtat, quin estadístic s'obté i amb quants graus de llibertat?
+    opcions:
+      - |-
+        $Q=1{,}70$, amb 1 grau de llibertat.
+      - |-
+        $Q=2{,}89$, amb 4 graus de llibertat.
+      - |-
+        $Q=2{,}89$, amb 1 grau de llibertat.
+      - |-
+        $Q=1{,}30$, amb 2 graus de llibertat.
+    correcta: C
+    explicacio: |-
+      Els dos contrastos són equivalents: $Q=Z^2=1{,}70^2=2{,}89$, amb $(2-1)(2-1)=1$ grau de llibertat, i donen el mateix valor $p$ bilateral.
+
+      $1{,}70$ no eleva al quadrat, 4 és el nombre de cel·les i $1{,}30$ és l'arrel de $1{,}70$.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ajustament d'una Poisson amb paràmetre estimat
+    enunciat: |-
+      S'ajusta una Poisson a uns recomptes agrupats en 5 categories, i $\lambda$ s'estima amb les mateixes dades. S'obté $Q=8{,}5$. Els valors crítics al 5% són $7{,}815$ (3 gl), $9{,}488$ (4 gl) i $11{,}070$ (5 gl). Quina decisió correspon?
+    opcions:
+      - |-
+        No rebutjar, perquè $8{,}5<9{,}488$ amb 4 graus de llibertat.
+      - |-
+        Rebutjar, perquè $8{,}5>7{,}815$ amb 3 graus de llibertat.
+      - |-
+        No rebutjar, perquè $8{,}5<11{,}070$ amb 5 graus de llibertat.
+      - |-
+        Rebutjar, perquè $8{,}5>3{,}841$ amb 1 grau de llibertat.
+    correcta: B
+    explicacio: |-
+      Amb $k=5$ categories i un paràmetre estimat, hi ha $k-1-r=5-1-1=3$ graus de llibertat. Com que $8{,}5>7{,}815$, es rebutja l'ajust a la Poisson.
+
+      Amb 4 graus de llibertat (oblidant el paràmetre estimat) la decisió canviaria; 5 i 1 no corresponen a cap regla.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estadístic F de l'ANOVA
+    enunciat: |-
+      Un ANOVA d'un factor amb 3 grups i 30 observacions en total dona una suma de quadrats entre grups de 120 i dins dels grups de 540. El valor crític al 5% de la $F_{2,27}$ és $3{,}354$. Quina és la decisió?
+    opcions:
+      - |-
+        $F\approx0{,}22$; no es rebutja $H_0$.
+      - |-
+        $F=3$; es rebutja $H_0$.
+      - |-
+        $F=60$; es rebutja $H_0$.
+      - |-
+        $F=3$; no es rebutja $H_0$.
+    correcta: D
+    explicacio: |-
+      \[ CM_{\text{entre}}=\frac{120}{3-1}=60,\qquad CM_{\text{dins}}=\frac{540}{30-3}=20, \]
+
+      \[ F=\frac{60}{20}=3<3{,}354. \]
+
+      No es rebutja. $0{,}22$ divideix les sumes de quadrats sense els graus de llibertat, 60 és només el numerador, i amb $F=3$ rebutjar és incoherent amb el valor crític.
+    referencia: |-
+      Poblacions normals i ANOVA
+    revisio: revisada
+
+  - id: E21-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Valor p de la prova dels signes
+    enunciat: |-
+      En 10 parelles sense empats, 9 diferències són positives i 1 és negativa. Amb la prova dels signes, quin és el valor $p$ bilateral?
+    opcions:
+      - |-
+        $0{,}0215$.
+      - |-
+        $0{,}0107$.
+      - |-
+        $0{,}0098$.
+      - |-
+        $0{,}1000$.
+    correcta: A
+    explicacio: |-
+      Sota $H_0$, $N_+\sim\operatorname{Bin}(10,\,1/2)$:
+
+      \[ P(N_+\geq9)=\frac{\binom{10}{9}+\binom{10}{10}}{2^{10}}=\frac{11}{1.024}\approx0{,}0107. \]
+
+      El valor $p$ bilateral és el doble, $0{,}0215$. $0{,}0107$ és l'unilateral, $0{,}0098$ només compta $N_+=9$, i $0{,}1$ és la proporció de negatius.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada
+
+  - id: E21-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Intervals i evidència de dos estudis
+    enunciat: |-
+      Dos estudis estimen una diferència de 3 punts, amb errors estàndard 1 i 4. Amb intervals del 95% ($z=1{,}96$), quina afirmació és correcta?
+    opcions:
+      - |-
+        Els dos intervals contenen el 0, i cap dels dos estudis no és significatiu.
+      - |-
+        El segon interval, $[-4{,}84;\ 10{,}84]$, demostra que no hi ha cap diferència.
+      - |-
+        El primer, $[1{,}04;\ 4{,}96]$, exclou el 0; el segon, $[-4{,}84;\ 10{,}84]$, és compatible amb efectes nuls i grans.
+      - |-
+        Els dos estudis aporten la mateixa evidència, perquè l'estimació és la mateixa.
+    correcta: C
+    explicacio: |-
+      \[ 3\pm1{,}96\cdot1=[1{,}04;\ 4{,}96],\qquad 3\pm1{,}96\cdot4=[-4{,}84;\ 10{,}84]. \]
+
+      El primer exclou el 0: és significatiu al 5%. El segon inclou tant el 0 com diferències de 10 punts: no és significatiu, però tampoc no demostra absència d'efecte. La mateixa estimació amb més incertesa aporta menys evidència.
+    referencia: |-
+      Proves d'ajustament, homogeneïtat, aleatorietat i posició
+    revisio: revisada

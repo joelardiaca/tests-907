@@ -7,7 +7,7 @@ titol: |-
 preguntes:
   - id: E49-001
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Comerç interregional
@@ -27,7 +27,7 @@ preguntes:
     correcta: B
     explicacio: |-
       La venda entre Catalunya i la Comunitat Valenciana és comerç interregional amb la resta d'Espanya. El comerç intraregional es produeix dins de Catalunya; el comerç amb l'estranger, amb altres països.
-    revisio: pendent
+    revisio: revisada
 
   - id: E49-002
     tipus: teorica
@@ -51,7 +51,7 @@ preguntes:
     correcta: A
     explicacio: |-
       Intrastat recull els intercanvis intracomunitaris de béns subjectes a declaració. Les declaracions duaneres proporcionen informació principalment sobre els intercanvis extracomunitaris. No són fonts generals del comerç de serveis ni del comerç entre comunitats autònomes.
-    revisio: pendent
+    revisio: revisada
 
   - id: E49-003
     tipus: teorica
@@ -75,7 +75,7 @@ preguntes:
     correcta: D
     explicacio: |-
       La nomenclatura combinada desenvolupa el sistema harmonitzat amb codis de vuit dígits. Classifica mercaderies, no empreses segons l'activitat principal. Les revisions dels codis poden requerir correspondències per comparar anys.
-    revisio: pendent
+    revisio: revisada
 
   - id: E49-004
     tipus: teorica
@@ -99,7 +99,7 @@ preguntes:
     correcta: A
     explicacio: |-
       El criteri internacional bàsic és disposar almenys del 10% dels drets de vot en una empresa resident en una altra economia. La inversió directa implica influència significativa, però no exigeix control majoritari ni creació de noves instal·lacions.
-    revisio: pendent
+    revisio: revisada
 
   - id: E49-005
     tipus: teorica
@@ -122,16 +122,16 @@ preguntes:
         Mesura les operacions d'inversió fetes durant un trimestre.
     correcta: A
     explicacio: |-
-      La posició és un estoc en una data. La seva evolució incorpora fluxos nets, revaloracions i altres ajustos:
+      La posició és un estoc en una data. La seva evolució incorpora fluxos nets ($F$), revaloracions ($R$) i altres ajustos ($A$):
 
-      \[ P_{\mathrm{final}} = P_{\mathrm{inicial}} +\text{Fluxos nets} +\text{Revaloracions} +\text{Altres ajustos}. \]
+      \[ P_{\mathrm{final}}=P_{\mathrm{inicial}}+F+R+A. \]
 
       Per això no equival necessàriament a sumar els fluxos històrics.
-    revisio: pendent
+    revisio: revisada
 
   - id: E49-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Saldo comercial i cobertura
@@ -159,7 +159,7 @@ preguntes:
       \[ TC=\frac{X}{M}\cdot100 =\frac{150}{200}\cdot100=75\%. \]
 
       Les exportacions cobreixen el 75% del valor de les importacions.
-    revisio: pendent
+    revisio: revisada
 
   - id: E49-007
     tipus: practica
@@ -187,7 +187,7 @@ preguntes:
       \[ S=p^{+}-p^{-}=35-20=+15\text{ punts percentuals}. \]
 
       Les respostes neutres formen part del denominador dels percentatges, però no entren en la resta. El saldo mesura el predomini d'opinions favorables, no la magnitud prevista del creixement exportador.
-    revisio: pendent
+    revisio: revisada
 
   - id: E49-008
     tipus: practica
@@ -211,7 +211,7 @@ preguntes:
     correcta: B
     explicacio: |-
       El titular directe de la participació resideix als Països Baixos, que són el país immediat. El grup que exerceix el control últim és dels Estats Units. L'ús d'una filial intermèdia pot fer que aquests dos països siguin diferents.
-    revisio: pendent
+    revisio: revisada
 
   - id: E49-009
     tipus: practica
@@ -234,16 +234,16 @@ preguntes:
         La inversió neta és de $-150$ milions, encara que hi hagi hagut noves inversions.
     correcta: D
     explicacio: |-
-      La inversió neta és:
+      La inversió neta és la bruta menys les desinversions ($D$), en milions:
 
-      \[ I_{\mathrm{neta}} =I_{\mathrm{bruta}}-\text{Desinversió} =600-750=-150\text{ milions}. \]
+      \[ I_{\mathrm{neta}}=I_{\mathrm{bruta}}-D=600-750=-150. \]
 
       Hi ha hagut inversions brutes, però les desinversions les superen. El signe del flux net no determina, per si sol, el nivell de la posició final.
-    revisio: pendent
+    revisio: revisada
 
   - id: E49-010
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Adquisició d'una empresa existent
@@ -263,4 +263,973 @@ preguntes:
     correcta: C
     explicacio: |-
       La compra del 100% d'una empresa resident per un inversor no resident és una operació d'inversió directa rebuda. És un canvi de propietat i no implica necessàriament inversió en nous actius productius. No és una exportació de mercaderies ni un augment automàtic de la formació bruta de capital fix.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E49-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Expedicions i introduccions
+    enunciat: |-
+      En la terminologia específica del comerç amb l'estranger, què són les expedicions?
+    opcions:
+      - |-
+        Entrades de béns des d'altres estats de la UE.
+      - |-
+        Sortides de béns cap a països de fora de la UE.
+      - |-
+        Vendes de serveis a clients d'altres països.
+      - |-
+        Sortides de béns cap a altres estats de la UE.
+    correcta: D
+    explicacio: |-
+      Les expedicions són les sortides de béns cap a altres estats membres de la UE. Les entrades des d'altres estats membres són introduccions; els intercanvis amb països no comunitaris són exportacions i importacions en sentit estricte. Les estadístiques de mercaderies no recullen els serveis.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Valoració FOB de les exportacions
+    enunciat: |-
+      Com es valoren habitualment les exportacions de mercaderies?
+    opcions:
+      - |-
+        CIF, fins a la frontera del país importador.
+      - |-
+        FOB, fins a la frontera del territori exportador.
+      - |-
+        A preus de consum final del país de destinació.
+      - |-
+        Al cost de producció de l'empresa exportadora.
+    correcta: B
+    explicacio: |-
+      Les exportacions es valoren habitualment FOB, fins a la frontera del territori exportador. La valoració CIF, que afegeix transport i assegurança fins a la frontera del territori importador, és la de les importacions. Ni els preus de consum de destinació ni el cost de producció són el criteri de valoració.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Taxa de cobertura
+    enunciat: |-
+      Com es calcula la taxa de cobertura del comerç exterior?
+    opcions:
+      - |-
+        Exportacions entre importacions, per cent.
+      - |-
+        Importacions entre exportacions, per cent.
+      - |-
+        Exportacions menys importacions.
+      - |-
+        Exportacions entre el PIB, per cent.
+    correcta: A
+    explicacio: |-
+      La taxa de cobertura és $X/M\cdot100$: el percentatge de les importacions que es cobreix amb exportacions. La ràtio inversa no és la cobertura; $X-M$ és el saldo comercial, i $X/\text{PIB}$ és un indicador d'obertura exportadora.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Inversió estrangera rebuda
+    enunciat: |-
+      Què és la inversió estrangera rebuda en una economia?
+    opcions:
+      - |-
+        Les inversions dels residents en altres economies.
+      - |-
+        La facturació de les empreses de marca estrangera.
+      - |-
+        Les inversions de no residents en aquesta economia.
+      - |-
+        El valor dels béns d'equipament importats.
+    correcta: C
+    explicacio: |-
+      La inversió estrangera rebuda correspon a les inversions de no residents en l'economia considerada. Les dels residents en altres economies són inversió a l'estranger. El criteri és la residència, no la marca, i la compra de béns d'equipament a l'exterior és comerç, no inversió exterior.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Inversió neta
+    enunciat: |-
+      Com es defineix la inversió neta en les estadístiques d'inversió exterior?
+    opcions:
+      - |-
+        Inversió bruta més les desinversions del període.
+      - |-
+        Inversió bruta menys les desinversions del període.
+      - |-
+        Posició final menys la posició inicial del període.
+      - |-
+        Inversió bruta menys l'amortització dels actius.
+    correcta: B
+    explicacio: |-
+      La inversió neta és la inversió bruta menys les desinversions. La variació de la posició també inclou revaloracions i altres ajustos, de manera que no coincideix amb la inversió neta. L'amortització és un concepte de comptabilitat nacional i no intervé en aquesta definició.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Origen i procedència
+    enunciat: |-
+      Un producte fabricat a la Xina arriba a Catalunya des d'un centre de distribució dels Països Baixos. Quin és el país d'origen i quin el de procedència?
+    opcions:
+      - |-
+        Origen, la Xina; procedència, els Països Baixos.
+      - |-
+        Origen, els Països Baixos; procedència, la Xina.
+      - |-
+        Origen i procedència, tots dos els Països Baixos.
+      - |-
+        Origen i procedència, tots dos la Xina.
+    correcta: A
+    explicacio: |-
+      L'origen és on s'ha fabricat el producte (la Xina) i la procedència, el país des d'on s'expedeix cap a Catalunya (els Països Baixos). Origen i procedència no són necessàriament el mateix; per això ni l'intercanvi dels dos papers ni assignar-los al mateix país és correcte.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Comerç declarat i llindars d'Intrastat
+    enunciat: |-
+      Què cal tenir present de la sèrie de comerç declarat d'Idescat?
+    opcions:
+      - |-
+        Incorpora estimacions de sota llindar i de no-resposta.
+      - |-
+        Inclou també el comerç de serveis amb l'estranger.
+      - |-
+        No incorpora estimacions de sota llindar ni de no-resposta.
+      - |-
+        Inclou els intercanvis amb la resta de l'Estat.
+    correcta: C
+    explicacio: |-
+      Intrastat té obligacions de declaració delimitades per llindars, i la sèrie de comerç declarat d'Idescat no incorpora les estimacions del comerç sota llindar ni de la manca de resposta. És una estadística de mercaderies (no de serveis) i del comerç amb l'estranger (no amb la resta de l'Estat).
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sistema harmonitzat
+    enunciat: |-
+      Quants dígits té el nucli harmonitzat internacional del Sistema harmonitzat (SA)?
+    opcions:
+      - |-
+        Quatre dígits.
+      - |-
+        Vuit dígits.
+      - |-
+        Deu dígits.
+      - |-
+        Sis dígits.
+    correcta: D
+    explicacio: |-
+      El SA té un nucli harmonitzat internacional de sis dígits. Els vuit dígits corresponen a la nomenclatura combinada, el desenvolupament europeu del SA; el TARIC hi afegeix més detall per aplicar mesures aranzelàries. Quatre dígits és només el nivell de partida del SA.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Producte i activitat de l'exportador
+    enunciat: |-
+      Un majorista exporta productes químics. Com es classifiquen la mercaderia i l'empresa?
+    opcions:
+      - |-
+        La mercaderia és comercial i l'empresa, química.
+      - |-
+        La mercaderia és química i l'empresa pot ser comercial.
+      - |-
+        Totes dues s'han de classificar com a química.
+      - |-
+        Totes dues es classifiquen com a comerç a l'engròs.
+    correcta: B
+    explicacio: |-
+      No és el mateix classificar el producte exportat que l'activitat principal de l'exportador. La mercaderia és química (nomenclatura de productes), però l'activitat principal de l'empresa pot ser comercial (classificació d'activitats). Les altres opcions inverteixen o confonen els dos criteris.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Fonts del comerç interregional
+    enunciat: |-
+      D'on prové principalment la informació sobre el comerç de béns entre Catalunya i la resta de l'Estat?
+    opcions:
+      - |-
+        De les declaracions duaneres (DUA) de les empreses.
+      - |-
+        Del sistema Intrastat de declaracions periòdiques.
+      - |-
+        D'estimacions com C-intereg, amb dades de transport.
+      - |-
+        De la balança de pagaments del Banc d'Espanya.
+    correcta: C
+    explicacio: |-
+      No hi ha cap declaració duanera per als intercanvis entre comunitats autònomes. Les estimacions interregionals, com les del projecte C-intereg, combinen informació de transport de mercaderies, producció, comerç i altres fonts. El DUA s'usa per al comerç extracomunitari i Intrastat per al comerç amb la UE; la balança de pagaments és estatal.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Enquesta de clima exportador
+    enunciat: |-
+      Quines característiques té l'Enquesta de clima exportador de Catalunya?
+    opcions:
+      - |-
+        És trimestral i recull valoracions qualitatives.
+      - |-
+        És mensual i mesura el valor exportat en euros.
+      - |-
+        És un cens anual de totes les empreses exportadores.
+      - |-
+        És un registre derivat de les declaracions duaneres.
+    correcta: A
+    explicacio: |-
+      L'Enquesta de clima exportador és trimestral i de caràcter qualitatiu: recull valoracions sobre comandes, preus, marges i expectatives. No mesura el valor exportat, que s'obté de les fonts de comerç, ni és un cens ni un registre administratiu. Les opinions complementen les dades observades, però no les substitueixen.
+    referencia: |-
+      Expectatives exportadores
+    revisio: revisada
+
+  - id: E49-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Límits de la cartera de comandes
+    enunciat: |-
+      Per què el saldo de la cartera de comandes d'exportació no anticipa amb certesa les vendes futures?
+    opcions:
+      - |-
+        Perquè mesura la variació percentual de les vendes.
+      - |-
+        Perquè representa totes les empreses, no només les exportadores.
+      - |-
+        Perquè es calcula amb dades duaneres i no amb opinions.
+      - |-
+        Perquè les comandes es poden ajornar o cancel·lar.
+    correcta: D
+    explicacio: |-
+      La cartera pot anticipar vendes, però les comandes es poden ajornar o cancel·lar. El saldo no mesura la intensitat del canvi, sinó la diferència entre percentatges de respostes positives i negatives; una enquesta d'exportadors no representa totes les empreses, i es basa en opinions, no en dades duaneres.
+    referencia: |-
+      Expectatives exportadores
+    revisio: revisada
+
+  - id: E49-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Inversió directa i de cartera
+    enunciat: |-
+      Una empresa catalana compra el 2% de les accions d'una societat estrangera, sense cap altre vincle. Com es classifica habitualment l'operació?
+    opcions:
+      - |-
+        Inversió directa a l'estranger, per l'import invertit.
+      - |-
+        Inversió de cartera, sense relació d'inversió directa.
+      - |-
+        Inversió estrangera rebuda per l'economia catalana.
+      - |-
+        Exportació de serveis financers a l'estranger.
+    correcta: B
+    explicacio: |-
+      La inversió directa exigeix una relació duradora amb influència significativa, amb un criteri bàsic d'almenys el 10% dels drets de vot. Una participació del 2% sense altres vincles és habitualment inversió de cartera. L'import no determina el tipus; és una inversió de residents a l'exterior, no rebuda, i no és una exportació de serveis.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Marc normatiu de les inversions exteriors
+    enunciat: |-
+      Quin és el marc vigent de declaració de les inversions exteriors al Registre d'Inversions Exteriors?
+    opcions:
+      - |-
+        El Reial decret 664/1999 i la Llei 19/2013.
+      - |-
+        El Reglament (UE) 2019/2152 i la Llei 12/1989.
+      - |-
+        El Reial decret 571/2023 i l'Ordre ECM/57/2024.
+      - |-
+        La Llei 23/1998 d'estadística de Catalunya.
+    correcta: C
+    explicacio: |-
+      El marc de declaració inclou el Reial decret 571/2023 sobre inversions exteriors i l'Ordre ECM/57/2024, que desenvolupa els procediments de declaració, desinversió i informació anual. El RD 664/1999 és la regulació anterior, substituïda pel de 2023; el Reglament (UE) 2019/2152 regula les estadístiques europees d'empreses, la Llei 12/1989 la funció estadística estatal i la Llei 23/1998 l'estadística de Catalunya, no la declaració d'inversions.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ruptura de la sèrie de DataInvex
+    enunciat: |-
+      Es vol comparar la inversió estrangera de 2024 publicada a DataInvex amb la d'anys anteriors. Què cal fer?
+    opcions:
+      - |-
+        Triar components homogenis: des de 2024 s'hi inclou el finançament intragrup.
+      - |-
+        Res, perquè la sèrie principal de fluxos és homogènia des de l'inici.
+      - |-
+        Sumar-hi la inversió directa de la balança de pagaments del Banc d'Espanya.
+      - |-
+        Excloure el capital i el patrimoni, que no formaven part de la sèrie anterior.
+    correcta: A
+    explicacio: |-
+      Des de 2024, la sèrie principal de fluxos de DataInvex incorpora el finançament intragrup, a més de capital i patrimoni. Per comparar amb anys anteriors cal seleccionar components homogenis. La sèrie no és homogènia; sumar-hi les dades del Banc d'Espanya barrejaria fonts diferents, i el capital i el patrimoni ja formaven part de la sèrie anterior.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sèries amb ETVE i sense ETVE
+    enunciat: |-
+      Per què es difonen sèries d'inversió exterior amb ETVE i sense ETVE?
+    opcions:
+      - |-
+        Perquè les ETVE són empreses públiques fora de la cobertura.
+      - |-
+        Perquè les ETVE només inverteixen en actius immobiliaris.
+      - |-
+        Perquè les ETVE no estan obligades a declarar les inversions.
+      - |-
+        Perquè generen grans fluxos sense activitat interior proporcional.
+    correcta: D
+    explicacio: |-
+      Les entitats de tinença de valors estrangers són vehicles de tinença i gestió de participacions en entitats estrangeres. Les seves operacions poden generar fluxos elevats sense una activitat productiva interior proporcional, i per això es difonen sèries amb ETVE i sense. No són empreses públiques, no es limiten als immobles i les seves operacions sí que es declaren.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Registre d'Inversions Exteriors i Banc d'Espanya
+    enunciat: |-
+      Quina relació hi ha entre les dades del Registre d'Inversions Exteriors i les d'inversió directa del Banc d'Espanya?
+    opcions:
+      - |-
+        Són la mateixa sèrie difosa per dues institucions diferents.
+      - |-
+        Difereixen en cobertura i tractament; no són la mateixa sèrie.
+      - |-
+        El Banc d'Espanya només publica posicions, mai fluxos.
+      - |-
+        El Registre també recull les exportacions de mercaderies.
+    correcta: B
+    explicacio: |-
+      Les dades registrals (RIE, difoses a DataInvex i GlobalInvex) i les de balança de pagaments del Banc d'Espanya tenen diferències de cobertura i tractament, i no s'han d'utilitzar com si fossin la mateixa sèrie. El Banc d'Espanya publica fluxos (balança de pagaments) i posicions (posició d'inversió internacional), i el RIE no recull comerç de mercaderies.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dades duaneres i balança de pagaments
+    enunciat: |-
+      Per què les dades duaneres de mercaderies no coincideixen automàticament amb les de la balança de pagaments?
+    opcions:
+      - |-
+        Perquè les dades duaneres inclouen també el comerç de serveis.
+      - |-
+        Perquè la balança de pagaments no registra el comerç de béns.
+      - |-
+        Perquè cal fer-hi ajustos conceptuals, com els de valoració.
+      - |-
+        Perquè la duana classifica segons la nacionalitat de l'empresa.
+    correcta: C
+    explicacio: |-
+      Les dades duaneres no coincideixen automàticament amb les de balança de pagaments o comptabilitat nacional, que requereixen ajustos conceptuals, com ara els de valoració (FOB i CIF). Les dades duaneres són de mercaderies, no de serveis; la balança de pagaments sí que registra béns, i el criteri és la residència, no la nacionalitat.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Territori i duana de sortida
+    enunciat: |-
+      Una mercaderia produïda a Catalunya surt cap a l'estranger per una duana situada a València. A quin territori s'atribueix l'exportació?
+    opcions:
+      - |-
+        A Catalunya, territori de procedència de la mercaderia.
+      - |-
+        A la Comunitat Valenciana, on hi ha la duana de sortida.
+      - |-
+        Al territori on té la seu l'empresa transportista.
+      - |-
+        Repartida a parts iguals entre tots dos territoris.
+    correcta: A
+    explicacio: |-
+      Una de les variables és el territori de procedència o destinació de la mercaderia, i la ubicació de la duana no identifica necessàriament el territori productor: una mercaderia catalana pot sortir per una infraestructura situada en un altre territori. La seu del transportista no és el criteri, ni hi ha cap repartiment a parts iguals.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Assignació territorial de la inversió
+    enunciat: |-
+      En l'anàlisi regional de la inversió estrangera rebuda, quina precaució cal tenir?
+    opcions:
+      - |-
+        La inversió s'assigna sempre al territori de l'activitat finançada.
+      - |-
+        Les ETVE no afecten la distribució territorial de la inversió.
+      - |-
+        La posició territorial és la suma històrica dels fluxos rebuts.
+      - |-
+        La seu de la receptora pot no ser on hi ha l'activitat finançada.
+    correcta: D
+    explicacio: |-
+      Cal revisar el criteri d'assignació territorial: la seu de l'empresa receptora no identifica necessàriament on es localitza tota l'activitat finançada. Per això no es pot afirmar que sempre s'assigni a l'activitat; les ETVE poden distorsionar molt les xifres, i la posició no és la suma històrica dels fluxos, perquè inclou revaloracions i altres ajustos.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Càlcul de la taxa de cobertura
+    enunciat: |-
+      Un territori exporta béns per valor de 240 milions d'euros i n'importa per 300 milions. Quina és la taxa de cobertura?
+    opcions:
+      - |-
+        125%.
+      - |-
+        20%.
+      - |-
+        80%.
+      - |-
+        $-20\%$.
+    correcta: C
+    explicacio: |-
+      \[ \text{Cobertura}=\frac{240}{300}\cdot100=80\%. \]
+      El 125% és la ràtio inversa ($M/X$); el 20% és la part de les importacions que no queda coberta, i $-20\%$ confon la cobertura amb el saldo relatiu.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Saldo d'expectatives
+    enunciat: |-
+      En l'enquesta de clima exportador, el 40% de les empreses preveu augment de les comandes, el 40% estabilitat i el 20% disminució. Quin és el saldo?
+    opcions:
+      - |-
+        +20 punts.
+      - |-
+        +40 punts.
+      - |-
+        +60 punts.
+      - |-
+        0 punts.
+    correcta: A
+    explicacio: |-
+      El saldo és $S=p^{+}-p^{-}=40-20=+20$ punts. Les respostes d'estabilitat no hi intervenen. +40 és només el percentatge d'augments; +60 suma augments i estabilitat, i 0 resultaria de restar augments i estabilitat.
+    referencia: |-
+      Expectatives exportadores
+    revisio: revisada
+
+  - id: E49-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Càlcul de la inversió neta
+    enunciat: |-
+      En un any es registren inversions estrangeres brutes per 1.200 milions d'euros i desinversions per 450 milions. Quina és la inversió neta?
+    opcions:
+      - |-
+        1.650.
+      - |-
+        $-750$.
+      - |-
+        1.200.
+      - |-
+        750.
+    correcta: D
+    explicacio: |-
+      \[ I_{\mathrm{neta}}=1.200-450=750 \text{ milions}. \]
+      1.650 suma les desinversions en lloc de restar-les; $-750$ inverteix el signe, i 1.200 és només la inversió bruta.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Valor, volum i preus de les exportacions
+    enunciat: |-
+      El valor de les exportacions creix un 10% i el volum exportat, un 4%. Quina és la variació implícita dels preus d'exportació?
+    opcions:
+      - |-
+        $14{,}4\%$.
+      - |-
+        $5{,}77\%$.
+      - |-
+        6%.
+      - |-
+        $2{,}5\%$.
+    correcta: B
+    explicacio: |-
+      Com que valor = preu × volum:
+      \[ \frac{1{,}10}{1{,}04}-1=0{,}0577\;\Rightarrow\;5{,}77\%. \]
+      El 6% és la resta aproximada de taxes; el $14{,}4\%$ multiplica els factors en lloc de dividir-los, i el $2{,}5\%$ divideix les taxes entre si.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Llindar del 10% dels drets de vot
+    enunciat: |-
+      Una empresa resident compra el 8% dels drets de vot d'una societat estrangera i, sis mesos després, un 4% addicional, sense control majoritari. Com es classifica la seva participació?
+    opcions:
+      - |-
+        Directa, perquè ja supera el 10% dels drets de vot.
+      - |-
+        De cartera, perquè no té la majoria dels drets de vot.
+      - |-
+        De cartera, perquè cap compra supera per si sola el 10%.
+      - |-
+        Directa només quan arribi al 50% dels drets de vot.
+    correcta: A
+    explicacio: |-
+      La participació total és del 12% ($8+4$), i el criteri internacional bàsic d'inversió directa és disposar d'almenys el 10% dels drets de vot. No exigeix control majoritari ni arribar al 50%, i el que compta és la participació assolida, no cada compra per separat.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Posició d'inversió
+    enunciat: |-
+      La posició d'inversió estrangera a l'inici de l'any és de 2.000 milions. Durant l'any hi ha inversió bruta per 150, desinversions per 80 i revaloracions per +10. Quina és la posició final?
+    opcions:
+      - |-
+        2.150.
+      - |-
+        2.230.
+      - |-
+        2.080.
+      - |-
+        2.070.
+    correcta: C
+    explicacio: |-
+      \[ 2.000+(150-80)+10=2.080 \text{ milions}. \]
+      2.150 oblida les desinversions i les revaloracions; 2.230 suma les desinversions, i 2.070 no té en compte les revaloracions, que també modifiquen la posició.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Cobertura FOB-CIF
+    enunciat: |-
+      Les exportacions d'un territori són 900 (FOB) i les importacions, 1.000 (CIF), de les quals 50 corresponen a transport i assegurança. Quina és la cobertura amb els valors publicats i quina amb les importacions valorades FOB?
+    opcions:
+      - |-
+        90% en tots dos casos.
+      - |-
+        $111{,}1\%$ i $105{,}6\%$.
+      - |-
+        $94{,}7\%$ i 90%.
+      - |-
+        90% i $94{,}7\%$.
+    correcta: D
+    explicacio: |-
+      Amb els valors publicats, $900/1.000=90\%$. Amb importacions FOB ($1.000-50=950$), $900/950=94{,}7\%$. La diferència de valoració canvia l'indicador, per tant no és el 90% en tots dos casos; l'opció $111{,}1\%$ i $105{,}6\%$ calcula $M/X$, i l'altra inverteix l'ordre dels resultats.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estranger i resta de l'Estat
+    enunciat: |-
+      Catalunya exporta a l'estranger 90 i n'importa 100; ven a la resta de l'Estat 80 i n'hi compra 60. Quin és el saldo amb l'estranger i quin el del conjunt del sector exterior dels comptes de Catalunya?
+    opcions:
+      - |-
+        $-10$ i $-10$.
+      - |-
+        $-10$ i $+10$.
+      - |-
+        $+10$ i $-10$.
+      - |-
+        $+20$ i $+10$.
+    correcta: B
+    explicacio: |-
+      Amb l'estranger, $90-100=-10$. En els comptes de Catalunya el sector exterior inclou l'estranger i la resta de l'Estat: $(90+80)-(100+60)=+10$. Les altres opcions ignoren la resta de l'Estat, inverteixen els signes o prenen el saldo amb la resta de l'Estat ($+20$) com si fos el de l'estranger.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Valor unitari i efecte composició
+    enunciat: |-
+      Un any s'exporten 1.000 t del producte A a 2.000 €/t i 500 t del B a 8.000 €/t. L'any següent, 800 t d'A i 700 t de B, als mateixos preus. Com varia el valor unitari mitjà i per què?
+    opcions:
+      - |-
+        +20%, només pel canvi de composició.
+      - |-
+        +20%, per un augment dels preus.
+      - |-
+        0%, perquè la massa total no varia.
+      - |-
+        +40%, pel creixement del producte B.
+    correcta: A
+    explicacio: |-
+      Valor unitari inicial: $6.000.000/1.500=4.000$ €/t. Final: $(800\cdot2.000+700\cdot8.000)/1.500=4.800$ €/t, un +20%. Els preus no han canviat: la pujada es deu al pes més gran del producte car. Per això el valor unitari mitjà no és un índex pur de preus. La massa total és igual, però el valor unitari sí que varia; el +40% és la variació de les tones de B.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Percentatges a partir del saldo
+    enunciat: |-
+      En una enquesta de clima exportador, el saldo de la cartera de comandes és de $-10$ punts i el 25% de les empreses respon augment. Quin percentatge respon disminució?
+    opcions:
+      - |-
+        15%.
+      - |-
+        10%.
+      - |-
+        35%.
+      - |-
+        40%.
+    correcta: C
+    explicacio: |-
+      De $S=p^{+}-p^{-}$: $-10=25-p^{-}$, d'on $p^{-}=35\%$. El 15% resulta de restar 10 a 25 (com si el saldo fos positiu); el 10% és el valor absolut del saldo, i el 40% és el percentatge d'estabilitat ($100-25-35$).
+    referencia: |-
+      Expectatives exportadores
+    revisio: revisada
+
+  - id: E49-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Evolució de la cobertura
+    enunciat: |-
+      Les exportacions passen de 80 a 88 i les importacions, de 100 a 104. Com evoluciona la taxa de cobertura?
+    opcions:
+      - |-
+        De 80% a 88%.
+      - |-
+        De 80% a 86%.
+      - |-
+        De 125% a $118{,}2\%$.
+      - |-
+        De 80% a $84{,}6\%$.
+    correcta: D
+    explicacio: |-
+      Inicial: $80/100=80\%$. Final: $88/104=84{,}6\%$. El 88% ignora el creixement de les importacions; el 86% suma als 80 punts la diferència de taxes ($10\%-4\%$), i 125% i $118{,}2\%$ són les ràtios inverses $M/X$.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fluxos mirall
+    enunciat: |-
+      Catalunya registra exportacions cap al país F per 500 (FOB). El país F registra importacions des de Catalunya per 530 (CIF). Si el transport i l'assegurança sumen 25, quina discrepància queda per explicar?
+    opcions:
+      - |-
+        30.
+      - |-
+        5.
+      - |-
+        25.
+      - |-
+        0.
+    correcta: B
+    explicacio: |-
+      La diferència bruta és $530-500=30$, però 25 s'expliquen per la valoració (CIF inclou transport i assegurança; FOB no). Queda una discrepància residual de $30-25=5$, atribuïble a altres causes (calendari, classificació, tipus de canvi…). 30 no descompta la valoració, 25 és la part explicada, i 0 suposa que tota la diferència s'explica.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Components de la inversió directa
+    enunciat: |-
+      El 2024 una economia rep: 200 per crear una planta nova, 100 per ampliar una empresa existent, 300 per comprar una participació a un propietari anterior i 150 de finançament intragrup. Quina xifra recull la sèrie principal de DataInvex i quina és comparable amb la sèrie anterior a 2024?
+    opcions:
+      - |-
+        750 i 600.
+      - |-
+        600 i 750.
+      - |-
+        750 i 300.
+      - |-
+        600 i 450.
+    correcta: A
+    explicacio: |-
+      Des de 2024 la sèrie principal inclou capital, patrimoni i finançament intragrup: $200+100+300+150=750$. La comparable amb anys anteriors exclou el finançament intragrup: $750-150=600$. 300 recull només la nova capacitat (planta i ampliació), però la compra d'una participació també és inversió directa encara que no creï capacitat; 450 exclou erròniament aquesta compra.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Inversor immediat i inversor últim
+    enunciat: |-
+      Catalunya rep 400 d'una filial neerlandesa (300 controlats en última instància per un grup dels EUA), 200 d'una societat luxemburguesa (150 controlats pel mateix grup) i 100 directament dels EUA. Quanta inversió s'atribueix als EUA com a país immediat i quanta com a país últim?
+    opcions:
+      - |-
+        550 i 100.
+      - |-
+        100 i 100.
+      - |-
+        100 i 550.
+      - |-
+        700 i 550.
+    correcta: C
+    explicacio: |-
+      Com a país immediat (titular directe), els EUA només tenen els 100 invertits directament. Com a país últim, al final de la cadena de control, se n'hi atribueixen $100+300+150=550$. 550 i 100 inverteix els criteris; 100 i 100 ignora la cadena de control, i 700 suma totes les entrades com si fossin immediates dels EUA.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Inversió sense ETVE
+    enunciat: |-
+      La inversió estrangera rebuda un any és de 2.000 milions, dels quals 1.200 corresponen a ETVE. Quina és la inversió sense ETVE i quin pes hi tenen les ETVE?
+    opcions:
+      - |-
+        2.000 i 60%.
+      - |-
+        1.200 i 40%.
+      - |-
+        800 i 40%.
+      - |-
+        800 i 60%.
+    correcta: D
+    explicacio: |-
+      Sense ETVE: $2.000-1.200=800$ milions. El pes de les ETVE és $1.200/2.000=60\%$. 2.000 és la sèrie amb ETVE; 1.200 és la part de les ETVE, i el 40% és el pes de la inversió sense ETVE.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Revaloració per tipus de canvi
+    enunciat: |-
+      Una posició d'inversió a l'estranger és de 1.100 milions de dòlars, amb un tipus d'1,10 dòlars per euro. Durant l'any hi ha un flux net nou de 55 milions de dòlars i, al tancament, el tipus és d'1,00 dòlars per euro. Quina és la posició final en euros i quina part es deu a la revaloració?
+    opcions:
+      - |-
+        1.155 i 55.
+      - |-
+        1.155 i 100.
+      - |-
+        1.055 i 0.
+      - |-
+        1.100 i 100.
+    correcta: B
+    explicacio: |-
+      Posició inicial: $1.100/1{,}10=1.000$ milions d'euros. Al nou tipus, la mateixa posició val $1.100/1{,}00=1.100$: 100 de revaloració sense cap aportació nova. Amb el flux de $55/1{,}00=55$, la posició final és 1.155. 55 és el flux, no la revaloració; 1.055 ignora el tipus de canvi, i 1.100 oblida el flux.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Comerç declarat i estimacions
+    enunciat: |-
+      Les introduccions declarades a Intrastat sumen 950. S'estimen 30 de comerç sota llindar i 20 per manca de resposta. Quin valor dona la sèrie de comerç declarat i quin una sèrie que incorpori les estimacions?
+    opcions:
+      - |-
+        1.000 i 950.
+      - |-
+        950 i 980.
+      - |-
+        950 i 1.000.
+      - |-
+        980 i 1.000.
+    correcta: C
+    explicacio: |-
+      La sèrie de comerç declarat no incorpora estimacions: 950. Una sèrie completa hi suma el comerç sota llindar i la manca de resposta: $950+30+20=1.000$. 1.000 i 950 inverteix els conceptes; 980 només afegeix el comerç sota llindar.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Volum exportat implícit
+    enunciat: |-
+      El valor de les exportacions creix un 8% mentre que els preus d'exportació pugen un 10%. Quina és la variació del volum exportat?
+    opcions:
+      - |-
+        $-1{,}82\%$.
+      - |-
+        $-2\%$.
+      - |-
+        8%.
+      - |-
+        $18{,}8\%$.
+    correcta: A
+    explicacio: |-
+      \[ \frac{1{,}08}{1{,}10}-1=-0{,}0182\;\Rightarrow\;-1{,}82\%. \]
+      Exportar més euros no implica exportar més volum. $-2\%$ és la resta aproximada de taxes; el 8% confon valor i volum, i el $18{,}8\%$ multiplica els factors.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada
+
+  - id: E49-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Revaloracions i altres ajustos
+    enunciat: |-
+      Una posició inicial de 5.000 rep 300 de capital i 200 de finançament intragrup, i té desinversions per 100. La posició final publicada és de 5.600. Quant sumen les revaloracions i altres ajustos?
+    opcions:
+      - |-
+        600.
+      - |-
+        400.
+      - |-
+        0.
+      - |-
+        200.
+    correcta: D
+    explicacio: |-
+      Fluxos nets: $300+200-100=400$. De la identitat de la posició:
+      \[ 5.600=5.000+400+\text{ajustos}\;\Rightarrow\;\text{ajustos}=200. \]
+      600 és la variació total de la posició; 400 són els fluxos nets, i 0 suposaria que la posició és la suma dels fluxos.
+    referencia: |-
+      Inversió estrangera i inversió a l'estranger
+    revisio: revisada
+
+  - id: E49-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Valor a partir de quantitat i preu
+    enunciat: |-
+      Les quantitats exportades d'un producte augmenten un 5% i el seu preu baixa un 3%. Quina és la variació del valor exportat?
+    opcions:
+      - |-
+        8%.
+      - |-
+        $1{,}85\%$.
+      - |-
+        2%.
+      - |-
+        $8{,}25\%$.
+    correcta: B
+    explicacio: |-
+      \[ 1{,}05\cdot0{,}97-1=0{,}0185\;\Rightarrow\;1{,}85\%. \]
+      El 2% és la suma aproximada de taxes ($5-3$); el 8% suma la baixada de preu com si fos una pujada, i el $8{,}25\%$ divideix per 0,97 en lloc de multiplicar-hi.
+    referencia: |-
+      Comerç exterior i interregional: variables i nomenclatures
+    revisio: revisada

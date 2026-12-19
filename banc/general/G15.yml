@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       L'art. 27.1 LJCA articula la qüestió per depurar la disposició després de la sentència ferma del recurs indirecte.
     revisio: pendent
+
+  - id: G15-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Titulars de la potestat reglamentària
+    origen: |-
+      test2024: tema 15, pregunta 1
+    enunciat: |-
+      Quin d'aquests ens o òrgans no és titular de potestat reglamentària ad extra?
+    opcions:
+      - |-
+        Les comunitats autònomes.
+      - |-
+        Els organismes autònoms.
+      - |-
+        Els ens locals.
+      - |-
+        Els consellers, en l'organització del seu departament.
+    correcta: B
+    explicacio: |-
+      Els organismes autònoms i les entitats instrumentals no són titulars de potestat reglamentària ad extra: només poden dictar normes internes d'organització quan la llei els ho permeti. En són titulars el Govern de l'Estat i els de les comunitats autònomes, els ens locals (ordenances i reglaments) i els consellers en matèria d'organització del seu departament.
+    referencia: |-
+      Art. 68.1 EAC i art. 39 Llei 13/2008
+    revisio: revisada
+
+  - id: G15-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Normes que són reglaments
+    origen: |-
+      test2024: tema 15, pregunta 2
+    enunciat: |-
+      Quina d'aquestes normes de l'àmbit de la Generalitat té naturalesa de reglament?
+    opcions:
+      - |-
+        Un decret llei del Govern.
+      - |-
+        Un decret legislatiu del Govern.
+      - |-
+        Una ordre d'un conseller.
+      - |-
+        El Reglament del Parlament de Catalunya.
+    correcta: C
+    explicacio: |-
+      Les disposicions dels consellers prenen la forma d'ordre i són reglaments, de rang inferior als decrets del Govern. Els decrets llei i els decrets legislatius, malgrat la denominació, tenen rang de llei, i els reglaments parlamentaris regulen el funcionament de les cambres i també tenen rang de llei.
+    referencia: |-
+      Forma i rang dels reglaments a la Generalitat
+    revisio: revisada
+
+  - id: G15-013
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Nul·litat dels reglaments
+    origen: |-
+      test2024: tema 15, pregunta 3
+    enunciat: |-
+      Quin d'aquests supòsits no determina la nul·litat de ple dret d'una disposició reglamentària (art. 47.2 Llei 39/2015)?
+    opcions:
+      - |-
+        Que vulneri la Constitució o disposicions de rang superior.
+      - |-
+        Que reguli matèries reservades a la llei.
+      - |-
+        Que estableixi la retroactivitat de disposicions restrictives de drets.
+      - |-
+        Que estableixi la retroactivitat de disposicions sancionadores favorables.
+    correcta: D
+    explicacio: |-
+      Són nul·les de ple dret les disposicions que vulnerin la Constitució, les lleis o altres disposicions de rang superior, les que regulin matèries reservades a la llei i les que estableixin la retroactivitat de disposicions sancionadores no favorables o restrictives de drets individuals. La retroactivitat favorable no és causa de nul·litat.
+    referencia: |-
+      Art. 47.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G15-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Límits materials dels reglaments
+    origen: |-
+      test2024: tema 15, pregunta 4
+    enunciat: |-
+      Segons l'article 128.2 de la Llei 39/2015, què no pot fer un reglament, sens perjudici de la seva funció de desplegament?
+    opcions:
+      - |-
+        Crear tributs o prestacions patrimonials públiques.
+      - |-
+        Regular l'organització interna i el funcionament d'un departament.
+      - |-
+        Completar una llei que s'hi remet expressament per fer-ho.
+      - |-
+        Preveure dispenses amb criteris generals i objectius.
+    correcta: A
+    explicacio: |-
+      Els reglaments no poden tipificar delictes ni infraccions administratives, establir penes o sancions, ni crear tributs, exaccions parafiscals o altres prestacions patrimonials de caràcter públic. Sí que poden introduir especificacions o graduacions a les infraccions i sancions legals (art. 27.3 Llei 40/2015), regular l'organització, completar una llei per remissió i preveure dispenses generals.
+    referencia: |-
+      Art. 128.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G15-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Seguretat jurídica i tècnica normativa
+    origen: |-
+      test2024: tema 15, pregunta 5
+    enunciat: |-
+      Quin d'aquests principis no és un dels principis de tècnica normativa subordinats a la seguretat jurídica?
+    opcions:
+      - |-
+        L'economia, amb frases breus i concises.
+      - |-
+        La precisió en l'expressió.
+      - |-
+        La proporcionalitat de la regulació.
+      - |-
+        La claredat de les disposicions.
+    correcta: C
+    explicacio: |-
+      La seguretat jurídica comprèn principis subordinats de tècnica normativa: unitat formal, economia, claredat, comprensibilitat, precisió i ordre sistemàtic. La proporcionalitat és un principi de bona regulació autònom, com la necessitat, l'eficàcia, la transparència i l'eficiència (art. 129 Llei 39/2015).
+    referencia: |-
+      Art. 129 Llei 39/2015
+    revisio: revisada
+
+  - id: G15-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Marc del procediment d'elaboració
+    origen: |-
+      test2024: tema 15, pregunta 6
+    enunciat: |-
+      Per quina norma es regeix, amb caràcter general, l'elaboració dels reglaments de la Generalitat?
+    opcions:
+      - |-
+        Pel títol IV de la Llei 26/2010.
+      - |-
+        Per la Llei 39/2015, perquè és bàsica i posterior.
+      - |-
+        Només pel procediment que fixi cada llei desplegada.
+      - |-
+        Per la Llei 50/1997, del Govern.
+    correcta: A
+    explicacio: |-
+      Els reglaments de la Generalitat s'elaboren segons el títol IV de la Llei 26/2010 (arts. 59 a 70). La STC 55/2018 va declarar que bona part dels articles 127 a 133 de la Llei 39/2015 no són bàsics i només s'apliquen a l'Estat, que es regeix per la Llei 50/1997, del Govern.
+    referencia: |-
+      Arts. 59 a 70 Llei 26/2010
+    revisio: revisada
+
+  - id: G15-017
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Memòries del projecte de reglament
+    origen: |-
+      test2024: tema 15, pregunta 7
+    enunciat: |-
+      Quines memòries han d'acompanyar un projecte de reglament de la Generalitat (art. 64 Llei 26/2010)?
+    opcions:
+      - |-
+        General, econòmica i d'impacte de gènere, en documents separats.
+      - |-
+        General, d'avaluació de l'impacte i informe de l'APDCAT.
+      - |-
+        Justificativa, econòmica i de participació ciutadana.
+      - |-
+        General, d'avaluació de l'impacte i d'observacions i al·legacions.
+    correcta: D
+    explicacio: |-
+      L'article 64 de la Llei 26/2010 preveu tres memòries: la general (necessitat, marc normatiu, competència, tràmits), la d'avaluació de l'impacte (pressupostari, econòmic i social, normatiu i de gènere) i la d'observacions i al·legacions. L'informe de l'Autoritat Catalana de Protecció de Dades no és una d'aquestes memòries.
+    referencia: |-
+      Art. 64 Llei 26/2010
+    revisio: revisada
+
+  - id: G15-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Termini del dictamen de la CJA
+    origen: |-
+      test2024: tema 15, pregunta 8
+    enunciat: |-
+      En els reglaments executius, el dictamen de la Comissió Jurídica Assessora és preceptiu. Quin termini té per emetre'l?
+    opcions:
+      - |-
+        Dos mesos, prorrogable un mes.
+      - |-
+        Un mes, prorrogable quinze dies.
+      - |-
+        Quinze dies hàbils, improrrogable.
+      - |-
+        Tres mesos, improrrogable.
+    correcta: A
+    explicacio: |-
+      En els reglaments que despleguen o executen una llei o una norma de la Unió Europea, el dictamen de la Comissió Jurídica Assessora és preceptiu i, en general, no vinculant. El termini per emetre'l és de dos mesos, prorrogable un mes.
+    referencia: |-
+      Art. 69 Llei 26/2010 i Llei 5/2005
+    revisio: revisada
+
+  - id: G15-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Inderogabilitat singular i dispenses
+    origen: |-
+      test2024: tema 15, pregunta 9
+    enunciat: |-
+      La inderogabilitat singular impedeix que un reglament prevegi dispenses o excepcions?
+    opcions:
+      - |-
+        Sí: qualsevol excepció vulnera la inderogabilitat singular.
+      - |-
+        No, si el mateix reglament les preveu amb criteris generals i objectius.
+      - |-
+        No, si la dispensa la dicta un òrgan superior al que el va aprovar.
+      - |-
+        No, si l'òrgan que el va aprovar les decideix cas per cas.
+    correcta: B
+    explicacio: |-
+      Les resolucions particulars no poden vulnerar una disposició general, encara que les dicti un òrgan de jerarquia igual o superior (art. 37 Llei 39/2015). El principi no impedeix que el mateix reglament prevegi dispenses amb criteris generals i objectius: l'acte que les aplica compleix la norma. Per alterar la regla general cal modificar-la o derogar-la.
+    referencia: |-
+      Art. 37 Llei 39/2015
+    revisio: revisada
+
+  - id: G15-020
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Recurs administratiu contra reglaments
+    origen: |-
+      test2024: tema 15, pregunta 10
+    enunciat: |-
+      Es pot interposar un recurs administratiu directament contra un reglament?
+    opcions:
+      - |-
+        Sí, el d'alçada o el de reposició, segons si posa fi a la via.
+      - |-
+        No; sí que hi cap el recurs contenciós directe, en dos mesos.
+      - |-
+        No, i tampoc no es pot impugnar directament en via contenciosa.
+      - |-
+        Sí, però només el recurs extraordinari de revisió.
+    correcta: B
+    explicacio: |-
+      Contra les disposicions de caràcter general no hi cap recurs administratiu (art. 112.3 Llei 39/2015). Es poden impugnar amb el recurs contenciós directe, en el termini de dos mesos des de l'endemà de la publicació (art. 46.1 LJCA), o indirectament, impugnant-ne un acte d'aplicació.
+    referencia: |-
+      Art. 112.3 Llei 39/2015 i art. 46.1 LJCA
+    revisio: revisada

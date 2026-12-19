@@ -61,6 +61,11 @@ a_html <- function(s, en_linia = FALSE) {
   pm <- protegeix(pc$s, PAT_MATH, "QXMATH")
   t <- pm$s
   for (k in seq_along(pc$trobats)) t <- str_replace(t, fixed(sprintf("QXCODI%04dZ", k)), pc$trobats[k])
+  if (en_linia) {
+    # Una opció mai és una llista: «13.» o «- text» a l'inici no han de fer <ol>/<ul>.
+    t <- str_replace(t, "^(\\s*)(\\d{1,9})([.)])(?=\\s|$)", "\\1\\2\\\\\\3")
+    t <- str_replace(t, "^(\\s*)([-*+])(?=\\s)", "\\1\\\\\\2")
+  }
   h <- markdown_html(t, extensions = c("table", "strikethrough"), smart = FALSE)
   for (k in seq_along(pm$trobats)) {
     h <- str_replace(h, fixed(sprintf("QXMATH%04dZ", k)), escapa_html(pm$trobats[k]))
@@ -216,6 +221,11 @@ pj <- lapply(preguntes, function(q) {
     explicacio = a_html(q$explicacio)
   )
 })
+for (q in pj) {
+  if (any(str_detect(q$opcions, "<(ol|ul|h[1-6]|blockquote|pre)\\b"))) {
+    stop("[", q$id, "] una opció s'ha convertit en un bloc HTML (llista, títol…): revisa'n l'inici.")
+  }
+}
 tj <- lapply(temes$temes, function(t) {
   list(id = t$id, part = t$part, numero = t$numero, bloc = t$bloc, titol = t$titol,
        oficial = t$oficial, n = sum(df$tema == t$id))

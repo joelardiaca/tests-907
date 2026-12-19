@@ -7,7 +7,7 @@ titol: |-
 preguntes:
   - id: E42-001
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Concepte d'opinió pública
@@ -27,7 +27,7 @@ preguntes:
     correcta: B
     explicacio: |-
       Les enquestes recullen opinions i actituds expressades davant un qüestionari en un moment concret. Les respostes poden dependre de la formulació, les opcions de resposta i el context. No pressuposen una opinió homogènia ni equivalen necessàriament a comportaments efectius.
-    revisio: pendent
+    revisio: revisada
 
   - id: E42-002
     tipus: teorica
@@ -51,7 +51,7 @@ preguntes:
     correcta: D
     explicacio: |-
       La intenció directa resumeix les respostes sobre el vot futur. L'estimació de vot pot incorporar ajustos i models de participació o d'assignació dels indecisos. Aquests procediments no eliminen automàticament els errors de l'enquesta.
-    revisio: pendent
+    revisio: revisada
 
   - id: E42-003
     tipus: teorica
@@ -75,7 +75,7 @@ preguntes:
     correcta: D
     explicacio: |-
       El BOP permet seguir l'evolució de les opinions polítiques i socials mitjançant preguntes recurrents. L'Òmnibus permet incorporar blocs de preguntes de diversos àmbits de gestió en una mateixa operació de recollida. Un baròmetre no és necessàriament un panel.
-    revisio: pendent
+    revisio: revisada
 
   - id: E42-004
     tipus: teorica
@@ -99,7 +99,7 @@ preguntes:
     correcta: A
     explicacio: |-
       El REO és un registre administratiu públic que facilita la consulta i la transparència dels estudis. La inscripció no garanteix per si mateixa la representativitat: cal examinar la metodologia de cada estudi. L'accés ha de respectar la confidencialitat i la protecció de dades.
-    revisio: pendent
+    revisio: revisada
 
   - id: E42-005
     tipus: teorica
@@ -123,11 +123,11 @@ preguntes:
     correcta: B
     explicacio: |-
       La relació observada correspon a municipis, no directament a persones. Atribuir als individus l'associació territorial pot comportar una fal·làcia ecològica. Tampoc es pot deduir un efecte causal de la renda sobre el vot.
-    revisio: pendent
+    revisio: revisada
 
   - id: E42-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Càlcul de la participació electoral
@@ -151,7 +151,7 @@ preguntes:
       La participació inclou totes les persones que han votat, tant si han emès un vot a candidatura com en blanc o nul:
 
       \[ \text{Participació} =\frac{9.000}{12.000}\cdot100 =75\%. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E42-007
     tipus: practica
@@ -183,7 +183,7 @@ preguntes:
       Per tant,
 
       \[ \text{Percentatge d'A} =\frac{2.400}{9.600}\cdot100 =25\%. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E42-008
     tipus: practica
@@ -213,11 +213,11 @@ preguntes:
       \[ P(\text{record}=A\mid\text{intenció}=B) =\frac{80}{300} \approx 0{,}2667. \]
 
       Per tant, el percentatge és aproximadament del 26,67%. En canvi, $80/200=40\%$ indica quina proporció dels antics votants d'A declara ara votar B.
-    revisio: pendent
+    revisio: revisada
 
   - id: E42-009
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Assignació d'escons amb la fórmula D'Hondt
@@ -243,7 +243,7 @@ preguntes:
       \[ 4.200\,(A),\; 3.000\,(B),\; 2.400\,(C),\; 2.100\,(A),\; 1.500\,(B). \]
 
       El següent seria 1.400 (A), que ja no obté escó. Per tant, A 2, B 2 i C 1.
-    revisio: pendent
+    revisio: revisada
 
   - id: E42-010
     tipus: practica
@@ -269,4 +269,976 @@ preguntes:
     correcta: A
     explicacio: |-
       Un suport agregat estable pot coexistir amb persones que abandonen A i altres que s'hi incorporen. Les mostres diferents no permeten observar directament aquestes trajectòries. Un panel permet estudiar canvis individuals, considerant els errors de mesura i l'atrició.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E42-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Vots vàlids
+    enunciat: |-
+      Quins vots es consideren vàlids en unes eleccions?
+    opcions:
+      - |-
+        Només els vots a candidatures.
+      - |-
+        Els vots a candidatures, en blanc i nuls.
+      - |-
+        Els vots en blanc i els vots nuls.
+      - |-
+        Els vots a candidatures i els vots en blanc.
+    correcta: D
+    explicacio: |-
+      Els vots vàlids són els vots a candidatures i els vots en blanc. El vot en blanc és vàlid, però no s'atribueix a cap candidatura; els nuls no compleixen els requisits de validesa.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Escons del Parlament
+    enunciat: |-
+      Quants escons té el Parlament de Catalunya?
+    opcions:
+      - |-
+        125.
+      - |-
+        135.
+      - |-
+        150.
+      - |-
+        120.
+    correcta: B
+    explicacio: |-
+      El Parlament de Catalunya té 135 escons, repartits en quatre circumscripcions provincials: Barcelona (85), Girona (17), Lleida (15) i Tarragona (18).
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Barrera electoral
+    enunciat: |-
+      Quina barrera electoral s'aplica a les eleccions al Parlament de Catalunya?
+    opcions:
+      - |-
+        El 3% dels vots vàlids de la circumscripció.
+      - |-
+        El 5% dels vots vàlids de tot Catalunya.
+      - |-
+        El 3% dels vots a candidatures de Catalunya.
+      - |-
+        El 5% dels vots emesos de la circumscripció.
+    correcta: A
+    explicacio: |-
+      Només entren al repartiment les candidatures que obtenen almenys el 3% dels vots vàlids de la circumscripció. Com que els vots en blanc són vàlids, compten en aquest denominador.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Record de vot
+    enunciat: |-
+      Què és el record de vot?
+    opcions:
+      - |-
+        La candidatura que votaria si avui se celebressin eleccions.
+      - |-
+        La proximitat o simpatia que declara cap a un partit.
+      - |-
+        El vot que declara haver emès en unes eleccions anteriors.
+      - |-
+        El resultat oficial de la mesa on vota la persona.
+    correcta: C
+    explicacio: |-
+      El record de vot és la declaració sobre el vot emès en unes eleccions anteriors i pot estar afectat per oblits o desitjabilitat social. La candidatura que votaria ara és la intenció de vot, i la proximitat a un partit, la simpatia partidista.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Abstenció
+    enunciat: |-
+      Què és l'abstenció electoral?
+    opcions:
+      - |-
+        El conjunt dels vots en blanc i dels vots nuls.
+      - |-
+        El complement de la participació sobre el mateix cens.
+      - |-
+        La proporció de vots nuls sobre els vots emesos.
+      - |-
+        Els electors residents a l'estranger que no voten.
+    correcta: B
+    explicacio: |-
+      L'abstenció és el complement de la participació sobre el mateix cens. Votar en blanc o emetre un vot nul compta com a participació.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Publicació d'enquestes electorals
+    enunciat: |-
+      Durant quin període prohibeix l'article 69 de la LOREG publicar o difondre enquestes electorals?
+    opcions:
+      - |-
+        Els cinc dies anteriors al de la votació.
+      - |-
+        Els set dies anteriors al de la votació.
+      - |-
+        Els tres dies anteriors al de la votació.
+      - |-
+        Tota la campanya electoral.
+    correcta: A
+    explicacio: |-
+      L'article 69 de la LOREG regula la publicació d'enquestes electorals durant el període electoral i prohibeix publicar-ne o difondre-les els cinc dies anteriors al de la votació.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Circumscripcions del Parlament
+    enunciat: |-
+      Com es reparteixen els 135 escons del Parlament de Catalunya entre les circumscripcions?
+    opcions:
+      - |-
+        Barcelona 85, Girona 18, Lleida 15 i Tarragona 17.
+      - |-
+        Barcelona 80, Girona 20, Lleida 15 i Tarragona 20.
+      - |-
+        Barcelona 85, Girona 17, Lleida 15 i Tarragona 18.
+      - |-
+        Barcelona 88, Girona 16, Lleida 14 i Tarragona 17.
+    correcta: C
+    explicacio: |-
+      Barcelona elegeix 85 escons, Girona 17, Lleida 15 i Tarragona 18. A falta d'una llei electoral catalana pròpia, s'aplica la LOREG amb aquesta distribució.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Simpatia partidista
+    enunciat: |-
+      Quina afirmació sobre la simpatia partidista és correcta?
+    opcions:
+      - |-
+        Equival a la intenció directa de vot cap a aquell partit.
+      - |-
+        Es mesura amb la pregunta de record de vot.
+      - |-
+        Només es pregunta en les enquestes postelectorals.
+      - |-
+        No equival per força a la intenció de votar el partit.
+    correcta: D
+    explicacio: |-
+      La simpatia partidista expressa proximitat o preferència per un partit, però no equival necessàriament a la intenció de votar-lo: es pot sentir simpatia per una formació i votar-ne una altra, o abstenir-se.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Indecisió, abstenció i no-resposta
+    enunciat: |-
+      Com s'han de tractar en una enquesta la indecisió, l'abstenció declarada i la no-resposta?
+    opcions:
+      - |-
+        Com una sola categoria de persones que no votaran.
+      - |-
+        Com a situacions diferents, sense repartir-les igual.
+      - |-
+        Repartint-les proporcionalment entre les candidatures.
+      - |-
+        Eliminant-les sempre del denominador dels percentatges.
+    correcta: B
+    explicacio: |-
+      La indecisió (encara no sap què votarà), l'abstenció declarada (diu que no votarà) i la no-resposta no són equivalents i no s'han de repartir automàticament entre candidatures amb un mateix criteri.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Percentatges per columna
+    enunciat: |-
+      En una matriu de transvasament amb el record de vot a les files i la intenció a les columnes, què indiquen els percentatges per columna?
+    opcions:
+      - |-
+        On van els antics votants de cada opció.
+      - |-
+        La fidelitat declarada de cada candidatura.
+      - |-
+        D'on provenen els votants actuals d'una opció.
+      - |-
+        El saldo net entre dues candidatures.
+    correcta: C
+    explicacio: |-
+      Els percentatges per columna indiquen d'on provenen els votants actuals d'una opció; els percentatges per fila, on van els antics votants. Són probabilitats condicionades diferents. La fidelitat es llegeix a la diagonal dels percentatges per fila.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Perspectives del comportament electoral
+    enunciat: |-
+      Quina perspectiva del comportament electoral posa l'accent en la identificació partidista?
+    opcions:
+      - |-
+        La sociopsicològica.
+      - |-
+        La sociològica.
+      - |-
+        La de l'elecció racional.
+      - |-
+        La institucionalista.
+    correcta: A
+    explicacio: |-
+      La perspectiva sociopsicològica destaca la identificació partidista, les actituds i les valoracions de candidats. La sociològica destaca la posició social i els grups de pertinença, i l'elecció racional, la valoració de costos, beneficis i alternatives.
+    referencia: |-
+      Factors socials, ideològics i contextuals
+    revisio: revisada
+
+  - id: E42-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Vot estratègic
+    enunciat: |-
+      Què és el vot estratègic?
+    opcions:
+      - |-
+        Votar segons la valoració de la gestió passada del govern.
+      - |-
+        Votar segons les expectatives sobre el futur govern o l'economia.
+      - |-
+        Votar el partit amb què la persona se sent identificada.
+      - |-
+        Triar una opció que no és la preferida per influir en el resultat.
+    correcta: D
+    explicacio: |-
+      El vot estratègic es produeix quan una persona escull una opció diferent de la seva primera preferència per influir en el resultat, segons les possibilitats electorals i les regles del sistema. El vot basat en la gestió passada és retrospectiu, i el basat en expectatives, prospectiu.
+    referencia: |-
+      Factors socials, ideològics i contextuals
+    revisio: revisada
+
+  - id: E42-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Baròmetres i canvi individual
+    enunciat: |-
+      Un baròmetre que entrevista mostres diferents a cada onada, què permet estudiar?
+    opcions:
+      - |-
+        El canvi individual de cada persona entrevistada.
+      - |-
+        Canvis agregats, però no directament els individuals.
+      - |-
+        Només els resultats electorals oficials.
+      - |-
+        L'efecte causal de les polítiques del govern.
+    correcta: B
+    explicacio: |-
+      Un baròmetre no és necessàriament un panel: si les onades entrevisten persones diferents, permet estudiar canvis agregats, però no identificar directament els canvis individuals.
+    referencia: |-
+      Baròmetres, òmnibus i enquestes de valors
+    revisio: revisada
+
+  - id: E42-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Marge d'error de la fitxa tècnica
+    enunciat: |-
+      Quina afirmació sobre el marge d'error que figura a la fitxa tècnica d'una enquesta electoral és correcta?
+    opcions:
+      - |-
+        Inclou els errors de cobertura, de no-resposta i de mesura.
+      - |-
+        Sempre es redueix quan s'apliquen conglomerats i ponderació.
+      - |-
+        Sol ser el màxim ($p=0{,}5$), i el disseny real el pot augmentar.
+      - |-
+        Garanteix que una diferència d'un punt és significativa.
+    correcta: C
+    explicacio: |-
+      Les fitxes tècniques solen donar el marge màxim, amb $p=0{,}5$ i mostreig aleatori simple; el disseny real (estratificació, conglomerats, ponderació) el pot augmentar. Només reflecteix l'error de mostreig, i una diferència d'un o dos punts pot no ser significativa.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Vots en blanc i barrera
+    enunciat: |-
+      Quin efecte tenen els vots en blanc sobre la barrera electoral del 3%?
+    opcions:
+      - |-
+        Augmenten el denominador i fan una mica més difícil superar-la.
+      - |-
+        Cap, perquè no són vots atribuïts a cap candidatura.
+      - |-
+        La fan més fàcil de superar, perquè no hi compten.
+      - |-
+        S'atribueixen a la candidatura més votada abans de calcular-la.
+    correcta: A
+    explicacio: |-
+      La barrera es calcula sobre els vots vàlids, que inclouen els vots en blanc. Per això augmenten el denominador i fan una mica més difícil superar-la, encara que no s'atribueixin a cap candidatura.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Volatilitat de Pedersen
+    enunciat: |-
+      Una volatilitat de Pedersen baixa entre dues eleccions, què permet afirmar?
+    opcions:
+      - |-
+        Que pocs electors han canviat el seu vot entre eleccions.
+      - |-
+        Que el sistema electoral és molt proporcional en escons.
+      - |-
+        Que la fragmentació del sistema de partits és baixa i estable.
+      - |-
+        Que el canvi net és petit, encara que hi hagi fluxos compensats.
+    correcta: D
+    explicacio: |-
+      La volatilitat de Pedersen mesura el canvi net agregat entre dues eleccions. Una volatilitat baixa pot amagar transvasaments individuals que es compensen. La proporcionalitat i la fragmentació es mesuren amb altres índexs (Gallagher, NEP).
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Terminis d'accés del REO
+    enunciat: |-
+      Quins són els terminis màxims d'accés als estudis del Registre d'Estudis d'Opinió, des del final del treball de camp?
+    opcions:
+      - |-
+        Un mes per a qualsevol estudi inscrit al registre.
+      - |-
+        Un mes (electorals), tres (resta del CEO) i deu (departaments).
+      - |-
+        Tres mesos (electorals), sis (CEO) i dotze (departaments).
+      - |-
+        Un mes (electorals), tres (departaments) i deu (resta del CEO).
+    correcta: B
+    explicacio: |-
+      L'accés és d'un mes per als estudis electorals, de valoració de líders i partits i postelectorals; de tres mesos per als altres estudis del CEO; i de deu mesos per als altres estudis dels departaments i entitats. La tramesa de la còpia íntegra al CEO és un termini diferent.
+    referencia: |-
+      Registre d'Estudis d'Opinió
+    revisio: revisada
+
+  - id: E42-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Normativa del REO
+    enunciat: |-
+      Quines normes regulen el Registre d'Estudis d'Opinió de la Generalitat de Catalunya?
+    opcions:
+      - |-
+        La LOREG i el Decret 14/2010.
+      - |-
+        La Llei 23/1998 i el Decret 6/2007.
+      - |-
+        La Llei 6/2007 i el Decret 14/2010.
+      - |-
+        La Llei 19/2014 i el Decret 108/2010.
+    correcta: C
+    explicacio: |-
+      El REO, públic i gestionat pel CEO, el regulen la Llei 6/2007, del 17 de juliol (especialment l'article 22), i el Decret 14/2010, de 9 de febrer.
+    referencia: |-
+      Registre d'Estudis d'Opinió
+    revisio: revisada
+
+  - id: E42-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ajust pel record de vot
+    enunciat: |-
+      Quin risc té ajustar una estimació de vot pel record de vot?
+    opcions:
+      - |-
+        Pot distorsionar si el record és erroni o l'electorat ha canviat.
+      - |-
+        Elimina tot l'error de mostreig, però no el de cobertura.
+      - |-
+        Converteix la intenció directa de vot en un resultat oficial.
+      - |-
+        Fa innecessari considerar la probabilitat de votar de cada persona.
+    correcta: A
+    explicacio: |-
+      Ajustar pel record de vot pot ajudar a corregir desequilibris, però també pot introduir distorsions si el record és erroni (oblits, desitjabilitat) o si l'electorat ha canviat. Una estimació depèn dels supòsits del model.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estudis de panel
+    enunciat: |-
+      Quina precaució específica requereix un estudi longitudinal de panel?
+    opcions:
+      - |-
+        Tenir en compte que cada onada entrevista persones diferents.
+      - |-
+        Evitar ponderar les dades en les anàlisis longitudinals.
+      - |-
+        Suposar que l'estabilitat agregada implica estabilitat individual.
+      - |-
+        Considerar les baixes de participants i l'efecte de repetir.
+    correcta: D
+    explicacio: |-
+      En un panel es torna a observar les mateixes persones. Cal considerar la pèrdua de participants (attrition), els possibles efectes de participar repetidament i la ponderació necessària per a cada anàlisi.
+    referencia: |-
+      Baròmetres, òmnibus i enquestes de valors
+    revisio: revisada
+
+  - id: E42-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Participació electoral
+    enunciat: |-
+      Hi ha 50.000 electors censats i voten 32.500 persones. Quina és la participació?
+    opcions:
+      - |-
+        35%.
+      - |-
+        $153{,}8\%$.
+      - |-
+        65%.
+      - |-
+        $6{,}5\%$.
+    correcta: C
+    explicacio: |-
+      $32.500/50.000\cdot100=65\%$. 35% és l'abstenció, $153{,}8\%$ inverteix el quocient, i $6{,}5\%$ desplaça la coma.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Fidelitat de vot
+    enunciat: |-
+      De 250 persones que recorden haver votat A, 175 declaren que tornarien a votar-la. En total, 300 persones declaren ara intenció de votar A. Quina és la fidelitat declarada d'A?
+    opcions:
+      - |-
+        70%.
+      - |-
+        30%.
+      - |-
+        $58{,}3\%$.
+      - |-
+        $83{,}3\%$.
+    correcta: A
+    explicacio: |-
+      La fidelitat es calcula sobre els qui recorden haver votat A: $175/250\cdot100=70\%$. 30% són els que se'n van, $58{,}3\%$ divideix pels votants actuals d'A (percentatge per columna), i $83{,}3\%$ relaciona 250 amb 300.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Marge d'error
+    enunciat: |-
+      Amb mostreig aleatori simple de 2.500 persones i $\hat p=0{,}5$, quin és el marge d'error aproximat al 95%?
+    opcions:
+      - |-
+        $\pm1{,}0$ punts.
+      - |-
+        $\pm3{,}1$ punts.
+      - |-
+        $\pm4{,}0$ punts.
+      - |-
+        $\pm2{,}0$ punts.
+    correcta: D
+    explicacio: |-
+      \[ 1{,}96\sqrt{\frac{0{,}25}{2.500}}=0{,}0196\approx\pm2{,}0\text{ punts}. \]
+
+      $\pm3{,}1$ correspon a $n=1.000$, i $\pm1{,}0$ ometria el factor 1,96.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Percentatge sobre vots a candidatures
+    enunciat: |-
+      Voten 20.000 persones: 500 vots són nuls i 1.000 en blanc. La candidatura A obté 5.550 vots. Quin percentatge té sobre els vots a candidatures?
+    opcions:
+      - |-
+        $28{,}5\%$.
+      - |-
+        30%.
+      - |-
+        $27{,}75\%$.
+      - |-
+        $29{,}2\%$.
+    correcta: B
+    explicacio: |-
+      Els vots a candidatures són $20.000-500-1.000=18.500$, i $5.550/18.500=30\%$. $28{,}5\%$ és el percentatge sobre els vots vàlids (19.500), $27{,}75\%$ sobre els emesos, i $29{,}2\%$ només resta els vots en blanc.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Repartiment D'Hondt
+    enunciat: |-
+      Una circumscripció reparteix 4 escons entre A (6.000 vots), B (3.600) i C (1.700), que superen la barrera. Quina distribució dona la fórmula D'Hondt?
+    opcions:
+      - |-
+        A 3, B 1 i C 0.
+      - |-
+        A 2, B 1 i C 1.
+      - |-
+        A 2, B 2 i C 0.
+      - |-
+        A 3, B 0 i C 1.
+    correcta: A
+    explicacio: |-
+      Els quatre quocients més grans són 6.000 (A), 3.600 (B), 3.000 (A) i 2.000 (A). El següent, 1.800 (B), ja no obté escó, i C (1.700) tampoc. La fórmula D'Hondt tendeix a afavorir les candidatures grans.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Càlcul de la volatilitat
+    enunciat: |-
+      Entre dues eleccions, A passa del 38% al 32%, B del 25% al 27%, C del 20% al 24% i D es manté en el 17%. Quina és la volatilitat de Pedersen?
+    opcions:
+      - |-
+        12 punts.
+      - |-
+        3 punts.
+      - |-
+        6 punts.
+      - |-
+        4 punts.
+    correcta: C
+    explicacio: |-
+      \[ VT=\tfrac12(6+2+4+0)=6\text{ punts}. \]
+
+      12 no divideix entre dos, i 4 i 3 no sumen tots els canvis.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Nombre efectiu de partits
+    enunciat: |-
+      Tres partits obtenen el 50%, el 30% i el 20% dels vots. Quin és el nombre efectiu de partits en vots?
+    opcions:
+      - |-
+        3.
+      - |-
+        $0{,}38$.
+      - |-
+        2.
+      - |-
+        $2{,}63$.
+    correcta: D
+    explicacio: |-
+      \[ NEP=\frac{1}{0{,}5^2+0{,}3^2+0{,}2^2}=\frac{1}{0{,}38}\approx2{,}63. \]
+
+      3 és el nombre de partits, que només coincidiria si fossin iguals, i $0{,}38$ és el denominador.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Abstenció i vots nuls
+    enunciat: |-
+      Hi ha 80.000 electors i 56.000 votants, entre els quals hi ha 1.200 vots nuls i 800 en blanc. Quina és l'abstenció?
+    opcions:
+      - |-
+        $32{,}5\%$.
+      - |-
+        30%.
+      - |-
+        $42{,}9\%$.
+      - |-
+        70%.
+    correcta: B
+    explicacio: |-
+      $(80.000-56.000)/80.000\cdot100=30\%$. Els vots nuls i en blanc compten com a participació: $32{,}5\%$ els suma a l'abstenció. $42{,}9\%$ divideix pels votants, i 70% és la participació.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ponderació pel record de vot
+    enunciat: |-
+      A l'enquesta, el 40% dels votants recorda haver votat A, però A va obtenir el 32% dels vots. Quin factor de ponderació s'aplicaria als qui recorden A per ajustar pel record?
+    opcions:
+      - |-
+        $0{,}80$.
+      - |-
+        $1{,}25$.
+      - |-
+        $0{,}32$.
+      - |-
+        $0{,}08$.
+    correcta: A
+    explicacio: |-
+      $32/40=0{,}8$: els qui recorden A estan sobrerepresentats i pesen menys. $1{,}25$ inverteix el quocient, i $0{,}08$ és la diferència. L'ajust pot distorsionar si el record és erroni.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Saldo net
+    enunciat: |-
+      Segons una matriu de transvasament, 120 persones passen d'A a B i 90 de B a A. Quin és el saldo net entre les dues candidatures?
+    opcions:
+      - |-
+        210 a favor de B.
+      - |-
+        30 a favor d'A.
+      - |-
+        30 a favor de B.
+      - |-
+        120 a favor de B.
+    correcta: C
+    explicacio: |-
+      El saldo net és la diferència entre els fluxos: $120-90=30$ a favor de B. 210 suma els fluxos; un saldo petit pot amagar transvasaments importants que es compensen.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Marge d'error amb p diferent de 0,5
+    enunciat: |-
+      Amb mostreig aleatori simple de 1.200 persones, una candidatura obté $\hat p=0{,}30$. Quin és el marge d'error aproximat al 95%?
+    opcions:
+      - |-
+        $\pm2{,}8$ punts.
+      - |-
+        $\pm1{,}3$ punts.
+      - |-
+        $\pm5{,}2$ punts.
+      - |-
+        $\pm2{,}6$ punts.
+    correcta: D
+    explicacio: |-
+      \[ 1{,}96\sqrt{\frac{0{,}3\cdot0{,}7}{1.200}}\approx\pm2{,}6\text{ punts}. \]
+
+      $\pm2{,}8$ és el màxim amb $p=0{,}5$, $\pm1{,}3$ omet el factor 1,96, i $\pm5{,}2$ el dobla.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Barrera, vots en blanc i D'Hondt
+    enunciat: |-
+      Una circumscripció de 6 escons té 50.000 vots vàlids: A 19.000, B 14.000, C 9.000, D 5.520, E 1.480 i 1.000 en blanc. Amb la barrera del 3% dels vots vàlids, quina distribució s'obté?
+    opcions:
+      - |-
+        A 3, B 2 i C 1; E entra al repartiment.
+      - |-
+        A 3, B 2 i C 1; E no entra al repartiment.
+      - |-
+        A 2, B 2, C 1 i D 1; E no hi entra.
+      - |-
+        A 3, B 1, C 1 i D 1; E hi entra.
+    correcta: B
+    explicacio: |-
+      La barrera és $0{,}03\cdot50.000=1.500$ vots: E (1.480) queda fora, encara que sense els vots en blanc (1.470) hi entraria. Els sis quocients més grans són 19.000 (A), 14.000 (B), 9.500 (A), 9.000 (C), 7.000 (B) i 6.333 (A); D (5.520) no obté escó.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Índex de Gallagher
+    enunciat: |-
+      Dues candidatures obtenen el 55% i el 45% dels vots i el 70% i el 30% dels escons. Quin és l'índex de desproporcionalitat de Gallagher?
+    opcions:
+      - |-
+        15.
+      - |-
+        30.
+      - |-
+        $21{,}2$.
+      - |-
+        225.
+    correcta: A
+    explicacio: |-
+      \[ LSq=\sqrt{\tfrac12\left(15^2+15^2\right)}=\sqrt{225}=15. \]
+
+      30 suma les diferències absolutes, $21{,}2$ no divideix entre dos, i 225 no fa l'arrel quadrada.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      NEP en vots i en escons
+    enunciat: |-
+      Tres partits obtenen el 45%, el 35% i el 20% dels vots, i 6, 4 i 0 dels 10 escons. Quins són el nombre efectiu de partits en vots i en escons?
+    opcions:
+      - |-
+        $1{,}92$ i $2{,}74$.
+      - |-
+        3 i 2.
+      - |-
+        $2{,}74$ i $1{,}92$.
+      - |-
+        $2{,}74$ i $2{,}00$.
+    correcta: C
+    explicacio: |-
+      En vots, $1/(0{,}45^2+0{,}35^2+0{,}2^2)=1/0{,}365\approx2{,}74$; en escons, $1/(0{,}6^2+0{,}4^2)=1/0{,}52\approx1{,}92$. El sistema redueix la fragmentació; 3 i 2 són els partits que en tenen.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Procedència dels votants actuals
+    enunciat: |-
+      En una matriu de transvasament, d'entre els qui recorden A (400), 280 votarien A; d'entre els de B (300), 30 votarien A; i d'entre els abstencionistes (300), 40 votarien A. Quin percentatge dels votants actuals d'A prové de l'abstenció?
+    opcions:
+      - |-
+        $13{,}3\%$.
+      - |-
+        $4{,}0\%$.
+      - |-
+        $10{,}0\%$.
+      - |-
+        $11{,}4\%$.
+    correcta: D
+    explicacio: |-
+      Els votants actuals d'A són $280+30+40=350$, i $40/350\approx11{,}4\%$ provenen de l'abstenció (percentatge per columna). $13{,}3\%$ és el percentatge per fila dels abstencionistes, $4{,}0\%$ divideix per tota la mostra, i $10{,}0\%$ divideix pels 400 que recorden A.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Participació declarada i observada
+    enunciat: |-
+      En una enquesta postelectoral, el 85% declara haver votat, però la participació observada va ser del 68%. En quin percentatge relatiu supera la participació declarada l'observada?
+    opcions:
+      - |-
+        17%.
+      - |-
+        25%.
+      - |-
+        20%.
+      - |-
+        80%.
+    correcta: B
+    explicacio: |-
+      $85/68-1=25\%$. 17 són punts percentuals, 20% divideix la diferència per la declarada, i 80% és el quocient invers. Sovint es declara més participació de la que s'observa, per desitjabilitat social i per diferències entre qui respon i qui no.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Denominador de la intenció directa
+    enunciat: |-
+      De 1.000 persones entrevistades, 300 declaren votar A, 250 B, 150 C, 150 estan indecises, 100 diuen que s'abstindran i 50 no responen. Quin percentatge té A si el denominador són només les persones que declaren una candidatura?
+    opcions:
+      - |-
+        30%.
+      - |-
+        $35{,}3\%$.
+      - |-
+        $42{,}9\%$.
+      - |-
+        $33{,}3\%$.
+    correcta: C
+    explicacio: |-
+      Declaren una candidatura $300+250+150=700$ persones: $300/700\approx42{,}9\%$. 30% divideix per tota la mostra, $35{,}3\%$ només exclou abstenció i no-resposta, i $33{,}3\%$ només l'abstenció. Cal especificar sempre el denominador.
+    referencia: |-
+      Intenció i record de vot, participació i transvasaments
+    revisio: revisada
+
+  - id: E42-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mida de mostra
+    enunciat: |-
+      Amb mostreig aleatori simple i $p=0{,}5$, quina mida de mostra aproximada cal per obtenir un marge d'error de $\pm2$ punts al 95%?
+    opcions:
+      - |-
+        2.401.
+      - |-
+        9.604.
+      - |-
+        600.
+      - |-
+        1.000.
+    correcta: A
+    explicacio: |-
+      \[ n=\left(\frac{1{,}96}{0{,}02}\right)^2\cdot0{,}25\approx2.401. \]
+
+      9.604 correspon a $\pm1$ punt, 600 a $\pm4$ punts, i 1.000 dona uns $\pm3{,}1$ punts.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada
+
+  - id: E42-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tramesa i accés al REO
+    enunciat: |-
+      El treball de camp d'un estudi promogut per un departament (no electoral) acaba el 31 de gener. Quins són els terminis màxims de tramesa de la còpia íntegra al CEO i d'accés a l'estudi?
+    opcions:
+      - |-
+        Tramesa i accés fins al 28 de febrer.
+      - |-
+        Tramesa fins al 30 de novembre i accés fins al 30 d'abril.
+      - |-
+        Tramesa fins al 28 de febrer i accés fins al 30 d'abril.
+      - |-
+        Tramesa fins al 30 d'abril i accés fins al 30 de novembre.
+    correcta: D
+    explicacio: |-
+      La còpia íntegra s'ha de trametre al CEO dins dels tres mesos següents al treball de camp, i l'accés per a aquests estudis és de deu mesos. Tramesa i accés són terminis diferents; un mes és l'accés dels estudis electorals.
+    referencia: |-
+      Registre d'Estudis d'Opinió
+    revisio: revisada
+
+  - id: E42-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Vot a distància i escrutini
+    enunciat: |-
+      En el recompte provisional, A obté 30.000 vots i B, 29.900. En l'escrutini s'hi integren els vots del CERA: 200 per a A i 500 per a B. Qui queda primer en el resultat definitiu?
+    opcions:
+      - |-
+        A, per 100 vots.
+      - |-
+        B, per 200 vots.
+      - |-
+        B, per 300 vots.
+      - |-
+        A, per 300 vots.
+    correcta: B
+    explicacio: |-
+      A passa a 30.200 i B a 30.400: B guanya per 200 vots. Els vots del CERA i per correu s'integren en l'escrutini i poden alterar els resultats provisionals. 100 és la diferència provisional, i 300, la del vot del CERA.
+    referencia: |-
+      Resultats electorals i enquestes d'opinió
+    revisio: revisada

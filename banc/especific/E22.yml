@@ -35,11 +35,11 @@ preguntes:
       \[ P(j\in s\mid i\in s)=\frac{\pi_{ij}}{\pi_i}. \]
 
       Només coincideix amb $\pi_i\pi_j$ si els indicadors d'inclusió són independents.
-    revisio: pendent
+    revisio: revisada
 
   - id: E22-002
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Interpretació del pes de disseny
@@ -61,7 +61,7 @@ preguntes:
       El pes de disseny és $d_i=1/\pi_i$. Compensa que una unitat aparegui menys sovint en mostres repetides: quan és seleccionada, contribueix més al total estimat.
 
       El pes no depèn directament del valor de la variable ni de la fiabilitat de la resposta.
-    revisio: pendent
+    revisio: revisada
 
   - id: E22-003
     tipus: teorica
@@ -87,7 +87,7 @@ preguntes:
       La selecció a intervals fixos restringeix les combinacions possibles, encara que totes les unitats tinguin la mateixa probabilitat d'inclusió.
 
       L'ordre del marc pot afectar la precisió. La fórmula de variància del MAS no és automàticament exacta per al mostreig sistemàtic.
-    revisio: pendent
+    revisio: revisada
 
   - id: E22-004
     tipus: teorica
@@ -113,7 +113,7 @@ preguntes:
       El PPS pot millorar la precisió dels totals quan la grandària auxiliar està estretament relacionada de manera positiva amb la variable d'interès.
 
       Seleccionar amb més probabilitat les unitats que contribueixen més al total pot reduir la variabilitat de les contribucions ponderades. La grandària auxiliar ha d'estar disponible abans de seleccionar la mostra.
-    revisio: pendent
+    revisio: revisada
 
   - id: E22-005
     tipus: teorica
@@ -143,7 +143,7 @@ preguntes:
       Dedica més mostra als estrats grans i més variables per minimitzar la variància del total o de la mitjana.
 
       L'afixació proporcional utilitza només $N_h$; la uniforme assigna grandàries iguals.
-    revisio: pendent
+    revisio: revisada
 
   - id: E22-006
     tipus: practica
@@ -177,11 +177,11 @@ preguntes:
       \[ \pi_{AB}=\frac{1}{3}. \]
 
       El valor $1/2$ correspon a la probabilitat d'incloure B condicionada a incloure A.
-    revisio: pendent
+    revisio: revisada
 
   - id: E22-007
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Estimació de Horvitz–Thompson
@@ -207,7 +207,7 @@ preguntes:
       \[ \hat T_{HT} =\frac{10}{0{,}5}+\frac{20}{0{,}25} =20+80=100. \]
 
       Els pesos de les dues unitats són 2 i 4, respectivament.
-    revisio: pendent
+    revisio: revisada
 
   - id: E22-008
     tipus: practica
@@ -239,7 +239,7 @@ preguntes:
       L'error estàndard és l'arrel quadrada:
 
       \[ \widehat{\operatorname{SE}}(\bar y) =\sqrt{3{,}6}\approx1{,}90. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E22-009
     tipus: practica
@@ -269,11 +269,11 @@ preguntes:
       \[ \hat{\bar Y}_{st} =0{,}8\cdot10+0{,}2\cdot30 =8+6=14. \]
 
       Les dues mitjanes no s'han de ponderar igual, perquè els estrats tenen grandàries diferents.
-    revisio: pendent
+    revisio: revisada
 
   - id: E22-010
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Càlcul de l'afixació de Neyman
@@ -305,4 +305,1078 @@ preguntes:
       \[ n_1=100\frac{6000}{18000}\approx33{,}33, \qquad n_2=100\frac{12000}{18000}\approx66{,}67. \]
 
       Arrodonint i mantenint el total de 100, corresponen 33 unitats al primer estrat i 67 al segon.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E22-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Marc mostral
+    enunciat: |-
+      En el disseny d'una enquesta, què és el marc mostral?
+    opcions:
+      - |-
+        El conjunt d'unitats sobre les quals es vol obtenir informació.
+      - |-
+        Les unitats que finalment responen el qüestionari.
+      - |-
+        El conjunt de preguntes que formen el qüestionari.
+      - |-
+        La llista o instrument que permet identificar i seleccionar les unitats.
+    correcta: D
+    explicacio: |-
+      El marc mostral és la llista o l'instrument que permet identificar i seleccionar les unitats, com un padró o un directori d'empreses.
+
+      El conjunt d'unitats d'interès és la població objectiu, i les unitats seleccionades formen la mostra (no totes responen necessàriament).
+    referencia: |-
+      Població, marc, mostra i probabilitats d'inclusió
+    revisio: revisada
+
+  - id: E22-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Errors de cobertura
+    enunciat: |-
+      El directori d'empreses utilitzat per seleccionar una mostra inclou empreses ja tancades i no recull les creades l'últim any. Quin tipus d'error pot generar?
+    opcions:
+      - |-
+        Error de mostreig, que es redueix augmentant la mostra.
+      - |-
+        Error de cobertura.
+      - |-
+        Error de mesura en les respostes.
+      - |-
+        Error de processament de les dades.
+    correcta: B
+    explicacio: |-
+      Les omissions, les duplicacions i les unitats inelegibles del marc generen errors de cobertura: el marc no coincideix amb la població objectiu. Augmentar la mostra no els corregeix, perquè no són errors de mostreig.
+    referencia: |-
+      Població, marc, mostra i probabilitats d'inclusió
+    revisio: revisada
+
+  - id: E22-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dissenys probabilístics
+    enunciat: |-
+      Quin d'aquests procediments de selecció no és, per si sol, un disseny probabilístic?
+    opcions:
+      - |-
+        Una mostra per quotes d'edat i sexe, amb les persones triades per l'entrevistador.
+      - |-
+        Un mostreig aleatori simple a partir del padró.
+      - |-
+        Un mostreig sistemàtic amb inici aleatori.
+      - |-
+        Un mostreig estratificat amb selecció aleatòria dins de cada estrat.
+    correcta: A
+    explicacio: |-
+      En un disseny probabilístic, cada unitat té una probabilitat d'inclusió coneguda i positiva. En una mostra per quotes, l'entrevistador tria les persones dins de cada quota i aquestes probabilitats no es coneixen.
+
+      El MAS, el sistemàtic amb inici aleatori i l'estratificat amb selecció aleatòria sí que són probabilístics.
+    referencia: |-
+      Població, marc, mostra i probabilitats d'inclusió
+    revisio: revisada
+
+  - id: E22-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Pes de disseny en el MAS
+    enunciat: |-
+      En un mostreig aleatori simple sense reemplaçament de $n$ unitats d'una població de $N$, quin és el pes de disseny de cada unitat?
+    opcions:
+      - |-
+        $n/N$, perquè és la probabilitat que té cada unitat de ser seleccionada.
+      - |-
+        $1/n$, perquè les unitats de la mostra es reparteixen el pes total.
+      - |-
+        $N/n$, perquè cada unitat de la mostra en representa aquest nombre.
+      - |-
+        $N-n$, perquè cada unitat representa les que no s'han seleccionat.
+    correcta: C
+    explicacio: |-
+      Cada unitat té probabilitat d'inclusió $\pi_i=n/N$, i el pes de disseny és l'invers, $d_i=N/n$: cada unitat de la mostra representa $N/n$ unitats de la població. $n/N$ és la probabilitat d'inclusió, no el pes.
+    referencia: |-
+      Mostreig aleatori simple: totals, mitjanes i proporcions
+    revisio: revisada
+
+  - id: E22-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Quan millora l'estratificació
+    enunciat: |-
+      Quan pot millorar la precisió el mostreig estratificat respecte d'un MAS de la mateixa grandària?
+    opcions:
+      - |-
+        Quan els estrats són heterogenis internament i semblants entre si.
+      - |-
+        Quan els estrats són homogenis internament i diferents entre si.
+      - |-
+        Sempre, independentment de com es formin els estrats i de l'afixació.
+      - |-
+        Només quan tots els estrats tenen la mateixa grandària poblacional.
+    correcta: B
+    explicacio: |-
+      L'estratificació elimina de la variància la part deguda a les diferències entre estrats. Per això és més útil quan els estrats són homogenis internament i diferents entre si en la variable d'interès.
+
+      La millora no és automàtica: depèn de l'estratificació i del repartiment de la mostra.
+    referencia: |-
+      Estratificació, afixació i grandària mostral
+    revisio: revisada
+
+  - id: E22-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Inferència basada en el disseny
+    enunciat: |-
+      En la inferència basada en el disseny, d'on prové l'aleatorietat dels estimadors?
+    opcions:
+      - |-
+        De quines unitats entren a la mostra; els valors poblacionals es consideren fixos.
+      - |-
+        D'un model probabilístic que genera els valors de la població.
+      - |-
+        Dels errors de mesura que contenen les respostes.
+      - |-
+        De la variabilitat dels valors $y_i$, que canvien en cada mostra.
+    correcta: A
+    explicacio: |-
+      En la inferència basada en el disseny, els valors $y_i$ de la població finita són fixos; l'aleatorietat prové del mecanisme de selecció, és a dir, de quines unitats entren a la mostra.
+
+      Suposar un model que genera els valors és propi de la inferència basada en models. Els errors de mesura són una altra font d'error.
+    referencia: |-
+      Població, marc, mostra i probabilitats d'inclusió
+    revisio: revisada
+
+  - id: E22-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mitjana sense ponderar amb probabilitats desiguals
+    enunciat: |-
+      En una mostra amb probabilitats d'inclusió desiguals, per què la mitjana mostral sense ponderar no és, en general, insesgada per a la mitjana poblacional?
+    opcions:
+      - |-
+        Perquè la mitjana sense ponderar no es pot calcular quan les probabilitats són desiguals.
+      - |-
+        Perquè les probabilitats desiguals augmenten sempre la variància dels estimadors.
+      - |-
+        Perquè les unitats més probables hi queden sobrerepresentades si no es compensa amb els pesos.
+      - |-
+        Perquè les unitats seleccionades amb probabilitat baixa tenen respostes menys fiables.
+    correcta: C
+    explicacio: |-
+      Si unes unitats tenen més probabilitat d'entrar a la mostra, hi apareixen més sovint que no pas el seu pes a la població. Cal compensar-ho amb els pesos $1/\pi_i$.
+
+      Les probabilitats desiguals poden reduir la variància (per exemple, en un PPS ben dissenyat), i la fiabilitat de les respostes no depèn de la probabilitat de selecció.
+    referencia: |-
+      Probabilitats desiguals, PPS i mostreig sistemàtic
+    revisio: revisada
+
+  - id: E22-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Probabilitat per extracció i d'inclusió
+    enunciat: |-
+      En el mostreig amb probabilitats proporcionals a la grandària, quina afirmació és correcta?
+    opcions:
+      - |-
+        La probabilitat per extracció i la probabilitat d'inclusió són sempre iguals.
+      - |-
+        Les unitats més grans tenen menys probabilitat de selecció, per equilibrar la mostra.
+      - |-
+        La grandària auxiliar es pot obtenir després de seleccionar la mostra.
+      - |-
+        La probabilitat per extracció i la probabilitat d'inclusió són conceptes diferents.
+    correcta: D
+    explicacio: |-
+      La probabilitat per extracció és la d'una sola extracció (proporcional a la grandària, amb reemplaçament); la d'inclusió és la d'aparèixer a la mostra en conjunt. No són el mateix.
+
+      En el PPS les unitats grans tenen més probabilitat de selecció, i la grandària auxiliar ha de ser coneguda abans de seleccionar.
+    referencia: |-
+      Probabilitats desiguals, PPS i mostreig sistemàtic
+    revisio: revisada
+
+  - id: E22-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Periodicitat en el mostreig sistemàtic
+    enunciat: |-
+      Un marc d'habitatges està ordenat de manera que cada desè habitatge és un àtic, i se selecciona una mostra sistemàtica amb pas $k=10$. Quin risc hi ha?
+    opcions:
+      - |-
+        Cap: l'inici aleatori garanteix una mostra representativa.
+      - |-
+        Segons l'inici, la mostra pot tenir només àtics o cap, i la variància augmenta.
+      - |-
+        Les unitats deixen de tenir la mateixa probabilitat d'inclusió.
+      - |-
+        La mostra passa a ser un mostreig per conglomerats.
+    correcta: B
+    explicacio: |-
+      Una periodicitat que coincideix amb el pas de selecció fa que les mostres possibles siguin molt diferents segons l'inici: amb un inici surten tots àtics; amb els altres, cap. La variància de l'estimador augmenta.
+
+      Cada unitat continua tenint probabilitat $n/N$; el problema és quines combinacions són possibles.
+    referencia: |-
+      Probabilitats desiguals, PPS i mostreig sistemàtic
+    revisio: revisada
+
+  - id: E22-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Efecte del disseny
+    enunciat: |-
+      Un estimador té un efecte del disseny d'1,8. Què significa?
+    opcions:
+      - |-
+        La seva variància és 1,8 vegades més petita que la d'un MAS de la mateixa grandària.
+      - |-
+        La seva variància és un 1,8% superior a la d'un MAS de la mateixa grandària.
+      - |-
+        La seva variància és 1,8 vegades la d'un MAS de la mateixa grandària.
+      - |-
+        El seu error estàndard és 1,8 vegades el d'un MAS de la mateixa grandària.
+    correcta: C
+    explicacio: |-
+      \[ DEFF=\frac{\operatorname{Var}_d(\hat\theta)}{\operatorname{Var}_{MAS}(\hat\theta)}=1{,}8. \]
+
+      La variància és 1,8 vegades la del MAS; l'error estàndard ho és $\sqrt{1{,}8}\approx1{,}34$ vegades. Un valor inferior a 1 indicaria menys variància que el MAS.
+    referencia: |-
+      Probabilitats desiguals, PPS i mostreig sistemàtic
+    revisio: revisada
+
+  - id: E22-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Afixació proporcional i pesos constants
+    enunciat: |-
+      Amb mostreig aleatori simple dins de cada estrat, quina afixació dona pesos de disseny constants a totes les unitats?
+    opcions:
+      - |-
+        L'afixació proporcional.
+      - |-
+        L'afixació uniforme.
+      - |-
+        L'afixació de Neyman.
+      - |-
+        L'afixació òptima amb costos desiguals.
+    correcta: A
+    explicacio: |-
+      Amb afixació proporcional, $n_h/N_h=n/N$ a cada estrat, i el pes $N_h/n_h=N/n$ és el mateix per a totes les unitats.
+
+      Les afixacions uniforme, de Neyman i òptima assignen fraccions mostrals diferents segons l'estrat i, per tant, pesos diferents.
+    referencia: |-
+      Estratificació, afixació i grandària mostral
+    revisio: revisada
+
+  - id: E22-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Afixació uniforme
+    enunciat: |-
+      Quina afirmació sobre l'afixació uniforme és correcta?
+    opcions:
+      - |-
+        Dona pesos de disseny iguals a tots els estrats.
+      - |-
+        Minimitza la variància de la mitjana global amb costos iguals.
+      - |-
+        Permet estimar la mitjana global amb la mitjana simple de la mostra.
+      - |-
+        Reforça els estrats petits, però pot reduir la precisió global i obliga a ponderar.
+    correcta: D
+    explicacio: |-
+      L'afixació uniforme assigna una mostra igual o semblant a cada estrat. Reforça els estrats petits, útil per publicar-ne resultats, però pot reduir la precisió global.
+
+      Els pesos $N_h/n_h$ són diferents si els estrats tenen grandàries diferents, de manera que la mitjana simple donaria massa pes als estrats petits. Minimitzar la variància amb costos iguals correspon a Neyman.
+    referencia: |-
+      Estratificació, afixació i grandària mostral
+    revisio: revisada
+
+  - id: E22-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Correcció per població finita
+    enunciat: |-
+      En el MAS, què indica el factor $1-n/N$ de la variància de la mitjana?
+    opcions:
+      - |-
+        Que la variància augmenta quan la fracció mostral és gran.
+      - |-
+        És la correcció per població finita: proper a 1 si la fracció és petita, i zero en un cens.
+      - |-
+        Que cal dividir la variància mostral per $n-1$ en lloc de $n$.
+      - |-
+        És el biaix de l'estimador, que desapareix quan $n=N$.
+    correcta: B
+    explicacio: |-
+      \[ \widehat{\operatorname{Var}}_d(\bar y)=\left(1-\frac nN\right)\frac{s_y^2}{n}. \]
+
+      El factor $1-n/N$ és la correcció per població finita: redueix la variància quan la fracció mostral és apreciable i la fa zero en un cens ($n=N$). No és un biaix, perquè $\bar y$ és insesgada en el MAS.
+    referencia: |-
+      Mostreig aleatori simple: totals, mitjanes i proporcions
+    revisio: revisada
+
+  - id: E22-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Condicions d'insesgament de Horvitz-Thompson
+    enunciat: |-
+      En quines condicions l'estimador de Horvitz-Thompson és insesgat per al total?
+    opcions:
+      - |-
+        Sempre que la mostra sigui gran, encara que algunes unitats tinguin probabilitat d'inclusió zero.
+      - |-
+        Només si totes les unitats tenen la mateixa probabilitat d'inclusió.
+      - |-
+        Amb dades completes i probabilitats d'inclusió positives i conegudes per a tota la població.
+      - |-
+        Només si la variable d'interès és proporcional a la probabilitat d'inclusió.
+    correcta: C
+    explicacio: |-
+      \[ \hat T_{HT}=\sum_{i\in s}\frac{y_i}{\pi_i} \]
+
+      és insesgat si totes les unitats de la població tenen $\pi_i>0$ coneguda i les dades són completes. Les unitats amb $\pi_i=0$ no poden aparèixer mai, i cap grandària mostral no ho compensa.
+
+      Funciona amb probabilitats desiguals. La proporcionalitat entre $y_i$ i $\pi_i$ en millora la precisió, però no és necessària per a l'insesgament.
+    referencia: |-
+      Horvitz–Thompson i errors de mostreig
+    revisio: revisada
+
+  - id: E22-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Variància i probabilitats conjuntes
+    enunciat: |-
+      Dos dissenys sense reemplaçament donen a cada unitat la mateixa probabilitat d'inclusió i, per tant, els mateixos pesos. Quina afirmació sobre la variància de Horvitz-Thompson és correcta?
+    opcions:
+      - |-
+        Pot ser diferent, perquè també depèn de les probabilitats conjuntes $\pi_{ij}$.
+      - |-
+        És necessàriament igual, perquè només depèn dels pesos individuals.
+      - |-
+        És zero en tots dos dissenys, perquè els pesos són constants.
+      - |-
+        Només pot ser diferent si les grandàries mostrals són diferents.
+    correcta: A
+    explicacio: |-
+      La variància depèn del disseny i de les probabilitats conjuntes $\pi_{ij}$: quines unitats poden aparèixer juntes. Per exemple, un MAS i un sistemàtic poden tenir els mateixos $\pi_i=n/N$, però variàncies diferents.
+
+      Uns pesos constants no fan zero la variància: mostres diferents continuen donant estimacions diferents.
+    referencia: |-
+      Horvitz–Thompson i errors de mostreig
+    revisio: revisada
+
+  - id: E22-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estimador de Hansen-Hurwitz
+    enunciat: |-
+      En un mostreig amb probabilitats desiguals, amb reemplaçament i extraccions independents, quina afirmació sobre l'estimador de Hansen-Hurwitz és correcta?
+    opcions:
+      - |-
+        Divideix cada valor per la probabilitat d'inclusió i compta una sola vegada les unitats repetides.
+      - |-
+        És esbiaixat, perquè una mateixa unitat pot aparèixer més d'una vegada a la mostra.
+      - |-
+        Multiplica cada valor per la seva probabilitat de selecció en una extracció.
+      - |-
+        Divideix cada valor per la probabilitat per extracció, en fa la mitjana i compta cada repetició.
+    correcta: D
+    explicacio: |-
+      \[ \hat T_{HH}=\frac1n\sum_{r=1}^n\frac{y_{i_r}}{p_{i_r}}, \]
+
+      on $p_{i_r}$ és la probabilitat de selecció en una extracció. Les repeticions es compten cada vegada, i l'estimador és insesgat per al total.
+
+      Dividir per la probabilitat d'inclusió i comptar una vegada cada unitat seria Horvitz-Thompson. Multiplicar per la probabilitat no compensa la selecció.
+    referencia: |-
+      Probabilitats desiguals, PPS i mostreig sistemàtic
+    revisio: revisada
+
+  - id: E22-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Variància en el mostreig sistemàtic
+    enunciat: |-
+      En un mostreig sistemàtic amb un únic inici aleatori, quina afirmació sobre l'estimació de la variància és correcta?
+    opcions:
+      - |-
+        La fórmula del MAS dona sempre un estimador insesgat de la variància.
+      - |-
+        Com que algunes parelles no poden sortir juntes, en general no hi ha un estimador insesgat vàlid per a qualsevol població.
+      - |-
+        La variància és zero, perquè la selecció és determinista un cop fixat l'inici.
+      - |-
+        N'hi ha prou d'aplicar la fórmula de Horvitz-Thompson suposant $\pi_{ij}=\pi_i\pi_j$.
+    correcta: B
+    explicacio: |-
+      Amb un únic inici, algunes parelles tenen $\pi_{ij}=0$: no poden aparèixer juntes. En general, això impedeix obtenir un estimador insesgat de la variància vàlid per a qualsevol població amb aquella única mostra. Utilitzar la fórmula del MAS requereix justificació (per exemple, un ordre aleatori del marc).
+
+      L'inici és aleatori, de manera que la variància no és zero, i suposar $\pi_{ij}=\pi_i\pi_j$ no descriu aquest disseny.
+    referencia: |-
+      Probabilitats desiguals, PPS i mostreig sistemàtic
+    revisio: revisada
+
+  - id: E22-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Afixació òptima amb costos desiguals
+    enunciat: |-
+      Amb un pressupost fix i un cost per unitat $c_h$ diferent a cada estrat, quina afixació minimitza la variància?
+    opcions:
+      - |-
+        $n_h\propto N_hS_h$, sense tenir en compte els costos.
+      - |-
+        $n_h\propto N_hS_hc_h$: més mostra als estrats més cars.
+      - |-
+        $n_h\propto N_hS_h/\sqrt{c_h}$: relativament menys mostra als estrats més cars.
+      - |-
+        $n_h\propto N_h/c_h$: proporcional a la grandària i inversa al cost.
+    correcta: C
+    explicacio: |-
+      L'afixació òptima amb costos assigna $n_h\propto N_hS_h/\sqrt{c_h}$: més mostra als estrats grans i variables, i relativament menys als cars.
+
+      $N_hS_h$ és l'afixació de Neyman, òptima només amb costos iguals. Donar més mostra als estrats cars o prescindir de la dispersió no minimitza la variància.
+    referencia: |-
+      Estratificació, afixació i grandària mostral
+    revisio: revisada
+
+  - id: E22-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Error estàndard i biaix de cobertura
+    enunciat: |-
+      Una enquesta amb una mostra molt gran obté un error estàndard molt petit, però el marc omet el 15% de la població, amb característiques diferents. Quina afirmació és correcta?
+    opcions:
+      - |-
+        L'interval de confiança pot ser molt estret i, alhora, no contenir el valor real.
+      - |-
+        Amb una mostra tan gran, el biaix de cobertura es corregeix automàticament.
+      - |-
+        L'error estàndard ja inclou el biaix de cobertura, perquè es calcula amb la mostra.
+      - |-
+        El biaix de cobertura només afecta la variància, no el centre de l'estimació.
+    correcta: A
+    explicacio: |-
+      L'error estàndard mesura l'error de mostreig respecte de la població coberta pel marc. No inclou els errors de cobertura, no-resposta o mesura, i augmentar la mostra no els corregeix.
+
+      Si la part omesa és diferent, l'estimació queda desplaçada: un interval estret al voltant d'un valor esbiaixat pot no contenir el valor real.
+    referencia: |-
+      Horvitz–Thompson i errors de mostreig
+    revisio: revisada
+
+  - id: E22-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Unitats seleccionades amb certesa
+    enunciat: |-
+      En un disseny amb probabilitats d'inclusió proporcionals a la grandària, una empresa és tan gran que la probabilitat calculada supera 1. Com es tracta?
+    opcions:
+      - |-
+        S'exclou de la mostra, perquè la seva probabilitat no és vàlida.
+      - |-
+        Se selecciona amb probabilitat 1, però se li assigna un pes inferior a 1.
+      - |-
+        Es manté la probabilitat calculada i es divideix el seu valor per aquesta quantitat.
+      - |-
+        Se selecciona amb certesa ($\pi_i=1$, pes 1) i la resta de la mostra es reparteix entre les altres.
+    correcta: D
+    explicacio: |-
+      Una probabilitat d'inclusió no pot superar 1. Les unitats amb probabilitat d'inclusió 1 se seleccionen amb certesa i tenen pes 1: es representen només a si mateixes. La resta de la mostra es reparteix entre les altres unitats proporcionalment a la grandària.
+
+      Excloure-la deixaria fora una part important del total, i un pes inferior a 1 o dividir per un valor superior a 1 subestimaria la seva contribució.
+    referencia: |-
+      Probabilitats desiguals, PPS i mostreig sistemàtic
+    revisio: revisada
+
+  - id: E22-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Probabilitat d'inclusió i pes en el MAS
+    enunciat: |-
+      Es fa un MAS sense reemplaçament de 250 persones d'una població de 5.000. Quines són la probabilitat d'inclusió i el pes de disseny de cada persona?
+    opcions:
+      - |-
+        $\pi=0{,}05$ i pes 250.
+      - |-
+        $\pi=20$ i pes $0{,}05$.
+      - |-
+        $\pi=0{,}05$ i pes 20.
+      - |-
+        $\pi=0{,}25$ i pes 4.
+    correcta: C
+    explicacio: |-
+      \[ \pi=\frac{n}{N}=\frac{250}{5.000}=0{,}05,\qquad d=\frac1\pi=20. \]
+
+      Cada persona de la mostra representa 20 persones de la població. Una probabilitat no pot valer 20, i 250 és la grandària de la mostra.
+    referencia: |-
+      Mostreig aleatori simple: totals, mitjanes i proporcions
+    revisio: revisada
+
+  - id: E22-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Horvitz-Thompson amb probabilitats iguals
+    enunciat: |-
+      Una mostra té tres unitats, cadascuna amb probabilitat d'inclusió $0{,}2$, i valors 5, 8 i 12. Quin és el total estimat per Horvitz-Thompson?
+    opcions:
+      - |-
+        125.
+      - |-
+        25.
+      - |-
+        5.
+      - |-
+        8,33.
+    correcta: A
+    explicacio: |-
+      Cada unitat té pes $1/0{,}2=5$:
+
+      \[ \hat T_{HT}=\frac{5+8+12}{0{,}2}=5\cdot25=125. \]
+
+      25 és la suma sense ponderar, 5 multiplica per la probabilitat en lloc de dividir, i $8{,}33$ és la mitjana mostral.
+    referencia: |-
+      Horvitz–Thompson i errors de mostreig
+    revisio: revisada
+
+  - id: E22-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Selecció sistemàtica
+    enunciat: |-
+      D'un marc de 500 unitats es vol una mostra sistemàtica de 50, i l'inici aleatori és 7. Quines són les tres primeres unitats seleccionades?
+    opcions:
+      - |-
+        7, 14 i 21.
+      - |-
+        7, 57 i 107.
+      - |-
+        1, 11 i 21.
+      - |-
+        7, 17 i 27.
+    correcta: D
+    explicacio: |-
+      El pas és $k=N/n=500/50=10$. A partir de l'inici 7, se selecciona una unitat cada 10 posicions: 7, 17, 27, etc.
+
+      L'inici no és el pas (7, 14, 21), el pas no és la grandària de la mostra (7, 57, 107), i la primera unitat és l'inici aleatori, no la 1.
+    referencia: |-
+      Probabilitats desiguals, PPS i mostreig sistemàtic
+    revisio: revisada
+
+  - id: E22-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Probabilitats d'inclusió en el MAS
+    enunciat: |-
+      En un MAS sense reemplaçament de 3 unitats d'una població de 10, quines són la probabilitat d'inclusió d'una unitat i la probabilitat que dues unitats concretes surtin juntes?
+    opcions:
+      - |-
+        $\pi_i=0{,}3$ i $\pi_{ij}=0{,}09$.
+      - |-
+        $\pi_i=0{,}3$ i $\pi_{ij}\approx0{,}067$.
+      - |-
+        $\pi_i=0{,}3$ i $\pi_{ij}\approx0{,}222$.
+      - |-
+        $\pi_i=0{,}1$ i $\pi_{ij}=0{,}01$.
+    correcta: B
+    explicacio: |-
+      \[ \pi_i=\frac{n}{N}=0{,}3, \]
+
+      \[ \pi_{ij}=\frac{n(n-1)}{N(N-1)}=\frac{3\cdot2}{10\cdot9}\approx0{,}067. \]
+
+      $0{,}09=0{,}3^2$ suposaria inclusions independents, i $0{,}222=2/9$ és la probabilitat condicionada $P(j\in s\mid i\in s)$.
+    referencia: |-
+      Mostreig aleatori simple: totals, mitjanes i proporcions
+    revisio: revisada
+
+  - id: E22-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Total estimat i error estàndard en el MAS
+    enunciat: |-
+      En un MAS sense reemplaçament de 100 unitats d'una població de 2.000, la mitjana mostral és 45 i la desviació estàndard mostral, 20. Quins són el total estimat i el seu error estàndard aproximat?
+    opcions:
+      - |-
+        Total 4.500 i error estàndard 1,95.
+      - |-
+        Total 90.000 i error estàndard 4.000.
+      - |-
+        Total 90.000 i error estàndard 3.899.
+      - |-
+        Total 90.000 i error estàndard 1,95.
+    correcta: C
+    explicacio: |-
+      \[ \hat T=N\bar y=2.000\cdot45=90.000. \]
+
+      \[ \widehat{\operatorname{SE}}(\bar y)=\sqrt{(1-0{,}05)\frac{400}{100}}\approx1{,}949, \]
+
+      i $\widehat{\operatorname{SE}}(\hat T)=2.000\cdot1{,}949\approx3.899$.
+
+      4.000 ignora la correcció per població finita, $1{,}95$ és l'error estàndard de la mitjana i 4.500 multiplica per $n$ en lloc de $N$.
+    referencia: |-
+      Mostreig aleatori simple: totals, mitjanes i proporcions
+    revisio: revisada
+
+  - id: E22-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Total d'una característica i error estàndard
+    enunciat: |-
+      En un MAS sense reemplaçament de 100 llars d'una població de 1.000, el 40% té una característica. Quins són el total estimat de llars amb la característica i el seu error estàndard?
+    opcions:
+      - |-
+        400 i 46,7.
+      - |-
+        400 i 49,2.
+      - |-
+        40 i 4,67.
+      - |-
+        400 i 0,0467.
+    correcta: A
+    explicacio: |-
+      El total és $N\hat P=1.000\cdot0{,}4=400$, i
+
+      \[ \widehat{\operatorname{SE}}(\hat P)=\sqrt{(1-0{,}1)\frac{0{,}4\cdot0{,}6}{99}}\approx0{,}0467, \]
+
+      de manera que l'error estàndard del total és $1.000\cdot0{,}0467\approx46{,}7$.
+
+      $49{,}2$ ignora la correcció per població finita, $0{,}0467$ és l'error de la proporció, i 40 és el recompte a la mostra.
+    referencia: |-
+      Mostreig aleatori simple: totals, mitjanes i proporcions
+    revisio: revisada
+
+  - id: E22-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Pesos amb afixació uniforme
+    enunciat: |-
+      Dos estrats tenen $N_1=900$ i $N_2=300$ unitats, i s'hi seleccionen 60 unitats per MAS a cadascun (afixació uniforme). Quins són els pesos de disseny?
+    opcions:
+      - |-
+        10 en tots dos estrats.
+      - |-
+        5 al primer i 15 al segon.
+      - |-
+        0,067 al primer i 0,2 al segon.
+      - |-
+        15 al primer i 5 al segon.
+    correcta: D
+    explicacio: |-
+      El pes és $N_h/n_h$: $900/60=15$ i $300/60=5$. 10 seria el pes comú amb afixació proporcional (90 i 30), i $0{,}067$ i $0{,}2$ són les probabilitats d'inclusió.
+    referencia: |-
+      Estratificació, afixació i grandària mostral
+    revisio: revisada
+
+  - id: E22-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Afixació proporcional
+    enunciat: |-
+      Tres estrats tenen 500, 300 i 200 unitats. Amb una mostra total de 80 i afixació proporcional, quantes unitats corresponen a cada estrat?
+    opcions:
+      - |-
+        27, 27 i 26.
+      - |-
+        40, 24 i 16.
+      - |-
+        50, 30 i 20.
+      - |-
+        16, 24 i 40.
+    correcta: B
+    explicacio: |-
+      La fracció mostral és $80/1.000=0{,}08$ a tots els estrats:
+
+      \[ 0{,}08\cdot500=40,\qquad 0{,}08\cdot300=24,\qquad 0{,}08\cdot200=16. \]
+
+      27, 27 i 26 és l'afixació uniforme; 50, 30 i 20 sumen 100, no 80; i 16, 24 i 40 inverteix l'ordre.
+    referencia: |-
+      Estratificació, afixació i grandària mostral
+    revisio: revisada
+
+  - id: E22-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Afixació de Neyman amb tres estrats
+    enunciat: |-
+      Tres estrats tenen grandàries 400, 400 i 200 i desviacions estàndard 5, 10 i 20. Amb costos iguals i una mostra total de 100, quina és l'afixació de Neyman?
+    opcions:
+      - |-
+        20, 40 i 40.
+      - |-
+        40, 40 i 20.
+      - |-
+        14, 29 i 57.
+      - |-
+        33, 33 i 34.
+    correcta: A
+    explicacio: |-
+      Els productes $N_hS_h$ són 2.000, 4.000 i 4.000, que sumen 10.000:
+
+      \[ n_h=100\cdot\frac{N_hS_h}{10.000}=20,\ 40,\ 40. \]
+
+      40, 40 i 20 és l'afixació proporcional; 14, 29 i 57 només té en compte les desviacions, i 33, 33 i 34 és la uniforme.
+    referencia: |-
+      Estratificació, afixació i grandària mostral
+    revisio: revisada
+
+  - id: E22-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Grandària per a una proporció en una població finita
+    enunciat: |-
+      Es vol estimar una proporció en una població de 2.000 unitats, amb confiança del 95% ($z=1{,}96$), una semiamplada de 5 punts i $P=0{,}5$, amb MAS sense reemplaçament. Quina grandària mínima cal?
+    opcions:
+      - |-
+        385.
+      - |-
+        322.
+      - |-
+        323.
+      - |-
+        1.068.
+    correcta: C
+    explicacio: |-
+      \[ n\geq\frac{2.000\cdot1{,}96^2\cdot0{,}25}{1.999\cdot0{,}05^2+1{,}96^2\cdot0{,}25}\approx322{,}4, \]
+
+      que s'arrodoneix cap amunt: 323. 385 és la grandària per a una població molt gran, 322 arrodoneix cap avall i 1.068 correspon a una semiamplada de 3 punts en una població molt gran.
+    referencia: |-
+      Estratificació, afixació i grandària mostral
+    revisio: revisada
+
+  - id: E22-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Grandària efectiva
+    enunciat: |-
+      Una enquesta de 1.200 entrevistes té un efecte del disseny d'1,5 per a una proporció. Quina és la grandària efectiva, és a dir, la d'un MAS amb la mateixa precisió?
+    opcions:
+      - |-
+        1.800.
+      - |-
+        1.200.
+      - |-
+        980.
+      - |-
+        800.
+    correcta: D
+    explicacio: |-
+      La variància és 1,5 vegades la d'un MAS de 1.200; un MAS amb la mateixa variància tindria
+
+      \[ n_{\text{ef}}=\frac{1.200}{1{,}5}=800. \]
+
+      1.800 multiplica en lloc de dividir, 1.200 ignora l'efecte del disseny i 980 divideix per $\sqrt{1{,}5}$.
+    referencia: |-
+      Probabilitats desiguals, PPS i mostreig sistemàtic
+    revisio: revisada
+
+  - id: E22-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Horvitz-Thompson amb probabilitats desiguals
+    enunciat: |-
+      Una mostra sense reemplaçament té tres unitats amb valors 12, 30 i 5 i probabilitats d'inclusió $0{,}2$, $0{,}5$ i $0{,}1$. La població té $N=20$ unitats. Quins són el total estimat per Horvitz-Thompson i la mitjana estimada?
+    opcions:
+      - |-
+        Total 47 i mitjana 15,67.
+      - |-
+        Total 170 i mitjana 8,5.
+      - |-
+        Total 17,9 i mitjana 0,9.
+      - |-
+        Total 170 i mitjana 56,7.
+    correcta: B
+    explicacio: |-
+      \[ \hat T_{HT}=\frac{12}{0{,}2}+\frac{30}{0{,}5}+\frac{5}{0{,}1}=60+60+50=170, \]
+
+      i la mitjana és $\hat T_{HT}/N=170/20=8{,}5$.
+
+      47 i $15{,}67$ són la suma i la mitjana sense ponderar; $17{,}9$ multiplica per les probabilitats; $56{,}7$ divideix el total per $n$ en lloc de $N$.
+    referencia: |-
+      Horvitz–Thompson i errors de mostreig
+    revisio: revisada
+
+  - id: E22-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Hansen-Hurwitz amb una unitat repetida
+    enunciat: |-
+      En un mostreig PPS amb reemplaçament es fan 3 extraccions: la unitat A ($y=50$, probabilitat per extracció $0{,}10$), la unitat B ($y=120$, $0{,}25$) i de nou la unitat A. Quin és el total estimat per Hansen-Hurwitz?
+    opcions:
+      - |-
+        490.
+      - |-
+        326,7.
+      - |-
+        493,3.
+      - |-
+        1.480.
+    correcta: C
+    explicacio: |-
+      Les contribucions són $50/0{,}10=500$, $120/0{,}25=480$ i, de nou, 500:
+
+      \[ \hat T_{HH}=\frac{500+480+500}{3}\approx493{,}3. \]
+
+      490 compta A una sola vegada, $326{,}7$ divideix per 3 sense repetir A, i 1.480 suma les contribucions sense fer-ne la mitjana.
+    referencia: |-
+      Probabilitats desiguals, PPS i mostreig sistemàtic
+    revisio: revisada
+
+  - id: E22-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Afixació òptima amb costos
+    enunciat: |-
+      Dos estrats tenen $N_1=600$, $S_1=10$ i cost per entrevista 4, i $N_2=400$, $S_2=30$ i cost 9. Si el pressupost permet 140 entrevistes, com les reparteix l'afixació òptima amb costos?
+    opcions:
+      - |-
+        60 i 80.
+      - |-
+        47 i 93.
+      - |-
+        84 i 56.
+      - |-
+        70 i 70.
+    correcta: A
+    explicacio: |-
+      \[ \frac{N_1S_1}{\sqrt{c_1}}=\frac{6.000}{2}=3.000, \]
+
+      \[ \frac{N_2S_2}{\sqrt{c_2}}=\frac{12.000}{3}=4.000. \]
+
+      Les proporcions són $3/7$ i $4/7$: 60 i 80. Neyman, sense costos, donaria 47 i 93; la proporcional, 84 i 56; la uniforme, 70 i 70.
+    referencia: |-
+      Estratificació, afixació i grandària mostral
+    revisio: revisada
+
+  - id: E22-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Error estàndard de la mitjana estratificada
+    enunciat: |-
+      Dos estrats tenen $N_1=800$ i $N_2=200$. S'hi fan MAS independents de 80 i 20 unitats, amb desviacions estàndard mostrals de 10 i 40. Quin és l'error estàndard aproximat de la mitjana estratificada?
+    opcions:
+      - |-
+        2,00.
+      - |-
+        2,55.
+      - |-
+        3,60.
+      - |-
+        1,90.
+    correcta: D
+    explicacio: |-
+      Les variàncies dels totals estimats de cada estrat són
+
+      \[ 800^2\cdot0{,}9\cdot\frac{100}{80}=720.000, \]
+
+      \[ 200^2\cdot0{,}9\cdot\frac{1.600}{20}=2.880.000, \]
+
+      i sumen 3.600.000. L'error estàndard del total és $\sqrt{3.600.000}\approx1.897$, i el de la mitjana, $1.897/1.000\approx1{,}90$.
+
+      2,00 ignora la correcció per població finita, 2,55 suma els errors estàndard en lloc de les variàncies, i 3,60 és la variància de la mitjana.
+    referencia: |-
+      Estratificació, afixació i grandària mostral
+    revisio: revisada
+
+  - id: E22-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pesos amb probabilitats proporcionals a la grandària
+    enunciat: |-
+      En un disseny sense reemplaçament amb probabilitats d'inclusió proporcionals a la grandària, $n=2$ i hi ha quatre unitats de grandàries 50, 30, 15 i 5. Quin és el pes de disseny de la unitat de grandària 15?
+    opcions:
+      - |-
+        6,67.
+      - |-
+        3,33.
+      - |-
+        1.
+      - |-
+        10.
+    correcta: B
+    explicacio: |-
+      Les probabilitats d'inclusió són $\pi_i=n\,x_i/\sum x=2x_i/100$: 1, $0{,}6$, $0{,}3$ i $0{,}1$. La unitat de grandària 50 surt amb certesa, i la de grandària 15 té $\pi=0{,}3$ i pes $1/0{,}3\approx3{,}33$.
+
+      $6{,}67=1/0{,}15$ usa la probabilitat per extracció en lloc de la d'inclusió; 1 és el pes de la unitat seleccionada amb certesa, i 10, el de la unitat de grandària 5.
+    referencia: |-
+      Probabilitats desiguals, PPS i mostreig sistemàtic
+    revisio: revisada
+
+  - id: E22-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Probabilitat conjunta i condicionada en el MAS
+    enunciat: |-
+      En un MAS sense reemplaçament de 5 unitats d'una població de 20, quines són la probabilitat que dues unitats concretes surtin juntes i la probabilitat que surti $j$ sabent que ha sortit $i$?
+    opcions:
+      - |-
+        $\pi_{ij}\approx0{,}053$ i $P(j\mid i)\approx0{,}211$.
+      - |-
+        $\pi_{ij}=0{,}0625$ i $P(j\mid i)=0{,}25$.
+      - |-
+        $\pi_{ij}\approx0{,}211$ i $P(j\mid i)\approx0{,}053$.
+      - |-
+        $\pi_{ij}\approx0{,}053$ i $P(j\mid i)=0{,}25$.
+    correcta: A
+    explicacio: |-
+      \[ \pi_{ij}=\frac{5\cdot4}{20\cdot19}=\frac1{19}\approx0{,}053, \]
+
+      \[ P(j\mid i)=\frac{\pi_{ij}}{\pi_i}=\frac{1/19}{0{,}25}=\frac4{19}\approx0{,}211. \]
+
+      $0{,}0625=0{,}25^2$ i $0{,}25$ suposen inclusions independents; la tercera opció intercanvia els dos valors.
+    referencia: |-
+      Població, marc, mostra i probabilitats d'inclusió
+    revisio: revisada
+
+  - id: E22-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efecte del disseny i amplada de l'interval
+    enunciat: |-
+      Sota MAS, l'error estàndard d'una estimació seria $1{,}2$, però el disseny real té un efecte del disseny de $2{,}25$. Quina és la semiamplada aproximada de l'interval del 95% ($z=1{,}96$) amb el disseny real?
+    opcions:
+      - |-
+        2,35.
+      - |-
+        5,29.
+      - |-
+        3,53.
+      - |-
+        1,80.
+    correcta: C
+    explicacio: |-
+      L'efecte del disseny multiplica la variància; l'error estàndard es multiplica per $\sqrt{2{,}25}=1{,}5$:
+
+      \[ 1{,}96\cdot1{,}2\cdot1{,}5=1{,}96\cdot1{,}8\approx3{,}53. \]
+
+      2,35 ignora l'efecte del disseny, 5,29 multiplica l'error estàndard per 2,25 en lloc de per $1{,}5$, i 1,80 és l'error estàndard, no la semiamplada.
+    referencia: |-
+      Probabilitats desiguals, PPS i mostreig sistemàtic
+    revisio: revisada
+
+  - id: E22-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Proporció ponderada amb probabilitats desiguals
+    enunciat: |-
+      En una enquesta es seleccionen 500 persones d'una zona urbana de 50.000 habitants i 500 d'una zona rural de 10.000. Tenen internet a casa el 90% dels entrevistats urbans i el 60% dels rurals. Quina és l'estimació per al conjunt de la població?
+    opcions:
+      - |-
+        75%.
+      - |-
+        85%.
+      - |-
+        82,5%.
+      - |-
+        65%.
+    correcta: B
+    explicacio: |-
+      Els pesos són $50.000/500=100$ i $10.000/500=20$. Cada zona pesa segons la seva població:
+
+      \[ \frac{50.000\cdot0{,}9+10.000\cdot0{,}6}{60.000}=\frac{51.000}{60.000}=0{,}85. \]
+
+      75% és la mitjana sense ponderar, que sobrerepresenta la zona rural; 65% inverteix els pesos, i 82,5% fa servir unes proporcions de població equivocades (75% i 25%).
+    referencia: |-
+      Probabilitats desiguals, PPS i mostreig sistemàtic
+    revisio: revisada
+
+  - id: E22-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Grandària per a dominis de publicació
+    enunciat: |-
+      Es vol una semiamplada de 5 punts al 95% ($z=1{,}96$, $P=0{,}5$) per a cadascuna de 4 províncies, totes amb població molt gran i amb MAS independents a cada una. Quina és la mostra total mínima?
+    opcions:
+      - |-
+        385.
+      - |-
+        97.
+      - |-
+        1.537.
+      - |-
+        1.540.
+    correcta: D
+    explicacio: |-
+      Cada província necessita $1{,}96^2\cdot0{,}25/0{,}05^2\approx384{,}2$, és a dir, 385 entrevistes, i en total calen $4\cdot385=1.540$.
+
+      385 només garanteix la precisió global. 97 reparteix aquesta mostra entre les quatre províncies. 1.537 arrodoneix després de multiplicar ($4\cdot384{,}16$) i deixa cada província per sota de la grandària necessària.
+    referencia: |-
+      Estratificació, afixació i grandària mostral
+    revisio: revisada

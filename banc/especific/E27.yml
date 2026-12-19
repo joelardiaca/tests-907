@@ -29,11 +29,11 @@ preguntes:
       La primera component maximitza la variància de la combinació lineal amb la restricció que el vector de coeficients tingui longitud 1. Sense aquesta restricció, es podria augmentar arbitràriament la variància multiplicant tots els coeficients per una constant.
 
       L'ACP no necessita una variable resposta externa.
-    revisio: pendent
+    revisio: revisada
 
   - id: E27-002
     tipus: teorica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Propietats de les components principals
@@ -55,7 +55,7 @@ preguntes:
       Les components principals tenen covariàncies nul·les entre si. Això no implica independència en general.
 
       Les seves variàncies són els valors propis i no han de ser iguals. Invertir el signe d'una component només canvia l'orientació de l'eix, sense modificar la informació ni les distàncies.
-    revisio: pendent
+    revisio: revisada
 
   - id: E27-003
     tipus: teorica
@@ -81,11 +81,11 @@ preguntes:
       Un perfil de fila divideix cada freqüència pel total de la fila. Dos perfils semblants indiquen distribucions relatives semblants entre les categories de columna.
 
       Els grups poden tenir grandàries diferents. La semblança de dos perfils tampoc garanteix la independència de tota la taula.
-    revisio: pendent
+    revisio: revisada
 
   - id: E27-004
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Agrupament jeràrquic aglomeratiu
@@ -107,7 +107,7 @@ preguntes:
       El mètode aglomeratiu comença amb una observació per grup i fusiona grups successivament. Les fusions es representen en un dendrograma i, en els procediments habituals, no es desfan.
 
       El nombre de grups es pot decidir després, escollint on tallar el dendrograma.
-    revisio: pendent
+    revisio: revisada
 
   - id: E27-005
     tipus: teorica
@@ -133,7 +133,7 @@ preguntes:
       L'agrupament de variables identifica blocs de variables semblants segons una dissemblança determinada. No genera automàticament una puntuació que resumeixi cada bloc.
 
       L'ACP construeix noves variables com a combinacions lineals de les originals. La interpretació substantiva dels grups o components requereix validació.
-    revisio: pendent
+    revisio: revisada
 
   - id: E27-006
     tipus: practica
@@ -169,7 +169,7 @@ preguntes:
       \[ \frac{2{,}4+1{,}0}{4} =\frac{3{,}4}{4} =0{,}85, \]
 
       és a dir, el 85% de la variància total.
-    revisio: pendent
+    revisio: revisada
 
   - id: E27-007
     tipus: practica
@@ -197,11 +197,11 @@ preguntes:
       Estandarditzar totes les marques dona variància inicial igual a 1 a cada prova i evita que les escales en segons i metres dominin el resultat.
 
       Invertir el sentit dels temps facilita que valors alts representin millor rendiment en totes les proves. Aquesta inversió facilita la interpretació, però no és necessària per calcular l'ACP.
-    revisio: pendent
+    revisio: revisada
 
   - id: E27-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Freqüències esperades sota independència
@@ -227,7 +227,7 @@ preguntes:
       \[ m_{ab} =\frac{n_{a+}n_{+b}}{n} =\frac{100\cdot120}{300} =40. \]
 
       La proporció global que prefereix xarxes és $120/300=0{,}40$; sota independència, aquesta mateixa proporció s'aplica als 100 joves.
-    revisio: pendent
+    revisio: revisada
 
   - id: E27-009
     tipus: practica
@@ -257,7 +257,7 @@ preguntes:
       \[ \text{Inèrcia} =\frac{\chi^2}{n} =\frac{50}{200} =0{,}25. \]
 
       Resumeix l'allunyament de la taula respecte de la independència.
-    revisio: pendent
+    revisio: revisada
 
   - id: E27-010
     tipus: practica
@@ -289,4 +289,1028 @@ preguntes:
       \[ d^2(P,B)=(3-4)^2+(1-0)^2=2. \]
 
       Com que $2<10$, l'observació s'assigna al grup B. En aquest pas, k-means assigna cada observació al centre més proper.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E27-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Tècniques no supervisades
+    enunciat: |-
+      Quina característica comparteixen la reducció de dimensionalitat i l'agrupament?
+    opcions:
+      - |-
+        Necessiten una variable resposta definida prèviament.
+      - |-
+        Només es poden aplicar a variables qualitatives.
+      - |-
+        Prediuen una etiqueta de grup coneguda per a cada unitat.
+      - |-
+        No necessiten una variable resposta definida prèviament.
+    correcta: D
+    explicacio: |-
+      Totes dues tècniques exploren dades amb moltes variables o categories sense una variable resposta definida prèviament. No són classificacions supervisades: no hi ha etiquetes de grup prèvies que es vulguin predir.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Valors propis en l'ACP
+    enunciat: |-
+      En una anàlisi de components principals, què representen els valors propis de la matriu de covariàncies?
+    opcions:
+      - |-
+        Les mitjanes de les components.
+      - |-
+        Les variàncies de les components.
+      - |-
+        Les correlacions entre les variables originals.
+      - |-
+        El nombre de variables de cada component.
+    correcta: B
+    explicacio: |-
+      Els valors propis $\lambda_1\geq\cdots\geq\lambda_p\geq0$ són les variàncies de les components, i els vectors propis en donen els coeficients. Les components estan centrades, de manera que tenen mitjana zero.
+    referencia: |-
+      Components principals: càlcul i interpretació
+    revisio: revisada
+
+  - id: E27-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dendrograma
+    enunciat: |-
+      Què mostra el dendrograma d'un agrupament jeràrquic?
+    opcions:
+      - |-
+        Les unions entre grups i la dissemblança o criteri al qual es produeixen.
+      - |-
+        La proporció de variància explicada per cada component.
+      - |-
+        Els perfils de fila d'una taula de contingència.
+      - |-
+        Els centres finals d'un k-means.
+    correcta: A
+    explicacio: |-
+      El dendrograma mostra la successió d'unions i l'altura del criteri al qual es produeixen. Tallar-lo a una altura determinada defineix una partició en grups.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Objecte de l'anàlisi de correspondències
+    enunciat: |-
+      Què estudia l'anàlisi de correspondències simple?
+    opcions:
+      - |-
+        La variància de diverses variables quantitatives.
+      - |-
+        El temps fins a un esdeveniment.
+      - |-
+        L'associació entre files i columnes d'una taula de contingència.
+      - |-
+        La predicció d'una resposta binària.
+    correcta: C
+    explicacio: |-
+      L'anàlisi de correspondències estudia l'associació entre les files i les columnes d'una taula de contingència i la representa en pocs eixos. Resumir variables quantitatives és propi de l'ACP.
+    referencia: |-
+      Correspondències i puntuacions
+    revisio: revisada
+
+  - id: E27-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Nombre de grups en el k-means
+    enunciat: |-
+      Quina afirmació sobre el k-means és correcta?
+    opcions:
+      - |-
+        Determina automàticament el nombre òptim de grups.
+      - |-
+        Divideix les observacions en un nombre de grups fixat prèviament.
+      - |-
+        Construeix una jerarquia completa d'agrupaments.
+      - |-
+        Només es pot aplicar a variables qualitatives.
+    correcta: B
+    explicacio: |-
+      El k-means divideix les observacions en un nombre $K$ de grups fixat prèviament. Construir una jerarquia és propi dels mètodes jeràrquics, i el k-means és adequat per a variables quantitatives.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estandardització en l'ACP
+    enunciat: |-
+      En una ACP de variables amb unitats molt diferents, què implica estandarditzar-les abans?
+    opcions:
+      - |-
+        Treballar amb la matriu de correlacions i donar a cada variable la mateixa variància inicial.
+      - |-
+        Treballar amb la matriu de covariàncies original.
+      - |-
+        Que les variables amb més variància dominin el resultat.
+      - |-
+        Que les components passin a ser independents.
+    correcta: A
+    explicacio: |-
+      Estandarditzar equival a treballar amb la matriu de correlacions: cada variable té variància inicial 1. Sense estandardització, les variables amb més variància poden dominar el resultat. Les components continuen sent incorrelacionades, no necessàriament independents.
+    referencia: |-
+      Components principals: càlcul i interpretació
+    revisio: revisada
+
+  - id: E27-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Criteri del valor propi superior a 1
+    enunciat: |-
+      Quina afirmació sobre el criteri de conservar les components amb valor propi superior a 1 és correcta?
+    opcions:
+      - |-
+        És vàlid amb qualsevol escala de les variables.
+      - |-
+        Garanteix conservar el 80% de la variància.
+      - |-
+        Només té sentit en l'ACP estandarditzada i és orientatiu.
+      - |-
+        És l'únic criteri acceptable per decidir el nombre de components.
+    correcta: C
+    explicacio: |-
+      En l'ACP estandarditzada, cada variable aporta variància 1, i el criteri conserva les components que en recullen més que una variable sola. Amb covariàncies depèn de les unitats. És orientatiu: també es consideren la variància acumulada, el gràfic de sedimentació i la utilitat de la representació.
+    referencia: |-
+      Components principals: càlcul i interpretació
+    revisio: revisada
+
+  - id: E27-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Massa en l'anàlisi de correspondències
+    enunciat: |-
+      Què és la massa d'una fila en l'anàlisi de correspondències?
+    opcions:
+      - |-
+        La distribució de les seves freqüències entre les columnes.
+      - |-
+        La seva distància khi-quadrat a l'origen.
+      - |-
+        El nombre de columnes de la taula.
+      - |-
+        La seva proporció sobre el total de la taula, que actua com a pes.
+    correcta: D
+    explicacio: |-
+      La massa d'una fila és la seva proporció sobre el total de la taula i actua com a pes en l'anàlisi. La distribució de les seves freqüències entre columnes és el perfil de fila.
+    referencia: |-
+      Correspondències i puntuacions
+    revisio: revisada
+
+  - id: E27-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Enllaç simple
+    enunciat: |-
+      En un agrupament jeràrquic, quina característica té l'enllaç simple?
+    opcions:
+      - |-
+        Usa la distància màxima i afavoreix grups de diàmetre reduït.
+      - |-
+        Usa la distància mínima entre observacions dels grups i pot formar cadenes.
+      - |-
+        Usa la mitjana de totes les distàncies entre els dos grups.
+      - |-
+        Fusiona els grups que menys augmenten la suma de quadrats interna.
+    correcta: B
+    explicacio: |-
+      L'enllaç simple mesura la proximitat entre grups amb la distància mínima entre dues observacions i pot formar cadenes de punts. La distància màxima és l'enllaç complet, la mitjana és l'enllaç mitjà i la suma de quadrats és el criteri de Ward.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mètode de Ward
+    enunciat: |-
+      Quin criteri fa servir el mètode de Ward per fusionar grups?
+    opcions:
+      - |-
+        La distància mínima entre dues observacions dels grups.
+      - |-
+        La distància màxima entre dues observacions dels grups.
+      - |-
+        El menor increment de la suma de quadrats interna.
+      - |-
+        El major nombre d'observacions dels grups fusionats.
+    correcta: C
+    explicacio: |-
+      El mètode de Ward fusiona els grups que provoquen el menor increment de la suma de quadrats interna. La formulació habitual utilitza geometria euclidiana.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Inicialització del k-means
+    enunciat: |-
+      Per què convé executar el k-means amb diversos punts de partida?
+    opcions:
+      - |-
+        Perquè el resultat depèn de la inicialització.
+      - |-
+        Perquè així s'obté automàticament el nombre correcte de grups.
+      - |-
+        Perquè el k-means només admet una iteració per execució.
+      - |-
+        Perquè així els grups deixen de dependre de l'escala de les variables.
+    correcta: A
+    explicacio: |-
+      El k-means alterna assignar observacions al centre més proper i recalcular els centres, i pot acabar en solucions diferents segons els centres inicials. Repetir-lo amb diversos punts de partida redueix aquest risc; no resol l'elecció de $K$ ni la dependència de l'escala.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Inèrcia i independència
+    enunciat: |-
+      Quina afirmació sobre la inèrcia total en l'anàlisi de correspondències és correcta?
+    opcions:
+      - |-
+        És igual al nombre de files de la taula.
+      - |-
+        És màxima quan hi ha independència exacta.
+      - |-
+        No depèn de l'estadístic khi-quadrat de la taula.
+      - |-
+        És $\chi^2/n$ i val zero si hi ha independència exacta.
+    correcta: D
+    explicacio: |-
+      La inèrcia total és $\chi^2/n$, on $\chi^2$ és l'estadístic de Pearson. Resumeix l'allunyament de la independència: si hi ha independència exacta, és zero.
+    referencia: |-
+      Correspondències i puntuacions
+    revisio: revisada
+
+  - id: E27-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dades mixtes i k-medoides
+    enunciat: |-
+      Es vol agrupar persones a partir de variables quantitatives i qualitatives alhora. Quina opció és adequada?
+    opcions:
+      - |-
+        Un k-means amb distància euclidiana sobre els codis de les categories.
+      - |-
+        Una dissemblança adequada, com la de Gower, amb un mètode com els k-medoides.
+      - |-
+        Una ACP de les variables qualitatives sense codificar.
+      - |-
+        Ordenar les observacions i tallar-les en grups iguals.
+    correcta: B
+    explicacio: |-
+      Per a dades qualitatives o mixtes calen mesures adequades, com la dissemblança de Gower. Els k-medoides utilitzen observacions reals com a centres, permeten treballar amb altres dissemblances i poden ser més robustos als extrems. Aplicar distàncies euclidianes a codis de categories no té sentit.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Contribució i qualitat de representació
+    enunciat: |-
+      En una anàlisi de correspondències, una categoria contribueix molt al primer eix, però té un cosinus quadrat baix en el pla dels dos primers eixos. Quina interpretació és correcta?
+    opcions:
+      - |-
+        Està ben representada en el pla, perquè contribueix molt a l'eix.
+      - |-
+        No ha influït en la construcció del primer eix.
+      - |-
+        Ajuda a definir l'eix, però el pla no en reprodueix bé la posició.
+      - |-
+        Té necessàriament una massa molt petita.
+    correcta: C
+    explicacio: |-
+      La contribució indica quins punts defineixen més un eix; la qualitat de representació, sovint amb cosinus quadrats, indica com de bé els eixos mostrats reprodueixen cada punt. Responen preguntes diferents: un punt pot contribuir molt i estar mal representat. Cal mirar masses, contribucions i cosinus quadrats conjuntament.
+    referencia: |-
+      Correspondències i puntuacions
+    revisio: revisada
+
+  - id: E27-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Proximitat entre fila i columna
+    enunciat: |-
+      En un gràfic de correspondències, el punt dels joves queda molt a prop del punt de les xarxes socials. Quina interpretació és correcta?
+    opcions:
+      - |-
+        No és una distància directa d'associació: cal tornar als perfils i a les desviacions.
+      - |-
+        La distància entre tots dos punts mesura exactament la seva associació.
+      - |-
+        Indica que els joves i les xarxes tenen la mateixa massa.
+      - |-
+        Prova que la taula no s'allunya de la independència.
+    correcta: A
+    explicacio: |-
+      La proximitat entre un punt de fila i un de columna no s'ha d'interpretar automàticament com una distància directa: depèn de l'escala del gràfic. Per confirmar l'associació cal tornar als perfils i a les desviacions respecte de les freqüències esperades. Les distàncies entre files (o entre columnes) sí que s'aproximen en coordenades principals.
+    referencia: |-
+      Correspondències i puntuacions
+    revisio: revisada
+
+  - id: E27-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Lectura d'un dendrograma
+    enunciat: |-
+      En un dendrograma, els municipis B i C apareixen l'un al costat de l'altre, però B s'uneix amb A a una altura baixa i C ho fa amb D. Quina afirmació és correcta?
+    opcions:
+      - |-
+        B i C són els municipis més semblants, perquè apareixen junts.
+      - |-
+        L'ordre de les fulles indica la distància exacta entre municipis.
+      - |-
+        B i C formen necessàriament un grup en qualsevol tall.
+      - |-
+        La posició horitzontal no és una distància: importen les unions i la seva altura.
+    correcta: D
+    explicacio: |-
+      La posició esquerra–dreta de les fulles no expressa una distància per si sola. Importen l'estructura de les unions i l'altura del criteri de fusió: B és més semblant a A, i C a D. B i C només s'uneixen a l'altura on es fusionen els seus grups.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Correlacions negatives en l'agrupament de variables
+    enunciat: |-
+      En agrupar preguntes d'una enquesta, dues preguntes tenen correlació $-0{,}9$ (una està formulada en sentit invers). Quina afirmació és correcta?
+    opcions:
+      - |-
+        Amb qualsevol dissemblança basada en correlacions quedaran en el mateix grup.
+      - |-
+        Amb el valor absolut es tracten com a redundants; amb el signe, com a molt diferents.
+      - |-
+        Una correlació negativa impedeix fer agrupament de variables.
+      - |-
+        Cal eliminar una de les dues abans de fer cap anàlisi.
+    correcta: B
+    explicacio: |-
+      Cal decidir si una correlació negativa forta indica diferència o redundància. Una dissemblança basada en el valor absolut ($1-|r|$) les tracta com a redundants; una basada en la correlació amb signe ($1-r$), com a molt diferents. Responen a objectius diferents.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Coeficients i càrregues
+    enunciat: |-
+      En una ACP estandarditzada, quina relació hi ha entre el coeficient d'una variable al vector propi i la seva correlació amb la component?
+    opcions:
+      - |-
+        Són sempre iguals, perquè les variables estan estandarditzades.
+      - |-
+        La correlació és el coeficient dividit pel valor propi.
+      - |-
+        No són necessàriament iguals: la correlació depèn també del valor propi.
+      - |-
+        La correlació és sempre zero, perquè les components estan incorrelacionades.
+    correcta: C
+    explicacio: |-
+      Els coeficients defineixen la combinació lineal; les correlacions variable–component ajuden a interpretar l'eix. Una càrrega entesa com a correlació no és necessàriament igual al coeficient del vector propi: en l'ACP estandarditzada val $a_{jk}\sqrt{\lambda_k}$.
+
+      Les components estan incorrelacionades entre si, no amb les variables originals.
+    referencia: |-
+      Components principals: càlcul i interpretació
+    revisio: revisada
+
+  - id: E27-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Validació dels grups
+    enunciat: |-
+      Un k-means amb $K=4$ aplicat a unes dades produeix quatre grups ben definits en apariència. Quina afirmació és correcta?
+    opcions:
+      - |-
+        L'algoritme pot generar grups encara que no hi hagi estructura clara; cal validar-los.
+      - |-
+        Si l'algoritme convergeix, les dades tenen necessàriament quatre grups reals.
+      - |-
+        Els grups són independents de l'escala de les variables.
+      - |-
+        Una silueta alta indica que els grups estan mal separats.
+    correcta: A
+    explicacio: |-
+      Un algoritme d'agrupament pot generar grups encara que no existeixi una estructura clara. Cal valorar la silueta, la reducció de la variabilitat interna, l'estabilitat davant de canvis en les dades i la interpretació substantiva. La silueta alta indica bona separació, i l'escala de les variables afecta els grups.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Abast de l'ACP
+    enunciat: |-
+      Quina afirmació sobre l'ACP és correcta?
+    opcions:
+      - |-
+        Conservar menys components que variables no fa perdre cap informació.
+      - |-
+        La primera component recull sempre la informació més rellevant per a l'objectiu.
+      - |-
+        És robusta a les observacions extremes, perquè treballa amb variàncies.
+      - |-
+        Resumeix variància, que pot no ser el més rellevant, i és sensible als extrems.
+    correcta: D
+    explicacio: |-
+      L'ACP resumeix variància, que no ha de coincidir amb la informació més rellevant per a cada objectiu, i és sensible a les observacions extremes. Conservar totes les components manté la informació; conservar-ne menys implica perdre part de la variabilitat.
+    referencia: |-
+      Components principals: càlcul i interpretació
+    revisio: revisada
+
+  - id: E27-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Variància explicada per una component
+    enunciat: |-
+      Una ACP té valors propis 3; 1,5 i 0,5. Quin percentatge de variància explica la primera component?
+    opcions:
+      - |-
+        30%.
+      - |-
+        50%.
+      - |-
+        60%.
+      - |-
+        90%.
+    correcta: C
+    explicacio: |-
+      \[ \frac{3}{3+1{,}5+0{,}5}=\frac35=0{,}60. \]
+
+      90% és l'acumulat de les dues primeres components, 50% divideix per 6 en lloc de per la suma real, 5, i 30% divideix per 10.
+    referencia: |-
+      Components principals: càlcul i interpretació
+    revisio: revisada
+
+  - id: E27-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Perfil de fila
+    enunciat: |-
+      Una fila d'una taula de contingència té freqüències 12, 18 i 30. Quin és el seu perfil?
+    opcions:
+      - |-
+        0,20; 0,30 i 0,50.
+      - |-
+        12, 18 i 30.
+      - |-
+        0,33; 0,33 i 0,33.
+      - |-
+        0,40; 0,60 i 1,00.
+    correcta: A
+    explicacio: |-
+      El perfil divideix cada freqüència pel total de la fila, 60: $12/60=0{,}20$, $18/60=0{,}30$ i $30/60=0{,}50$.
+
+      Les freqüències absolutes no són el perfil, i 0,40, 0,60 i 1,00 divideixen per 30.
+    referencia: |-
+      Correspondències i puntuacions
+    revisio: revisada
+
+  - id: E27-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Distància euclidiana
+    enunciat: |-
+      Quina és la distància euclidiana entre els punts $(1,2)$ i $(4,6)$?
+    opcions:
+      - |-
+        7.
+      - |-
+        25.
+      - |-
+        3,5.
+      - |-
+        5.
+    correcta: D
+    explicacio: |-
+      \[ d=\sqrt{(4-1)^2+(6-2)^2}=\sqrt{9+16}=5. \]
+
+      25 és la distància al quadrat, 7 suma les diferències (distància de Manhattan) i 3,5 en fa la mitjana.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Variància explicada en l'ACP estandarditzada
+    enunciat: |-
+      En una ACP de 6 variables estandarditzades, el primer valor propi és $2{,}7$. Quin percentatge de variància explica la primera component?
+    opcions:
+      - |-
+        27%.
+      - |-
+        45%.
+      - |-
+        2,7%.
+      - |-
+        16,7%.
+    correcta: B
+    explicacio: |-
+      Amb variables estandarditzades, els valors propis sumen el nombre de variables, 6:
+
+      \[ \frac{2{,}7}{6}=0{,}45. \]
+
+      27% suposa que sumen 10, i 16,7% és $1/6$, la variància d'una variable.
+    referencia: |-
+      Components principals: càlcul i interpretació
+    revisio: revisada
+
+  - id: E27-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Nombre de components
+    enunciat: |-
+      Una ACP estandarditzada té valors propis 2,5; 1,2; 0,8; 0,3 i 0,2. Quantes components cal conservar per explicar almenys el 80% de la variància?
+    opcions:
+      - |-
+        3.
+      - |-
+        2.
+      - |-
+        4.
+      - |-
+        1.
+    correcta: A
+    explicacio: |-
+      La suma és 5. Les proporcions acumulades són 50%, 74% i 90%: calen 3 components.
+
+      2 és el que donaria el criteri de valors propis superiors a 1, però només arriba al 74%.
+    referencia: |-
+      Components principals: càlcul i interpretació
+    revisio: revisada
+
+  - id: E27-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Puntuació d'una component
+    enunciat: |-
+      La primera component d'una ACP estandarditzada és $Z_1=0{,}6\,z_1+0{,}8\,z_2$. Una observació té valors estandarditzats $z_1=1$ i $z_2=-0{,}5$. Quina és la seva puntuació?
+    opcions:
+      - |-
+        1,0.
+      - |-
+        1,4.
+      - |-
+        0,2.
+      - |-
+        −0,2.
+    correcta: C
+    explicacio: |-
+      \[ Z_1=0{,}6\cdot1+0{,}8\cdot(-0{,}5)=0{,}6-0{,}4=0{,}2. \]
+
+      1,0 ignora el signe de $z_2$, 1,4 suma els coeficients, i −0,2 inverteix el signe del resultat.
+    referencia: |-
+      Components principals: càlcul i interpretació
+    revisio: revisada
+
+  - id: E27-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Massa d'una columna
+    enunciat: |-
+      Una taula creua edat i mitjà d'informació (televisió, premsa, xarxes) amb 100 persones per grup:
+
+      - joves: 10, 10 i 80;
+      - adults: 40, 30 i 30;
+      - gent gran: 70, 20 i 10.
+
+      Quina és la massa de la columna de premsa?
+    opcions:
+      - |-
+        0,10.
+      - |-
+        60.
+      - |-
+        0,33.
+      - |-
+        0,20.
+    correcta: D
+    explicacio: |-
+      La columna de premsa suma $10+30+20=60$ sobre un total de 300: la seva massa és $60/300=0{,}20$.
+
+      60 és el total absolut, 0,33 és la massa de cada fila i 0,10 és el perfil de premsa dels joves.
+    referencia: |-
+      Correspondències i puntuacions
+    revisio: revisada
+
+  - id: E27-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Silueta d'una observació
+    enunciat: |-
+      Una observació té una distància mitjana de 2 a la resta del seu grup i de 5 al grup més proper. Amb $s=(b-a)/\max(a,b)$, quina és la seva silueta?
+    opcions:
+      - |-
+        0,4.
+      - |-
+        0,6.
+      - |-
+        −0,6.
+      - |-
+        3.
+    correcta: B
+    explicacio: |-
+      \[ s=\frac{5-2}{5}=0{,}6. \]
+
+      Un valor positiu indica que l'observació és més a prop del seu grup que de l'altre. 0,4 és $a/b$, −0,6 inverteix la diferència i 3 no divideix pel màxim.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Actualització d'un centre
+    enunciat: |-
+      En una iteració de k-means, un grup queda format pels punts $(1,2)$, $(3,4)$ i $(5,3)$. Quin és el nou centre?
+    opcions:
+      - |-
+        $(3,4)$.
+      - |-
+        $(9,9)$.
+      - |-
+        $(5,4)$.
+      - |-
+        $(3,3)$.
+    correcta: D
+    explicacio: |-
+      El centre és la mitjana de cada coordenada: $(1+3+5)/3=3$ i $(2+4+3)/3=3$.
+
+      $(9,9)$ és la suma, $(3,4)$ és un dels punts del grup i $(5,4)$ pren els màxims.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Enllaç complet
+    enunciat: |-
+      El grup $\{a,b\}$ s'ha de comparar amb l'observació $c$. Les distàncies són $d(a,c)=3$ i $d(b,c)=7$. Quina distància entre grups fa servir l'enllaç complet?
+    opcions:
+      - |-
+        7.
+      - |-
+        3.
+      - |-
+        5.
+      - |-
+        10.
+    correcta: A
+    explicacio: |-
+      L'enllaç complet fa servir la distància màxima: 7. L'enllaç simple faria servir la mínima, 3, i l'enllaç mitjà, la mitjana, 5.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Desviació estandarditzada d'una cel·la
+    enunciat: |-
+      Una cel·la d'una taula té freqüència observada 80 i esperada sota independència 40. Quina és la desviació estandarditzada $(O-E)/\sqrt E$?
+    opcions:
+      - |-
+        40.
+      - |-
+        1.
+      - |-
+        6,32.
+      - |-
+        2.
+    correcta: C
+    explicacio: |-
+      \[ \frac{80-40}{\sqrt{40}}=\frac{40}{6{,}32}\approx6{,}32. \]
+
+      La seva suma de quadrats a totes les cel·les és l'estadístic khi-quadrat. 40 és la diferència sense estandarditzar (i, aquí, també l'aportació $(O-E)^2/E$), 1 és $(O-E)/E$ i 2 és el quocient $O/E$.
+    referencia: |-
+      Correspondències i puntuacions
+    revisio: revisada
+
+  - id: E27-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tallar un dendrograma
+    enunciat: |-
+      En un dendrograma de sis municipis, les fusions es produeixen a les altures 1,0 (A–B), 1,5 (C–D), 2,0 (E–F), 3,0 (AB–CD) i 4,5 (totes). Quants grups s'obtenen tallant a l'altura 1,8?
+    opcions:
+      - |-
+        3.
+      - |-
+        4.
+      - |-
+        2.
+      - |-
+        6.
+    correcta: B
+    explicacio: |-
+      Per sota d'1,8 només s'han produït les fusions A–B i C–D. Els grups són AB, CD, E i F: quatre.
+
+      Tallant a 2,5 n'hi hauria 3 (AB, CD i EF), i a 3,5, 2.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Increment de Ward
+    enunciat: |-
+      El grup $\{(0,0),(2,0)\}$ es fusiona amb l'observació $(4,0)$. Quin és l'increment de la suma de quadrats interna, el criteri de Ward?
+    opcions:
+      - |-
+        6.
+      - |-
+        8.
+      - |-
+        2.
+      - |-
+        16.
+    correcta: A
+    explicacio: |-
+      El grup inicial té centre $(1,0)$ i suma de quadrats $1+1=2$; l'observació sola, 0. El grup fusionat té centre $(2,0)$ i suma de quadrats $4+0+4=8$. L'increment és $8-2-0=6$.
+
+      8 és la suma final, 2 la del grup inicial, i 16 el quadrat de la distància entre els extrems.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Enllaç mitjà
+    enunciat: |-
+      Els grups $\{a,b\}$ i $\{c,d\}$ tenen distàncies $d(a,c)=2$, $d(a,d)=4$, $d(b,c)=6$ i $d(b,d)=8$. Quina distància entre grups fa servir l'enllaç mitjà?
+    opcions:
+      - |-
+        2.
+      - |-
+        8.
+      - |-
+        5.
+      - |-
+        20.
+    correcta: C
+    explicacio: |-
+      L'enllaç mitjà fa la mitjana de totes les distàncies entre observacions dels dos grups: $(2+4+6+8)/4=5$.
+
+      2 és l'enllaç simple, 8 el complet, i 20 la suma sense dividir.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Inèrcia d'una taula
+    enunciat: |-
+      La taula d'edat i mitjà d'informació (televisió, premsa, xarxes) té 100 persones per grup:
+
+      - joves: 10, 10 i 80;
+      - adults: 40, 30 i 30;
+      - gent gran: 70, 20 i 10.
+
+      Les freqüències esperades sota independència són 40, 20 i 40 a cada fila. Quina és la inèrcia total?
+    opcions:
+      - |-
+        120.
+      - |-
+        1,20.
+      - |-
+        0,13.
+      - |-
+        0,40.
+    correcta: D
+    explicacio: |-
+      Les aportacions al khi-quadrat són 67,5 (joves), 7,5 (adults) i 45 (gent gran), que sumen $\chi^2=120$:
+
+      \[ \text{Inèrcia}=\frac{\chi^2}{n}=\frac{120}{300}=0{,}40. \]
+
+      120 és el khi-quadrat, 1,20 divideix per 100 (una sola fila) i 0,13 divideix per 900.
+    referencia: |-
+      Correspondències i puntuacions
+    revisio: revisada
+
+  - id: E27-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Correlació entre variable i component
+    enunciat: |-
+      En una ACP estandarditzada, una variable té coeficient $0{,}5$ al primer vector propi, i el primer valor propi és $2{,}56$. Quina és la correlació entre la variable i la primera component?
+    opcions:
+      - |-
+        0,50.
+      - |-
+        0,80.
+      - |-
+        1,28.
+      - |-
+        0,31.
+    correcta: B
+    explicacio: |-
+      La correlació és el coeficient multiplicat per l'arrel del valor propi:
+
+      \[ 0{,}5\cdot\sqrt{2{,}56}=0{,}5\cdot1{,}6=0{,}80. \]
+
+      0,50 és el coeficient, 1,28 multiplica pel valor propi sense arrel (i no pot ser una correlació), i 0,31 divideix per $1{,}6$.
+    referencia: |-
+      Components principals: càlcul i interpretació
+    revisio: revisada
+
+  - id: E27-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Variància d'una variable recollida per dues components
+    enunciat: |-
+      En una ACP estandarditzada, una variable té correlacions $0{,}8$ i $0{,}3$ amb les dues primeres components. Quina proporció de la seva variància recullen aquestes dues components?
+    opcions:
+      - |-
+        73%.
+      - |-
+        110%.
+      - |-
+        55%.
+      - |-
+        64%.
+    correcta: A
+    explicacio: |-
+      Com que les components estan incorrelacionades, se sumen els quadrats de les correlacions:
+
+      \[ 0{,}8^2+0{,}3^2=0{,}64+0{,}09=0{,}73. \]
+
+      110% suma les correlacions sense elevar-les, 55% en fa la mitjana, i 64% només considera la primera component.
+    referencia: |-
+      Components principals: càlcul i interpretació
+    revisio: revisada
+
+  - id: E27-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Criteri del k-means
+    enunciat: |-
+      Un k-means amb $K=2$ forma els grups $\{(1,1),(3,1)\}$ i $\{(8,8),(10,10)\}$. Quina és la suma de distàncies euclidianes al quadrat de cada punt al centre del seu grup?
+    opcions:
+      - |-
+        4.
+      - |-
+        4,83.
+      - |-
+        6.
+      - |-
+        12.
+    correcta: C
+    explicacio: |-
+      Els centres són $(2,1)$ i $(9,9)$. Al primer grup, cada punt és a distància al quadrat 1 (total 2); al segon, a distància al quadrat 2 (total 4). La suma és 6.
+
+      4,83 suma distàncies sense elevar-les al quadrat, 4 només compta bé el segon grup, i 12 en dobla el valor.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada
+
+  - id: E27-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Distància khi-quadrat entre perfils
+    enunciat: |-
+      En una anàlisi de correspondències, els perfils de joves i adults són $(0{,}1;\ 0{,}1;\ 0{,}8)$ i $(0{,}4;\ 0{,}3;\ 0{,}3)$, i les masses de les columnes, $(0{,}4;\ 0{,}2;\ 0{,}4)$. Quina és la distància khi-quadrat entre els dos perfils?
+    opcions:
+      - |-
+        0,62.
+      - |-
+        0,38.
+      - |-
+        1,05.
+      - |-
+        1,02.
+    correcta: D
+    explicacio: |-
+      Cada diferència al quadrat es divideix per la massa de la columna:
+
+      \[ d^2=\frac{0{,}3^2}{0{,}4}+\frac{0{,}2^2}{0{,}2}+\frac{0{,}5^2}{0{,}4}=1{,}05, \]
+
+      i $d=\sqrt{1{,}05}\approx1{,}02$.
+
+      1,05 és la distància al quadrat, 0,62 la distància euclidiana sense ponderar i 0,38 el seu quadrat.
+    referencia: |-
+      Correspondències i puntuacions
+    revisio: revisada
+
+  - id: E27-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dissemblança a partir d'una correlació negativa
+    enunciat: |-
+      Per agrupar variables es fa servir la dissemblança $1-|r|$. Dues preguntes tenen correlació $-0{,}9$. Quina dissemblança tenen, i com es tracten?
+    opcions:
+      - |-
+        1,9: com a molt diferents.
+      - |-
+        0,1: com a molt semblants o redundants.
+      - |-
+        0,9: com a moderadament diferents.
+      - |-
+        −0,9: com a oposades.
+    correcta: B
+    explicacio: |-
+      \[ 1-|{-0{,}9}|=0{,}1. \]
+
+      Amb el valor absolut, les dues preguntes es tracten com a redundants. Amb la correlació amb signe, $1-r=1{,}9$, es tractarien com a molt diferents. Una dissemblança no és negativa.
+    referencia: |-
+      Conglomerats jeràrquics, clàssics i per variables
+    revisio: revisada

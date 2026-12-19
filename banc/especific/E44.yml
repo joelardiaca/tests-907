@@ -26,10 +26,12 @@ preguntes:
         Restar el consum de capital fix.
     correcta: A
     explicacio: |-
-      Per passar de la suma dels VAB a preus bàsics al PIB a preus de mercat cal afegir els impostos sobre els productes i restar les subvencions sobre aquests:
+      Per passar de la suma dels VAB a preus bàsics al PIB a preus de mercat cal afegir els impostos sobre els productes ($T_P$) i restar les subvencions sobre aquests ($S_P$):
 
-      \[ PIB=\sum_j VAB_j+\text{Impostos sobre els productes} -\text{Subvencions sobre els productes}. \]
-    revisio: pendent
+      \[ PIB=\sum_j VAB_j+T_P-S_P. \]
+
+      Restar el consum de capital fix donaria una magnitud neta, no el PIB.
+    revisio: revisada
 
   - id: E44-002
     tipus: teorica
@@ -53,11 +55,11 @@ preguntes:
     correcta: C
     explicacio: |-
       L'augment d'existències forma part de la formació bruta de capital: és producció del període que encara no s'ha venut. La pensió és una transferència; la farina utilitzada per produir pa és consum intermedi, i la compra d'accions és una operació financera.
-    revisio: pendent
+    revisio: revisada
 
   - id: E44-003
     tipus: teorica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Volums encadenats
@@ -77,7 +79,7 @@ preguntes:
     correcta: D
     explicacio: |-
       Els volums encadenats actualitzen les ponderacions i enllacen les variacions obtingudes. Això evita mantenir estructures de preus antigues, però comporta que els components no siguin necessàriament additius. L'encadenament no elimina l'estacionalitat.
-    revisio: pendent
+    revisio: revisada
 
   - id: E44-004
     tipus: teorica
@@ -101,7 +103,7 @@ preguntes:
     correcta: B
     explicacio: |-
       Els sectors institucionals agrupen unitats segons la seva funció i comportament econòmic, i permeten analitzar rendes, estalvi i finançament. Les branques agrupen unitats productores segons l'activitat desenvolupada.
-    revisio: pendent
+    revisio: revisada
 
   - id: E44-005
     tipus: teorica
@@ -125,11 +127,11 @@ preguntes:
     correcta: C
     explicacio: |-
       La trimestralització estima el perfil trimestral respectant les restriccions anuals. L'ajust estacional extreu patrons recurrents dins de l'any. Eliminar l'efecte dels preus és una operació diferent: la deflació.
-    revisio: pendent
+    revisio: revisada
 
   - id: E44-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Càlcul del PIB a preus de mercat
@@ -155,7 +157,7 @@ preguntes:
       Afegint els impostos nets sobre els productes:
 
       \[ PIB=280+35-5=310\text{ milions}. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E44-007
     tipus: practica
@@ -187,7 +189,7 @@ preguntes:
       \[ D=\frac{242}{220}\cdot100=110. \]
 
       El creixement nominal del 21% combina l'augment del volum i el dels preus.
-    revisio: pendent
+    revisio: revisada
 
   - id: E44-008
     tipus: practica
@@ -211,11 +213,11 @@ preguntes:
     correcta: B
     explicacio: |-
       El PIB s'atribueix al territori on es genera la producció. Si hi treballen moltes persones no residents, dividir aquesta producció entre la població resident pot donar un PIB per habitant elevat. Per estudiar els recursos de les llars residents és més adequada la seva renda disponible.
-    revisio: pendent
+    revisio: revisada
 
   - id: E44-009
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Repartiment trimestral
@@ -243,7 +245,7 @@ preguntes:
       \[ 120+200+280+200=800\text{ milions}. \]
 
       El repartiment 120, 200, 240 i 240 també suma 800, però no respecta els pesos del tercer i quart trimestre.
-    revisio: pendent
+    revisio: revisada
 
   - id: E44-010
     tipus: practica
@@ -273,4 +275,970 @@ preguntes:
       La taxa interanual compara amb el mateix trimestre de l'any anterior:
 
       \[ g_{\mathrm{interanual}} =\left(\frac{105}{100}-1\right)\cdot100 =5\%. \]
-    revisio: pendent
+    revisio: revisada
+
+  - id: E44-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      PIB brut
+    enunciat: |-
+      Per què el producte interior brut és «brut»?
+    opcions:
+      - |-
+        Perquè inclou els impostos sobre els productes.
+      - |-
+        Perquè inclou la producció de no residents.
+      - |-
+        Perquè no descompta els consums intermedis.
+      - |-
+        Perquè no descompta el consum de capital fix.
+    correcta: D
+    explicacio: |-
+      «Brut» vol dir que no descompta el consum de capital fix, és a dir, la depreciació dels actius productius. Els consums intermedis sí que es descompten (el PIB és valor afegit), i «interior» fa referència a les unitats residents.
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Valor afegit brut
+    enunciat: |-
+      Com es calcula el valor afegit brut d'una branca d'activitat?
+    opcions:
+      - |-
+        Vendes menys salaris pagats.
+      - |-
+        Producció menys consums intermedis.
+      - |-
+        Producció menys consum de capital fix.
+      - |-
+        Vendes més variació d'existències.
+    correcta: B
+    explicacio: |-
+      $VAB=\text{Producció}-\text{Consums intermedis}$. Descomptar el consum de capital fix donaria un valor net, i les vendes més la variació d'existències aproximen la producció, no el valor afegit.
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Marc normatiu del SEC 2010
+    enunciat: |-
+      Quina norma regula el Sistema europeu de comptes nacionals i regionals (SEC 2010)?
+    opcions:
+      - |-
+        El Reglament (UE) 549/2013.
+      - |-
+        El Reglament (UE) 2023/734.
+      - |-
+        El Reglament (CE) 223/2009.
+      - |-
+        La Directiva 2011/85/UE.
+    correcta: A
+    explicacio: |-
+      El SEC 2010 està regulat pel Reglament (UE) 549/2013, amb les seves modificacions, entre les quals el Reglament (UE) 2023/734, que és una modificació i no la norma principal. El Reglament (CE) 223/2009 regula les estadístiques europees en general.
+    referencia: |-
+      Sistema europeu de comptes
+    revisio: revisada
+
+  - id: E44-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Resta del món
+    enunciat: |-
+      Com tracta el SEC 2010 la resta del món?
+    opcions:
+      - |-
+        Com un sisè sector institucional resident.
+      - |-
+        Com una branca d'activitat més.
+      - |-
+        Com un compte de les relacions amb els no residents.
+      - |-
+        Com una part del sector de les administracions.
+    correcta: C
+    explicacio: |-
+      El compte de la resta del món recull les relacions amb els no residents; no és un sector resident més. Els sectors residents són cinc: societats no financeres, societats financeres, administracions públiques, llars i ISFLSL.
+    referencia: |-
+      Sistema europeu de comptes
+    revisio: revisada
+
+  - id: E44-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Meritació
+    enunciat: |-
+      Segons el principi de meritació del SEC, quan es registren les operacions?
+    opcions:
+      - |-
+        Quan es cobren o es paguen efectivament.
+      - |-
+        Quan es produeix l'esdeveniment econòmic.
+      - |-
+        Quan es formalitza el contracte per escrit.
+      - |-
+        Al tancament de l'exercici comptable.
+    correcta: B
+    explicacio: |-
+      Amb el criteri de meritació, les operacions es registren quan es produeix l'esdeveniment econòmic, no necessàriament quan es cobra o es paga.
+    referencia: |-
+      Sistema europeu de comptes
+    revisio: revisada
+
+  - id: E44-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Actius fixos
+    enunciat: |-
+      Una empresa compra una màquina que utilitzarà durant deu anys. Com es registra en els comptes nacionals?
+    opcions:
+      - |-
+        Com a formació bruta de capital fix.
+      - |-
+        Com a consum intermedi de l'any.
+      - |-
+        Com a consum final de l'empresa.
+      - |-
+        Com a variació d'existències.
+    correcta: A
+    explicacio: |-
+      Una màquina utilitzada durant diversos anys és un actiu fix: comprar-la és inversió (formació bruta de capital fix), no consum intermedi. Els consums intermedis són béns i serveis que s'utilitzen dins del procés productiu, com matèries primeres o electricitat.
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Remuneració dels assalariats
+    enunciat: |-
+      Què inclou la remuneració dels assalariats en l'òptica de les rendes?
+    opcions:
+      - |-
+        Només els salaris nets que cobren els treballadors.
+      - |-
+        Els salaris i la renda mixta dels autònoms.
+      - |-
+        Els salaris i les cotitzacions a càrrec de l'ocupador.
+      - |-
+        Els salaris i l'excedent brut d'explotació.
+    correcta: C
+    explicacio: |-
+      La remuneració dels assalariats inclou els salaris i les cotitzacions socials a càrrec de l'ocupador. La renda mixta i l'excedent brut d'explotació són components diferents de l'òptica de les rendes.
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Excedent brut d'explotació
+    enunciat: |-
+      Quina afirmació sobre l'excedent brut d'explotació és correcta?
+    opcions:
+      - |-
+        Equival al benefici comptable net de les empreses.
+      - |-
+        S'obté després de descomptar el consum de capital fix.
+      - |-
+        Inclou les cotitzacions socials dels ocupadors.
+      - |-
+        És renda abans de descomptar el consum de capital fix.
+    correcta: D
+    explicacio: |-
+      L'excedent brut d'explotació és la renda generada per la producció abans de descomptar el consum de capital fix. No equival al benefici comptable net, i les cotitzacions dels ocupadors formen part de la remuneració dels assalariats.
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Renda mixta
+    enunciat: |-
+      Què és la renda mixta en la comptabilitat nacional?
+    opcions:
+      - |-
+        La renda de societats amb capital públic i privat.
+      - |-
+        La renda per compte propi on no se separa treball i capital.
+      - |-
+        La suma de la remuneració d'assalariats i de l'excedent.
+      - |-
+        La renda de les llars procedent de lloguers i interessos.
+    correcta: B
+    explicacio: |-
+      La renda mixta és la renda de determinades activitats per compte propi en què no es pot separar clarament la remuneració del treball i la del capital.
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interpretació d'un índex
+    enunciat: |-
+      Un índex de volum del PIB val 120 (any de referència = 100). Què indica?
+    opcions:
+      - |-
+        Que el PIB ha crescut un 20% durant l'últim any.
+      - |-
+        Que el PIB és de 120 milions d'euros.
+      - |-
+        Que el PIB és un 20% superior al de l'any de referència.
+      - |-
+        Que els preus són un 20% superiors als de referència.
+    correcta: C
+    explicacio: |-
+      Un índex de 120 significa que el nivell és un 20% superior al del període de referència. No implica que el creixement de l'últim any sigui del 20%, no és un nivell en euros, i com que és de volum no mesura preus.
+    referencia: |-
+      Nivells, volum, preus corrents i deflactors
+    revisio: revisada
+
+  - id: E44-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Preus corrents i volum
+    enunciat: |-
+      Per estudiar el pes monetari d'un sector en l'economia d'un any concret, quines dades s'utilitzen habitualment?
+    opcions:
+      - |-
+        Valors a preus corrents.
+      - |-
+        Volums encadenats.
+      - |-
+        Taxes de variació en volum.
+      - |-
+        Deflactors implícits.
+    correcta: A
+    explicacio: |-
+      Per estudiar el pes monetari d'un sector en un any s'utilitzen habitualment valors a preus corrents. Les taxes en volum serveixen per estudiar el creixement, i els volums encadenats no són additius.
+    referencia: |-
+      Nivells, volum, preus corrents i deflactors
+    revisio: revisada
+
+  - id: E44-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Renda nacional bruta
+    enunciat: |-
+      Com es passa del PIB a la renda nacional bruta?
+    opcions:
+      - |-
+        Restant-hi el consum de capital fix de l'economia.
+      - |-
+        Afegint-hi el saldo de transferències corrents amb l'exterior.
+      - |-
+        Restant-hi els impostos nets sobre la producció.
+      - |-
+        Afegint-hi el saldo de rendes primàries amb l'exterior.
+    correcta: D
+    explicacio: |-
+      $RNB=PIB+\text{saldo de rendes primàries amb l'exterior}$. Restar el consum de capital fix donaria una magnitud neta, i les transferències corrents (renda secundària) no entren en la renda nacional bruta.
+    referencia: |-
+      Sistema europeu de comptes
+    revisio: revisada
+
+  - id: E44-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Producció no de mercat
+    enunciat: |-
+      Com valora el SEC la producció dels serveis públics no de mercat?
+    opcions:
+      - |-
+        No la valora, perquè no es ven al mercat.
+      - |-
+        Principalment pels seus costos de producció.
+      - |-
+        Pels impostos que els financen.
+      - |-
+        Pel preu de serveis privats equivalents.
+    correcta: B
+    explicacio: |-
+      El SEC inclou també la producció sense venda directa al mercat. Els serveis públics no de mercat es valoren principalment pels costos; a més, s'imputa el servei d'habitatge dels propietaris que viuen al seu propi habitatge.
+    referencia: |-
+      Sistema europeu de comptes
+    revisio: revisada
+
+  - id: E44-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Impostos en les òptiques del PIB
+    enunciat: |-
+      Quina diferència hi ha entre els impostos que intervenen en les òptiques de l'oferta i de les rendes?
+    opcions:
+      - |-
+        Cap: totes dues usen els impostos sobre els productes.
+      - |-
+        L'oferta usa els de la producció i les importacions; les rendes, els dels productes.
+      - |-
+        L'oferta usa els dels productes; les rendes, els de la producció i les importacions.
+      - |-
+        Les rendes no inclouen impostos, perquè només recullen remuneracions.
+    correcta: C
+    explicacio: |-
+      L'òptica de l'oferta afegeix als VAB a preus bàsics els impostos sobre els productes (menys subvencions). L'òptica de les rendes utilitza el conjunt més ampli d'impostos sobre la producció i les importacions (menys subvencions).
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Any de referència
+    enunciat: |-
+      En una sèrie de volums encadenats amb any de referència 2021, què representa aquest any?
+    opcions:
+      - |-
+        Fixa l'escala de presentació de la sèrie.
+      - |-
+        Totes les variacions es calculen amb preus del 2021.
+      - |-
+        És l'any en què es va adoptar el SEC 2010.
+      - |-
+        És l'any amb els preus més estables de la sèrie.
+    correcta: A
+    explicacio: |-
+      L'any de referència fixa l'escala de presentació. Les variacions es calculen amb estructures de preus recents (generalment de l'any anterior) i després s'enllacen; no es mantenen els preus de l'any de referència.
+    referencia: |-
+      Nivells, volum, preus corrents i deflactors
+    revisio: revisada
+
+  - id: E44-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Revisions dels comptes
+    enunciat: |-
+      Idescat revisa una sèrie de comptes per incorporar noves fonts i canviar l'any de referència. Què implica aquesta revisió?
+    opcions:
+      - |-
+        Que s'adopta un sistema de comptes diferent del SEC 2010.
+      - |-
+        Que les dades deixen de ser comparables amb les europees.
+      - |-
+        Que cal aprovar abans un nou reglament europeu de comptes.
+      - |-
+        No implica necessàriament un canvi de sistema comptable.
+    correcta: D
+    explicacio: |-
+      Una revisió de fonts, mètodes o any de referència no implica necessàriament un canvi de sistema comptable: el SEC 2010 continua sent el marc comú que permet comparar economies.
+    referencia: |-
+      Sistema europeu de comptes
+    revisio: revisada
+
+  - id: E44-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Saldo exterior regional
+    enunciat: |-
+      En la comptabilitat trimestral de Catalunya, què inclou el saldo exterior?
+    opcions:
+      - |-
+        Només el comerç de béns amb l'estranger.
+      - |-
+        Els intercanvis amb l'estranger i amb la resta de l'Estat.
+      - |-
+        Només els intercanvis amb la resta de la Unió Europea.
+      - |-
+        Els intercanvis de béns amb l'estranger, sense serveis.
+    correcta: B
+    explicacio: |-
+      En una economia regional, el saldo exterior inclou els intercanvis amb l'estranger i amb la resta de l'Estat; no es limita al comerç internacional.
+    referencia: |-
+      Comptabilitat catalana anual, trimestral i territorial
+    revisio: revisada
+
+  - id: E44-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mètodes Chow–Lin
+    enunciat: |-
+      Quina afirmació sobre els mètodes de trimestralització de la família Chow–Lin és correcta?
+    opcions:
+      - |-
+        Reparteixen el total anual a parts iguals entre els trimestres.
+      - |-
+        Només es poden aplicar quan ja es coneix la dada anual.
+      - |-
+        Relacionen la dada anual amb indicadors i respecten el total.
+      - |-
+        Eliminen l'estacionalitat i els efectes de calendari.
+    correcta: C
+    explicacio: |-
+      Els mètodes Chow–Lin relacionen la variable anual amb indicadors de freqüència superior i estimen els valors trimestrals amb restriccions de coherència temporal. Permeten extrapolar els trimestres recents sense dada anual, que es revisen quan arriba.
+    referencia: |-
+      Comptabilitat catalana anual, trimestral i territorial
+    revisio: revisada
+
+  - id: E44-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Taxes trimestrals
+    enunciat: |-
+      Quina afirmació sobre les taxes intertrimestral i interanual és correcta?
+    opcions:
+      - |-
+        La interanual pot reflectir el calendari i valors atípics de l'any anterior.
+      - |-
+        La intertrimestral s'ha de calcular amb dades originals, sense cap ajust.
+      - |-
+        La interanual elimina completament els efectes de calendari i les festes.
+      - |-
+        Totes dues comparen el trimestre actual amb el mateix de l'any anterior.
+    correcta: A
+    explicacio: |-
+      La interanual compara el mateix trimestre d'anys diferents, però encara pot estar afectada pel calendari i per valors excepcionals de l'any anterior. La intertrimestral es calcula habitualment amb dades ajustades d'estacionalitat i calendari i compara amb el trimestre anterior.
+    referencia: |-
+      Comptabilitat catalana anual, trimestral i territorial
+    revisio: revisada
+
+  - id: E44-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sèrie desestacionalitzada
+    enunciat: |-
+      Una sèrie del PIB trimestral està desestacionalitzada. Què se'n pot deduir sobre els preus?
+    opcions:
+      - |-
+        Que necessàriament està expressada en volum.
+      - |-
+        Que s'ha deflactat amb l'IPC del trimestre.
+      - |-
+        Que s'ha obtingut per trimestralització.
+      - |-
+        Res: pot continuar expressada a preus corrents.
+    correcta: D
+    explicacio: |-
+      L'ajust estacional extreu patrons recurrents i efectes de calendari; la deflació elimina l'efecte dels preus; la trimestralització distribueix magnituds anuals. Són operacions diferents: una sèrie desestacionalitzada pot continuar a preus corrents.
+    referencia: |-
+      Comptabilitat catalana anual, trimestral i territorial
+    revisio: revisada
+
+  - id: E44-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Cadena de valor
+    enunciat: |-
+      Una mina extreu mineral per 30 sense consums intermedis; una foneria el compra i ven acer per 70; una fàbrica compra l'acer i ven eines a les llars per 120. Sense impostos ni subvencions, quin és el PIB?
+    opcions:
+      - |-
+        220.
+      - |-
+        190.
+      - |-
+        120.
+      - |-
+        90.
+    correcta: C
+    explicacio: |-
+      Els valors afegits són 30, $70-30=40$ i $120-70=50$: el PIB és $30+40+50=120$, igual que el valor final. 220 suma totes les vendes i compta diverses vegades els inputs, i 90 oblida la mina.
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Deflactor implícit
+    enunciat: |-
+      El PIB a preus corrents és de 330 i el PIB en volum, expressat amb una referència coherent, de 300. Quin és el deflactor implícit?
+    opcions:
+      - |-
+        110.
+      - |-
+        $90{,}9$.
+      - |-
+        30.
+      - |-
+        10.
+    correcta: A
+    explicacio: |-
+      $D=330/300\cdot100=110$: un nivell de preus un 10% superior al de referència. $90{,}9$ inverteix el quocient, 30 és la diferència entre els valors, i 10 és només la variació percentual dels preus.
+    referencia: |-
+      Nivells, volum, preus corrents i deflactors
+    revisio: revisada
+
+  - id: E44-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Variació d'un índex
+    enunciat: |-
+      Un índex de volum passa de 125 a 130. Quina és la taxa de variació?
+    opcions:
+      - |-
+        5%.
+      - |-
+        30%.
+      - |-
+        $3{,}85\%$.
+      - |-
+        4%.
+    correcta: D
+    explicacio: |-
+      $(130/125-1)\cdot100=4\%$. 5 són punts d'índex, no percentatge; 30% és la diferència respecte de l'any de referència, i $3{,}85\%$ divideix pel valor final.
+    referencia: |-
+      Nivells, volum, preus corrents i deflactors
+    revisio: revisada
+
+  - id: E44-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      PIB per l'òptica de les rendes
+    enunciat: |-
+      Una economia té remuneració dels assalariats de 520, excedent brut d'explotació de 330, renda mixta bruta de 80, impostos sobre la producció i les importacions de 110 i subvencions de 40. Quin és el PIB?
+    opcions:
+      - |-
+        1.080.
+      - |-
+        1.000.
+      - |-
+        930.
+      - |-
+        920.
+    correcta: B
+    explicacio: |-
+      \[ PIB=520+330+80+110-40=1.000. \]
+
+      1.080 suma les subvencions en lloc de restar-les, 930 omet els impostos nets, i 920 omet la renda mixta.
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      PIB per la demanda amb existències
+    enunciat: |-
+      Consum final de les llars i ISFLSL, 640; consum de les administracions, 210; formació bruta de capital fix, 190; variació d'existències, $-10$; exportacions, 450; importacions, 430. Quin és el PIB?
+    opcions:
+      - |-
+        1.050.
+      - |-
+        1.060.
+      - |-
+        1.070.
+      - |-
+        1.910.
+    correcta: A
+    explicacio: |-
+      La formació bruta de capital és $190-10=180$, i $PIB=640+210+180+450-430=1.050$. 1.060 omet la variació d'existències, 1.070 la suma amb signe positiu, i 1.910 suma les importacions.
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Volum amb preus de l'any anterior
+    enunciat: |-
+      Una economia produeix dos béns. L'any 0: A, 100 unitats a 2 €; B, 50 unitats a 4 €. L'any 1: A, 110 unitats a 2,20 €; B, 50 unitats a 5 €. Quin és el creixement en volum valorat als preus de l'any 0?
+    opcions:
+      - |-
+        23%.
+      - |-
+        10%.
+      - |-
+        5%.
+      - |-
+        $17{,}1\%$.
+    correcta: C
+    explicacio: |-
+      Any 0: $200+200=400$. Any 1 a preus de l'any 0: $110\cdot2+50\cdot4=420$. Creixement en volum: $420/400-1=5\%$. 23% és el creixement nominal ($492/400$), 10% només mira el bé A, i $17{,}1\%$ és la variació del deflactor ($492/420$).
+    referencia: |-
+      Nivells, volum, preus corrents i deflactors
+    revisio: revisada
+
+  - id: E44-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Càlcul de la RNB
+    enunciat: |-
+      Una economia té un PIB de 1.000. Rep de l'exterior 40 en rendes primàries i en paga 70. A més, té un saldo de transferències corrents amb l'exterior de $+10$. Quina és la renda nacional bruta?
+    opcions:
+      - |-
+        1.030.
+      - |-
+        980.
+      - |-
+        1.110.
+      - |-
+        970.
+    correcta: D
+    explicacio: |-
+      $RNB=1.000+40-70=970$. Les transferències corrents (renda secundària) no entren en la RNB: 980 les afegeix. 1.030 inverteix el signe del saldo, i 1.110 suma tots els fluxos.
+    referencia: |-
+      Sistema europeu de comptes
+    revisio: revisada
+
+  - id: E44-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Repartiment trimestral
+    enunciat: |-
+      Un flux anual de 600 es distribueix amb pesos trimestrals del 22%, 24%, 26% i 28% suggerits per un indicador. Quins valors trimestrals s'obtenen?
+    opcions:
+      - |-
+        150, 150, 150 i 150.
+      - |-
+        132, 144, 156 i 168.
+      - |-
+        132, 144, 156 i 178.
+      - |-
+        122, 144, 166 i 168.
+    correcta: B
+    explicacio: |-
+      $600\cdot0{,}22=132$, $600\cdot0{,}24=144$, $600\cdot0{,}26=156$ i $600\cdot0{,}28=168$, que sumen 600. Dividir entre quatre imposaria una activitat idèntica; 132, 144, 156 i 178 no respecten el total, i 122, 144, 166 i 168 no respecten els pesos.
+    referencia: |-
+      Comptabilitat catalana anual, trimestral i territorial
+    revisio: revisada
+
+  - id: E44-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Variació del deflactor
+    enunciat: |-
+      L'any anterior el deflactor del PIB era 105. Aquest any, el PIB a preus corrents és de 1.296 i el PIB en volum, amb la mateixa referència, de 1.200. Quina és la variació del deflactor?
+    opcions:
+      - |-
+        $2{,}86\%$.
+      - |-
+        8%.
+      - |-
+        3%.
+      - |-
+        $2{,}78\%$.
+    correcta: A
+    explicacio: |-
+      El deflactor és $1.296/1.200\cdot100=108$, i la variació, $108/105-1\approx2{,}86\%$. 8% és la diferència respecte de la referència, 3 són punts, i $2{,}78\%$ divideix pel valor final.
+    referencia: |-
+      Nivells, volum, preus corrents i deflactors
+    revisio: revisada
+
+  - id: E44-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ajust estacional
+    enunciat: |-
+      Les vendes originals passen de 100 al tercer trimestre a 120 al quart. Els factors estacionals multiplicatius són 1,00 i 1,20. Quina és la variació intertrimestral de la sèrie desestacionalitzada?
+    opcions:
+      - |-
+        20%.
+      - |-
+        44%.
+      - |-
+        0%.
+      - |-
+        $-16{,}7\%$.
+    correcta: C
+    explicacio: |-
+      Les dades ajustades són $100/1{,}00=100$ i $120/1{,}20=100$: la pujada correspon al patró estacional habitual. 20% és la variació original, 44% multiplica pel factor en lloc de dividir, i $-16{,}7\%$ inverteix el quocient original.
+    referencia: |-
+      Comptabilitat catalana anual, trimestral i territorial
+    revisio: revisada
+
+  - id: E44-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Encadenament
+    enunciat: |-
+      El volum creix un 10% l'any 1 (a preus de l'any 0) i cau un 5% l'any 2 (a preus de l'any 1). Amb l'any 0 = 100, quin és l'índex de volum encadenat de l'any 2?
+    opcions:
+      - |-
+        105.
+      - |-
+        95.
+      - |-
+        110.
+      - |-
+        $104{,}5$.
+    correcta: D
+    explicacio: |-
+      Les variacions s'enllacen multiplicant: $100\cdot1{,}10\cdot0{,}95=104{,}5$. 105 suma les taxes, 95 només aplica la segona variació i 110 només la primera.
+    referencia: |-
+      Nivells, volum, preus corrents i deflactors
+    revisio: revisada
+
+  - id: E44-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Preus bàsics i PIB
+    enunciat: |-
+      Del blat al pa, a preus bàsics: l'agricultor produeix blat per 20, el moliner ven farina per 35 i el forner ven pa per 60. El pa té un impost sobre el producte de 6 i el blat rep una subvenció sobre el producte de 2. Quin és el PIB a preus de mercat?
+    opcions:
+      - |-
+        60.
+      - |-
+        64.
+      - |-
+        66.
+      - |-
+        121.
+    correcta: B
+    explicacio: |-
+      La suma dels VAB a preus bàsics és $20+15+25=60$, i $PIB=60+6-2=64$. 60 no fa l'ajust, 66 no resta la subvenció, i 121 suma totes les vendes i l'impost.
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Excedent brut d'explotació residual
+    enunciat: |-
+      La suma dels VAB a preus bàsics és 900, amb impostos sobre els productes de 110 i subvencions sobre els productes de 10. Per rendes: remuneració dels assalariats, 480; renda mixta, 70; impostos sobre la producció i les importacions, 130; subvencions, 20. Quin és l'excedent brut d'explotació?
+    opcions:
+      - |-
+        340.
+      - |-
+        350.
+      - |-
+        320.
+      - |-
+        300.
+    correcta: A
+    explicacio: |-
+      El PIB per l'oferta és $900+110-10=1.000$, i per rendes:
+
+      \[ EBE=1.000-480-70-130+20=340. \]
+
+      350 usa els impostos i subvencions sobre els productes (de l'òptica de l'oferta), 320 oblida les subvencions, i 300 les resta en lloc de sumar-les.
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Distribució territorial del VAB
+    enunciat: |-
+      Una empresa amb seu social al municipi B, on no hi ha activitat productiva, genera un VAB de 800 en dos establiments: a A (300 ocupats) i a C (100 ocupats). Si el VAB es distribueix segons l'ocupació dels establiments, quina atribució territorial s'obté?
+    opcions:
+      - |-
+        B 800, per la seu social.
+      - |-
+        A 400 i C 400.
+      - |-
+        A 600, C 200 i B 0.
+      - |-
+        A 600, B 200 i C 0.
+    correcta: C
+    explicacio: |-
+      La producció s'atribueix al lloc on es genera, no a la seu social: A rep $800\cdot300/400=600$, C $800\cdot100/400=200$ i B, 0. Repartir a parts iguals ignora l'indicador d'ocupació.
+    referencia: |-
+      Comptabilitat catalana anual, trimestral i territorial
+    revisio: revisada
+
+  - id: E44-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Deflactor en dos anys
+    enunciat: |-
+      L'any 0 (referència) el PIB és de 400. L'any 1 el PIB corrent és de 441 i el volum creix un 5%; l'any 2 el PIB corrent és de 485,1 i el volum creix un 4%. Quin és el deflactor implícit de l'any 2?
+    opcions:
+      - |-
+        $110{,}25$.
+      - |-
+        $121{,}28$.
+      - |-
+        $105{,}77$.
+      - |-
+        $111{,}06$.
+    correcta: D
+    explicacio: |-
+      El volum és $400\cdot1{,}05=420$ l'any 1 i $420\cdot1{,}04=436{,}8$ l'any 2. Deflactor: $485{,}1/436{,}8\cdot100\approx111{,}06$. $121{,}28$ és l'índex nominal, $105{,}77$ és la variació del deflactor de l'any 2 (no el nivell), i $110{,}25$ suposa que els preus tornen a pujar un 5%.
+    referencia: |-
+      Nivells, volum, preus corrents i deflactors
+    revisio: revisada
+
+  - id: E44-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Producció, existències i VAB
+    enunciat: |-
+      Una empresa ven productes per 500, les seves existències de productes acabats augmenten en 30 i els consums intermedis són de 260. Quin és el seu valor afegit brut?
+    opcions:
+      - |-
+        240.
+      - |-
+        270.
+      - |-
+        530.
+      - |-
+        210.
+    correcta: B
+    explicacio: |-
+      La producció inclou el que s'ha fabricat encara que no s'hagi venut: $500+30=530$. $VAB=530-260=270$. 240 ignora l'augment d'existències, 210 el resta, i 530 és la producció, no el valor afegit.
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Deflactor i IPC
+    enunciat: |-
+      El PIB nominal creix un 7%, el deflactor del PIB un 2% i l'IPC un 4%. Quin és el creixement exacte del PIB en volum?
+    opcions:
+      - |-
+        $2{,}88\%$.
+      - |-
+        3%.
+      - |-
+        $4{,}90\%$.
+      - |-
+        $9{,}14\%$.
+    correcta: C
+    explicacio: |-
+      Cal deflactar amb el deflactor del PIB, que cobreix la producció interior final: $1{,}07/1{,}02-1\approx4{,}90\%$. L'IPC no és intercanviable amb el deflactor: $2{,}88\%$ i 3% l'usen (exacte i aproximat), i $9{,}14\%$ multiplica els factors.
+    referencia: |-
+      Nivells, volum, preus corrents i deflactors
+    revisio: revisada
+
+  - id: E44-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Revisió de la trimestralització
+    enunciat: |-
+      Les estimacions trimestrals provisionals d'un any són 230, 250, 270 i 250 (suma 1.000). Arriba la dada anual, 1.040. Si la revisió reparteix la diferència proporcionalment al valor de cada trimestre, quin és el nou valor del tercer trimestre?
+    opcions:
+      - |-
+        $280{,}8$.
+      - |-
+        280.
+      - |-
+        310.
+      - |-
+        270.
+    correcta: A
+    explicacio: |-
+      Cada trimestre es multiplica per $1.040/1.000=1{,}04$: $270\cdot1{,}04=280{,}8$. 280 reparteix la diferència a parts iguals (10 per trimestre), 310 l'assigna tota al tercer trimestre, i 270 no revisa l'estimació.
+    referencia: |-
+      Comptabilitat catalana anual, trimestral i territorial
+    revisio: revisada
+
+  - id: E44-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      VAB per branques i PIB
+    enunciat: |-
+      Agricultura: producció 50, consums intermedis 20. Indústria: producció 400, consums intermedis 250. Serveis: producció 600, consums intermedis 280. Impostos sobre els productes, 60; subvencions sobre els productes, 10. Quins són el PIB i el pes de la indústria en el VAB total?
+    opcions:
+      - |-
+        550 i $27{,}3\%$.
+      - |-
+        500 i 30%.
+      - |-
+        1.050 i $38{,}1\%$.
+      - |-
+        550 i 30%.
+    correcta: D
+    explicacio: |-
+      Els VAB són 30, 150 i 320 (total 500), i $PIB=500+60-10=550$. El pes de la indústria en el VAB és $150/500=30\%$. $27{,}3\%$ divideix pel PIB, 500 és el VAB i no el PIB, i 1.050 i $38{,}1\%$ usen la producció.
+    referencia: |-
+      PIB per oferta, demanda i rendes
+    revisio: revisada
+
+  - id: E44-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Índex i creixement
+    enunciat: |-
+      Un índex de volum (2021 = 100) val 110 el 2023 i 115,5 el 2024. Quins són el creixement del 2024 i el creixement acumulat des del 2021?
+    opcions:
+      - |-
+        $15{,}5\%$ i 5%.
+      - |-
+        5% i $15{,}5\%$.
+      - |-
+        $5{,}5\%$ i $15{,}5\%$.
+      - |-
+        $4{,}76\%$ i $15{,}5\%$.
+    correcta: B
+    explicacio: |-
+      Creixement del 2024: $115{,}5/110-1=5\%$. Acumulat: l'índex és un $15{,}5\%$ superior a la referència. $5{,}5$ són punts d'índex, i $4{,}76\%$ divideix per l'any final.
+    referencia: |-
+      Nivells, volum, preus corrents i deflactors
+    revisio: revisada

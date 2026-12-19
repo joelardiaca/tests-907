@@ -7,7 +7,7 @@ titol: |-
 preguntes:
   - id: E19-001
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Estimador i estimació
@@ -27,7 +27,7 @@ preguntes:
     correcta: A
     explicacio: |-
       L'estimador és una funció de la mostra i, abans d'observar les dades, és una variable aleatòria. L'estimació és el valor que s'obté en aplicar aquesta funció a les dades observades. El paràmetre és la característica que es vol estimar.
-    revisio: pendent
+    revisio: revisada
 
   - id: E19-002
     tipus: teorica
@@ -53,7 +53,7 @@ preguntes:
       L'insesgament significa que l'esperança de l'estimador coincideix amb el paràmetre per a cada grandària mostral. La consistència significa que l'estimador convergeix en probabilitat al paràmetre quan $n$ creix.
 
       L'insesgament no garanteix que la dispersió disminueixi, i un estimador consistent pot tenir biaix en mostres finites.
-    revisio: pendent
+    revisio: revisada
 
   - id: E19-003
     tipus: teorica
@@ -79,7 +79,7 @@ preguntes:
       Un estadístic és suficient si la distribució de la mostra, condicionada al seu valor, no depèn del paràmetre. Dins del model, conserva tota la informació mostral sobre aquest paràmetre.
 
       La suficiència no implica, per si sola, insesgament ni variància mínima.
-    revisio: pendent
+    revisio: revisada
 
   - id: E19-004
     tipus: teorica
@@ -109,7 +109,7 @@ preguntes:
       on $C$ no depèn de $\beta$.
 
       Maximitzar-la respecte de $\beta$ equival a minimitzar la suma de residus quadràtics.
-    revisio: pendent
+    revisio: revisada
 
   - id: E19-005
     tipus: teorica
@@ -137,7 +137,7 @@ preguntes:
       \[ \sqrt n(\hat{\theta}_{MV}-\theta_0) \xrightarrow{d} N\left(0,I_1(\theta_0)^{-1}\right). \]
 
       Això no garanteix insesgament, normalitat exacta ni una variància exactament igual a l'invers de la informació en mostres finites.
-    revisio: pendent
+    revisio: revisada
 
   - id: E19-006
     tipus: practica
@@ -167,7 +167,7 @@ preguntes:
       \[ \operatorname{EQM}(A)=9+0^2=9, \qquad \operatorname{EQM}(B)=3+2^2=7. \]
 
       B té menor EQM: la seva menor variància compensa el biaix que introdueix.
-    revisio: pendent
+    revisio: revisada
 
   - id: E19-007
     tipus: practica
@@ -201,11 +201,11 @@ preguntes:
       \[ \hat{\lambda}=\frac14. \]
 
       El valor 4 estima l'esperança o l'escala, no la taxa.
-    revisio: pendent
+    revisio: revisada
 
   - id: E19-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Màxima versemblança en una mostra Bernoulli
@@ -233,7 +233,7 @@ preguntes:
       La màxima versemblança estima $p$ amb la proporció d'èxits:
 
       \[ \hat p_{MV}=\frac7{20}=0{,}35. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E19-009
     tipus: practica
@@ -267,11 +267,11 @@ preguntes:
       \[ \bar X\sim N\left(10,\frac{100}{25}\right)=N(10,4). \]
 
       La variància és 4 i l'error estàndard és $\sqrt4=2$.
-    revisio: pendent
+    revisio: revisada
 
   - id: E19-010
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Estimació bayesiana d'una proporció
@@ -301,4 +301,1098 @@ preguntes:
       \[ \hat p_B=\frac8{8+6}=\frac47. \]
 
       La proporció mostral és $3/5$, mentre que $7/12$ és el MAP d'aquesta posterior; són criteris diferents.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E19-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Paràmetre i estadístic
+    enunciat: |-
+      Una enquesta estima la taxa d'atur a partir d'una mostra de la població activa. Quina d'aquestes magnituds és un paràmetre?
+    opcions:
+      - |-
+        La taxa d'atur de tota la població activa en el període de referència.
+      - |-
+        La proporció de persones aturades dins de la mostra entrevistada.
+      - |-
+        L'error estàndard de la taxa, calculat amb les dades de la mostra.
+      - |-
+        El nombre de persones aturades que hi ha a la mostra.
+    correcta: A
+    explicacio: |-
+      Un paràmetre és una característica de la població, en aquest cas la taxa d'atur de tota la població activa. És desconegut i és el que es vol estimar.
+
+      La proporció i el nombre d'aturats de la mostra, i l'error estàndard calculat amb les dades, són estadístics: funcions de la mostra que no depenen de paràmetres desconeguts.
+    referencia: |-
+      Mostres, paràmetres, estadístics i distribucions mostrals
+    revisio: revisada
+
+  - id: E19-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Error estàndard
+    enunciat: |-
+      Què és l'error estàndard d'un estimador?
+    opcions:
+      - |-
+        La diferència entre l'esperança de l'estimador i el paràmetre.
+      - |-
+        La desviació estàndard de les observacions de la mostra.
+      - |-
+        La desviació estàndard de la distribució mostral de l'estimador.
+      - |-
+        L'error que es comet en una mostra concreta, $\hat\theta-\theta$.
+    correcta: C
+    explicacio: |-
+      L'error estàndard és la desviació estàndard de la distribució mostral de l'estimador: mesura com variaria entre mostres. Per a la mitjana d'una mostra i.i.d., és $\sigma/\sqrt n$.
+
+      La diferència entre l'esperança i el paràmetre és el biaix. La desviació de les observacions mesura la dispersió de les dades, no la de l'estimador. I l'error d'una mostra concreta és desconegut, perquè $\theta$ ho és.
+    referencia: |-
+      Mostres, paràmetres, estadístics i distribucions mostrals
+    revisio: revisada
+
+  - id: E19-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Definició de biaix
+    enunciat: |-
+      Com es defineix el biaix d'un estimador $\hat\theta$ d'un paràmetre $\theta$?
+    opcions:
+      - |-
+        $\operatorname{Var}_\theta(\hat\theta)$.
+      - |-
+        $E_\theta(\hat\theta)-\theta$.
+      - |-
+        $E_\theta\bigl[(\hat\theta-\theta)^2\bigr]$.
+      - |-
+        $\hat\theta-\theta$, calculat amb la mostra observada.
+    correcta: B
+    explicacio: |-
+      \[ \operatorname{Biaix}_\theta(\hat\theta)=E_\theta(\hat\theta)-\theta. \]
+
+      L'estimador és no esbiaixat si el biaix és zero per a tots els valors del paràmetre. $E_\theta[(\hat\theta-\theta)^2]$ és l'error quadràtic mitjà, que suma la variància i el quadrat del biaix. El biaix es refereix a l'esperança, no a l'error d'una mostra concreta.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Robustesa davant de valors atípics
+    enunciat: |-
+      Una mostra d'ingressos conté uns quants valors extremadament alts. Quin estimador de la localització és més robust davant d'aquests valors?
+    opcions:
+      - |-
+        La mitjana aritmètica.
+      - |-
+        La mitjana dels quadrats dels valors.
+      - |-
+        La semisuma del valor mínim i el valor màxim.
+      - |-
+        La mediana.
+    correcta: D
+    explicacio: |-
+      La mediana depèn de l'ordre de les dades i no de la magnitud dels valors extrems: és robusta (punt de ruptura del 50%).
+
+      La mitjana és sensible a les observacions extremes, i la mitjana dels quadrats encara més. La semisuma del mínim i el màxim depèn directament del valor més extrem.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Mètodes i propietats dels estimadors
+    enunciat: |-
+      Quin d'aquests elements és un mètode per construir estimadors, i no una propietat per valorar-los?
+    opcions:
+      - |-
+        La consistència.
+      - |-
+        La màxima versemblança.
+      - |-
+        L'eficiència.
+      - |-
+        L'absència de biaix.
+    correcta: B
+    explicacio: |-
+      Els moments, els mínims quadrats i la màxima versemblança són mètodes per construir estimadors.
+
+      El biaix, l'eficiència i la consistència són propietats per valorar-los. Un estimador obtingut amb un mètode pot tenir o no aquestes propietats; per exemple, la màxima versemblança no garanteix l'absència de biaix en mostres finites.
+    referencia: |-
+      Moments, mínims quadrats i màxima versemblança
+    revisio: revisada
+
+  - id: E19-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Què és un estadístic
+    enunciat: |-
+      En una mostra $X_1,\ldots,X_n$ d'una $N(\mu,\sigma^2)$, amb $\mu$ i $\sigma$ desconeguts, quina d'aquestes expressions és un estadístic?
+    opcions:
+      - |-
+        $\dfrac{\bar X-\mu}{\sigma/\sqrt n}$.
+      - |-
+        $\sum_{i=1}^n(X_i-\mu)^2$.
+      - |-
+        $\sum_{i=1}^n(X_i-\bar X)^2$.
+      - |-
+        $\bar X/\sigma$.
+    correcta: C
+    explicacio: |-
+      Un estadístic és una funció de la mostra que no depèn de paràmetres desconeguts. $\sum_i(X_i-\bar X)^2$ només fa servir les dades.
+
+      Les altres tres expressions contenen $\mu$ o $\sigma$ i no es poden calcular amb la mostra. La primera és una quantitat pivotal, útil per construir intervals, però no és un estadístic.
+    referencia: |-
+      Mostres, paràmetres, estadístics i distribucions mostrals
+    revisio: revisada
+
+  - id: E19-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mostra i.i.d. i mostreig sense reemplaçament
+    enunciat: |-
+      Quina diferència hi ha entre una mostra aleatòria i.i.d. i una mostra aleatòria simple sense reemplaçament d'una població finita?
+    opcions:
+      - |-
+        En la mostra sense reemplaçament d'una població finita, les observacions no són independents.
+      - |-
+        En la mostra i.i.d., cada observació pot tenir una distribució diferent de les altres.
+      - |-
+        La mostra sense reemplaçament no és aleatòria, perquè no es poden repetir unitats.
+      - |-
+        Només en la mostra i.i.d. es poden calcular estadístics com la mitjana mostral.
+    correcta: A
+    explicacio: |-
+      En una mostra i.i.d., les variables són independents i tenen la mateixa distribució. En el mostreig aleatori simple sense reemplaçament d'una població finita, cada unitat extreta modifica la població que queda, de manera que les observacions no són independents.
+
+      Aquest mostreig continua sent aleatori, i la mitjana mostral es pot calcular igualment; el que canvien són fórmules com la de la seva variància.
+    referencia: |-
+      Mostres, paràmetres, estadístics i distribucions mostrals
+    revisio: revisada
+
+  - id: E19-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Eficiència
+    enunciat: |-
+      Segons el criteri d'eficiència, com es comparen dos estimadors no esbiaixats del mateix paràmetre?
+    opcions:
+      - |-
+        És més eficient el que té el biaix més petit.
+      - |-
+        És més eficient el que és consistent.
+      - |-
+        És més eficient el que utilitza més observacions de la mostra.
+      - |-
+        És més eficient el que té menor variància.
+    correcta: D
+    explicacio: |-
+      Entre estimadors no esbiaixats del mateix paràmetre, el de menor variància és més eficient. La comparació depèn de la classe d'estimadors i del model.
+
+      Tots dos tenen biaix zero, de manera que el biaix no els distingeix. La consistència és una propietat asimptòtica diferent, i fer servir més observacions no garanteix menys variància.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Condició suficient de consistència
+    enunciat: |-
+      Quina condició és suficient perquè una successió d'estimadors $\hat\theta_n$ sigui consistent?
+    opcions:
+      - |-
+        Que $\hat\theta_n$ sigui no esbiaixat per a cada $n$.
+      - |-
+        Que el biaix i la variància de $\hat\theta_n$ tendeixin a zero quan $n$ creix.
+      - |-
+        Que la variància de $\hat\theta_n$ sigui finita i no depengui de $n$.
+      - |-
+        Que $\hat\theta_n$ sigui un estadístic suficient per a $\theta$.
+    correcta: B
+    explicacio: |-
+      Si el biaix i la variància tendeixen a zero, l'error quadràtic mitjà també hi tendeix, i això implica que $\hat\theta_n$ convergeix en probabilitat a $\theta$.
+
+      L'absència de biaix sola no basta: $X_1$ és no esbiaixat per a $\mu$, però no és consistent. Una variància que no disminueix tampoc no concentra l'estimador. La suficiència és una propietat diferent.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estadístic suficient en una mostra Bernoulli
+    enunciat: |-
+      En una mostra $X_1,\ldots,X_n$ de variables Bernoulli$(p)$ independents, quin estadístic és suficient per a $p$?
+    opcions:
+      - |-
+        $\sum_{i=1}^nX_i$, el nombre d'èxits de la mostra.
+      - |-
+        $X_1$, el resultat de la primera observació.
+      - |-
+        $X_n-X_1$, la diferència entre la darrera i la primera observació.
+      - |-
+        La posició del primer èxit dins de la mostra.
+    correcta: A
+    explicacio: |-
+      Amb $s=\sum_ix_i$, la probabilitat conjunta és
+
+      \[ f_p(\mathbf x)=p^s(1-p)^{n-s}, \]
+
+      que depèn de les dades només a través de $s$. Pel criteri de factorització, $\sum_iX_i$ és suficient: l'ordre en què apareixen els èxits no aporta informació sobre $p$.
+
+      Les altres opcions descarten informació (una o dues observacions) o es fixen en l'ordre, que és irrellevant.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Funció de versemblança
+    enunciat: |-
+      Quina afirmació sobre la funció de versemblança $L(\theta;\mathbf x)$ és correcta?
+    opcions:
+      - |-
+        Integra 1 sobre els valors de $\theta$, com qualsevol distribució de probabilitat.
+      - |-
+        És la probabilitat que el paràmetre valgui $\theta$ després d'observar les dades.
+      - |-
+        Només es pot definir per a variables discretes, perquè requereix probabilitats puntuals.
+      - |-
+        És la probabilitat o la densitat conjunta de les dades, vista com a funció de $\theta$.
+    correcta: D
+    explicacio: |-
+      La versemblança és la probabilitat conjunta (en models discrets) o la densitat conjunta (en models continus) de les dades observades, considerada com a funció del paràmetre.
+
+      No és una distribució de probabilitat sobre $\theta$: en general no integra 1 sobre $\theta$ i no dona la probabilitat de cap valor del paràmetre. Aquest paper el fa la distribució posterior en l'enfocament bayesià.
+    referencia: |-
+      Moments, mínims quadrats i màxima versemblança
+    revisio: revisada
+
+  - id: E19-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Log-versemblança
+    enunciat: |-
+      Per què sovint es maximitza la log-versemblança $\ell(\theta)$ en lloc de la versemblança $L(\theta)$?
+    opcions:
+      - |-
+        Perquè dona un estimador diferent, però sempre no esbiaixat.
+      - |-
+        Perquè la versemblança pot prendre valors negatius.
+      - |-
+        Perquè el logaritme és creixent: el màxim és el mateix i el producte esdevé una suma.
+      - |-
+        Perquè la log-versemblança és una distribució de probabilitat sobre $\theta$.
+    correcta: C
+    explicacio: |-
+      En una mostra i.i.d.,
+
+      \[ \ell(\theta)=\log L(\theta)=\sum_{i=1}^n\log f_\theta(x_i). \]
+
+      Com que el logaritme és estrictament creixent, el màxim s'assoleix en el mateix punt, i derivar una suma és més senzill que derivar un producte.
+
+      L'estimador és el mateix, i la màxima versemblança no garanteix l'absència de biaix. La versemblança no és mai negativa, i cap de les dues és una distribució sobre $\theta$.
+    referencia: |-
+      Moments, mínims quadrats i màxima versemblança
+    revisio: revisada
+
+  - id: E19-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estimador bayesià i funció de pèrdua
+    enunciat: |-
+      En estimació bayesiana amb pèrdua quadràtica, quin és l'estimador bayesià del paràmetre?
+    opcions:
+      - |-
+        La mitjana de la distribució posterior.
+      - |-
+        La mediana de la distribució posterior.
+      - |-
+        La moda de la distribució posterior (MAP).
+      - |-
+        El màxim de la funció de versemblança.
+    correcta: A
+    explicacio: |-
+      L'estimador bayesià minimitza la pèrdua esperada posterior. Amb pèrdua quadràtica és la mitjana posterior; amb pèrdua absoluta, una mediana posterior.
+
+      El MAP és el màxim de la densitat posterior i pot diferir de tots dos. El màxim de la versemblança és l'estimador de màxima versemblança, que no utilitza la distribució inicial.
+    referencia: |-
+      Asimptòtica i estimació bayesiana
+    revisio: revisada
+
+  - id: E19-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cota de Cramér-Rao
+    enunciat: |-
+      Sota les condicions de regularitat habituals i per a una mostra i.i.d., quina afirmació sobre la cota de Cramér-Rao és correcta?
+    opcions:
+      - |-
+        És una cota superior de la variància dels estimadors no esbiaixats, que disminueix quan augmenta la informació.
+      - |-
+        És una cota inferior de la variància dels estimadors no esbiaixats, que disminueix quan augmenta la informació.
+      - |-
+        És una cota inferior de la variància dels estimadors no esbiaixats, que augmenta quan augmenta la informació.
+      - |-
+        És una cota inferior de la variància de qualsevol estimador, esbiaixat o no, amb la mateixa expressió.
+    correcta: B
+    explicacio: |-
+      Per als estimadors no esbiaixats d'un paràmetre escalar,
+
+      \[ \operatorname{Var}_\theta(\hat\theta)\geq\frac{1}{nI_1(\theta)}. \]
+
+      És una cota inferior: cap estimador no esbiaixat no té menys variància. Com que la informació de Fisher és al denominador, més informació implica una cota menor. Per a estimadors esbiaixats, l'expressió canvia.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Insesgament i consistència, amb exemples
+    enunciat: |-
+      En una mostra i.i.d. amb mitjana $\mu$ i variància finita positiva, quina afirmació sobre els estimadors $X_1$ i $\bar X_n+1/n$ de $\mu$ és correcta?
+    opcions:
+      - |-
+        $X_1$ és no esbiaixat i consistent; $\bar X_n+1/n$ és esbiaixat i no consistent.
+      - |-
+        $X_1$ és esbiaixat però consistent; $\bar X_n+1/n$ és no esbiaixat però no consistent.
+      - |-
+        Tots dos són consistents, perquè $n$ creix; només $X_1$ és no esbiaixat.
+      - |-
+        $X_1$ és no esbiaixat però no consistent; $\bar X_n+1/n$ és esbiaixat però consistent.
+    correcta: D
+    explicacio: |-
+      $E(X_1)=\mu$, però $X_1$ fa servir una sola observació encara que $n$ creixi: la seva variància no disminueix i no és consistent.
+
+      $\bar X_n+1/n$ té biaix $1/n$ per a cada $n$, però el biaix i la variància $\sigma^2/n$ tendeixen a zero, de manera que és consistent. Cap de les dues propietats implica l'altra.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Teorema de Rao-Blackwell
+    enunciat: |-
+      Què estableix el teorema de Rao-Blackwell?
+    opcions:
+      - |-
+        Que qualsevol estimador esbiaixat passa a ser no esbiaixat si es condiciona a un estadístic suficient.
+      - |-
+        Que condicionar un estimador a un estadístic suficient en redueix el biaix, però n'augmenta la variància.
+      - |-
+        Que condicionar un no esbiaixat a un estadístic suficient dona un no esbiaixat amb variància igual o menor.
+      - |-
+        Que condicionar un no esbiaixat a un estadístic suficient dona sempre un estimador que assoleix Cramér-Rao.
+    correcta: C
+    explicacio: |-
+      Rao-Blackwell relaciona suficiència i eficiència: si $\hat\theta$ és no esbiaixat i $T$ és suficient, $E(\hat\theta\mid T)$ continua sent no esbiaixat i té variància igual o menor. Per això els bons estimadors es busquen entre les funcions dels estadístics suficients.
+
+      El teorema no elimina el biaix d'un estimador esbiaixat, no augmenta la variància i no garanteix assolir la cota de Cramér-Rao.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Punt de ruptura
+    enunciat: |-
+      Quina afirmació sobre el punt de ruptura d'un estimador és correcta?
+    opcions:
+      - |-
+        El de la mitjana és 0 i el de la mediana, del 50%; una mitjana retallada en té un d'intermedi.
+      - |-
+        El de la mediana és 0 i el de la mitjana, del 50%; una mitjana retallada en té un d'intermedi.
+      - |-
+        El de la mitjana i el de la mediana són tots dos del 50% quan la mostra és prou gran.
+      - |-
+        El de la MAD és 0, perquè es calcula amb desviacions absolutes respecte de la mediana.
+    correcta: A
+    explicacio: |-
+      El punt de ruptura és la proporció d'observacions que es poden alterar arbitràriament sense que l'estimador prengui valors arbitràriament grans.
+
+      Per a la mitjana és 0: un sol valor extrem la pot desplaçar tant com es vulgui, sigui quina sigui $n$. Per a la mediana és del 50%. La mitjana retallada elimina una proporció fixa d'extrems i queda entre totes dues. La MAD és una mesura robusta de dispersió, precisament perquè es basa en medianes.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Límits de la màxima versemblança
+    enunciat: |-
+      Quina afirmació sobre els estimadors de màxima versemblança és correcta?
+    opcions:
+      - |-
+        Són no esbiaixats en qualsevol mostra finita, perquè maximitzen la versemblança.
+      - |-
+        En una $U(0,\theta)$ el suport depèn de $\theta$, i els resultats asimptòtics habituals no s'hi apliquen automàticament.
+      - |-
+        La seva variància exacta és $1/[nI_1(\theta)]$ per a qualsevol grandària mostral.
+      - |-
+        Si el màxim és a la frontera de l'espai paramètric, l'aproximació normal es manté igualment.
+    correcta: B
+    explicacio: |-
+      La consistència i la normalitat asimptòtica de la màxima versemblança requereixen condicions de regularitat. No s'apliquen automàticament quan el suport depèn del paràmetre, com en la $U(0,\theta)$, ni quan el paràmetre és a la frontera.
+
+      La màxima versemblança no garanteix l'absència de biaix en mostres finites, i $1/[nI_1(\theta)]$ és la variància de referència de l'aproximació, no necessàriament la variància exacta.
+    referencia: |-
+      Asimptòtica i estimació bayesiana
+    revisio: revisada
+
+  - id: E19-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estimador de la variància pel mètode dels moments
+    enunciat: |-
+      Per a una població normal, el mètode dels moments estima la variància amb
+
+      \[ \hat\sigma^2=\frac1n\sum_{i=1}^n(X_i-\bar X)^2. \]
+
+      Quina afirmació és correcta?
+    opcions:
+      - |-
+        És no esbiaixat, i l'estimador amb divisor $n-1$ és el que té biaix.
+      - |-
+        És esbiaixat i no és consistent, perquè el biaix no desapareix quan $n$ creix.
+      - |-
+        És esbiaixat, encara que consistent; amb divisor $n-1$ s'obté l'estimador no esbiaixat.
+      - |-
+        És no esbiaixat però no consistent, perquè divideix per $n$ en lloc de $n-1$.
+    correcta: C
+    explicacio: |-
+      \[ E(\hat\sigma^2)=\frac{n-1}{n}\sigma^2, \]
+
+      de manera que té biaix $-\sigma^2/n$. Aquest biaix i la variància tendeixen a zero quan $n$ creix: és consistent. Dividir per $n-1$ en lloc de $n$ dona $S^2$, que és no esbiaixat.
+    referencia: |-
+      Moments, mínims quadrats i màxima versemblança
+    revisio: revisada
+
+  - id: E19-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pes de la distribució inicial
+    enunciat: |-
+      Amb una distribució inicial Beta per a una proporció $p$ i dades d'assaigs Bernoulli, quina afirmació sobre la mitjana posterior és correcta?
+    opcions:
+      - |-
+        És la proporció mostral més un biaix fix que depèn només de la distribució inicial.
+      - |-
+        No depèn de la distribució inicial, sigui quina sigui la grandària mostral.
+      - |-
+        Coincideix sempre amb el MAP, perquè la posterior Beta és simètrica.
+      - |-
+        Amb la mateixa proporció observada, s'acosta més a la proporció mostral com més gran és $n$.
+    correcta: D
+    explicacio: |-
+      Amb una inicial $\operatorname{Beta}(\alpha,\beta)$ i $s$ èxits en $n$ assaigs, la mitjana posterior és
+
+      \[ \hat p_B=\frac{\alpha+s}{\alpha+\beta+n}, \]
+
+      una mitjana ponderada de la mitjana inicial i de $s/n$, amb un pes $n/(\alpha+\beta+n)$ per a les dades. Aquest pes augmenta amb $n$.
+
+      Per això no és un biaix fix: depèn de la distribució inicial i de la informació mostral. La distribució inicial sempre hi intervé, i una Beta en general no és simètrica, de manera que el MAP pot ser diferent de la mitjana.
+    referencia: |-
+      Asimptòtica i estimació bayesiana
+    revisio: revisada
+
+  - id: E19-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Error estàndard de la mitjana
+    enunciat: |-
+      Una variable té desviació estàndard 12. Quin és l'error estàndard de la mitjana d'una mostra aleatòria i.i.d. de 36 observacions?
+    opcions:
+      - |-
+        12.
+      - |-
+        2.
+      - |-
+        0,33.
+      - |-
+        4.
+    correcta: B
+    explicacio: |-
+      \[ \frac{\sigma}{\sqrt n}=\frac{12}{\sqrt{36}}=\frac{12}{6}=2. \]
+
+      12 és la desviació estàndard de les observacions, no la de la mitjana. $0{,}33$ divideix per $n$ en lloc de $\sqrt n$, i 4 és $\sigma^2/n=144/36$, la variància de la mitjana.
+    referencia: |-
+      Mostres, paràmetres, estadístics i distribucions mostrals
+    revisio: revisada
+
+  - id: E19-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Mitjana i mediana amb un valor atípic
+    enunciat: |-
+      Els temps de resposta d'una mostra, en minuts, són 12, 14, 15, 17, 18 i 120. Quines són la mitjana i la mediana?
+    opcions:
+      - |-
+        Mitjana 16 i mediana 32,67.
+      - |-
+        Mitjana 32,67 i mediana 15.
+      - |-
+        Mitjana 15,2 i mediana 16.
+      - |-
+        Mitjana 32,67 i mediana 16.
+    correcta: D
+    explicacio: |-
+      La mitjana és $196/6\approx32{,}67$. Amb sis valors, la mediana és la mitjana dels dos centrals: $(15+17)/2=16$.
+
+      El valor 120 desplaça molt la mitjana, però gairebé no afecta la mediana. 15 és només el tercer valor, i $15{,}2$ és la mitjana sense el 120.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Error quadràtic mitjà
+    enunciat: |-
+      Un estimador té biaix $-3$ i variància 7. Quin és el seu error quadràtic mitjà?
+    opcions:
+      - |-
+        16.
+      - |-
+        4.
+      - |-
+        10.
+      - |-
+        58.
+    correcta: A
+    explicacio: |-
+      \[ \operatorname{EQM}=\operatorname{Var}+\operatorname{Biaix}^2=7+(-3)^2=16. \]
+
+      El biaix entra al quadrat, de manera que el signe no importa. 4 i 10 sumen o resten el biaix sense elevar-lo al quadrat, i 58 eleva també la variància al quadrat.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mètode dels moments amb dos paràmetres
+    enunciat: |-
+      En una mostra d'una població normal, la mitjana dels valors és 10 i la mitjana dels quadrats, $\frac1n\sum_ix_i^2$, és 109. Quines estimacions s'obtenen pel mètode dels moments?
+    opcions:
+      - |-
+        $\hat\mu=10$ i $\hat\sigma^2=109$.
+      - |-
+        $\hat\mu=10$ i $\hat\sigma^2=99$.
+      - |-
+        $\hat\mu=10$ i $\hat\sigma^2=9$.
+      - |-
+        $\hat\mu=10$ i $\hat\sigma^2=3$.
+    correcta: C
+    explicacio: |-
+      S'igualen els dos primers moments teòrics amb els observats: $E(X)=\mu$ i $E(X^2)=\sigma^2+\mu^2$. Per tant,
+
+      \[ \hat\mu=10,\qquad \hat\sigma^2=109-10^2=9. \]
+
+      109 és el segon moment, no la variància; 99 resta la mitjana en lloc del seu quadrat, i 3 és la desviació estàndard estimada.
+    referencia: |-
+      Moments, mínims quadrats i màxima versemblança
+    revisio: revisada
+
+  - id: E19-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estimació no esbiaixada de la variància
+    enunciat: |-
+      Una mostra aleatòria pren els valors 2, 4, 6 i 8. Quina és l'estimació no esbiaixada de la variància poblacional?
+    opcions:
+      - |-
+        5.
+      - |-
+        6,67.
+      - |-
+        2,58.
+      - |-
+        20.
+    correcta: B
+    explicacio: |-
+      La mitjana és 5 i la suma de quadrats de les desviacions, $9+1+1+9=20$:
+
+      \[ S^2=\frac{20}{n-1}=\frac{20}{3}\approx6{,}67. \]
+
+      5 divideix per $n$ i és l'estimador esbiaixat. $2{,}58$ és la desviació estàndard $S$, i 20 és la suma de quadrats sense dividir.
+    referencia: |-
+      Moments, mínims quadrats i màxima versemblança
+    revisio: revisada
+
+  - id: E19-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Màxima versemblança en una Poisson
+    enunciat: |-
+      El nombre d'incidències diàries en cinc dies ha estat 2, 0, 3, 1 i 4. Si es modelitza amb una Poisson de paràmetre $\lambda$, quina és l'estimació de màxima versemblança de $\lambda$?
+    opcions:
+      - |-
+        2.
+      - |-
+        2,5.
+      - |-
+        10.
+      - |-
+        0,5.
+    correcta: A
+    explicacio: |-
+      La log-versemblança és, llevat d'una constant,
+
+      \[ \ell(\lambda)=-n\lambda+\Bigl(\sum_ix_i\Bigr)\log\lambda. \]
+
+      Igualant la derivada a zero, $\hat\lambda=\sum_ix_i/n=10/5=2$, la mitjana mostral.
+
+      $2{,}5$ és la variància mostral, 10 és la suma i $0{,}5$ és l'invers de la mitjana.
+    referencia: |-
+      Moments, mínims quadrats i màxima versemblança
+    revisio: revisada
+
+  - id: E19-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mitjana posterior amb inicial uniforme
+    enunciat: |-
+      La proporció $p$ de registres amb errors té una distribució inicial uniforme, $\operatorname{Beta}(1,1)$. En una revisió de 12 registres, 3 tenen errors. Quina és la mitjana posterior de $p$?
+    opcions:
+      - |-
+        $1/4$.
+      - |-
+        $4/13$.
+      - |-
+        $3/14$.
+      - |-
+        $2/7$.
+    correcta: D
+    explicacio: |-
+      La posterior és $\operatorname{Beta}(1+3,\,1+9)=\operatorname{Beta}(4,10)$, i la seva mitjana,
+
+      \[ \hat p_B=\frac{4}{4+10}=\frac27\approx0{,}286. \]
+
+      $1/4$ és la proporció mostral, que aquí coincideix amb el MAP. $4/13$ i $3/14$ apliquen malament la fórmula $(\alpha+s)/(\alpha+\beta+n)$.
+    referencia: |-
+      Asimptòtica i estimació bayesiana
+    revisio: revisada
+
+  - id: E19-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Error estàndard d'una proporció
+    enunciat: |-
+      En una mostra aleatòria de 400 persones, el 30% declara utilitzar un servei. Quin és l'error estàndard estimat de la proporció mostral?
+    opcions:
+      - |-
+        $0{,}0005$.
+      - |-
+        $0{,}0274$.
+      - |-
+        $0{,}0229$.
+      - |-
+        $0{,}0011$.
+    correcta: C
+    explicacio: |-
+      \[ \sqrt{\frac{\hat p(1-\hat p)}{n}}=\sqrt{\frac{0{,}3\cdot0{,}7}{400}}\approx0{,}0229. \]
+
+      $0{,}0005$ és la variància, sense l'arrel. $0{,}0274$ oblida el factor $1-\hat p$, i $0{,}0011$ divideix la desviació d'una observació per $n$ en lloc de $\sqrt n$.
+    referencia: |-
+      Mostres, paràmetres, estadístics i distribucions mostrals
+    revisio: revisada
+
+  - id: E19-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Grandària mostral i error estàndard
+    enunciat: |-
+      Amb una mostra de 100 observacions, l'error estàndard de la mitjana és 2. Quantes observacions calen, aproximadament, perquè sigui 1?
+    opcions:
+      - |-
+        400.
+      - |-
+        200.
+      - |-
+        141.
+      - |-
+        50.
+    correcta: A
+    explicacio: |-
+      L'error estàndard és $\sigma/\sqrt n$: és inversament proporcional a $\sqrt n$. Per reduir-lo a la meitat, $\sqrt n$ s'ha de doblar, és a dir, $n$ s'ha de multiplicar per 4.
+
+      200 suposaria proporcionalitat amb $1/n$; 141 multiplica $n$ per $\sqrt2$, i amb 50 observacions l'error estàndard augmentaria.
+    referencia: |-
+      Mostres, paràmetres, estadístics i distribucions mostrals
+    revisio: revisada
+
+  - id: E19-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Suficiència i versemblança
+    enunciat: |-
+      Dues mostres de 8 variables Bernoulli$(p)$ independents són $(1,1,0,1,0,0,1,0)$ i $(0,0,0,1,1,1,0,1)$. Què es pot dir de les seves funcions de versemblança?
+    opcions:
+      - |-
+        Són diferents, perquè els èxits apareixen en posicions diferents.
+      - |-
+        Són idèntiques, $p^4(1-p)^4$, perquè el nombre d'èxits és suficient per a $p$.
+      - |-
+        Només coincideixen si $p=0{,}5$, perquè llavors l'ordre no importa.
+      - |-
+        La primera afavoreix valors alts de $p$, perquè comença amb dos èxits.
+    correcta: B
+    explicacio: |-
+      Totes dues mostres tenen 4 èxits i 4 fracassos, de manera que
+
+      \[ L(p)=p^4(1-p)^4 \]
+
+      per a qualsevol $p$. El nombre d'èxits és suficient: un cop conegut, l'ordre de les observacions no aporta informació sobre $p$. Les dues mostres donen la mateixa estimació, $\hat p=0{,}5$, i la mateixa inferència.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mitjana retallada
+    enunciat: |-
+      Les dades d'una mostra, ordenades, són 3, 5, 6, 6, 7, 8, 8, 9, 10 i 48. Quina és la mitjana retallada al 10%, que elimina el 10% dels valors de cada extrem?
+    opcions:
+      - |-
+        11.
+      - |-
+        7,5.
+      - |-
+        7,375.
+      - |-
+        6,89.
+    correcta: C
+    explicacio: |-
+      Amb 10 valors, s'elimina un valor de cada extrem (el 3 i el 48) i es fa la mitjana dels vuit restants:
+
+      \[ \frac{5+6+6+7+8+8+9+10}{8}=\frac{59}{8}=7{,}375. \]
+
+      11 és la mitjana de totes les dades, $7{,}5$ és la mediana i $6{,}89$ només elimina el 48.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cota de Cramér-Rao en una mostra Bernoulli
+    enunciat: |-
+      En una mostra de 100 variables Bernoulli$(p)$ independents, la informació de Fisher d'una observació és $I_1(p)=1/[p(1-p)]$. Si $p=0{,}2$, quina és la cota de Cramér-Rao per a la variància dels estimadors no esbiaixats de $p$?
+    opcions:
+      - |-
+        $0{,}0400$.
+      - |-
+        $0{,}1600$.
+      - |-
+        $0{,}0020$.
+      - |-
+        $0{,}0016$.
+    correcta: D
+    explicacio: |-
+      \[ \frac{1}{nI_1(p)}=\frac{p(1-p)}{n}=\frac{0{,}2\cdot0{,}8}{100}=0{,}0016. \]
+
+      Coincideix amb la variància de la proporció mostral, que, per tant, assoleix la cota.
+
+      $0{,}04$ és l'arrel de la cota (un error estàndard), $0{,}16$ és la cota per a una sola observació i $0{,}002$ oblida el factor $1-p$.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Error estàndard asimptòtic de la màxima versemblança
+    enunciat: |-
+      En una mostra de 100 recomptes modelitzats amb una Poisson, l'estimació de màxima versemblança és $\hat\lambda=\bar x=4$. La informació de Fisher d'una observació és $I_1(\lambda)=1/\lambda$.
+
+      Quin és l'error estàndard aproximat de $\hat\lambda$?
+    opcions:
+      - |-
+        $0{,}20$.
+      - |-
+        $0{,}04$.
+      - |-
+        $0{,}05$.
+      - |-
+        $0{,}02$.
+    correcta: A
+    explicacio: |-
+      Per a $n$ gran, $\hat\lambda\approx N\bigl(\lambda,1/[nI_1(\lambda)]\bigr)$, amb variància aproximada
+
+      \[ \frac{1}{nI_1(\lambda)}=\frac{\lambda}{n}\approx\frac{4}{100}=0{,}04, \]
+
+      i error estàndard $\sqrt{0{,}04}=0{,}2$.
+
+      $0{,}04$ és la variància. $0{,}05$ surt de prendre $I_1=\lambda$ en lloc de $1/\lambda$, i $0{,}02$ divideix $\sqrt\lambda$ per $n$ en lloc de $\sqrt n$.
+    referencia: |-
+      Asimptòtica i estimació bayesiana
+    revisio: revisada
+
+  - id: E19-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estimació bayesiana amb inicial informativa
+    enunciat: |-
+      La proporció $p$ d'empreses que no responen té una distribució inicial $\operatorname{Beta}(2,8)$, de mitjana $0{,}2$. En una mostra de 30 empreses, 9 no responen.
+
+      Quina és l'estimació bayesiana de $p$ amb pèrdua quadràtica?
+    opcions:
+      - |-
+        $0{,}300$.
+      - |-
+        $0{,}275$.
+      - |-
+        $0{,}250$.
+      - |-
+        $0{,}263$.
+    correcta: B
+    explicacio: |-
+      La posterior és $\operatorname{Beta}(2+9,\,8+21)=\operatorname{Beta}(11,29)$, i la mitjana posterior,
+
+      \[ \hat p_B=\frac{11}{40}=0{,}275. \]
+
+      És una mitjana ponderada: $0{,}25\cdot0{,}2+0{,}75\cdot0{,}3$, amb pes $30/40$ per a les dades.
+
+      $0{,}300$ és la proporció mostral, $0{,}250$ és la mitjana simple de $0{,}2$ i $0{,}3$, i $0{,}263=10/38$ és el MAP.
+    referencia: |-
+      Asimptòtica i estimació bayesiana
+    revisio: revisada
+
+  - id: E19-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Influència de la grandària mostral en Bayes
+    enunciat: |-
+      Amb una distribució inicial $\operatorname{Beta}(4,4)$ per a una proporció $p$, s'observen 6 èxits en 10 assaigs en un cas, i 60 èxits en 100 assaigs en un altre. Quines són les mitjanes posteriors de cada cas?
+    opcions:
+      - |-
+        $0{,}600$ i $0{,}600$.
+      - |-
+        $0{,}556$ i $0{,}556$.
+      - |-
+        $0{,}556$ i $0{,}593$.
+      - |-
+        $0{,}563$ i $0{,}594$.
+    correcta: C
+    explicacio: |-
+      \[ \frac{4+6}{8+10}=\frac{10}{18}\approx0{,}556, \qquad \frac{4+60}{8+100}=\frac{64}{108}\approx0{,}593. \]
+
+      La proporció observada és la mateixa, però amb 100 assaigs les dades pesen més i la mitjana posterior s'allunya menys de $0{,}6$ cap a la mitjana inicial $0{,}5$. Per això no és un biaix fix (que donaria $0{,}556$ tots dos cops). $0{,}6$ ignora la inicial, i $0{,}563$ i $0{,}594$ són els MAP.
+    referencia: |-
+      Asimptòtica i estimació bayesiana
+    revisio: revisada
+
+  - id: E19-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      MAD, una mesura robusta de dispersió
+    enunciat: |-
+      Les dades d'una mostra són 2, 4, 5, 7 i 30. Quina és la MAD, és a dir, la mediana de les desviacions absolutes respecte de la mediana, sense factor de correcció?
+    opcions:
+      - |-
+        5,6.
+      - |-
+        6,2.
+      - |-
+        8,16.
+      - |-
+        2.
+    correcta: D
+    explicacio: |-
+      La mediana és 5. Les desviacions absolutes són 3, 1, 0, 2 i 25, que, ordenades, són 0, 1, 2, 3 i 25. La seva mediana és 2.
+
+      El valor 30 no afecta el resultat. $5{,}6$ és la mediana de les desviacions respecte de la mitjana ($9{,}6$), $6{,}2$ és la mitjana de les desviacions respecte de la mediana, i $8{,}16$, la mitjana de les desviacions respecte de la mitjana.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Moments i màxima versemblança en una uniforme
+    enunciat: |-
+      Una variable segueix una $U(0,\theta)$. En una mostra s'observen els valors 2,3; 7,5; 4,1; 9,1 i 5,0. Quines són les estimacions de $\theta$ pel mètode dels moments i per màxima versemblança?
+    opcions:
+      - |-
+        11,2 pels dos mètodes.
+      - |-
+        11,2 pels moments i 9,1 per màxima versemblança.
+      - |-
+        5,6 pels moments i 9,1 per màxima versemblança.
+      - |-
+        9,1 pels moments i 11,2 per màxima versemblança.
+    correcta: B
+    explicacio: |-
+      Moments: $E(X)=\theta/2$ i $\bar x=5{,}6$, de manera que $\hat\theta=2\bar x=11{,}2$.
+
+      Màxima versemblança: $L(\theta)=\theta^{-n}$ si $\theta\geq\max_ix_i$, i 0 si no. És decreixent, de manera que el màxim és a la frontera, $\hat\theta=\max_ix_i=9{,}1$; no s'obté igualant una derivada a zero.
+
+      $5{,}6$ estima $\theta/2$, no $\theta$, i els dos mètodes donen valors diferents.
+    referencia: |-
+      Moments, mínims quadrats i màxima versemblança
+    revisio: revisada
+
+  - id: E19-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Error quadràtic mitjà d'un estimador esbiaixat consistent
+    enunciat: |-
+      En una mostra i.i.d. de grandària $n=100$, amb variància poblacional 4, s'estima $\mu$ amb $\bar X_n+1/n$. Quin és l'error quadràtic mitjà d'aquest estimador?
+    opcions:
+      - |-
+        $0{,}0401$.
+      - |-
+        $0{,}0400$.
+      - |-
+        $0{,}0500$.
+      - |-
+        $4{,}0001$.
+    correcta: A
+    explicacio: |-
+      El biaix és $1/n=0{,}01$ i la variància, $\sigma^2/n=0{,}04$:
+
+      \[ \operatorname{EQM}=0{,}04+0{,}01^2=0{,}0401. \]
+
+      L'EQM tendeix a zero quan $n$ creix: l'estimador és esbiaixat però consistent. $0{,}0400$ ignora el biaix, $0{,}0500$ no l'eleva al quadrat i $4{,}0001$ usa la variància d'una observació en lloc de la de la mitjana.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Combinació d'estimadors no esbiaixats
+    enunciat: |-
+      Dos estimadors independents i no esbiaixats del mateix paràmetre tenen variàncies 4 i 1. Quina és la variància de la seva mitjana simple, $(T_1+T_2)/2$, i com es compara amb $T_2$?
+    opcions:
+      - |-
+        2,5; és pitjor que $T_2$.
+      - |-
+        0,8; és millor que $T_2$.
+      - |-
+        1,25; és pitjor que $T_2$.
+      - |-
+        1,25; és millor que $T_2$, perquè usa més informació.
+    correcta: C
+    explicacio: |-
+      La mitjana simple és no esbiaixada i, per la independència,
+
+      \[ \operatorname{Var}\Bigl(\frac{T_1+T_2}{2}\Bigr)=\frac{4+1}{4}=1{,}25. \]
+
+      És més gran que la variància de $T_2$ (1): donar el mateix pes a un estimador molt imprecís empitjora el resultat. $2{,}5$ divideix per 2 en lloc de 4, i $0{,}8$ és la variància de la combinació òptima, amb pesos $1/5$ i $4/5$, no la de la mitjana simple.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada
+
+  - id: E19-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Un estimador esbiaixat amb menys EQM
+    enunciat: |-
+      Un estimador $A$ d'un paràmetre $\theta$ és no esbiaixat, amb variància 4. Es proposa $B=0{,}8A$. Si el valor real és $\theta=5$, quin és l'error quadràtic mitjà de $B$?
+    opcions:
+      - |-
+        2,56.
+      - |-
+        4,00.
+      - |-
+        4,20.
+      - |-
+        3,56.
+    correcta: D
+    explicacio: |-
+      $E(B)=0{,}8\cdot5=4$, amb biaix $-1$, i $\operatorname{Var}(B)=0{,}8^2\cdot4=2{,}56$:
+
+      \[ \operatorname{EQM}(B)=2{,}56+(-1)^2=3{,}56. \]
+
+      És menor que l'EQM d'$A$, que és 4: un estimador esbiaixat pot tenir menys error global. $2{,}56$ ignora el biaix, 4 és l'EQM d'$A$, i $4{,}20$ multiplica la variància per $0{,}8$ en lloc de $0{,}8^2$.
+    referencia: |-
+      Biaix, eficiència, consistència, suficiència i robustesa
+    revisio: revisada

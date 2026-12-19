@@ -27,7 +27,7 @@ preguntes:
     correcta: C
     explicacio: |-
       El turisme pot tenir motius professionals, com assistir a un congrés. Com que la persona visita una destinació fora del seu entorn habitual, hi pernocta i no es desplaça per ser empleada per una entitat resident a la destinació, es classifica com a turista. No cal que pagui personalment totes les despeses.
-    revisio: pendent
+    revisio: revisada
 
   - id: E50-002
     tipus: teorica
@@ -51,11 +51,11 @@ preguntes:
     correcta: D
     explicacio: |-
       Les enquestes d'allotjaments estudien l'activitat dels establiments inclosos en la seva cobertura. Les de demanda poden captar també viatges amb allotjament no de mercat, com cases de familiars o segones residències. Per això els recomptes no han de coincidir.
-    revisio: pendent
+    revisio: revisada
 
   - id: E50-003
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Turisme interior
@@ -79,7 +79,7 @@ preguntes:
       \[ \text{Interior}=\text{Intern}+\text{Receptor}. \]
 
       Inclou l'activitat turística dins de Catalunya tant dels residents com dels no residents. Intern i interior no són sinònims.
-    revisio: pendent
+    revisio: revisada
 
   - id: E50-004
     tipus: teorica
@@ -103,7 +103,7 @@ preguntes:
     correcta: A
     explicacio: |-
       FRONTUR i EGATUR permeten estudiar els visitants residents a l'estranger i la seva despesa. El turisme receptor català també inclou residents de la resta d'Espanya, que aquestes fonts no cobreixen per si soles.
-    revisio: pendent
+    revisio: revisada
 
   - id: E50-005
     tipus: teorica
@@ -127,11 +127,11 @@ preguntes:
     correcta: B
     explicacio: |-
       El paquet pot incloure serveis prestats per empreses residents en economies diferents. Cal identificar-ne els components per atribuir correctament els ingressos. Sumar el preu del paquet i, de nou, els serveis que ja inclou duplicaria despesa.
-    revisio: pendent
+    revisio: revisada
 
   - id: E50-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Estada mitjana
@@ -155,11 +155,11 @@ preguntes:
       \[ EM=\frac{\text{Pernoctacions}}{\text{Viatgers}} =\frac{480}{120}=4\text{ nits}. \]
 
       Mesura l'estada a l'establiment. El viatge complet pot incloure altres allotjaments i tenir una durada superior.
-    revisio: pendent
+    revisio: revisada
 
   - id: E50-007
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Ocupació per habitacions i places
@@ -193,7 +193,7 @@ preguntes:
       El grau d'ocupació per places és:
 
       \[ GO_{\mathrm{places}} =\frac{1.800}{3.000}\cdot100=60\%. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E50-008
     tipus: practica
@@ -221,7 +221,7 @@ preguntes:
       \[ RevPAR\approx ADR\cdot GO_{\mathrm{habitacions}} =90\cdot0,60=54\text{ euros}. \]
 
       L'ocupació s'expressa com una proporció. El RevPAR es refereix a habitacions disponibles, mentre que l'ADR es refereix a habitacions ocupades.
-    revisio: pendent
+    revisio: revisada
 
   - id: E50-009
     tipus: practica
@@ -245,7 +245,7 @@ preguntes:
     correcta: B
     explicacio: |-
       Per a Catalunya, el visitant resideix fora del territori i fa turisme receptor. Per a Espanya, és un resident que viatja dins del país i fa turisme intern. La classificació depèn del territori de referència.
-    revisio: pendent
+    revisio: revisada
 
   - id: E50-010
     tipus: practica
@@ -279,4 +279,971 @@ preguntes:
       L'estada mitjana és de \(200/40=5\) nits, coherent amb:
 
       \[ 500=100\cdot5. \]
-    revisio: pendent
+    revisio: revisada
+
+  - id: E50-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Excursionista
+    enunciat: |-
+      En les estadístiques de turisme, què és un excursionista?
+    opcions:
+      - |-
+        Un visitant que pernocta almenys una nit.
+      - |-
+        Una persona que es desplaça cada dia a treballar.
+      - |-
+        Un visitant que resideix a l'estranger.
+      - |-
+        Un visitant de dia, sense pernoctació.
+    correcta: D
+    explicacio: |-
+      L'excursionista és el visitant de dia, que no pernocta. El visitant que pernocta és turista. El desplaçament habitual a treballar forma part de la mobilitat quotidiana, no del turisme, i la residència no distingeix turistes d'excursionistes.
+    referencia: |-
+      Turisme intern, receptor i emissor
+    revisio: revisada
+
+  - id: E50-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Pernoctació
+    enunciat: |-
+      En una estadística d'allotjaments, què és una pernoctació?
+    opcions:
+      - |-
+        Cada persona que s'allotja a l'establiment.
+      - |-
+        Cada nit que una persona passa a l'establiment.
+      - |-
+        Cada habitació ocupada durant una nit.
+      - |-
+        Cada viatge que s'acaba durant el mes.
+    correcta: B
+    explicacio: |-
+      La pernoctació és cada nit que una persona passa a l'establiment. La persona que s'hi allotja almenys una nit és el viatger; l'habitació ocupada una nit és la unitat de l'ocupació per habitacions, i els viatges finalitzats pertanyen a les estadístiques de demanda.
+    referencia: |-
+      Oferta i activitat dels allotjaments
+    revisio: revisada
+
+  - id: E50-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Estada mitjana
+    enunciat: |-
+      Com es calcula l'estada mitjana en una estadística d'allotjaments?
+    opcions:
+      - |-
+        Pernoctacions dividides pels viatgers.
+      - |-
+        Viatgers dividits per les pernoctacions.
+      - |-
+        Pernoctacions dividides per les places.
+      - |-
+        Pernoctacions dividides pels dies del mes.
+    correcta: A
+    explicacio: |-
+      L'estada mitjana és $EM=\text{Pernoctacions}/\text{Viatgers}$: les nits que, de mitjana, passa cada viatger a l'establiment. La ràtio inversa no té aquest sentit; dividir per les places és un pas cap al grau d'ocupació, i dividir pels dies dona pernoctacions diàries.
+    referencia: |-
+      Oferta i activitat dels allotjaments
+    revisio: revisada
+
+  - id: E50-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Turisme emissor
+    enunciat: |-
+      Prenent Catalunya com a territori de referència, què és el turisme emissor?
+    opcions:
+      - |-
+        L'activitat a Catalunya dels residents de fora.
+      - |-
+        L'activitat dels residents de Catalunya a Catalunya.
+      - |-
+        L'activitat dels residents de Catalunya fora de Catalunya.
+      - |-
+        L'activitat a Catalunya dels nacionals estrangers.
+    correcta: C
+    explicacio: |-
+      El turisme emissor és l'activitat turística dels residents de Catalunya fora de Catalunya. La dels residents de fora a Catalunya és receptor, i la dels residents dins de Catalunya, intern. La classificació es basa en la residència, no en la nacionalitat.
+    referencia: |-
+      Turisme intern, receptor i emissor
+    revisio: revisada
+
+  - id: E50-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      ADR
+    enunciat: |-
+      Què mesura l'indicador hoteler ADR?
+    opcions:
+      - |-
+        L'ingrés per habitació disponible.
+      - |-
+        L'ingrés mitjà per habitació ocupada.
+      - |-
+        El benefici net per habitació ocupada.
+      - |-
+        La despesa mitjana diària del turista.
+    correcta: B
+    explicacio: |-
+      L'ADR és l'ingrés mitjà per habitació ocupada pel servei d'allotjament. L'ingrés per habitació disponible és el RevPAR. Cap dels dos mesura el benefici net, perquè no descompten costos, i la despesa diària del turista és un indicador de demanda.
+    referencia: |-
+      Oferta i activitat dels allotjaments
+    revisio: revisada
+
+  - id: E50-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Residència i nacionalitat
+    enunciat: |-
+      Una ciutadana francesa que resideix a Barcelona passa un cap de setmana a la Vall d'Aran. Prenent Catalunya com a territori de referència, com es classifica?
+    opcions:
+      - |-
+        Turisme intern, perquè resideix a Catalunya.
+      - |-
+        Turisme receptor, perquè té nacionalitat francesa.
+      - |-
+        Turisme emissor, perquè és una ciutadana estrangera.
+      - |-
+        Turisme internacional, perquè és ciutadana de la UE.
+    correcta: A
+    explicacio: |-
+      La classificació es basa en la residència, no en la nacionalitat. És una resident de Catalunya que viatja dins de Catalunya: turisme intern. Seria receptor si residís fora de Catalunya, i emissor si viatgés fora. El turisme internacional agrupa receptor i emissor.
+    referencia: |-
+      Turisme intern, receptor i emissor
+    revisio: revisada
+
+  - id: E50-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Oferta registrada i oferta oberta
+    enunciat: |-
+      Per què cal distingir l'oferta d'allotjament registrada de l'oferta oberta?
+    opcions:
+      - |-
+        Perquè l'oberta inclou els establiments donats de baixa.
+      - |-
+        Perquè la registrada només inclou establiments oberts.
+      - |-
+        Perquè un establiment inscrit pot estar tancat temporalment.
+      - |-
+        Perquè la registrada exclou els càmpings i el turisme rural.
+    correcta: C
+    explicacio: |-
+      Un establiment inscrit al registre pot estar tancat temporalment; per això l'oferta registrada no coincideix amb la capacitat oberta durant el període. L'oferta oberta no inclou establiments donats de baixa, la registrada no es limita als oberts, i el registre inclou totes les tipologies.
+    referencia: |-
+      Oferta i activitat dels allotjaments
+    revisio: revisada
+
+  - id: E50-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Habitatges d'ús turístic
+    enunciat: |-
+      Quina afirmació sobre la mesura dels habitatges d'ús turístic és correcta?
+    opcions:
+      - |-
+        Les enquestes d'ocupació els cobreixen com a apartaments.
+      - |-
+        Un anunci a una plataforma equival a un habitatge registrat.
+      - |-
+        Es mesuren només amb l'Enquesta de turisme de residents.
+      - |-
+        L'INE els mesura experimentalment amb dades de plataformes.
+    correcta: D
+    explicacio: |-
+      Els habitatges d'ús turístic no estan coberts per les enquestes d'ocupació tradicionals, i no s'han d'assimilar als apartaments turístics. L'INE elabora una estadística experimental amb dades de plataformes digitals. Un anunci no equival a un habitatge registrat ni ocupat, i l'ETR és una enquesta de demanda, no la font d'aquests habitatges.
+    referencia: |-
+      Oferta i activitat dels allotjaments
+    revisio: revisada
+
+  - id: E50-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      FRONTUR
+    enunciat: |-
+      Què mesura principalment FRONTUR?
+    opcions:
+      - |-
+        La despesa turística dels visitants no residents.
+      - |-
+        Els fluxos de visitants no residents a Espanya.
+      - |-
+        Els viatges dels residents a Espanya i la seva despesa.
+      - |-
+        L'activitat i l'ocupació dels establiments hotelers.
+    correcta: B
+    explicacio: |-
+      FRONTUR és l'estadística de moviments turístics en fronteres, orientada a mesurar els fluxos de visitants no residents a Espanya. La seva despesa la mesura EGATUR; els viatges dels residents, l'ETR, i l'activitat hotelera, les enquestes d'ocupació.
+    referencia: |-
+      Turisme intern, receptor i emissor
+    revisio: revisada
+
+  - id: E50-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Turisme nacional
+    enunciat: |-
+      Quina agrupació convencional correspon al turisme nacional?
+    opcions:
+      - |-
+        Turisme intern més receptor.
+      - |-
+        Turisme receptor més emissor.
+      - |-
+        Turisme intern més emissor.
+      - |-
+        Només el turisme intern.
+    correcta: C
+    explicacio: |-
+      El turisme nacional és l'intern més l'emissor: l'activitat turística dels residents, dins i fora del territori. Intern més receptor és el turisme interior; receptor més emissor, l'internacional. El turisme intern sol és només una part del nacional.
+    referencia: |-
+      Turisme intern, receptor i emissor
+    revisio: revisada
+
+  - id: E50-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Abast de la despesa turística
+    enunciat: |-
+      Quina afirmació sobre el concepte de despesa turística és correcta?
+    opcions:
+      - |-
+        Inclou la dels viatges de negocis pagats per l'empresa.
+      - |-
+        Només inclou les despeses fetes durant el viatge mateix.
+      - |-
+        Inclou la compra d'un habitatge al lloc de destinació.
+      - |-
+        Exclou el transport d'anada i tornada a la destinació.
+    correcta: A
+    explicacio: |-
+      La despesa turística no es restringeix a vacances: el turisme de negocis també en genera, i pot pagar-la el visitant o altres, com l'empresa. Pot efectuar-se abans o durant el viatge i inclou el transport. La compra d'un habitatge és adquisició d'un actiu, no despesa de consum.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Viatgers i persones diferents
+    enunciat: |-
+      Per què la suma dels viatgers allotjats als establiments d'un territori no dona el nombre de persones diferents?
+    opcions:
+      - |-
+        Perquè només es compten els residents a l'estranger.
+      - |-
+        Perquè els viatgers inclouen els excursionistes de dia.
+      - |-
+        Perquè els menors no es compten com a viatgers.
+      - |-
+        Perquè una persona pot ser viatger a cada establiment.
+    correcta: D
+    explicacio: |-
+      Una persona que passa per dos establiments compta com a viatger en cadascun, de manera que els viatgers allotjats no són persones diferents. Les enquestes d'allotjament compten tots els viatgers, residents o no; els excursionistes no pernocten i, per tant, no hi són.
+    referencia: |-
+      Oferta i activitat dels allotjaments
+    revisio: revisada
+
+  - id: E50-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ocupació i demanda
+    enunciat: |-
+      Per què un augment del grau d'ocupació no implica necessàriament més demanda turística?
+    opcions:
+      - |-
+        Perquè el grau d'ocupació inclou els excursionistes.
+      - |-
+        Perquè pot ser degut a una reducció de l'oferta oberta.
+      - |-
+        Perquè es calcula sobre tota l'oferta registrada.
+      - |-
+        Perquè només considera els viatgers residents.
+    correcta: B
+    explicacio: |-
+      El grau d'ocupació relaciona capacitat utilitzada i disponible: pot augmentar perquè disminueix l'oferta oberta, sense més pernoctacions. No inclou excursionistes, es calcula sobre la capacitat oberta (no sobre la registrada) i inclou viatgers residents i no residents.
+    referencia: |-
+      Oferta i activitat dels allotjaments
+    revisio: revisada
+
+  - id: E50-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Marc europeu de les estadístiques de turisme
+    enunciat: |-
+      Què regula el Reglament (UE) 692/2011?
+    opcions:
+      - |-
+        L'obligació de les plataformes de compartir dades de lloguer.
+      - |-
+        Les definicions internacionals de visitant i turista de 2008.
+      - |-
+        Les dades europees d'oferta, ocupació i viatges de residents.
+      - |-
+        La liquidació de l'impost sobre estades turístiques.
+    correcta: C
+    explicacio: |-
+      El Reglament (UE) 692/2011 fixa les dades que han de proporcionar els estats sobre oferta, ocupació dels allotjaments i viatges dels residents. L'obligació de les plataformes la regula el Reglament (UE) 2024/1028; les definicions de 2008 són les Recomanacions internacionals d'ONU Turisme, i l'impost sobre les estades és una figura tributària catalana.
+    referencia: |-
+      Turisme intern, receptor i emissor
+    revisio: revisada
+
+  - id: E50-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mes de finalització del viatge
+    enunciat: |-
+      Un viatge comença el 28 de juliol i acaba el 3 d'agost. En una estadística de demanda basada en els viatges finalitzats, a quin mes es pot registrar?
+    opcions:
+      - |-
+        A l'agost, encara que algunes nits siguin de juliol.
+      - |-
+        Al juliol, que és el mes en què comença el viatge.
+      - |-
+        Repartit entre juliol i agost segons les nits.
+      - |-
+        Al mes que concentra més pernoctacions del viatge.
+    correcta: A
+    explicacio: |-
+      Determinades estadístiques de demanda utilitzen el mes de finalització del viatge: el viatge es pot registrar a l'agost encara que algunes nits siguin de juliol. Cal distingir-ho del mes de realització de les pernoctacions, propi de les estadístiques d'allotjament. El criteri no és el mes d'inici ni el de més nits.
+    referencia: |-
+      Turisme intern, receptor i emissor
+    revisio: revisada
+
+  - id: E50-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Despesa i VAB turístic
+    enunciat: |-
+      Per què la despesa dels visitants no equival al VAB turístic?
+    opcions:
+      - |-
+        Perquè la despesa exclou el transport i l'allotjament.
+      - |-
+        Perquè el VAB inclou la despesa dels residents a fora.
+      - |-
+        Perquè la despesa es mesura sempre a preus constants.
+      - |-
+        Perquè els serveis usen consums intermedis i importacions.
+    correcta: D
+    explicacio: |-
+      Els serveis turístics utilitzen inputs intermedis i poden incorporar importacions, de manera que la despesa no és valor afegit. El compte satèl·lit del turisme relaciona demanda i oferta per quantificar-ne la contribució. La despesa inclou transport i allotjament, la despesa dels residents fora no genera VAB al territori, i la despesa es mesura en termes nominals.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Despesa diària i excursionistes
+    enunciat: |-
+      En calcular la despesa mitjana diària d'un conjunt de visitants que inclou excursionistes, quin error cal evitar?
+    opcions:
+      - |-
+        Incloure la despesa de transport en la despesa total.
+      - |-
+        Dividir la despesa dels excursionistes per pernoctacions.
+      - |-
+        Relacionar totals estimats en lloc de fer mitjanes simples.
+      - |-
+        Usar els viatges-persona per a la despesa per viatge.
+    correcta: B
+    explicacio: |-
+      Els excursionistes no pernocten; per això la seva despesa no s'ha de dividir per pernoctacions. El transport forma part de la despesa turística, relacionar totals estimats coherents és el procediment correcte per obtenir mitjanes agregades, i els viatges-persona són el denominador de la despesa per viatge.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mitjanes agregades
+    enunciat: |-
+      Com s'obté la despesa mitjana per viatge del conjunt de dos grups de visitants de mides diferents?
+    opcions:
+      - |-
+        Amb la mitjana simple de les mitjanes de cada grup.
+      - |-
+        Amb la mitjana de les despeses diàries dels grups.
+      - |-
+        Dividint la despesa total estimada pels viatges totals.
+      - |-
+        Amb la mitjana geomètrica de les mitjanes dels grups.
+    correcta: C
+    explicacio: |-
+      Les mitjanes agregades s'obtenen relacionant totals estimats coherents: despesa total dividida pels viatges totals, que equival a ponderar cada grup pels seus viatges. La mitjana simple de mitjanes o la geomètrica ignoren les mides dels grups, i la despesa diària és un indicador diferent.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Impost sobre les estades com a font
+    enunciat: |-
+      Què cal tenir present en utilitzar les dades de l'impost sobre les estades en establiments turístics com a font de pernoctacions?
+    opcions:
+      - |-
+        Tenen les exempcions de l'impost i no coincideixen amb les enquestes.
+      - |-
+        Es liquiden per establiment i mes, no per persona i nit.
+      - |-
+        Cobreixen tots els allotjaments, inclosos els no reglats.
+      - |-
+        Coincideixen amb les pernoctacions de les enquestes d'ocupació.
+    correcta: A
+    explicacio: |-
+      L'impost es liquida per persona i nit, i les seves dades aporten informació sobre pernoctacions per tipus d'allotjament i territori, però amb la cobertura i les exempcions pròpies de l'impost: no coincideixen exactament amb les enquestes d'ocupació. No cobreix els allotjaments fora del seu àmbit.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Taxa de funció turística
+    enunciat: |-
+      Què mesura la taxa de funció turística d'un municipi?
+    opcions:
+      - |-
+        Les pernoctacions anuals per habitant resident.
+      - |-
+        Les pernoctacions del mes punta sobre la mitjana mensual.
+      - |-
+        Els turistes presents en un dia mitjà per habitant.
+      - |-
+        Les places d'allotjament turístic per cada 100 residents.
+    correcta: D
+    explicacio: |-
+      La taxa de funció turística és $\text{Places}/\text{Població}\cdot100$. Les pernoctacions anuals per habitant són la intensitat turística; la ràtio del mes punta és una mesura d'estacionalitat, i els turistes en un dia mitjà corresponen a la població estacional.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Grau d'ocupació per places
+    enunciat: |-
+      Un establiment té 200 places obertes durant els 30 dies del mes i registra 4.200 pernoctacions. Quin és el grau d'ocupació per places?
+    opcions:
+      - |-
+        21%.
+      - |-
+        $142{,}9\%$.
+      - |-
+        70%.
+      - |-
+        30%.
+    correcta: C
+    explicacio: |-
+      \[ GO=\frac{4.200}{200\cdot30}\cdot100=70\%. \]
+      21 són les pernoctacions per plaça en el mes, no un percentatge; el $142{,}9\%$ és la ràtio inversa, i el 30% és la capacitat no utilitzada.
+    referencia: |-
+      Oferta i activitat dels allotjaments
+    revisio: revisada
+
+  - id: E50-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Classificació d'un viatge
+    enunciat: |-
+      Una persona resident a Lleida passa una setmana de vacances a París. Prenent Catalunya com a territori de referència, quin tipus de turisme fa?
+    opcions:
+      - |-
+        Emissor.
+      - |-
+        Receptor.
+      - |-
+        Intern.
+      - |-
+        Interior.
+    correcta: A
+    explicacio: |-
+      És un resident de Catalunya que viatja fora de Catalunya: turisme emissor. El receptor és el de residents de fora a Catalunya, l'intern el dels residents dins de Catalunya, i l'interior agrupa intern i receptor.
+    referencia: |-
+      Turisme intern, receptor i emissor
+    revisio: revisada
+
+  - id: E50-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Càlcul de l'estada mitjana
+    enunciat: |-
+      Un càmping registra 2.000 viatgers i 7.000 pernoctacions en un mes. Quina és l'estada mitjana?
+    opcions:
+      - |-
+        $0{,}29$ nits.
+      - |-
+        $2{,}5$ nits.
+      - |-
+        5.000 nits.
+      - |-
+        $3{,}5$ nits.
+    correcta: D
+    explicacio: |-
+      \[ EM=\frac{7.000}{2.000}=3{,}5\text{ nits}. \]
+      $0{,}29$ és la ràtio inversa; $2{,}5$ descompta indegudament una nit per viatger, i 5.000 és la diferència entre pernoctacions i viatgers.
+    referencia: |-
+      Oferta i activitat dels allotjaments
+    revisio: revisada
+
+  - id: E50-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ocupació amb capacitat variable
+    enunciat: |-
+      Un hotel té 100 places obertes durant 20 dies; els 10 dies restants del mes en tanca una part i en té 60 d'obertes. Registra 1.950 pernoctacions. Quin és el grau d'ocupació per places?
+    opcions:
+      - |-
+        65%.
+      - |-
+        75%.
+      - |-
+        $108{,}3\%$.
+      - |-
+        $81{,}3\%$.
+    correcta: B
+    explicacio: |-
+      Si la capacitat varia, cal sumar les places disponibles de cada dia: $100\cdot20+60\cdot10=2.600$ places-dia.
+      \[ GO=\frac{1.950}{2.600}\cdot100=75\%. \]
+      El 65% suposa 100 places tot el mes; el $108{,}3\%$, 60 places tot el mes, i el $81{,}3\%$ usa la mitjana simple de places (80).
+    referencia: |-
+      Oferta i activitat dels allotjaments
+    revisio: revisada
+
+  - id: E50-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Agrupacions del turisme
+    enunciat: |-
+      Prenent Catalunya com a referència, un any hi ha 30 milions de viatges de turisme intern, 50 de receptor i 20 d'emissor. Quins són el turisme interior i el nacional?
+    opcions:
+      - |-
+        80 i 50.
+      - |-
+        50 i 80.
+      - |-
+        80 i 70.
+      - |-
+        30 i 50.
+    correcta: A
+    explicacio: |-
+      Interior = intern + receptor $=30+50=80$. Nacional = intern + emissor $=30+20=50$. 50 i 80 intercanvia les agrupacions; 70 és el turisme internacional (receptor + emissor), i 30 és només l'intern.
+    referencia: |-
+      Turisme intern, receptor i emissor
+    revisio: revisada
+
+  - id: E50-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Despesa diària i estada
+    enunciat: |-
+      Un grup de turistes fa 500 viatges-persona amb 2.500 pernoctacions i una despesa total de 300.000 euros. Amb les pernoctacions com a denominador, quina és la despesa mitjana diària i quina l'estada mitjana?
+    opcions:
+      - |-
+        600 euros i 5 nits.
+      - |-
+        120 euros i $0{,}2$ nits.
+      - |-
+        120 euros i 5 nits.
+      - |-
+        24 euros i 5 nits.
+    correcta: C
+    explicacio: |-
+      Despesa diària: $300.000/2.500=120$ euros. Estada mitjana: $2.500/500=5$ nits. 600 euros és la despesa per viatge; $0{,}2$ és la ràtio inversa de l'estada, i 24 euros divideix la despesa diària una altra vegada per l'estada.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mitjana ponderada de despesa
+    enunciat: |-
+      Un grup fa 100 viatges amb una despesa mitjana de 500 euros i un altre en fa 300 amb una mitjana de 900 euros. Quina és la despesa mitjana per viatge del conjunt?
+    opcions:
+      - |-
+        700 euros.
+      - |-
+        1.400 euros.
+      - |-
+        600 euros.
+      - |-
+        800 euros.
+    correcta: D
+    explicacio: |-
+      \[ \frac{100\cdot500+300\cdot900}{400}=\frac{320.000}{400}=800\text{ euros}. \]
+      700 és la mitjana simple de mitjanes, que ignora la mida dels grups; 1.400 suma les mitjanes, i 600 intercanvia les ponderacions.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Funció i intensitat turístiques
+    enunciat: |-
+      Un municipi de 8.000 habitants té 2.000 places d'allotjament turístic i registra 480.000 pernoctacions anuals. Quines són la taxa de funció turística i la intensitat turística?
+    opcions:
+      - |-
+        400% i 60.
+      - |-
+        25% i 60.
+      - |-
+        25% i 240.
+      - |-
+        60% i 25.
+    correcta: B
+    explicacio: |-
+      Taxa de funció turística: $2.000/8.000\cdot100=25\%$. Intensitat: $480.000/8.000=60$ pernoctacions per habitant. El 400% és la ràtio inversa; 240 són les pernoctacions per plaça, i 60% i 25 intercanvia els dos valors.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Despesa per viatge i despesa diària
+    enunciat: |-
+      Els turistes del grup A gasten 800 euros per viatge amb una estada mitjana de 8 nits; els del grup B, 600 euros amb 4 nits. Quina afirmació és correcta?
+    opcions:
+      - |-
+        B gasta més per dia: 150 euros davant de 100.
+      - |-
+        A gasta més per dia, perquè gasta més per viatge.
+      - |-
+        Tots dos gasten el mateix per dia: 100 euros.
+      - |-
+        A gasta 200 euros més per dia que B.
+    correcta: A
+    explicacio: |-
+      Despesa diària: A, $800/8=100$ euros; B, $600/4=150$ euros. Una despesa per viatge elevada pot reflectir una estada més llarga sense una despesa diària superior. Els 200 euros són la diferència de despesa per viatge, no diària.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Turisme receptor i turisme estranger
+    enunciat: |-
+      Catalunya rep 18 milions de turistes residents a l'estranger i 6 milions de turistes residents a la resta de l'Estat. Quin és el turisme receptor i quin pes hi té el turisme estranger?
+    opcions:
+      - |-
+        18 milions; el 100% és estranger.
+      - |-
+        24 milions; el 25% és estranger.
+      - |-
+        24 milions; el 75% és estranger.
+      - |-
+        6 milions; el 25% és estranger.
+    correcta: C
+    explicacio: |-
+      El receptor català inclou els residents a l'estranger i a la resta de l'Estat: $18+6=24$ milions. El turisme estranger n'és només una part: $18/24=75\%$. 18 milions oblida la resta de l'Estat, el 25% és el pes de la resta de l'Estat, i 6 milions n'és només el component.
+    referencia: |-
+      Turisme intern, receptor i emissor
+    revisio: revisada
+
+  - id: E50-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      ADR i RevPAR
+    enunciat: |-
+      Un hotel de 60 habitacions obertes tot el mes (30 dies) ocupa 1.440 habitacions-nit i ingressa 129.600 euros per allotjament. Quins són l'ADR i el RevPAR?
+    opcions:
+      - |-
+        72 i 90 euros.
+      - |-
+        90 i $112{,}5$ euros.
+      - |-
+        90 i 90 euros.
+      - |-
+        90 i 72 euros.
+    correcta: D
+    explicacio: |-
+      ADR: $129.600/1.440=90$ euros per habitació ocupada. RevPAR: $129.600/(60\cdot30)=72$ euros per habitació disponible, que és $90\cdot0{,}80$ amb una ocupació del 80%. 72 i 90 intercanvia els indicadors; $112{,}5$ divideix l'ADR per l'ocupació en lloc de multiplicar-lo, i 90 i 90 suposa ocupació plena.
+    referencia: |-
+      Oferta i activitat dels allotjaments
+    revisio: revisada
+
+  - id: E50-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Turisme internacional segons el territori
+    enunciat: |-
+      Es consideren tres viatges: un resident a Barcelona que va a Madrid, un resident a París que va a Barcelona i un resident a Barcelona que va a París. Quants són turisme internacional per a Catalunya i quants per a Espanya?
+    opcions:
+      - |-
+        2 i 2.
+      - |-
+        3 i 2.
+      - |-
+        2 i 3.
+      - |-
+        1 i 2.
+    correcta: B
+    explicacio: |-
+      Per a Catalunya: emissor, receptor i emissor; el turisme internacional (receptor + emissor) els inclou tots tres. Per a Espanya, Barcelona–Madrid és intern i els altres dos són receptor i emissor: 2. Les altres opcions tracten el viatge a Madrid com a intern també per a Catalunya o el compten com a internacional per a Espanya.
+    referencia: |-
+      Turisme intern, receptor i emissor
+    revisio: revisada
+
+  - id: E50-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ocupació i reducció de l'oferta
+    enunciat: |-
+      Un mes, una zona té 200 places obertes 30 dies i 4.200 pernoctacions. El mateix mes de l'any següent té 150 places obertes 30 dies i 3.600 pernoctacions. Com evolucionen l'ocupació per places i les pernoctacions?
+    opcions:
+      - |-
+        Ocupació de 70% a 80%; pernoctacions $-14{,}3\%$.
+      - |-
+        Ocupació de 70% a 80%; pernoctacions $+14{,}3\%$.
+      - |-
+        Ocupació de 70% a 60%; pernoctacions $-14{,}3\%$.
+      - |-
+        Ocupació de 70% a 80%; pernoctacions $-25\%$.
+    correcta: A
+    explicacio: |-
+      Ocupació inicial: $4.200/6.000=70\%$; final: $3.600/4.500=80\%$. Pernoctacions: $3.600/4.200-1=-14{,}3\%$. L'ocupació puja perquè l'oferta oberta baixa, no perquè hi hagi més demanda. El 60% manté la capacitat inicial al denominador, i el $-25\%$ és la variació de les places, no de les pernoctacions.
+    referencia: |-
+      Oferta i activitat dels allotjaments
+    revisio: revisada
+
+  - id: E50-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Paquets i despesa atribuïble
+    enunciat: |-
+      Un visitant paga al seu país un paquet de 1.200 euros: 400 d'un vol d'una companyia estrangera, 600 d'un hotel català i 200 de marge d'una agència estrangera. A Catalunya gasta 300 euros més. Quina és la despesa total del viatge i quina l'atribuïble a proveïdors catalans?
+    opcions:
+      - |-
+        2.500 i 900.
+      - |-
+        1.200 i 600.
+      - |-
+        1.500 i 900.
+      - |-
+        1.500 i 600.
+    correcta: C
+    explicacio: |-
+      Despesa total: $1.200+300=1.500$ euros. Atribuïble a proveïdors catalans: hotel (600) i despesa a destinació (300), 900. El 2.500 duplica el paquet i els serveis que ja inclou ($1.200+400+600+300$); 1.200 i 600 oblida la despesa a destinació, i 600 també la deixa fora de l'atribuïble.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mesures d'estacionalitat
+    enunciat: |-
+      Una destinació registra 1.200.000 pernoctacions anuals: 240.000 a l'agost i 200.000 al juliol. Quina és la ràtio del mes punta respecte de la mitjana mensual i quin pes tenen juliol i agost en el total?
+    opcions:
+      - |-
+        $2{,}4$ i 20%.
+      - |-
+        $1{,}2$ i $36{,}7\%$.
+      - |-
+        $0{,}42$ i $36{,}7\%$.
+      - |-
+        $2{,}4$ i $36{,}7\%$.
+    correcta: D
+    explicacio: |-
+      Mitjana mensual: $1.200.000/12=100.000$. Ràtio del mes punta: $240.000/100.000=2{,}4$. Pes de juliol i agost: $440.000/1.200.000=36{,}7\%$. El 20% és només el pes de l'agost; $1{,}2$ compara l'agost amb el juliol, i $0{,}42$ és la ràtio inversa.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Turistes en un dia mitjà
+    enunciat: |-
+      Un municipi de 3.000 habitants registra 438.000 pernoctacions anuals. Quants turistes hi ha en un dia mitjà i quin pes representen respecte dels residents?
+    opcions:
+      - |-
+        146 i $4{,}9\%$.
+      - |-
+        1.200 i 40%.
+      - |-
+        1.200 i $28{,}6\%$.
+      - |-
+        36.500 i 40%.
+    correcta: B
+    explicacio: |-
+      Turistes en un dia mitjà: $438.000/365=1.200$, el 40% dels 3.000 residents. 146 és la intensitat turística (pernoctacions per habitant); el $28{,}6\%$ és el pes sobre la població total present ($1.200/4.200$), i 36.500 són les pernoctacions mensuals mitjanes.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Descomposició de la despesa total
+    enunciat: |-
+      D'un any a l'altre, els viatges augmenten un 10%, l'estada mitjana un 5% i la despesa diària nominal un 6%. Els preus turístics pugen un 4%. Quina és la variació de la despesa total nominal?
+    opcions:
+      - |-
+        21%.
+      - |-
+        $27{,}3\%$.
+      - |-
+        $22{,}4\%$.
+      - |-
+        $17{,}7\%$.
+    correcta: C
+    explicacio: |-
+      Despesa total = viatges × estada × despesa diària:
+      \[ 1{,}10\cdot1{,}05\cdot1{,}06-1=0{,}224\;\Rightarrow\;22{,}4\%. \]
+      El 21% suma les taxes; el $27{,}3\%$ hi afegeix els preus, que ja són dins de la despesa diària nominal, i el $17{,}7\%$ és la variació en volum (deflactada).
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Despesa de turistes i excursionistes
+    enunciat: |-
+      1.000 turistes fan 4.000 pernoctacions i gasten 400.000 euros; 2.000 excursionistes gasten 100.000 euros. Quina és la despesa diària dels turistes i què s'obtindria dividint tota la despesa per les pernoctacions?
+    opcions:
+      - |-
+        100 euros; s'obtindrien 125 euros.
+      - |-
+        125 euros; s'obtindrien 100 euros.
+      - |-
+        100 euros; s'obtindrien $166{,}7$ euros.
+      - |-
+        400 euros; s'obtindrien 125 euros.
+    correcta: A
+    explicacio: |-
+      Turistes: $400.000/4.000=100$ euros diaris. Dividir tota la despesa per les pernoctacions dona $500.000/4.000=125$, un error perquè els excursionistes no pernocten. $166{,}7$ divideix entre les persones i no entre pernoctacions, i 400 euros és la despesa per turista i viatge.
+    referencia: |-
+      Despesa turística
+    revisio: revisada
+
+  - id: E50-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Viatges finalitzats i pernoctacions
+    enunciat: |-
+      Un turista arriba a un hotel el 27 de juliol i en surt el 4 d'agost. Quantes pernoctacions s'atribueixen a l'agost en una estadística de viatges finalitzats i quantes en una estadística d'allotjaments?
+    opcions:
+      - |-
+        3 i 8.
+      - |-
+        8 i 8.
+      - |-
+        3 i 3.
+      - |-
+        8 i 3.
+    correcta: D
+    explicacio: |-
+      El viatge té 8 nits: del 27 al 31 de juliol (5) i de l'1 al 3 d'agost (3). L'estadística de viatges finalitzats registra tot el viatge a l'agost, mes de finalització: 8. L'estadística d'allotjaments assigna cada nit al mes de realització: 3 a l'agost. Les altres opcions inverteixen o igualen els criteris.
+    referencia: |-
+      Turisme intern, receptor i emissor
+    revisio: revisada
+
+  - id: E50-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Viatges i persones
+    enunciat: |-
+      D'un col·lectiu de 1.000 persones que han viatjat durant l'any, 600 han fet un viatge, 300 n'han fet dos i 100 n'han fet quatre. Quants viatges hi ha i quants en fa de mitjana cada persona?
+    opcions:
+      - |-
+        1.000 i $1{,}6$.
+      - |-
+        1.600 i $1{,}6$.
+      - |-
+        1.600 i $2{,}3$.
+      - |-
+        1.000 i 1.
+    correcta: B
+    explicacio: |-
+      Viatges: $600\cdot1+300\cdot2+100\cdot4=1.600$. Mitjana: $1.600/1.000=1{,}6$ viatges per persona. El nombre de viatges no equival al de persones (1.000); el $2{,}3$ és la mitjana simple de 1, 2 i 4, que ignora quantes persones hi ha en cada grup.
+    referencia: |-
+      Turisme intern, receptor i emissor
+    revisio: revisada

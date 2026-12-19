@@ -7,7 +7,7 @@ titol: |-
 preguntes:
   - id: E31-001
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Efectes de calendari
@@ -29,7 +29,7 @@ preguntes:
       El nombre de dies laborables és una característica del calendari concret de cada període. Pot variar entre dos mesos de març i afectar l'activitat observada.
 
       L'augment habitual del turisme a l'estiu és estacionalitat; un tancament permanent pot generar un canvi de nivell, i una errada puntual, un atípic additiu.
-    revisio: pendent
+    revisio: revisada
 
   - id: E31-002
     tipus: teorica
@@ -57,11 +57,11 @@ preguntes:
       \[ Y_t=\mathbf{x}_t^{\mathsf T}\boldsymbol{\beta}+N_t. \]
 
       Els regressors poden representar calendari, intervencions i atípics. $N_t$ pot tenir autocorrelació i estructura estacional; no és necessàriament soroll blanc.
-    revisio: pendent
+    revisio: revisada
 
   - id: E31-003
     tipus: teorica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       X-11 i SEATS
@@ -83,7 +83,7 @@ preguntes:
       X-11 aplica successions de filtres de mitjanes mòbils amb formes preestablertes. SEATS deriva els models dels components i els filtres corresponents a partir del model ARIMA estimat.
 
       Tots dos són enfocaments de descomposició de sèries temporals. X-13ARIMA-SEATS permet utilitzar tant l'opció X-11 com SEATS.
-    revisio: pendent
+    revisio: revisada
 
   - id: E31-004
     tipus: teorica
@@ -109,7 +109,7 @@ preguntes:
       A l'interior de la sèrie es disposa d'observacions anteriors i posteriors. Als extrems, la informació futura encara no està disponible i s'utilitzen prediccions o filtres asimètrics.
 
       Quan arriben observacions noves, l'estimació dels components pot canviar. Aquestes revisions poden produir-se encara que les dades originals siguin correctes.
-    revisio: pendent
+    revisio: revisada
 
   - id: E31-005
     tipus: teorica
@@ -137,11 +137,11 @@ preguntes:
       Retirar temporalment l'efecte excepcional pot evitar que distorsioni l'estimació de l'estacionalitat.
 
       Després cal reincorporar-lo al component corresponent. Un xoc real no s'ha d'eliminar automàticament de la sèrie ajustada: desestacionalitzar no equival a esborrar tots els moviments excepcionals.
-    revisio: pendent
+    revisio: revisada
 
   - id: E31-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Identificació del tipus d'atípic
@@ -165,7 +165,7 @@ preguntes:
       Un AO representa una desviació directa limitada a un període. El retorn immediat al comportament habitual és coherent amb aquesta forma.
 
       Un LS és persistent; un TC desapareix gradualment; i una rampa representa un canvi progressiu del nivell associat a un canvi de pendent.
-    revisio: pendent
+    revisio: revisada
 
   - id: E31-007
     tipus: practica
@@ -205,7 +205,7 @@ preguntes:
       Per tant, hi ha un desplaçament de 80 unitats que es manté. No és un increment addicional de 80 en cada període ni un augment del 80%.
 
       La interpretació causal requereix descartar explicacions alternatives sota els supòsits corresponents.
-    revisio: pendent
+    revisio: revisada
 
   - id: E31-008
     tipus: practica
@@ -241,7 +241,7 @@ preguntes:
       Després, l'augment deixa d'aparèixer tant en $X_t$ com en $X_{t-1}$.
 
       L'intercept i el component $N_t$ es cancel·len en comparar els dos camins segons les condicions de l'enunciat.
-    revisio: pendent
+    revisio: revisada
 
   - id: E31-009
     tipus: practica
@@ -271,7 +271,7 @@ preguntes:
       \[ Y_t^{\mathrm{ajustat}} =\frac{144}{1{,}20} =120. \]
 
       La tendència–cicle és 110, però la sèrie ajustada conserva també la irregularitat. Per això els dos valors no han de coincidir.
-    revisio: pendent
+    revisio: revisada
 
   - id: E31-010
     tipus: practica
@@ -303,4 +303,986 @@ preguntes:
       El valor 205 correspon a l'ajust directe de la sèrie agregada.
 
       Els resultats poden diferir perquè la descomposició aplicada al total no és necessàriament equivalent a ajustar cada component i sumar-los.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E31-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Objectiu de l'ajust estacional
+    enunciat: |-
+      Quin és l'objectiu principal de l'ajust estacional d'un indicador?
+    opcions:
+      - |-
+        Obtenir una sèrie suau sense cap moviment irregular.
+      - |-
+        Estimar només la tendència a llarg termini de la sèrie.
+      - |-
+        Eliminar tots els valors atípics de la sèrie publicada.
+      - |-
+        Separar el patró recurrent dins de l'any dels altres canvis.
+    correcta: D
+    explicacio: |-
+      L'ajust estacional separa els moviments recurrents dins de l'any dels canvis que interessa analitzar, i facilita les comparacions entre períodes consecutius. La sèrie ajustada conserva la tendència–cicle i la irregularitat: no és necessàriament suau.
+    referencia: |-
+      Ajust estacional i intervencions
+    revisio: revisada
+
+  - id: E31-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Sèrie ajustada i irregularitat
+    enunciat: |-
+      Una sèrie desestacionalitzada continua mostrant oscil·lacions d'un mes a l'altre. Què indica?
+    opcions:
+      - |-
+        Que l'ajust estacional s'ha fet necessàriament malament.
+      - |-
+        Res d'anormal: la sèrie ajustada conserva el component irregular.
+      - |-
+        Que la sèrie no tenia estacionalitat i no calia ajustar-la.
+      - |-
+        Que s'ha d'eliminar també la tendència–cicle de la sèrie.
+    correcta: B
+    explicacio: |-
+      La sèrie ajustada conserva la tendència–cicle i la irregularitat. Pot continuar sent volàtil sense que l'ajust sigui incorrecte; desestacionalitzar no equival a suavitzar.
+    referencia: |-
+      Mètodes clàssics, X-13 i SEATS
+    revisio: revisada
+
+  - id: E31-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Variable de pols
+    enunciat: |-
+      En l'anàlisi d'intervenció, com es defineix una variable de pols?
+    opcions:
+      - |-
+        Val 1 en el període de l'esdeveniment i 0 en els altres.
+      - |-
+        Val 0 abans de l'esdeveniment i 1 des de l'esdeveniment.
+      - |-
+        Creix progressivament a partir de l'esdeveniment.
+      - |-
+        Val 1 en tots els períodes anteriors a l'esdeveniment.
+    correcta: A
+    explicacio: |-
+      El pols val 1 en el període de l'esdeveniment i 0 en els altres, i representa un impacte puntual. L'esglaó (0 abans i 1 després) representa un canvi permanent de nivell, i la rampa, un canvi de pendent.
+    referencia: |-
+      Intervencions i funcions de transferència
+    revisio: revisada
+
+  - id: E31-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Descomposició multiplicativa
+    enunciat: |-
+      Quan és més adequada una descomposició multiplicativa que una d'additiva?
+    opcions:
+      - |-
+        Quan la sèrie pren valors negatius en alguns períodes.
+      - |-
+        Quan l'amplitud estacional es manté constant amb el nivell.
+      - |-
+        Quan l'amplitud estacional creix amb el nivell de la sèrie.
+      - |-
+        Quan la sèrie no té cap component de tendència–cicle.
+    correcta: C
+    explicacio: |-
+      Si l'amplitud estacional augmenta amb el nivell, pot ser més adequada la forma $Y_t=T_tS_tI_t$. En sèries positives, els logaritmes transformen aquest producte en una suma. Una amplitud constant correspon a la forma additiva.
+    referencia: |-
+      Mètodes clàssics, X-13 i SEATS
+    revisio: revisada
+
+  - id: E31-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      TRAMO
+    enunciat: |-
+      Quina funció fa TRAMO dins de TRAMO-SEATS?
+    opcions:
+      - |-
+        La descomposició de la sèrie en components no observats.
+      - |-
+        El pretractament: regressió amb soroll ARIMA i atípics.
+      - |-
+        El càlcul dels filtres de Henderson per a la tendència.
+      - |-
+        La difusió de les sèries ajustades als usuaris finals.
+    correcta: B
+    explicacio: |-
+      TRAMO (Time series Regression with ARIMA noise, Missing values and Outliers) fa el pretractament, la mateixa funció que regARIMA a X-13ARIMA-SEATS. La descomposició en components la fa SEATS.
+    referencia: |-
+      Efectes de calendari i valors atípics amb regARIMA
+    revisio: revisada
+
+  - id: E31-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Canvi de nivell
+    enunciat: |-
+      Quin efecte té un canvi de nivell (LS) sobre una sèrie?
+    opcions:
+      - |-
+        Desplaça permanentment el nivell a partir d'un període.
+      - |-
+        Afecta directament un únic període i després desapareix.
+      - |-
+        Té un efecte inicial que disminueix gradualment.
+      - |-
+        Modifica el patró estacional de tots els anys anteriors.
+    correcta: A
+    explicacio: |-
+      Un LS desplaça permanentment el nivell de la sèrie, per exemple per una ampliació estable de cobertura. L'atípic additiu (AO) afecta un únic període, i el canvi transitori (TC) disminueix gradualment.
+    referencia: |-
+      Efectes de calendari i valors atípics amb regARIMA
+    revisio: revisada
+
+  - id: E31-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Canvi transitori
+    enunciat: |-
+      Una interrupció temporal d'activitat provoca una caiguda que es recupera de mica en mica. Quin tipus d'atípic la representa millor?
+    opcions:
+      - |-
+        Un atípic additiu (AO), perquè afecta un sol període.
+      - |-
+        Un canvi de nivell (LS), perquè el nivell es desplaça.
+      - |-
+        Un canvi transitori (TC), amb efecte que decau gradualment.
+      - |-
+        Un efecte de calendari, perquè depèn de la data concreta.
+    correcta: C
+    explicacio: |-
+      El canvi transitori té un efecte inicial que disminueix gradualment i torna cap a la trajectòria prèvia. L'AO afecta un únic període, i el LS desplaça el nivell de manera permanent.
+    referencia: |-
+      Efectes de calendari i valors atípics amb regARIMA
+    revisio: revisada
+
+  - id: E31-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Efecte de Pasqua
+    enunciat: |-
+      Per què l'efecte de Pasqua es tracta com un efecte de calendari i no com a estacionalitat?
+    opcions:
+      - |-
+        Perquè afecta cada any el mateix mes, amb la mateixa intensitat.
+      - |-
+        Perquè només es produeix en els anys de traspàs.
+      - |-
+        Perquè és un atípic que no es pot modelitzar amb regressors.
+      - |-
+        Perquè la seva data varia entre març i abril segons l'any.
+    correcta: D
+    explicacio: |-
+      Pasqua és una festa mòbil: pot caure al març o a l'abril i desplaçar activitat entre els dos mesos segons l'any. Com que no es repeteix sempre en el mateix mes, no queda recollida pel patró estacional fix i es tracta amb regressors de calendari.
+    referencia: |-
+      Efectes de calendari i valors atípics amb regARIMA
+    revisio: revisada
+
+  - id: E31-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Atípics i dades errònies
+    enunciat: |-
+      El pretractament detecta un valor atípic en una sèrie. Quina afirmació és correcta?
+    opcions:
+      - |-
+        La dada és errònia i s'ha de substituir per una predicció.
+      - |-
+        No implica que la dada sigui errònia: pot reflectir un fet real.
+      - |-
+        S'ha d'eliminar definitivament de la sèrie ajustada publicada.
+      - |-
+        Cal tractar-lo com a part del component estacional.
+    correcta: B
+    explicacio: |-
+      Detectar un atípic no significa que la dada sigui errònia: pot reflectir un fet real. Es retira temporalment perquè no contamini l'estacionalitat i després es reincorpora al component corresponent.
+    referencia: |-
+      Efectes de calendari i valors atípics amb regARIMA
+    revisio: revisada
+
+  - id: E31-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Esglaó i rampa
+    enunciat: |-
+      Una reforma fa créixer progressivament una sèrie a partir de la seva entrada en vigor. Quin regressor d'intervenció la representa millor?
+    opcions:
+      - |-
+        Un pols, perquè l'efecte comença en un període concret.
+      - |-
+        Un esglaó, perquè el canvi és permanent.
+      - |-
+        Una rampa, perquè l'efecte és un canvi de pendent.
+      - |-
+        Un regressor de dies laborables.
+    correcta: C
+    explicacio: |-
+      La rampa creix progressivament després de l'esdeveniment i representa un canvi de pendent. L'esglaó representa un canvi permanent de nivell, i el pols, un impacte puntual.
+    referencia: |-
+      Intervencions i funcions de transferència
+    revisio: revisada
+
+  - id: E31-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      regARIMA en logaritmes
+    enunciat: |-
+      Un regARIMA s'estima sobre el logaritme de la sèrie. Com s'interpreten els efectes de calendari estimats?
+    opcions:
+      - |-
+        Com a efectes multiplicatius en l'escala original.
+      - |-
+        Com a efectes additius en les unitats originals.
+      - |-
+        Com a canvis en la variància de la sèrie.
+      - |-
+        Com a components de la tendència–cicle.
+    correcta: A
+    explicacio: |-
+      Si s'utilitzen logaritmes, els efectes additius en aquesta escala es tradueixen en efectes multiplicatius en l'escala original: un coeficient petit $\beta$ equival aproximadament a una variació del $100\beta\%$.
+    referencia: |-
+      Efectes de calendari i valors atípics amb regARIMA
+    revisio: revisada
+
+  - id: E31-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Desestacionalitzar i tendència
+    enunciat: |-
+      Quina diferència hi ha entre la sèrie desestacionalitzada i la tendència–cicle?
+    opcions:
+      - |-
+        Cap: són dos noms de la mateixa sèrie.
+      - |-
+        La tendència–cicle inclou l'estacionalitat.
+      - |-
+        La desestacionalitzada exclou la tendència–cicle.
+      - |-
+        La desestacionalitzada conserva també la irregularitat.
+    correcta: D
+    explicacio: |-
+      En el cas additiu, la sèrie desestacionalitzada és $Y_t-\hat S_t=T_t+I_t$: conserva la tendència–cicle i la irregularitat. Desestacionalitzar no equival a estimar només la tendència.
+    referencia: |-
+      Mètodes clàssics, X-13 i SEATS
+    revisio: revisada
+
+  - id: E31-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxes interanuals i calendari
+    enunciat: |-
+      Comparar un mes amb el mateix mes de l'any anterior elimina els efectes de calendari?
+    opcions:
+      - |-
+        Sí, perquè els dos mesos tenen la mateixa estacionalitat.
+      - |-
+        No: els dies laborables o la Pasqua poden ser diferents.
+      - |-
+        Sí, sempre que la sèrie s'hagi transformat en logaritmes.
+      - |-
+        Sí, perquè la taxa interanual elimina tots els efectes fixos.
+    correcta: B
+    explicacio: |-
+      Comparar el mateix mes de dos anys no elimina necessàriament els efectes de calendari: el nombre de dies laborables o la data de Pasqua poden ser diferents. Tampoc les taxes interanuals substitueixen sempre l'ajust estacional per analitzar girs recents.
+    referencia: |-
+      Orientacions europees d'ajust estacional
+    revisio: revisada
+
+  - id: E31-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Descomposició canònica
+    enunciat: |-
+      Què fa la descomposició canònica de SEATS?
+    opcions:
+      - |-
+        Observa directament els components reals de la sèrie.
+      - |-
+        Reparteix el soroll blanc a parts iguals entre els components.
+      - |-
+        Assigna a l'irregular el màxim de soroll blanc admissible.
+      - |-
+        Escull els filtres d'un repertori preestablert de formes.
+    correcta: C
+    explicacio: |-
+      La separació d'un ARIMA en components pot no ser única. La descomposició canònica redueix la part de soroll blanc dels components de senyal tant com és admissible i l'assigna a l'irregular. És una convenció d'identificació, no una observació dels components reals.
+    referencia: |-
+      Mètodes clàssics, X-13 i SEATS
+    revisio: revisada
+
+  - id: E31-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Filtre de Wiener–Kolmogorov
+    enunciat: |-
+      Quina afirmació sobre el filtre de Wiener–Kolmogorov de SEATS és correcta?
+    opcions:
+      - |-
+        Minimitza l'error quadràtic mitjà i, al final, usa prediccions.
+      - |-
+        Fa servir només observacions anteriors a cada període estimat.
+      - |-
+        Dona estimacions definitives que no es revisen mai més.
+      - |-
+        Pondera totes les observacions de la sèrie amb el mateix pes.
+    correcta: A
+    explicacio: |-
+      El filtre estima cada component com una combinació ponderada d'observacions que minimitza l'error quadràtic mitjà, amb pesos derivats del model. A l'interior usa dades anteriors i posteriors; al final, substitueix les futures per prediccions, i per això les estimacions es revisen.
+    referencia: |-
+      Mètodes clàssics, X-13 i SEATS
+    revisio: revisada
+
+  - id: E31-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Longitud dels filtres estacionals
+    enunciat: |-
+      En X-11, què implica escollir un filtre estacional més llarg ($3\times5$ en lloc de $3\times3$)?
+    opcions:
+      - |-
+        Factors que s'adapten millor a una estacionalitat canviant.
+      - |-
+        Una estimació més precisa de la tendència–cicle.
+      - |-
+        L'eliminació dels efectes de calendari.
+      - |-
+        Factors més estables, però menys adaptables als canvis.
+    correcta: D
+    explicacio: |-
+      Els filtres estacionals mitjanen el mateix mes de diversos anys. Un filtre més llarg dona factors més estables; un de més curt s'adapta millor a una estacionalitat canviant. La tendència–cicle s'estima amb els filtres de Henderson.
+    referencia: |-
+      Mètodes clàssics, X-13 i SEATS
+    revisio: revisada
+
+  - id: E31-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estadístics de qualitat de X-11
+    enunciat: |-
+      Com s'interpreten els estadístics M1–M11 i Q de X-11?
+    opcions:
+      - |-
+        Valors superiors a 1 indiquen una descomposició acceptable.
+      - |-
+        Valors inferiors a 1 es consideren acceptables.
+      - |-
+        Són valors $p$: per sota de 0,05 indiquen estacionalitat.
+      - |-
+        Mesuren el nombre d'atípics detectats en el pretractament.
+    correcta: B
+    explicacio: |-
+      X-11 resumeix la qualitat de la descomposició amb els estadístics de control M1–M11 i l'estadístic global Q. Valors inferiors a 1 es consideren acceptables. No són valors $p$.
+    referencia: |-
+      Mètodes clàssics, X-13 i SEATS
+    revisio: revisada
+
+  - id: E31-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ajust concurrent
+    enunciat: |-
+      Quina diferència hi ha entre l'ajust concurrent i el parcialment concurrent?
+    opcions:
+      - |-
+        El concurrent no revisa mai les dades que ja s'han publicat.
+      - |-
+        El parcialment concurrent reestima el model amb cada dada nova.
+      - |-
+        El concurrent reestima amb cada dada; el parcial, periòdicament.
+      - |-
+        Només el parcialment concurrent fa servir prediccions als extrems.
+    correcta: C
+    explicacio: |-
+      En l'ajust concurrent, el model i els factors es reestimen cada vegada que arriba una dada nova. En el parcialment concurrent, el model es revisa periòdicament (per exemple, un cop l'any) i entremig només es reestimen paràmetres o factors. El primer aprofita millor la informació nova; el segon redueix revisions petites i freqüents.
+    referencia: |-
+      Orientacions europees d'ajust estacional
+    revisio: revisada
+
+  - id: E31-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ajust directe i indirecte
+    enunciat: |-
+      Quina afirmació sobre l'ajust directe i l'indirecte d'un agregat és correcta?
+    opcions:
+      - |-
+        Poden diferir; l'indirecte és coherent amb la suma dels components.
+      - |-
+        Han de coincidir sempre; si no, hi ha un error de càlcul.
+      - |-
+        L'indirecte desestacionalitza directament la sèrie de l'agregat.
+      - |-
+        El directe garanteix la coherència amb els components ajustats.
+    correcta: A
+    explicacio: |-
+      L'ajust directe desestacionalitza l'agregat; l'indirecte agrega components ja ajustats. Poden donar resultats diferents. L'indirecte garanteix coherència amb la suma dels components, però no ha de coincidir amb el directe. Cal documentar el mètode escollit.
+    referencia: |-
+      Orientacions europees d'ajust estacional
+    revisio: revisada
+
+  - id: E31-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Detecció d'estacionalitat
+    enunciat: |-
+      Quina afirmació sobre les proves per detectar estacionalitat és correcta?
+    opcions:
+      - |-
+        Només s'apliquen a la sèrie original, mai a la sèrie ajustada.
+      - |-
+        Si no detecten estacionalitat, s'ha d'eliminar igualment.
+      - |-
+        L'anàlisi espectral busca pics a la freqüència zero de l'espectre.
+      - |-
+        QS mira els retards estacionals, i l'espectre, pics estacionals.
+    correcta: D
+    explicacio: |-
+      La F d'estacionalitat, l'estadístic QS (basat en les autocorrelacions als retards estacionals) i l'anàlisi espectral (pics a les freqüències estacionals) s'apliquen abans i després de l'ajust, per detectar estacionalitat residual. Si no hi ha estacionalitat, no cal imposar-ne l'eliminació.
+    referencia: |-
+      Orientacions europees d'ajust estacional
+    revisio: revisada
+
+  - id: E31-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Ajust additiu
+    enunciat: |-
+      Una sèrie val 150 en un mes amb una contribució estacional additiva de $+30$. Quin és el valor desestacionalitzat?
+    opcions:
+      - |-
+        180.
+      - |-
+        150.
+      - |-
+        120.
+      - |-
+        5.
+    correcta: C
+    explicacio: |-
+      En el cas additiu, la sèrie ajustada és $Y_t-\hat S_t=150-30=120$. 180 suma la contribució, 150 no ajusta, i 5 divideix.
+    referencia: |-
+      Mètodes clàssics, X-13 i SEATS
+    revisio: revisada
+
+  - id: E31-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Ajust multiplicatiu
+    enunciat: |-
+      Una sèrie val 99 en un mes amb un factor estacional multiplicatiu de $0{,}90$. Quin és el valor desestacionalitzat?
+    opcions:
+      - |-
+        110.
+      - |-
+        $89{,}1$.
+      - |-
+        $99{,}9$.
+      - |-
+        $98{,}1$.
+    correcta: A
+    explicacio: |-
+      En el cas multiplicatiu, la sèrie ajustada és $Y_t/\hat S_t=99/0{,}90=110$. $89{,}1$ multiplica pel factor, i $99{,}9$ i $98{,}1$ el sumen o el resten com si fos additiu.
+    referencia: |-
+      Mètodes clàssics, X-13 i SEATS
+    revisio: revisada
+
+  - id: E31-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Esglaó d'intervenció
+    enunciat: |-
+      Un model és $Y_t=300+50D_t+N_t$, amb $E(N_t)=0$ i $D_t$ un esglaó que val 1 des d'una reforma. Quin és el valor esperat de $Y$ després de la reforma?
+    opcions:
+      - |-
+        300.
+      - |-
+        50.
+      - |-
+        15.000.
+      - |-
+        350.
+    correcta: D
+    explicacio: |-
+      Després de la reforma, $D_t=1$ i $E(Y_t)=300+50=350$. 300 és el nivell anterior i 50 el desplaçament; 15.000 multiplica els coeficients.
+    referencia: |-
+      Intervencions i funcions de transferència
+    revisio: revisada
+
+  - id: E31-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Funció de transferència
+    enunciat: |-
+      El model és $Y_t=10+4X_t+1{,}5X_{t-1}+N_t$. $X$ augmenta una unitat només en el període $t$. Quina és la contribució d'aquest augment a $Y_{t+1}$?
+    opcions:
+      - |-
+        4.
+      - |-
+        $1{,}5$.
+      - |-
+        $5{,}5$.
+      - |-
+        0.
+    correcta: B
+    explicacio: |-
+      A $t+1$, l'augment de $X$ entra pel terme retardat, amb coeficient $\omega_1=1{,}5$. 4 és la contribució immediata, $5{,}5$ l'acumulada, i 0 ignora el retard.
+    referencia: |-
+      Intervencions i funcions de transferència
+    revisio: revisada
+
+  - id: E31-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Descomposició multiplicativa
+    enunciat: |-
+      En una descomposició multiplicativa, la sèrie val $215{,}6$, el factor estacional és $1{,}10$ i la tendència–cicle estimada és 200. Quin és el valor desestacionalitzat?
+    opcions:
+      - |-
+        196.
+      - |-
+        200.
+      - |-
+        $237{,}16$.
+      - |-
+        $215{,}6$.
+    correcta: A
+    explicacio: |-
+      La sèrie ajustada és $Y_t/\hat S_t=215{,}6/1{,}10=196$, que inclou la tendència–cicle i la irregularitat ($200\cdot0{,}98$).
+
+      200 és la tendència, no la sèrie ajustada; $237{,}16$ multiplica pel factor, i $215{,}6$ és la sèrie original.
+    referencia: |-
+      Mètodes clàssics, X-13 i SEATS
+    revisio: revisada
+
+  - id: E31-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Calendari i estacionalitat
+    enunciat: |-
+      Una sèrie additiva val 520 en un mes. L'efecte de calendari estimat és $+12$ i la contribució estacional, $+40$. Quin és el valor corregit de calendari i desestacionalitzat?
+    opcions:
+      - |-
+        480.
+      - |-
+        508.
+      - |-
+        468.
+      - |-
+        572.
+    correcta: C
+    explicacio: |-
+      Es resten els dos efectes: $520-12-40=468$. 480 només treu l'estacionalitat, 508 només el calendari, i 572 suma l'efecte estacional en lloc de restar-lo.
+    referencia: |-
+      Efectes de calendari i valors atípics amb regARIMA
+    revisio: revisada
+
+  - id: E31-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Coeficient de dies laborables en logaritmes
+    enunciat: |-
+      En un regARIMA sobre el logaritme de les vendes, el coeficient d'un dia laborable addicional és $0{,}02$. Què indica?
+    opcions:
+      - |-
+        Que cada dia laborable afegeix 0,02 unitats a les vendes mensuals.
+      - |-
+        Que cada dia laborable afegeix 2 unitats a les vendes mensuals.
+      - |-
+        Que les vendes augmenten un 20% per cada dia laborable addicional.
+      - |-
+        Que les vendes augmenten aproximadament un 2% per dia laborable.
+    correcta: D
+    explicacio: |-
+      En logaritmes, l'efecte és multiplicatiu en l'escala original: $e^{0{,}02}-1\approx2{,}02\%$, aproximadament un 2%. No és un efecte additiu en unitats de vendes, i el 20% desplaça la coma.
+    referencia: |-
+      Efectes de calendari i valors atípics amb regARIMA
+    revisio: revisada
+
+  - id: E31-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interpretació d'una taxa interanual
+    enunciat: |-
+      Les vendes d'un sector turístic cauen un 12% interanual al març. L'any anterior, Pasqua va caure al març; aquest any, a l'abril. Quina és la lectura més adequada?
+    opcions:
+      - |-
+        Hi ha una caiguda de l'activitat del 12%, perquè la taxa és interanual.
+      - |-
+        Part de la caiguda pot ser un efecte de calendari de Pasqua.
+      - |-
+        La caiguda és estacional, perquè es compara el mateix mes.
+      - |-
+        Cal tractar el març com un canvi de nivell permanent.
+    correcta: B
+    explicacio: |-
+      Pasqua pot desplaçar activitat entre març i abril. Comparar el mateix mes de dos anys no elimina aquest efecte de calendari, de manera que part de la caiguda pot no reflectir un canvi de l'activitat subjacent.
+    referencia: |-
+      Efectes de calendari i valors atípics amb regARIMA
+    revisio: revisada
+
+  - id: E31-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Canvi transitori
+    enunciat: |-
+      Un canvi transitori (TC) té un impacte inicial de 14 unitats i un factor de decaïment de $0{,}7$ per període. Quin efecte té dos períodes després de l'impacte?
+    opcions:
+      - |-
+        $6{,}86$.
+      - |-
+        $9{,}8$.
+      - |-
+        14.
+      - |-
+        0.
+    correcta: A
+    explicacio: |-
+      L'efecte decau geomètricament: $14\cdot0{,}7^2=6{,}86$. $9{,}8$ correspon a un sol període, 14 seria un canvi de nivell (LS), i 0 un atípic additiu (AO).
+    referencia: |-
+      Efectes de calendari i valors atípics amb regARIMA
+    revisio: revisada
+
+  - id: E31-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Variació intermensual ajustada
+    enunciat: |-
+      Les vendes passen de 100 al novembre a 130 al desembre. Els factors estacionals multiplicatius són $0{,}95$ al novembre i $1{,}25$ al desembre. Quina és la variació intermensual de la sèrie ajustada?
+    opcions:
+      - |-
+        $+30{,}0\%$.
+      - |-
+        $+4{,}0\%$.
+      - |-
+        $-1{,}2\%$.
+      - |-
+        $+1{,}2\%$.
+    correcta: C
+    explicacio: |-
+      Els valors ajustats són $130/1{,}25=104$ i $100/0{,}95\approx105{,}26$:
+
+      \[ \frac{104}{105{,}26}-1\approx-1{,}2\%. \]
+
+      $+30\%$ és la variació original, $+4\%$ compara el desembre ajustat amb el novembre sense ajustar, i $+1{,}2\%$ calcula la taxa a l'inrevés.
+    referencia: |-
+      Ajust estacional i intervencions
+    revisio: revisada
+
+  - id: E31-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Filtre estacional 3×3
+    enunciat: |-
+      Un filtre estacional $3\times3$ de X-11 és una mitjana mòbil de 3 termes aplicada a una altra de 3 termes sobre el mateix mes de diversos anys. Quants anys abasta i quin pes té l'any central?
+    opcions:
+      - |-
+        3 anys, pes 1/3.
+      - |-
+        9 anys, pes 1/9.
+      - |-
+        5 anys, pes 1/5.
+      - |-
+        5 anys, pes 1/3.
+    correcta: D
+    explicacio: |-
+      Componre dues mitjanes de 3 termes dona 5 termes amb pesos $(1,2,3,2,1)/9$. L'any central pesa $3/9=1/3$.
+
+      3 anys oblida la composició, 9 multiplica les longituds, i 1/5 suposa pesos iguals.
+    referencia: |-
+      Mètodes clàssics, X-13 i SEATS
+    revisio: revisada
+
+  - id: E31-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Filtre estacional 3×5
+    enunciat: |-
+      Un filtre estacional $3\times5$ compon una mitjana de 3 termes amb una de 5 termes. Quants anys abasta i quin pes té l'any central?
+    opcions:
+      - |-
+        5 anys, pes 1/5.
+      - |-
+        7 anys, pes 1/5.
+      - |-
+        8 anys, pes 1/8.
+      - |-
+        15 anys, pes 1/15.
+    correcta: B
+    explicacio: |-
+      La composició abasta $3+5-1=7$ anys, amb pesos $(1,2,3,3,3,2,1)/15$. L'any central pesa $3/15=1/5$.
+
+      8 suma les longituds, 15 les multiplica, i 5 anys ignora la mitjana de 3 termes.
+    referencia: |-
+      Mètodes clàssics, X-13 i SEATS
+    revisio: revisada
+
+  - id: E31-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Funció de transferència amb decaïment
+    enunciat: |-
+      Una funció de transferència dona a un augment puntual unitari de $X$ una contribució immediata de 5 sobre $Y$, que després es multiplica per $0{,}6$ a cada període. Quina és la contribució acumulada total?
+    opcions:
+      - |-
+        $12{,}5$.
+      - |-
+        $8{,}0$.
+      - |-
+        $8{,}33$.
+      - |-
+        $5{,}0$.
+    correcta: A
+    explicacio: |-
+      Les contribucions són $5$, $5\cdot0{,}6$, $5\cdot0{,}6^2$…, i la suma és
+
+      \[ \frac{5}{1-0{,}6}=12{,}5. \]
+
+      $8{,}0$ només suma els dos primers períodes, $8{,}33$ divideix per $0{,}6$, i $5{,}0$ és la contribució immediata.
+    referencia: |-
+      Intervencions i funcions de transferència
+    revisio: revisada
+
+  - id: E31-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Intervenció en logaritmes
+    enunciat: |-
+      En un model sobre el logaritme d'una sèrie, el coeficient d'un esglaó de reforma és $0{,}05$. Quin és el canvi de nivell estimat en l'escala original?
+    opcions:
+      - |-
+        $0{,}05$ unitats.
+      - |-
+        $5{,}00\%$ exactament.
+      - |-
+        $5{,}13\%$.
+      - |-
+        $105\%$.
+    correcta: C
+    explicacio: |-
+      Un esglaó en logaritmes implica un efecte multiplicatiu: $e^{0{,}05}-1\approx5{,}13\%$. El 5% és només l'aproximació per a coeficients petits; 0,05 unitats l'interpreta com additiu, i 105% confon el factor amb la variació.
+    referencia: |-
+      Intervencions i funcions de transferència
+    revisio: revisada
+
+  - id: E31-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Confusió entre AO i LS
+    enunciat: |-
+      Una sèrie cau 30 unitats al juliol i es manté en el nou nivell. L'analista ho modelitza com un atípic additiu (AO) en el juliol. Quina conseqüència pot tenir?
+    opcions:
+      - |-
+        Cap: l'AO recull correctament un canvi persistent de nivell.
+      - |-
+        El canvi desapareix completament de la sèrie ajustada publicada.
+      - |-
+        L'efecte de calendari del mes de juliol queda eliminat de la sèrie.
+      - |-
+        El desplaçament posterior pot contaminar els components estimats.
+    correcta: D
+    explicacio: |-
+      Un AO només afecta un període; el desplaçament que continua els mesos següents correspon a un canvi de nivell (LS). Si es modelitza malament, la part no recollida pot traslladar-se indegudament a altres components, com l'estacional.
+    referencia: |-
+      Efectes de calendari i valors atípics amb regARIMA
+    revisio: revisada
+
+  - id: E31-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Correcció de calendari i ajust estacional
+    enunciat: |-
+      Un regARIMA en nivells estima 15 unitats per dia laborable addicional. Un mes té un dia laborable més que la mitjana, la sèrie val 615 i la contribució estacional additiva és $-20$. Quin és el valor corregit de calendari i desestacionalitzat?
+    opcions:
+      - |-
+        600.
+      - |-
+        620.
+      - |-
+        580.
+      - |-
+        635.
+    correcta: B
+    explicacio: |-
+      L'efecte de calendari és $+15$: la sèrie corregida de calendari és 600. Treure una contribució estacional negativa vol dir sumar-la:
+
+      \[ 600-(-20)=620. \]
+
+      600 només corregeix el calendari, 580 resta els 20 en lloc de sumar-los, i 635 oblida el calendari.
+    referencia: |-
+      Efectes de calendari i valors atípics amb regARIMA
+    revisio: revisada
+
+  - id: E31-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Factor estacional en logaritmes
+    enunciat: |-
+      Una sèrie positiva es descompon en logaritmes. Un mes té una sèrie de $221{,}03$ i un component estacional logarítmic de $0{,}1$. Quin és el valor desestacionalitzat en l'escala original?
+    opcions:
+      - |-
+        $220{,}93$.
+      - |-
+        $200{,}94$.
+      - |-
+        $200{,}00$.
+      - |-
+        $244{,}28$.
+    correcta: C
+    explicacio: |-
+      El factor estacional és $e^{0{,}1}\approx1{,}105$, i
+
+      \[ \frac{221{,}03}{e^{0{,}1}}\approx200{,}00. \]
+
+      $220{,}93$ resta 0,1 en l'escala original, $200{,}94$ divideix per 1,1, i $244{,}28$ multiplica pel factor.
+    referencia: |-
+      Mètodes clàssics, X-13 i SEATS
+    revisio: revisada
+
+  - id: E31-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ajust directe i indirecte
+    enunciat: |-
+      Un agregat és la suma de tres components, que ajustats per separat valen 120, 85 i 45. L'ajust directe de l'agregat dona 247. Quina afirmació és correcta?
+    opcions:
+      - |-
+        L'indirecte val 250 i és coherent amb la suma dels components.
+      - |-
+        L'indirecte val 247 i és coherent amb la suma dels components.
+      - |-
+        L'indirecte val 250, i la diferència amb 247 indica un error.
+      - |-
+        Cal publicar la mitjana, 248,5, per conciliar els dos valors.
+    correcta: A
+    explicacio: |-
+      L'ajust indirecte suma els components ajustats: $120+85+45=250$. És coherent amb la suma, però pot diferir de l'ajust directe de l'agregat sense que hi hagi cap error. Cal documentar el mètode, no fer-ne la mitjana.
+    referencia: |-
+      Orientacions europees d'ajust estacional
+    revisio: revisada
+
+  - id: E31-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estacionalitat residual
+    enunciat: |-
+      Després d'ajustar una sèrie, la prova QS sobre la sèrie ajustada dona $p=0{,}01$ i l'espectre mostra pics a les freqüències estacionals. Què s'ha de fer?
+    opcions:
+      - |-
+        Publicar-la: la volatilitat és pròpia de la sèrie ajustada.
+      - |-
+        Suavitzar la sèrie ajustada amb una mitjana mòbil.
+      - |-
+        Substituir la sèrie ajustada per la tendència–cicle.
+      - |-
+        Revisar l'ajust, perquè hi ha estacionalitat residual.
+    correcta: D
+    explicacio: |-
+      QS i els pics espectrals a les freqüències estacionals indiquen estacionalitat residual: cal revisar el pretractament, el model o els filtres. La irregularitat és normal, però no explica un patró estacional que persisteix; la tendència–cicle és una altra sèrie.
+    referencia: |-
+      Orientacions europees d'ajust estacional
+    revisio: revisada
+
+  - id: E31-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Rampa d'intervenció
+    enunciat: |-
+      Un model és $Y_t=100+5R_t+N_t$, on la rampa $R_t$ val 0 abans d'una reforma i 1, 2, 3… en els períodes successius des de la reforma. Quina és la contribució de la reforma en el tercer període des que comença?
+    opcions:
+      - |-
+        5.
+      - |-
+        15.
+      - |-
+        0.
+      - |-
+        20.
+    correcta: B
+    explicacio: |-
+      En el tercer període, $R_t=3$ i la contribució és $5\cdot3=15$. 5 correspon a un esglaó, 0 a un pols ja passat, i 20 compta un període de més.
+    referencia: |-
+      Intervencions i funcions de transferència
+    revisio: revisada

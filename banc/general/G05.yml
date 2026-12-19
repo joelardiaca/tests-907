@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       Segons l'article 78 de l'LOPDGDD, les sancions d'entre 40.001 i 300.000 euros prescriuen al cap de dos anys. La prescripció de les sancions depèn de la quantia imposada i no de la classificació de la infracció.
     revisio: pendent
+
+  - id: G05-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Norma principal de protecció de dades
+    origen: |-
+      test2024: tema 5, pregunta 1
+    enunciat: |-
+      Quina és la norma principal i preferent que regula el dret fonamental a la protecció de dades personals, també a Catalunya?
+    opcions:
+      - |-
+        La Llei orgànica 3/2018 (LOPDGDD).
+      - |-
+        El Reglament (UE) 2016/679 (RGPD).
+      - |-
+        La Llei 32/2010, de l'Autoritat Catalana de Protecció de Dades.
+      - |-
+        L'article 18.4 de la Constitució.
+    correcta: B
+    explicacio: |-
+      El RGPD és la norma principal i preferent, directament aplicable als estats membres. L'LOPDGDD adapta i complementa l'ordenament espanyol al RGPD i regula els drets digitals; la Llei 32/2010 regula l'APDCAT, i la Constitució reconeix el dret, però no en conté la regulació detallada.
+    referencia: |-
+      Marc normatiu de la protecció de dades
+    revisio: revisada
+
+  - id: G05-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Dades de persones difuntes
+    origen: |-
+      test2024: tema 5, pregunta 2
+    enunciat: |-
+      Quin règim s'aplica a les dades personals de les persones difuntes?
+    opcions:
+      - |-
+        El RGPD s'hi aplica íntegrament, com a les de les persones vives.
+      - |-
+        No s'hi aplica ni el RGPD ni cap previsió de l'LOPDGDD.
+      - |-
+        El RGPD s'hi aplica, però només pel que fa al dret de supressió.
+      - |-
+        No s'hi aplica el RGPD, però l'LOPDGDD hi dona drets als hereus.
+    correcta: D
+    explicacio: |-
+      El RGPD no s'aplica a les dades de les persones difuntes. Tanmateix, l'article 3 de l'LOPDGDD permet als familiars, persones vinculades de fet, hereus i persones o institucions designades pel difunt sol·licitar l'accés, la rectificació o la supressió de les seves dades, llevat de prohibició expressa del difunt o legal.
+    referencia: |-
+      Art. 3 LOPDGDD
+    revisio: revisada
+
+  - id: G05-013
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Encarregat del tractament
+    origen: |-
+      test2024: tema 5, pregunta 3
+    enunciat: |-
+      Qui és l'encarregat del tractament?
+    opcions:
+      - |-
+        Qui tracta dades personals per compte del responsable.
+      - |-
+        Qui decideix les finalitats i els mitjans del tractament.
+      - |-
+        Qui supervisa el compliment de la normativa per encàrrec.
+      - |-
+        Qui ostenta la representació legal del responsable.
+    correcta: A
+    explicacio: |-
+      L'encarregat és la persona física o jurídica, autoritat pública, servei o altre organisme que tracta dades personals per compte del responsable. Qui decideix les finalitats i els mitjans és el responsable; la supervisió del compliment correspon al delegat de protecció de dades, i la representació legal no defineix cap d'aquests rols.
+    referencia: |-
+      Responsable i encarregat del tractament
+    revisio: revisada
+
+  - id: G05-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Identificació en la publicació d'actes
+    origen: |-
+      test2024: tema 5, pregunta 4
+    enunciat: |-
+      D'acord amb la disposició addicional setena de l'LOPDGDD, com s'ha d'identificar una persona interessada en la publicació d'un acte administratiu?
+    opcions:
+      - |-
+        Amb el nom i cognoms i el número complet del document.
+      - |-
+        Només amb el número complet del document identificatiu.
+      - |-
+        Amb el nom i cognoms i quatre xifres aleatòries del document.
+      - |-
+        Només amb el nom i cognoms, sense cap xifra del document.
+    correcta: C
+    explicacio: |-
+      En la publicació d'actes administratius s'identifica la persona amb el nom i cognoms i quatre xifres numèriques aleatòries del document identificatiu. En les notificacions mitjançant anuncis s'utilitza exclusivament el número complet del document. Només s'usen el nom i els cognoms si la persona no té document, i mai no es poden publicar junts el nom i cognoms i el número complet.
+    referencia: |-
+      DA 7a LOPDGDD
+    revisio: revisada
+
+  - id: G05-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Registre d'activitats de tractament
+    origen: |-
+      test2024: tema 5, pregunta 5
+    enunciat: |-
+      Quina d'aquestes informacions no ha de figurar al registre d'activitats de tractament (RAT) d'un responsable?
+    opcions:
+      - |-
+        Les violacions de seguretat patides i les mesures adoptades.
+      - |-
+        Les dades de contacte del responsable i del delegat de protecció de dades.
+      - |-
+        Les categories de persones interessades i de dades personals.
+      - |-
+        Les finalitats del tractament i, en el sector públic, la base jurídica.
+    correcta: A
+    explicacio: |-
+      El RAT inclou, entre altres elements, les dades de contacte del responsable i del DPD, les finalitats, les categories d'interessats i de dades, els destinataris, les transferències, els terminis de supressió i les mesures de seguretat; l'article 31 de l'LOPDGDD exigeix identificar-ne també les bases jurídiques. Les violacions de seguretat es documenten a part: aquesta documentació és diferent del RAT.
+    referencia: |-
+      Art. 30 RGPD i art. 31 LOPDGDD
+    revisio: revisada
+
+  - id: G05-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Notificació de violacions de seguretat
+    origen: |-
+      test2024: tema 5, pregunta 6
+    enunciat: |-
+      Quan s'ha de notificar a l'autoritat de control una violació de seguretat que cal notificar?
+    opcions:
+      - |-
+        En un màxim de 48 hores des que se'n té constància.
+      - |-
+        En un màxim de 72 hores des que se'n té constància.
+      - |-
+        En un màxim d'un mes des que se'n té constància.
+      - |-
+        En un màxim de cinc dies hàbils des que se'n té constància.
+    correcta: B
+    explicacio: |-
+      L'article 33 del RGPD obliga el responsable a notificar la violació sense dilació indeguda i, si és possible, en un màxim de 72 hores des que en tingui constància. Si la notificació es fa més tard, cal justificar-ne el retard. No cal notificar-la si és improbable que comporti un risc per als drets i llibertats.
+    referencia: |-
+      Art. 33 RGPD
+    revisio: revisada
+
+  - id: G05-017
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Qui ha de complir el deure d'informació
+    origen: |-
+      test2024: tema 5, pregunta 7
+    enunciat: |-
+      Quan les dades es recullen directament de la persona interessada, a qui correspon el deure d'informar-la?
+    opcions:
+      - |-
+        Sempre al responsable, sense possibilitat d'encàrrec.
+      - |-
+        Al delegat de protecció de dades del responsable.
+      - |-
+        Al responsable, que ho pot encomanar a l'encarregat.
+      - |-
+        Sempre a l'encarregat que fa la recollida de dades.
+    correcta: C
+    explicacio: |-
+      El deure d'informar correspon al responsable, encara que es pot encomanar a l'encarregat quan aquest recull les dades. No és una funció del delegat de protecció de dades, ni correspon sempre a l'encarregat.
+    referencia: |-
+      Arts. 13 i 14 RGPD
+    revisio: revisada
+
+  - id: G05-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Dret a l'oblit a Internet
+    origen: |-
+      test2024: tema 5, pregunta 8
+    enunciat: |-
+      Quina afirmació sobre el dret de supressió i el dret a l'oblit és correcta?
+    opcions:
+      - |-
+        Només es pot exercir quan es retira el consentiment donat.
+      - |-
+        No es pot exercir davant les administracions públiques.
+      - |-
+        Només afecta dades que ja no són necessàries per a la finalitat.
+      - |-
+        Permet demanar als cercadors que suprimeixin enllaços dels resultats.
+    correcta: D
+    explicacio: |-
+      El dret a l'oblit a Internet (art. 93 LOPDGDD) permet sol·licitar als motors de cerca que eliminin determinats enllaços dels resultats obtinguts a partir del nom d'una persona. La supressió té diversos supòsits (dades innecessàries, retirada del consentiment, oposició, tractament il·lícit, entre altres), i també es pot exercir davant les administracions, amb les excepcions previstes.
+    referencia: |-
+      Art. 17 RGPD i art. 93 LOPDGDD
+    revisio: revisada
+
+  - id: G05-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Dret d'oposició per motius particulars
+    origen: |-
+      test2024: tema 5, pregunta 9
+    enunciat: |-
+      En quin cas no procedeix el dret d'oposició exercit per motius relacionats amb una situació particular?
+    opcions:
+      - |-
+        Quan el tractament es basa en una missió d'interès públic.
+      - |-
+        Quan es basa en una obligació legal o en l'execució d'un contracte.
+      - |-
+        Quan es basa en l'exercici de poders públics.
+      - |-
+        Quan es basa en l'interès legítim del responsable o d'un tercer.
+    correcta: B
+    explicacio: |-
+      L'article 21 del RGPD permet oposar-se per motius particulars quan la base jurídica és una missió d'interès públic o l'exercici de poders públics (art. 6.1.e) o l'interès legítim del responsable o d'un tercer (art. 6.1.f). No procedeix quan la base és el compliment d'una obligació legal o l'execució d'un contracte.
+    referencia: |-
+      Art. 21 RGPD
+    revisio: revisada
+
+  - id: G05-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Règim sancionador de les administracions
+    origen: |-
+      test2024: tema 5, pregunta 10
+    enunciat: |-
+      Una administració pública ha vulnerat el RGPD i hi havia informes tècnics desatesos que alertaven de la infracció, imputable a un directiu. Què ha d'incloure la resolució?
+    opcions:
+      - |-
+        Amonestació, mesures correctores i amonestació publicada del càrrec.
+      - |-
+        Una multa econòmica a l'administració, d'acord amb el règim general del RGPD.
+      - |-
+        Només la declaració de la infracció, sense cap altra conseqüència.
+      - |-
+        La declaració de la infracció i les mesures correctores, sense més.
+    correcta: A
+    explicacio: |-
+      A les administracions públiques s'aplica un règim específic: la resolució les sanciona amb una amonestació i estableix les mesures perquè cessi la conducta o se'n corregeixin els efectes, sense multes econòmiques. Si la infracció és imputable a autoritats o directius i hi ha informes tècnics o recomanacions desatesos, la resolució ha d'incloure una amonestació amb la denominació del càrrec responsable i ordenar-ne la publicació al diari oficial.
+    referencia: |-
+      Art. 77 LOPDGDD
+    revisio: revisada

@@ -27,7 +27,7 @@ preguntes:
     correcta: C
     explicacio: |-
       Els comptes ambientals són comptes satèl·lit que amplien la comptabilitat nacional amb informació sobre les relacions entre economia i medi ambient. Combinen magnituds físiques i monetàries, sense substituir el PIB ni exigir que tots els impactes es valorin en euros.
-    revisio: pendent
+    revisio: revisada
 
   - id: E41-002
     tipus: teorica
@@ -51,11 +51,11 @@ preguntes:
     correcta: B
     explicacio: |-
       La recollida selectiva neta s'obté descomptant els impropis de la recollida selectiva bruta. El reciclatge és una transformació posterior dels residus. Encara que s'hagin descomptat els impropis, poden produir-se pèrdues durant el tractament.
-    revisio: pendent
+    revisio: revisada
 
   - id: E41-003
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Desacoblament absolut
@@ -75,11 +75,11 @@ preguntes:
     correcta: B
     explicacio: |-
       Hi ha desacoblament absolut quan l'activitat econòmica augmenta mentre disminueix la pressió ambiental considerada. Si totes dues augmenten, però la pressió ho fa més lentament, el desacoblament és relatiu.
-    revisio: pendent
+    revisio: revisada
 
   - id: E41-004
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Explotació agrària
@@ -99,7 +99,7 @@ preguntes:
     correcta: D
     explicacio: |-
       L'explotació es defineix per la gestió única i l'ús de mitjans de producció comuns. Pot comprendre diverses parcel·les amb diferents règims de tinença. El titular i el cap de l'explotació poden ser persones diferents.
-    revisio: pendent
+    revisio: revisada
 
   - id: E41-005
     tipus: teorica
@@ -123,7 +123,7 @@ preguntes:
     correcta: A
     explicacio: |-
       El criteri és la vinculació de l'activitat amb el mar i els seus recursos. La ubicació en un municipi costaner no és suficient. En activitats mixtes cal atribuir-hi només la part corresponent per evitar sobreestimacions.
-    revisio: pendent
+    revisio: revisada
 
   - id: E41-006
     tipus: practica
@@ -146,14 +146,14 @@ preguntes:
         3.125 €/tona.
     correcta: A
     explicacio: |-
-      Primer es calcula el consum domèstic de materials:
+      Primer es calcula el consum domèstic de materials, en milions de tones:
 
-      \[ CDM=ED+M-X=80+50-30=100 \quad\text{milions de tones}. \]
+      \[ CDM=ED+M-X=80+50-30=100. \]
 
       La productivitat material, amb el PIB en milions d'euros i el CDM en milions de tones, és:
 
       \[ P_M=\frac{PIB}{CDM} =\frac{250.000}{100} =2.500\text{ €/tona}. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E41-007
     tipus: practica
@@ -185,7 +185,7 @@ preguntes:
       \[ \frac{720}{2.000}\cdot100=36\%. \]
 
       El 45% correspondria a la recollida selectiva bruta.
-    revisio: pendent
+    revisio: revisada
 
   - id: E41-008
     tipus: practica
@@ -217,11 +217,11 @@ preguntes:
       \[ E=P_{\mathrm{mitjana}}\cdot t =4\text{ MW}\cdot5\text{ h} =20\text{ MWh}. \]
 
       Els MW mesuren potència; els MWh, energia.
-    revisio: pendent
+    revisio: revisada
 
   - id: E41-009
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Renda agrària
@@ -242,12 +242,14 @@ preguntes:
     explicacio: |-
       El valor afegit brut i el net són:
 
-      \[ VAB=1.200-500=700, \qquad VAN=700-100=600. \]
+      \[ VAB=1.200-500=700, \]
+
+      \[ VAN=700-100=600. \]
 
       La renda agrària s'obté afegint les altres subvencions a la producció i restant els altres impostos:
 
       \[ \text{Renda agrària}=600+60-20 =640\text{ milions d'euros}. \]
-    revisio: pendent
+    revisio: revisada
 
   - id: E41-010
     tipus: practica
@@ -283,4 +285,974 @@ preguntes:
       \[ \frac{80-70}{70}\cdot100\approx14,3\%. \]
 
       Una evolució favorable no implica que la fita ja s'hagi assolit.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E41-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Estocs i fluxos
+    enunciat: |-
+      Quina d'aquestes magnituds és un estoc?
+    opcions:
+      - |-
+        Els residus generats durant un any.
+      - |-
+        L'energia consumida durant un mes.
+      - |-
+        Les emissions anuals d'un sector.
+      - |-
+        La superfície forestal en una data.
+    correcta: D
+    explicacio: |-
+      Un estoc és una quantitat existent en un moment, com la superfície forestal. Els residus generats, l'energia consumida o les emissions durant un període són fluxos.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Comptes satèl·lit
+    enunciat: |-
+      Per què es diu que els comptes ambientals són comptes satèl·lit?
+    opcions:
+      - |-
+        Perquè es calculen amb imatges de satèl·lits d'observació.
+      - |-
+        Perquè amplien els comptes econòmics sense substituir-los.
+      - |-
+        Perquè substitueixen el PIB per un indicador verd.
+      - |-
+        Perquè només inclouen magnituds físiques, no monetàries.
+    correcta: B
+    explicacio: |-
+      Els comptes satèl·lit amplien la informació dels comptes econòmics sense substituir-ne l'estructura central, amb criteris compatibles amb la comptabilitat nacional. Combinen magnituds físiques i monetàries.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Unitats d'energia
+    enunciat: |-
+      En quina unitat s'expressa habitualment l'energia produïda durant un període?
+    opcions:
+      - |-
+        En megawatts hora (MWh).
+      - |-
+        En megawatts (MW).
+      - |-
+        En megawatts per hora (MW/h).
+      - |-
+        En quilovolts (kV).
+    correcta: A
+    explicacio: |-
+      L'energia és la quantitat produïda o consumida durant un període i s'expressa, per exemple, en MWh. Els MW mesuren potència, és a dir, capacitat en un instant.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Economia circular
+    enunciat: |-
+      Quina afirmació sobre l'economia circular és correcta?
+    opcions:
+      - |-
+        Es limita al reciclatge dels residus municipals.
+      - |-
+        Consisteix a incinerar residus per obtenir energia.
+      - |-
+        Inclou prevenir, reparar, reutilitzar i reciclar.
+      - |-
+        Només afecta el disseny de productes industrials.
+    correcta: C
+    explicacio: |-
+      L'economia circular busca reduir l'extracció de recursos i la generació de residus mantenint el valor dels productes durant més temps: inclou prevenir, dissenyar productes duradors, compartir, reparar, reutilitzar i reciclar. No es limita al reciclatge.
+    referencia: |-
+      Economia circular i indicadors ODS
+    revisio: revisada
+
+  - id: E41-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Agenda 2030
+    enunciat: |-
+      Quants objectius i fites conté l'Agenda 2030 de les Nacions Unides?
+    opcions:
+      - |-
+        15 objectius i 231 fites.
+      - |-
+        17 objectius i 169 fites.
+      - |-
+        17 objectius i 231 fites.
+      - |-
+        8 objectius i 21 fites.
+    correcta: B
+    explicacio: |-
+      L'Agenda 2030 conté 17 ODS i 169 fites. El marc mundial té 231 indicadors únics, no 231 fites.
+    referencia: |-
+      Economia circular i indicadors ODS
+    revisio: revisada
+
+  - id: E41-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Impostos ambientals
+    enunciat: |-
+      Quin criteri determina que un impost es classifiqui com a ambiental?
+    opcions:
+      - |-
+        Que la base imposable estigui lligada a un efecte ambiental negatiu.
+      - |-
+        Que la recaptació es destini a actuacions de protecció ambiental.
+      - |-
+        Que el nom de l'impost faci referència explícita al medi ambient.
+      - |-
+        Que el paguin principalment empreses del sector energètic.
+    correcta: A
+    explicacio: |-
+      Un impost es classifica com a ambiental per la naturalesa de la seva base imposable, vinculada a un efecte ambiental negatiu. No depèn només del nom de l'impost ni de la destinació de la recaptació.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      SEEA
+    enunciat: |-
+      Què descriu el SEEA-Comptabilitat d'ecosistemes (2021)?
+    opcions:
+      - |-
+        Els fluxos físics de materials i energia de l'economia.
+      - |-
+        Els impostos i les subvencions ambientals dels estats.
+      - |-
+        L'extensió i la condició dels ecosistemes i els seus serveis.
+      - |-
+        Les emissions del territori classificades per processos.
+    correcta: C
+    explicacio: |-
+      El SEEA-Comptabilitat d'ecosistemes descriu l'extensió i la condició dels ecosistemes i els serveis que proporcionen. Els fluxos físics i monetaris i els actius ambientals els tracta el SEEA-Marc central (2012).
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Compte d'emissions atmosfèriques
+    enunciat: |-
+      Quin principi segueix el compte d'emissions atmosfèriques?
+    opcions:
+      - |-
+        El territorial, com els convenis sobre el canvi climàtic.
+      - |-
+        El de propietat dels actius que generen les emissions.
+      - |-
+        El de destinació final dels productes consumits.
+      - |-
+        El de residència, com la comptabilitat nacional.
+    correcta: D
+    explicacio: |-
+      El compte d'emissions segueix el principi de residència: inclou les emissions de les unitats residents, també a l'estranger, per branques d'activitat i llars. L'inventari d'emissions segueix el principi territorial.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Consum de materials i petjada material
+    enunciat: |-
+      Quina diferència hi ha entre el consum domèstic de materials i la petjada material?
+    opcions:
+      - |-
+        El consum domèstic només inclou el consum de les llars.
+      - |-
+        La petjada inclou les matèries primeres de tota la cadena.
+      - |-
+        La petjada exclou els materials importats de l'estranger.
+      - |-
+        Són la mateixa mesura amb dos noms diferents.
+    correcta: B
+    explicacio: |-
+      La petjada material considera les matèries primeres necessàries al llarg de les cadenes de producció dels béns consumits, incloses les extretes a l'estranger. El consum domèstic ($ED+M-X$) inclou els materials de tota l'activitat econòmica, no només de les llars.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Jerarquia de residus
+    enunciat: |-
+      Quin és l'ordre de la jerarquia de residus de la Directiva marc?
+    opcions:
+      - |-
+        Reciclatge, prevenció, valorització, reutilització i eliminació.
+      - |-
+        Prevenció, reciclatge, reutilització, eliminació i valorització.
+      - |-
+        Prevenció, reutilització, reciclatge, valorització i eliminació.
+      - |-
+        Valorització, prevenció, reciclatge, reutilització i eliminació.
+    correcta: C
+    explicacio: |-
+      La Directiva 2008/98/CE estableix l'ordre: prevenció, preparació per a la reutilització, reciclatge, altres formes de valorització (com l'energètica) i, en últim lloc, eliminació.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Intensitat energètica
+    enunciat: |-
+      Per què convé utilitzar el PIB en volum per comparar la intensitat energètica entre anys?
+    opcions:
+      - |-
+        Per evitar l'efecte de la variació dels preus.
+      - |-
+        Perquè el consum d'energia s'expressa en euros.
+      - |-
+        Perquè el PIB nominal no inclou el sector energètic.
+      - |-
+        Per eliminar els canvis d'estructura productiva.
+    correcta: A
+    explicacio: |-
+      La intensitat energètica és el consum d'energia sobre el PIB. Amb el PIB en volum s'evita l'efecte dels preus. Els canvis d'estructura productiva continuen influint-hi: una disminució no reflecteix només millores d'eficiència.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa d'ús circular de materials
+    enunciat: |-
+      Quina afirmació sobre la taxa d'ús circular de materials és correcta?
+    opcions:
+      - |-
+        Equival al percentatge de residus municipals reciclats.
+      - |-
+        És la relació entre el PIB i el consum de materials.
+      - |-
+        Mesura els residus generats per habitant i any.
+      - |-
+        Mesura el pes dels materials recuperats en el total usat.
+    correcta: D
+    explicacio: |-
+      La taxa d'ús circular mesura la contribució dels materials recuperats al conjunt de materials utilitzats. No equival al percentatge de residus reciclats: es pot reciclar molt i continuar consumint moltes matèries primeres. PIB/CDM és la productivitat material.
+    referencia: |-
+      Economia circular i indicadors ODS
+    revisio: revisada
+
+  - id: E41-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Unitat de treball any
+    enunciat: |-
+      Què és una unitat de treball any (UTA)?
+    opcions:
+      - |-
+        El nombre de persones que treballen a l'explotació.
+      - |-
+        El treball d'una persona a jornada completa un any.
+      - |-
+        Les hores treballades per hectàrea de SAU.
+      - |-
+        El treball necessari per obtenir una tona de producte.
+    correcta: B
+    explicacio: |-
+      La UTA és el treball equivalent al d'una persona a jornada completa durant un any. Dues persones a mitja jornada tot l'any representen aproximadament una UTA: comptar persones i UTA respon a preguntes diferents.
+    referencia: |-
+      Cens agrari, explotacions i comptes agraris
+    revisio: revisada
+
+  - id: E41-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Objectius de reciclatge
+    enunciat: |-
+      Quins objectius de preparació per a la reutilització i reciclatge de residus municipals fixa la Directiva marc per a 2025, 2030 i 2035?
+    opcions:
+      - |-
+        50%, 55% i 60%, sobre la recollida selectiva bruta.
+      - |-
+        55%, 60% i 65%, sobre la recollida selectiva bruta.
+      - |-
+        55%, 60% i 65%, amb el residu que entra a reciclatge.
+      - |-
+        60%, 65% i 70%, amb el residu que entra a reciclatge.
+    correcta: C
+    explicacio: |-
+      Els objectius són el 55% el 2025, el 60% el 2030 i el 65% el 2035. Es calculen amb el residu que entra efectivament a reciclatge, no amb la recollida selectiva bruta; per això el percentatge oficial sol ser inferior al de recollida selectiva.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ampliació del marc europeu
+    enunciat: |-
+      Què va incorporar el Reglament (UE) 2024/3024 al marc europeu de comptes ambientals?
+    opcions:
+      - |-
+        Comptes forestals, de subvencions ambientals i d'ecosistemes.
+      - |-
+        Els comptes d'emissions atmosfèriques i d'impostos ambientals.
+      - |-
+        La substitució del SEEA pel sistema europeu de comptes.
+      - |-
+        La publicació obligatòria de la petjada material municipal.
+    correcta: A
+    explicacio: |-
+      El Reglament (UE) 2024/3024 va ampliar el marc del Reglament 691/2011 amb comptes forestals, de subvencions ambientals i d'ecosistemes. La incorporació normativa d'un compte no implica que tots els resultats ja estiguin disponibles per a qualsevol territori.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Producció estàndard
+    enunciat: |-
+      Quina afirmació sobre la producció estàndard d'una explotació agrària és correcta?
+    opcions:
+      - |-
+        És la facturació observada de l'explotació aquell any.
+      - |-
+        És el benefici net de l'explotació després de subvencions.
+      - |-
+        Es mesura en unitats ramaderes i hectàrees de SAU.
+      - |-
+        Mesura la dimensió econòmica; no és el benefici efectiu.
+    correcta: D
+    explicacio: |-
+      La producció estàndard és el valor monetari estimat de la producció en condicions mitjanes i s'utilitza per mesurar la dimensió econòmica i classificar les explotacions. No és el benefici efectiu ni la facturació observada d'aquell any.
+    referencia: |-
+      Cens agrari, explotacions i comptes agraris
+    revisio: revisada
+
+  - id: E41-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cens agrari 2020
+    enunciat: |-
+      Quina afirmació sobre el Cens agrari 2020 és correcta?
+    opcions:
+      - |-
+        Va obtenir totes les variables per entrevista a cada explotació.
+      - |-
+        L'INE el va elaborar amb un ús intensiu de registres administratius.
+      - |-
+        S'elabora cada cinc anys, alternant amb les enquestes d'estructura.
+      - |-
+        El seu univers no aplica llindars de superfície ni de bestiar.
+    correcta: B
+    explicacio: |-
+      El Cens agrari 2020 el va elaborar l'INE amb un ús intensiu de registres administratius. Té caràcter aproximadament decennal, i l'univers es delimita amb llindars de superfície, conreus o bestiar; un cens no exigeix entrevistar totes les unitats.
+    referencia: |-
+      Cens agrari, explotacions i comptes agraris
+    revisio: revisada
+
+  - id: E41-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Subvencions sobre els productes
+    enunciat: |-
+      En calcular la renda agrària, com es tracten les subvencions sobre els productes?
+    opcions:
+      - |-
+        Se sumen al VAN juntament amb les altres subvencions.
+      - |-
+        Es resten del VAB igual que els impostos sobre la producció.
+      - |-
+        Ja són a la producció a preus bàsics: no es tornen a sumar.
+      - |-
+        S'exclouen de tot el compte econòmic del sector agrari.
+    correcta: C
+    explicacio: |-
+      Les subvencions i impostos sobre els productes ja intervenen en la valoració de la producció a preus bàsics. La renda agrària és el VAN més les altres subvencions a la producció i menys els altres impostos sobre la producció.
+    referencia: |-
+      Cens agrari, explotacions i comptes agraris
+    revisio: revisada
+
+  - id: E41-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      VAB i volum de negoci
+    enunciat: |-
+      Per què el VAB és més adequat que el volum de negoci per mesurar l'aportació agregada de l'economia blava?
+    opcions:
+      - |-
+        Perquè evita duplicar les compres entre empreses.
+      - |-
+        Perquè inclou totes les activitats dels municipis costaners.
+      - |-
+        Perquè mesura també l'estat dels ecosistemes marins.
+      - |-
+        Perquè compta persones ocupades i no llocs de treball.
+    correcta: A
+    explicacio: |-
+      El volum de negoci pot incorporar el valor de compres a altres empreses, i sumar-lo entre sectors genera duplicitats. El VAB descompta els consums intermedis i és més adequat per mesurar l'aportació econòmica agregada.
+    referencia: |-
+      Economia blava
+    revisio: revisada
+
+  - id: E41-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interpretació d'indicadors ODS
+    enunciat: |-
+      Quina precaució és necessària en interpretar un indicador ODS?
+    opcions:
+      - |-
+        Suposar que el marc d'Idescat és idèntic al de la UE.
+      - |-
+        Donar l'objectiu per assolit si millora respecte de l'any anterior.
+      - |-
+        Agregar-lo amb els altres indicadors en un índex únic.
+      - |-
+        Comprovar el sentit favorable: augmentar no sempre és millorar.
+    correcta: D
+    explicacio: |-
+      Cal comprovar la definició, la cobertura, l'any de referència i el sentit favorable de l'evolució: augmentar no sempre és millorar. Millorar respecte de l'any anterior no implica haver assolit l'objectiu, i els marcs de l'ONU i de la UE són relacionats però no idèntics.
+    referencia: |-
+      Economia circular i indicadors ODS
+    revisio: revisada
+
+  - id: E41-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Consum domèstic de materials
+    enunciat: |-
+      Una economia extreu 60 milions de tones, n'importa 25 i n'exporta 15. Quin és el consum domèstic de materials?
+    opcions:
+      - |-
+        100 milions de tones.
+      - |-
+        50 milions de tones.
+      - |-
+        70 milions de tones.
+      - |-
+        85 milions de tones.
+    correcta: C
+    explicacio: |-
+      $CDM=ED+M-X=60+25-15=70$ milions de tones. 100 suma les exportacions, 50 inverteix els signes del comerç exterior, i 85 no resta les exportacions.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Energia produïda
+    enunciat: |-
+      Una instal·lació de 3 MW funciona quatre hores a plena potència. Quanta energia produeix?
+    opcions:
+      - |-
+        12 MWh.
+      - |-
+        $0{,}75$ MWh.
+      - |-
+        7 MWh.
+      - |-
+        12 MW.
+    correcta: A
+    explicacio: |-
+      $E=3\text{ MW}\cdot4\text{ h}=12$ MWh. 12 MW confon energia amb potència, $0{,}75$ divideix en lloc de multiplicar, i 7 suma.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Residus per habitant
+    enunciat: |-
+      Un municipi de 90.000 habitants genera 45.000 tones de residus municipals l'any. Quants quilos per habitant i any representa?
+    opcions:
+      - |-
+        2 kg.
+      - |-
+        50 kg.
+      - |-
+        2.000 kg.
+      - |-
+        500 kg.
+    correcta: D
+    explicacio: |-
+      $45.000.000\text{ kg}/90.000=500$ kg per habitant i any. 2 i 2.000 inverteixen el quocient, i 50 desplaça la coma.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Residus en un municipi turístic
+    enunciat: |-
+      Un municipi turístic té 10.000 habitants residents i una població total ETCA de 14.600 persones, i genera 7.300 tones de residus l'any. Quina ràtio per persona és més adequada?
+    opcions:
+      - |-
+        730 kg per habitant resident.
+      - |-
+        500 kg per persona ETCA.
+      - |-
+        1.587 kg per persona estacional.
+      - |-
+        297 kg per persona.
+    correcta: B
+    explicacio: |-
+      En municipis turístics també generen residus els visitants: $7.300.000/14.600=500$ kg per persona ETCA. Dividir només pels residents (730 kg) sobreestima la generació; 1.587 només divideix per la població estacional, i 297 suma residents i població ETCA, que ja inclou els residents.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Variació de la intensitat energètica
+    enunciat: |-
+      El PIB en volum creix un 4% i el consum d'energia, un 1%. Quina és la variació de la intensitat energètica?
+    opcions:
+      - |-
+        $-2{,}88\%$.
+      - |-
+        $-3{,}00\%$.
+      - |-
+        $+2{,}97\%$.
+      - |-
+        $+5{,}00\%$.
+    correcta: A
+    explicacio: |-
+      \[ \frac{1{,}01}{1{,}04}-1\approx-2{,}88\%. \]
+
+      $-3\%$ és l'aproximació per diferència, $+2{,}97\%$ inverteix el quocient (és la variació de la productivitat energètica), i $+5\%$ suma les variacions.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Intensitat material
+    enunciat: |-
+      Una economia té un PIB de 300.000 milions d'euros i un consum domèstic de materials de 120 milions de tones. Quina és la intensitat material?
+    opcions:
+      - |-
+        2.500 kg per euro.
+      - |-
+        $2{,}5$ kg per euro.
+      - |-
+        $0{,}4$ kg per euro.
+      - |-
+        400 kg per euro.
+    correcta: C
+    explicacio: |-
+      La intensitat material és la inversa de la productivitat: $120.000$ milions de kg $/\ 300.000$ milions d'euros $=0{,}4$ kg per euro. La productivitat material és de 2.500 euros per tona; 2.500 i 2,5 kg/€ confonen les dues mesures.
+    referencia: |-
+      Economia circular i indicadors ODS
+    revisio: revisada
+
+  - id: E41-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tipus de desacoblament
+    enunciat: |-
+      En tres territoris el PIB creix un 3%. Les emissions creixen un 1% a X, baixen un 1% a Y i creixen un 4% a Z. Quina classificació és correcta?
+    opcions:
+      - |-
+        X absolut, Y relatiu i Z sense desacoblament.
+      - |-
+        X i Y relatiu, i Z absolut.
+      - |-
+        X relatiu, Y sense desacoblament i Z absolut.
+      - |-
+        X relatiu, Y absolut i Z sense desacoblament.
+    correcta: D
+    explicacio: |-
+      A X la pressió creix menys que el PIB (desacoblament relatiu); a Y el PIB augmenta mentre la pressió baixa (absolut); a Z la pressió creix més que el PIB, sense desacoblament.
+    referencia: |-
+      Economia circular i indicadors ODS
+    revisio: revisada
+
+  - id: E41-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Càlcul d'UTA
+    enunciat: |-
+      En una explotació treballen una persona a jornada completa tot l'any, dues a mitja jornada tot l'any i un temporer a jornada completa durant tres mesos. Quantes UTA representen?
+    opcions:
+      - |-
+        4.
+      - |-
+        $2{,}25$.
+      - |-
+        $2{,}00$.
+      - |-
+        $3{,}25$.
+    correcta: B
+    explicacio: |-
+      $1+2\cdot0{,}5+3/12=2{,}25$ UTA. 4 compta persones, $2{,}00$ omet el temporer, i $3{,}25$ compta les mitges jornades com a completes.
+    referencia: |-
+      Cens agrari, explotacions i comptes agraris
+    revisio: revisada
+
+  - id: E41-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      VAB i VAN agraris
+    enunciat: |-
+      Un sector agrari té una producció a preus bàsics de 2.000, consums intermedis de 900 i un consum de capital fix de 150, en milions d'euros. Quins són el VAB i el VAN?
+    opcions:
+      - |-
+        1.100 i 950.
+      - |-
+        950 i 1.100.
+      - |-
+        1.100 i 1.250.
+      - |-
+        2.000 i 1.100.
+    correcta: A
+    explicacio: |-
+      $VAB=2.000-900=1.100$ i $VAN=1.100-150=950$ milions. 1.250 suma el consum de capital fix en lloc de restar-lo, i 2.000 és la producció.
+    referencia: |-
+      Cens agrari, explotacions i comptes agraris
+    revisio: revisada
+
+  - id: E41-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Valor i volum de la producció
+    enunciat: |-
+      El valor de la producció agrària augmenta un 6% i els preus agraris, un 10%. Quina és la variació del volum produït?
+    opcions:
+      - |-
+        $+6{,}0\%$.
+      - |-
+        $-4{,}0\%$.
+      - |-
+        $-3{,}6\%$.
+      - |-
+        $+16{,}0\%$.
+    correcta: C
+    explicacio: |-
+      \[ \frac{1{,}06}{1{,}10}-1\approx-3{,}6\%. \]
+
+      El valor augmenta perquè pugen els preus, encara que la quantitat produïda disminueixi. $-4\%$ és l'aproximació per diferència.
+    referencia: |-
+      Cens agrari, explotacions i comptes agraris
+    revisio: revisada
+
+  - id: E41-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Distància a una fita ODS
+    enunciat: |-
+      Un indicador ODS passa del 40% al 52%, i la fita és arribar al 70%. Quina part del camí cap a la fita s'ha recorregut?
+    opcions:
+      - |-
+        30%.
+      - |-
+        $74{,}3\%$.
+      - |-
+        60%.
+      - |-
+        40%.
+    correcta: D
+    explicacio: |-
+      S'han recorregut 12 dels 30 punts que separaven el valor inicial de la fita: $12/30\cdot100=40\%$. 30% és l'augment relatiu ($12/40$), $74{,}3\%$ compara el valor actual amb la fita, i 60% és el que falta.
+    referencia: |-
+      Economia circular i indicadors ODS
+    revisio: revisada
+
+  - id: E41-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      De la recollida selectiva al reciclatge
+    enunciat: |-
+      Un municipi genera 10.000 tones de residus i en recull selectivament 4.500. El 12% de la recollida selectiva són impropis, i en el tractament es perd el 10% de la fracció neta. Quin percentatge dels residus generats entra efectivament a reciclatge?
+    opcions:
+      - |-
+        $45{,}0\%$.
+      - |-
+        $35{,}6\%$.
+      - |-
+        $39{,}6\%$.
+      - |-
+        $40{,}5\%$.
+    correcta: B
+    explicacio: |-
+      \[ \frac{4.500\cdot0{,}88\cdot0{,}9}{10.000}\cdot100\approx35{,}6\%. \]
+
+      45% és la recollida selectiva bruta, $39{,}6\%$ la neta (sense pèrdues), i $40{,}5\%$ aplica les pèrdues sense descomptar impropis.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Compte d'emissions i inventari
+    enunciat: |-
+      Les unitats residents d'un país emeten 50 Mt de CO₂ dins del territori i 6 Mt a l'estranger, i les no residents n'emeten 2 Mt dins del territori. Quines xifres donen el compte d'emissions i l'inventari?
+    opcions:
+      - |-
+        56 i 52 Mt.
+      - |-
+        52 i 56 Mt.
+      - |-
+        58 i 50 Mt.
+      - |-
+        56 i 58 Mt.
+    correcta: A
+    explicacio: |-
+      El compte segueix el principi de residència: $50+6=56$ Mt. L'inventari segueix el principi territorial: $50+2=52$ Mt. Les diferències no són errors, sinó criteris diferents.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Renda agrària amb subvencions als productes
+    enunciat: |-
+      Un sector té una producció a preus bàsics de 1.500 (que ja inclou 50 de subvencions als productes), consums intermedis de 600, consum de capital fix de 120, altres subvencions a la producció de 90 i altres impostos sobre la producció de 30. Quina és la renda agrària?
+    opcions:
+      - |-
+        890.
+      - |-
+        780.
+      - |-
+        840.
+      - |-
+        720.
+    correcta: C
+    explicacio: |-
+      $VAN=1.500-600-120=780$, i la renda és $780+90-30=840$. 890 torna a sumar les subvencions als productes, ja incloses en els preus bàsics; 780 és el VAN, i 720 inverteix els signes de subvencions i impostos.
+    referencia: |-
+      Cens agrari, explotacions i comptes agraris
+    revisio: revisada
+
+  - id: E41-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Intensitat amb PIB nominal o en volum
+    enunciat: |-
+      El consum d'energia no varia. El PIB nominal creix un 7% i el deflactor del PIB, un 4%. Quina variació de la intensitat energètica s'obté amb el PIB en volum?
+    opcions:
+      - |-
+        $-6{,}54\%$.
+      - |-
+        $-3{,}00\%$.
+      - |-
+        $+2{,}88\%$.
+      - |-
+        $-2{,}80\%$.
+    correcta: D
+    explicacio: |-
+      El PIB en volum creix $1{,}07/1{,}04-1\approx2{,}88\%$, i la intensitat varia
+
+      \[ \frac{1}{1{,}0288}-1\approx-2{,}80\%. \]
+
+      $-6{,}54\%$ fa servir el PIB nominal, $-3\%$ és una aproximació per diferència, i $+2{,}88\%$ és la variació del PIB en volum.
+    referencia: |-
+      Comptes ambientals, residus i energia
+    revisio: revisada
+
+  - id: E41-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Unitats ramaderes
+    enunciat: |-
+      Una explotació té 40 vaques de llet (coeficient 1,0), 200 porcs d'engreix (0,3) i 150 ovelles (0,1). Quantes unitats ramaderes té?
+    opcions:
+      - |-
+        390.
+      - |-
+        115.
+      - |-
+        105.
+      - |-
+        55.
+    correcta: B
+    explicacio: |-
+      $40\cdot1{,}0+200\cdot0{,}3+150\cdot0{,}1=40+60+15=115$ UR. 390 compta animals, 105 intercanvia els coeficients de porcs i ovelles, i 55 omet els porcs.
+    referencia: |-
+      Cens agrari, explotacions i comptes agraris
+    revisio: revisada
+
+  - id: E41-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Productivitat material i desacoblament
+    enunciat: |-
+      El PIB passa de 200.000 a 210.000 milions d'euros i el consum domèstic de materials, de 100 a 98 milions de tones. Quina variació té la productivitat material i quin desacoblament hi ha?
+    opcions:
+      - |-
+        $+3{,}0\%$; desacoblament relatiu.
+      - |-
+        $+7{,}1\%$; desacoblament relatiu.
+      - |-
+        $+7{,}1\%$; desacoblament absolut.
+      - |-
+        $-6{,}7\%$; desacoblament absolut.
+    correcta: C
+    explicacio: |-
+      La productivitat passa de 2.000 a $210.000/98\approx2.142{,}9$ €/t: $+7{,}1\%$. Com que el PIB creix i el consum baixa, el desacoblament és absolut. $-6{,}7\%$ és la variació de la intensitat material, i $+3\%$ resta les variacions.
+    referencia: |-
+      Economia circular i indicadors ODS
+    revisio: revisada
+
+  - id: E41-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Indicador amb sentit decreixent
+    enunciat: |-
+      Les emissions per habitant passen de 6,0 a 5,4 tones, i la fita és arribar a 4,0 tones. Quina part del camí cap a la fita s'ha recorregut?
+    opcions:
+      - |-
+        30%.
+      - |-
+        10%.
+      - |-
+        70%.
+      - |-
+        $74{,}1\%$.
+    correcta: A
+    explicacio: |-
+      En aquest indicador baixar és millorar: s'han reduït $0{,}6$ de les 2 tones que calia reduir, el $0{,}6/2=30\%$. 10% és la reducció relativa, 70% el que falta, i $74{,}1\%$ compara la fita amb el valor actual.
+    referencia: |-
+      Economia circular i indicadors ODS
+    revisio: revisada
+
+  - id: E41-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Activitat mixta en l'economia blava
+    enunciat: |-
+      Una empresa amb un volum de negoci de 12 milions i un VAB de 5 milions dedica el 60% de l'activitat a reparar embarcacions i la resta a maquinària terrestre. Quin VAB s'ha d'atribuir a l'economia blava?
+    opcions:
+      - |-
+        5 milions.
+      - |-
+        $7{,}2$ milions.
+      - |-
+        12 milions.
+      - |-
+        3 milions.
+    correcta: D
+    explicacio: |-
+      Cal atribuir-hi només la part marítima del VAB: $5\cdot0{,}6=3$ milions. 5 milions atribueix tota l'activitat, i $7{,}2$ i 12 milions fan servir el volum de negoci, que pot duplicar compres entre empreses.
+    referencia: |-
+      Economia blava
+    revisio: revisada
+
+  - id: E41-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Llindars i comparabilitat censal
+    enunciat: |-
+      Un cens agrari amb llindar d'1 ha compta 60.000 explotacions. L'edició següent, amb llindar de 2 ha, en compta 52.000; amb el llindar antic n'hauria comptat 58.000. Quina part de la reducció aparent s'explica pel canvi de llindar?
+    opcions:
+      - |-
+        25%.
+      - |-
+        75%.
+      - |-
+        $13{,}3\%$.
+      - |-
+        $10{,}3\%$.
+    correcta: B
+    explicacio: |-
+      La reducció aparent és de 8.000 explotacions, de les quals $58.000-52.000=6.000$ es deuen al llindar: $6.000/8.000=75\%$. 25% és la part real, $13{,}3\%$ és la reducció aparent relativa, i $10{,}3\%$ divideix per 58.000.
+    referencia: |-
+      Cens agrari, explotacions i comptes agraris
+    revisio: revisada

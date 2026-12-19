@@ -27,7 +27,7 @@ preguntes:
     correcta: B
     explicacio: |-
       El PIB nominal incorpora tant els canvis de producció com els de preus. Per determinar el creixement en volum cal eliminar l'efecte dels preus de la producció inclosa en el PIB. L'IPC té una cobertura diferent del deflactor del PIB.
-    revisio: pendent
+    revisio: revisada
 
   - id: E43-002
     tipus: teorica
@@ -51,11 +51,11 @@ preguntes:
     correcta: B
     explicacio: |-
       Els dividends són rendes de la inversió i es registren en la renda primària del compte corrent. La compra d'accions correspon al compte financer; les transferències corrents sense contrapartida, a la renda secundària.
-    revisio: pendent
+    revisio: revisada
 
   - id: E43-003
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Objectiu d'inflació del BCE
@@ -75,7 +75,7 @@ preguntes:
     correcta: A
     explicacio: |-
       L'objectiu és una inflació del 2% a mitjà termini per al conjunt de la zona euro. És simètric: les desviacions persistents per sobre i per sota són indesitjables. No exigeix exactament un 2% cada mes ni a cada país.
-    revisio: pendent
+    revisio: revisada
 
   - id: E43-004
     tipus: teorica
@@ -99,7 +99,7 @@ preguntes:
     correcta: A
     explicacio: |-
       Les prestacions augmenten en resposta a la situació econòmica aplicant les regles existents, sense necessitat d'aprovar una nova mesura. Un programa extraordinari o una reforma dels tipus impositius són mesures discrecionals; una reducció de tipus oficials és política monetària.
-    revisio: pendent
+    revisio: revisada
 
   - id: E43-005
     tipus: teorica
@@ -123,11 +123,11 @@ preguntes:
     correcta: D
     explicacio: |-
       La recaptació depèn de les bases imposables, dels tipus i altres regles tributàries, així com dels calendaris de cobrament i devolució. Pot augmentar perquè creixen l'activitat o les magnituds nominals, sense modificar els tipus legals.
-    revisio: pendent
+    revisio: revisada
 
   - id: E43-006
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Saldo estructural
@@ -151,7 +151,7 @@ preguntes:
       \[ SE=-4-(-1,5)-(-0,5)=-2\%\text{ del PIB}. \]
 
       El $-2,5\%$ resultaria de descomptar només el component cíclic, i el $-6\%$, de sumar-hi els components en lloc de restar-los. Una part del dèficit es deu a la recessió; la resta persistiria amb l'economia en el seu nivell potencial.
-    revisio: pendent
+    revisio: revisada
 
   - id: E43-007
     tipus: practica
@@ -183,11 +183,11 @@ preguntes:
       \[ S_{\mathrm{corrent}}+S_{\mathrm{capital}} =-10+15=5. \]
 
       L'economia té capacitat de finançament de 5 milions d'euros, tot i presentar dèficit per compte corrent.
-    revisio: pendent
+    revisio: revisada
 
   - id: E43-008
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Tipus de canvi i importacions
@@ -215,7 +215,7 @@ preguntes:
       \[ \frac{110}{1,25}=88\text{ euros}. \]
 
       Amb el preu en dòlars constant, el producte importat s'abarateix en euros.
-    revisio: pendent
+    revisio: revisada
 
   - id: E43-009
     tipus: practica
@@ -251,7 +251,7 @@ preguntes:
       \[ D_{\mathrm{primari}}=220-200=20\text{ milions}. \]
 
       L'emissió de deute finança el dèficit, però no l'elimina.
-    revisio: pendent
+    revisio: revisada
 
   - id: E43-010
     tipus: practica
@@ -285,4 +285,982 @@ preguntes:
       \[ g_{\mathrm{real}} =\left(\frac{1,01}{1,02}-1\right)\cdot100 \approx-0,98\%. \]
 
       El salari augmenta nominalment, però perd poder adquisitiu.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E43-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Deflació
+    enunciat: |-
+      Què és la deflació?
+    opcions:
+      - |-
+        Una reducció del ritme de pujada dels preus.
+      - |-
+        Una pujada dels preus de tots els productes.
+      - |-
+        Una caiguda del PIB en volum durant un any.
+      - |-
+        Una disminució del nivell general de preus.
+    correcta: D
+    explicacio: |-
+      La deflació és una disminució del nivell general de preus. Si la inflació baixa però els preus continuen pujant, és desinflació. La inflació no exigeix que pugin tots els productes, i una caiguda del PIB és una contracció de l'activitat, no dels preus.
+    referencia: |-
+      Creixement, inflació i ocupació
+    revisio: revisada
+
+  - id: E43-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      PIB des de la demanda
+    enunciat: |-
+      Quina expressió correspon al PIB des de l'òptica de la demanda?
+    opcions:
+      - |-
+        $C+I+G+X+M$.
+      - |-
+        $C+I+G+X-M$.
+      - |-
+        $C+I+G-X+M$.
+      - |-
+        $C+I+X-M$.
+    correcta: B
+    explicacio: |-
+      $PIB=C+I+G+X-M$: consum privat, formació bruta de capital, consum públic i exportacions, menys les importacions, que corresponen a producció exterior. Ometre $G$ deixaria fora el consum de les administracions públiques.
+    referencia: |-
+      Creixement, inflació i ocupació
+    revisio: revisada
+
+  - id: E43-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Criteri de la balança de pagaments
+    enunciat: |-
+      Quin criteri determina si una transacció es registra a la balança de pagaments?
+    opcions:
+      - |-
+        La residència econòmica de les parts.
+      - |-
+        La nacionalitat de les parts.
+      - |-
+        La moneda en què es paga l'operació.
+      - |-
+        El pas físic de mercaderies per la duana.
+    correcta: A
+    explicacio: |-
+      La balança de pagaments registra les transaccions entre residents i no residents: el criteri és la residència econòmica, no la nacionalitat. Per això la despesa d'un turista no resident és una exportació de serveis, encara que no hi hagi cap mercaderia ni pas per la duana.
+    referencia: |-
+      Balança de pagaments i sector exterior
+    revisio: revisada
+
+  - id: E43-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Eurosistema
+    enunciat: |-
+      Quines institucions formen l'Eurosistema?
+    opcions:
+      - |-
+        El BCE i els bancs centrals de tots els estats de la UE.
+      - |-
+        Només el Consell de Govern del BCE.
+      - |-
+        El BCE i els bancs centrals nacionals dels països de l'euro.
+      - |-
+        Els bancs centrals nacionals de l'euro, sense el BCE.
+    correcta: C
+    explicacio: |-
+      L'Eurosistema el formen el BCE i els bancs centrals nacionals dels països que tenen l'euro. El BCE amb els bancs centrals de tots els estats de la UE és el SEBC.
+    referencia: |-
+      Política monetària, tipus d'interès i BCE
+    revisio: revisada
+
+  - id: E43-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dèficit i deute
+    enunciat: |-
+      Quina afirmació sobre el dèficit i el deute públics és correcta?
+    opcions:
+      - |-
+        Tots dos són fluxos referits a un període.
+      - |-
+        El dèficit és un flux i el deute, un estoc en una data.
+      - |-
+        El dèficit és un estoc i el deute, un flux anual.
+      - |-
+        Tots dos són estocs mesurats a final d'any.
+    correcta: B
+    explicacio: |-
+      El dèficit és un flux referit a un període (les despeses no financeres superen els ingressos no financers), i el deute és un estoc d'obligacions financeres en una data.
+    referencia: |-
+      Política fiscal, pressupostos i estadístiques tributàries
+    revisio: revisada
+
+  - id: E43-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Atur i inactivitat
+    enunciat: |-
+      Quina afirmació sobre la taxa d'atur és correcta?
+    opcions:
+      - |-
+        Pot baixar sense més ocupació, si aturats passen a la inactivitat.
+      - |-
+        Es calcula sobre la població total del grup d'edat considerat.
+      - |-
+        Una reducció de l'atur implica sempre més persones ocupades.
+      - |-
+        Les persones que no busquen feina compten com a aturades.
+    correcta: A
+    explicacio: |-
+      La taxa d'atur és $U/A$: si algunes persones aturades deixen de buscar feina, surten dels actius i dels aturats, i la taxa pot baixar sense que augmenti l'ocupació. Sobre la població del grup d'edat es calculen les taxes d'activitat i d'ocupació.
+    referencia: |-
+      Creixement, inflació i ocupació
+    revisio: revisada
+
+  - id: E43-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Despesa pública i consum públic
+    enunciat: |-
+      En la identitat $PIB=C+I+G+X-M$, com es tracta el pagament d'una pensió de jubilació?
+    opcions:
+      - |-
+        Forma part de $G$, perquè és despesa pública.
+      - |-
+        Forma part d'$I$, com a formació bruta de capital.
+      - |-
+        No forma part de $G$: és una transferència a les llars.
+      - |-
+        Es resta com a $M$, perquè no és producció.
+    correcta: C
+    explicacio: |-
+      La despesa pública total no coincideix amb $G$: una pensió és una transferència, no consum públic. Quan la llar gasta la pensió, aquesta despesa apareix al consum privat. Una carretera, en canvi, és inversió.
+    referencia: |-
+      Creixement, inflació i ocupació
+    revisio: revisada
+
+  - id: E43-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      IPCA
+    enunciat: |-
+      Quin índex és la referència per mesurar la inflació de la zona euro?
+    opcions:
+      - |-
+        L'IPC nacional de cada país.
+      - |-
+        El deflactor del PIB de la zona euro.
+      - |-
+        L'índex de preus industrials.
+      - |-
+        L'IPCA (índex harmonitzat).
+    correcta: D
+    explicacio: |-
+      L'IPCA harmonitza la mesura dels preus de consum per facilitar les comparacions europees i és la referència de la inflació de la zona euro. El deflactor del PIB mesura els preus de la producció interior final i té una cobertura diferent.
+    referencia: |-
+      Creixement, inflació i ocupació
+    revisio: revisada
+
+  - id: E43-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Balança comercial
+    enunciat: |-
+      A què es refereix la balança comercial?
+    opcions:
+      - |-
+        Al saldo conjunt de béns i serveis.
+      - |-
+        Només a les mercaderies (béns).
+      - |-
+        Al saldo del compte corrent complet.
+      - |-
+        Als béns, als serveis i a les rendes.
+    correcta: B
+    explicacio: |-
+      La balança comercial es refereix als béns. No coincideix amb el saldo de béns i serveis ni amb el compte corrent, que també inclou les rendes primària i secundària.
+    referencia: |-
+      Balança de pagaments i sector exterior
+    revisio: revisada
+
+  - id: E43-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Remeses
+    enunciat: |-
+      Un treballador resident envia diners a la seva família a l'estranger sense rebre res a canvi. On es registra a la balança de pagaments?
+    opcions:
+      - |-
+        A la renda primària del compte corrent.
+      - |-
+        Al compte de capital.
+      - |-
+        A la renda secundària del compte corrent.
+      - |-
+        Al compte financer, com a altres inversions.
+    correcta: C
+    explicacio: |-
+      Les remeses personals són transferències corrents sense contrapartida: renda secundària. La renda primària recull la remuneració del treball i les rendes de la inversió, i el compte de capital, les transferències de capital.
+    referencia: |-
+      Balança de pagaments i sector exterior
+    revisio: revisada
+
+  - id: E43-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Compte financer
+    enunciat: |-
+      Un fons d'inversió no resident compra accions d'una empresa resident. On es registra l'operació a la balança de pagaments?
+    opcions:
+      - |-
+        Al compte financer.
+      - |-
+        Al compte de capital.
+      - |-
+        A la renda primària.
+      - |-
+        Als actius de reserva.
+    correcta: A
+    explicacio: |-
+      Les transaccions amb actius i passius financers davant de no residents es registren al compte financer. Una inversió estrangera en accions no va al compte de capital pel fet de ser una entrada de capital; els dividends que generi sí que aniran a la renda primària.
+    referencia: |-
+      Balança de pagaments i sector exterior
+    revisio: revisada
+
+  - id: E43-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tipus de canvi real
+    enunciat: |-
+      Què incorpora el tipus de canvi real respecte del nominal?
+    opcions:
+      - |-
+        Els tipus d'interès relatius.
+      - |-
+        Els costos de transport.
+      - |-
+        El volum de comerç bilateral.
+      - |-
+        Els preus relatius entre economies.
+    correcta: D
+    explicacio: |-
+      El tipus de canvi real incorpora els preus relatius entre economies i aproxima la competitivitat en preus. El nominal és només el preu d'una moneda expressat en una altra.
+    referencia: |-
+      Política monetària, tipus d'interès i BCE
+    revisio: revisada
+
+  - id: E43-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Decisions de política monetària
+    enunciat: |-
+      Quin òrgan adopta les decisions de política monetària de la zona euro?
+    opcions:
+      - |-
+        El Comitè Executiu del BCE.
+      - |-
+        El Consell de Govern del BCE.
+      - |-
+        El Consell General del BCE.
+      - |-
+        Cada banc central nacional.
+    correcta: B
+    explicacio: |-
+      El Consell de Govern (Comitè Executiu i governadors dels bancs centrals de l'euro) adopta les decisions, i el Comitè Executiu les executa. El Banc d'Espanya participa en l'Eurosistema, però no fixa una política monetària pròpia.
+    referencia: |-
+      Política monetària, tipus d'interès i BCE
+    revisio: revisada
+
+  - id: E43-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Saldo del compte financer
+    enunciat: |-
+      En la convenció del BPM6, quina afirmació sobre el saldo del compte financer és correcta?
+    opcions:
+      - |-
+        És la contracció neta de passius menys l'adquisició neta d'actius.
+      - |-
+        Coincideix sempre exactament amb el saldo del compte corrent.
+      - |-
+        Coincideix conceptualment amb la capacitat o necessitat de finançament.
+      - |-
+        Inclou les transferències de capital i els actius no produïts.
+    correcta: C
+    explicacio: |-
+      El saldo financer és l'adquisició neta d'actius menys la contracció neta de passius i coincideix conceptualment amb la suma dels saldos corrent i de capital; les discrepàncies es recullen en errors i omissions. Les transferències de capital van al compte de capital.
+    referencia: |-
+      Balança de pagaments i sector exterior
+    revisio: revisada
+
+  - id: E43-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Posició d'inversió internacional
+    enunciat: |-
+      Quina afirmació sobre la posició d'inversió internacional és correcta?
+    opcions:
+      - |-
+        La seva variació pot diferir del saldo financer per canvis de valor.
+      - |-
+        Registra fluxos, mentre que la balança de pagaments registra estocs.
+      - |-
+        La seva variació coincideix sempre amb el saldo del compte financer.
+      - |-
+        S'obté directament de les estadístiques duaneres de mercaderies.
+    correcta: A
+    explicacio: |-
+      La posició mesura estocs d'actius i passius davant de l'exterior en una data, i la balança registra fluxos. La variació de la posició depèn de les transaccions i també dels canvis de valor (per exemple, una apreciació del dòlar) i altres ajustos.
+    referencia: |-
+      Balança de pagaments i sector exterior
+    revisio: revisada
+
+  - id: E43-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Manual de balança de pagaments
+    enunciat: |-
+      Quin manual de l'FMI prenen com a referència les estadístiques de balança de pagaments publicades pel Banc d'Espanya?
+    opcions:
+      - |-
+        El BPM7, aplicat des de la seva publicació el 2025.
+      - |-
+        El BPM5, vigent fins a la implantació del BPM7.
+      - |-
+        El SEC 2010, igual que la comptabilitat nacional.
+      - |-
+        El BPM6; el BPM7 (2025) s'implantarà cap al 2029–2030.
+    correcta: D
+    explicacio: |-
+      Les estadístiques publicades continuen prenent com a referència el sisè manual (BPM6). L'FMI va publicar el BPM7 el 2025, amb un horitzó internacional d'implantació de 2029–2030.
+    referencia: |-
+      Balança de pagaments i sector exterior
+    revisio: revisada
+
+  - id: E43-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Facilitat de dipòsit
+    enunciat: |-
+      Quin tipus oficial del BCE remunera els dipòsits a un dia de les entitats a l'Eurosistema?
+    opcions:
+      - |-
+        El de les operacions principals de finançament.
+      - |-
+        El de la facilitat de dipòsit.
+      - |-
+        El de la facilitat marginal de crèdit.
+      - |-
+        El de les reserves mínimes obligatòries.
+    correcta: B
+    explicacio: |-
+      La facilitat de dipòsit remunera els dipòsits a un dia de les entitats a l'Eurosistema. La facilitat marginal de crèdit proporciona finançament a un dia amb garanties, i les operacions principals proveeixen liquiditat.
+    referencia: |-
+      Política monetària, tipus d'interès i BCE
+    revisio: revisada
+
+  - id: E43-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pressió fiscal sense canvis normatius
+    enunciat: |-
+      La pressió fiscal augmenta un any sense cap canvi normatiu. Quina explicació és coherent?
+    opcions:
+      - |-
+        Necessàriament han pujat els tipus legals d'algun impost.
+      - |-
+        La recaptació s'ha mesurat amb criteri de caixa i no de meritació.
+      - |-
+        Les bases han crescut més que el PIB (IRPF progressiu i inflació).
+      - |-
+        El PIB ha crescut més que els impostos i les cotitzacions.
+    correcta: C
+    explicacio: |-
+      La pressió fiscal és (impostos + cotitzacions)/PIB. Pot augmentar sense canvis normatius si les bases imposables creixen més que el PIB, per exemple per la progressivitat de l'IRPF amb inflació. Si el PIB creix més, la ràtio baixa.
+    referencia: |-
+      Política fiscal, pressupostos i estadístiques tributàries
+    revisio: revisada
+
+  - id: E43-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Regles fiscals europees
+    enunciat: |-
+      Quin és l'eix operatiu del marc europeu de governança econòmica reformat el 2024?
+    opcions:
+      - |-
+        Una trajectòria pluriennal de despesa primària neta.
+      - |-
+        Un objectiu anual de saldo estructural nul per a tots.
+      - |-
+        La supressió dels valors de referència de dèficit i deute.
+      - |-
+        Un límit del 3% del PIB al deute i del 60% al dèficit.
+    correcta: A
+    explicacio: |-
+      L'eix operatiu és una trajectòria de despesa primària neta pluriennal, acordada en plans fiscals i estructurals a mitjà termini. Es mantenen els valors de referència del 3% del PIB per al dèficit i del 60% per al deute.
+    referencia: |-
+      Política fiscal, pressupostos i estadístiques tributàries
+    revisio: revisada
+
+  - id: E43-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dèficit en comptabilitat nacional
+    enunciat: |-
+      Quina afirmació sobre el dèficit en comptabilitat nacional és correcta?
+    opcions:
+      - |-
+        És la diferència entre els cobraments i els pagaments de l'exercici.
+      - |-
+        Compta l'emissió de deute com un ingrés no financer de l'exercici.
+      - |-
+        En agregar administracions s'hi sumen les transferències internes.
+      - |-
+        Segueix la meritació del SEC i requereix ajustos sobre el pressupostari.
+    correcta: D
+    explicacio: |-
+      El dèficit de comptabilitat nacional segueix els criteris del SEC, principalment de meritació, i requereix ajustos respecte dels saldos pressupostaris. Emetre deute és una operació financera, i en agregar administracions cal consolidar (eliminar les operacions internes).
+    referencia: |-
+      Política fiscal, pressupostos i estadístiques tributàries
+    revisio: revisada
+
+  - id: E43-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Tipus d'interès real
+    enunciat: |-
+      Un préstec té un tipus d'interès nominal del 4% i la inflació és del 6%. Quin és aproximadament el tipus d'interès real?
+    opcions:
+      - |-
+        $+2\%$.
+      - |-
+        $+10\%$.
+      - |-
+        $-2\%$.
+      - |-
+        $-6\%$.
+    correcta: C
+    explicacio: |-
+      $r\approx i-\pi=4\%-6\%=-2\%$: el creditor guanya nominalment, però perd poder adquisitiu. $+2\%$ inverteix la resta, i $+10\%$ suma els dos percentatges.
+    referencia: |-
+      Política monetària, tipus d'interès i BCE
+    revisio: revisada
+
+  - id: E43-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Creixement en volum
+    enunciat: |-
+      El PIB en volum passa de 480 a 504 milions d'euros. Quin és el creixement econòmic?
+    opcions:
+      - |-
+        5%.
+      - |-
+        $4{,}76\%$.
+      - |-
+        24%.
+      - |-
+        105%.
+    correcta: A
+    explicacio: |-
+      $(504-480)/480\cdot100=5\%$. $4{,}76\%$ divideix per l'any final, 24 és la variació absoluta en milions, i 105 és el quocient entre els dos anys.
+    referencia: |-
+      Creixement, inflació i ocupació
+    revisio: revisada
+
+  - id: E43-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Taxa d'atur
+    enunciat: |-
+      En un grup d'edat de 1.600 persones, 900 estan ocupades i 100, aturades. Quina és la taxa d'atur?
+    opcions:
+      - |-
+        $11{,}1\%$.
+      - |-
+        $6{,}25\%$.
+      - |-
+        $62{,}5\%$.
+      - |-
+        10%.
+    correcta: D
+    explicacio: |-
+      Els actius són $900+100=1.000$, i la taxa d'atur és $100/1.000=10\%$. $11{,}1\%$ divideix pels ocupats, $6{,}25\%$ per tota la població del grup, i $62{,}5\%$ és la taxa d'activitat.
+    referencia: |-
+      Creixement, inflació i ocupació
+    revisio: revisada
+
+  - id: E43-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Càlcul del PIB per la demanda
+    enunciat: |-
+      Una economia té consum privat de 600, formació bruta de capital de 200, consum públic de 180, exportacions de 300 i importacions de 280. Quin és el PIB?
+    opcions:
+      - |-
+        1.560.
+      - |-
+        1.000.
+      - |-
+        820.
+      - |-
+        1.280.
+    correcta: B
+    explicacio: |-
+      \[ PIB=600+200+180+300-280=1.000. \]
+
+      1.560 suma les importacions en lloc de restar-les, 820 omet el consum públic i 1.280 no resta les importacions.
+    referencia: |-
+      Creixement, inflació i ocupació
+    revisio: revisada
+
+  - id: E43-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa interanual de l'IPC
+    enunciat: |-
+      L'IPC era 105,00 fa dotze mesos i ara és 108,15. Quina és la taxa d'inflació interanual?
+    opcions:
+      - |-
+        $3{,}0\%$.
+      - |-
+        $8{,}15\%$.
+      - |-
+        $3{,}15\%$.
+      - |-
+        $2{,}91\%$.
+    correcta: A
+    explicacio: |-
+      \[ \pi=\left(\frac{108{,}15}{105{,}00}-1\right)\cdot100=3{,}0\%. \]
+
+      $3{,}15$ són punts d'índex, no percentatge; $8{,}15\%$ pren la base 100 en lloc del valor de fa dotze mesos, i $2{,}91\%$ divideix pel valor actual.
+    referencia: |-
+      Creixement, inflació i ocupació
+    revisio: revisada
+
+  - id: E43-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      PIB nominal, deflactor i volum
+    enunciat: |-
+      El PIB nominal creix un 10% i el deflactor del PIB, un 6%. Quina és la variació exacta del PIB en volum?
+    opcions:
+      - |-
+        $4{,}0\%$.
+      - |-
+        $16{,}6\%$.
+      - |-
+        $3{,}77\%$.
+      - |-
+        $3{,}64\%$.
+    correcta: C
+    explicacio: |-
+      \[ \left(\frac{1{,}10}{1{,}06}-1\right)\cdot100\approx3{,}77\%. \]
+
+      $4{,}0\%$ és l'aproximació per diferència, $16{,}6\%$ multiplica els factors, i $3{,}64\%$ divideix la diferència per $1{,}10$.
+    referencia: |-
+      Creixement, inflació i ocupació
+    revisio: revisada
+
+  - id: E43-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Llei d'Okun
+    enunciat: |-
+      Amb $\Delta u\approx-\beta\,(g-g^{*})$, $\beta=0{,}5$ i un creixement potencial del 3%, què passa amb la taxa d'atur si el PIB creix un 1%?
+    opcions:
+      - |-
+        Baixa 1 punt.
+      - |-
+        Puja 2 punts.
+      - |-
+        Puja 0,5 punts.
+      - |-
+        Puja 1 punt.
+    correcta: D
+    explicacio: |-
+      \[ \Delta u\approx-0{,}5\cdot(1-3)=+1\text{ punt}. \]
+
+      Créixer per sota del potencial tendeix a fer pujar l'atur. «Baixa 1 punt» s'equivoca de signe, «2 punts» ignora $\beta$ i «0,5 punts» és només el coeficient.
+    referencia: |-
+      Creixement, inflació i ocupació
+    revisio: revisada
+
+  - id: E43-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Balança comercial i compte corrent
+    enunciat: |-
+      Una economia té aquests saldos: béns, $-30$; serveis, $+45$; renda primària, $-20$; renda secundària, $-5$. Quins són el saldo de la balança comercial i el del compte corrent?
+    opcions:
+      - |-
+        Comercial $+15$ i corrent $-10$.
+      - |-
+        Comercial $-30$ i corrent $-10$.
+      - |-
+        Comercial $-30$ i corrent $+15$.
+      - |-
+        Comercial $+15$ i corrent $-30$.
+    correcta: B
+    explicacio: |-
+      La balança comercial és només la de béns ($-30$). El compte corrent suma els quatre components:
+
+      \[ -30+45-20-5=-10. \]
+
+      $+15$ és el saldo de béns i serveis, que no és la balança comercial.
+    referencia: |-
+      Balança de pagaments i sector exterior
+    revisio: revisada
+
+  - id: E43-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tipus de canvi i exportacions
+    enunciat: |-
+      Un producte exportat es ven a 100 euros. El tipus de canvi passa d'1 euro = 1,25 dòlars a 1 euro = 1,10 dòlars. Què passa amb el preu en dòlars per al comprador estranger?
+    opcions:
+      - |-
+        L'euro es deprecia i el preu passa de 125 a 110 dòlars.
+      - |-
+        L'euro s'aprecia i el preu passa de 125 a 110 dòlars.
+      - |-
+        L'euro es deprecia i el preu passa de 110 a 125 dòlars.
+      - |-
+        L'euro s'aprecia i el preu passa de 80 a 91 dòlars.
+    correcta: A
+    explicacio: |-
+      Ara un euro compra menys dòlars: l'euro es deprecia. El preu en dòlars passa de $100\cdot1{,}25=125$ a $100\cdot1{,}10=110$, i l'exportació s'abarateix per al comprador estranger. 80 i 91 dividirien en lloc de multiplicar.
+    referencia: |-
+      Política monetària, tipus d'interès i BCE
+    revisio: revisada
+
+  - id: E43-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Execució pressupostària
+    enunciat: |-
+      Un programa té crèdits definitius de 1.000, obligacions reconegudes de 900 i pagaments de 820. Quins són el grau d'execució (obligacions sobre crèdits definitius) i les obligacions pendents de pagament?
+    opcions:
+      - |-
+        82% i 80.
+      - |-
+        90% i 180.
+      - |-
+        90% i 80.
+      - |-
+        82% i 100.
+    correcta: C
+    explicacio: |-
+      Grau d'execució: $900/1.000=90\%$. Pendents de pagament: $900-820=80$. Reconèixer una obligació no equival a pagar-la; 82% usa els pagaments, i 180 compara els pagaments amb els crèdits.
+    referencia: |-
+      Política fiscal, pressupostos i estadístiques tributàries
+    revisio: revisada
+
+  - id: E43-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Càlcul de la pressió fiscal
+    enunciat: |-
+      Una economia recapta 380 milions en impostos i 120 en cotitzacions socials, amb un PIB de 1.400 milions. Quina és la pressió fiscal?
+    opcions:
+      - |-
+        $27{,}1\%$.
+      - |-
+        $8{,}6\%$.
+      - |-
+        280%.
+      - |-
+        $35{,}7\%$.
+    correcta: D
+    explicacio: |-
+      \[ \frac{380+120}{1.400}\cdot100\approx35{,}7\%. \]
+
+      $27{,}1\%$ omet les cotitzacions, $8{,}6\%$ només les inclou a elles, i 280% inverteix el quocient.
+    referencia: |-
+      Política fiscal, pressupostos i estadístiques tributàries
+    revisio: revisada
+
+  - id: E43-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Saldo estructural en expansió
+    enunciat: |-
+      Una administració té un dèficit total del 2,5% del PIB en una fase expansiva. El component cíclic s'estima en $+0{,}5$ punts i hi ha ingressos puntuals amb un efecte de $+0{,}3$ punts. Quin és el saldo estructural?
+    opcions:
+      - |-
+        $-1{,}7\%$ del PIB.
+      - |-
+        $-3{,}3\%$ del PIB.
+      - |-
+        $-3{,}0\%$ del PIB.
+      - |-
+        $-2{,}5\%$ del PIB.
+    correcta: B
+    explicacio: |-
+      \[ SE=-2{,}5-0{,}5-0{,}3=-3{,}3\%. \]
+
+      En expansió, el cicle i els ingressos puntuals milloren el saldo, i el dèficit estructural és més gran que el total. $-1{,}7\%$ suma els components en lloc de restar-los, i $-3{,}0\%$ només treu el component cíclic.
+    referencia: |-
+      Política fiscal, pressupostos i estadístiques tributàries
+    revisio: revisada
+
+  - id: E43-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Errors i omissions
+    enunciat: |-
+      Una economia té un saldo corrent de $-12$ i un saldo de capital de $+20$ (milions). El saldo del compte financer registrat és de $+5$. Quina és la capacitat o necessitat de finançament i quin import recullen els errors i omissions (saldo financer menys la suma dels saldos corrent i de capital)?
+    opcions:
+      - |-
+        Capacitat de 8 i errors i omissions de $-3$.
+      - |-
+        Capacitat de 8 i errors i omissions de $+3$.
+      - |-
+        Necessitat de 12 i errors i omissions de $+17$.
+      - |-
+        Capacitat de 5 i errors i omissions nuls.
+    correcta: A
+    explicacio: |-
+      La capacitat és $-12+20=8$. Els errors i omissions són $5-8=-3$: recullen la discrepància entre el saldo financer i el saldo corrent més el de capital. $+17$ ignora el compte de capital, i «capacitat de 5» confon el saldo financer registrat amb la capacitat.
+    referencia: |-
+      Balança de pagaments i sector exterior
+    revisio: revisada
+
+  - id: E43-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Productivitat per hora i per ocupat
+    enunciat: |-
+      El PIB en volum passa de 2.000 a 2.100 milions, les hores treballades de 50 a 52,5 milions i els ocupats d'1,00 a 0,98 milions. Quina és la variació de la productivitat per hora i per ocupat?
+    opcions:
+      - |-
+        $+5\%$ per hora i $+7{,}1\%$ per ocupat.
+      - |-
+        0% per hora i $+3{,}0\%$ per ocupat.
+      - |-
+        0% per hora i $+7{,}1\%$ per ocupat.
+      - |-
+        $+7{,}1\%$ per hora i 0% per ocupat.
+    correcta: C
+    explicacio: |-
+      Per hora: $2.000/50=40$ i $2.100/52{,}5=40$, sense canvi. Per ocupat: $2.000/1{,}00=2.000$ i $2.100/0{,}98\approx2.143$, un $+7{,}1\%$. Les hores per ocupat han augmentat. $+3{,}0\%$ resta en lloc de compensar la caiguda d'ocupats.
+    referencia: |-
+      Creixement, inflació i ocupació
+    revisio: revisada
+
+  - id: E43-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ponderacions de l'IPC
+    enunciat: |-
+      Un IPC simplificat té dos grups: aliments, amb una ponderació de 0,3, que pugen un 10%, i la resta, amb una ponderació de 0,7, que puja un 2%. Quina és la inflació?
+    opcions:
+      - |-
+        $6{,}0\%$.
+      - |-
+        $7{,}6\%$.
+      - |-
+        12%.
+      - |-
+        $4{,}4\%$.
+    correcta: D
+    explicacio: |-
+      \[ 0{,}3\cdot10+0{,}7\cdot2=4{,}4\%. \]
+
+      $6{,}0\%$ és la mitjana sense ponderar, $7{,}6\%$ inverteix les ponderacions, i 12% suma les variacions.
+    referencia: |-
+      Creixement, inflació i ocupació
+    revisio: revisada
+
+  - id: E43-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Variació del deute i dèficit
+    enunciat: |-
+      Una administració té un deute inicial de 1.000. L'any tanca amb un dèficit de 50 i, a més, concedeix un préstec de 20 finançat amb deute. Sense altres ajustos, quin és el deute final?
+    opcions:
+      - |-
+        1.050.
+      - |-
+        1.070.
+      - |-
+        1.030.
+      - |-
+        1.020.
+    correcta: B
+    explicacio: |-
+      El deute augmenta pel dèficit (50) i per l'operació financera (20): $1.000+50+20=1.070$. El préstec concedit és una adquisició d'actius financers que no és despesa no financera: no augmenta el dèficit, però sí el deute. 1.050 no compta el préstec, i 1.030 el resta.
+    referencia: |-
+      Política fiscal, pressupostos i estadístiques tributàries
+    revisio: revisada
+
+  - id: E43-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tipus legal i tipus efectiu
+    enunciat: |-
+      Un contribuent té una base imposable de 40.000 euros i reduccions de 4.000. Sobre la base liquidable s'aplica un tipus legal únic del 25%, i després una deducció de 1.000 euros. Quin és el tipus efectiu sobre la base imposable?
+    opcions:
+      - |-
+        25%.
+      - |-
+        $22{,}2\%$.
+      - |-
+        20%.
+      - |-
+        $22{,}5\%$.
+    correcta: C
+    explicacio: |-
+      La base liquidable és 36.000 i la quota, $0{,}25\cdot36.000-1.000=8.000$; el tipus efectiu és $8.000/40.000=20\%$. 25% és el tipus legal, $22{,}2\%$ divideix per la base liquidable, i $22{,}5\%$ no resta la deducció.
+    referencia: |-
+      Política fiscal, pressupostos i estadístiques tributàries
+    revisio: revisada
+
+  - id: E43-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ràtio de deute
+    enunciat: |-
+      El deute públic és de 600 i el PIB nominal, de 1.000. L'any següent el PIB nominal creix un 5% i hi ha un dèficit de 30, finançat amb deute. Sense altres ajustos, quina és la nova ràtio de deute sobre PIB?
+    opcions:
+      - |-
+        60%.
+      - |-
+        63%.
+      - |-
+        $57{,}1\%$.
+      - |-
+        $54{,}3\%$.
+    correcta: A
+    explicacio: |-
+      El deute passa a $600+30=630$ i el PIB a 1.050: $630/1.050=60\%$. La ràtio es manté perquè el deute creix al mateix ritme que el PIB nominal. 63% divideix pel PIB antic, $57{,}1\%$ no afegeix el dèficit, i $54{,}3\%$ el resta.
+    referencia: |-
+      Política fiscal, pressupostos i estadístiques tributàries
+    revisio: revisada
+
+  - id: E43-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Recaptació líquida
+    enunciat: |-
+      Un any s'ingressen 1.200 milions d'un impost i es fan devolucions per 150. Dels ingressos, 200 corresponen a quotes meritades l'any anterior, i 80 meritades aquest any s'ingressaran el següent. Quina és la recaptació líquida de l'any?
+    opcions:
+      - |-
+        1.200.
+      - |-
+        930.
+      - |-
+        1.350.
+      - |-
+        1.050.
+    correcta: D
+    explicacio: |-
+      La recaptació és un concepte de caixa: $1.200-150=1.050$. Els desfasaments de meritació no la modifiquen; 930 hi aplica ajustos de meritació. 1.200 és la recaptació bruta, i 1.350 suma les devolucions.
+    referencia: |-
+      Política fiscal, pressupostos i estadístiques tributàries
+    revisio: revisada
+
+  - id: E43-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Apreciació i ingressos de l'exportador
+    enunciat: |-
+      Un exportador factura 220 dòlars per producte. El tipus de canvi passa d'1 euro = 1,10 dòlars a 1 euro = 1,20 dòlars. Quants euros ingressa ara per producte i quina és la variació?
+    opcions:
+      - |-
+        200 euros, sense canvis.
+      - |-
+        $183{,}33$ euros, un $8{,}3\%$ menys.
+      - |-
+        240 euros, un $20\%$ més.
+      - |-
+        $183{,}33$ euros, un $9{,}1\%$ menys.
+    correcta: B
+    explicacio: |-
+      Abans ingressava $220/1{,}10=200$ euros i ara $220/1{,}20\approx183{,}33$: una variació de $183{,}33/200-1\approx-8{,}3\%$. L'apreciació de l'euro redueix els ingressos en euros. $9{,}1\%$ divideix pel valor final, i 240 multiplica en lloc de dividir.
+    referencia: |-
+      Política monetària, tipus d'interès i BCE
+    revisio: revisada

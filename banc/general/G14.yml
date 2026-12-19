@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       La comissió alinea l'exercici de funcions que romanen atribuïdes als mateixos òrgans.
     revisio: pendent
+
+  - id: G14-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Figures que alteren l'exercici
+    origen: |-
+      test2024: tema 14, pregunta 1
+    enunciat: |-
+      En quina d'aquestes figures es transfereix l'exercici de la competència, però no la titularitat?
+    opcions:
+      - |-
+        La delegació de competències.
+      - |-
+        L'encàrrec de gestió.
+      - |-
+        La delegació de signatura.
+      - |-
+        La suplència.
+    correcta: A
+    explicacio: |-
+      La delegació transfereix l'exercici de la competència, i les resolucions es consideren dictades per l'òrgan delegant, que en continua sent el titular. L'encàrrec de gestió només confia activitats materials o tècniques, la delegació de signatura només afecta la signatura, i la suplència és un simple canvi de la persona titular.
+    referencia: |-
+      Arts. 9 a 13 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Criteri jeràrquic de delimitació
+    origen: |-
+      test2024: tema 14, pregunta 2
+    enunciat: |-
+      En quines raons es pot basar el criteri jeràrquic de delimitació de la competència?
+    opcions:
+      - |-
+        Només en raons quantitatives, com la quantia d'un contracte.
+      - |-
+        Només en raons qualitatives, com la naturalesa de la funció.
+      - |-
+        En raons quantitatives o qualitatives.
+      - |-
+        En raons materials o territorials.
+    correcta: C
+    explicacio: |-
+      El criteri jeràrquic distribueix verticalment la competència entre els nivells d'una mateixa branca segons la importància de l'assumpte, i es pot basar en raons quantitatives (la quantia d'un contracte, la gravetat d'una infracció) o qualitatives (la naturalesa o l'abast de la funció). Els criteris material i territorial són criteris de delimitació diferents.
+    referencia: |-
+      Criteris de delimitació de la competència
+    revisio: revisada
+
+  - id: G14-013
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Conflictes d'atribucions
+    origen: |-
+      test2024: tema 14, pregunta 3
+    enunciat: |-
+      Entre quins òrgans es pot suscitar un conflicte d'atribucions (art. 14.3 Llei 40/2015)?
+    opcions:
+      - |-
+        Entre òrgans de la mateixa administració relacionats jeràrquicament.
+      - |-
+        Entre òrgans de la mateixa administració no relacionats jeràrquicament.
+      - |-
+        Entre òrgans de diferents administracions, en qualsevol assumpte.
+      - |-
+        Entre una administració i els seus ens instrumentals vinculats.
+    correcta: B
+    explicacio: |-
+      Els conflictes d'atribucions són relacions interorgàniques: només es poden suscitar entre òrgans d'una mateixa administració no relacionats jeràrquicament, i respecte d'assumptes en què no hagi finalitzat el procediment. Les relacions amb altres administracions o amb els ens instrumentals són intersubjectives.
+    referencia: |-
+      Art. 14.3 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Destinataris de la delegació
+    origen: |-
+      test2024: tema 14, pregunta 4
+    enunciat: |-
+      En qui pot delegar un òrgan administratiu l'exercici de les seves competències (art. 9.1 Llei 40/2015)?
+    opcions:
+      - |-
+        Només en òrgans jeràrquicament dependents de la mateixa administració.
+      - |-
+        En òrgans de qualsevol administració, si hi ha conveni entre les dues.
+      - |-
+        En òrgans de la mateixa administració, dependents o no, però no en ens vinculats.
+      - |-
+        En òrgans de la mateixa administració, dependents o no, i en ens públics vinculats.
+    correcta: D
+    explicacio: |-
+      Els òrgans poden delegar l'exercici de les seves competències en altres òrgans de la mateixa administració, encara que no en siguin jeràrquicament dependents, o en els organismes públics i entitats de dret públic vinculats o dependents (art. 9.1 Llei 40/2015 i art. 8 Llei 26/2010).
+    referencia: |-
+      Art. 9.1 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Delegació i dictamen preceptiu
+    origen: |-
+      test2024: tema 14, pregunta 5
+    enunciat: |-
+      En un procediment en què s'ha d'emetre un dictamen o informe preceptiu, es pot delegar la competència per resoldre?
+    opcions:
+      - |-
+        No, en cap cas.
+      - |-
+        Sí, en qualsevol moment, fins i tot un cop emès.
+      - |-
+        Sí, però no en un procediment concret un cop emès.
+      - |-
+        Només si l'òrgan que l'emet hi dona conformitat.
+    correcta: C
+    explicacio: |-
+      L'existència d'un dictamen o informe preceptiu no impedeix delegar la competència per resoldre, però no es pot delegar en un procediment concret un cop s'hagi emès el dictamen o l'informe (art. 9.5 Llei 40/2015).
+    referencia: |-
+      Art. 9.5 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-016
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Motius de l'avocació
+    origen: |-
+      test2024: tema 14, pregunta 6
+    enunciat: |-
+      Quina d'aquestes circumstàncies no figura entre les que permeten l'avocació (art. 10 Llei 40/2015)?
+    opcions:
+      - |-
+        Les d'índole tècnica.
+      - |-
+        Les d'índole política.
+      - |-
+        Les d'índole territorial.
+      - |-
+        Les d'índole social.
+    correcta: B
+    explicacio: |-
+      Els òrgans superiors poden avocar el coneixement d'assumptes que corresponguin ordinàriament o per delegació a òrgans dependents quan circumstàncies d'índole tècnica, econòmica, social, jurídica o territorial ho facin convenient. Les circumstàncies polítiques no hi figuren.
+    referencia: |-
+      Art. 10 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Notificació de l'avocació
+    origen: |-
+      test2024: tema 14, pregunta 7
+    enunciat: |-
+      Un òrgan de la Generalitat avoca un procediment concret i dicta la resolució que hi posa fi. Quan s'havia de notificar l'acord d'avocació als interessats?
+    opcions:
+      - |-
+        Abans de dictar la resolució, i mai simultàniament.
+      - |-
+        Abans de la resolució o simultàniament amb aquesta.
+      - |-
+        No cal notificar-la, perquè només té efectes interns.
+      - |-
+        Abans, perquè els interessats la puguin recórrer.
+    correcta: B
+    explicacio: |-
+      L'avocació s'acorda per acord motivat, que s'ha de notificar als interessats abans de la resolució final o simultàniament amb aquesta. Contra l'acord d'avocació no hi cap recurs, sens perjudici que es pugui impugnar en el recurs que s'interposi contra la resolució del procediment.
+    referencia: |-
+      Art. 10.2 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Desconcentració i descentralització
+    origen: |-
+      test2024: tema 14, pregunta 8
+    enunciat: |-
+      Quina diferència hi ha entre la desconcentració i la descentralització?
+    opcions:
+      - |-
+        La primera, a òrgans dependents del mateix ens; la segona, a una altra persona jurídica.
+      - |-
+        La primera transfereix només l'exercici; la segona, també la titularitat de la competència.
+      - |-
+        La primera, a una altra persona jurídica; la segona, a òrgans dependents del mateix ens.
+      - |-
+        La primera és temporal i revocable; la segona és permanent i s'ha de fer per norma.
+    correcta: A
+    explicacio: |-
+      La desconcentració transfereix la titularitat i l'exercici de la competència a òrgans jeràrquicament dependents de la mateixa administració, per norma i amb caràcter permanent. La descentralització transfereix competències a una persona jurídica diferent, per raons territorials (entitats locals) o funcionals (ens instrumentals).
+    referencia: |-
+      Art. 8.2 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Encàrrec de gestió entre administracions
+    origen: |-
+      test2024: tema 14, pregunta 9
+    enunciat: |-
+      Un departament de la Generalitat vol encarregar una activitat de caràcter tècnic a un organisme públic de l'Estat que té els mitjans idonis. És possible?
+    opcions:
+      - |-
+        No: l'encàrrec només es pot fer dins de la mateixa administració.
+      - |-
+        Sí, per acord exprés del conseller, sense necessitat de conveni.
+      - |-
+        No: s'ha de tramitar sempre com un contracte del sector públic.
+      - |-
+        Sí, i entre administracions diferents s'ha de formalitzar per conveni.
+    correcta: D
+    explicacio: |-
+      L'encàrrec de gestió es pot fer a òrgans o entitats de dret públic de la mateixa o d'una altra administració, per raons d'eficàcia o per manca de mitjans idonis (art. 11 Llei 40/2015). Entre administracions diferents es formalitza mitjançant conveni, que s'ha de publicar. No pot tenir per objecte prestacions pròpies dels contractes del sector públic.
+    referencia: |-
+      Art. 11 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Límits de l'autorització de signatura
+    origen: |-
+      test2024: tema 14, pregunta 10
+    enunciat: |-
+      En quin d'aquests casos no es pot autoritzar la signatura de la resolució?
+    opcions:
+      - |-
+        La d'un recurs, a l'òrgan que va dictar l'acte recorregut.
+      - |-
+        La d'una sol·licitud d'ajut individual del departament.
+      - |-
+        La d'una sol·licitud de llicència d'activitats.
+      - |-
+        La d'adjudicació d'un contracte menor de serveis.
+    correcta: A
+    explicacio: |-
+      No es pot autoritzar la signatura en les matèries indelegables de l'article 9 de la Llei 40/2015, entre les quals hi ha la resolució de recursos en els òrgans que hagin dictat els actes recorreguts i l'adopció de disposicions de caràcter general. L'autorització no altera la competència i no cal publicar-la per ser vàlida.
+    referencia: |-
+      Art. 12 Llei 40/2015 i art. 11 Llei 26/2010
+    revisio: revisada

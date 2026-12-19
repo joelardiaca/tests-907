@@ -27,11 +27,11 @@ preguntes:
     correcta: B
     explicacio: |-
       Una enquesta de salut pot recollir informació de persones que no han utilitzat serveis i detectar necessitats no ateses. Un registre de consultes descriu principalment l'atenció registrada. L'enquesta, però, també pot presentar errors de memòria o de declaració.
-    revisio: pendent
+    revisio: revisada
 
   - id: E39-002
     tipus: teorica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Incidència i prevalença
@@ -51,7 +51,7 @@ preguntes:
     correcta: A
     explicacio: |-
       La incidència mesura l'aparició de casos nous durant un període. La prevalença descriu els casos existents en una població en un moment o període definit. Una prevalença elevada pot reflectir tant incidència com durada de la malaltia.
-    revisio: pendent
+    revisio: revisada
 
   - id: E39-003
     tipus: teorica
@@ -75,7 +75,7 @@ preguntes:
     correcta: B
     explicacio: |-
       La causa bàsica inicia la cadena que condueix a la defunció, o és la circumstància que origina la lesió fatal. No s'ha de confondre amb el mecanisme final ni amb qualsevol altra malaltia present en la persona.
-    revisio: pendent
+    revisio: revisada
 
   - id: E39-004
     tipus: teorica
@@ -99,7 +99,7 @@ preguntes:
     correcta: C
     explicacio: |-
       Una persona pot generar diverses altes. A més, els problemes que no comporten internament no queden representats com a episodis d'hospitalització. Una alta pot produir-se per millora, trasllat, defunció o altres circumstàncies.
-    revisio: pendent
+    revisio: revisada
 
   - id: E39-005
     tipus: teorica
@@ -123,7 +123,7 @@ preguntes:
     correcta: D
     explicacio: |-
       El caràcter públic de la despesa depèn del finançament i del perímetre de l'operació estadística. Pot incloure assistència prestada per centres privats mitjançant concerts o contractes finançats públicament.
-    revisio: pendent
+    revisio: revisada
 
   - id: E39-006
     tipus: practica
@@ -151,11 +151,11 @@ preguntes:
       \[ IA=\frac{27}{900}\cdot100=3\%. \]
 
       Les 100 persones que ja tenien la malaltia no formen part d'aquest denominador.
-    revisio: pendent
+    revisio: revisada
 
   - id: E39-007
     tipus: practica
-    dificultat: mitjana
+    dificultat: baixa
     font: apunts
     subtema: |-
       Estada mitjana hospitalària
@@ -179,7 +179,7 @@ preguntes:
       \[ EM= \frac{\text{Dies d'estada dels episodis}} {\text{Altes corresponents}} = \frac{4.800}{800} =6\text{ dies per episodi d'alta}. \]
 
       No és una mitjana per habitant ni necessàriament per persona diferent.
-    revisio: pendent
+    revisio: revisada
 
   - id: E39-008
     tipus: practica
@@ -203,7 +203,7 @@ preguntes:
     correcta: B
     explicacio: |-
       La mortalitat bruta depèn de les característiques dels pacients. Ajustar per edat, gravetat i altres factors rellevants millora la comparabilitat. No elimina totes les diferències, però evita atribuir directament la composició dels casos a la qualitat assistencial.
-    revisio: pendent
+    revisio: revisada
 
   - id: E39-009
     tipus: practica
@@ -231,11 +231,11 @@ preguntes:
       \[ MP_c=\frac{D_c}{D_{\mathrm{total}}}\cdot100. \]
 
       Si $D_c$ es manté i disminueix el total de defuncions, la proporció augmenta. En canvi, amb població constant, la taxa $D_c/\bar{P}$ es manté.
-    revisio: pendent
+    revisio: revisada
 
   - id: E39-010
     tipus: practica
-    dificultat: mitjana
+    dificultat: alta
     font: apunts
     subtema: |-
       Consolidació de la despesa
@@ -255,4 +255,988 @@ preguntes:
     correcta: C
     explicacio: |-
       La transferència i el pagament final formen part del mateix circuit de finançament. La consolidació elimina la duplicació interna i conserva la despesa final de 10 milions d'euros, no una despesa de 20 milions.
-    revisio: pendent
+    revisio: revisada
+
+  - id: E39-011
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Salut i sanitat
+    enunciat: |-
+      En les estadístiques sanitàries, quina diferència hi ha entre salut i sanitat?
+    opcions:
+      - |-
+        Són sinònims en les estadístiques oficials.
+      - |-
+        La salut són els hospitals i la sanitat, l'atenció primària.
+      - |-
+        La sanitat mesura la salut percebuda per la població.
+      - |-
+        La salut és l'estat de les persones; la sanitat, els serveis.
+    correcta: D
+    explicacio: |-
+      La salut és l'estat de les persones i de la població; la sanitat, els serveis, professionals i recursos destinats a prevenir, diagnosticar i tractar problemes de salut. Activitat assistencial i necessitat sanitària no són equivalents.
+    referencia: |-
+      Enquesta de salut
+    revisio: revisada
+
+  - id: E39-012
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Enquesta de salut de Catalunya
+    enunciat: |-
+      Qui elabora l'Enquesta de salut de Catalunya (ESCA) i amb quin caràcter?
+    opcions:
+      - |-
+        Idescat, amb una edició cada cinc anys des de 2000.
+      - |-
+        El Departament de Salut, de forma contínua des de 2010.
+      - |-
+        L'INE, cada deu anys juntament amb el cens de població.
+      - |-
+        El CatSalut, a partir de les dades administratives del CMBD.
+    correcta: B
+    explicacio: |-
+      L'ESCA és del Departament de Salut i té caràcter continu des de 2010, amb entrevistes distribuïdes al llarg de l'any. El CMBD és un registre d'activitat assistencial, no una enquesta.
+    referencia: |-
+      Enquesta de salut
+    revisio: revisada
+
+  - id: E39-013
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Prevalença puntual
+    enunciat: |-
+      Què mesura la prevalença puntual?
+    opcions:
+      - |-
+        La proporció de persones amb el problema en un moment.
+      - |-
+        Els casos nous que apareixen durant un any.
+      - |-
+        Les morts per la malaltia sobre els casos existents.
+      - |-
+        El temps total en risc de la població seguida.
+    correcta: A
+    explicacio: |-
+      La prevalença puntual mesura els casos existents en un moment: persones amb el problema sobre la població considerada. Els casos nous corresponen a la incidència, i les morts sobre els casos, a la letalitat.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-014
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Mortalitat proporcional
+    enunciat: |-
+      Què mesura la mortalitat proporcional d'una causa?
+    opcions:
+      - |-
+        Les defuncions per la causa per cada 100.000 habitants.
+      - |-
+        Les morts per la malaltia sobre les persones que la pateixen.
+      - |-
+        El pes de la causa dins del total de defuncions.
+      - |-
+        Els anys de vida perduts per la causa abans dels 70.
+    correcta: C
+    explicacio: |-
+      La mortalitat proporcional és $D_c/D_{\mathrm{total}}\cdot100$: el pes d'una causa dins del total de morts. Les defuncions per 100.000 habitants són la taxa per causa, i les morts sobre els malalts, la letalitat.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-015
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Letalitat
+    enunciat: |-
+      Quin és el denominador de la letalitat d'una malaltia?
+    opcions:
+      - |-
+        La població mitjana del territori.
+      - |-
+        Les persones que pateixen la malaltia.
+      - |-
+        El total de defuncions del període.
+      - |-
+        Les persones lliures de la malaltia a l'inici.
+    correcta: B
+    explicacio: |-
+      La letalitat relaciona les morts per una malaltia amb les persones que la pateixen, amb un seguiment i una definició de cas adequats. El seu denominador són els casos, no tota la població.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-016
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Gradient social en salut
+    enunciat: |-
+      Què és el gradient social en salut?
+    opcions:
+      - |-
+        La salut empitjora pas a pas en baixar el nivell socioeconòmic.
+      - |-
+        Les diferències de salut es limiten als grups més desfavorits.
+      - |-
+        L'ús de serveis sanitaris augmenta sempre amb la renda.
+      - |-
+        La diferència de salut entre homes i dones de la mateixa edat.
+    correcta: A
+    explicacio: |-
+      El gradient social és l'empitjorament progressiu de la salut percebuda, la cronicitat o els hàbits a mesura que baixa el nivell d'estudis o d'ingressos, no només en els grups més desfavorits. Cal comparar grups amb la mateixa estructura d'edat.
+    referencia: |-
+      Enquesta de salut
+    revisio: revisada
+
+  - id: E39-017
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Component geriàtric de l'ESCA
+    enunciat: |-
+      Quin component s'ha incorporat a l'ESCA des de 2024?
+    opcions:
+      - |-
+        Un component específic per a la població menor de 15 anys.
+      - |-
+        Un mòdul amb diagnòstics clínics verificats per metges.
+      - |-
+        Un per a persones de 65 anys i més en centres geriàtrics.
+      - |-
+        Un component específic per a les persones sense llar.
+    correcta: C
+    explicacio: |-
+      El component tradicional s'adreça a població no institucionalitzada de totes les edats. Des de 2024 s'hi ha afegit un component per a persones de 65 anys i més residents en centres geriàtrics; cal comprovar a quin component correspon cada resultat.
+    referencia: |-
+      Enquesta de salut
+    revisio: revisada
+
+  - id: E39-018
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Densitat d'incidència
+    enunciat: |-
+      Quin és el denominador de la taxa (o densitat) d'incidència?
+    opcions:
+      - |-
+        Les persones inicialment en risc.
+      - |-
+        La població mitjana del període.
+      - |-
+        Les persones amb la malaltia en un moment.
+      - |-
+        El temps total en risc de la població seguida.
+    correcta: D
+    explicacio: |-
+      La taxa d'incidència divideix els casos nous pel temps total en risc (per exemple, persones-any). Les persones inicialment en risc són el denominador de la incidència acumulada, i les persones amb la malaltia, el numerador de la prevalença.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-019
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Diagnòstic principal
+    enunciat: |-
+      Què identifica el diagnòstic principal en la morbiditat hospitalària?
+    opcions:
+      - |-
+        La malaltia més greu que té el pacient en el moment de l'alta.
+      - |-
+        El problema que motiva l'ingrés, segons la valoració final.
+      - |-
+        El primer diagnòstic anotat pel servei d'urgències en arribar.
+      - |-
+        La causa bàsica de defunció del pacient, si mor durant l'ingrés.
+    correcta: B
+    explicacio: |-
+      El diagnòstic principal identifica el problema que ha motivat l'ingrés, segons la valoració clínica final. No és necessàriament la malaltia més greu ni el primer diagnòstic d'urgències.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-020
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      CMBD
+    enunciat: |-
+      Quina afirmació sobre el conjunt mínim bàsic de dades (CMBD) de Catalunya és correcta?
+    opcions:
+      - |-
+        És una enquesta per entrevista a la població no institucionalitzada.
+      - |-
+        Només recull l'activitat d'hospitalització dels centres públics.
+      - |-
+        Té components d'hospitalització, primària, urgències i salut mental.
+      - |-
+        Registra les causes de mort dels residents, codificades amb la CIE-11.
+    correcta: C
+    explicacio: |-
+      El CMBD recull informació estructurada sobre patologia atesa i activitat assistencial, amb components per a hospitalització, atenció primària, urgències i salut mental. Depèn de la cobertura i la qualitat de notificació.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-021
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Classificació de les causes de mort
+    enunciat: |-
+      Quina classificació utilitza l'estadística de causes de mort de l'INE?
+    opcions:
+      - |-
+        La CIE-10; la CIE-11 s'implantarà de manera gradual.
+      - |-
+        La CIE-11, aplicada des de 2022 sense ruptures de sèrie.
+      - |-
+        La CIE-9, perquè permet comparar sèries llargues.
+      - |-
+        La CIE-10 i la CIE-11 alhora, en anys alterns.
+    correcta: A
+    explicacio: |-
+      L'estadística de causes de mort de l'INE utilitza la CIE-10. L'OMS va aprovar la CIE-11, en vigor des de 2022, però la seva implantació en les estadístiques de mortalitat és gradual i comportarà ruptures de sèrie.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tipus d'indicadors sanitaris
+    enunciat: |-
+      El compliment d'un protocol clínic, de quin tipus d'indicador és un exemple?
+    opcions:
+      - |-
+        D'estructura.
+      - |-
+        D'activitat.
+      - |-
+        De resultat.
+      - |-
+        De procés.
+    correcta: D
+    explicacio: |-
+      Els indicadors de procés descriuen com es presta l'atenció: compliment de protocols, continuïtat o temps de resposta. Els d'estructura descriuen recursos; els d'activitat, consultes o ingressos; i els de resultat, supervivència o complicacions.
+    referencia: |-
+      Indicadors del sistema sanitari
+    revisio: revisada
+
+  - id: E39-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Criteri de meritació
+    enunciat: |-
+      Què implica el criteri de meritació en l'Estadística de despesa sanitària pública?
+    opcions:
+      - |-
+        Assignar la despesa a l'any en què es paga.
+      - |-
+        Assignar-la al moment econòmic, no al del pagament.
+      - |-
+        Comptar només el pressupost inicial aprovat.
+      - |-
+        Excloure els serveis dels centres concertats.
+    correcta: B
+    explicacio: |-
+      El criteri de meritació assigna la despesa al moment econòmic corresponent, no simplement al moment del pagament. Cal distingir pressupost inicial, execució pressupostària i despesa segons criteri estadístic.
+    referencia: |-
+      Despesa sanitària pública
+    revisio: revisada
+
+  - id: E39-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Associació i causalitat
+    enunciat: |-
+      En una enquesta de salut transversal, les persones que fan exercici declaren millor salut. Què se'n pot concloure?
+    opcions:
+      - |-
+        Que l'exercici millora la salut, perquè la mostra és representativa.
+      - |-
+        Que la salut percebuda no es pot relacionar amb els hàbits.
+      - |-
+        Que hi ha associació, però per si sola no demostra causalitat.
+      - |-
+        Que la relació és causal si la mostra és prou gran.
+    correcta: C
+    explicacio: |-
+      Una associació entre hàbits i salut en una enquesta transversal no demostra, per si sola, una relació causal: també pot ser que qui té millor salut faci més exercici, o que hi influeixin altres factors. Una mostra gran redueix l'error de mostreig, no la confusió.
+    referencia: |-
+      Enquesta de salut
+    revisio: revisada
+
+  - id: E39-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Excés de mortalitat
+    enunciat: |-
+      Què compara l'excés de mortalitat?
+    opcions:
+      - |-
+        Les defuncions observades amb les esperades.
+      - |-
+        Les defuncions de cada causa amb les de l'any anterior.
+      - |-
+        Les defuncions abans de l'edat límit amb el total.
+      - |-
+        La taxa bruta de mortalitat amb l'estandarditzada.
+    correcta: A
+    explicacio: |-
+      L'excés de mortalitat compara les defuncions observades amb les esperades i no atribueix automàticament tota la diferència a una causa concreta. La mortalitat prematura es valora amb indicadors com els APVP.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ocupació de llits
+    enunciat: |-
+      Quina interpretació d'una ocupació de llits del 98% és adequada?
+    opcions:
+      - |-
+        És l'òptim de gestió que cal perseguir en tot moment.
+      - |-
+        Indica necessàriament que les estades són massa llargues.
+      - |-
+        Implica que l'hospital no té llista d'espera.
+      - |-
+        Pot limitar la capacitat de respondre a pics de demanda.
+    correcta: D
+    explicacio: |-
+      Una ocupació molt alta pot reduir la capacitat de respondre a pics de demanda: no és necessàriament òptima. Tampoc indica per si sola estades llargues ni absència de llista d'espera.
+    referencia: |-
+      Indicadors del sistema sanitari
+    revisio: revisada
+
+  - id: E39-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Temps d'espera
+    enunciat: |-
+      Per què una reducció del temps mitjà d'espera dels casos resolts no demostra que hagi millorat tota la llista d'espera?
+    opcions:
+      - |-
+        Perquè el temps dels casos resolts ja inclou els pendents.
+      - |-
+        Perquè no reflecteix el temps que acumulen els pendents.
+      - |-
+        Perquè els casos resolts no tenen temps d'espera propi.
+      - |-
+        Perquè la llista d'espera es mesura en persones ateses.
+    correcta: B
+    explicacio: |-
+      Cal distingir el temps d'espera de les persones ateses i el temps que ja acumulen les que continuen pendents. Es pot reduir el temps dels casos resolts mentre els pendents acumulen més espera.
+    referencia: |-
+      Indicadors del sistema sanitari
+    revisio: revisada
+
+  - id: E39-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Equitat
+    enunciat: |-
+      Quina afirmació sobre l'equitat en l'atenció sanitària és correcta?
+    opcions:
+      - |-
+        Es garanteix si tots els grups reben el mateix nombre de visites.
+      - |-
+        Equival a l'eficiència en l'ús dels recursos sanitaris.
+      - |-
+        La mateixa despesa per grup no la garanteix: les necessitats varien.
+      - |-
+        Es mesura amb la despesa sanitària per habitant del territori.
+    correcta: C
+    explicacio: |-
+      L'equitat examina si l'atenció respon a les necessitats sense desigualtats injustificades. Tenir la mateixa despesa o el mateix nombre de visites en tots els grups no la garanteix, perquè les necessitats poden diferir. L'eficiència relaciona recursos amb activitat o resultats.
+    referencia: |-
+      Indicadors del sistema sanitari
+    revisio: revisada
+
+  - id: E39-029
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sistema de comptes de salut
+    enunciat: |-
+      En comparar despesa sanitària entre països amb el Sistema de comptes de salut (SHA), quin aspecte cal comprovar?
+    opcions:
+      - |-
+        Com es tracten la despesa de capital i les cures de llarga durada.
+      - |-
+        Que la despesa s'hagi comptabilitzat amb el criteri de caixa.
+      - |-
+        Que s'hagi exclòs de tots els països la despesa en farmàcia.
+      - |-
+        Que les dades procedeixin dels registres CMBD de cada país.
+    correcta: A
+    explicacio: |-
+      En comparacions internacionals s'utilitza el SHA, i cal comprovar les correspondències entre operacions i el tractament de la despesa corrent, la de capital i la de cures de llarga durada.
+    referencia: |-
+      Despesa sanitària pública
+    revisio: revisada
+
+  - id: E39-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Registre de mortalitat de Catalunya
+    enunciat: |-
+      Per què les xifres del Registre de mortalitat de Catalunya poden diferir lleugerament de les de l'INE?
+    opcions:
+      - |-
+        Perquè el Registre no codifica la causa bàsica de defunció.
+      - |-
+        Perquè l'INE no utilitza el certificat mèdic de defunció.
+      - |-
+        Perquè el Registre només inclou les defuncions hospitalàries.
+      - |-
+        Per dates de tancament, criteris de residència o actualitzacions.
+    correcta: D
+    explicacio: |-
+      El Registre de mortalitat de Catalunya, del Departament de Salut, codifica les causes de defunció dels residents. Les seves xifres poden diferir lleugerament de les de l'INE per dates de tancament, criteris de residència o actualitzacions; totes dues fonts parteixen del certificat mèdic de defunció.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-031
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Prevalença
+    enunciat: |-
+      En una població de 20.000 persones, 1.500 tenen diabetis en una data determinada. Quina és la prevalença puntual?
+    opcions:
+      - |-
+        $13{,}3\%$.
+      - |-
+        15%.
+      - |-
+        $7{,}5\%$.
+      - |-
+        $0{,}75\%$.
+    correcta: C
+    explicacio: |-
+      $P=1.500/20.000\cdot100=7{,}5\%$. 15% i $0{,}75\%$ desplacen la coma, i $13{,}3$ inverteix el quocient.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-032
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Taxa de mortalitat per causa
+    enunciat: |-
+      Un territori té una població mitjana de 150.000 habitants i 45 defuncions per una causa. Quina és la taxa per 100.000 habitants?
+    opcions:
+      - |-
+        30.
+      - |-
+        3.
+      - |-
+        300.
+      - |-
+        45.
+    correcta: A
+    explicacio: |-
+      $m_c=45/150.000\cdot100.000=30$ defuncions per 100.000 habitants. 3 i 300 desplacen la coma, i 45 és el nombre de defuncions.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-033
+    tipus: practica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Anys potencials de vida perduts
+    enunciat: |-
+      Amb un límit de 70 anys, quants anys potencials de vida perduts suma una defunció als 25 anys?
+    opcions:
+      - |-
+        25.
+      - |-
+        70.
+      - |-
+        50.
+      - |-
+        45.
+    correcta: D
+    explicacio: |-
+      Cada defunció abans del límit suma $L-x$: $70-25=45$ APVP. 50 aplicaria un límit de 75 anys, i 25 i 70 són l'edat i el límit.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-034
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Índex d'ocupació de llits
+    enunciat: |-
+      Un hospital té 120 llits disponibles els 365 dies de l'any i registra 37.230 dies de llit ocupat. Quin és l'índex d'ocupació?
+    opcions:
+      - |-
+        $117{,}6\%$.
+      - |-
+        85%.
+      - |-
+        $8{,}5\%$.
+      - |-
+        102%.
+    correcta: B
+    explicacio: |-
+      Els dies disponibles són $120\cdot365=43.800$, i
+
+      \[ IO=\frac{37.230}{43.800}\cdot100=85\%. \]
+
+      $117{,}6\%$ inverteix el quocient, i 102 és el nombre mitjà de llits ocupats ($37.230/365$), no un percentatge.
+    referencia: |-
+      Indicadors del sistema sanitari
+    revisio: revisada
+
+  - id: E39-035
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Taxa d'incidència
+    enunciat: |-
+      Se segueixen 5.000 persones lliures d'una malaltia durant una mitjana de 2,4 anys en risc, i apareixen 30 casos nous. Quina és la taxa d'incidència?
+    opcions:
+      - |-
+        $2{,}5$ casos per 1.000 persones-any.
+      - |-
+        $6{,}0$ casos per 1.000 persones-any.
+      - |-
+        $25{,}0$ casos per 1.000 persones-any.
+      - |-
+        $0{,}25$ casos per 1.000 persones-any.
+    correcta: A
+    explicacio: |-
+      El temps en risc és $5.000\cdot2{,}4=12.000$ persones-any: $30/12.000\cdot1.000=2{,}5$. $6{,}0$ divideix per les persones, no pel temps en risc, i les altres opcions desplacen la coma.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-036
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Letalitat i mortalitat
+    enunciat: |-
+      En un territori de 200.000 habitants es diagnostiquen 400 casos d'una malaltia, dels quals 12 moren. Quina és la letalitat?
+    opcions:
+      - |-
+        6 per 100.000.
+      - |-
+        $0{,}2\%$.
+      - |-
+        3%.
+      - |-
+        $33{,}3\%$.
+    correcta: C
+    explicacio: |-
+      La letalitat divideix les morts pels casos: $12/400\cdot100=3\%$. 6 per 100.000 és la taxa de mortalitat, $0{,}2\%$ és la proporció de casos sobre la població, i $33{,}3$ inverteix el quocient.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-037
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Despesa per habitant
+    enunciat: |-
+      La despesa sanitària pública d'un territori és de 12.000 milions d'euros i la població de referència, de 8 milions d'habitants. Quina és la despesa per habitant?
+    opcions:
+      - |-
+        667 euros.
+      - |-
+        150 euros.
+      - |-
+        15.000 euros.
+      - |-
+        1.500 euros.
+    correcta: D
+    explicacio: |-
+      $G_{pc}=12.000\text{ M}/8\text{ M}=1.500$ euros per habitant. 667 inverteix el quocient, i 150 i 15.000 desplacen la coma. Cal especificar si el denominador és població resident, protegida o una altra.
+    referencia: |-
+      Despesa sanitària pública
+    revisio: revisada
+
+  - id: E39-038
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Despesa en percentatge del PIB
+    enunciat: |-
+      La despesa sanitària pública representa el 6% del PIB. L'any següent la despesa augmenta un 3% i el PIB cau un 2%. Quin percentatge representa ara?
+    opcions:
+      - |-
+        $6{,}18\%$.
+      - |-
+        $6{,}31\%$.
+      - |-
+        $6{,}12\%$.
+      - |-
+        $5{,}88\%$.
+    correcta: B
+    explicacio: |-
+      \[ 6\cdot\frac{1{,}03}{0{,}98}\approx6{,}31\%. \]
+
+      $6{,}18\%$ només considera la despesa, $6{,}12\%$ només el PIB, i $5{,}88\%$ multiplica per $0{,}98$ en lloc de dividir.
+    referencia: |-
+      Despesa sanitària pública
+    revisio: revisada
+
+  - id: E39-039
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Altes i persones
+    enunciat: |-
+      Un hospital registra 1.200 altes corresponents a 900 persones diferents. Si 200 persones tenen exactament dues altes i ningú no en té més de tres, quantes persones en tenen tres?
+    opcions:
+      - |-
+        50.
+      - |-
+        100.
+      - |-
+        300.
+      - |-
+        150.
+    correcta: A
+    explicacio: |-
+      Les 700 persones restants generen $1.200-2\cdot200=800$ altes. Si $x$ en tenen tres, $(700-x)+3x=800$, i $x=50$. 300 és l'excés d'altes sobre persones, que també inclou les persones amb dues altes.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-040
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mortalitat proporcional
+    enunciat: |-
+      Hi ha 560 morts per malalties cardiovasculars d'un total de 2.000. L'any següent el total baixa a 1.750 i les cardiovasculars no varien. Quina és la nova mortalitat proporcional cardiovascular?
+    opcions:
+      - |-
+        28%.
+      - |-
+        $12{,}5\%$.
+      - |-
+        32%.
+      - |-
+        $24{,}5\%$.
+    correcta: C
+    explicacio: |-
+      $560/1.750\cdot100=32\%$, davant del 28% inicial: augmenta perquè disminueixen altres causes. $12{,}5\%$ és la reducció del total, i $24{,}5\%$ multiplica pel quocient invers.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-041
+    tipus: practica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dotació de professionals
+    enunciat: |-
+      Un territori d'1.200.000 habitants té 4.200 metges. Quina és la dotació per 1.000 habitants?
+    opcions:
+      - |-
+        35.
+      - |-
+        $0{,}35$.
+      - |-
+        $285{,}7$.
+      - |-
+        $3{,}5$.
+    correcta: D
+    explicacio: |-
+      $4.200/1.200.000\cdot1.000=3{,}5$ metges per 1.000 habitants. $285{,}7$ són habitants per metge, i les altres opcions desplacen la coma. Cal distingir persones i professionals equivalents a jornada completa.
+    referencia: |-
+      Indicadors del sistema sanitari
+    revisio: revisada
+
+  - id: E39-042
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Prevalença i incidència acumulada
+    enunciat: |-
+      En una cohort de 2.000 persones, 200 tenen una malaltia a l'inici. Durant l'any apareixen 45 casos nous, amb seguiment complet. Quines són la prevalença inicial i la incidència acumulada?
+    opcions:
+      - |-
+        10% i $2{,}25\%$.
+      - |-
+        10% i $2{,}5\%$.
+      - |-
+        $12{,}25\%$ i $2{,}5\%$.
+      - |-
+        $2{,}25\%$ i 10%.
+    correcta: B
+    explicacio: |-
+      Prevalença: $200/2.000=10\%$. Incidència acumulada sobre les 1.800 persones inicialment lliures:
+
+      \[ IA=\frac{45}{1.800}\cdot100=2{,}5\%. \]
+
+      $2{,}25\%$ divideix per tota la cohort, i $12{,}25\%$ suma els casos nous a la prevalença inicial.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-043
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Càlcul d'APVP
+    enunciat: |-
+      Amb un límit de 70 anys, quants APVP sumen cinc defuncions a les edats de 22, 22, 45, 63 i 78 anys?
+    opcions:
+      - |-
+        128.
+      - |-
+        120.
+      - |-
+        148.
+      - |-
+        80.
+    correcta: A
+    explicacio: |-
+      \[ 2\cdot48+25+7=128. \]
+
+      La defunció als 78 anys no suma res. 120 hi resta 8 anys, 148 aplica un límit de 75, i 80 compta una sola vegada la defunció als 22 anys.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-044
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ocupació amb disponibilitat variable
+    enunciat: |-
+      Un hospital té 100 llits disponibles durant 181 dies i 80 llits durant els 184 dies restants de l'any, i registra 27.897 dies de llit ocupat. Quin és l'índex d'ocupació?
+    opcions:
+      - |-
+        $76{,}4\%$.
+      - |-
+        $95{,}5\%$.
+      - |-
+        85%.
+      - |-
+        90%.
+    correcta: C
+    explicacio: |-
+      Els dies disponibles són $100\cdot181+80\cdot184=32.820$, i
+
+      \[ IO=\frac{27.897}{32.820}\cdot100=85\%. \]
+
+      $76{,}4\%$ suposa 100 llits tot l'any, i $95{,}5\%$, 80 llits tot l'any. El denominador s'ha d'adaptar quan la disponibilitat varia.
+    referencia: |-
+      Indicadors del sistema sanitari
+    revisio: revisada
+
+  - id: E39-045
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Taxa estandarditzada
+    enunciat: |-
+      Un territori té el 80% de població jove i el 20% de gran, amb taxes de mortalitat de 50 i 1.000 per 100.000, respectivament. Si la població estàndard té el 50% de cada grup, quina és la taxa estandarditzada directa?
+    opcions:
+      - |-
+        240 per 100.000.
+      - |-
+        1.050 per 100.000.
+      - |-
+        810 per 100.000.
+      - |-
+        525 per 100.000.
+    correcta: D
+    explicacio: |-
+      La taxa estandarditzada directa pondera les taxes específiques amb l'estructura estàndard:
+
+      \[ 0{,}5\cdot50+0{,}5\cdot1.000=525. \]
+
+      240 és la taxa bruta, amb l'estructura pròpia ($0{,}8\cdot50+0{,}2\cdot1.000$); 810 inverteix aquests pesos, i 1.050 suma les taxes sense ponderar.
+    referencia: |-
+      Morbiditat i causes de mort
+    revisio: revisada
+
+  - id: E39-046
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Espera d'atesos i pendents
+    enunciat: |-
+      En un trimestre, 300 persones han estat ateses amb una espera mitjana de 60 dies, i 700 continuen pendents amb una antiguitat mitjana de 120 dies. Quina és l'espera mitjana del conjunt?
+    opcions:
+      - |-
+        60 dies.
+      - |-
+        102 dies.
+      - |-
+        90 dies.
+      - |-
+        120 dies.
+    correcta: B
+    explicacio: |-
+      \[ \frac{300\cdot60+700\cdot120}{1.000}=102\text{ dies}. \]
+
+      60 dies només mira els casos resolts, 90 fa la mitjana simple sense ponderar, i 120 només mira els pendents.
+    referencia: |-
+      Indicadors del sistema sanitari
+    revisio: revisada
+
+  - id: E39-047
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Consolidació de la despesa
+    enunciat: |-
+      L'administració A gasta directament 500 milions en sanitat i transfereix 80 milions a l'administració B, que gasta 200 milions en total, inclosos els 80 rebuts. Quina és la despesa sanitària pública consolidada?
+    opcions:
+      - |-
+        780 milions.
+      - |-
+        620 milions.
+      - |-
+        700 milions.
+      - |-
+        580 milions.
+    correcta: C
+    explicacio: |-
+      La consolidació elimina la transferència interna: $500+200=700$ milions. 780 compta dues vegades els 80 milions, 620 els resta dues vegades, i 580 omet la despesa pròpia de B.
+    referencia: |-
+      Despesa sanitària pública
+    revisio: revisada
+
+  - id: E39-048
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Despesa en termes reals
+    enunciat: |-
+      La despesa sanitària en euros corrents augmenta un 8% i el deflactor de preus sanitaris, un 5%. Quina és la variació del volum real?
+    opcions:
+      - |-
+        $2{,}86\%$.
+      - |-
+        $3{,}00\%$.
+      - |-
+        $13{,}40\%$.
+      - |-
+        $-2{,}78\%$.
+    correcta: A
+    explicacio: |-
+      \[ \frac{1{,}08}{1{,}05}-1\approx2{,}86\%. \]
+
+      $3{,}00\%$ és l'aproximació per diferència, $13{,}40\%$ multiplica els factors, i $-2{,}78\%$ inverteix el quocient.
+    referencia: |-
+      Despesa sanitària pública
+    revisio: revisada
+
+  - id: E39-049
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Meritació i pagament
+    enunciat: |-
+      Un servei sanitari de 2 milions prestat al desembre de 2025 es paga al gener de 2026, i un altre de 3 milions prestat i pagat al gener de 2026. Segons el criteri de meritació, quina despesa s'assigna al 2026?
+    opcions:
+      - |-
+        5 milions.
+      - |-
+        2 milions.
+      - |-
+        0 milions.
+      - |-
+        3 milions.
+    correcta: D
+    explicacio: |-
+      La meritació assigna la despesa al moment econòmic: els 2 milions corresponen al 2025, encara que es paguin al 2026. Al 2026 només s'hi assignen els 3 milions; 5 milions seria el criteri de caixa.
+    referencia: |-
+      Despesa sanitària pública
+    revisio: revisada
+
+  - id: E39-050
+    tipus: practica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mortalitat observada i esperada
+    enunciat: |-
+      Segons un model d'ajust de risc, l'hospital A té 60 defuncions observades i 50 esperades, i el B, 40 observades i 45 esperades. Quina conclusió és adequada?
+    opcions:
+      - |-
+        A és pitjor perquè té més defuncions absolutes.
+      - |-
+        A té més mortalitat que l'esperada (1,2) i B, menys (0,89).
+      - |-
+        Els dos tenen la mateixa raó perquè la suma coincideix.
+      - |-
+        B té més mortalitat que l'esperada, amb una raó d'1,13.
+    correcta: B
+    explicacio: |-
+      La raó observada/esperada és $60/50=1{,}2$ per a A i $40/45\approx0{,}89$ per a B. 1,13 inverteix el quocient de B. L'ajust millora la comparabilitat, però no elimina totes les diferències entre centres.
+    referencia: |-
+      Indicadors del sistema sanitari
+    revisio: revisada

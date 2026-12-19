@@ -225,3 +225,263 @@ preguntes:
     explicacio: |-
       La qüestió prejudicial permet al TJUE interpretar el dret de la Unió o pronunciar-se sobre la validesa dels seus actes quan això és necessari per resoldre el litigi nacional (art. 267 TFUE). Els recursos d'anul·lació, d'omissió i per incompliment tenen objectes i legitimacions diferents.
     revisio: pendent
+
+  - id: G12-011
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Estats membres
+    origen: |-
+      test2024: tema 12, pregunta 1
+    enunciat: |-
+      Quina afirmació sobre la composició actual de la Unió Europea és correcta?
+    opcions:
+      - |-
+        Té 28 estats membres, perquè el Brexit encara no és efectiu.
+      - |-
+        Té 27 estats membres, i la darrera adhesió va ser la de Croàcia.
+      - |-
+        Té 27 estats membres, i la darrera adhesió va ser la de Romania.
+      - |-
+        Té 26 estats membres, després de la retirada del Regne Unit.
+    correcta: B
+    explicacio: |-
+      La UE té 27 estats membres. Croàcia s'hi va incorporar el 2013 (28 estats) i el Regne Unit en va sortir formalment el 31 de gener de 2020. Bulgària i Romania s'hi havien incorporat el 2007.
+    referencia: |-
+      Ampliacions i estats membres
+    revisio: revisada
+
+  - id: G12-012
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Estats no membres
+    origen: |-
+      test2024: tema 12, pregunta 2
+    enunciat: |-
+      Quin d'aquests estats no és membre de la Unió Europea, tot i mantenir-hi acords d'integració econòmica?
+    opcions:
+      - |-
+        Irlanda.
+      - |-
+        Malta.
+      - |-
+        Eslovènia.
+      - |-
+        Islàndia.
+    correcta: D
+    explicacio: |-
+      Noruega, Islàndia, Liechtenstein i Suïssa no són membres de la UE, encara que hi mantenen acords d'integració econòmica. Irlanda és membre des del 1973, i Malta i Eslovènia, des del 2004.
+    referencia: |-
+      Ampliacions i estats membres
+    revisio: revisada
+
+  - id: G12-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Principi d'atribució
+    origen: |-
+      test2024: tema 12, pregunta 3
+    enunciat: |-
+      Quin dels principis de l'article 5 TUE determina la delimitació de les competències de la Unió, i no pas el seu exercici?
+    opcions:
+      - |-
+        El principi de subsidiarietat.
+      - |-
+        El principi de proporcionalitat.
+      - |-
+        El principi d'atribució.
+      - |-
+        El principi d'exclusivitat.
+    correcta: C
+    explicacio: |-
+      L'article 5 TUE recull tres principis. El d'atribució delimita les competències: la Unió només actua dins dels límits de les que li atribueixen els tractats. Els de subsidiarietat i proporcionalitat regulen l'exercici de les competències. L'exclusivitat no és cap d'aquests principis.
+    referencia: |-
+      Art. 5 TUE
+    revisio: revisada
+
+  - id: G12-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      President del Consell Europeu
+    origen: |-
+      test2024: tema 12, pregunta 4
+    enunciat: |-
+      Quin mandat té el president del Consell Europeu?
+    opcions:
+      - |-
+        Dos anys i mig, renovable una sola vegada.
+      - |-
+        Dos anys i mig, renovable sense límit.
+      - |-
+        Cinc anys, coincidint amb la legislatura europea.
+      - |-
+        Sis mesos, segons la rotació entre els estats.
+    correcta: A
+    explicacio: |-
+      El Consell Europeu elegeix el seu president per majoria qualificada per a un mandat de dos anys i mig, renovable una sola vegada, i el president no pot exercir alhora un mandat nacional. El president del Parlament Europeu també té un mandat de dos anys i mig, però renovable sense aquesta limitació; la rotació semestral és la de la presidència del Consell de la UE.
+    referencia: |-
+      Art. 15 TUE
+    revisio: revisada
+
+  - id: G12-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Quòrum i majoria del Parlament Europeu
+    origen: |-
+      test2024: tema 12, pregunta 5
+    enunciat: |-
+      Quin és el quòrum del Parlament Europeu i quina majoria exigeix, com a regla general, per adoptar acords?
+    opcions:
+      - |-
+        La meitat dels diputats i la majoria absoluta dels membres.
+      - |-
+        Un terç dels diputats i la majoria dels vots emesos.
+      - |-
+        Un terç dels diputats i la majoria absoluta dels membres.
+      - |-
+        La meitat dels diputats i la majoria dels vots emesos.
+    correcta: B
+    explicacio: |-
+      El quòrum és d'una tercera part dels diputats que integren el Parlament, i els acords s'adopten per majoria dels vots emesos, llevat que els tractats estableixin una altra majoria. Les votacions són vàlides independentment dels diputats presents, llevat que es comprovi la manca de quòrum.
+    referencia: |-
+      Parlament Europeu: funcionament i votacions
+    revisio: revisada
+
+  - id: G12-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Procediment legislatiu ordinari
+    origen: |-
+      test2024: tema 12, pregunta 6
+    enunciat: |-
+      Quines institucions adopten conjuntament els actes en el procediment legislatiu ordinari, abans anomenat de codecisió?
+    opcions:
+      - |-
+        El Parlament Europeu i la Comissió Europea.
+      - |-
+        El Parlament Europeu i el Consell Europeu.
+      - |-
+        El Consell de la UE i la Comissió Europea.
+      - |-
+        El Parlament Europeu i el Consell de la UE.
+    correcta: D
+    explicacio: |-
+      En el procediment legislatiu ordinari (arts. 289 i 294 TFUE), el Parlament Europeu i el Consell de la UE adopten conjuntament, i en peu d'igualtat, un reglament, una directiva o una decisió, generalment a proposta de la Comissió. El Consell Europeu no exerceix funcions legislatives.
+    referencia: |-
+      Arts. 289 i 294 TFUE
+    revisio: revisada
+
+  - id: G12-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Minoria de bloqueig al Consell
+    origen: |-
+      test2024: tema 12, pregunta 7
+    enunciat: |-
+      El Consell de la UE vota una proposta de la Comissió. Tres estats, que sumen el 36% de la població de la Unió, hi voten en contra, i la resta hi vota a favor. S'adopta l'acord?
+    opcions:
+      - |-
+        Sí, perquè la minoria de bloqueig ha d'incloure almenys quatre membres.
+      - |-
+        No, perquè els estats a favor no arriben al 65% de la població.
+      - |-
+        No, perquè amb una minoria de més del 35% s'exigeix la unanimitat.
+      - |-
+        Sí, perquè n'hi ha prou amb el 55% dels estats, sense requisit de població.
+    correcta: A
+    explicacio: |-
+      La majoria qualificada exigeix el 55% dels membres del Consell (mínim 15) que representin el 65% de la població (art. 16.4 TUE). Aquí els estats a favor representen només el 64% de la població, però la minoria de bloqueig ha d'incloure almenys quatre membres: si no és així, es considera assolida la majoria qualificada i l'acord s'adopta.
+    referencia: |-
+      Art. 16.4 TUE
+    revisio: revisada
+
+  - id: G12-018
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Funció executiva de la Comissió
+    origen: |-
+      test2024: tema 12, pregunta 8
+    enunciat: |-
+      Quina institució de la Unió Europea exerceix principalment funcions executives, com executar el pressupost i gestionar els programes europeus?
+    opcions:
+      - |-
+        El Consell Europeu.
+      - |-
+        La Comissió Europea.
+      - |-
+        El Consell de la UE.
+      - |-
+        El Parlament Europeu.
+    correcta: B
+    explicacio: |-
+      La Comissió Europea promou l'interès general de la Unió i exerceix principalment funcions executives: executa el pressupost i gestiona els programes i les polítiques europees. També té, amb caràcter general, la iniciativa legislativa i vetlla per l'aplicació dels tractats.
+    referencia: |-
+      Art. 17 TUE
+    revisio: revisada
+
+  - id: G12-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Votació de la moció de censura
+    origen: |-
+      test2024: tema 12, pregunta 9
+    enunciat: |-
+      Com i quan es vota una moció de censura del Parlament Europeu contra la Comissió (art. 234 TFUE)?
+    opcions:
+      - |-
+        En votació secreta, i no abans de quinze dies.
+      - |-
+        En votació pública, immediatament després del debat.
+      - |-
+        En votació pública, i no abans de tres dies des de la presentació.
+      - |-
+        En votació secreta, i no abans de tres dies des de la presentació.
+    correcta: C
+    explicacio: |-
+      La votació de la moció de censura ha de ser pública i no pot tenir lloc fins que hagin transcorregut almenys tres dies des de la seva presentació. Si s'aprova per dos terços dels vots emesos que representin la majoria dels membres, la Comissió ha de dimitir col·lectivament.
+    referencia: |-
+      Art. 234 TFUE
+    revisio: revisada
+
+  - id: G12-020
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Seu del TJUE
+    origen: |-
+      test2024: tema 12, pregunta 10
+    enunciat: |-
+      On té la seu el Tribunal de Justícia de la Unió Europea?
+    opcions:
+      - |-
+        A Luxemburg.
+      - |-
+        A Estrasburg.
+      - |-
+        A Brussel·les.
+      - |-
+        A la Haia.
+    correcta: A
+    explicacio: |-
+      El TJUE té la seu a Luxemburg. No s'ha de confondre amb el Tribunal Europeu de Drets Humans, que té la seu a Estrasburg i pertany al sistema del Consell d'Europa.
+    referencia: |-
+      Art. 19 TUE
+    revisio: revisada
