@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       Les delegacions territorials del Govern
     revisio: revisada
+
+  - id: G10-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Els òrgans administratius
+    enunciat: |-
+      Quines unitats administratives tenen la consideració d'òrgans administratius segons l'article 5.1 de la Llei 40/2015?
+    opcions:
+      - |-
+        Les que tenen funcions amb efectes jurídics externs o preceptius.
+      - |-
+        Totes les unitats en què s'estructura una administració, sense excepció.
+      - |-
+        Només les que tenen personalitat jurídica pròpia i pressupost diferenciat.
+      - |-
+        Només les ocupades per alts càrrecs nomenats per decret del Govern.
+    correcta: A
+    explicacio: |-
+      Són òrgans administratius les unitats a les quals s'atribueixen **funcions que tenen efectes jurídics davant de tercers** o **actuacions de caràcter preceptiu**. No totes les unitats administratives ho són, i cap òrgan té personalitat jurídica pròpia.
+    referencia: |-
+      Art. 5.1 Llei 40/2015
+    revisio: revisada
+
+  - id: G10-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Modalitats d'organització administrativa
+    enunciat: |-
+      Com s'anomena l'Administració integrada per entitats amb personalitat jurídica pròpia i diferenciada, creades per prestar serveis públics o desenvolupar determinades funcions?
+    opcions:
+      - |-
+        Administració orgànica.
+      - |-
+        Administració instrumental.
+      - |-
+        Administració perifèrica.
+      - |-
+        Administració consultiva.
+    correcta: B
+    explicacio: |-
+      És l'**Administració instrumental o funcional**. L'Administració **orgànica** està integrada per òrgans sense personalitat jurídica pròpia, que actuen sota la personalitat jurídica única de l'Administració de la Generalitat.
+    referencia: |-
+      Art. 71.6 EAC
+    revisio: revisada
+
+  - id: G10-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Els consellers
+    enunciat: |-
+      Qui són els titulars dels departaments de la Generalitat i n'exerceixen la direcció superior?
+    opcions:
+      - |-
+        Els secretaris generals.
+      - |-
+        Els directors generals.
+      - |-
+        Els consellers.
+      - |-
+        Els comissionats.
+    correcta: C
+    explicacio: |-
+      Els **consellers** són òrgans superiors, titulars dels departaments, i n'exerceixen la **direcció superior**. Els secretaris generals, els directors generals i els comissionats són alts càrrecs subordinats.
+    referencia: |-
+      Art. 12 Llei 13/1989; art. 16 Llei 13/2008
+    revisio: revisada
+
+  - id: G10-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      La secretaria general
+    enunciat: |-
+      Quin alt càrrec és la segona autoritat d'un departament, després del conseller?
+    opcions:
+      - |-
+        El director general.
+      - |-
+        El director de serveis.
+      - |-
+        El secretari del Govern.
+      - |-
+        El secretari general.
+    correcta: D
+    explicacio: |-
+      El **secretari general** és la segona autoritat del departament després del conseller. La secretaria general és d'existència obligatòria en tots els departaments.
+    referencia: |-
+      Art. 13 Llei 13/1989
+    revisio: revisada
+
+  - id: G10-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Classificació dels òrgans
+    enunciat: |-
+      Segons el criteri funcional, com es classifiquen els òrgans de l'Administració de la Generalitat?
+    opcions:
+      - |-
+        En actius i consultius.
+      - |-
+        En centrals i perifèrics.
+      - |-
+        En superiors i inferiors.
+      - |-
+        En polítics i tècnics.
+    correcta: A
+    explicacio: |-
+      Pel criteri **funcional**, els òrgans són **actius** o **consultius** (art. 7 Llei 13/1989). Pel criteri jeràrquic es distingeixen òrgans superiors, alts càrrecs i unitats inferiors, i pel territorial, centrals i perifèrics.
+    referencia: |-
+      Art. 7 Llei 13/1989
+    revisio: revisada
+
+  - id: G10-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Òrgans centrals i perifèrics
+    enunciat: |-
+      De quin principi és manifestació l'organització territorial de l'Administració de la Generalitat mitjançant òrgans territorials de la mateixa persona jurídica?
+    opcions:
+      - |-
+        Descentralització funcional.
+      - |-
+        Desconcentració.
+      - |-
+        Delegació de competències.
+      - |-
+        Autonomia local.
+    correcta: B
+    explicacio: |-
+      És una manifestació de la **desconcentració**: les funcions s'exerceixen mitjançant òrgans territorials de la mateixa persona jurídica. La **descentralització funcional** implica entitats amb personalitat jurídica pròpia.
+    referencia: |-
+      Temari, tema 10 (òrgans centrals i perifèrics)
+    revisio: revisada
+
+  - id: G10-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Les vegueries
+    enunciat: |-
+      En quantes vegueries o demarcacions territorials s'organitzen els serveis de la Generalitat?
+    opcions:
+      - |-
+        Quatre.
+      - |-
+        Set.
+      - |-
+        Vuit.
+      - |-
+        Nou.
+    correcta: C
+    explicacio: |-
+      Hi ha **vuit** demarcacions: Barcelona, Girona, Lleida, Camp de Tarragona, Terres de l'Ebre, Catalunya Central, Alt Pirineu i Aran i Penedès, aquesta darrera incorporada per la Llei 2/2017.
+    referencia: |-
+      Llei 30/2010, de vegueries
+    revisio: revisada
+
+  - id: G10-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Les delegacions territorials del Govern
+    enunciat: |-
+      Qui és la màxima autoritat de la Generalitat a cada delegació territorial?
+    opcions:
+      - |-
+        El director dels serveis territorials.
+      - |-
+        El subdelegat del Govern de l'Estat.
+      - |-
+        El president del consell de vegueria.
+      - |-
+        El delegat territorial del Govern.
+    correcta: D
+    explicacio: |-
+      Els **delegats territorials del Govern** representen el Govern i són la màxima autoritat de la Generalitat a la delegació territorial respectiva (art. 25 Llei 13/2008). El director dels serveis territorials dirigeix els serveis d'un departament concret.
+    referencia: |-
+      Art. 25 Llei 13/2008
+    revisio: revisada
+
+  - id: G10-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Òrgans consultius
+    enunciat: |-
+      Quin efecte tenen, en general, els informes dels òrgans consultius de l'Administració de la Generalitat?
+    opcions:
+      - |-
+        No vinculant, llevat que una disposició estableixi el contrari.
+      - |-
+        Vinculant, llevat que una disposició estableixi el contrari.
+      - |-
+        Vinculant només si l'informe és preceptiu.
+      - |-
+        Vinculant si l'emet un òrgan col·legiat.
+    correcta: A
+    explicacio: |-
+      Els òrgans consultius tenen funcions d'informe, consulta, assessorament o proposta, i els seus informes són, amb caràcter general, **no vinculants**, llevat que una disposició estableixi el contrari. Que un informe sigui preceptiu no el fa vinculant.
+    referencia: |-
+      Art. 21 Llei 13/1989
+    revisio: revisada
+
+  - id: G10-030
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Organització dels departaments
+    enunciat: |-
+      Quin departament de la Generalitat ha d'existir sempre, sigui quina sigui l'estructura que decideixi el president?
+    opcions:
+      - |-
+        El d'Economia i Hisenda.
+      - |-
+        El de la Presidència.
+      - |-
+        El de Justícia.
+      - |-
+        El d'Interior.
+    correcta: B
+    explicacio: |-
+      El president determina per decret el nombre, la denominació i l'àmbit dels departaments, però la **Presidència de la Generalitat constitueix sempre un departament**.
+    referencia: |-
+      Art. 23 Llei 13/2008
+    revisio: revisada
+
+  - id: G10-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Creació d'òrgans amb increment de despesa
+    enunciat: |-
+      Què ha d'incloure l'expedient que exigeix l'article 26 de la Llei 13/1989 quan la creació d'un òrgan comporta un increment de la despesa pública?
+    opcions:
+      - |-
+        L'informe preceptiu de la Comissió Jurídica Assessora.
+      - |-
+        L'autorització prèvia del Parlament de Catalunya.
+      - |-
+        L'estudi econòmic del cost i de la utilitat dels serveis.
+      - |-
+        La relació nominal del personal que hi serà destinat.
+    correcta: C
+    explicacio: |-
+      L'expedient ha d'incloure el departament en què s'integra l'òrgan, l'**estudi econòmic del cost de funcionament i del rendiment o utilitat** dels serveis, l'increment màxim de la despesa anual corrent i la inversió anual o plurianual prevista.
+    referencia: |-
+      Art. 26 Llei 13/1989
+    revisio: revisada
+
+  - id: G10-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Els consellers
+    enunciat: |-
+      A qui correspon resoldre els conflictes d'atribucions entre òrgans d'un mateix departament?
+    opcions:
+      - |-
+        Al president de la Generalitat.
+      - |-
+        Al Govern, per acord.
+      - |-
+        Al secretari general del departament.
+      - |-
+        Al conseller del departament.
+    correcta: D
+    explicacio: |-
+      El **conseller** resol els conflictes d'atribucions entre les autoritats i els òrgans **del seu departament** i pot suscitar-ne amb altres departaments. Els conflictes entre consellers o entre òrgans de **diferents** departaments els resol el president de la Generalitat.
+    referencia: |-
+      Art. 12 Llei 13/1989; art. 12 Llei 13/2008
+    revisio: revisada
+
+  - id: G10-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      El Consell Tècnic del Govern
+    enunciat: |-
+      Qui són els membres nats del Consell Tècnic del Govern?
+    opcions:
+      - |-
+        Els secretaris generals dels departaments.
+      - |-
+        Els consellers de cada departament.
+      - |-
+        Els directors de serveis dels departaments.
+      - |-
+        Els delegats territorials del Govern.
+    correcta: A
+    explicacio: |-
+      El Consell Tècnic és un òrgan col·legiat de suport al Govern (art. 34 Llei 13/2008 i Decret 413/2011). Els **secretaris generals** dels departaments en són **membres nats**.
+    referencia: |-
+      Art. 34 Llei 13/2008
+    revisio: revisada
+
+  - id: G10-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      El Consell Tècnic del Govern
+    enunciat: |-
+      Qui presideix el Consell Tècnic del Govern quan no hi ha conseller primer ni vicepresident?
+    opcions:
+      - |-
+        El conseller de la Presidència.
+      - |-
+        El secretari del Govern.
+      - |-
+        El president de la Generalitat.
+      - |-
+        El secretari general de la Presidència.
+    correcta: B
+    explicacio: |-
+      La presidència del Consell Tècnic correspon al **conseller primer**, si n'hi ha; si no, al **vicepresident**, i, si no existeix cap d'aquestes figures, al **secretari del Govern**.
+    referencia: |-
+      Art. 34 Llei 13/2008
+    revisio: revisada
+
+  - id: G10-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      La secretaria general adjunta
+    enunciat: |-
+      En quin departament es pot crear una secretaria general adjunta?
+    opcions:
+      - |-
+        En qualsevol departament amb més de tres direccions generals.
+      - |-
+        En el departament del qual és titular el vicepresident.
+      - |-
+        Només en el Departament de la Presidència.
+      - |-
+        En qualsevol departament, per decret del Govern.
+    correcta: C
+    explicacio: |-
+      La secretaria general adjunta és d'existència optativa i **només es pot crear al Departament de la Presidència**, possibilitat introduïda per la Llei 2/1992, de modificació de la Llei 13/1989.
+    referencia: |-
+      Llei 13/1989
+    revisio: revisada
+
+  - id: G10-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Les direccions generals
+    enunciat: |-
+      Quina d'aquestes funcions correspon als directors generals segons l'article 14 de la Llei 13/1989?
+    opcions:
+      - |-
+        Exercir la prefectura superior del personal del departament.
+      - |-
+        Coordinar les actuacions relatives a les transferències de serveis.
+      - |-
+        Representar el departament per delegació del conseller.
+      - |-
+        Elevar al conseller un informe anual sobre el rendiment dels serveis.
+    correcta: D
+    explicacio: |-
+      Els directors generals han d'**elaborar i elevar anualment al conseller un informe** sobre l'eficàcia, el cost i el rendiment dels serveis al seu càrrec. Les altres tres funcions corresponen al **secretari general** (art. 13 Llei 13/1989).
+    referencia: |-
+      Arts. 13 i 14 Llei 13/1989
+    revisio: revisada
+
+  - id: G10-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Les direccions de serveis
+    enunciat: |-
+      Quines funcions exerceixen les direccions de serveis dels departaments?
+    opcions:
+      - |-
+        Administració, règim interior i gestió dels serveis generals.
+      - |-
+        Coordinació de les delegacions territorials del Govern.
+      - |-
+        Assessorament jurídic i elaboració de dictàmens preceptius.
+      - |-
+        Direcció política d'un àmbit material de competències.
+    correcta: A
+    explicacio: |-
+      Les direccions de serveis, optatives i amb categoria de direcció general, exerceixen sota la direcció del secretari general les funcions d'**administració, règim interior i gestió dels serveis generals** del departament.
+    referencia: |-
+      Art. 15 Llei 13/1989
+    revisio: revisada
+
+  - id: G10-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Organització dels departaments
+    enunciat: |-
+      Mitjançant quina norma s'estableix l'estructura orgànica interna de cada departament?
+    opcions:
+      - |-
+        Per decret del president de la Generalitat.
+      - |-
+        Per decret del Govern.
+      - |-
+        Per ordre del conseller del departament.
+      - |-
+        Per llei del Parlament.
+    correcta: B
+    explicacio: |-
+      El president determina per decret el nombre, la denominació i l'àmbit dels departaments, però l'**estructura orgànica interna** de cada departament s'estableix per **decret del Govern**.
+    referencia: |-
+      Art. 23 Llei 13/2008
+    revisio: revisada
+
+  - id: G10-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Les vegueries
+    enunciat: |-
+      Quina vegueria es va incorporar a la divisió territorial per la Llei 2/2017, de 15 de febrer?
+    opcions:
+      - |-
+        La de les Terres de l'Ebre.
+      - |-
+        La de l'Alt Pirineu i Aran.
+      - |-
+        La del Penedès.
+      - |-
+        La de la Catalunya Central.
+    correcta: C
+    explicacio: |-
+      La Llei 2/2017 va incorporar la vegueria del **Penedès** (Alt Penedès, Baix Penedès, Garraf i Anoia, excepte vuit municipis de l'Alta Anoia), amb la qual les demarcacions passen a ser vuit.
+    referencia: |-
+      Llei 30/2010; Llei 2/2017
+    revisio: revisada
+
+  - id: G10-040
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Els serveis territorials dels departaments
+    enunciat: |-
+      Qui exerceix la representació d'un departament concret en una demarcació territorial, llevat que la llei l'atribueixi al delegat territorial del Govern?
+    opcions:
+      - |-
+        El secretari general del departament.
+      - |-
+        El subdirector general competent.
+      - |-
+        El cap de la secció territorial.
+      - |-
+        El director dels serveis territorials.
+    correcta: D
+    explicacio: |-
+      El **director dels serveis territorials** dirigeix els serveis d'un departament a la demarcació i n'exerceix la representació, excepte quan la llei l'atribueix al delegat territorial del Govern, que representa el conjunt del Govern.
+    referencia: |-
+      Temari, tema 10 (serveis territorials)
+    revisio: revisada
+
+  - id: G10-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Administració consultiva
+    enunciat: |-
+      Quina garantia d'independència exigeix l'article 7 de la Llei 40/2015 quan la funció consultiva l'exerceixen els serveis d'assistència jurídica de l'Administració activa?
+    opcions:
+      - |-
+        No poden dependre dels òrgans autors de l'acte i han d'actuar col·legiadament.
+      - |-
+        Han de ser integrats per funcionaris amb més de quinze anys d'experiència.
+      - |-
+        Els seus informes han de ser vinculants quan siguin preceptius.
+      - |-
+        Han d'estar adscrits orgànicament al Parlament i no al Govern.
+    correcta: A
+    explicacio: |-
+      En aquest cas, els serveis **no poden estar sotmesos a dependència jeràrquica, orgànica o funcional** dels òrgans que han elaborat les disposicions o produït els actes consultats, ni rebre'n instruccions, i han d'**actuar de manera col·legiada**.
+    referencia: |-
+      Art. 7 Llei 40/2015
+    revisio: revisada
+
+  - id: G10-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Les vegueries
+    enunciat: |-
+      A quina vegueria s'integra la comarca de l'Anoia, segons la Llei 30/2010?
+    opcions:
+      - |-
+        Íntegrament a la Catalunya Central.
+      - |-
+        Al Penedès, excepte vuit municipis de l'Alta Anoia.
+      - |-
+        Íntegrament al Penedès.
+      - |-
+        A la de Barcelona, excepte els municipis de l'Alta Anoia.
+    correcta: B
+    explicacio: |-
+      L'Anoia s'integra al **Penedès**, **excepte vuit municipis de l'Alta Anoia**, que formen part de la Catalunya Central juntament amb el Bages, el Berguedà, Osona, el Moianès, el Lluçanès i el Solsonès.
+    referencia: |-
+      Art. 9 Llei 30/2010
+    revisio: revisada
+
+  - id: G10-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Les vegueries
+    enunciat: |-
+      Quina d'aquestes comarques forma part de la vegueria de la Catalunya Central?
+    opcions:
+      - |-
+        La Segarra.
+      - |-
+        El Ripollès.
+      - |-
+        El Moianès.
+      - |-
+        La Garrotxa.
+    correcta: C
+    explicacio: |-
+      El **Moianès** forma part de la Catalunya Central. La Segarra s'integra a la vegueria de Lleida, i el Ripollès i la Garrotxa, a la de Girona.
+    referencia: |-
+      Art. 9 Llei 30/2010
+    revisio: revisada
+
+  - id: G10-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Els delegats territorials del Govern
+    enunciat: |-
+      Quina particularitat té el delegat territorial del Govern a Barcelona pel que fa a les funcions de representació?
+    opcions:
+      - |-
+        També representa el Govern davant de l'Administració de l'Estat.
+      - |-
+        Les exerceix conjuntament amb el director dels serveis territorials.
+      - |-
+        Té el rang de secretari general també als efectes orgànics.
+      - |-
+        En queda exclòs pel que fa a Barcelona capital.
+    correcta: D
+    explicacio: |-
+      El Decret 223/2004 exclou el delegat territorial de Barcelona de les funcions de representació **pel que fa a Barcelona capital**. El seu rang és el comú: secretari general als efectes de protocol i director general als efectes orgànics.
+    referencia: |-
+      Art. 3 Decret 223/2004
+    revisio: revisada
+
+  - id: G10-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Funcions dels delegats territorials
+    enunciat: |-
+      Quina d'aquestes funcions correspon als delegats territorials del Govern segons el Decret 223/2004?
+    opcions:
+      - |-
+        Informar prèviament el nomenament dels directors dels serveis territorials.
+      - |-
+        Autoritzar els plans d'inversió dels departaments al seu territori.
+      - |-
+        Aprovar els programes anuals d'actuació dels serveis territorials.
+      - |-
+        Nomenar els caps de secció dels serveis territorials dels departaments.
+    correcta: A
+    explicacio: |-
+      Entre les funcions d'informació, els delegats han d'**informar preceptivament i amb caràcter previ el nomenament dels directors dels serveis territorials**, sens perjudici de les excepcions. Dels plans d'inversió i els programes d'actuació en tenen coneixement i n'informen, però no els aproven.
+    referencia: |-
+      Art. 3 Decret 223/2004
+    revisio: revisada
+
+  - id: G10-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Les secretaries sectorials
+    enunciat: |-
+      Quina d'aquestes afirmacions sobre les secretaries sectorials és correcta?
+    opcions:
+      - |-
+        Són d'existència obligatòria en els departaments amb més d'una direcció general.
+      - |-
+        Poden assumir funcions atribuïdes específicament per llei a una direcció general.
+      - |-
+        Tenen rang orgànic de direcció general i depenen del secretari general.
+      - |-
+        Només es poden crear al Departament de la Presidència per decret del president.
+    correcta: B
+    explicacio: |-
+      Les secretaries sectorials, optatives i amb rang de secretaria general, tenen les funcions que es determinen reglamentàriament, que **poden incloure funcions atribuïdes específicament per llei a una direcció general**. La que només es pot crear a Presidència és la secretaria general adjunta.
+    referencia: |-
+      Art. 11 Llei 13/1989
+    revisio: revisada
+
+  - id: G10-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Els consellers
+    enunciat: |-
+      Segons l'article 12 de la Llei 13/1989, qui signa en nom de la Generalitat els contractes relatius als assumptes propis d'un departament?
+    opcions:
+      - |-
+        El secretari general del departament.
+      - |-
+        El director de serveis del departament.
+      - |-
+        El conseller del departament.
+      - |-
+        El president de la Generalitat.
+    correcta: C
+    explicacio: |-
+      Correspon al **conseller** signar, en nom de la Generalitat, els contractes relatius als assumptes propis del departament. El secretari general supervisa els expedients de contractació i autoritza despeses dins dels límits reglamentaris.
+    referencia: |-
+      Arts. 12 i 13 Llei 13/1989
+    revisio: revisada
+
+  - id: G10-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Els serveis territorials dels departaments
+    enunciat: |-
+      Quina d'aquestes afirmacions sobre els serveis territorials dels departaments és correcta?
+    opcions:
+      - |-
+        La seva delimitació ha de coincidir amb la de les delegacions territorials.
+      - |-
+        Els dirigeix el delegat territorial del Govern de la demarcació.
+      - |-
+        Són entitats amb personalitat jurídica pròpia adscrites al departament.
+      - |-
+        La seva delimitació territorial no ha de ser necessàriament coincident.
+    correcta: D
+    explicacio: |-
+      La delimitació territorial dels serveis dels diferents departaments **no ha de ser necessàriament coincident**. Són òrgans desconcentrats sense personalitat pròpia, dirigits per un director dels serveis territorials.
+    referencia: |-
+      Temari, tema 10 (serveis territorials)
+    revisio: revisada
+
+  - id: G10-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Autoorganització
+    enunciat: |-
+      En quin article de l'Estatut s'empara la competència exclusiva de la Generalitat sobre l'organització de la seva Administració?
+    opcions:
+      - |-
+        L'article 150.
+      - |-
+        L'article 136.
+      - |-
+        L'article 159.
+      - |-
+        L'article 71.
+    correcta: A
+    explicacio: |-
+      La potestat d'**autoorganització** (art. 4 Llei 13/1989) s'empara en la competència exclusiva de l'**art. 150 EAC**. L'art. 71 defineix l'Administració de la Generalitat; l'art. 136 tracta la funció pública, i l'art. 159, el règim jurídic i el procediment.
+    referencia: |-
+      Art. 150 EAC
+    revisio: revisada
+
+  - id: G10-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Funcions dels delegats territorials
+    enunciat: |-
+      En quina categoria de funcions del Decret 223/2004 s'inclou conèixer les actuacions més rellevants dels Mossos d'Esquadra, els Bombers i els Agents Rurals al territori?
+    opcions:
+      - |-
+        Representació.
+      - |-
+        Informació.
+      - |-
+        Coordinació.
+      - |-
+        Règim interior.
+    correcta: B
+    explicacio: |-
+      Rebre informació sobre les actuacions més rellevants dels Mossos d'Esquadra, els Bombers i els Agents Rurals és una funció d'**informació**. El decret distingeix funcions de representació, informació, coordinació i règim interior.
+    referencia: |-
+      Art. 3 Decret 223/2004
+    revisio: revisada

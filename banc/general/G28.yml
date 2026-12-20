@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       Un cop indemnitzada la persona perjudicada, l'Administració ha d'exercir d'ofici l'**acció de retorn** si l'autoritat o el personal han actuat amb dol, culpa greu o negligència greu. Per exigir aquesta responsabilitat cal instruir prèviament el procediment corresponent (art. 36.2 de la Llei 40/2015).
     revisio: pendent
+
+  - id: G28-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Indemnització: reparació integral
+    origen: |-
+      test2024: tema 28, pregunta 1
+    enunciat: |-
+      Quins perjudicis pot comprendre la indemnització, atesa la finalitat de reparació integral de la responsabilitat patrimonial?
+    opcions:
+      - |-
+        Només els danys materials, perquè els morals no són avaluables.
+      - |-
+        Els danys materials i corporals, però mai el lucre cessant.
+      - |-
+        Danys materials, corporals o morals, i el lucre cessant provat.
+      - |-
+        Qualsevol expectativa de guany, encara que sigui hipotètica.
+    correcta: C
+    explicacio: |-
+      La finalitat és la **reparació integral** dels perjudicis acreditats: pot incloure danys **materials, corporals o morals**, i també el **lucre cessant** quan es prova amb prou certesa. Una expectativa de guany merament hipotètica no és un dany efectiu.
+    referencia: |-
+      Arts. 32 i 34 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Prescripció de l'acció: anul·lació d'actes
+    origen: |-
+      test2024: tema 28, pregunta 2
+    enunciat: |-
+      Si el dret a la indemnització deriva de l'anul·lació d'un acte administratiu, des de quan es compta el termini d'un any per reclamar?
+    opcions:
+      - |-
+        Des de la notificació de la resolució o sentència definitiva que l'anul·la.
+      - |-
+        Des que es va dictar l'acte anul·lat, encara que s'hagués recorregut.
+      - |-
+        Des de la interposició del recurs contra l'acte que després s'anul·la.
+      - |-
+        Des de la publicació de la sentència anul·latòria al BOE, en tot cas.
+    correcta: A
+    explicacio: |-
+      L'art. 67.1 de la Llei 39/2015 fixa un any per reclamar. Com a regla general es compta des del fet o l'acte lesiu o des de la manifestació del seu efecte; en danys físics o psíquics, des de la curació o la determinació de les seqüeles; i si la reclamació deriva de l'**anul·lació** d'un acte o disposició, **des de la notificació de la resolució administrativa o de la sentència definitiva**. La publicació al BOE o al DOUE és el còmput dels supòsits dels arts. 32.4 i 32.5 de la Llei 40/2015.
+    referencia: |-
+      Art. 67.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G28-013
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Indemnització: moment de la valoració
+    origen: |-
+      test2024: tema 28, pregunta 3
+    enunciat: |-
+      Amb referència a quin dia es calcula la quantia de la indemnització, d'acord amb l'article 34.3 de la Llei 40/2015?
+    opcions:
+      - |-
+        El dia en què es va produir efectivament la lesió.
+      - |-
+        El dia en què es presenta la reclamació a l'Administració.
+      - |-
+        El dia en què es dicta la resolució del procediment.
+      - |-
+        El dia en què es fa efectiu el pagament de la indemnització.
+    correcta: A
+    explicacio: |-
+      L'art. 34.3 distingeix tres moments: la quantia es **valora** amb referència al **dia en què la lesió es va produir efectivament**; s'**actualitza** fins a la data en què es posa fi al procediment amb l'índex de garantia de la competitivitat; i, si hi ha **demora en el pagament**, es poden exigir els interessos corresponents.
+    referencia: |-
+      Art. 34.3 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-014
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Iniciació a sol·licitud: contingut de la reclamació
+    origen: |-
+      test2024: tema 28, pregunta 4
+    enunciat: |-
+      A més dels requisits generals de qualsevol sol·licitud, què ha d'incloure la reclamació de responsabilitat patrimonial que presenta la persona interessada?
+    opcions:
+      - |-
+        L'avaluació econòmica exacta del dany, sense la qual s'inadmet la reclamació.
+      - |-
+        Les lesions, la relació causal al·legada, el moment del dany i, si es pot, la valoració.
+      - |-
+        La identificació del personal que ha causat el dany i la prova de la seva culpa.
+      - |-
+        Un informe pericial i el dictamen previ de la Comissió Jurídica Assessora.
+    correcta: B
+    explicacio: |-
+      L'art. 67.2 de la Llei 39/2015 exigeix especificar les **lesions**, la **relació de causalitat** al·legada i el **moment** en què es va produir el dany, i incloure una **avaluació econòmica si és possible**, amb els documents i les proposicions de prova. No cal identificar cap culpa personal (el sistema és objectiu), i el dictamen de la CJA es demana durant la instrucció.
+    referencia: |-
+      Art. 67.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G28-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Fi de la via administrativa i recursos
+    origen: |-
+      test2024: tema 28, pregunta 5
+    enunciat: |-
+      Quins recursos es poden interposar contra la resolució d'un procediment de responsabilitat patrimonial per un dany derivat d'una relació de dret privat de l'Administració?
+    opcions:
+      - |-
+        Recurs d'alçada preceptiu davant l'òrgan superior jeràrquic.
+      - |-
+        Demanda davant la jurisdicció civil, per l'origen privat del dany.
+      - |-
+        Cap recurs administratiu: només es pot instar la revisió d'ofici.
+      - |-
+        Reposició potestativa o, directament, recurs contenciós administratiu.
+    correcta: D
+    explicacio: |-
+      La resolució de responsabilitat patrimonial **posa fi a la via administrativa** amb independència de si el dany prové d'una relació de dret públic o privat (art. 114.1.e de la Llei 39/2015). Per tant, s'hi pot interposar **reposició potestativa** o anar directament al **contenciós administratiu**, que coneix de la responsabilitat patrimonial de les administracions (art. 2.e LJCA).
+    referencia: |-
+      Art. 114.1.e Llei 39/2015; art. 2.e Llei 29/1998
+    revisio: revisada
+
+  - id: G28-016
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Òrgans competents: organismes de la Generalitat
+    origen: |-
+      test2024: tema 28, pregunta 6
+    enunciat: |-
+      La norma reguladora d'un organisme autònom de la Generalitat no diu res sobre la responsabilitat patrimonial. Qui en resol els procediments?
+    opcions:
+      - |-
+        La persona titular del departament al qual està adscrit.
+      - |-
+        El seu òrgan de govern, un cop tramitats pels òrgans designats.
+      - |-
+        La Comissió Jurídica Assessora, si es reclamen 50.000 euros o més.
+      - |-
+        El Govern de la Generalitat, mitjançant un acord del Consell Executiu.
+    correcta: B
+    explicacio: |-
+      L'art. 83 de la Llei 26/2010 atribueix la resolució a la persona titular del **departament** en l'àmbit departamental. En els **organismes i entitats** dependents o vinculats, cal atenir-se a la norma reguladora; si no ho preveu, l'**òrgan de direcció** designa els òrgans que inicien i instrueixen, i l'**òrgan de govern resol**. La CJA dictamina, però no resol.
+    referencia: |-
+      Art. 83 Llei 26/2010
+    revisio: revisada
+
+  - id: G28-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Tramitació simplificada: dictamen contrari
+    origen: |-
+      test2024: tema 28, pregunta 7
+    enunciat: |-
+      En un procediment de responsabilitat patrimonial en tramitació simplificada, el dictamen consultiu preceptiu és contrari al fons de la proposta. Què cal fer?
+    opcions:
+      - |-
+        Tornar a la tramitació ordinària del procediment.
+      - |-
+        Resoldre igualment, perquè el dictamen no és vinculant.
+      - |-
+        Declarar caducat el procediment i iniciar-ne un de nou.
+      - |-
+        Demanar un segon dictamen a un altre òrgan consultiu.
+    correcta: A
+    explicacio: |-
+      En la tramitació simplificada (art. 96.4 Llei 39/2015 i art. 87 Llei 26/2010), si el dictamen és preceptiu, la sol·licitud suspèn el termini de trenta dies; i si el dictamen és **contrari al fons de la proposta**, cal **tornar a la tramitació ordinària**. El caràcter no vinculant del dictamen no permet continuar per la via simplificada.
+    referencia: |-
+      Art. 96.4 Llei 39/2015; art. 87 Llei 26/2010
+    revisio: revisada
+
+  - id: G28-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Força major i cas fortuït
+    origen: |-
+      test2024: tema 28, pregunta 8
+    enunciat: |-
+      Quina diferència hi ha entre la força major i el cas fortuït en la responsabilitat patrimonial de l'Administració?
+    opcions:
+      - |-
+        Tots dos exclouen la responsabilitat, perquè són fets imprevisibles.
+      - |-
+        El cas fortuït exclou la responsabilitat; la força major només la modera.
+      - |-
+        La força major l'exclou; el cas fortuït, risc intern del servei, no.
+      - |-
+        La força major només l'exclou quan el dany era previsible però inevitable.
+    correcta: C
+    explicacio: |-
+      La **força major** exclou la responsabilitat (art. 106.2 CE) quan el dany deriva d'una causa **aliena al funcionament del servei i inevitable**. El **cas fortuït** pot correspondre a un **risc intern** del servei i, per si sol, no exclou la indemnització. També s'exclouen els danys que no es podien preveure o evitar segons l'estat de la ciència o la tècnica (art. 34.1 Llei 40/2015).
+    referencia: |-
+      Art. 106.2 CE; art. 34.1 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-019
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Danys del personal als béns de l'Administració
+    origen: |-
+      test2024: tema 28, pregunta 9
+    enunciat: |-
+      Un funcionari danya per negligència greu un vehicle oficial, sense causar cap perjudici a tercers. Quina afirmació és correcta?
+    opcions:
+      - |-
+        Només se li pot exigir responsabilitat si ha actuat amb dol.
+      - |-
+        Només se li pot exigir si abans s'ha indemnitzat algun tercer.
+      - |-
+        Se li ha d'exigir sempre, encara que la negligència sigui lleu.
+      - |-
+        L'Administració ha d'instruir un procediment per exigir-la.
+    correcta: D
+    explicacio: |-
+      L'art. 36.3 de la Llei 40/2015 obliga l'Administració a instruir un procediment quan les autoritats o el personal li hagin causat **danys en els seus béns o drets** amb **dol, culpa greu o negligència greu**. Aquesta exigència és independent d'haver indemnitzat prèviament cap tercer (a diferència de l'acció de retorn de l'art. 36.2). La negligència lleu no hi dona lloc.
+    referencia: |-
+      Art. 36.3 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-020
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Lesió indemnitzable: dany individualitzat
+    origen: |-
+      test2024: tema 28, pregunta 10
+    enunciat: |-
+      Una mesura afecta de manera genèrica tota la població d'una comarca. Per quin motiu no dona lloc, en principi, a responsabilitat patrimonial?
+    opcions:
+      - |-
+        Perquè el dany havia de derivar d'una actuació il·legal.
+      - |-
+        Perquè el dany ha d'afectar una persona o un grup determinable.
+      - |-
+        Perquè els danys col·lectius només s'indemnitzen per força major.
+      - |-
+        Perquè el dany havia de superar l'import mínim que fixa la llei.
+    correcta: B
+    explicacio: |-
+      L'art. 32 de la Llei 40/2015 exigeix un dany **efectiu, avaluable econòmicament i individualitzat** en relació amb una persona o un grup determinable de persones, a més d'antijurídic. L'antijuridicitat es predica de la **lesió**, no de l'actuació: una actuació lícita pot causar un dany indemnitzable. La llei no fixa cap import mínim.
+    referencia: |-
+      Art. 32 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Fonament i marc normatiu
+    enunciat: |-
+      Quines lleis contenen la regulació bàsica de la responsabilitat patrimonial de les administracions públiques?
+    opcions:
+      - |-
+        La Llei 40/2015, pels requisits i la indemnització, i la Llei 39/2015, pel procediment.
+      - |-
+        El Codi civil, pels requisits, i la Llei de la jurisdicció contenciosa, pel procediment.
+      - |-
+        La Llei d'expropiació forçosa, pels requisits, i la Llei 26/2010, pel procediment.
+      - |-
+        La Llei orgànica del poder judicial, pels requisits, i la Llei 40/2015, pel procediment.
+    correcta: A
+    explicacio: |-
+      La regulació bàsica es reparteix entre la **Llei 40/2015** (arts. 32 a 37: requisits, indemnització i responsabilitat de les autoritats i del personal) i la **Llei 39/2015** (especialitats del procediment). A Catalunya es completa amb els arts. 81 a 87 de la Llei 26/2010 i amb la normativa de la Comissió Jurídica Assessora. El fonament constitucional és als arts. 9.3 i 106.2 CE.
+    referencia: |-
+      Arts. 32 a 37 Llei 40/2015 i Llei 39/2015
+    revisio: revisada
+
+  - id: G28-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Característiques del sistema
+    enunciat: |-
+      Per què es diu que el sistema de responsabilitat patrimonial de l'Administració és objectiu?
+    opcions:
+      - |-
+        Perquè només s'indemnitzen els danys causats per un funcionament anormal del servei.
+      - |-
+        Perquè pot haver-hi indemnització sense acreditar la culpa de qui ha intervingut.
+      - |-
+        Perquè la quantia de la indemnització es fixa amb barems objectius i tancats.
+      - |-
+        Perquè la persona perjudicada no ha d'acreditar el dany ni la relació causal.
+    correcta: B
+    explicacio: |-
+      El sistema és **objectiu** perquè la indemnització pot procedir tant pel funcionament **normal** com per l'**anormal** dels serveis públics, sense haver d'acreditar la **culpa** personal de qui ha intervingut. Això no eximeix d'acreditar el **dany**, la seva **imputació** al servei públic i la **relació causal**.
+    referencia: |-
+      Art. 32.1 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Lesió indemnitzable
+    enunciat: |-
+      Una empresa reclama a l'Administració uns guanys que diu que hauria pogut obtenir si s'hagués aprovat un projecte, però no aporta cap prova que els hauria obtingut. Quin requisit de la lesió no es compleix?
+    opcions:
+      - |-
+        Que sigui individualitzada.
+      - |-
+        Que sigui antijurídica.
+      - |-
+        Que sigui efectiva.
+      - |-
+        Que sigui avaluable econòmicament.
+    correcta: C
+    explicacio: |-
+      El dany ha de ser **efectiu**: s'ha d'haver produït i s'ha de poder acreditar. Una **expectativa de guany merament hipotètica** és insuficient (art. 32.2 Llei 40/2015). El lucre cessant només s'indemnitza quan es prova amb prou certesa; ser avaluable, individualitzat i antijurídic són altres requisits de la lesió.
+    referencia: |-
+      Art. 32.2 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Característiques del sistema
+    enunciat: |-
+      Un funcionari causa un dany a un particular en l'exercici de les seves funcions. A qui ha de reclamar la indemnització la persona perjudicada?
+    opcions:
+      - |-
+        Al funcionari personalment, perquè és qui ha causat el dany.
+      - |-
+        Al funcionari i a l'Administració, solidàriament, a la seva elecció.
+      - |-
+        A l'asseguradora de responsabilitat civil del funcionari.
+      - |-
+        Directament a l'Administració a la qual pertany el funcionari.
+    correcta: D
+    explicacio: |-
+      El sistema és **directe**: la persona perjudicada reclama la indemnització **directament a l'Administració** corresponent (art. 36.1 Llei 40/2015). La responsabilitat interna de l'autoritat o del personal es determina en un procediment posterior.
+    referencia: |-
+      Art. 36.1 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Característiques del sistema
+    enunciat: |-
+      Per què es diu que el sistema de responsabilitat patrimonial de l'Administració és general?
+    opcions:
+      - |-
+        Perquè comprèn l'activitat administrativa sotmesa al dret públic i també al dret privat.
+      - |-
+        Perquè s'aplica igual a tots els poders públics, inclosos el legislador i els jutges.
+      - |-
+        Perquè qualsevol persona pot reclamar, encara que no hagi patit cap dany concret.
+      - |-
+        Perquè cobreix tots els danys, també els que deriven de força major.
+    correcta: A
+    explicacio: |-
+      El sistema és **general** perquè comprèn l'activitat administrativa sotmesa al **dret públic** i al **dret privat** (art. 35 Llei 40/2015). La responsabilitat de l'Estat legislador i la de l'Administració de justícia tenen règims específics, el dany ha de ser individualitzat i la força major exclou la responsabilitat.
+    referencia: |-
+      Art. 35 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Instrucció del procediment
+    enunciat: |-
+      Quin informe és preceptiu en la instrucció del procediment de responsabilitat patrimonial?
+    opcions:
+      - |-
+        L'informe de la Intervenció General sobre la disponibilitat de crèdit.
+      - |-
+        L'informe del servei que presumptament ha causat la lesió.
+      - |-
+        L'informe del Síndic de Greuges sobre la reclamació presentada.
+      - |-
+        L'informe jurídic de l'Advocacia de la Generalitat en tots els casos.
+    correcta: B
+    explicacio: |-
+      L'òrgan instructor ha de demanar un **informe preceptiu al servei** el funcionament del qual presumptament ha causat la lesió, que s'ha d'emetre en un termini màxim de **deu dies** (art. 81.1 Llei 39/2015). El dictamen de la Comissió Jurídica Assessora només és preceptiu a partir d'una determinada quantia reclamada.
+    referencia: |-
+      Art. 81.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G28-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Imputació i relació de causalitat
+    enunciat: |-
+      Pot una omissió de l'Administració donar lloc a responsabilitat patrimonial?
+    opcions:
+      - |-
+        No, perquè només els actes i les actuacions materials poden causar una lesió.
+      - |-
+        Només si l'omissió és constitutiva de delicte d'un funcionari públic.
+      - |-
+        Sí, si es podia exigir una actuació al servei i la seva manca va contribuir al dany.
+      - |-
+        Només si la persona perjudicada havia sol·licitat prèviament l'actuació per escrit.
+    correcta: C
+    explicacio: |-
+      El dany imputable al servei públic pot provenir d'una actuació material, d'un acte, d'un reglament o d'una **omissió**. En aquest darrer cas cal identificar l'**actuació que es podia exigir** al servei i valorar si la seva manca va **contribuir a causar el dany**. No cal una petició prèvia ni que l'omissió sigui delictiva.
+    referencia: |-
+      Temari, tema 28: imputació i relació de causalitat
+    revisio: revisada
+
+  - id: G28-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Imputació i relació de causalitat
+    enunciat: |-
+      En una reclamació de responsabilitat patrimonial, es prova que la conducta de la mateixa víctima va ser la causa determinant del dany. Quin efecte té?
+    opcions:
+      - |-
+        Cap: com que el sistema és objectiu, l'Administració respon sempre.
+      - |-
+        L'Administració ha de pagar la meitat de la indemnització.
+      - |-
+        La indemnització s'incrementa per compensar la víctima.
+      - |-
+        Pot trencar el nexe causal i excloure la responsabilitat.
+    correcta: D
+    explicacio: |-
+      La **relació de causalitat** vincula el funcionament del servei amb la lesió. La conducta de la víctima o d'un tercer pot **trencar el nexe** si constitueix la **causa determinant** del resultat. Si hi ha diverses causes rellevants, cal valorar-ne la incidència respectiva, cosa que pot moderar la indemnització, però no hi ha cap repartiment automàtic a parts iguals.
+    referencia: |-
+      Temari, tema 28: imputació i relació de causalitat
+    revisio: revisada
+
+  - id: G28-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Àmbits de responsabilitat
+    enunciat: |-
+      Una empresa contractista reclama a l'Administració els danys que li ha causat l'incompliment del contracte per part d'aquesta. Per quin règim es regeix la reclamació?
+    opcions:
+      - |-
+        Per les normes del contracte, perquè la responsabilitat patrimonial és extracontractual.
+      - |-
+        Per la responsabilitat patrimonial, perquè el dany prové d'una administració pública.
+      - |-
+        Per l'art. 196 de la Llei 9/2017, que regula els danys causats a tercers.
+      - |-
+        Per la Llei d'expropiació forçosa, perquè hi ha una privació de drets patrimonials.
+    correcta: A
+    explicacio: |-
+      La responsabilitat patrimonial és **extracontractual**. Els danys que una part reclama a l'altra per **incompliment d'un contracte** es regeixen per les **normes del contracte** corresponent. L'art. 196 de la Llei 9/2017 regula els danys causats a **tercers** durant l'execució d'un contracte públic, no els que es reclamen les parts entre si.
+    referencia: |-
+      Temari, tema 28: àmbits de responsabilitat patrimonial
+    revisio: revisada
+
+  - id: G28-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Instrucció del procediment
+    enunciat: |-
+      En el procediment general de responsabilitat patrimonial, quin termini d'audiència es concedeix a les persones interessades abans de redactar la proposta de resolució?
+    opcions:
+      - |-
+        Entre cinc i deu dies.
+      - |-
+        Entre deu i quinze dies.
+      - |-
+        Entre quinze i trenta dies.
+      - |-
+        Exactament vint dies hàbils.
+    correcta: B
+    explicacio: |-
+      Un cop instruït l'expedient i abans de redactar la proposta de resolució, es dona **audiència** a les persones interessades durant un termini d'**entre deu i quinze dies** (art. 82 Llei 39/2015). En aquest tràmit poden formular al·legacions i, a Catalunya, proposar els termes d'un **acord indemnitzatori** (art. 85 Llei 26/2010).
+    referencia: |-
+      Art. 82 Llei 39/2015 i art. 85 Llei 26/2010
+    revisio: revisada
+
+  - id: G28-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Concurrència de diverses administracions
+    enunciat: |-
+      Diverses administracions concorren en la producció d'un dany, però no actuaven mitjançant una fórmula conjunta. Com es determina la seva responsabilitat?
+    opcions:
+      - |-
+        Respon sempre l'Administració que va actuar en últim lloc, que pot repetir contra les altres.
+      - |-
+        Totes responen a parts iguals, sigui quina sigui la seva intervenció en el dany.
+      - |-
+        Segons la competència, l'interès tutelat i la intervenció; si no s'individualitza, és solidària.
+      - |-
+        Respon només l'Administració titular de la competència principal, i les altres en queden exemptes.
+    correcta: C
+    explicacio: |-
+      Fora de les fórmules conjuntes d'actuació (en què la responsabilitat és solidària), cal determinar la responsabilitat de cada Administració atenent la **competència**, l'**interès públic tutelat** i la **intensitat de la intervenció**. Si no es pot individualitzar, la responsabilitat és **solidària** (art. 33.2 Llei 40/2015).
+    referencia: |-
+      Art. 33.2 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dictamen de la Comissió Jurídica Assessora
+    enunciat: |-
+      Quin caràcter té, com a regla general, el dictamen de la Comissió Jurídica Assessora en els procediments de responsabilitat patrimonial en què és preceptiu?
+    opcions:
+      - |-
+        Preceptiu i vinculant en tots els aspectes.
+      - |-
+        Facultatiu i vinculant, si l'òrgan el demana.
+      - |-
+        Vinculant només pel que fa a la quantia.
+      - |-
+        Preceptiu i no vinculant.
+    correcta: D
+    explicacio: |-
+      Quan la quantia reclamada assoleix el llindar legal, el dictamen de la **Comissió Jurídica Assessora** és, com a regla general, **preceptiu i no vinculant**. Examina el nexe causal i, si escau, el dany, la quantia i la forma d'indemnització. La petició pot suspendre el termini màxim per resoldre (art. 22.1.d Llei 39/2015).
+    referencia: |-
+      Art. 8.3.a Llei 5/2005
+    revisio: revisada
+
+  - id: G28-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Acció de retorn
+    enunciat: |-
+      En l'acció de retorn contra una autoritat o un empleat públic, quins factors es ponderen per determinar-ne la responsabilitat i la quantia?
+    opcions:
+      - |-
+        El resultat danyós, la culpabilitat, la responsabilitat professional i la relació amb el dany.
+      - |-
+        Només l'import que l'Administració ha pagat a la persona perjudicada, sense cap moderació.
+      - |-
+        L'antiguitat i el grup professional, que determinen un percentatge fix de l'import pagat.
+      - |-
+        La capacitat econòmica i la situació familiar, que són els únics criteris de moderació.
+    correcta: A
+    explicacio: |-
+      Per determinar la responsabilitat de l'autoritat o del personal en l'**acció de retorn** i la seva quantia es ponderen, entre altres factors, el **resultat danyós**, el **grau de culpabilitat**, la **responsabilitat professional** i la **relació de la conducta amb el dany** (art. 36.2 Llei 40/2015). No hi ha un percentatge fix ni es reclama automàticament tot l'import pagat.
+    referencia: |-
+      Art. 36.2 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Relació amb la responsabilitat penal
+    enunciat: |-
+      L'exigència de responsabilitat penal al personal que va causar el dany, suspèn el procediment de responsabilitat patrimonial?
+    opcions:
+      - |-
+        Sí, sempre, fins que hi hagi una sentència penal ferma.
+      - |-
+        No, llevat que calgui determinar els fets en via penal per fixar la responsabilitat.
+      - |-
+        No, i a més els fets declarats provats en la via penal no hi tenen cap mena d'efecte.
+      - |-
+        Sí, però només si la indemnització reclamada supera el llindar de 50.000 euros.
+    correcta: B
+    explicacio: |-
+      Com a regla general, l'exigència de responsabilitat penal **no suspèn** el procediment de responsabilitat patrimonial. La suspensió només és procedent si la **determinació dels fets en via penal** és necessària per fixar la responsabilitat patrimonial (art. 37 Llei 40/2015).
+    referencia: |-
+      Art. 37 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Responsabilitat de l'Estat legislador
+    enunciat: |-
+      Pot donar lloc a indemnització un acte legislatiu no expropiatori que causa danys que els particulars no tenen el deure jurídic de suportar?
+    opcions:
+      - |-
+        No, perquè el legislador no està subjecte a cap règim de responsabilitat patrimonial.
+      - |-
+        Sí, sempre, en els mateixos termes que qualsevol actuació administrativa.
+      - |-
+        Sí, si la mateixa norma ho estableix i en els termes que prevegi.
+      - |-
+        Només si el Tribunal Constitucional en declara la nul·litat per qualsevol motiu.
+    correcta: C
+    explicacio: |-
+      Els actes legislatius **no expropiatoris** de drets poden donar lloc a indemnització pels danys que no hi hagi el deure jurídic de suportar **si la norma ho estableix** i en els termes que prevegi (art. 32.3 Llei 40/2015). L'article també regula supòsits específics: la llei declarada inconstitucional i la infracció del dret de la Unió Europea.
+    referencia: |-
+      Art. 32.3 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Funcionament de l'Administració de justícia
+    enunciat: |-
+      A qui s'adreça la petició d'indemnització pels danys derivats del funcionament anormal de l'Administració de justícia?
+    opcions:
+      - |-
+        Al Departament de Justícia de la Generalitat.
+      - |-
+        Al Consell General del Poder Judicial.
+      - |-
+        Al tribunal que va dictar la resolució.
+      - |-
+        Al Ministeri de Justícia.
+    correcta: D
+    explicacio: |-
+      L'art. 121 CE i els arts. 292 i següents de la LOPJ regulen la indemnització **a càrrec de l'Estat** per **error judicial** o **funcionament anormal de l'Administració de justícia**. La petició s'adreça al **Ministeri de Justícia**, i aquest règim té regles pròpies de procediment i de termini. L'error judicial requereix, com a regla general, una decisió judicial prèvia que el reconegui expressament.
+    referencia: |-
+      Art. 121 CE i arts. 292 i següents LOPJ
+    revisio: revisada
+
+  - id: G28-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Riscos del desenvolupament
+    enunciat: |-
+      L'art. 34.1 de la Llei 40/2015 exclou la indemnització dels danys derivats de fets que no es podien preveure ni evitar segons l'estat de la ciència o la tècnica. Impedeix això que la persona afectada rebi cap ajuda pública?
+    opcions:
+      - |-
+        No, és compatible amb les prestacions assistencials o econòmiques que la llei estableixi.
+      - |-
+        Sí, perquè qualsevol ajuda pública seria una indemnització encoberta i està prohibida.
+      - |-
+        No, perquè l'Administració ha d'indemnitzar igualment si el dany és greu.
+      - |-
+        Sí, llevat que la persona afectada demostri la culpa del personal sanitari.
+    correcta: A
+    explicacio: |-
+      L'art. 34.1 Llei 40/2015 exclou de la indemnització els danys que no es podien **preveure o evitar segons l'estat dels coneixements científics o tècnics** existents en el moment de produir-se. Aquesta exclusió és **compatible** amb les **prestacions assistencials o econòmiques** que les lleis puguin establir per a aquests casos.
+    referencia: |-
+      Art. 34.1 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dictamen de la Comissió Jurídica Assessora
+    enunciat: |-
+      En el procediment general de responsabilitat patrimonial, quan ha de promoure l'òrgan instructor la sol·licitud del dictamen de la Comissió Jurídica Assessora, si és preceptiu?
+    opcions:
+      - |-
+        Abans de demanar l'informe del servei que ha causat presumptament la lesió.
+      - |-
+        Dins dels deu dies següents a la finalització del tràmit d'audiència.
+      - |-
+        Un cop dictada la resolució, perquè la Comissió en revisi la legalitat.
+      - |-
+        En el moment d'admetre a tràmit la reclamació de la persona interessada.
+    correcta: B
+    explicacio: |-
+      En el procediment general, l'òrgan instructor ha de promoure la sol·licitud del dictamen dins dels **deu dies** següents a la **finalització de l'audiència**, i hi ha de remetre l'expedient complet i la **proposta de resolució** o d'acord. El dictamen s'emet en el termini de **dos mesos**.
+    referencia: |-
+      Llei 26/2010 i Llei 5/2005
+    revisio: revisada
+
+  - id: G28-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Iniciació del procediment
+    enunciat: |-
+      Pot l'Administració iniciar d'ofici un procediment de responsabilitat patrimonial quan el dret a reclamar de la persona lesionada ja ha prescrit?
+    opcions:
+      - |-
+        Sí, perquè la prescripció només limita les reclamacions dels particulars.
+      - |-
+        Sí, si la lesió és greu i l'Administració reconeix el seu funcionament anormal.
+      - |-
+        No: tant d'ofici com a sol·licitud, el dret a reclamar ha d'estar viu.
+      - |-
+        Només si ho autoritza la Comissió Jurídica Assessora en un dictamen previ.
+    correcta: C
+    explicacio: |-
+      El procediment es pot iniciar **d'ofici** (art. 65 Llei 39/2015) o per **reclamació de la persona interessada** (art. 67), però en tots dos casos el **dret a reclamar ha d'estar viu**: si ha prescrit, no es pot iniciar d'ofici per eludir-ne la prescripció.
+    referencia: |-
+      Arts. 65 i 67 Llei 39/2015
+    revisio: revisada
+
+  - id: G28-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Concurrència de diverses administracions
+    enunciat: |-
+      En un dany derivat d'una fórmula conjunta d'actuació de diverses administracions, quina tramita el procediment si els estatuts o les regles de l'organització no ho preveuen?
+    opcions:
+      - |-
+        La que primer hagi rebut la reclamació de la persona perjudicada.
+      - |-
+        La de més població o àmbit territorial més ampli de les participants.
+      - |-
+        Totes conjuntament, mitjançant un òrgan col·legiat constituït a l'efecte.
+      - |-
+        La que tingui més participació en el finançament del servei.
+    correcta: D
+    explicacio: |-
+      En les fórmules conjuntes d'actuació tramita el procediment l'Administració que determinin els **estatuts** o les regles de l'organització i, si no ho preveuen, la que tingui **més participació en el finançament** del servei (art. 33.4 Llei 40/2015). Davant la persona perjudicada, les administracions participants responen solidàriament.
+    referencia: |-
+      Art. 33.4 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Responsabilitat de l'Estat legislador
+    enunciat: |-
+      Quin requisit exigeix l'art. 32.4 de la Llei 40/2015 per reclamar els danys derivats de l'aplicació d'una norma amb rang de llei declarada inconstitucional?
+    opcions:
+      - |-
+        Una sentència ferma que desestimés el seu recurs contra l'actuació lesiva, on hagués al·legat la inconstitucionalitat.
+      - |-
+        Que la sentència del Tribunal Constitucional reconegui expressament el dret de les persones afectades a ser indemnitzades.
+      - |-
+        Que la persona afectada hagi interposat prèviament un recurs d'empara davant el Tribunal Constitucional contra la llei.
+      - |-
+        Que la reclamació es presenti dins dels sis mesos següents a l'entrada en vigor de la llei declarada inconstitucional.
+    correcta: A
+    explicacio: |-
+      L'art. 32.4 Llei 40/2015 exigeix que la persona afectada hagi obtingut, en qualsevol instància, una **sentència ferma desestimatòria** d'un recurs contra l'actuació administrativa que va ocasionar el dany, sempre que hi hagués **al·legat la inconstitucionalitat** declarada posteriorment.
+    referencia: |-
+      Art. 32.4 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Prescripció de l'acció
+    enunciat: |-
+      En la reclamació de danys derivats de l'aplicació d'una llei declarada inconstitucional, des de quan es compta el termini per reclamar, segons l'art. 67.1 de la Llei 39/2015?
+    opcions:
+      - |-
+        Des de l'entrada en vigor de la llei declarada inconstitucional.
+      - |-
+        Des de la publicació de la sentència del Tribunal Constitucional al BOE.
+      - |-
+        Des que es va dictar l'acte administratiu que va aplicar la llei.
+      - |-
+        Des de la notificació de la sentència a les parts del procés constitucional.
+    correcta: B
+    explicacio: |-
+      En els supòsits dels arts. 32.4 i 32.5 de la Llei 40/2015, l'art. 67.1 Llei 39/2015 fixa el còmput des de la **publicació de la sentència** al **BOE** (inconstitucionalitat) o al **DOUE** (infracció del dret de la Unió), segons el cas. En matèria de dret de la Unió cal tenir en compte la STJUE C-278/20.
+    referencia: |-
+      Art. 67.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G28-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Infracció del dret de la Unió Europea
+    enunciat: |-
+      Quins requisits exigeix el dret de la Unió Europea perquè l'Estat respongui pels danys causats per una infracció del dret de la Unió?
+    opcions:
+      - |-
+        Que la norma infringida sigui un reglament i que la infracció l'hagi declarada el Tribunal Suprem.
+      - |-
+        Que la Comissió Europea hagi obert un procediment d'infracció i que el dany superi un llindar.
+      - |-
+        Norma que confereixi drets, infracció prou caracteritzada i nexe causal directe amb el dany.
+      - |-
+        Que la persona afectada hagi esgotat la via judicial interna i hagi acudit al Tribunal de Justícia.
+    correcta: C
+    explicacio: |-
+      El dret de la Unió exigeix que la norma infringida **confereixi drets als particulars**, que la infracció estigui **prou caracteritzada** i que hi hagi un **nexe causal directe** amb el dany. Els requisits interns (arts. 32.5 i 34.1 Llei 40/2015 i 67.1 Llei 39/2015) s'han d'aplicar respectant el principi d'**efectivitat**: la STJUE de 28 de juny de 2022 (C-278/20) en va declarar incompatibles diverses restriccions.
+    referencia: |-
+      Art. 32.5 Llei 40/2015 i STJUE C-278/20
+    revisio: revisada
+
+  - id: G28-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Danys a tercers en l'execució de contractes
+    enunciat: |-
+      Durant l'execució d'un contracte d'obres es causen danys a un tercer a causa d'un vici del projecte elaborat per l'Administració. Qui en respon, d'acord amb l'art. 196 de la Llei 9/2017?
+    opcions:
+      - |-
+        El contractista, perquè executa l'obra a risc i ventura.
+      - |-
+        El contractista i l'Administració solidàriament, a parts iguals.
+      - |-
+        L'autoritat que va aprovar el projecte, a títol personal.
+      - |-
+        L'Administració, perquè el dany deriva d'un vici del projecte.
+    correcta: D
+    explicacio: |-
+      Com a regla general, el **contractista** respon dels danys a tercers causats per les operacions d'execució. L'**Administració** en respon si el dany deriva de manera immediata i directa d'una **ordre seva** i també pels **vicis del projecte** en el contracte d'obres o en el de subministrament de fabricació (art. 196.2 Llei 9/2017).
+    referencia: |-
+      Art. 196.2 Llei 9/2017
+    revisio: revisada
+
+  - id: G28-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Danys a tercers en l'execució de contractes
+    enunciat: |-
+      Un tercer ha patit danys durant l'execució d'unes obres públiques i no sap si n'ha de respondre el contractista o l'Administració. Què pot fer, d'acord amb l'art. 196.3 de la Llei 9/2017?
+    opcions:
+      - |-
+        Requerir l'òrgan de contractació, dins de l'any següent, perquè informi a qui correspon respondre.
+      - |-
+        Demandar el contractista davant la jurisdicció civil i, si perd, reclamar a l'Administració.
+      - |-
+        Esperar la recepció de l'obra, perquè fins aleshores no es pot determinar el responsable.
+      - |-
+        Presentar una queixa al Síndic de Greuges, que determina quina part ha de pagar.
+    correcta: A
+    explicacio: |-
+      Dins de l'**any següent** al fet, el tercer pot **requerir l'òrgan de contractació** perquè, un cop escoltat el contractista, informi sobre a quina de les parts correspon la responsabilitat. Aquest requeriment **interromp la prescripció** de l'acció (art. 196.3 Llei 9/2017).
+    referencia: |-
+      Art. 196.3 Llei 9/2017
+    revisio: revisada
+
+  - id: G28-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Acció de retorn
+    enunciat: |-
+      Quina seqüència de terminis preveu l'art. 36.4 de la Llei 40/2015 en el procediment per exigir responsabilitat a les autoritats i al personal?
+    opcions:
+      - |-
+        Al·legacions deu dies, prova trenta dies i audiència quinze dies.
+      - |-
+        Al·legacions quinze dies, prova quinze dies i audiència deu dies.
+      - |-
+        Al·legacions quinze dies, prova deu dies i audiència quinze dies.
+      - |-
+        Al·legacions vint dies, prova vint dies i audiència deu dies.
+    correcta: B
+    explicacio: |-
+      L'art. 36.4 Llei 40/2015 preveu la iniciació per acord de l'òrgan competent i els tràmits següents: **al·legacions durant quinze dies**, **prova durant quinze dies**, **audiència durant deu dies**, proposta de resolució en els cinc dies següents i resolució en cinc dies. La resolució declarativa de responsabilitat posa fi a la via administrativa.
+    referencia: |-
+      Art. 36.4 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tramitació simplificada
+    enunciat: |-
+      En la tramitació simplificada d'un procediment de responsabilitat patrimonial, quan cal practicar el tràmit d'audiència?
+    opcions:
+      - |-
+        Sempre, i amb un termini mínim de quinze dies.
+      - |-
+        Mai, perquè la via simplificada el suprimeix.
+      - |-
+        Només quan la resolució hagi de ser desfavorable.
+      - |-
+        Només si ho sol·licita expressament la persona interessada.
+    correcta: C
+    explicacio: |-
+      En la **tramitació simplificada** (art. 96 Llei 39/2015), el tràmit d'**audiència** només es practica quan la resolució hagi de ser **desfavorable** per a la persona interessada. La seva conformitat expressa no és un requisit per acordar el canvi de tramitació.
+    referencia: |-
+      Art. 96 Llei 39/2015 i art. 87 Llei 26/2010
+    revisio: revisada
+
+  - id: G28-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Indemnització
+    enunciat: |-
+      Quina referència es pot utilitzar per valorar la indemnització en cas de mort o de lesions corporals?
+    opcions:
+      - |-
+        El salari mínim interprofessional multiplicat per l'esperança de vida.
+      - |-
+        La quantia que fixi lliurement l'òrgan instructor segons l'equitat.
+      - |-
+        Les taules de valoració del Jurat d'Expropiació de Catalunya.
+      - |-
+        Els barems de les assegurances obligatòries i de la Seguretat Social.
+    correcta: D
+    explicacio: |-
+      La quantia es calcula segons els criteris de la legislació fiscal, expropiatòria i de la resta de normes aplicables, ponderant, si escau, els valors de mercat. En cas de **mort o lesions corporals** es poden prendre com a referència els **barems** de la normativa vigent en matèria d'**assegurances obligatòries i de Seguretat Social** (art. 34.2 Llei 40/2015).
+    referencia: |-
+      Art. 34.2 Llei 40/2015
+    revisio: revisada
+
+  - id: G28-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Prescripció de l'acció
+    enunciat: |-
+      Un dany material ocult causat per unes obres públiques es manifesta un any i mig després que acabin les obres. Pot reclamar encara la persona afectada?
+    opcions:
+      - |-
+        Sí, perquè el termini d'un any es compta des que es manifesta l'efecte lesiu.
+      - |-
+        No, perquè ja ha passat més d'un any des del fet que va causar el dany.
+      - |-
+        Només si acredita que el contractista va actuar amb culpa o negligència.
+      - |-
+        Sí, perquè per als danys materials el termini per reclamar és de quatre anys.
+    correcta: A
+    explicacio: |-
+      El dret a reclamar prescriu al cap d'**un any** (art. 67.1 Llei 39/2015), que es compta des del fet o l'acte que motiva la indemnització **o des que se'n manifesta l'efecte lesiu**. Un dany ocult que apareix més tard es pot reclamar dins de l'any següent a la seva manifestació. El sistema és objectiu i no cal acreditar culpa.
+    referencia: |-
+      Art. 67.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G28-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Concurrència de diverses administracions
+    enunciat: |-
+      Quan diverses administracions estan implicades en un dany, l'Administració competent per tramitar n'ha de consultar les altres. Quin termini tenen aquestes per formular les seves consideracions?
+    opcions:
+      - |-
+        Deu dies.
+      - |-
+        Quinze dies.
+      - |-
+        Un mes.
+      - |-
+        Dos mesos.
+    correcta: B
+    explicacio: |-
+      L'Administració competent per tramitar ha de **consultar les altres administracions implicades**, que disposen d'un termini de **quinze dies** per formular les consideracions que considerin oportunes (art. 33.4 Llei 40/2015).
+    referencia: |-
+      Art. 33.4 Llei 40/2015
+    revisio: revisada

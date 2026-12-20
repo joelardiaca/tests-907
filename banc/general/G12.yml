@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       Art. 19 TUE
     revisio: revisada
+
+  - id: G12-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Origen i evolució històrica
+    enunciat: |-
+      Quin tractat va crear la Comunitat Europea del Carbó i de l'Acer (CECA)?
+    opcions:
+      - |-
+        El Tractat de París de 1951.
+      - |-
+        Els Tractats de Roma de 1957.
+      - |-
+        El Tractat de fusió de 1965.
+      - |-
+        L'Acta Única Europea de 1986.
+    correcta: A
+    explicacio: |-
+      El **Tractat de París (1951)** va crear la **CECA**, en vigor des del 1952 i amb una vigència de 50 anys. Els Tractats de Roma van crear la CEE i l'EURATOM; el de fusió va unificar el Consell i la Comissió, i l'Acta Única va impulsar el mercat interior.
+    referencia: |-
+      Temari, tema 12 (evolució històrica)
+    revisio: revisada
+
+  - id: G12-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Ampliacions i estats membres
+    enunciat: |-
+      Quan es va incorporar Espanya a les comunitats europees?
+    opcions:
+      - |-
+        L'1 de gener de 1981.
+      - |-
+        L'1 de gener de 1986.
+      - |-
+        L'1 de novembre de 1993.
+      - |-
+        L'1 de gener de 1995.
+    correcta: B
+    explicacio: |-
+      Espanya i Portugal es van incorporar l'**1 de gener de 1986**. Grècia ho va fer el 1981; el Tractat de Maastricht va entrar en vigor l'1 de novembre de 1993, i Àustria, Finlàndia i Suècia es van incorporar el 1995.
+    referencia: |-
+      Temari, tema 12 (ampliacions)
+    revisio: revisada
+
+  - id: G12-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Origen i evolució històrica
+    enunciat: |-
+      Quin tractat va crear formalment la Unió Europea?
+    opcions:
+      - |-
+        El Tractat de Roma.
+      - |-
+        El Tractat de Lisboa.
+      - |-
+        El Tractat de Maastricht.
+      - |-
+        El Tractat d'Amsterdam.
+    correcta: C
+    explicacio: |-
+      El **Tractat de Maastricht (1992)**, en vigor l'1 de novembre de 1993, va crear formalment la **Unió Europea**, va introduir la ciutadania europea i la va estructurar en tres pilars. El de Lisboa li va reconèixer personalitat jurídica pròpia.
+    referencia: |-
+      Temari, tema 12 (evolució històrica)
+    revisio: revisada
+
+  - id: G12-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dret derivat
+    enunciat: |-
+      Quin acte jurídic de la UE té abast general, és obligatori en tots els seus elements i és directament aplicable en cada estat membre?
+    opcions:
+      - |-
+        La directiva.
+      - |-
+        La recomanació.
+      - |-
+        La decisió.
+      - |-
+        El reglament.
+    correcta: D
+    explicacio: |-
+      El **reglament** té abast general, és obligatori en tots els seus elements i directament aplicable (art. 288 TFUE). La directiva obliga quant al resultat; la decisió obliga els seus destinataris, i la recomanació no és vinculant.
+    referencia: |-
+      Art. 288 TFUE
+    revisio: revisada
+
+  - id: G12-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Banc Central Europeu
+    enunciat: |-
+      On té la seu el Banc Central Europeu?
+    opcions:
+      - |-
+        A Frankfurt.
+      - |-
+        A Brussel·les.
+      - |-
+        A Luxemburg.
+      - |-
+        A Estrasburg.
+    correcta: A
+    explicacio: |-
+      El **BCE** té la seu a **Frankfurt del Main**. Dirigeix la política monetària de la zona euro, amb l'objectiu principal de mantenir l'estabilitat de preus, i actua amb independència.
+    referencia: |-
+      Temari, tema 12 (BCE)
+    revisio: revisada
+
+  - id: G12-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Origen i evolució històrica
+    enunciat: |-
+      Quin dia se celebra el Dia d'Europa, en record de la Declaració Schuman?
+    opcions:
+      - |-
+        L'1 de gener.
+      - |-
+        El 9 de maig.
+      - |-
+        El 25 de març.
+      - |-
+        L'1 de desembre.
+    correcta: B
+    explicacio: |-
+      El **9 de maig** de 1950 Robert Schuman va proposar posar en comú la producció francoalemanya de carbó i acer. El 25 de març de 1957 es van signar els Tractats de Roma, i l'1 de desembre de 2009 va entrar en vigor el Tractat de Lisboa.
+    referencia: |-
+      Temari, tema 12 (Declaració Schuman)
+    revisio: revisada
+
+  - id: G12-027
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ciutadania europea
+    enunciat: |-
+      Quins requisits ha de complir una iniciativa ciutadana europea per convidar la Comissió a presentar una proposta?
+    opcions:
+      - |-
+        500.000 ciutadans d'almenys cinc estats membres.
+      - |-
+        Un milió de ciutadans d'almenys quatre estats membres.
+      - |-
+        Un milió de ciutadans d'almenys set estats membres.
+      - |-
+        Dos milions de ciutadans d'almenys nou estats membres.
+    correcta: C
+    explicacio: |-
+      La iniciativa ciutadana europea, introduïda pel Tractat de Lisboa, requereix almenys **un milió de ciutadans** procedents d'un mínim de **set estats membres**.
+    referencia: |-
+      Art. 11.4 TUE; art. 24 TFUE
+    revisio: revisada
+
+  - id: G12-028
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Retirada d'un estat membre
+    enunciat: |-
+      Si no hi ha acord de retirada, quan deixen d'aplicar-se els tractats a l'estat que ha notificat la seva voluntat de retirar-se de la UE?
+    opcions:
+      - |-
+        Immediatament, en rebre la notificació.
+      - |-
+        Al cap d'un any de la notificació.
+      - |-
+        Quan ho decideixi el Parlament Europeu.
+      - |-
+        Al cap de dos anys de la notificació.
+    correcta: D
+    explicacio: |-
+      Segons l'art. 50 TUE, els tractats deixen d'aplicar-se a partir de l'entrada en vigor de l'acord de retirada o, si no n'hi ha, **al cap de dos anys de la notificació** al Consell Europeu. El termini es pot prorrogar per decisió unànime del Consell Europeu d'acord amb l'estat afectat.
+    referencia: |-
+      Art. 50 TUE
+    revisio: revisada
+
+  - id: G12-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Principis competencials
+    enunciat: |-
+      A quines competències de la Unió s'aplica el principi de proporcionalitat?
+    opcions:
+      - |-
+        A totes, incloses les exclusives.
+      - |-
+        Només a les compartides.
+      - |-
+        Només a les exclusives.
+      - |-
+        Només a les de suport i coordinació.
+    correcta: A
+    explicacio: |-
+      La **proporcionalitat** (l'acció no pot excedir el necessari) s'aplica a **totes** les competències, incloses les exclusives. En canvi, la subsidiarietat no s'aplica als àmbits de competència exclusiva.
+    referencia: |-
+      Art. 5 TUE
+    revisio: revisada
+
+  - id: G12-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Competències de suport, coordinació o complement
+    enunciat: |-
+      Quina limitació tenen els actes vinculants adoptats en els àmbits de competències de suport, coordinació o complement?
+    opcions:
+      - |-
+        Només es poden adoptar per unanimitat del Consell Europeu.
+      - |-
+        No poden comportar l'harmonització de les legislacions estatals.
+      - |-
+        Han de ser ratificats per tots els parlaments nacionals.
+      - |-
+        No poden tenir la forma de reglament ni de directiva.
+    correcta: B
+    explicacio: |-
+      En aquests àmbits la Unió dona suport, coordina o complementa l'acció dels estats sense substituir-ne les competències, i els actes vinculants **no poden comportar l'harmonització** de les disposicions legals i reglamentàries estatals (art. 2.5 TFUE).
+    referencia: |-
+      Arts. 2 i 6 TFUE
+    revisio: revisada
+
+  - id: G12-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Classificació de les competències
+    enunciat: |-
+      Quin d'aquests àmbits és una competència de suport, coordinació o complement de la Unió?
+    opcions:
+      - |-
+        El medi ambient.
+      - |-
+        La unió duanera.
+      - |-
+        El turisme.
+      - |-
+        L'energia.
+    correcta: C
+    explicacio: |-
+      El **turisme** és competència de suport, com la salut humana, la indústria, la cultura, l'educació, la protecció civil i la cooperació administrativa (art. 6 TFUE). El medi ambient i l'energia són compartides, i la unió duanera és exclusiva.
+    referencia: |-
+      Arts. 3, 4 i 6 TFUE
+    revisio: revisada
+
+  - id: G12-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Marc institucional
+    enunciat: |-
+      Quin d'aquests organismes no és una institució de la Unió Europea segons l'article 13 TUE?
+    opcions:
+      - |-
+        El Tribunal de Comptes Europeu.
+      - |-
+        El Banc Central Europeu (BCE).
+      - |-
+        El Consell de la Unió Europea.
+      - |-
+        El Comitè Europeu de les Regions.
+    correcta: D
+    explicacio: |-
+      Les set institucions són el Parlament, el Consell Europeu, el Consell, la Comissió, el TJUE, el BCE i el Tribunal de Comptes. El **Comitè Europeu de les Regions** i el Comitè Econòmic i Social són **òrgans consultius**.
+    referencia: |-
+      Art. 13 TUE
+    revisio: revisada
+
+  - id: G12-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      El Parlament Europeu: composició
+    enunciat: |-
+      Quin nombre mínim i màxim de diputats pot correspondre a cada estat membre al Parlament Europeu?
+    opcions:
+      - |-
+        Un mínim de 6 i un màxim de 96.
+      - |-
+        Un mínim de 4 i un màxim de 99.
+      - |-
+        Un mínim de 5 i un màxim de 100.
+      - |-
+        Un mínim de 6 i un màxim de 80.
+    correcta: A
+    explicacio: |-
+      La representació és degressivament proporcional, amb un **mínim de 6** i un **màxim de 96** diputats per estat, i el total no pot superar els 750 més el president (art. 14 TUE).
+    referencia: |-
+      Art. 14 TUE
+    revisio: revisada
+
+  - id: G12-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      El Parlament Europeu: organització
+    enunciat: |-
+      Quins requisits calen per constituir un grup polític al Parlament Europeu?
+    opcions:
+      - |-
+        15 diputats, amb independència dels estats d'elecció.
+      - |-
+        23 diputats elegits en almenys una quarta part dels estats.
+      - |-
+        25 diputats elegits en almenys la meitat dels estats.
+      - |-
+        23 diputats d'un mateix estat o de dos estats.
+    correcta: B
+    explicacio: |-
+      Calen almenys **23 diputats elegits en una quarta part dels estats membres** (set estats en una UE de 27). Els diputats s'agrupen per afinitat ideològica, no per nacionalitat.
+    referencia: |-
+      Reglament del Parlament Europeu
+    revisio: revisada
+
+  - id: G12-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      El Consell de la UE: presidència
+    enunciat: |-
+      Qui presideix el Consell d'Afers Exteriors de la UE?
+    opcions:
+      - |-
+        El president del Consell Europeu.
+      - |-
+        L'estat que té la presidència semestral.
+      - |-
+        L'alt representant per a Afers Exteriors.
+      - |-
+        El president de la Comissió Europea.
+    correcta: C
+    explicacio: |-
+      Les formacions del Consell les presideixen els estats per rotació semestral, en trios de 18 mesos, amb l'excepció del **Consell d'Afers Exteriors**, presidit per l'**alt representant de la Unió per a Afers Exteriors i Política de Seguretat**.
+    referencia: |-
+      Art. 18 TUE
+    revisio: revisada
+
+  - id: G12-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      El Consell de la UE: COREPER
+    enunciat: |-
+      Quin òrgan prepara els treballs del Consell de la UE i executa les tasques que aquest li encomana?
+    opcions:
+      - |-
+        El Comitè Econòmic i Social Europeu.
+      - |-
+        La Conferència de Presidents.
+      - |-
+        El Servei Europeu d'Acció Exterior.
+      - |-
+        El COREPER.
+    correcta: D
+    explicacio: |-
+      El **Comitè de Representants Permanents (COREPER)** prepara els treballs del Consell. La Conferència de Presidents és un òrgan del Parlament Europeu, i el Servei Europeu d'Acció Exterior assisteix l'alt representant.
+    referencia: |-
+      Art. 16.7 TUE
+    revisio: revisada
+
+  - id: G12-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tribunal de Comptes Europeu
+    enunciat: |-
+      Quina d'aquestes afirmacions sobre el Tribunal de Comptes Europeu és correcta?
+    opcions:
+      - |-
+        Fiscalitza els ingressos i les despeses, però no exerceix funcions jurisdiccionals.
+      - |-
+        És un òrgan jurisdiccional que jutja la responsabilitat comptable dels estats.
+      - |-
+        Els seus membres són elegits pel Parlament Europeu per cinc anys.
+      - |-
+        Té la seu a Brussel·les i depèn de la Comissió Europea.
+    correcta: A
+    explicacio: |-
+      El Tribunal de Comptes fiscalitza els ingressos i les despeses de la Unió, però, malgrat el nom, **no exerceix funcions jurisdiccionals**. Té un membre per estat, nomenat pel Consell prèvia consulta al Parlament, per sis anys renovables, i la seu a Luxemburg.
+    referencia: |-
+      Arts. 285 a 287 TFUE
+    revisio: revisada
+
+  - id: G12-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      El Consell de la UE: majoria qualificada
+    enunciat: |-
+      Quina majoria qualificada s'exigeix al Consell quan no actua a proposta de la Comissió ni de l'alt representant?
+    opcions:
+      - |-
+        El 55% dels membres, que representin el 65% de la població.
+      - |-
+        El 72% dels membres, que representin el 65% de la població.
+      - |-
+        El 65% dels membres, que representin el 72% de la població.
+      - |-
+        El 72% dels membres, que representin el 55% de la població.
+    correcta: B
+    explicacio: |-
+      En aquest cas cal almenys el **72% dels membres** del Consell que representin almenys el **65% de la població**. Quan actua a proposta de la Comissió o de l'alt representant, n'hi ha prou amb el 55% dels membres (mínim 15) i el 65% de la població.
+    referencia: |-
+      Art. 238.2 TFUE
+    revisio: revisada
+
+  - id: G12-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      El Parlament Europeu: composició
+    enunciat: |-
+      Quants diputats corresponen a Espanya al Parlament Europeu en la legislatura 2024-2029?
+    opcions:
+      - |-
+        54.
+      - |-
+        59.
+      - |-
+        61.
+      - |-
+        96.
+    correcta: C
+    explicacio: |-
+      En la legislatura 2024-2029 el Parlament té **720 diputats**, dels quals **61** corresponen a Espanya. Els 96 són el màxim per estat.
+    referencia: |-
+      Decisió del Consell Europeu sobre la composició del Parlament
+    revisio: revisada
+
+  - id: G12-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      El Parlament Europeu: funcionament
+    enunciat: |-
+      Quan s'inicia el període anual de sessions del Parlament Europeu?
+    opcions:
+      - |-
+        El primer dilluns de gener, per convocatòria del president.
+      - |-
+        El 9 de maig, Dia d'Europa, amb una sessió solemne.
+      - |-
+        El primer dimarts de setembre, sense convocatòria.
+      - |-
+        El segon dimarts de març, sense necessitat de convocatòria.
+    correcta: D
+    explicacio: |-
+      El període anual de sessions s'inicia, **sense necessitat de convocatòria**, el **segon dimarts de març**. El Parlament es pot reunir en període extraordinari a petició de la majoria dels membres, del Consell o de la Comissió.
+    referencia: |-
+      Art. 229 TFUE
+    revisio: revisada
+
+  - id: G12-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      El Parlament Europeu: seus
+    enunciat: |-
+      On té la seu la Secretaria General del Parlament Europeu?
+    opcions:
+      - |-
+        A Luxemburg.
+      - |-
+        A Estrasburg.
+      - |-
+        A Brussel·les.
+      - |-
+        A Frankfurt.
+    correcta: A
+    explicacio: |-
+      La **Secretaria General** és a **Luxemburg**. El Parlament té la seu a Estrasburg, on celebra els dotze períodes de sessions plenàries mensuals, i les sessions addicionals i les comissions es fan a Brussel·les.
+    referencia: |-
+      Protocol núm. 6 sobre les seus de les institucions
+    revisio: revisada
+
+  - id: G12-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Adhesió a la Unió
+    enunciat: |-
+      Què requereix l'adhesió d'un nou estat a la Unió segons l'article 49 TUE?
+    opcions:
+      - |-
+        Majoria qualificada del Consell i majoria simple del Parlament Europeu.
+      - |-
+        Unanimitat del Consell i aprovació del Parlament per majoria dels membres.
+      - |-
+        Unanimitat del Consell Europeu i dictamen favorable del TJUE.
+      - |-
+        Majoria qualificada del Consell Europeu i ratificació per referèndum.
+    correcta: B
+    explicacio: |-
+      L'adhesió requereix la **unanimitat del Consell**, prèvia consulta a la Comissió i **aprovació del Parlament Europeu per majoria dels seus membres**. El tractat d'adhesió l'han de ratificar tots els estats contractants.
+    referencia: |-
+      Art. 49 TUE
+    revisio: revisada
+
+  - id: G12-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La Comissió Europea: nomenament
+    enunciat: |-
+      Si el candidat a president de la Comissió no obté la majoria necessària al Parlament Europeu, què ha de fer el Consell Europeu?
+    opcions:
+      - |-
+        Proposar-lo de nou en una segona votació per majoria simple.
+      - |-
+        Nomenar-lo directament per unanimitat.
+      - |-
+        Proposar un nou candidat en el termini d'un mes.
+      - |-
+        Convocar noves eleccions europees en tres mesos.
+    correcta: C
+    explicacio: |-
+      El Parlament elegeix el candidat per majoria dels membres que l'integren. Si no obté aquesta majoria, el Consell Europeu ha de **proposar un nou candidat en el termini d'un mes** (art. 17.7 TUE).
+    referencia: |-
+      Art. 17.7 TUE
+    revisio: revisada
+
+  - id: G12-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      El Tribunal de Justícia
+    enunciat: |-
+      Per quants advocats generals està assistit el Tribunal de Justícia de la Unió Europea?
+    opcions:
+      - |-
+        8.
+      - |-
+        9.
+      - |-
+        27.
+      - |-
+        11.
+    correcta: D
+    explicacio: |-
+      El Tribunal de Justícia té un jutge per estat (27) i està assistit per **11 advocats generals**, que presenten conclusions motivades amb imparcialitat. El mandat és de sis anys renovable, amb renovació parcial cada tres anys.
+    referencia: |-
+      Art. 252 TFUE
+    revisio: revisada
+
+  - id: G12-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      El Tribunal General
+    enunciat: |-
+      Quants jutges integren el Tribunal General de la Unió Europea?
+    opcions:
+      - |-
+        54, dos per estat membre.
+      - |-
+        27, un per estat membre.
+      - |-
+        28, un per estat membre i el president.
+      - |-
+        15, elegits pel Parlament Europeu.
+    correcta: A
+    explicacio: |-
+      El Tribunal General té **dos jutges per estat membre (54)**, nomenats de comú acord pels governs per sis anys renovables. Les seves resolucions es poden recórrer en cassació davant el Tribunal de Justícia, limitada a qüestions de dret.
+    referencia: |-
+      Art. 254 TFUE; Protocol núm. 3
+    revisio: revisada
+
+  - id: G12-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Procediments jurisdiccionals
+    enunciat: |-
+      Quin és el termini general per interposar un recurs d'anul·lació davant el TJUE?
+    opcions:
+      - |-
+        Un mes.
+      - |-
+        Dos mesos.
+      - |-
+        Tres mesos.
+      - |-
+        Sis mesos.
+    correcta: B
+    explicacio: |-
+      El **recurs d'anul·lació** (art. 263 TFUE) controla la legalitat dels actes de les institucions i s'ha d'interposar en el termini general de **dos mesos**. Es pot fonamentar en incompetència, vicis substancials de forma, infracció dels tractats o desviació de poder.
+    referencia: |-
+      Art. 263 TFUE
+    revisio: revisada
+
+  - id: G12-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Procediment legislatiu ordinari
+    enunciat: |-
+      En el procediment legislatiu ordinari, de quin termini disposa el Comitè de Conciliació per acordar un text conjunt?
+    opcions:
+      - |-
+        Tres mesos.
+      - |-
+        Un mes.
+      - |-
+        Sis setmanes.
+      - |-
+        Quatre setmanes.
+    correcta: C
+    explicacio: |-
+      El Comitè de Conciliació disposa de **sis setmanes** per acordar un text conjunt, i després el Parlament i el Consell en tenen sis més per adoptar-lo en tercera lectura. Els tres mesos són els de la segona lectura. Els terminis es poden ampliar un mes i dues setmanes, respectivament.
+    referencia: |-
+      Art. 294 TFUE
+    revisio: revisada
+
+  - id: G12-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La Comissió Europea: composició
+    enunciat: |-
+      Quina composició de la Comissió preveu com a regla l'article 17.5 TUE?
+    opcions:
+      - |-
+        Un comissari per estat membre, sense excepcions possibles.
+      - |-
+        Quinze membres, elegits pel Parlament Europeu per cinc anys.
+      - |-
+        La meitat del nombre d'estats, en rotació igualitària.
+      - |-
+        Dos terços dels estats, si el Consell Europeu no ho modifica.
+    correcta: D
+    explicacio: |-
+      L'art. 17.5 TUE preveu un nombre de membres equivalent als **dos terços del nombre d'estats**, llevat que el **Consell Europeu** decideixi per unanimitat modificar-lo. El Consell Europeu ha mantingut el sistema d'**un comissari per estat** (27).
+    referencia: |-
+      Art. 17.5 TUE
+    revisio: revisada
+
+  - id: G12-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      El Consell Europeu: funcionament
+    enunciat: |-
+      Quins membres del Consell Europeu no participen en les votacions quan aquest adopta decisions per votació?
+    opcions:
+      - |-
+        El seu president i el president de la Comissió.
+      - |-
+        Els caps d'estat que no són caps de govern.
+      - |-
+        El cap de govern de l'estat que presideix el Consell.
+      - |-
+        Els caps de govern dels estats de fora de la zona euro.
+    correcta: A
+    explicacio: |-
+      El Consell Europeu es pronuncia normalment per consens. Quan vota, **el seu president i el president de la Comissió no hi participen** (art. 235 TFUE). L'alt representant participa en els treballs, però no n'és membre.
+    referencia: |-
+      Art. 15 TUE; art. 235 TFUE
+    revisio: revisada
+
+  - id: G12-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Qüestió prejudicial
+    enunciat: |-
+      Des de l'octubre de 2024, en quines matèries pot conèixer el Tribunal General de qüestions prejudicials, entre d'altres?
+    opcions:
+      - |-
+        La competència i els ajuts d'estat.
+      - |-
+        L'IVA, els impostos especials i el Codi duaner.
+      - |-
+        La protecció de dades i els drets fonamentals.
+      - |-
+        Les marques i la propietat intel·lectual.
+    correcta: B
+    explicacio: |-
+      Des de l'octubre de 2024 el **Tribunal General** pot conèixer de qüestions prejudicials en determinades matèries específiques, com l'**IVA**, els **impostos especials** i el **Codi duaner**. Fins llavors era una competència exclusiva del Tribunal de Justícia.
+    referencia: |-
+      Art. 256.3 TFUE; Protocol núm. 3
+    revisio: revisada

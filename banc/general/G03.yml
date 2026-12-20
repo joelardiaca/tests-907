@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       Art. 15 Llei 19/2014
     revisio: revisada
+
+  - id: G03-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Pilars de la transparència
+    enunciat: |-
+      En què consisteix la publicitat activa?
+    opcions:
+      - |-
+        En el dret de les persones a sol·licitar i obtenir informació pública.
+      - |-
+        En l'obligació de publicar informació d'ofici, sense sol·licitud prèvia.
+      - |-
+        En la resolució de les reclamacions contra les denegacions d'accés.
+      - |-
+        En la comunicació de les dades als òrgans de control extern.
+    correcta: B
+    explicacio: |-
+      La **publicitat activa** és l'obligació de **publicar informació d'ofici**, sense que calgui una sol·licitud prèvia. El dret de sol·licitar i obtenir informació és el **dret d'accés** (publicitat passiva o reactiva). Tots dos pilars garanteixen el dret a saber.
+    referencia: |-
+      Llei 19/2014, títols II i III
+    revisio: revisada
+
+  - id: G03-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Definicions de l'LTC
+    enunciat: |-
+      Com defineix l'article 2 de l'LTC la transparència?
+    opcions:
+      - |-
+        Com el dret subjectiu de sol·licitar i obtenir informació pública.
+      - |-
+        Com el deure de motivar tots els actes administratius.
+      - |-
+        Com la publicació de les normes en el diari oficial.
+      - |-
+        Com l'acció proactiva de l'Administració de difondre la seva informació.
+    correcta: D
+    explicacio: |-
+      La **transparència** és l'**acció proactiva** de l'Administració de donar a conèixer la informació sobre els seus àmbits d'actuació i obligacions, de manera permanent, actualitzada, comprensible i accessible. El dret subjectiu de sol·licitar i obtenir informació és la definició del **dret d'accés** (art. 2.c).
+    referencia: |-
+      Art. 2 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Marc normatiu de la transparència
+    enunciat: |-
+      Quines excepcions preveu l'article 105.b de la Constitució a l'accés als arxius i registres administratius?
+    opcions:
+      - |-
+        Seguretat i defensa, investigació dels delictes i intimitat de les persones.
+      - |-
+        Secret comercial, propietat intel·lectual i política econòmica de l'Estat.
+      - |-
+        Relacions exteriors, medi ambient i protecció de les dades estadístiques.
+      - |-
+        Funcions de control, interessos econòmics i processos de presa de decisions.
+    correcta: A
+    explicacio: |-
+      L'art. 105.b CE reconeix l'accés als arxius i registres administratius, llevat del que afecti la **seguretat i la defensa de l'Estat**, la **investigació dels delictes** i la **intimitat de les persones**. Els altres supòsits s'assemblen a límits del dret d'accés recollits en la legislació de transparència.
+    referencia: |-
+      Art. 105.b CE
+    revisio: revisada
+
+  - id: G03-024
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estructura de l'LTC
+    enunciat: |-
+      On regula l'LTC la publicitat activa i el dret d'accés a la informació pública?
+    opcions:
+      - |-
+        Tots dos en el títol I, com fa la llei estatal.
+      - |-
+        La publicitat activa en el títol III i el dret d'accés en el títol II.
+      - |-
+        La publicitat activa en el títol II i el dret d'accés en el títol III.
+      - |-
+        La publicitat activa en el títol IV i el dret d'accés en el títol V.
+    correcta: C
+    explicacio: |-
+      L'LTC regula la publicitat activa en el **títol II** (Transparència) i el dret d'accés en el **títol III** (arts. 18 a 44). L'LTE estatal, en canvi, regula tots dos mecanismes dins del títol I. Els títols IV i V de l'LTC tracten els grups d'interès i el bon govern.
+    referencia: |-
+      Llei 19/2014; Llei 19/2013
+    revisio: revisada
+
+  - id: G03-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Àmbit subjectiu de l'LTC
+    enunciat: |-
+      Com aplica el Parlament de Catalunya les obligacions de l'LTC?
+    opcions:
+      - |-
+        No hi està sotmès, perquè la llei només vincula les administracions.
+      - |-
+        Les adapta a la seva autonomia, sense reduir les garanties ciutadanes.
+      - |-
+        Les aplica íntegrament i la GAIP en controla el compliment per llei.
+      - |-
+        Les aplica a través del Portal de la Transparència de la Generalitat.
+    correcta: B
+    explicacio: |-
+      El Parlament **adapta les obligacions de l'LTC a la seva autonomia organitzativa**, sense que això pugui comportar un **nivell inferior de garanties** per a la ciutadania. Disposa d'un **portal propi** i ha atribuït a la GAIP la resolució de les reclamacions d'accés **mitjançant conveni**, no per llei.
+    referencia: |-
+      Art. 3 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Àmbit subjectiu: entitats privades
+    enunciat: |-
+      Quins d'aquests subjectes privats estan obligats per l'article 3.4 de l'LTC a complir obligacions de publicitat activa?
+    opcions:
+      - |-
+        Els partits polítics i les organitzacions sindicals i empresarials.
+      - |-
+        Les empreses amb seu social a Catalunya i més de cinquanta treballadors.
+      - |-
+        Les associacions sense ànim de lucre declarades d'utilitat pública.
+      - |-
+        Les cooperatives que presten serveis als seus socis i sòcies.
+    correcta: A
+    explicacio: |-
+      L'art. 3.4 obliga els **partits polítics** (i les associacions i fundacions vinculades), les **organitzacions sindicals i empresarials** i les entitats privades que perceben subvencions per sobre dels llindars legals (més de 100.000 euros anuals, o almenys el 40% dels ingressos si superen els 5.000 euros).
+    referencia: |-
+      Art. 3.4 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Àmbit subjectiu: aplicació indirecta
+    enunciat: |-
+      Segons l'LTC, quan s'han de facilitar a l'administració responsable les retribucions dels càrrecs directius d'una empresa privada que hi presta serveis?
+    opcions:
+      - |-
+        Sempre que l'empresa tingui un contracte públic vigent amb l'administració.
+      - |-
+        Quan l'empresa tingui més de 250 treballadors a la plantilla.
+      - |-
+        Quan l'import anual dels contractes superi els 100.000 euros.
+      - |-
+        Quan aquestes activitats superin el 25% del seu volum de negoci.
+    correcta: D
+    explicacio: |-
+      En l'aplicació indirecta, les obligacions recauen sobre l'administració responsable, a la qual les entitats han de subministrar informació. Les **retribucions dels càrrecs directius** s'hi han de facilitar quan les activitats per compte de les administracions **superin el 25% del volum de negoci**.
+    referencia: |-
+      Art. 3.1 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Àmbit subjectiu: concepte de càrrec directiu
+    enunciat: |-
+      A l'efecte de l'aplicació indirecta de l'LTC, quina d'aquestes persones té la consideració de càrrec directiu d'una entitat privada?
+    opcions:
+      - |-
+        Qualsevol persona que tingui personal al seu càrrec.
+      - |-
+        Qui forma part de la plantilla amb més de cinc anys d'antiguitat.
+      - |-
+        Qui disposa d'un contracte d'alta direcció.
+      - |-
+        Qui percep una retribució superior a la del president de la Generalitat.
+    correcta: C
+    explicacio: |-
+      És càrrec directiu qui compleix alguna d'aquestes condicions: ser el **màxim responsable directiu o d'administració** de l'entitat, disposar d'un **contracte d'alta direcció** o ocupar un lloc qualificat de directiu pels estatuts o la normativa aplicable.
+    referencia: |-
+      Llei 19/2014 (aplicació indirecta)
+    revisio: revisada
+
+  - id: G03-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Responsables de la transparència
+    enunciat: |-
+      Segons l'article 4 de l'LTC, qui té la consideració d'alt càrrec en l'Administració local a l'efecte de les obligacions de transparència?
+    opcions:
+      - |-
+        Només l'alcalde o alcaldessa i els tinents i les tinentes d'alcalde.
+      - |-
+        Els càrrecs electes i els titulars dels òrgans superiors i directius.
+      - |-
+        Els funcionaris d'habilitació nacional i el personal eventual.
+      - |-
+        Els membres de la junta de govern local, però no els regidors.
+    correcta: B
+    explicacio: |-
+      Els responsables de les obligacions són els alts càrrecs i el personal al servei de les administracions. En l'Administració local són alts càrrecs els **càrrecs electes** i els **titulars dels òrgans superiors i directius**. A la Generalitat, ho són els que determina la legislació d'incompatibilitats dels alts càrrecs.
+    referencia: |-
+      Art. 4 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-030
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Unitats d'informació
+    enunciat: |-
+      Com poden exercir les funcions d'unitat d'informació les entitats del sector públic de la Generalitat?
+    opcions:
+      - |-
+        Amb una unitat pròpia o amb la del departament al qual estan vinculades.
+      - |-
+        Només per mitjà de la secretaria general del departament d'adscripció.
+      - |-
+        Només amb una unitat pròpia amb rang mínim de subdirecció general.
+      - |-
+        Per mitjà de la GAIP, que exerceix aquestes funcions per a tot el sector.
+    correcta: A
+    explicacio: |-
+      A la Generalitat, la funció d'unitat d'informació correspon a les **secretaries generals** dels departaments (amb òrgans de rang mínim de subdirecció general). Les **entitats del sector públic** poden **designar una unitat pròpia** o acordar que les funcions les exerceixi la **unitat del departament** al qual estan vinculades.
+    referencia: |-
+      Decret 8/2021 (unitats d'informació)
+    revisio: revisada
+
+  - id: G03-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Requisits generals de la publicitat activa
+    enunciat: |-
+      Segons l'article 6 de l'LTC, quina dada ha d'acompanyar la informació publicada per garantir-ne l'actualització permanent?
+    opcions:
+      - |-
+        El nom i el càrrec de la persona que l'ha elaborada o revisada.
+      - |-
+        El nombre de consultes que ha rebut des de la seva publicació.
+      - |-
+        La signatura electrònica de l'òrgan que l'ha aprovada.
+      - |-
+        La data de la darrera actualització i la de la següent prevista.
+    correcta: D
+    explicacio: |-
+      L'art. 6 obliga a garantir la constància i l'**actualització permanent** de la informació, **indicant la data de la darrera actualització** i la **següent prevista** o el termini màxim d'actualització. També exigeix informació veraç i objectiva, organitzada de manera accessible i en formats reutilitzables.
+    referencia: |-
+      Art. 6 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Límits a la publicitat activa
+    enunciat: |-
+      Quins límits s'apliquen a la publicitat activa segons l'article 7 de l'LTC?
+    opcions:
+      - |-
+        Només els relatius a la seguretat pública i la defensa.
+      - |-
+        Els mateixos que els del dret d'accés, especialment la protecció de dades.
+      - |-
+        Uns límits propis, més amplis que els del dret d'accés.
+      - |-
+        Els que fixi cada administració en la seva ordenança de transparència.
+    correcta: B
+    explicacio: |-
+      Els límits de la publicitat activa són **els mateixos que els del dret d'accés**, especialment els relatius a la **protecció de dades personals**. Les limitacions han d'estar establertes per una norma amb rang de llei i s'interpreten de manera restrictiva.
+    referencia: |-
+      Art. 7 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-033
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Límits a la publicitat activa
+    enunciat: |-
+      Què exigeix la publicació d'informació que conté dades personals especialment protegides?
+    opcions:
+      - |-
+        El consentiment previ de l'Autoritat Catalana de Protecció de Dades.
+      - |-
+        Una autorització judicial prèvia.
+      - |-
+        La dissociació prèvia de les dades.
+      - |-
+        La publicació en un apartat restringit del portal.
+    correcta: C
+    explicacio: |-
+      La publicació d'informació amb dades personals especialment protegides requereix la seva **dissociació prèvia** (art. 5.3 LTE), de manera que no es puguin identificar les persones ni directament ni indirectament.
+    referencia: |-
+      Art. 5.3 Llei 19/2013
+    revisio: revisada
+
+  - id: G03-034
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Límits a la publicitat activa: garanties del Decret 8/2021
+    enunciat: |-
+      Segons el Decret 8/2021, què s'ha de fer quan l'aplicació d'un límit a la publicitat activa es motiva en un informe?
+    opcions:
+      - |-
+        Publicar l'informe anonimitzat en substitució de la informació omesa.
+      - |-
+        Conservar l'informe a l'expedient sense publicar-lo en cap cas.
+      - |-
+        Trametre l'informe a la GAIP perquè decideixi si s'ha de publicar.
+      - |-
+        Publicar la informació íntegra i, al costat, l'informe del límit.
+    correcta: A
+    explicacio: |-
+      Si l'aplicació d'un límit es motiva en un informe, cal **publicar l'informe anonimitzat** en substitució de la informació omesa. Si l'informe pot revelar informació protegida, n'hi ha prou amb un extracte o resum. Si el límit només afecta una part de la informació, se'n publica un resum, extracte o llista.
+    referencia: |-
+      Decret 8/2021
+    revisio: revisada
+
+  - id: G03-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Portals de transparència
+    enunciat: |-
+      Quina diferència hi ha entre Transparència Gencat i el Portal de la Transparència de Catalunya?
+    opcions:
+      - |-
+        El primer és dels ens locals i el segon, de la Generalitat.
+      - |-
+        El primer és propi de la Generalitat; el segon enllaça tots els obligats.
+      - |-
+        El primer publica la publicitat activa i el segon, les resolucions de la GAIP.
+      - |-
+        Són dos noms del mateix portal, gestionat per la Generalitat.
+    correcta: B
+    explicacio: |-
+      **Transparència Gencat** és el portal propi de l'Administració de la Generalitat. El **Portal de la Transparència de Catalunya** integra, mitjançant enllaços, la informació de tots els subjectes obligats de Catalunya. La Generalitat el gestiona, però cada subjecte és responsable de la informació que hi incorpora.
+    referencia: |-
+      Temari, tema 3 (portals)
+    revisio: revisada
+
+  - id: G03-036
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Informació institucional i organitzativa
+    enunciat: |-
+      Han d'identificar la relació de llocs de treball (RLT) i la plantilla les persones que ocupen cada lloc?
+    opcions:
+      - |-
+        Sí, amb el nom, els cognoms i el DNI parcialment ocultat.
+      - |-
+        Sí, però només en el cas del personal funcionari de carrera.
+      - |-
+        Només si la persona hi ha donat el consentiment exprés.
+      - |-
+        No: s'han de publicar sense identificar-les.
+    correcta: D
+    explicacio: |-
+      L'**RLT i la plantilla no han d'identificar** les persones que ocupen cada lloc. En canvi, sí que s'han de publicar el nom i cognoms dels **responsables dels òrgans**, les seves dades de contacte professional, el nomenament i el perfil professional.
+    referencia: |-
+      Art. 9 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-037
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Informació institucional: activitats formatives
+    enunciat: |-
+      Durant quant de temps s'han de mantenir publicades les llistes de personal admès a activitats formatives relacionades amb la promoció?
+    opcions:
+      - |-
+        Fins a la data d'inici de l'activitat.
+      - |-
+        Durant un any des de la seva publicació.
+      - |-
+        Fins a dos mesos després de la seva finalització.
+      - |-
+        Durant cinc anys, com la resta d'informació.
+    correcta: C
+    explicacio: |-
+      Les llistes de personal admès a activitats formatives no obligatòries relacionades amb la promoció interna, econòmica o professional es publiquen **en la data d'inici** de l'activitat i es mantenen fins a **dos mesos després de la seva finalització**.
+    referencia: |-
+      Art. 9 Llei 19/2014; Decret 8/2021
+    revisio: revisada
+
+  - id: G03-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Informació institucional: agenda i obsequis
+    enunciat: |-
+      Segons l'article 27 del RLTC, de quines persones s'ha de publicar l'agenda oficial relativa als grups d'interès, els obsequis i les invitacions?
+    opcions:
+      - |-
+        Dels alts càrrecs i del personal de rang de subdirecció general o assimilat.
+      - |-
+        Només dels membres del Govern i dels secretaris generals.
+      - |-
+        De tot el personal funcionari que ocupi llocs de comandament intermedi.
+      - |-
+        Dels alts càrrecs i de tot el personal eventual de confiança política.
+    correcta: A
+    explicacio: |-
+      L'art. 27 del RLTC preveu publicar l'agenda oficial relativa als grups d'interès, els obsequis i les invitacions dels **alts càrrecs** i del **personal amb rang de subdirecció general o assimilat**.
+    referencia: |-
+      Art. 27 Decret 8/2021
+    revisio: revisada
+
+  - id: G03-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Informació de rellevància jurídica
+    enunciat: |-
+      Quina informació ha d'incloure el catàleg de procediments administratius que s'ha de publicar segons l'article 10 de l'LTC?
+    opcions:
+      - |-
+        El nom del funcionari que tramita cada expedient en curs.
+      - |-
+        Els electrònics, el sentit del silenci administratiu i els recursos.
+      - |-
+        El nombre de sol·licituds rebudes i resoltes en cada procediment.
+      - |-
+        Les taxes de cada procediment i el seu import actualitzat.
+    correcta: B
+    explicacio: |-
+      L'art. 10 obliga a publicar el **catàleg actualitzat de procediments administratius**, amb indicació dels que es poden tramitar **electrònicament**, el **sentit del silenci administratiu** i els **recursos** que escaiguin.
+    referencia: |-
+      Art. 10 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Informació econòmica: declaracions dels alts càrrecs
+    enunciat: |-
+      Fins quan s'han de mantenir publicades les resolucions dels expedients de declaracions d'activitats, patrimoni i interessos dels alts càrrecs?
+    opcions:
+      - |-
+        Fins al cessament de l'alt càrrec, i després s'han de retirar.
+      - |-
+        Durant cinc anys des de la seva difusió, com a regla general.
+      - |-
+        Durant tota la legislatura en què s'han dictat les resolucions.
+      - |-
+        Durant el càrrec i un mínim de sis mesos després del cessament.
+    correcta: D
+    explicacio: |-
+      Aquestes resolucions es mantenen publicades **durant l'exercici del càrrec i un mínim de sis mesos després del cessament**. Es publiquen de manera individualitzada, però sense dades sobre la localització dels immobles.
+    referencia: |-
+      Art. 11 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Informació patrimonial
+    enunciat: |-
+      A l'efecte de l'article 11.2 de l'LTC, quins béns mobles es consideren de valor especial?
+    opcions:
+      - |-
+        Els que tenen un valor superior a 3.000 euros.
+      - |-
+        Els que igualen o superen el llindar harmonitzat de subministraments.
+      - |-
+        Els declarats béns culturals d'interès nacional.
+      - |-
+        Els que consten a l'inventari amb un valor superior a 50.000 euros.
+    correcta: B
+    explicacio: |-
+      Cal publicar les dades rellevants de l'inventari de béns immobles i de **béns mobles de valor especial**, que són els que tenen un valor **igual o superior al llindar dels contractes de subministrament subjectes a regulació harmonitzada**.
+    referencia: |-
+      Art. 11.2 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-042
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Informació sobre contractació pública
+    enunciat: |-
+      Quina dada d'un adjudicatari persona física s'ha de publicar en la informació sobre contractes subscrits?
+    opcions:
+      - |-
+        El nom, els cognoms i el número del DNI.
+      - |-
+        Només les inicials, per protegir-ne les dades personals.
+      - |-
+        El nom i els cognoms, però no dades excessives com el DNI.
+      - |-
+        El domicili fiscal i el número d'identificació fiscal.
+    correcta: C
+    explicacio: |-
+      Si l'adjudicatari és una persona física, se n'ha de publicar el **nom i cognoms**, però **no altres dades identificatives excessives**, com el DNI. La informació dels contractes subscrits ha de referir-se, com a mínim, als darrers cinc anys.
+    referencia: |-
+      Art. 13 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Informació sobre contractació pública
+    enunciat: |-
+      Quina informació addicional cal publicar en els contractes de gestió de serveis públics i de concessió d'obres públiques?
+    opcions:
+      - |-
+        Els drets i deures dels usuaris i les facultats d'inspecció.
+      - |-
+        El compte de resultats anual de l'empresa concessionària.
+      - |-
+        Les retribucions de tot el personal de l'empresa concessionària.
+      - |-
+        El pla de negoci i el marge de benefici previst del concessionari.
+    correcta: A
+    explicacio: |-
+      En aquests contractes cal publicar, a més, les condicions de qualitat, accés i prestació del servei, els **drets i deures dels usuaris**, les **facultats administratives d'inspecció, control i sanció** i el procediment de queixes i reclamacions.
+    referencia: |-
+      Art. 13 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-044
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Informació sobre convenis
+    enunciat: |-
+      Per mitjà de quin instrument es publiquen els convenis de la Generalitat?
+    opcions:
+      - |-
+        El Registre públic de contractes de Catalunya.
+      - |-
+        La Base de dades nacional de subvencions.
+      - |-
+        El Butlletí Oficial del Parlament de Catalunya.
+      - |-
+        El Registre de convenis de la Generalitat.
+    correcta: D
+    explicacio: |-
+      La publicitat dels convenis es fa mitjançant el **Registre de convenis de la Generalitat**, integrat al Portal de la Transparència, que també inclou els convenis dels ens locals. S'hi publiquen els convenis vigents, les modificacions i la informació sobre el compliment.
+    referencia: |-
+      Art. 14 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Informació sobre encàrrecs de gestió
+    enunciat: |-
+      Amb quina periodicitat s'han de publicar els encàrrecs de gestió segons l'article 44.3 del RLTC?
+    opcions:
+      - |-
+        Mensual.
+      - |-
+        Semestral.
+      - |-
+        Trimestral.
+      - |-
+        Anual.
+    correcta: C
+    explicacio: |-
+      Els encàrrecs de gestió es publiquen amb periodicitat **trimestral**, amb la identificació de les parts, l'objecte, les raons justificatives, el pressupost, el finançament, la durada, les obligacions econòmiques i l'enllaç a la publicació oficial.
+    referencia: |-
+      Art. 44.3 Decret 8/2021
+    revisio: revisada
+
+  - id: G03-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Informació sobre subvencions
+    enunciat: |-
+      Què han d'incloure les bases reguladores de les subvencions que puguin superar els 10.000 euros, quan els beneficiaris són persones jurídiques?
+    opcions:
+      - |-
+        L'obligació de publicar els comptes anuals auditats de l'entitat.
+      - |-
+        L'obligació de comunicar les retribucions dels seus òrgans de direcció.
+      - |-
+        L'obligació d'inscriure's en el Registre de grups d'interès.
+      - |-
+        L'obligació de justificar la subvenció amb un informe d'auditor.
+    correcta: B
+    explicacio: |-
+      Si les subvencions poden superar els **10.000 euros**, les bases han d'obligar els beneficiaris persones jurídiques a **comunicar les retribucions dels seus òrgans de direcció o administració** perquè es facin públiques. Sense concurrència, l'obligació s'inclou en l'acte o conveni. La retribució exclou el reemborsament de despeses i les indemnitzacions per danys (art. 12 RLTC).
+    referencia: |-
+      Art. 15 Llei 19/2014; art. 12 Decret 8/2021
+    revisio: revisada
+
+  - id: G03-047
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Titularitat del dret d'accés
+    enunciat: |-
+      Es pot exercir el dret d'accés a la informació pública en representació d'una persona jurídica?
+    opcions:
+      - |-
+        Sí, si la persona jurídica està legalment constituïda.
+      - |-
+        No, el dret d'accés només es pot exercir a títol individual.
+      - |-
+        Només si la persona jurídica té seu a Catalunya.
+      - |-
+        Només si acredita un interès legítim de l'entitat.
+    correcta: A
+    explicacio: |-
+      Segons l'art. 18 de l'LTC, el dret d'accés es pot exercir **a títol individual o en representació d'una persona jurídica legalment constituïda**, a partir dels 16 anys, sense acreditar interès, sense motivar la sol·licitud i sense invocar cap norma.
+    referencia: |-
+      Art. 18 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-048
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Abast del dret d'accés
+    enunciat: |-
+      Segons l'article 19 de l'LTC, quina informació comprèn el dret d'accés?
+    opcions:
+      - |-
+        La informació en format electrònic, però no en paper.
+      - |-
+        La informació elaborada en els darrers cinc anys.
+      - |-
+        La informació en qualsevol forma o suport.
+      - |-
+        La informació que ja és objecte de publicitat activa.
+    correcta: C
+    explicacio: |-
+      El dret d'accés inclou la informació pública en **qualsevol forma o suport** en què s'hagi elaborat o es conservi. No es limita a la informació subjecta a publicitat activa: comprèn, amb caràcter general, tota la informació pública en poder dels subjectes obligats.
+    referencia: |-
+      Arts. 18 i 19 Llei 19/2014
+    revisio: revisada
+
+  - id: G03-049
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Garanties del dret d'accés
+    enunciat: |-
+      Quina naturalesa té la Comissió de Garantia del Dret d'Accés a la Informació Pública (GAIP)?
+    opcions:
+      - |-
+        És un òrgan consultiu del Govern en matèria de transparència.
+      - |-
+        És una unitat de la secretaria general de cada departament.
+      - |-
+        És una secció especialitzada del Tribunal Superior de Justícia de Catalunya.
+      - |-
+        És un òrgan independent que vetlla per les garanties del dret d'accés.
+    correcta: D
+    explicacio: |-
+      La **GAIP** és l'**òrgan independent** encarregat de vetllar pel compliment i les garanties del dret d'accés a la informació pública. Les seves resolucions són també objecte de publicitat activa.
+    referencia: |-
+      Llei 19/2014 (GAIP)
+    revisio: revisada
+
+  - id: G03-050
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Interpretació del principi de transparència
+    enunciat: |-
+      Com s'han d'interpretar el principi de transparència i les seves limitacions?
+    opcions:
+      - |-
+        La transparència és preferent i els límits requereixen una norma amb rang de llei.
+      - |-
+        Els límits són preferents i es poden establir per ordre del departament.
+      - |-
+        Tots dos tenen el mateix pes i es poden fixar per reglament.
+      - |-
+        La transparència és preferent, però els límits es poden fixar per instrucció.
+    correcta: A
+    explicacio: |-
+      El principi de transparència s'ha d'interpretar i aplicar **de manera preferent**, i les limitacions han d'estar **expressament establertes per una norma amb rang de llei**.
+    referencia: |-
+      Llei 19/2014
+    revisio: revisada

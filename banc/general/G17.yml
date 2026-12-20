@@ -225,3 +225,1003 @@ preguntes:
     explicacio: |-
       L'art. 33 redueix els terminis a la meitat amb dues excepcions expresses, la presentació de sol·licituds i la de recursos.
     revisio: pendent
+
+  - id: G17-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Interessats amb interessos legítims
+    origen: |-
+      test2024: tema 17, pregunta 1
+    enunciat: |-
+      Es tramita l'autorització d'una activitat industrial. Una persona veïna, propietària d'un habitatge proper, hi té un interès legítim. Quina posició té en el procediment?
+    opcions:
+      - |-
+        És interessada en tot cas, com a titular d'un dret afectat.
+      - |-
+        És interessada en tot cas, com a titular d'un interès legítim.
+      - |-
+        És interessada si s'hi persona abans de la resolució definitiva.
+      - |-
+        Ho és qualsevol veí del municipi, perquè hi ha acció pública.
+    correcta: C
+    explicacio: |-
+      Els titulars d'interessos legítims que puguin resultar afectats per la resolució només són interessats si es personen en el procediment mentre no hi hagi resolució definitiva (art. 4.1.c Llei 39/2015). En canvi, els titulars de drets que puguin resultar afectats ho són encara que no l'hagin iniciat.
+    referencia: |-
+      Art. 4 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Manca d'acreditació de la representació
+    origen: |-
+      test2024: tema 17, pregunta 2
+    enunciat: |-
+      Una persona interposa un recurs en nom d'una altra sense acreditar la representació. Quina conseqüència té?
+    opcions:
+      - |-
+        No es té per fet i s'arxiva el recurs sense més tràmits.
+      - |-
+        Es té per fet si s'esmena el defecte en deu dies.
+      - |-
+        Es té per fet, i ja no cal acreditar la representació.
+      - |-
+        La persona representada l'ha de ratificar en tres dies.
+    correcta: B
+    explicacio: |-
+      Per interposar recursos cal acreditar la representació (art. 5.3 Llei 39/2015). La manca o insuficiència d'acreditació no impedeix que es tingui per fet l'acte, sempre que s'aporti o s'esmeni el defecte en deu dies, o en un termini superior si les circumstàncies ho requereixen (art. 5.6).
+    referencia: |-
+      Art. 5 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Accés a l'expedient
+    origen: |-
+      test2024: tema 17, pregunta 3
+    enunciat: |-
+      Quina afirmació sobre el dret de les persones interessades a accedir a l'expedient és correcta?
+    opcions:
+      - |-
+        Avui es regeix només per la legislació de transparència.
+      - |-
+        És absolut, perquè deriva del dret de defensa.
+      - |-
+        També el poden exercir els familiars de l'interessat.
+      - |-
+        Està vinculat al dret de defensa i és subjecte a límits.
+    correcta: D
+    explicacio: |-
+      Les persones interessades tenen dret a conèixer l'estat de tramitació i a accedir a l'expedient i obtenir-ne còpia (art. 53.1.a Llei 39/2015). És un dret vinculat al dret de defensa, però no és absolut: la denegació o limitació de l'accés s'ha de motivar (art. 50 Llei 26/2010).
+    referencia: |-
+      Art. 53 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Parentiu i abstenció
+    origen: |-
+      test2024: tema 17, pregunta 4
+    enunciat: |-
+      Quin d'aquests vincles amb la persona interessada obliga la persona instructora a abstenir-se (art. 23 Llei 40/2015)?
+    opcions:
+      - |-
+        Ser-ne cosina germana.
+      - |-
+        Ser el marit d'una germana del seu pare.
+      - |-
+        Ser cosina germana del seu cònjuge.
+      - |-
+        Haver-la sancionat en un expedient anterior.
+    correcta: A
+    explicacio: |-
+      Són causa d'abstenció el parentiu de consanguinitat dins del quart grau i el d'afinitat dins del segon. Els cosins germans són parents de consanguinitat de quart grau. El marit d'una tia és parent per afinitat de tercer grau, i el cosí del cònjuge, de quart: tots dos queden fora del límit. Haver instruït un expedient anterior no és, per si sol, causa d'abstenció.
+    referencia: |-
+      Art. 23 Llei 40/2015
+    revisio: revisada
+
+  - id: G17-015
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Procediments sancionador i de responsabilitat patrimonial
+    origen: |-
+      test2024: tema 17, pregunta 5
+    enunciat: |-
+      Com s'aplica el procediment comú de la Llei 39/2015 als procediments sancionadors i de responsabilitat patrimonial?
+    opcions:
+      - |-
+        S'hi aplica íntegrament, sense cap especialitat.
+      - |-
+        S'hi aplica, amb les especialitats que preveu la mateixa Llei 39/2015.
+      - |-
+        S'hi aplica, llevat de les especialitats que preveu la Llei 40/2015.
+      - |-
+        Només supletòriament, perquè són procediments especials.
+    correcta: B
+    explicacio: |-
+      La Llei 39/2015 va integrar en el procediment comú les especialitats dels procediments sancionador i de responsabilitat patrimonial, que abans eren procediments especials. Els principis materials d'aquestes potestats es regulen a la Llei 40/2015, però les especialitats de procediment són a la Llei 39/2015.
+    referencia: |-
+      Llei 39/2015
+    revisio: revisada
+
+  - id: G17-016
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Principi antiformalista
+    origen: |-
+      test2024: tema 17, pregunta 6
+    enunciat: |-
+      L'obligació de requerir l'interessat perquè esmeni una sol·licitud defectuosa o incompleta és una manifestació de quin principi?
+    opcions:
+      - |-
+        De l'antiformalisme.
+      - |-
+        De l'oficialitat.
+      - |-
+        De la contradicció.
+      - |-
+        De la transparència.
+    correcta: A
+    explicacio: |-
+      L'antiformalisme exigeix interpretar els requisits formals de la manera més favorable a la resolució del fons. Per això, si la sol·licitud no reuneix els requisits, es requereix l'interessat perquè l'esmeni en deu dies, amb l'advertiment que, si no ho fa, se'l tindrà per desistit (art. 68 Llei 39/2015).
+    referencia: |-
+      Art. 68 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Denúncia amb petició d'iniciació
+    origen: |-
+      test2024: tema 17, pregunta 7
+    enunciat: |-
+      Un particular presenta una denúncia i hi demana expressament que s'iniciï un procediment. Quin deure té l'òrgan competent?
+    opcions:
+      - |-
+        Tenir-lo per interessat en el procediment que s'iniciï.
+      - |-
+        Iniciar el procediment, perquè el particular ho ha demanat.
+      - |-
+        Cap, perquè la denúncia no genera cap deure.
+      - |-
+        Comunicar-li si s'inicia o no el procediment.
+    correcta: D
+    explicacio: |-
+      La denúncia és una de les formes d'iniciació d'ofici i no confereix per si sola la condició d'interessat. Si anava acompanyada d'una sol·licitud d'iniciació, s'ha de comunicar al denunciant si s'inicia o no el procediment (art. 62.3 Llei 39/2015).
+    referencia: |-
+      Arts. 58 i 62 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Comunicació posterior a l'inici de l'activitat
+    origen: |-
+      test2024: tema 17, pregunta 8
+    enunciat: |-
+      Es pot presentar una comunicació després d'haver iniciat l'activitat comunicada?
+    opcions:
+      - |-
+        No: l'activitat només es pot iniciar des de la presentació.
+      - |-
+        Sí, quan la legislació corresponent ho preveu expressament.
+      - |-
+        Sí, sempre que es presenti dins del mes següent a l'inici.
+      - |-
+        Només si l'Administració hi ha donat conformitat prèvia.
+    correcta: B
+    explicacio: |-
+      Les declaracions responsables i les comunicacions permeten iniciar l'activitat des del dia de la presentació, sens perjudici de les facultats de comprovació. Tanmateix, la comunicació es pot presentar dins d'un termini posterior a l'inici de l'activitat quan la legislació corresponent ho prevegi expressament (art. 69.3 Llei 39/2015).
+    referencia: |-
+      Art. 69.3 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Informe preceptiu no emès en termini
+    origen: |-
+      test2024: tema 17, pregunta 9
+    enunciat: |-
+      Un informe preceptiu no s'emet en el termini fixat. Què pot fer l'òrgan que tramita el procediment?
+    opcions:
+      - |-
+        Suspendre el termini per resoldre, com a màxim tres mesos.
+      - |-
+        Entendre que l'informe s'ha emès en sentit favorable.
+      - |-
+        Declarar la caducitat del procediment per aquesta causa.
+      - |-
+        Resoldre, perquè el silenci de l'òrgan el fa facultatiu.
+    correcta: A
+    explicacio: |-
+      Si un informe no s'emet en termini, es poden prosseguir les actuacions, sens perjudici de la responsabilitat de qui no l'ha emès; però si és preceptiu, es pot suspendre el termini màxim per resoldre, durant un màxim de tres mesos (arts. 22.1.d i 80.3 Llei 39/2015). Els informes són, llevat de disposició expressa, facultatius i no vinculants.
+    referencia: |-
+      Arts. 22.1.d i 80.3 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-020
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Durada màxima dels terminis per hores
+    origen: |-
+      test2024: tema 17, pregunta 10
+    enunciat: |-
+      Quina durada màxima pot tenir un termini fixat per hores (art. 30.1 Llei 39/2015)?
+    opcions:
+      - |-
+        Quaranta-vuit hores.
+      - |-
+        Setanta-dues hores.
+      - |-
+        Vint-i-quatre hores; si no, s'expressa en dies.
+      - |-
+        Cap: la norma pot fixar les hores que vulgui.
+    correcta: C
+    explicacio: |-
+      Els terminis per hores es compten d'hora en hora i de minut en minut des de la notificació o publicació, totes les hores d'un dia hàbil són hàbils, i no poden tenir una durada superior a vint-i-quatre hores; si no, s'han d'expressar en dies (art. 30.1 Llei 39/2015).
+    referencia: |-
+      Art. 30.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-021
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Actes d'instrucció amb intervenció dels interessats
+    origen: |-
+      test2024: tema 17bis, pregunta 1
+    enunciat: |-
+      Com s'han de practicar els actes d'instrucció que requereixen la intervenció dels interessats (art. 75.2 Llei 39/2015)?
+    opcions:
+      - |-
+        En la forma que fixi l'instructor, sense atendre les circumstàncies dels interessats.
+      - |-
+        Sempre presencialment a la seu de l'òrgan instructor, en horari d'oficina.
+      - |-
+        En la forma més convenient per a ells i compatible amb les seves obligacions laborals.
+      - |-
+        Només per mitjans electrònics, perquè la instrucció és sempre electrònica.
+    correcta: C
+    explicacio: |-
+      Els actes d'instrucció que requereixen la intervenció dels interessats s'han de practicar en la forma que resulti més convenient per a ells i sigui compatible, en la mesura que es pugui, amb les seves obligacions laborals o professionals (art. 75.2 Llei 39/2015).
+    referencia: |-
+      Art. 75.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-022
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Objecte de la prova
+    origen: |-
+      test2024: tema 17bis, pregunta 2
+    enunciat: |-
+      Què és objecte de prova en el procediment administratiu?
+    opcions:
+      - |-
+        L'existència o inexistència dels fets rellevants.
+      - |-
+        La determinació de la normativa aplicable.
+      - |-
+        La interpretació que cal donar a la norma.
+      - |-
+        Els fets i també els drets que s'hi invoquen.
+    correcta: A
+    explicacio: |-
+      La prova serveix per acreditar l'existència o inexistència dels fets rellevants per a la decisió, que es poden acreditar per qualsevol mitjà admissible en dret (art. 77 Llei 39/2015). La determinació i la interpretació de les normes aplicables no són objecte de prova, sinó de la funció de l'òrgan que resol.
+    referencia: |-
+      Art. 77 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-023
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Valor probatori de les actes d'inspecció
+    origen: |-
+      test2024: tema 17bis, pregunta 3
+    enunciat: |-
+      Quin valor tenen els documents formalitzats per funcionaris amb la condició d'autoritat, com les actes d'inspecció?
+    opcions:
+      - |-
+        Fan prova plena dels fets i no admeten prova en contra.
+      - |-
+        Fan prova dels fets que hi consten, llevat de prova en contra.
+      - |-
+        No tenen cap valor probatori especial en el procediment.
+      - |-
+        Només fan prova si l'interessat els signa de conformitat.
+    correcta: B
+    explicacio: |-
+      Els documents formalitzats pels funcionaris que tenen reconeguda la condició d'autoritat, en què es recullen els fets que han constatat amb els requisits legals, fan prova d'aquests fets llevat que s'acrediti el contrari (art. 77.5 Llei 39/2015). És una presumpció iuris tantum, compatible amb la presumpció d'innocència.
+    referencia: |-
+      Art. 77.5 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-024
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Actuacions prèvies
+    origen: |-
+      test2024: tema 17bis, pregunta 4
+    enunciat: |-
+      Quina finalitat té el període d'informació o actuacions prèvies (art. 55 Llei 39/2015)?
+    opcions:
+      - |-
+        Substituir la fase d'instrucció del procediment.
+      - |-
+        Donar audiència als interessats abans de la proposta.
+      - |-
+        Adoptar mesures provisionals amb caràcter definitiu.
+      - |-
+        Conèixer el cas i la conveniència d'iniciar el procediment.
+    correcta: D
+    explicacio: |-
+      Abans d'iniciar el procediment, l'òrgan competent pot obrir un període d'informació o actuacions prèvies per conèixer les circumstàncies del cas concret i la conveniència o no d'iniciar-lo. En els procediments sancionadors serveixen per determinar els fets, les persones responsables i les circumstàncies rellevants.
+    referencia: |-
+      Art. 55 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-025
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Termini general dels informes
+    origen: |-
+      test2024: tema 17bis, pregunta 5
+    enunciat: |-
+      Quin és el termini general per emetre els informes, si la norma o les característiques del cas no en requereixen un altre?
+    opcions:
+      - |-
+        Quinze dies.
+      - |-
+        Trenta dies.
+      - |-
+        Deu dies.
+      - |-
+        Un mes.
+    correcta: C
+    explicacio: |-
+      Els informes s'han d'emetre en el termini de deu dies, llevat que una disposició o el compliment de la resta dels terminis del procediment permeti o exigeixi un altre termini més gran o més petit (art. 80.2 Llei 39/2015).
+    referencia: |-
+      Art. 80.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-026
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Tràmit d'audiència
+    origen: |-
+      test2024: tema 17bis, pregunta 6
+    enunciat: |-
+      En quin moment i durant quant de temps es dona el tràmit d'audiència als interessats?
+    opcions:
+      - |-
+        En qualsevol moment, a petició de l'interessat, durant deu dies.
+      - |-
+        Un cop instruït i abans de la proposta, de deu a quinze dies.
+      - |-
+        Després de la proposta de resolució, durant un mes.
+      - |-
+        En començar la instrucció, durant un mínim de vint dies.
+    correcta: B
+    explicacio: |-
+      Un cop instruït el procediment i immediatament abans de redactar la proposta de resolució, es posa de manifest l'expedient als interessats perquè en un termini de deu a quinze dies puguin al·legar i presentar documents (art. 82 Llei 39/2015). El termini mínim de vint dies és el de la informació pública.
+    referencia: |-
+      Art. 82 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-027
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Límits de la terminació convencional
+    origen: |-
+      test2024: tema 17bis, pregunta 7
+    enunciat: |-
+      Quina d'aquestes circumstàncies no impedeix posar fi a un procediment per acord o terminació convencional?
+    opcions:
+      - |-
+        Que l'acord sigui contrari a l'ordenament jurídic.
+      - |-
+        Que versi sobre matèries no susceptibles de transacció.
+      - |-
+        Que no tingui per objecte satisfer l'interès públic.
+      - |-
+        Que generi obligacions per a l'Administració.
+    correcta: D
+    explicacio: |-
+      Els acords, pactes, convenis o contractes no poden ser contraris a l'ordenament jurídic ni versar sobre matèries no susceptibles de transacció, i han de tenir per objecte satisfer l'interès públic (art. 86 Llei 39/2015). Que generin obligacions per a l'Administració és normal en un acord i no n'impedeix la celebració.
+    referencia: |-
+      Art. 86 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-028
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Desistiment i renúncia
+    origen: |-
+      test2024: tema 17bis, pregunta 8
+    enunciat: |-
+      Quina diferència hi ha entre el desistiment i la renúncia?
+    opcions:
+      - |-
+        El desistiment abandona la sol·licitud; la renúncia, el dret.
+      - |-
+        El desistiment abandona el dret; la renúncia, la sol·licitud.
+      - |-
+        Tots dos impedeixen tornar a presentar la mateixa sol·licitud.
+      - |-
+        Només la renúncia afecta la resta d'interessats del procediment.
+    correcta: A
+    explicacio: |-
+      El desistiment és l'abandonament de la sol·licitud i només produeix efectes en aquell procediment: es pot tornar a sol·licitar. La renúncia és l'abandonament del dret mateix, si no està prohibida per l'ordenament. Si hi ha diversos interessats, tots dos només afecten els qui els han formulat (arts. 93 i 94 Llei 39/2015).
+    referencia: |-
+      Arts. 93 i 94 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-029
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Caducitat i prescripció
+    origen: |-
+      test2024: tema 17bis, pregunta 9
+    enunciat: |-
+      Un procediment sancionador caduca perquè venç el termini màxim sense resolució notificada. Ha interromput la prescripció de la infracció?
+    opcions:
+      - |-
+        Sí, des de la notificació de l'acord d'iniciació.
+      - |-
+        Sí, però només durant el termini màxim de resolució.
+      - |-
+        No: els procediments caducats no interrompen la prescripció.
+      - |-
+        No, perquè la caducitat produeix per si sola la prescripció.
+    correcta: C
+    explicacio: |-
+      En els procediments sancionadors, el venciment del termini màxim sense resolució notificada produeix la caducitat, i la resolució declara l'arxivament de les actuacions. La caducitat no produeix per si sola la prescripció de les accions, però els procediments caducats no interrompen el termini de prescripció (art. 95.3 Llei 39/2015).
+    referencia: |-
+      Arts. 25 i 95.3 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-030
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Inexactitud essencial en una declaració responsable
+    origen: |-
+      test2024: tema 17bis, pregunta 10
+    enunciat: |-
+      Des de quan impedeix continuar l'activitat una inexactitud, falsedat o omissió de caràcter essencial en una declaració responsable?
+    opcions:
+      - |-
+        Des que la resolució que la declara esdevé ferma.
+      - |-
+        Només a partir de la imposició d'una sanció.
+      - |-
+        Mai: preval el dret a exercir l'activitat declarada.
+      - |-
+        Des que es té constància dels fets.
+    correcta: D
+    explicacio: |-
+      La inexactitud, falsedat o omissió de caràcter essencial en una declaració responsable o una comunicació, o la seva no-presentació, determinen la impossibilitat de continuar l'exercici del dret o activitat des que es tingui constància dels fets, sens perjudici de les responsabilitats penals, civils o administratives que corresponguin (art. 69.4 Llei 39/2015).
+    referencia: |-
+      Art. 69.4 Llei 39/2015
+    revisio: revisada
+
+  - id: G17-031
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Capacitat d'obrar
+    enunciat: |-
+      Tenen capacitat d'obrar davant les administracions públiques els menors d'edat?
+    opcions:
+      - |-
+        Sí, per als drets que l'ordenament els permeti exercir sense assistència.
+      - |-
+        No, perquè sempre han d'actuar per mitjà de qui exerceixi la pàtria potestat.
+      - |-
+        Només quan estan emancipats o han complert setze anys i ho acrediten.
+      - |-
+        Només en els procediments que les administracions hagin iniciat d'ofici.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 3.b) Llei 39/2015**, els **menors d'edat** tenen capacitat d'obrar per exercir i defensar els drets i interessos l'actuació dels quals permeti l'ordenament jurídic **sense l'assistència** de qui exerceixi la pàtria potestat, la tutela o la curatela. No cal, doncs, que actuïn sempre per mitjà del representant legal, i la capacitat no depèn de l'emancipació, d'una edat fixa ni de la manera d'iniciar el procediment.
+    referencia: |-
+      Art. 3 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-032
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte i funcions del procediment
+    enunciat: |-
+      Quina doble funció es reconeix al procediment administratiu?
+    opcions:
+      - |-
+        Una funció de control polític i una altra de publicitat de l'activitat administrativa.
+      - |-
+        Una funció de garantia per als interessats i una altra d'eficàcia i encert de la decisió.
+      - |-
+        Una funció de jerarquia entre òrgans i una altra de coordinació entre administracions.
+      - |-
+        Una funció de recaptació de taxes i una altra de registre dels documents presentats.
+    correcta: B
+    explicacio: |-
+      El procediment és la successió ordenada de tràmits que serveix per preparar, adoptar i, si escau, executar una decisió administrativa. Té una funció de **garantia**, perquè els interessats hi participen i s'hi defensen abans de la decisió, i una funció d'**eficàcia**, perquè incorpora els fets, les proves i els informes necessaris per encertar-la. El control polític, la jerarquia, la coordinació o el registre no en són les funcions definidores.
+    referencia: |-
+      Llei 39/2015 (exposició de motius); doctrina.
+    revisio: revisada
+
+  - id: G17-033
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Còmput de terminis per dies
+    enunciat: |-
+      Si una norma fixa un termini en dies sense indicar-ne la naturalesa, com s'ha de computar?
+    opcions:
+      - |-
+        Com a dies naturals, comptant-hi els dissabtes, els diumenges i els festius.
+      - |-
+        Com a dies hàbils, excloent-ne només els diumenges i els festius declarats.
+      - |-
+        Com a dies hàbils, excloent-ne els dissabtes, els diumenges i els festius.
+      - |-
+        Com a dies naturals, llevat que l'últim dia del termini sigui un diumenge.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 30.2 Llei 39/2015**, quan els terminis s'assenyalen per dies i no s'expressa el contrari, s'entén que són **hàbils**, i se n'exclouen els **dissabtes**, els diumenges i els festius. Si una llei fixa dies naturals, s'ha de fer constar a les notificacions. Excloure només els diumenges i els festius corresponia al règim anterior de la Llei 30/1992, en què el dissabte era hàbil.
+    referencia: |-
+      Art. 30.2 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-034
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Informació pública
+    enunciat: |-
+      Quina condició adquireix qui compareix en un tràmit d'informació pública?
+    opcions:
+      - |-
+        La d'interessat en el procediment, amb tots els drets que això comporta.
+      - |-
+        La de part necessària, de manera que se li ha de donar tràmit d'audiència.
+      - |-
+        La d'interessat només si les seves al·legacions s'estimen en la resolució.
+      - |-
+        No adquireix la condició d'interessat, però té dret a una resposta raonada.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 83.3 Llei 39/2015**, la compareixença en el tràmit d'**informació pública** **no atorga per si mateixa la condició d'interessat**. Tanmateix, qui hi presenta al·legacions té dret a obtenir de l'Administració una **resposta raonada**, que pot ser comuna per a totes les al·legacions que plantegin qüestions substancialment iguals. L'anunci es publica al diari oficial per un termini no inferior a vint dies.
+    referencia: |-
+      Art. 83 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-035
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Formes de terminació
+    enunciat: |-
+      A més de la resolució, el desistiment, la renúncia i la caducitat, quina altra causa pot posar fi al procediment administratiu?
+    opcions:
+      - |-
+        La impossibilitat material de continuar-lo per causes sobrevingudes.
+      - |-
+        El canvi de titular de l'òrgan competent per resoldre el procediment.
+      - |-
+        La presentació d'una queixa davant el Síndic de Greuges pel retard.
+      - |-
+        L'expiració del període de prova sense que s'hagi practicat cap prova.
+    correcta: A
+    explicacio: |-
+      L'**art. 84 Llei 39/2015** enumera com a formes de terminació la resolució, el desistiment, la renúncia al dret i la declaració de caducitat, i hi afegeix la **impossibilitat material de continuar** el procediment per **causes sobrevingudes**, que s'ha de declarar en una resolució motivada. El canvi de titular de l'òrgan, una queixa al Síndic o la manca de prova no posen fi al procediment.
+    referencia: |-
+      Art. 84 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-036
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Obligació de resoldre
+    enunciat: |-
+      Pot l'òrgan competent abstenir-se de resoldre un procediment al·legant que els preceptes legals aplicables són obscurs o insuficients?
+    opcions:
+      - |-
+        Sí, si ho motiva i remet l'expedient a l'òrgan que ha d'aprovar la norma.
+      - |-
+        No, perquè no es pot abstenir de resoldre per silenci o obscuritat legal.
+      - |-
+        Sí, però només en els procediments iniciats a sol·licitud de l'interessat.
+      - |-
+        Sí, sempre que en doni compte a l'interessat dins el termini de resoldre.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 88.5 Llei 39/2015**, l'Administració no es pot abstenir en cap cas de resoldre al·legant el **silenci, l'obscuritat o la insuficiència dels preceptes legals** aplicables al cas. Sí que pot inadmetre les sol·licituds de reconeixement de drets no previstos per l'ordenament o manifestament mancades de fonament. És una concreció de l'obligació de dictar resolució expressa (art. 21).
+    referencia: |-
+      Arts. 21 i 88.5 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-037
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Prohibició de la reformatio in peius
+    enunciat: |-
+      En un procediment iniciat a sol·licitud de l'interessat, què prohibeix el principi de la *reformatio in peius*?
+    opcions:
+      - |-
+        Que la resolució estimi pretensions que l'interessat no ha formulat expressament.
+      - |-
+        Que l'Administració modifiqui la resolució un cop notificada a l'interessat.
+      - |-
+        Que la resolució agreugi la situació inicial de la persona que ha fet la sol·licitud.
+      - |-
+        Que l'òrgan instructor obri un període de prova que l'interessat no ha demanat.
+    correcta: C
+    explicacio: |-
+      La prohibició de la *reformatio in peius* (**art. 88.2 Llei 39/2015**) impedeix que, en els procediments a sol·licitud, la resolució **agreugi la situació inicial** de l'interessat, sens perjudici que l'Administració pugui iniciar d'ofici un nou procediment. La resolució també ha de ser congruent amb les peticions, però aquest és un altre requisit; la revisió dels actes notificats i el període de prova es regeixen per regles pròpies.
+    referencia: |-
+      Art. 88.2 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-038
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Drets en el procediment sancionador
+    enunciat: |-
+      Quin dret específic té la persona presumptament responsable en un procediment sancionador?
+    opcions:
+      - |-
+        El dret a triar l'òrgan instructor entre els funcionaris del departament.
+      - |-
+        El dret a no ser sancionada si paga la multa abans de la resolució final.
+      - |-
+        El dret a una audiència oral i pública davant l'òrgan que ha de resoldre.
+      - |-
+        El dret a la presumpció de no-existència de responsabilitat administrativa.
+    correcta: D
+    explicacio: |-
+      L'**art. 53.2 Llei 39/2015** afegeix als drets generals dels interessats, en els procediments sancionadors, el dret a ser notificat dels fets imputats, de les infraccions i les sancions possibles i de la identitat de l'instructor i de l'òrgan competent, i el dret a la **presumpció de no-existència de responsabilitat** administrativa mentre no es demostri el contrari. L'instructor no es tria, el pagament voluntari redueix la sanció però no l'evita, i no hi ha cap audiència oral i pública.
+    referencia: |-
+      Art. 53.2 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-039
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Iniciació del procediment sancionador
+    enunciat: |-
+      Com s'inicia el procediment sancionador?
+    opcions:
+      - |-
+        Sempre d'ofici, per acord de l'òrgan competent.
+      - |-
+        A sol·licitud de la persona perjudicada pels fets.
+      - |-
+        Per denúncia, que dona al denunciant la condició d'interessat.
+      - |-
+        D'ofici o a sol·licitud, segons el que triï el denunciant.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 63.1 Llei 39/2015**, els procediments de naturalesa sancionadora s'inicien **sempre d'ofici** per acord de l'òrgan competent, ja sigui per iniciativa pròpia, per ordre superior, per petició raonada d'altres òrgans o per **denúncia**. La denúncia no confereix per si sola la condició d'interessat (art. 62.5), i el perjudicat no pot iniciar el procediment amb una sol·licitud.
+    referencia: |-
+      Arts. 58, 62 i 63 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-040
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Acumulació de procediments
+    enunciat: |-
+      Quina d'aquestes afirmacions sobre l'acumulació de procediments (art. 57 Llei 39/2015) és correcta?
+    opcions:
+      - |-
+        Requereix el consentiment exprés de tots els interessats dels procediments acumulats.
+      - |-
+        Exigeix identitat substancial o íntima connexió, i contra l'acord no hi ha recurs.
+      - |-
+        Es pot acordar entre procediments que hagin de resoldre òrgans d'administracions diferents.
+      - |-
+        Contra l'acord d'acumulació es pot interposar recurs d'alçada en el termini d'un mes.
+    correcta: B
+    explicacio: |-
+      L'òrgan que inicia o tramita un procediment pot acordar-ne l'**acumulació** amb altres amb què tingui **identitat substancial o íntima connexió**, sempre que sigui el mateix òrgan qui els hagi de tramitar i resoldre. **Contra l'acord d'acumulació no es pot interposar cap recurs** (art. 57 Llei 39/2015). No cal el consentiment dels interessats, i no es poden acumular procediments que hagin de resoldre òrgans diferents.
+    referencia: |-
+      Art. 57 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-041
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ampliació de terminis
+    enunciat: |-
+      Amb quins límits pot l'Administració ampliar els terminis establerts per a un procediment (art. 32 Llei 39/2015)?
+    opcions:
+      - |-
+        Fins al doble del termini, en qualsevol moment i amb recurs d'alçada contra l'acord.
+      - |-
+        Fins a la meitat, però només a petició dels interessats i amb recurs contra l'acord.
+      - |-
+        Fins a la meitat, abans que vencin, sense perjudicar tercers i sense recurs contra l'acord.
+      - |-
+        Fins a un mes addicional, un cop vençut el termini, si ho justifica una causa tècnica.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 32 Llei 39/2015**, l'Administració, d'ofici o a petició dels interessats, pot concedir una ampliació dels terminis que **no excedeixi la meitat** si les circumstàncies ho aconsellen i no es perjudiquen drets de tercers. L'acord s'ha d'adoptar **abans del venciment** i no es pot ampliar un termini ja vençut. **Contra l'acord no hi ha recurs**, sens perjudici del que es pugui al·legar contra la resolució final. Les incidències tècniques permeten ampliar terminis no vençuts, publicant-ho a la seu electrònica.
+    referencia: |-
+      Art. 32 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-042
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dies hàbils i inhàbils en llocs diferents
+    enunciat: |-
+      L'últim dia d'un termini és festiu local al municipi on resideix la persona interessada, però és hàbil a la localitat on té la seu l'òrgan administratiu. Com es tracta aquest dia?
+    opcions:
+      - |-
+        Com a hàbil, perquè preval el calendari de la seu de l'òrgan administratiu.
+      - |-
+        Com a hàbil, perquè la persona pot presentar l'escrit pel registre electrònic.
+      - |-
+        Com a inhàbil només si la persona acredita que no ha pogut presentar l'escrit.
+      - |-
+        Com a inhàbil, perquè ho és en un dels dos llocs, i el termini es prorroga.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 30.6 Llei 39/2015**, quan un dia és **hàbil al municipi o la comunitat autònoma de residència** de la persona interessada i **inhàbil a la seu de l'òrgan** administratiu, **o a la inversa**, es considera **inhàbil** en tot cas. Com que és l'últim dia del termini, aquest es prorroga al primer dia hàbil següent (art. 30.5). No preval el calendari de l'òrgan, no cal acreditar cap impossibilitat i la disponibilitat del registre electrònic no altera aquesta regla.
+    referencia: |-
+      Art. 30.5 i 30.6 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Registre electrònic d'apoderaments
+    enunciat: |-
+      Quina vigència màxima tenen els poders inscrits en el registre electrònic d'apoderaments (art. 6 Llei 39/2015)?
+    opcions:
+      - |-
+        Cinc anys des de la inscripció, amb possibilitat de revocar-los o prorrogar-los.
+      - |-
+        Dos anys des de la inscripció, amb possibilitat de revocar-los o prorrogar-los.
+      - |-
+        Deu anys des de la inscripció, llevat que es tracti d'un poder per a tràmits concrets.
+      - |-
+        Tenen vigència indefinida fins que el poderdant els revoqui expressament al registre.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 6.6 Llei 39/2015**, els poders inscrits en el registre electrònic d'apoderaments tenen una **vigència màxima de cinc anys** a comptar de la data d'inscripció. Abans que s'acabi, el poderdant en pot revocar o prorrogar la vigència, i la pròrroga també té una durada màxima de cinc anys. Els poders poden ser generals, per actuar davant una administració o un organisme concret, o per a tràmits determinats.
+    referencia: |-
+      Art. 6 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Esmena de la sol·licitud
+    enunciat: |-
+      El termini de deu dies per esmenar una sol·licitud es pot ampliar fins a cinc dies més quan l'aportació dels documents presenti dificultats especials. En quins procediments no és possible aquesta ampliació?
+    opcions:
+      - |-
+        En els iniciats per persones obligades a relacionar-se electrònicament.
+      - |-
+        En els procediments selectius o de concurrència competitiva.
+      - |-
+        En els procediments en què el silenci té sentit desestimatori.
+      - |-
+        En els procediments de responsabilitat patrimonial.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 68.2 Llei 39/2015**, el termini de deu dies es pot ampliar prudencialment **fins a cinc dies**, a petició de l'interessat o a iniciativa de l'òrgan, quan l'aportació dels documents requerits presenti dificultats especials, **excepte en els procediments selectius o de concurrència competitiva**, en què l'ampliació trencaria la igualtat entre els participants. Als obligats a relacionar-se electrònicament que presenten en paper se'ls requereix que esmenin per via electrònica, però això no exclou l'ampliació.
+    referencia: |-
+      Art. 68 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mesures provisionals prèvies
+    enunciat: |-
+      En un cas d'urgència inajornable, l'òrgan competent adopta mesures provisionals abans d'iniciar el procediment. Què passa si no n'acorda la iniciació dins el termini legal?
+    opcions:
+      - |-
+        Les mesures es converteixen en definitives si l'interessat no les recorre.
+      - |-
+        Les mesures es mantenen fins que l'òrgan dicti la resolució del procediment.
+      - |-
+        Les mesures queden sense efecte si no s'inicia el procediment en quinze dies.
+      - |-
+        Les mesures queden sense efecte si no s'inicia el procediment en un mes.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 56.2 Llei 39/2015**, abans d'iniciar el procediment, l'òrgan competent pot adoptar, d'ofici o a instància de part, en casos d'**urgència inajornable**, les mesures provisionals necessàries per protegir provisionalment els interessos implicats. S'han de **confirmar, modificar o aixecar en l'acord d'iniciació**, que s'ha d'adoptar dins dels **quinze dies** següents; si no s'inicia en aquest termini o l'acord no s'hi pronuncia expressament, les mesures **queden sense efecte**.
+    referencia: |-
+      Art. 56 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Recusació
+    enunciat: |-
+      Un interessat recusa el funcionari instructor i aquest nega que hi concorri la causa al·legada. Com es resol l'incident?
+    opcions:
+      - |-
+        L'òrgan instructor mateix resol en cinc dies, i la decisió és recurrible en alçada.
+      - |-
+        El superior jeràrquic resol en deu dies, i la decisió és recurrible en reposició.
+      - |-
+        El superior jeràrquic resol en tres dies, i la decisió és recurrible en alçada.
+      - |-
+        El superior jeràrquic resol en tres dies, i contra la decisió no hi ha recurs.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 24 Llei 40/2015**, la recusació es planteja per escrit expressant-ne la causa. L'endemà, el recusat manifesta al seu superior immediat si hi concorre o no. Si ho nega, el **superior resol en tres dies**, amb els informes i les comprovacions que consideri oportuns. **Contra aquesta resolució no es pot interposar recurs**, sens perjudici d'al·legar la recusació en el recurs contra l'acte que posi fi al procediment. A més, la recusació és l'única qüestió incidental que suspèn la tramitació (art. 74 Llei 39/2015).
+    referencia: |-
+      Art. 24 Llei 40/2015; art. 74 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Actuacions complementàries
+    enunciat: |-
+      Abans de resoldre, l'òrgan competent acorda actuacions complementàries indispensables. Quins terminis s'hi apliquen (art. 87 Llei 39/2015)?
+    opcions:
+      - |-
+        Es fan en quinze dies com a màxim, i els interessats poden al·legar en set dies.
+      - |-
+        Es fan en deu dies com a màxim, i els interessats poden al·legar en quinze dies.
+      - |-
+        Es fan en un mes com a màxim, i els interessats poden al·legar en deu dies.
+      - |-
+        Es fan en quinze dies com a màxim, i els interessats poden al·legar en deu dies.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 87 Llei 39/2015**, abans de dictar resolució l'òrgan competent pot decidir, per acord motivat, fer les **actuacions complementàries** indispensables per resoldre. No tenen aquesta consideració els informes que precedeixen immediatament la resolució final. S'han de fer en un termini **no superior a quinze dies**; l'acord es notifica als interessats, que poden formular al·legacions en **set dies** un cop acabades, i el termini per resoldre **se suspèn** fins que es fan.
+    referencia: |-
+      Art. 87 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Còmput de terminis per mesos
+    enunciat: |-
+      Un acte es notifica el 31 de gener d'un any que no és de traspàs i dona un termini d'un mes per recórrer. Quin és, en principi, l'últim dia del termini?
+    opcions:
+      - |-
+        El 2 de març, perquè es compten trenta dies naturals des de l'endemà.
+      - |-
+        El 28 de febrer, perquè és l'últim dia del mes de venciment.
+      - |-
+        L'1 de març, perquè el febrer no té dia equivalent al 31.
+      - |-
+        El 3 de març, perquè cal afegir-hi els dies que falten al febrer.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 30.4 Llei 39/2015**, els terminis fixats en mesos es compten a partir de l'endemà de la notificació i acaben el **mateix dia** en què es va produir la notificació en el mes de venciment. **Si en el mes de venciment no hi ha dia equivalent** a l'inicial, el termini acaba l'**últim dia del mes**. Per tant, notificat el 31 de gener, el termini d'un mes acaba el 28 de febrer (el 29 en anys de traspàs). Si aquest dia fos inhàbil, es prorrogaria al primer dia hàbil següent (art. 30.5).
+    referencia: |-
+      Art. 30.4 i 30.5 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tramitació simplificada
+    enunciat: |-
+      L'Administració acorda d'ofici la tramitació simplificada d'un procediment per la seva falta de complexitat, i un dels interessats s'hi oposa expressament. Què ha de fer l'òrgan?
+    opcions:
+      - |-
+        Pot mantenir la simplificada si motiva que hi ha raons d'interès públic.
+      - |-
+        Ha de mantenir-la, però li ha de donar audiència abans de resoldre.
+      - |-
+        Ha de continuar el procediment per la tramitació ordinària.
+      - |-
+        Ha de mantenir-la si la resta d'interessats no s'hi oposen.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 96.2 Llei 39/2015**, quan l'Administració acorda d'ofici la **tramitació simplificada** (per raons d'interès públic o per la falta de complexitat), ho ha de notificar als interessats i, si algun d'ells hi manifesta la seva **oposició expressa**, ha de seguir la **tramitació ordinària**. La simplificada s'ha de resoldre en **trenta dies** des de l'endemà de la notificació de l'acord, amb al·legacions en cinc dies i audiència només si la resolució ha de ser desfavorable.
+    referencia: |-
+      Art. 96 Llei 39/2015.
+    revisio: revisada
+
+  - id: G17-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reconeixement i pagament voluntari
+    enunciat: |-
+      En un procediment sancionador amb sanció pecuniària, l'infractor reconeix la seva responsabilitat i paga voluntàriament abans de la resolució. Quina reducció s'hi aplica, com a mínim, segons l'art. 85 Llei 39/2015?
+    opcions:
+      - |-
+        Una única reducció del 20 %, perquè les dues bonificacions no són acumulables.
+      - |-
+        Una reducció del 50 % si el pagament es fa en els quinze dies següents a l'inici.
+      - |-
+        Una reducció del 30 %, sempre que l'infractor no hagi presentat al·legacions.
+      - |-
+        Un 20 % per cada supòsit, acumulables, si renuncia al recurs administratiu.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 85 Llei 39/2015**, si l'infractor **reconeix la seva responsabilitat** i/o **paga voluntàriament** la sanció pecuniària en qualsevol moment anterior a la resolució, l'òrgan competent ha d'aplicar reduccions d'**almenys el 20 %** sobre l'import de la sanció proposada per a cada supòsit, **acumulables entre si**. L'efectivitat de les reduccions queda condicionada al **desistiment o la renúncia** de qualsevol acció o recurs en via administrativa. Les normes sectorials poden incrementar aquests percentatges.
+    referencia: |-
+      Art. 85 Llei 39/2015.
+    revisio: revisada

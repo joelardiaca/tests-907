@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       El Consell de Garanties Estatutàries: mandat
     revisio: revisada
+
+  - id: G09-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      El Parlament de Catalunya: naturalesa
+    enunciat: |-
+      Quina d'aquestes característiques té el Parlament de Catalunya segons l'Estatut?
+    opcions:
+      - |-
+        És unicameral i inviolable.
+      - |-
+        És bicameral i inviolable.
+      - |-
+        És unicameral i depèn del Govern.
+      - |-
+        És bicameral i depèn del Govern.
+    correcta: A
+    explicacio: |-
+      El Parlament és **unicameral** i **inviolable**. Té seu a Barcelona i gaudeix d'autonomia organitzativa, financera, administrativa i disciplinària; no depèn del Govern, sinó que en controla i impulsa l'acció.
+    referencia: |-
+      Art. 55 EAC
+    revisio: revisada
+
+  - id: G09-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      El Parlament de Catalunya: composició
+    enunciat: |-
+      Entre quin nombre mínim i màxim de diputats ha d'estar integrat el Parlament segons l'article 56 de l'Estatut?
+    opcions:
+      - |-
+        Entre 50 i 100 diputats.
+      - |-
+        Entre 100 i 150 diputats.
+      - |-
+        Entre 120 i 180 diputats.
+      - |-
+        Entre 135 i 200 diputats.
+    correcta: B
+    explicacio: |-
+      L'art. 56 EAC fixa un mínim de **100** i un màxim de **150** diputats, elegits per quatre anys. Actualment el Parlament en té **135**, segons el règim electoral transitori.
+    referencia: |-
+      Art. 56 EAC
+    revisio: revisada
+
+  - id: G09-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Sistema electoral
+    enunciat: |-
+      Quina fórmula electoral s'aplica per repartir els escons del Parlament de Catalunya?
+    opcions:
+      - |-
+        La fórmula de Sainte-Laguë.
+      - |-
+        La fórmula de Hare.
+      - |-
+        La fórmula de D'Hondt.
+      - |-
+        La fórmula de Droop.
+    correcta: C
+    explicacio: |-
+      S'aplica la **fórmula proporcional de D'Hondt**, amb circumscripció provincial, llindar del 3% dels vots vàlids emesos a cada circumscripció i llistes tancades i bloquejades.
+    referencia: |-
+      LOREG; DT 2a EAC
+    revisio: revisada
+
+  - id: G09-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Òrgans del Parlament
+    enunciat: |-
+      Quin és l'òrgan suprem del Parlament, integrat per tots els diputats?
+    opcions:
+      - |-
+        La Mesa.
+      - |-
+        La Junta de Portaveus.
+      - |-
+        La Diputació Permanent.
+      - |-
+        El Ple.
+    correcta: D
+    explicacio: |-
+      El **Ple** és l'òrgan suprem del Parlament i l'integren tots els diputats. La Mesa és l'òrgan rector col·legiat; la Junta de Portaveus agrupa els portaveus dels grups, i la Diputació Permanent garanteix la continuïtat de la cambra.
+    referencia: |-
+      Reglament del Parlament
+    revisio: revisada
+
+  - id: G09-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      El sistema institucional de la Generalitat
+    enunciat: |-
+      De quin d'aquests poders no disposa la Generalitat de Catalunya?
+    opcions:
+      - |-
+        D'un poder judicial propi.
+      - |-
+        De poder legislatiu.
+      - |-
+        De poder executiu.
+      - |-
+        De potestat reglamentària.
+    correcta: A
+    explicacio: |-
+      La Generalitat disposa de **poder legislatiu** (Parlament) i **executiu** (Govern, amb potestat reglamentària), però **no d'un poder judicial propi**: el poder judicial és únic per a tot l'Estat.
+    referencia: |-
+      Art. 2 EAC
+    revisio: revisada
+
+  - id: G09-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Delegació legislativa
+    enunciat: |-
+      Com s'anomenen les normes amb rang de llei que dicta el Govern per delegació del Parlament?
+    opcions:
+      - |-
+        Decrets llei.
+      - |-
+        Decrets legislatius.
+      - |-
+        Reglaments executius.
+      - |-
+        Ordres de conseller.
+    correcta: B
+    explicacio: |-
+      Són **decrets legislatius** (art. 63 EAC). Els decrets llei són disposicions provisionals amb rang de llei que el Govern dicta per necessitat extraordinària i urgent, sense delegació (art. 64 EAC).
+    referencia: |-
+      Arts. 63 i 64 EAC
+    revisio: revisada
+
+  - id: G09-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      El president de la Generalitat: elecció
+    enunciat: |-
+      Qui nomena el president o presidenta de la Generalitat un cop elegit pel Parlament?
+    opcions:
+      - |-
+        El president del Parlament.
+      - |-
+        El president del Govern de l'Estat.
+      - |-
+        El rei.
+      - |-
+        El Consell de Garanties Estatutàries.
+    correcta: C
+    explicacio: |-
+      El president és elegit pel Parlament **entre els seus membres** i **nomenat pel rei**, a proposta del president del Parlament i amb la ratificació del president del Govern de l'Estat.
+    referencia: |-
+      Art. 67 EAC
+    revisio: revisada
+
+  - id: G09-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Iniciativa legislativa
+    enunciat: |-
+      Com s'anomenen les iniciatives legislatives que presenta el Govern de la Generalitat?
+    opcions:
+      - |-
+        Proposicions de llei.
+      - |-
+        Mocions legislatives.
+      - |-
+        Propostes de resolució.
+      - |-
+        Projectes de llei.
+    correcta: D
+    explicacio: |-
+      Les iniciatives del Govern són **projectes de llei**; les dels diputats, els grups, els ens locals o la ciutadania són **proposicions de llei**.
+    referencia: |-
+      Art. 62 EAC
+    revisio: revisada
+
+  - id: G09-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sistema electoral
+    enunciat: |-
+      Quants escons elegeix la circumscripció de Lleida al Parlament de Catalunya?
+    opcions:
+      - |-
+        15.
+      - |-
+        17.
+      - |-
+        18.
+      - |-
+        20.
+    correcta: A
+    explicacio: |-
+      Dels 135 escons, Barcelona n'elegeix **85**, Tarragona **18**, Girona **17** i Lleida **15**.
+    referencia: |-
+      DT 4a EAC 1979, mantinguda per la DT 2a EAC 2006
+    revisio: revisada
+
+  - id: G09-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sistema electoral
+    enunciat: |-
+      Quin llindar electoral cal superar per optar al repartiment d'escons del Parlament de Catalunya?
+    opcions:
+      - |-
+        El 3% dels vots vàlids emesos a tot Catalunya.
+      - |-
+        El 3% dels vots vàlids emesos en cada circumscripció.
+      - |-
+        El 5% dels vots vàlids emesos a tot Catalunya.
+      - |-
+        El 5% dels vots vàlids emesos en cada circumscripció.
+    correcta: B
+    explicacio: |-
+      El llindar és el **3% dels vots vàlids emesos en cada circumscripció**, que és provincial. El llindar del 5% és el de les eleccions municipals.
+    referencia: |-
+      LOREG
+    revisio: revisada
+
+  - id: G09-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Estatut dels diputats
+    enunciat: |-
+      Quin tribunal coneix les causes penals contra els diputats del Parlament per fets comesos fora de Catalunya?
+    opcions:
+      - |-
+        El Tribunal Superior de Justícia de Catalunya.
+      - |-
+        L'Audiència Nacional.
+      - |-
+        La Sala Penal del Tribunal Suprem.
+      - |-
+        L'Audiència Provincial del lloc dels fets.
+    correcta: C
+    explicacio: |-
+      En virtut de l'**aforament**, el **TSJC** coneix les causes pels fets comesos a Catalunya i la **Sala Penal del Tribunal Suprem**, les dels fets comesos fora de Catalunya (art. 57 EAC).
+    referencia: |-
+      Art. 57 EAC
+    revisio: revisada
+
+  - id: G09-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      La Diputació Permanent
+    enunciat: |-
+      Quina d'aquestes afirmacions sobre la composició de la Diputació Permanent és correcta?
+    opcions:
+      - |-
+        La integren tots els portaveus dels grups, amb vot ponderat.
+      - |-
+        La presideix el vicepresident primer de la Mesa del Parlament.
+      - |-
+        La integren 45 membres, designats per la Mesa del Parlament.
+      - |-
+        Els diputats que són membres del Govern no en poden formar part.
+    correcta: D
+    explicacio: |-
+      La Diputació Permanent té **23 membres**, designats proporcionalment pels grups, i la **presideix el president del Parlament**. Els diputats que són **membres del Govern no en poden formar part**. El vot ponderat és propi de la Junta de Portaveus.
+    referencia: |-
+      Reglament del Parlament
+    revisio: revisada
+
+  - id: G09-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Els grups parlamentaris
+    enunciat: |-
+      Quin és el nombre mínim de diputats per constituir un grup parlamentari, llevat del Grup Mixt?
+    opcions:
+      - |-
+        Cinc.
+      - |-
+        Tres.
+      - |-
+        Quatre.
+      - |-
+        Set.
+    correcta: A
+    explicacio: |-
+      Cal un mínim de **cinc diputats**. Si un grup es redueix per sota de la meitat d'aquest mínim, es dissol i els membres passen al Grup Mixt, on es poden constituir **subgrups** d'almenys **tres** diputats d'un mateix partit, federació o coalició.
+    referencia: |-
+      Reglament del Parlament
+    revisio: revisada
+
+  - id: G09-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Règim de sessions
+    enunciat: |-
+      Quins són els períodes ordinaris de sessions del Parlament de Catalunya?
+    opcions:
+      - |-
+        Del 15 d'agost al 20 de desembre i del 10 de gener al 15 de juliol.
+      - |-
+        Del 16 d'agost al 31 de desembre i del 15 de gener al 31 de juliol.
+      - |-
+        De l'1 de setembre al 31 de desembre i de l'1 de febrer al 30 de juny.
+      - |-
+        Del 15 de setembre al 15 de desembre i del 15 de gener al 15 de juny.
+    correcta: B
+    explicacio: |-
+      El Parlament es reuneix en dos períodes ordinaris: **del 16 d'agost al 31 de desembre** i **del 15 de gener al 31 de juliol**. Fora d'aquests períodes es poden convocar sessions extraordinàries amb un ordre del dia determinat.
+    referencia: |-
+      Reglament del Parlament
+    revisio: revisada
+
+  - id: G09-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Iniciativa legislativa popular
+    enunciat: |-
+      Quantes signatures vàlides requereix una iniciativa legislativa popular davant el Parlament de Catalunya?
+    opcions:
+      - |-
+        100.000 signatures, de persones majors d'edat.
+      - |-
+        500.000 signatures, de persones majors d'edat.
+      - |-
+        50.000 signatures, de persones de setze anys o més.
+      - |-
+        75.000 signatures, de persones de setze anys o més.
+    correcta: C
+    explicacio: |-
+      La Llei 1/2006 exigeix un mínim de **50.000 signatures vàlides** de persones legitimades de **setze anys o més**, recollides en 120 dies hàbils prorrogables per 60 dies més. Les 500.000 signatures són les de la iniciativa popular davant les Corts Generals.
+    referencia: |-
+      Llei 1/2006, de la iniciativa legislativa popular
+    revisio: revisada
+
+  - id: G09-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      La qüestió de confiança
+    enunciat: |-
+      Quina majoria cal perquè s'entengui atorgada la confiança en una qüestió de confiança plantejada pel president de la Generalitat?
+    opcions:
+      - |-
+        Majoria absoluta dels diputats.
+      - |-
+        Majoria de tres cinquenes parts.
+      - |-
+        Majoria de dos terços dels diputats.
+      - |-
+        Majoria simple dels vots emesos.
+    correcta: D
+    explicacio: |-
+      La confiança s'entén atorgada amb la **majoria simple dels vots emesos**. Si es denega, el president cessa i el Parlament ha d'elegir-ne un de nou pel procediment d'investidura.
+    referencia: |-
+      Art. 44 Llei 13/2008
+    revisio: revisada
+
+  - id: G09-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Govern en funcions
+    enunciat: |-
+      Quina d'aquestes actuacions no pot fer el Govern en funcions?
+    opcions:
+      - |-
+        Presentar projectes de llei al Parlament.
+      - |-
+        Adoptar mesures justificades per raons d'urgència.
+      - |-
+        Despatxar els assumptes públics ordinaris.
+      - |-
+        Adoptar actuacions justificades per interès general.
+    correcta: A
+    explicacio: |-
+      El Govern en funcions limita la seva actuació al **despatx ordinari** dels assumptes públics, sens perjudici de les actuacions justificades per **urgència o interès general**. **No pot presentar projectes de llei** al Parlament ni dictar decrets legislatius.
+    referencia: |-
+      Llei 13/2008
+    revisio: revisada
+
+  - id: G09-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La Presidència del Parlament
+    enunciat: |-
+      En l'elecció del president del Parlament, què passa si l'empat entre els dos candidats més votats persisteix després de quatre votacions?
+    opcions:
+      - |-
+        Resulta elegit el candidat de més edat dels dos que han empatat.
+      - |-
+        Resulta elegit el candidat del grup parlamentari amb més diputats.
+      - |-
+        Es convoca una nova sessió constitutiva dins de deu dies.
+      - |-
+        Resulta elegit el candidat amb més vots en la primera votació.
+    correcta: B
+    explicacio: |-
+      El president del Parlament s'elegeix per **majoria absoluta** en primera votació; si no, hi ha una segona votació entre els dos més votats. Si hi ha empat es repeteix i, si persisteix **després de quatre votacions**, resulta elegit el candidat del **grup parlamentari amb més diputats**.
+    referencia: |-
+      Reglament del Parlament
+    revisio: revisada
+
+  - id: G09-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      El Ple
+    enunciat: |-
+      Qui pot prendre la iniciativa per declarar secreta una sessió del Ple i amb quina majoria s'acorda?
+    opcions:
+      - |-
+        La Mesa o dos grups parlamentaris; majoria absoluta dels membres del Ple.
+      - |-
+        El president o una cinquena part dels diputats; majoria de tres cinquenes parts.
+      - |-
+        La Mesa, el Govern, tres grups o un terç dels diputats; majoria de dos terços.
+      - |-
+        La Junta de Portaveus, per vot ponderat; majoria de dos terços dels presents.
+    correcta: C
+    explicacio: |-
+      Les sessions del Ple són públiques, llevat que se n'acordi el caràcter secret per **majoria de dos terços**, a iniciativa de la **Mesa, del Govern, de tres grups parlamentaris o d'un terç dels diputats**.
+    referencia: |-
+      Reglament del Parlament
+    revisio: revisada
+
+  - id: G09-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Aprovació de les lleis en comissió
+    enunciat: |-
+      Quina d'aquestes lleis no pot ser aprovada per una comissió legislativa per delegació del Ple?
+    opcions:
+      - |-
+        Una llei de modificació d'una llei sectorial de comerç.
+      - |-
+        Una llei de creació d'un col·legi professional.
+      - |-
+        Una llei sobre la gestió dels residus municipals.
+      - |-
+        Una llei de delegació legislativa en el Govern.
+    correcta: D
+    explicacio: |-
+      El Ple pot delegar en les comissions legislatives permanents la tramitació i aprovació de lleis, però no la **reforma de l'Estatut**, les **lleis de desenvolupament bàsic**, el **pressupost** ni les **lleis de delegació legislativa al Govern**. Les altres opcions són lleis ordinàries delegables.
+    referencia: |-
+      Art. 62.3 EAC
+    revisio: revisada
+
+  - id: G09-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Finalització de la legislatura
+    enunciat: |-
+      En quin termini s'han de celebrar les eleccions al Parlament un cop publicada la convocatòria?
+    opcions:
+      - |-
+        Entre els 40 i els 60 dies següents.
+      - |-
+        Entre els 30 i els 45 dies següents.
+      - |-
+        Entre els 54 i els 60 dies següents.
+      - |-
+        Dins dels 20 dies següents.
+    correcta: A
+    explicacio: |-
+      Les eleccions s'han de fer **entre els 40 i els 60 dies** següents a la publicació de la convocatòria. Els 20 dies són el termini per convocar la sessió constitutiva després de les eleccions.
+    referencia: |-
+      Art. 56 EAC; Llei 13/2008
+    revisio: revisada
+
+  - id: G09-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dissolució anticipada
+    enunciat: |-
+      En quin d'aquests casos el president de la Generalitat no pot acordar la dissolució anticipada del Parlament?
+    opcions:
+      - |-
+        Quan el Govern ha perdut la votació d'un projecte de llei.
+      - |-
+        Mentre estigui en tràmit una moció de censura.
+      - |-
+        Quan no ha passat un any des de les darreres eleccions ordinàries.
+      - |-
+        Durant el primer període de sessions de la legislatura.
+    correcta: B
+    explicacio: |-
+      La dissolució anticipada, sota la responsabilitat exclusiva del president i amb deliberació prèvia del Govern, no es pot acordar **mentre estigui en tràmit una moció de censura** ni si no ha transcorregut **un any des de la darrera dissolució per aquest procediment** (no des de les darreres eleccions).
+    referencia: |-
+      Art. 75 EAC
+    revisio: revisada
+
+  - id: G09-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La Diputació Permanent
+    enunciat: |-
+      Quina majoria exigeix la Diputació Permanent per autoritzar, a petició del Govern, suplements de crèdit o crèdits extraordinaris per necessitat urgent i justificada?
+    opcions:
+      - |-
+        Majoria simple.
+      - |-
+        Majoria de dos terços.
+      - |-
+        Majoria absoluta.
+      - |-
+        Majoria de tres cinquenes parts.
+    correcta: C
+    explicacio: |-
+      Un cop expirat el mandat, la Diputació Permanent pot autoritzar, **per majoria absoluta** i a petició del Govern, suplements de crèdit o crèdits extraordinaris per necessitat urgent i justificada. També controla els decrets llei i la legislació delegada.
+    referencia: |-
+      Reglament del Parlament
+    revisio: revisada
+
+  - id: G09-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La moció de censura
+    enunciat: |-
+      Quina limitació tenen els signataris d'una moció de censura que ha estat rebutjada?
+    opcions:
+      - |-
+        No en poden presentar cap altra durant la resta de la legislatura.
+      - |-
+        No en poden presentar cap altra fins que passi un any des de la votació.
+      - |-
+        Han d'esperar sis mesos per presentar-ne una de nova amb el mateix candidat.
+      - |-
+        No en poden presentar cap altra durant el període de sessions següent.
+    correcta: D
+    explicacio: |-
+      Els signataris d'una moció rebutjada o retirada **no en poden presentar cap altra durant el període de sessions següent**. A més, no es pot presentar una altra moció durant el mateix període de sessions en què ja se n'ha debatut una.
+    referencia: |-
+      Art. 43 Llei 13/2008
+    revisio: revisada
+
+  - id: G09-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La qüestió de confiança
+    enunciat: |-
+      Quant de temps ha de passar, com a mínim, entre la presentació d'una qüestió de confiança i la votació?
+    opcions:
+      - |-
+        24 hores.
+      - |-
+        48 hores.
+      - |-
+        Cinc dies.
+      - |-
+        Dos dies.
+    correcta: A
+    explicacio: |-
+      La votació de la qüestió de confiança no es pot fer fins que hagin transcorregut almenys **24 hores** des de la presentació. Els cinc dies són el termini per convocar el debat de la moció de censura, i els dos dies, el que separa les dues votacions d'investidura.
+    referencia: |-
+      Art. 44 Llei 13/2008
+    revisio: revisada
+
+  - id: G09-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cessament del president
+    enunciat: |-
+      Quines majories exigeix la declaració d'incapacitat permanent del president de la Generalitat?
+    opcions:
+      - |-
+        Sol·licitud de dos grups i aprovació per majoria absoluta.
+      - |-
+        Sol·licitud de la majoria absoluta i reconeixement per dos terços.
+      - |-
+        Sol·licitud d'un terç dels diputats i aprovació per tres cinquenes parts.
+      - |-
+        Sol·licitud del Govern i reconeixement per majoria absoluta.
+    correcta: B
+    explicacio: |-
+      La incapacitat permanent, física o mental, inhabilitadora per al càrrec ha de ser **sol·licitada per la majoria absoluta** dels diputats i **reconeguda per una majoria de dos terços**.
+    referencia: |-
+      Art. 67.7 EAC; art. 7 Llei 13/2008
+    revisio: revisada
+
+  - id: G09-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Suplència del president
+    enunciat: |-
+      Quina d'aquestes atribucions presidencials no es pot exercir en règim de suplència?
+    opcions:
+      - |-
+        Convocar i presidir les reunions del Govern.
+      - |-
+        Representar la Generalitat en actes oficials.
+      - |-
+        Nomenar i cessar els consellers del Govern.
+      - |-
+        Signar convenis aprovats prèviament pel Govern.
+    correcta: C
+    explicacio: |-
+      La suplència i la substitució no permeten exercir determinades atribucions presidencials: **plantejar una qüestió de confiança**, **acordar la dissolució anticipada** del Parlament i **nomenar i cessar els consellers**.
+    referencia: |-
+      Llei 13/2008
+    revisio: revisada
+
+  - id: G09-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      CGE: legitimació
+    enunciat: |-
+      A més de dos grups parlamentaris, quina fracció dels diputats pot sol·licitar al Consell de Garanties Estatutàries un dictamen sobre una proposició de llei?
+    opcions:
+      - |-
+        Una cinquena part dels diputats.
+      - |-
+        Una quarta part dels diputats.
+      - |-
+        Un terç dels diputats.
+      - |-
+        Una desena part dels diputats.
+    correcta: D
+    explicacio: |-
+      En matèria legislativa estan legitimats **dos grups parlamentaris**, **una desena part dels diputats**, el Govern en els supòsits previstos i el Síndic de Greuges quan es tracta de drets estatutaris. El Govern no pot demanar dictamen sobre els seus decrets llei o projectes de decret legislatiu.
+    referencia: |-
+      Art. 23 Llei 2/2009
+    revisio: revisada
+
+  - id: G09-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      CGE: mandat
+    enunciat: |-
+      Com es renoven els membres del Consell de Garanties Estatutàries?
+    opcions:
+      - |-
+        Els del Parlament, per meitats cada tres anys; els del Govern, un cada dos anys.
+      - |-
+        Tots alhora cada sis anys, quan expira el mandat comú de tots els membres.
+      - |-
+        Per terços cada dos anys, alternant les propostes del Parlament i del Govern.
+      - |-
+        Els del Parlament, un cada any; els del Govern, tots junts cada sis anys.
+    correcta: A
+    explicacio: |-
+      El mandat és de sis anys no renovable. Els **membres proposats pel Parlament es renoven per meitats cada tres anys** i els **proposats pel Govern, individualment cada dos anys**.
+    referencia: |-
+      Llei 2/2009
+    revisio: revisada
+
+  - id: G09-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      CGE: presidència
+    enunciat: |-
+      Com s'elegeix el president del Consell de Garanties Estatutàries i quin mandat té?
+    opcions:
+      - |-
+        Per majoria de tres cinquenes parts del Parlament; sis anys no renovables.
+      - |-
+        Pels membres del Consell, per majoria absoluta; tres anys renovables una vegada.
+      - |-
+        Pel president de la Generalitat, entre els membres; tres anys no renovables.
+      - |-
+        Pels membres del Consell, per majoria simple; sis anys renovables una vegada.
+    correcta: B
+    explicacio: |-
+      Els membres elegeixen el president entre ells, en votació secreta i per **majoria absoluta** (en segona votació n'hi ha prou amb la majoria simple; en cas d'empat preval l'antiguitat i després l'edat). El nomena el president de la Generalitat per **tres anys, renovables una sola vegada**.
+    referencia: |-
+      Llei 2/2009
+    revisio: revisada

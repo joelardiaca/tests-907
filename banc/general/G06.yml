@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       Oficina Antifrau de Catalunya: elecció i mandat
     revisio: revisada
+
+  - id: G06-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Síndic de Greuges: naturalesa
+    enunciat: |-
+      En quina figura té l'origen el Síndic de Greuges?
+    opcions:
+      - |-
+        En el Consell d'Estat francès.
+      - |-
+        En l'ombudsman sorgit a Suècia a principis del segle XIX.
+      - |-
+        En el Tribunal de Comptes britànic.
+      - |-
+        En el Defensor del Poble creat per la Constitució de 1978.
+    correcta: B
+    explicacio: |-
+      El Síndic de Greuges té l'origen en la figura de l'**ombudsman**, sorgida a **Suècia a principis del segle XIX**. El Defensor del Poble (art. 54 CE) n'és la institució equivalent en l'àmbit estatal.
+    referencia: |-
+      Arts. 78 i 79 EAC; Llei 24/2009
+    revisio: revisada
+
+  - id: G06-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Síndic de Greuges: naturalesa
+    enunciat: |-
+      Quina és la institució estatal equivalent al Síndic de Greuges?
+    opcions:
+      - |-
+        El Tribunal de Comptes.
+      - |-
+        El Consell d'Estat.
+      - |-
+        El Consell General del Poder Judicial.
+      - |-
+        El Defensor del Poble.
+    correcta: D
+    explicacio: |-
+      La institució estatal equivalent és el **Defensor del Poble**, regulat a l'**art. 54 CE**. Totes dues institucions han de col·laborar en l'exercici de les seves funcions.
+    referencia: |-
+      Art. 54 CE
+    revisio: revisada
+
+  - id: G06-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Síndic de Greuges: marc normatiu
+    enunciat: |-
+      Quina llei regula actualment el Síndic de Greuges?
+    opcions:
+      - |-
+        La Llei 24/2009.
+      - |-
+        La Llei 14/1984.
+      - |-
+        La Llei 14/2008.
+      - |-
+        La Llei 32/2010.
+    correcta: A
+    explicacio: |-
+      El Síndic es regula pels arts. 78 i 79 de l'EAC i per la **Llei 24/2009, de 23 de desembre**, que va substituir la Llei 14/1984. La Llei 14/2008 regula l'Oficina Antifrau i la Llei 32/2010, l'Autoritat Catalana de Protecció de Dades.
+    referencia: |-
+      Llei 24/2009
+    revisio: revisada
+
+  - id: G06-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Síndic de Greuges: presentació de queixes
+    enunciat: |-
+      Quin cost té presentar una queixa davant el Síndic de Greuges?
+    opcions:
+      - |-
+        Una taxa fixa que es retorna si s'estima la queixa.
+      - |-
+        Cap, però cal assistència d'advocat.
+      - |-
+        Cap, i no cal advocat ni procurador.
+      - |-
+        Un dipòsit proporcional a la complexitat de l'assumpte.
+    correcta: C
+    explicacio: |-
+      Les actuacions del Síndic són **gratuïtes** i **no requereixen assistència d'advocat ni representació de procurador**. La queixa ha d'identificar qui la formula i exposar els fets i els motius.
+    referencia: |-
+      Llei 24/2009
+    revisio: revisada
+
+  - id: G06-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Síndic de Greuges: admissió de queixes
+    enunciat: |-
+      Admet el Síndic de Greuges les queixes anònimes?
+    opcions:
+      - |-
+        No, les queixes han d'identificar la persona que les formula.
+      - |-
+        Sí, sempre que exposin els fets i els motius amb claredat.
+      - |-
+        Sí, si afecten drets dels infants i dels adolescents.
+      - |-
+        Només si les presenta una entitat en nom de tercers.
+    correcta: A
+    explicacio: |-
+      **No s'admeten les queixes anònimes**, ni les formulades de mala fe, les mancades de fonament o pretensió o les que poden perjudicar drets legítims de tercers. El rebuig ha de ser motivat. L'Oficina Antifrau, en canvi, sí que pot rebre comunicacions anònimes.
+    referencia: |-
+      Llei 24/2009
+    revisio: revisada
+
+  - id: G06-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      APDCAT: òrgans de govern
+    enunciat: |-
+      Quins són els òrgans de govern de l'Autoritat Catalana de Protecció de Dades?
+    opcions:
+      - |-
+        El Ple i la Comissió Permanent.
+      - |-
+        El director o directora i el Consell Assessor.
+      - |-
+        El president, el vicepresident i el secretari.
+      - |-
+        La Junta de Govern i el delegat de protecció de dades.
+    correcta: B
+    explicacio: |-
+      Els òrgans de govern de l'APDCAT són el **director o directora**, òrgan executiu i representatiu, i el **Consell Assessor de Protecció de Dades**, òrgan col·legiat de participació, assessorament i consulta.
+    referencia: |-
+      Llei 32/2010
+    revisio: revisada
+
+  - id: G06-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Protecció de les persones informants
+    enunciat: |-
+      Segons la Llei 2/2023, quina d'aquestes mesures contra una persona informant protegida constitueix una represàlia prohibida?
+    opcions:
+      - |-
+        L'aplicació d'un conveni col·lectiu vigent a tota la plantilla.
+      - |-
+        L'avaluació ordinària del rendiment segons criteris objectius.
+      - |-
+        La mobilitat voluntària sol·licitada per la mateixa persona.
+      - |-
+        La degradació professional arran de la comunicació.
+    correcta: D
+    explicacio: |-
+      La Llei 2/2023 prohibeix les represàlies contra les persones informants protegides: entre altres, l'**acomiadament**, la **suspensió**, la **degradació professional**, la discriminació i la intimidació.
+    referencia: |-
+      Llei 2/2023
+    revisio: revisada
+
+  - id: G06-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Comparació de les institucions
+    enunciat: |-
+      Quina d'aquestes institucions disposa de potestats inspectores, correctores i sancionadores?
+    opcions:
+      - |-
+        El Síndic de Greuges.
+      - |-
+        L'Oficina Antifrau de Catalunya.
+      - |-
+        L'Autoritat Catalana de Protecció de Dades.
+      - |-
+        La Comissió de Garantia del Dret d'Accés (GAIP).
+    correcta: C
+    explicacio: |-
+      L'**APDCAT** disposa de potestats **inspectores, correctores i sancionadores**. El Síndic formula recomanacions no vinculants, i l'Oficina Antifrau formula recomanacions i trasllada els indicis d'infracció a les autoritats competents.
+    referencia: |-
+      Llei 32/2010; art. 58 RGPD
+    revisio: revisada
+
+  - id: G06-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Síndic de Greuges: legitimació
+    enunciat: |-
+      Pot presentar una queixa davant el Síndic de Greuges una persona estrangera que no resideix a Catalunya?
+    opcions:
+      - |-
+        Sí: la nacionalitat i la residència no són impediment.
+      - |-
+        No, perquè cal tenir la condició política de català.
+      - |-
+        Només si té un permís de residència vigent a l'Estat.
+      - |-
+        Només per mitjà d'una entitat legalment constituïda.
+    correcta: A
+    explicacio: |-
+      Poden presentar queixes les persones físiques i jurídiques que invoquin un dret o un interès legítim. La **nacionalitat, la residència**, l'edat, la incapacitat legal o la privació de llibertat **no hi poden ser impediment**. La condició política de català és un requisit per ser síndic, no per presentar queixes.
+    referencia: |-
+      Llei 24/2009
+    revisio: revisada
+
+  - id: G06-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Síndic de Greuges: relació amb el Parlament
+    enunciat: |-
+      Per mitjà de quin òrgan es relaciona ordinàriament el Síndic de Greuges amb el Parlament?
+    opcions:
+      - |-
+        La Mesa del Parlament.
+      - |-
+        La Comissió del Síndic de Greuges.
+      - |-
+        La Comissió d'Afers Institucionals.
+      - |-
+        La Junta de Portaveus.
+    correcta: B
+    explicacio: |-
+      El Síndic, òrgan unipersonal amb autonomia reglamentària, organitzativa, funcional i pressupostària, es relaciona ordinàriament amb el Parlament mitjançant la **Comissió del Síndic de Greuges**, i hi presenta un informe anual.
+    referencia: |-
+      Llei 24/2009
+    revisio: revisada
+
+  - id: G06-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Síndic de Greuges: organització
+    enunciat: |-
+      Quins adjunts es distingeixen especialment en l'organització del Síndic de Greuges?
+    opcions:
+      - |-
+        L'adjunt per a l'Administració local i l'adjunt per a la Generalitat.
+      - |-
+        L'adjunt de transparència i l'adjunt de protecció de dades.
+      - |-
+        L'adjunt general i l'adjunt per als drets dels infants i adolescents.
+      - |-
+        L'adjunt per a la tortura i l'adjunt per a la igualtat de gènere.
+    correcta: C
+    explicacio: |-
+      Es distingeixen l'**adjunt o adjunta general** i l'**adjunt o adjunta per a la defensa dels drets dels infants i adolescents**. El Síndic vetlla pels drets dels infants reconeguts per la Convenció de les Nacions Unides.
+    referencia: |-
+      Llei 24/2009
+    revisio: revisada
+
+  - id: G06-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Síndic de Greuges: elecció
+    enunciat: |-
+      Quin d'aquests requisits cal complir per ser elegit síndic o síndica de greuges?
+    opcions:
+      - |-
+        Ser llicenciat en dret amb deu anys d'experiència.
+      - |-
+        Ser funcionari de carrera del grup A.
+      - |-
+        Haver estat diputat al Parlament de Catalunya.
+      - |-
+        Tenir la condició política de català.
+    correcta: D
+    explicacio: |-
+      Per accedir al càrrec cal tenir la **condició política de català**, ser major d'edat i gaudir del ple ús dels drets civils i polítics. L'elegeix el Parlament per tres cinquenes parts, per sis anys, sense reelecció immediata.
+    referencia: |-
+      Llei 24/2009
+    revisio: revisada
+
+  - id: G06-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Síndic de Greuges: presentació de queixes
+    enunciat: |-
+      Quin termini general té una persona per presentar una queixa davant el Síndic de Greuges?
+    opcions:
+      - |-
+        Un any des que es van produir els fets.
+      - |-
+        Tres mesos des que es va dictar l'acte.
+      - |-
+        Un mes des de la notificació de la resolució.
+      - |-
+        Quatre anys, igual que la prescripció administrativa.
+    correcta: A
+    explicacio: |-
+      El termini general és d'**un any** des que es van produir els fets que motiven la queixa, sens perjudici de les actuacions d'ofici. La presentació de la queixa no suspèn els terminis per recórrer.
+    referencia: |-
+      Llei 24/2009
+    revisio: revisada
+
+  - id: G06-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Síndic de Greuges: investigació
+    enunciat: |-
+      Què ha de fer el Síndic de Greuges si en una investigació coneix fets que poden constituir una infracció penal?
+    opcions:
+      - |-
+        Instruir-ne ell mateix la investigació penal corresponent.
+      - |-
+        Comunicar-los al Ministeri Fiscal o a l'autoritat competent.
+      - |-
+        Arxivar la queixa i informar-ne només la persona interessada.
+      - |-
+        Imposar una multa a l'autoritat responsable dels fets.
+    correcta: B
+    explicacio: |-
+      Si els fets poden constituir una infracció penal, el Síndic els ha de **posar en coneixement del Ministeri Fiscal o de l'autoritat competent**. No té funcions jurisdiccionals ni sancionadores.
+    referencia: |-
+      Llei 24/2009
+    revisio: revisada
+
+  - id: G06-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      APDCAT: naturalesa
+    enunciat: |-
+      Quina naturalesa jurídica té l'Autoritat Catalana de Protecció de Dades?
+    opcions:
+      - |-
+        És un òrgan del departament competent en administració digital.
+      - |-
+        És una comissió del Parlament de Catalunya.
+      - |-
+        És una institució de dret públic amb personalitat jurídica pròpia.
+      - |-
+        És una secció del Consell de Garanties Estatutàries.
+    correcta: C
+    explicacio: |-
+      L'APDCAT és una **institució de dret públic** amb **personalitat jurídica pròpia** i plena capacitat d'obrar, que actua amb autonomia orgànica i funcional i plena independència. Es relaciona amb el Govern per mitjà d'un departament, sense subordinació jeràrquica.
+    referencia: |-
+      Llei 32/2010
+    revisio: revisada
+
+  - id: G06-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      APDCAT: tutela dels drets
+    enunciat: |-
+      Quina diferència hi ha entre les resolucions de l'APDCAT i les recomanacions del Síndic de Greuges?
+    opcions:
+      - |-
+        Les de l'APDCAT no posen fi a la via administrativa i cal alçada.
+      - |-
+        Les del Síndic es poden recórrer en via contenciosa.
+      - |-
+        Les del Síndic són vinculants i les de l'APDCAT, no.
+      - |-
+        Les de l'APDCAT poden contenir ordres i mesures obligatòries.
+    correcta: D
+    explicacio: |-
+      Les resolucions de l'APDCAT **posen fi a la via administrativa**, són susceptibles de control jurisdiccional i **poden contenir ordres i mesures correctores obligatòries**. Les recomanacions del Síndic no són executives ni vinculants.
+    referencia: |-
+      Llei 32/2010; Llei 24/2009
+    revisio: revisada
+
+  - id: G06-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Oficina Antifrau: naturalesa
+    enunciat: |-
+      A quina institució està adscrita l'Oficina Antifrau de Catalunya?
+    opcions:
+      - |-
+        Al Parlament de Catalunya.
+      - |-
+        A la Presidència de la Generalitat.
+      - |-
+        Al departament competent en economia.
+      - |-
+        A la Sindicatura de Comptes.
+    correcta: A
+    explicacio: |-
+      L'OAC és una entitat de dret públic amb personalitat jurídica pròpia, **adscrita al Parlament de Catalunya** i regida per la Llei 14/2008. A diferència del Síndic, no està prevista a l'Estatut: és de creació legal.
+    referencia: |-
+      Llei 14/2008
+    revisio: revisada
+
+  - id: G06-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Oficina Antifrau: inici de les actuacions
+    enunciat: |-
+      Quin deure tenen les autoritats i els empleats públics respecte de l'Oficina Antifrau de Catalunya?
+    opcions:
+      - |-
+        Comunicar-li els fets només si en tenen proves documentals.
+      - |-
+        Comunicar-li els fets que detectin que puguin ser corrupció.
+      - |-
+        Demanar-li autorització abans d'adjudicar contractes.
+      - |-
+        Trametre-li cada any la declaració de béns i interessos.
+    correcta: B
+    explicacio: |-
+      Les autoritats, els responsables i els empleats públics tenen el **deure de comunicar a l'OAC els fets que detectin** i que puguin ser constitutius de corrupció o de conductes fraudulentes o il·legals. Qualsevol persona hi pot fer comunicacions, fins i tot anònimes.
+    referencia: |-
+      Llei 14/2008
+    revisio: revisada
+
+  - id: G06-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Protecció de les persones informants
+    enunciat: |-
+      Segons la Llei 2/2023, cal haver utilitzat el sistema intern d'informació abans d'adreçar-se al canal extern de l'Oficina Antifrau?
+    opcions:
+      - |-
+        Sí, sempre, i cal esperar tres mesos de resposta.
+      - |-
+        Sí, excepte si la comunicació és anònima.
+      - |-
+        No, no és obligatori haver-lo utilitzat prèviament.
+      - |-
+        Només si la persona informant és empleada pública.
+    correcta: C
+    explicacio: |-
+      **No és obligatori** haver utilitzat el sistema intern abans d'adreçar-se al **canal extern**, gestionat per l'autoritat independent (a Catalunya, l'OAC). La Llei 2/2023 transposa la Directiva (UE) 2019/1937.
+    referencia: |-
+      Llei 2/2023
+    revisio: revisada
+
+  - id: G06-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Síndic de Greuges: àmbit de supervisió
+    enunciat: |-
+      Pot supervisar el Síndic de Greuges l'Administració general de l'Estat a Catalunya?
+    opcions:
+      - |-
+        Sí, en tot cas, perquè tota la seva actuació es fa a Catalunya.
+      - |-
+        No, perquè aquesta supervisió correspon sempre al Defensor del Poble.
+      - |-
+        Sí, però només respecte dels serveis que gestiona per delegació.
+      - |-
+        Sí, en els termes acordats per conveni amb el Defensor del Poble.
+    correcta: D
+    explicacio: |-
+      El Síndic pot supervisar l'Administració general de l'Estat a Catalunya **en els supòsits i termes acordats per conveni amb el Defensor del Poble**. La STC 31/2010 va eliminar el caràcter exclusiu de la seva supervisió de les administracions catalanes.
+    referencia: |-
+      Art. 78 EAC; Llei 24/2009
+    revisio: revisada
+
+  - id: G06-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Síndic de Greuges: jurisprudència constitucional
+    enunciat: |-
+      Què va declarar la STC 46/2015 respecte del Síndic de Greuges?
+    opcions:
+      - |-
+        Que no podia ser l'autoritat catalana per a la prevenció de la tortura.
+      - |-
+        Que la seva supervisió de l'Administració catalana no era exclusiva.
+      - |-
+        Que no podia iniciar actuacions d'ofici sense queixa prèvia.
+      - |-
+        Que no podia supervisar els ens locals de Catalunya.
+    correcta: A
+    explicacio: |-
+      La **STC 46/2015** va declarar inconstitucional l'atribució al Síndic de la condició d'**Autoritat Catalana per a la Prevenció de la Tortura**. La pèrdua del caràcter exclusiu de la seva supervisió prové de la **STC 31/2010**.
+    referencia: |-
+      STC 46/2015; STC 31/2010
+    revisio: revisada
+
+  - id: G06-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Síndic de Greuges: competències
+    enunciat: |-
+      Sobre quines iniciatives pot demanar dictamen el Síndic de Greuges al Consell de Garanties Estatutàries?
+    opcions:
+      - |-
+        Sobre qualsevol reglament del Govern que afecti l'Administració.
+      - |-
+        Sobre projectes i proposicions de llei que regulin drets estatutaris.
+      - |-
+        Sobre les sentències del Tribunal Superior de Justícia de Catalunya.
+      - |-
+        Sobre els convenis que la Generalitat signi amb l'Estat.
+    correcta: B
+    explicacio: |-
+      El Síndic pot demanar dictamen al CGE sobre **projectes i proposicions de llei** en tràmit al Parlament i sobre **decrets llei** sotmesos a convalidació, quan **regulen drets reconeguts per l'Estatut**.
+    referencia: |-
+      Llei 24/2009
+    revisio: revisada
+
+  - id: G06-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Síndic de Greuges: queixes i procediments judicials
+    enunciat: |-
+      Què ha de fer el Síndic si, durant la investigació d'una queixa, s'inicia un procediment judicial sobre el mateix assumpte?
+    opcions:
+      - |-
+        Continuar la investigació i trametre l'informe final al jutjat.
+      - |-
+        Arxivar definitivament la queixa i deixar d'investigar el tema.
+      - |-
+        Suspendre l'actuació individual, sense deixar els problemes generals.
+      - |-
+        Demanar al jutjat la suspensió del procediment fins que resolgui.
+    correcta: C
+    explicacio: |-
+      El Síndic no pot examinar individualment queixes pendents de resolució judicial i, si se n'inicia un procediment durant la investigació, ha de **suspendre l'actuació individual**. Això **no impedeix investigar els problemes generals** que es desprenguin de les queixes.
+    referencia: |-
+      Llei 24/2009
+    revisio: revisada
+
+  - id: G06-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Síndic de Greuges: cessament
+    enunciat: |-
+      Quina d'aquestes és causa de cessament del síndic o síndica de greuges?
+    opcions:
+      - |-
+        La pèrdua de la majoria parlamentària que el va elegir.
+      - |-
+        La negligència notòria en el compliment de les obligacions.
+      - |-
+        L'incompliment per l'Administració de les seves recomanacions.
+      - |-
+        Un vot de reprovació del Govern de la Generalitat.
+    correcta: B
+    explicacio: |-
+      Són causes de cessament la finalització del mandat, la renúncia, la mort, la incapacitat, la incompatibilitat sobrevinguda, la condemna penal en els supòsits legals i la **negligència notòria** en el compliment de les obligacions. El síndic és **inamovible** i no està subjecte a mandat imperatiu.
+    referencia: |-
+      Llei 24/2009
+    revisio: revisada
+
+  - id: G06-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      APDCAT: àmbit d'actuació
+    enunciat: |-
+      Pot supervisar l'APDCAT els tractaments de dades d'una universitat privada que integra el sistema universitari català?
+    opcions:
+      - |-
+        No, perquè és una entitat privada i correspon a l'AEPD.
+      - |-
+        Només si la universitat rep subvencions de la Generalitat.
+      - |-
+        Només respecte de les dades del personal docent.
+      - |-
+        Sí, perquè la llei inclou les universitats del sistema català.
+    correcta: D
+    explicacio: |-
+      L'art. 3 de la Llei 32/2010 inclou en l'àmbit de l'APDCAT les **universitats públiques i privades que integren el sistema universitari català** i les entitats que en depenen. En canvi, una escola privada no concertada o una empresa sense vinculació amb el sector públic correspon a l'AEPD.
+    referencia: |-
+      Art. 3 Llei 32/2010
+    revisio: revisada
+
+  - id: G06-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      APDCAT: àmbit d'actuació
+    enunciat: |-
+      En quin cas és competent l'APDCAT respecte d'una corporació de dret públic, com un col·legi professional?
+    opcions:
+      - |-
+        Si actua només a Catalunya, pels tractaments vinculats a potestats públiques.
+      - |-
+        En tot cas, si té la seu a Catalunya, per a tots els seus tractaments.
+      - |-
+        Només si té delegades funcions de la Generalitat per conveni.
+      - |-
+        Només si la majoria dels seus membres resideixen a Catalunya.
+    correcta: A
+    explicacio: |-
+      L'APDCAT és competent respecte de les corporacions de dret públic que exerceixen les funcions **exclusivament en l'àmbit territorial de Catalunya**, i només pels tractaments **vinculats a les seves potestats de dret públic**.
+    referencia: |-
+      Art. 3 Llei 32/2010
+    revisio: revisada
+
+  - id: G06-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Oficina Antifrau: cessament de la direcció
+    enunciat: |-
+      Com es pot cessar el director o directora de l'Oficina Antifrau per negligència notòria i greu?
+    opcions:
+      - |-
+        Per decret del president de la Generalitat, a proposta del Govern.
+      - |-
+        Per acord de la Mesa del Parlament, per majoria simple.
+      - |-
+        A proposta de la comissió, pel Ple per 3/5 o per majoria absoluta.
+      - |-
+        Per sentència del Tribunal Superior de Justícia de Catalunya.
+    correcta: C
+    explicacio: |-
+      En aquest supòsit, el cessament l'ha de **proposar la comissió parlamentària** corresponent i l'ha d'acordar el **Ple del Parlament per tres cinquenes parts** o, en segona votació, **per majoria absoluta**. Les altres causes són la renúncia, l'expiració del mandat, la incompatibilitat sobrevinguda, la incapacitat o inhabilitació declarades per sentència ferma i la condemna per delicte.
+    referencia: |-
+      Llei 14/2008
+    revisio: revisada
+
+  - id: G06-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Oficina Antifrau: memòria anual
+    enunciat: |-
+      Quan ha de presentar l'Oficina Antifrau la seva memòria anual al Parlament?
+    opcions:
+      - |-
+        Abans del 30 de juny de l'any següent.
+      - |-
+        Durant el primer trimestre de l'any següent.
+      - |-
+        En el termini d'un mes des del tancament de l'exercici.
+      - |-
+        Juntament amb el projecte de pressupostos de la Generalitat.
+    correcta: B
+    explicacio: |-
+      La direcció ret comptes anualment davant el Parlament amb una memòria presentada durant el **primer trimestre de l'any següent**. És pública i no inclou dades personals de les persones afectades. També es poden presentar informes extraordinaris.
+    referencia: |-
+      Llei 14/2008
+    revisio: revisada
+
+  - id: G06-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Oficina Antifrau: organització
+    enunciat: |-
+      Com nomena el director o directora de l'Oficina Antifrau un director adjunt?
+    opcions:
+      - |-
+        Per lliure designació, sense intervenció del Parlament.
+      - |-
+        Amb l'acord previ del Govern de la Generalitat de Catalunya.
+      - |-
+        Per concurs públic de mèrits entre funcionaris del grup A.
+      - |-
+        Amb la conformitat de la comissió parlamentària corresponent.
+    correcta: D
+    explicacio: |-
+      El director o directora pot nomenar un director adjunt **amb la conformitat de la comissió parlamentària** corresponent. A la direcció adjunta li són aplicables les mateixes condicions d'elegibilitat i incompatibilitat que a la direcció.
+    referencia: |-
+      Llei 14/2008
+    revisio: revisada
+
+  - id: G06-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Oficina Antifrau: garanties de les investigacions
+    enunciat: |-
+      Quan l'Oficina Antifrau determina la implicació individual d'un alt càrrec en els fets investigats, què ha de fer?
+    opcions:
+      - |-
+        Informar-ne l'interessat i l'entitat, llevat que perjudiqui la investigació.
+      - |-
+        Suspendre'l cautelarment de les seves funcions fins al final de la investigació.
+      - |-
+        Comunicar-ho a la comissió parlamentària abans d'informar-ne l'interessat.
+      - |-
+        Donar per acabada la investigació i trametre-la directament al jutjat.
+    correcta: A
+    explicacio: |-
+      Cal **informar l'alt càrrec o funcionari implicat** i el **responsable de l'entitat**, però la comunicació **es pot diferir** si pot perjudicar l'eficàcia de la investigació. L'OAC no pot suspendre ningú: pot requerir raonadament a l'òrgan competent que adopti mesures cautelars.
+    referencia: |-
+      Llei 14/2008
+    revisio: revisada

@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       Quan la notificació s'efectua per canals diferents, l'art. 41.7 remet a la primera que s'hagi produït.
     revisio: pendent
+
+  - id: G19-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      iARXIU
+    origen: |-
+      test2024: tema 19, pregunta 1
+    enunciat: |-
+      Quina eina del Consorci AOC serveix per preservar i arxivar documents i expedients electrònics?
+    opcions:
+      - |-
+        e-TRAM.
+      - |-
+        ERES.
+      - |-
+        iARXIU.
+      - |-
+        e-FACT.
+    correcta: C
+    explicacio: |-
+      L'iARXIU és el servei de preservació i arxiu electrònic de documents i expedients. L'e-TRAM ofereix tràmits en línia a la ciutadania, l'ERES és el registre electrònic d'entrada i sortida i l'e-FACT és el punt general d'entrada de factures electròniques.
+    referencia: |-
+      Catàleg d'eines de l'AOC
+    revisio: revisada
+
+  - id: G19-012
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Prestador de serveis de confiança
+    origen: |-
+      test2024: tema 19, pregunta 2
+    enunciat: |-
+      Quina entitat és el prestador de serveis de confiança (signatura electrònica) de les administracions catalanes?
+    opcions:
+      - |-
+        El Consorci Administració Oberta de Catalunya.
+      - |-
+        L'extranet de les administracions catalanes (EACAT).
+      - |-
+        L'Agència de Ciberseguretat de Catalunya.
+      - |-
+        El Centre de Telecomunicacions i TI (CTTI).
+    correcta: A
+    explicacio: |-
+      El Consorci AOC és el prestador de serveis de confiança de les administracions catalanes (T-CAT, idCAT), funció que abans exercia l'Agència Catalana de Certificació (CATCert). L'EACAT és l'extranet per a les trameses entre administracions.
+    referencia: |-
+      Consorci AOC
+    revisio: revisada
+
+  - id: G19-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      e-NOTUM
+    origen: |-
+      test2024: tema 19, pregunta 3
+    enunciat: |-
+      L'Institut Català de la Salut ha de notificar una resolució a una empresa i una altra a una persona física. Pot fer servir l'e-NOTUM en tots dos casos?
+    opcions:
+      - |-
+        Sí: serveix per notificar tant a persones com a empreses.
+      - |-
+        No: l'e-NOTUM només es pot fer servir amb les empreses.
+      - |-
+        No: per a les empreses cal fer servir l'e-FACT.
+      - |-
+        No: totes dues s'han de notificar per l'e-VALISA.
+    correcta: A
+    explicacio: |-
+      L'e-NOTUM és el servei de notificacions i comunicacions electròniques a persones i empreses, amb evidències de la posada a disposició i de l'accés. L'e-FACT serveix per a les factures electròniques i l'e-VALISA, per a les comunicacions internes dins d'una mateixa administració.
+    referencia: |-
+      Catàleg d'eines de l'AOC
+    revisio: revisada
+
+  - id: G19-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Funcions del Consorci AOC
+    origen: |-
+      test2024: tema 19, pregunta 4
+    enunciat: |-
+      Quina d'aquestes funcions no correspon al Consorci Administració Oberta de Catalunya?
+    opcions:
+      - |-
+        Promoure la interoperabilitat dels sistemes catalans.
+      - |-
+        Crear i prestar serveis comuns d'administració electrònica.
+      - |-
+        Reutilitzar les aplicacions i els serveis desenvolupats.
+      - |-
+        Aprovar l'Esquema Nacional d'Interoperabilitat.
+    correcta: D
+    explicacio: |-
+      El Consorci AOC promou la interoperabilitat dels sistemes d'informació catalans amb els de la resta d'administracions, crea i presta serveis comuns d'administració electrònica i reutilitza les aplicacions i els serveis que es desenvolupen. L'Esquema Nacional d'Interoperabilitat és estatal i el va aprovar el Reial decret 4/2010.
+    referencia: |-
+      Consorci AOC i art. 156 Llei 40/2015
+    revisio: revisada
+
+  - id: G19-015
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      e-TAULER
+    origen: |-
+      test2024: tema 19, pregunta 5
+    enunciat: |-
+      Quina eina de l'AOC serveix per publicar anuncis i edictes amb evidències de la publicació?
+    opcions:
+      - |-
+        e-VALISA.
+      - |-
+        e-TAULER.
+      - |-
+        e-NOTUM.
+      - |-
+        EACAT.
+    correcta: B
+    explicacio: |-
+      L'e-TAULER és el tauler electrònic d'anuncis i edictes, amb evidències de publicació. L'e-VALISA serveix per a les comunicacions internes amb justificant de recepció, l'e-NOTUM per a les notificacions a persones i empreses i l'EACAT per a les trameses entre administracions.
+    referencia: |-
+      Catàleg d'eines de l'AOC
+    revisio: revisada
+
+  - id: G19-016
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Sistema d'Interconnexió de Registres
+    origen: |-
+      test2024: tema 19, pregunta 6
+    enunciat: |-
+      Quin sistema permet remetre assentaments registrals i documents entre administracions, i per mitjà de quina eina s'hi connecten els ens catalans?
+    opcions:
+      - |-
+        La PICA, per mitjà de la xarxa SARA.
+      - |-
+        La PID, per mitjà de Via Oberta.
+      - |-
+        El SIR, per mitjà de l'EACAT.
+      - |-
+        L'ERES, per mitjà de l'e-VALISA.
+    correcta: C
+    explicacio: |-
+      El Sistema d'Interconnexió de Registres (SIR) permet remetre assentaments registrals i documents entre administracions, i els ens catalans s'hi connecten per mitjà de l'EACAT. Cal distingir aquest intercanvi registral de la consulta d'interoperabilitat, que verifica una dada concreta en una font autoritzada.
+    referencia: |-
+      Plataformes i xarxes d'interoperabilitat
+    revisio: revisada
+
+  - id: G19-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      PCI–Via Oberta
+    origen: |-
+      test2024: tema 19, pregunta 7
+    enunciat: |-
+      Com s'anomena el sistema d'informació sobre el qual s'estructuren tots els serveis del Consorci AOC?
+    opcions:
+      - |-
+        La PICA.
+      - |-
+        La xarxa SARA.
+      - |-
+        La PID estatal.
+      - |-
+        La PCI–Via Oberta.
+    correcta: D
+    explicacio: |-
+      La Plataforma de Col·laboració Interadministrativa (PCI–Via Oberta) és el sistema sobre el qual s'estructuren tots els serveis de l'AOC. La PICA és la plataforma corporativa de la Generalitat, la xarxa SARA és una iniciativa estatal i la PID és la Plataforma d'Intermediació de Dades de l'Estat.
+    referencia: |-
+      Plataformes i xarxes d'interoperabilitat
+    revisio: revisada
+
+  - id: G19-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Xarxa SARA
+    origen: |-
+      test2024: tema 19, pregunta 8
+    enunciat: |-
+      Quina xarxa, impulsada per l'Administració General de l'Estat, interconnecta les administracions que ho volen i enllaça amb la xarxa transeuropea TESTA?
+    opcions:
+      - |-
+        La xarxa SARA.
+      - |-
+        La PICA.
+      - |-
+        La PCI–Via Oberta.
+      - |-
+        L'EACAT.
+    correcta: A
+    explicacio: |-
+      La xarxa SARA (Sistema d'Aplicacions i Xarxes per a les Administracions) és una iniciativa de l'Administració General de l'Estat que interconnecta les xarxes de les administracions que ho volen i, per mitjà de l'enllaç amb TESTA, connecta amb institucions europees i altres estats membres.
+    referencia: |-
+      Plataformes i xarxes d'interoperabilitat
+    revisio: revisada
+
+  - id: G19-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Deure de notificar dins de termini
+    origen: |-
+      test2024: tema 19, pregunta 9
+    enunciat: |-
+      En una notificació electrònica, quan s'entén complert el deure de notificar dins del termini màxim del procediment?
+    opcions:
+      - |-
+        Quan l'interessat accedeix al contingut de la notificació.
+      - |-
+        Quan passen deu dies naturals sense que s'hi accedeixi.
+      - |-
+        Amb la posada a disposició a la seu o a la direcció habilitada.
+      - |-
+        Quan l'interessat rep l'avís al correu electrònic.
+    correcta: C
+    explicacio: |-
+      El deure de notificar dins del termini màxim es compleix amb la posada a disposició de la notificació a la seu electrònica o a la direcció electrònica habilitada única (art. 43.3 Llei 39/2015). La notificació s'entén practicada amb l'accés al contingut, i rebutjada si passen deu dies naturals sense accedir-hi.
+    referencia: |-
+      Art. 43.3 Llei 39/2015
+    revisio: revisada
+
+  - id: G19-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Notificació en paper per compareixença
+    origen: |-
+      test2024: tema 19, pregunta 10
+    enunciat: |-
+      Una persona interessada compareix espontàniament a una oficina d'assistència en matèria de registres. Se li pot notificar en paper un acte pendent?
+    opcions:
+      - |-
+        No, si està obligada a relacionar-se electrònicament.
+      - |-
+        Sí, si en aquell moment demana la notificació personal.
+      - |-
+        Només si l'acte conté un mitjà de pagament a favor seu.
+      - |-
+        Només amb autorització prèvia de l'òrgan que l'ha dictat.
+    correcta: B
+    explicacio: |-
+      Amb independència del mitjà, es pot notificar per mitjans no electrònics quan l'interessat o el representant compareixen espontàniament en una oficina d'assistència en matèria de registres i sol·liciten la notificació personal en aquell moment, i quan cal el lliurament directe per un empleat públic (art. 41.1 Llei 39/2015).
+    referencia: |-
+      Art. 41.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G19-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte d'interoperabilitat
+    enunciat: |-
+      Què és la interoperabilitat en l'àmbit de l'administració electrònica?
+    opcions:
+      - |-
+        La capacitat dels sistemes d'informació de compartir dades i intercanviar informació.
+      - |-
+        L'obligació de les administracions d'utilitzar el mateix programari de gestió.
+      - |-
+        La facultat de la ciutadania d'escollir el canal per relacionar-se amb l'Administració.
+      - |-
+        La protecció dels sistemes d'informació davant d'atacs i accessos no autoritzats.
+    correcta: A
+    explicacio: |-
+      La **interoperabilitat** és la capacitat dels sistemes d'informació, i dels procediments als quals donen suport, de **compartir dades** i possibilitar l'**intercanvi d'informació i coneixement**. No exigeix un programari únic. L'elecció de canal és un dret de les persones físiques (art. 14.1 Llei 39/2015), i la protecció davant d'atacs correspon a la seguretat (Esquema Nacional de Seguretat).
+    referencia: |-
+      Art. 156 Llei 40/2015; RD 4/2010 (ENI).
+    revisio: revisada
+
+  - id: G19-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Eines del Consorci AOC
+    enunciat: |-
+      Quina funció té l'eina ERES del Consorci AOC?
+    opcions:
+      - |-
+        Preservar i arxivar els expedients electrònics finalitzats.
+      - |-
+        Fer de registre electrònic d'entrada i sortida de documents.
+      - |-
+        Publicar els anuncis i els edictes amb evidències de publicació.
+      - |-
+        Rebre les factures electròniques dels proveïdors de l'Administració.
+    correcta: B
+    explicacio: |-
+      L'**ERES** és el servei de **registre electrònic d'entrada i sortida** que el Consorci AOC posa a disposició de les administracions catalanes. La preservació correspon a l'iARXIU, la publicació d'anuncis a l'e-TAULER i la recepció de factures a l'e-FACT.
+    referencia: |-
+      Catàleg de serveis del Consorci AOC.
+    revisio: revisada
+
+  - id: G19-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Eines del Consorci AOC
+    enunciat: |-
+      Quina eina del Consorci AOC posa tràmits en línia a disposició de la ciutadania?
+    opcions:
+      - |-
+        e-VALISA.
+      - |-
+        EACAT.
+      - |-
+        e-TRAM.
+      - |-
+        iARXIU.
+    correcta: C
+    explicacio: |-
+      L'**e-TRAM** permet a les administracions, especialment als ens locals, oferir **tràmits en línia** a la ciutadania. L'e-VALISA serveix per a comunicacions internes amb justificant de recepció, l'EACAT per a trameses entre administracions i l'iARXIU per preservar documents i expedients.
+    referencia: |-
+      Catàleg de serveis del Consorci AOC.
+    revisio: revisada
+
+  - id: G19-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Notificació i comunicació electrònica
+    enunciat: |-
+      Segons el glossari del Decret 76/2020, què distingeix la notificació electrònica de la comunicació electrònica?
+    opcions:
+      - |-
+        La notificació es fa per correu electrònic; la comunicació, a la seu electrònica.
+      - |-
+        La notificació només es fa a empreses; la comunicació, a persones físiques.
+      - |-
+        La notificació és informal; la comunicació requereix signatura qualificada.
+      - |-
+        La notificació afecta drets i interessos; la comunicació informa sense afectar-los.
+    correcta: D
+    explicacio: |-
+      El **Decret 76/2020** defineix la **notificació electrònica** com la comunicació formal i personal d'un acte administratiu per mitjans electrònics quan l'acte **afecta els drets i interessos** del destinatari (sovint obre terminis de recurs), i la **comunicació electrònica** com la tramesa formal i personal d'actes o documents que informen d'actuacions que **no afecten** aquests drets i interessos. La diferència no depèn del canal ni del tipus de destinatari.
+    referencia: |-
+      Decret 76/2020, d'Administració digital (glossari).
+    revisio: revisada
+
+  - id: G19-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Sistema de notificació de la Generalitat
+    enunciat: |-
+      Quin és el sistema de notificació electrònica de l'Administració de la Generalitat, segons el Decret 76/2020?
+    opcions:
+      - |-
+        La compareixença a la Seu electrònica.
+      - |-
+        L'enviament per correu electrònic certificat.
+      - |-
+        La direcció electrònica habilitada única estatal.
+      - |-
+        La publicació al Tauler electrònic de la Generalitat.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 43.1 Llei 39/2015**, les notificacions electròniques es practiquen per compareixença a la seu electrònica, per la direcció electrònica habilitada única o per tots dos sistemes, segons el que disposi cada administració. A la Generalitat, el sistema és la **compareixença a la Seu electrònica** (**art. 74 Decret 76/2020**); quan no cal l'evidència d'accés o rebuig, es poden fer servir altres eines de comunicació electrònica (art. 75). El Tauler serveix per publicar, no per notificar.
+    referencia: |-
+      Art. 43 Llei 39/2015; arts. 74 i 75 Decret 76/2020.
+    revisio: revisada
+
+  - id: G19-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Seu electrònica de la Generalitat
+    enunciat: |-
+      Quantes seus electròniques tenen l'Administració de la Generalitat i el seu sector públic, segons el Decret 232/2013?
+    opcions:
+      - |-
+        Una per departament, coordinades per la Secretaria de Govern Obert.
+      - |-
+        Una de sola, tot i que excepcionalment es poden crear subseus.
+      - |-
+        Una per a cada organisme autònom i una altra per a tota la resta.
+      - |-
+        Tantes com òrgans competents per resoldre procediments administratius.
+    correcta: B
+    explicacio: |-
+      El **Decret 232/2013** va crear la **Seu electrònica de la Generalitat**, que és **única** per a tota l'Administració de la Generalitat i el seu sector públic. Només **excepcionalment** es poden crear **subseus**, per raons d'autonomia funcional o organitzativa. La seu es regeix per la data i l'hora oficials a Catalunya.
+    referencia: |-
+      Decret 232/2013, pel qual es crea la Seu electrònica.
+    revisio: revisada
+
+  - id: G19-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Esquema Nacional de Seguretat
+    enunciat: |-
+      Quina finalitat té l'Esquema Nacional de Seguretat (art. 156.2 Llei 40/2015)?
+    opcions:
+      - |-
+        Fixar els formats i estàndards comuns per intercanviar dades entre administracions.
+      - |-
+        Regular el règim sancionador de les infraccions en matèria de protecció de dades.
+      - |-
+        Determinar la política de seguretat en l'ús dels mitjans electrònics.
+      - |-
+        Establir el catàleg de dades i documents que les administracions poden consultar.
+    correcta: C
+    explicacio: |-
+      L'**Esquema Nacional de Seguretat** (ENS), aprovat pel **RD 311/2022**, té per objecte determinar la **política de seguretat** en l'ús dels mitjans electrònics (**art. 156.2 Llei 40/2015**), amb principis bàsics i requisits mínims que garanteixin la protecció de la informació. Els formats i estàndards comuns són propis de l'Esquema Nacional d'Interoperabilitat (RD 4/2010); el règim sancionador de dades és a l'RGPD i la LOPDGDD, i el catàleg de dades interoperables el gestiona l'AOC.
+    referencia: |-
+      Art. 156.2 Llei 40/2015; RD 311/2022.
+    revisio: revisada
+
+  - id: G19-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Fonament de la interoperabilitat
+    enunciat: |-
+      Quin dret de les persones interessades és el fonament de la interoperabilitat entre administracions?
+    opcions:
+      - |-
+        El dret a escollir la llengua oficial en què es tramita el procediment.
+      - |-
+        El dret a obtenir una còpia segellada dels documents que presenten.
+      - |-
+        El dret a ser assistides en l'ús de mitjans electrònics a les oficines.
+      - |-
+        El dret a no aportar documents que ja tingui qualsevol administració.
+    correcta: D
+    explicacio: |-
+      El fonament de la interoperabilitat és el dret a **no aportar documents** que ja tingui l'Administració actuant o que hagi elaborat qualsevol altra administració (**arts. 28.2 i 53.1.d Llei 39/2015**). Perquè aquest dret sigui efectiu, l'Administració obté els documents per les seves xarxes corporatives o per consulta a les plataformes d'intermediació de dades. A Catalunya, l'art. 25.4 Llei 26/2010 disposa que les persones només han de presentar les dades i els documents exigits per la normativa del procediment.
+    referencia: |-
+      Arts. 28.2 i 53.1.d Llei 39/2015; art. 25.4 Llei 26/2010.
+    revisio: revisada
+
+  - id: G19-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Consulta de dades i oposició
+    enunciat: |-
+      L'Administració necessita un certificat que ja consta en una altra administració. Pot consultar-lo sense demanar el consentiment exprés de l'interessat?
+    opcions:
+      - |-
+        Sí, llevat que s'hi oposi expressament o que una llei exigeixi el seu consentiment.
+      - |-
+        No, sempre cal el consentiment exprés i per escrit de l'interessat per a cada consulta.
+      - |-
+        Sí, però només si l'interessat ho ha autoritzat en la sol·licitud marcant una casella.
+      - |-
+        No, perquè l'interessat ha d'aportar ell mateix els documents que li demana la norma.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 28.2 Llei 39/2015**, les administracions han de recaptar els documents per les seves xarxes corporatives o per consulta a les plataformes d'intermediació de dades. **Es presumeix que la consulta està autoritzada**, llevat que l'interessat **s'hi oposi expressament** o que la llei especial aplicable requereixi el seu **consentiment exprés**. No cal, doncs, cap consentiment exprés amb caràcter general ni marcar una casella d'autorització.
+    referencia: |-
+      Art. 28.2 Llei 39/2015.
+    revisio: revisada
+
+  - id: G19-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dimensions de la interoperabilitat
+    enunciat: |-
+      Quina dimensió de la interoperabilitat es refereix als objectius, processos, responsabilitats i autoritzacions de les organitzacions que col·laboren?
+    opcions:
+      - |-
+        La dimensió tècnica.
+      - |-
+        La dimensió organitzativa.
+      - |-
+        La dimensió semàntica.
+      - |-
+        La dimensió temporal.
+    correcta: B
+    explicacio: |-
+      L'ENI distingeix quatre dimensions: la **tècnica** (formats, protocols, connexions i serveis), la **semàntica** (que les dades conservin el mateix significat per a qualsevol aplicació), l'**organitzativa** (objectius, processos, responsabilitats i autoritzacions de les organitzacions que col·laboren) i la **temporal** (accés a la informació i a les seves evidències al llarg del temps).
+    referencia: |-
+      RD 4/2010 (ENI).
+    revisio: revisada
+
+  - id: G19-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tauler electrònic: competència
+    enunciat: |-
+      Quin òrgan ordena la publicació d'un acte al Tauler electrònic de la Generalitat?
+    opcions:
+      - |-
+        El departament competent en matèria d'administració digital, en tots els casos.
+      - |-
+        La unitat que gestiona la Seu electrònica, a petició de qualsevol interessat.
+      - |-
+        L'òrgan competent per publicar l'acte al DOGC o al tauler d'anuncis presencial.
+      - |-
+        El Consorci AOC, com a gestor de l'eina e-TAULER per a totes les administracions.
+    correcta: C
+    explicacio: |-
+      Segons el **Decret 232/2013** (arts. 12 a 18), la publicació al Tauler electrònic l'ordena l'**òrgan competent per publicar l'acte** al DOGC o al tauler d'anuncis presencial. El Tauler és únic, digital i gratuït, s'hi accedeix per la Seu, i la signatura electrònica avançada en garanteix l'autenticitat i la integritat. Ni el gestor tècnic de la Seu ni el Consorci AOC decideixen què s'hi publica.
+    referencia: |-
+      Arts. 12 a 18 Decret 232/2013.
+    revisio: revisada
+
+  - id: G19-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tauler electrònic i DOGC
+    enunciat: |-
+      Un acte s'ha de publicar al DOGC i també es publica al Tauler electrònic, però en dates diferents. Quina data compta per al còmput de terminis?
+    opcions:
+      - |-
+        La del Tauler electrònic, perquè és la primera publicació accessible.
+      - |-
+        La més favorable per a l'interessat de les dues publicacions.
+      - |-
+        La més tardana, perquè garanteix el coneixement de tots els interessats.
+      - |-
+        La del DOGC, perquè el Tauler té caràcter complementari.
+    correcta: D
+    explicacio: |-
+      Segons el **Decret 232/2013**, quan una norma exigeix publicar un acte al diari oficial, el Tauler electrònic té caràcter **complementari** i la publicació hi ha de ser simultània. Si les dates difereixen, **preval la del DOGC** per al còmput de terminis.
+    referencia: |-
+      Decret 232/2013.
+    revisio: revisada
+
+  - id: G19-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Seu electrònica i portal web
+    enunciat: |-
+      El portal web general d'una administració ofereix informació sobre tràmits i enllaça amb la seu electrònica. Quina diferència té respecte de la seu?
+    opcions:
+      - |-
+        El portal no té les garanties de la seu, que és la referència per a la data i l'hora oficials.
+      - |-
+        El portal té les mateixes garanties jurídiques que la seu si l'administració n'és titular.
+      - |-
+        El portal és l'únic lloc on es pot consultar el calendari oficial de dies inhàbils.
+      - |-
+        El portal permet practicar notificacions, i la seu només publica informació general.
+    correcta: A
+    explicacio: |-
+      La seu electrònica és el **punt de referència** per a la **data i l'hora oficials**, el **calendari de dies inhàbils**, el catàleg de tràmits, la **verificació de documents** (CSV) i l'**accés a les notificacions**, i el seu titular respon de la integritat, la veracitat i l'actualització de la informació (art. 38 Llei 40/2015). Un portal web general pot oferir informació i enllaçar a la seu, però **no en té les garanties**.
+    referencia: |-
+      Art. 38 Llei 40/2015.
+    revisio: revisada
+
+  - id: G19-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Avís de notificació
+    enunciat: |-
+      En quins casos ha d'enviar l'Administració un avís al dispositiu o correu electrònic que l'interessat ha comunicat?
+    opcions:
+      - |-
+        Només quan la notificació és electrònica i l'interessat hi està obligat.
+      - |-
+        Sempre que hi ha una notificació a disposició, també si es fa en paper.
+      - |-
+        Només si l'interessat ho sol·licita expressament en cada procediment.
+      - |-
+        Només quan la notificació obre un termini per interposar un recurs.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 41.6 Llei 39/2015**, amb independència que la notificació es faci en paper o per mitjans electrònics, l'Administració ha d'enviar un **avís** al dispositiu electrònic o a l'adreça de correu electrònic que l'interessat hagi comunicat, informant-lo que té una notificació a la seva disposició. L'avís és merament informatiu: la seva manca no impedeix que la notificació sigui vàlida.
+    referencia: |-
+      Art. 41.6 Llei 39/2015.
+    revisio: revisada
+
+  - id: G19-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Trameses de l'EACAT
+    enunciat: |-
+      Què caracteritza la tramesa genèrica de l'EACAT?
+    opcions:
+      - |-
+        Es dissenya a mida per a trameses recurrents i freqüents entre dos òrgans concrets.
+      - |-
+        Només la poden utilitzar les persones físiques per adreçar-se als ens locals.
+      - |-
+        Permet adreçar sol·licituds o comunicacions sense un servei específic previ.
+      - |-
+        Es pot signar amb qualsevol sistema de clau concertada, sense certificat.
+    correcta: C
+    explicacio: |-
+      L'EACAT ofereix dos tipus de trameses. La **tramesa genèrica** permet adreçar una sol·licitud o una comunicació, principalment entre la Generalitat i els ens locals, **sense que calgui un servei específic creat prèviament**, i per signar-la cal la **T-CAT**. La **tramesa-servei**, en canvi, és un tràmit dissenyat a mida per a trameses concretes, recurrents i freqüents entre dos òrgans. L'EACAT és una eina entre administracions, no per a la ciutadania.
+    referencia: |-
+      Catàleg de serveis del Consorci AOC (EACAT).
+    revisio: revisada
+
+  - id: G19-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tauler electrònic: accés
+    enunciat: |-
+      Quina regla d'accés i de difusió s'aplica al Tauler electrònic de la Generalitat?
+    opcions:
+      - |-
+        Cal identificar-se amb certificat digital per consultar qualsevol anunci publicat.
+      - |-
+        Els anuncis s'han d'indexar als cercadors generals per facilitar-ne la difusió.
+      - |-
+        Només hi poden accedir les persones interessades en el procediment de què es tracti.
+      - |-
+        No cal identificació, i el Tauler ha d'impedir la indexació pels cercadors.
+    correcta: D
+    explicacio: |-
+      Segons el **Decret 232/2013**, s'accedeix al Tauler electrònic per la Seu i **no cal identificació**, tot i que la consulta d'algunes dades personals pot requerir-ne. Per protegir aquestes dades, el Tauler ha d'**impedir la indexació** del seu contingut pels cercadors i disposa d'un **cercador propi**. Genera evidències de la data i l'hora de publicació i de retirada.
+    referencia: |-
+      Decret 232/2013.
+    revisio: revisada
+
+  - id: G19-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Seu electrònica: concepte
+    enunciat: |-
+      Què comporta per a l'administració titular la creació d'una seu electrònica (art. 38 Llei 40/2015)?
+    opcions:
+      - |-
+        La responsabilitat sobre la integritat, veracitat i actualització de la informació.
+      - |-
+        L'obligació de traduir-ne tots els continguts a les llengües oficials de la UE.
+      - |-
+        El deure de mantenir-la operativa sense cap interrupció, ni tan sols tècnica.
+      - |-
+        La possibilitat de cedir-ne la titularitat a una empresa privada adjudicatària.
+    correcta: A
+    explicacio: |-
+      La **seu electrònica** és l'adreça electrònica, disponible per als ciutadans per xarxes de telecomunicacions, la titularitat de la qual correspon a una administració o organisme públic en l'exercici de les seves competències (**art. 38 Llei 40/2015**). La seva creació comporta la **responsabilitat del titular** respecte de la **integritat, la veracitat i l'actualització** de la informació i els serveis que s'hi poden consultar. Es pot interrompre per motius tècnics justificats, i la titularitat és sempre pública.
+    referencia: |-
+      Art. 38 Llei 40/2015.
+    revisio: revisada
+
+  - id: G19-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Llei 29/2010
+    enunciat: |-
+      Quina obligació imposa la Llei 29/2010, d'ús dels mitjans electrònics al sector públic de Catalunya, a les entitats del sector públic català?
+    opcions:
+      - |-
+        Contractar els serveis electrònics exclusivament amb prestadors privats acreditats.
+      - |-
+        Treballar en comú, compartir solucions i garantir la interoperabilitat dels sistemes.
+      - |-
+        Crear cadascuna la seva pròpia plataforma de notificacions i el seu propi registre.
+      - |-
+        Substituir totes les oficines presencials per canals digitals en un termini de cinc anys.
+    correcta: B
+    explicacio: |-
+      La **Llei 29/2010** obliga les entitats del sector públic català a **treballar en comú, compartir solucions i garantir la interoperabilitat** dels seus sistemes (art. 4). Les administracions catalanes cooperen per mitjà del **Consorci AOC**, que elabora criteris i recomanacions d'interoperabilitat (art. 7). Precisament per això es promouen serveis comuns i reutilitzables en lloc de solucions aïllades.
+    referencia: |-
+      Arts. 4 i 7 Llei 29/2010.
+    revisio: revisada
+
+  - id: G19-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Límits del dret d'oposició
+    enunciat: |-
+      En quin cas no es pot oposar l'interessat que l'Administració consulti les seves dades a les plataformes d'intermediació?
+    opcions:
+      - |-
+        Quan el procediment s'ha iniciat a sol·licitud de la mateixa persona interessada.
+      - |-
+        Quan les dades consten en un registre públic d'una altra comunitat autònoma.
+      - |-
+        Quan la informació es demana en l'exercici de potestats sancionadores o d'inspecció.
+      - |-
+        Quan la consulta es fa durant el tràmit d'audiència previ a la proposta de resolució.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 28.2 Llei 39/2015**, la consulta de documents i dades per part de l'Administració es presumeix autoritzada, llevat que l'interessat s'hi oposi expressament. Tanmateix, **no s'hi pot oposar** quan la informació es demana en l'exercici de **potestats sancionadores o d'inspecció**. La manera d'iniciar el procediment, l'administració on consten les dades o el tràmit en què es fa la consulta no eliminen el dret d'oposició.
+    referencia: |-
+      Art. 28.2 Llei 39/2015.
+    revisio: revisada
+
+  - id: G19-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Esquema Nacional d'Interoperabilitat
+    enunciat: |-
+      Quins són els principis específics de l'Esquema Nacional d'Interoperabilitat (RD 4/2010)?
+    opcions:
+      - |-
+        Seguretat integral, gestió de riscos, prevenció i resposta davant incidents.
+      - |-
+        Gratuïtat, neutralitat tecnològica i ús obligatori de programari lliure.
+      - |-
+        Proporcionalitat, minimització de dades i limitació de la finalitat del tractament.
+      - |-
+        Qualitat integral, caràcter multidimensional i enfocament de solucions multilaterals.
+    correcta: D
+    explicacio: |-
+      L'**Esquema Nacional d'Interoperabilitat** (RD 4/2010) comprèn els criteris i les recomanacions de seguretat, conservació i normalització de la informació, dels formats i de les aplicacions (art. 156.1 Llei 40/2015). Els seus principis específics són la interoperabilitat com a **qualitat integral**, el seu **caràcter multidimensional** i l'enfocament de **solucions multilaterals**, i es desplega en les normes tècniques d'interoperabilitat. L'opció A recorda els principis de l'ENS, i la C, els de protecció de dades.
+    referencia: |-
+      Art. 156.1 Llei 40/2015; RD 4/2010.
+    revisio: revisada
+
+  - id: G19-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Primera notificació a un obligat
+    enunciat: |-
+      En un procediment iniciat d'ofici, l'interessat està obligat a relacionar-se electrònicament, però l'Administració no té cap dada de contacte per avisar-lo. Com s'ha de fer la primera notificació, segons el RD 203/2021?
+    opcions:
+      - |-
+        En paper, advertint que les següents seran electròniques i que pot indicar on rebre els avisos.
+      - |-
+        Per compareixença a la seu, que s'entén rebutjada si no hi accedeix en deu dies naturals.
+      - |-
+        Per anunci al BOE, perquè la manca de dades de contacte equival a un lloc desconegut.
+      - |-
+        Per la direcció electrònica habilitada única, sense necessitat de cap avís previ.
+    correcta: A
+    explicacio: |-
+      Segons el **RD 203/2021**, en els procediments iniciats d'ofici, quan l'interessat està obligat a la via electrònica però l'Administració no disposa de dades de contacte electròniques per practicar l'avís, la **primera notificació es fa en paper**. S'hi ha d'advertir que les **notificacions següents seran electròniques** i que pot identificar un dispositiu o una adreça de correu per rebre els avisos. Així s'evita el rebuig presumpte d'una notificació electrònica de la qual l'interessat no té cap coneixement.
+    referencia: |-
+      RD 203/2021 (pràctica de les notificacions electròniques).
+    revisio: revisada
+
+  - id: G19-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Avís: mitjans que deixen de funcionar
+    enunciat: |-
+      L'adreça de correu electrònic que una persona va indicar per rebre els avisos de notificació ha deixat de funcionar i no ho ha comunicat. Quina conseqüència té?
+    opcions:
+      - |-
+        L'Administració ha de notificar en paper totes les notificacions pendents.
+      - |-
+        L'Administració no respon dels avisos enviats a l'adreça que no funciona.
+      - |-
+        Les notificacions posades a disposició s'entenen practicades l'endemà.
+      - |-
+        El termini de deu dies per accedir-hi queda suspès fins que es corregeixi.
+    correcta: B
+    explicacio: |-
+      L'interessat que indica un dispositiu o una adreça de correu per rebre els **avisos** ha de comunicar a l'Administració si aquests mitjans deixen de funcionar. **Si no ho fa, l'Administració no respon dels avisos enviats** a aquells mitjans. L'avís és merament informatiu i la seva manca no impedeix que la notificació sigui vàlida (art. 41.6 Llei 39/2015), de manera que no obliga a canviar de canal ni suspèn cap termini.
+    referencia: |-
+      Art. 41.6 Llei 39/2015; RD 203/2021.
+    revisio: revisada
+
+  - id: G19-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Compareixença voluntària a la seu
+    enunciat: |-
+      Una persona física no obligada, que ha triat el paper, accedeix voluntàriament a la seu electrònica i obre una notificació que s'hi ha posat a disposició. Quin efecte té aquest accés?
+    opcions:
+      - |-
+        Cap, perquè en haver triat el paper només la vincula la notificació postal.
+      - |-
+        Només informatiu, fins que l'interessada modifiqui formalment el canal.
+      - |-
+        Té plens efectes jurídics, encara que la persona no hi estigui obligada.
+      - |-
+        Té efectes només si l'accés es produeix dins dels deu dies naturals.
+    correcta: C
+    explicacio: |-
+      Les notificacions en paper també s'han de posar a disposició a la seu perquè l'interessat hi pugui accedir voluntàriament (**art. 42.1 Llei 39/2015**). Segons l'**art. 42.2 RD 203/2021**, amb independència que l'interessat estigui obligat o no a relacionar-se electrònicament, la seva **compareixença voluntària** a la seu i l'**accés al contingut**, o el seu **rebuig exprés**, tenen **plens efectes jurídics**. Si la notificació es practica per diversos mitjans, compta la data de la primera practicada correctament (art. 41.7 Llei 39/2015).
+    referencia: |-
+      Arts. 41.7 i 42.1 Llei 39/2015; art. 42.2 RD 203/2021.
+    revisio: revisada
+
+  - id: G19-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Subseus electròniques
+    enunciat: |-
+      Qui pot acordar la creació d'una subseu electrònica de la Generalitat i per quins motius?
+    opcions:
+      - |-
+        Cada departament, per resolució del conseller, per raons de volum de tràmits.
+      - |-
+        El Parlament, mitjançant una llei, per raons d'autonomia política de l'ens.
+      - |-
+        El Consorci AOC, per raons tècniques de capacitat i disponibilitat dels servidors.
+      - |-
+        El Govern, excepcionalment, per raons d'autonomia funcional o organitzativa.
+    correcta: D
+    explicacio: |-
+      La Seu electrònica de la Generalitat és **única** per a tota l'Administració de la Generalitat i el seu sector públic (**Decret 232/2013**). **Excepcionalment** es poden crear **subseus** per raons d'**autonomia funcional o organitzativa**, per **acord del Govern** (vegeu també l'art. 36 Decret 76/2020). Ni els departaments ni el Consorci AOC no les poden crear pel seu compte.
+    referencia: |-
+      Decret 232/2013; art. 36 Decret 76/2020.
+    revisio: revisada
+
+  - id: G19-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interrupció de la Seu electrònica
+    enunciat: |-
+      En quines condicions es pot interrompre el funcionament de la Seu electrònica de la Generalitat?
+    opcions:
+      - |-
+        Per motius tècnics justificats, amb avís previ i indicant un sistema alternatiu de registre.
+      - |-
+        En qualsevol moment, si s'amplien d'ofici tots els terminis que vencin aquell dia.
+      - |-
+        Només en dies inhàbils i en horari nocturn, sense necessitat d'anunciar-ho prèviament.
+      - |-
+        Per decisió del Govern, publicada al DOGC amb un mes d'antelació com a mínim.
+    correcta: A
+    explicacio: |-
+      Segons el **Decret 232/2013**, la Seu electrònica només es pot **interrompre per motius tècnics o de manteniment justificats** i durant el **temps mínim** imprescindible. La interrupció s'ha d'**anunciar amb antelació** i s'ha d'indicar el **sistema alternatiu de registre** que es pot utilitzar. Si una incidència tècnica impossibilita el funcionament del sistema, es poden ampliar els terminis no vençuts (art. 32.4 Llei 39/2015), però això no és una condició per interrompre-la.
+    referencia: |-
+      Decret 232/2013; art. 32.4 Llei 39/2015.
+    revisio: revisada
+
+  - id: G19-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tauler electrònic: durada de la publicació
+    enunciat: |-
+      Si la normativa d'un acte no fixa durant quant de temps ha d'estar publicat al Tauler electrònic, quant hi ha de romandre?
+    opcions:
+      - |-
+        Un mes, que és el termini supletori general de publicació.
+      - |-
+        El temps estrictament necessari per a la finalitat de la publicació.
+      - |-
+        Indefinidament, perquè el Tauler és també un arxiu històric d'anuncis.
+      - |-
+        Fins que l'acte esdevingui ferm, i com a màxim durant un any.
+    correcta: B
+    explicacio: |-
+      Segons el **Decret 232/2013**, els actes romanen publicats al Tauler electrònic durant el **termini que fixi la seva normativa** i després es despubliquen. Si no n'hi ha cap, la publicació dura el **temps estrictament necessari per a la seva finalitat**. El Tauler genera evidències de la data i l'hora de publicació i de retirada, de manera que no cal mantenir-hi els anuncis indefinidament.
+    referencia: |-
+      Decret 232/2013.
+    revisio: revisada
+
+  - id: G19-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Transmissió de dades entre administracions
+    enunciat: |-
+      Quins límits fixa l'art. 155 de la Llei 40/2015 a la transmissió de dades dels interessats entre administracions?
+    opcions:
+      - |-
+        Només es poden transmetre dades amb el consentiment exprés i escrit de l'interessat.
+      - |-
+        Només es poden cedir dades entre administracions del mateix nivell territorial.
+      - |-
+        S'ha de garantir la seguretat i la protecció de dades i limitar-la a les dades necessàries.
+      - |-
+        Es poden transmetre totes les dades disponibles, sense límits, si ho demana un òrgan.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 155 Llei 40/2015**, cada administració ha de facilitar l'accés de les altres a les dades dels interessats que tingui, especificant-ne les condicions, els protocols i els criteris funcionals o tècnics, amb les **màximes garanties de seguretat, integritat i disponibilitat** i d'acord amb la normativa de **protecció de dades**. L'accés s'ha de **limitar estrictament a les dades necessàries** per a la tramitació. No exigeix el consentiment exprés amb caràcter general ni el limita per nivells territorials.
+    referencia: |-
+      Art. 155 Llei 40/2015.
+    revisio: revisada
+
+  - id: G19-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Règim del registre electrònic de la Generalitat
+    enunciat: |-
+      El Decret 232/2013 regulava també el registre electrònic de la Generalitat. Quina norma en fixa actualment el règim, després de derogar aquell capítol?
+    opcions:
+      - |-
+        La Llei 29/2010, d'ús dels mitjans electrònics al sector públic de Catalunya.
+      - |-
+        El Reial decret 203/2021, que s'aplica directament i amb caràcter exclusiu.
+      - |-
+        L'Ordre PRE/159/2022, que aprova la Guia d'interoperabilitat de la Generalitat.
+      - |-
+        El Decret 76/2020, d'Administració digital.
+    correcta: D
+    explicacio: |-
+      El capítol del **Decret 232/2013** dedicat al registre electrònic es va **derogar amb el Decret 76/2020**, d'Administració digital, que en fixa el **règim actual** a la Generalitat. El Decret 232/2013 continua regulant la Seu electrònica i el Tauler electrònic. La Llei 29/2010 conté els principis de cooperació i interoperabilitat del sector públic català, l'RD 203/2021 és el reglament estatal i l'Ordre PRE/159/2022 aprova la Guia d'interoperabilitat.
+    referencia: |-
+      Decret 76/2020; Decret 232/2013.
+    revisio: revisada
+
+  - id: G19-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Intercanvi registral i consulta d'interoperabilitat
+    enunciat: |-
+      Quina diferència hi ha entre un intercanvi registral i una consulta d'interoperabilitat?
+    opcions:
+      - |-
+        El primer tramet documentació; la segona verifica una dada concreta en una font autoritzada.
+      - |-
+        El primer és només entre ens locals; la segona, només entre la Generalitat i l'Estat.
+      - |-
+        El primer no s'ha de conservar a l'expedient; la segona sí, amb les seves evidències.
+      - |-
+        El primer requereix el consentiment exprés de l'interessat; la segona, no.
+    correcta: A
+    explicacio: |-
+      Cal distingir l'**intercanvi registral**, que **tramet documentació** entre administracions (per exemple, pel SIR), de la **consulta d'interoperabilitat**, que **verifica una dada concreta en una font autoritzada** (per exemple, per Via Oberta o la PID). En tots dos casos el document i les evidències s'han de **conservar a l'expedient**, i els documents electrònics necessiten metadades que n'identifiquin l'origen, la integritat i la vinculació amb l'expedient.
+    referencia: |-
+      Temari; arts. 16.4 i 28.2 Llei 39/2015.
+    revisio: revisada
+
+  - id: G19-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Notificació per mitjans no electrònics
+    enunciat: |-
+      A més de la compareixença espontània en una oficina d'assistència en matèria de registres, en quin altre cas es pot notificar per mitjans no electrònics quan la via electrònica seria la preferent (art. 41.1 Llei 39/2015)?
+    opcions:
+      - |-
+        Quan l'interessat no ha accedit a la notificació electrònica en el termini de cinc dies.
+      - |-
+        Quan cal el lliurament directe per un empleat públic per assegurar l'eficàcia de l'actuació.
+      - |-
+        Quan l'acte notificat és desfavorable i obre un termini per interposar un recurs.
+      - |-
+        Quan l'òrgan competent ho considera més ràpid per raons d'economia processal.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 41.1 Llei 39/2015**, les notificacions es practiquen preferentment per mitjans electrònics, però les administracions poden practicar-les per **mitjans no electrònics** en dos supòsits: quan l'interessat o el representant **compareixen espontàniament** en una oficina d'assistència en matèria de registres i ho sol·liciten, i quan, per **assegurar l'eficàcia de l'actuació administrativa**, cal practicar la notificació per **lliurament directe d'un empleat públic** de l'administració notificant. Ni el caràcter desfavorable de l'acte ni la manca d'accés en pocs dies justifiquen canviar de mitjà.
+    referencia: |-
+      Art. 41.1 Llei 39/2015.
+    revisio: revisada

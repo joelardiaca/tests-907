@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       L'art. 433 regula l'aplicació del patrimoni públic administrat a una destinació pública diferent de la prevista. El dany o l'entorpiment greus del servei al qual estava destinat determinen l'aplicació de la pena més greu prevista en l'article.
     revisio: pendent
+
+  - id: G35-011
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Concepte de delicte: dol i imprudència
+    origen: |-
+      test2024: tema 35, pregunta 1
+    enunciat: |-
+      D'acord amb el Codi penal, quan es castiguen les conductes imprudents?
+    opcions:
+      - |-
+        Només quan la llei ho preveu expressament.
+      - |-
+        Sempre, igual que les conductes doloses.
+      - |-
+        Només si les comet una autoritat o un funcionari.
+      - |-
+        Només si causen un dany superior a un import mínim.
+    correcta: A
+    explicacio: |-
+      Són delictes les accions o omissions **doloses o imprudents** penades per la llei (art. 10 CP), però la imprudència **només es castiga quan la llei ho preveu expressament** (arts. 5 i 12 CP). Un exemple és la falsedat documental per imprudència greu de l'autoritat o funcionari (art. 391).
+    referencia: |-
+      Arts. 5, 10 i 12 CP
+    revisio: revisada
+
+  - id: G35-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Eximents i atenuants
+    origen: |-
+      test2024: tema 35, pregunta 2
+    enunciat: |-
+      Què es pot apreciar si, en un supòsit de legítima defensa, manca algun dels requisits que exigeix l'article 20 del Codi penal?
+    opcions:
+      - |-
+        L'eximent completa, igualment.
+      - |-
+        Una causa d'extinció de la responsabilitat.
+      - |-
+        Una atenuant d'eximent incompleta.
+      - |-
+        Una agreujant per excés en la defensa.
+    correcta: C
+    explicacio: |-
+      Les **eximents** de l'art. 20 CP exclouen la responsabilitat criminal quan concorren **tots** els requisits. Si en falta algun, es pot apreciar una **atenuant d'eximent incompleta** (art. 21.1). L'extinció de la responsabilitat (art. 130) és una altra categoria: compliment de la condemna, prescripció o indult.
+    referencia: |-
+      Arts. 20, 21 i 130 CP
+    revisio: revisada
+
+  - id: G35-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Funcionari públic a efectes penals
+    origen: |-
+      test2024: tema 35, pregunta 3
+    enunciat: |-
+      Pot tenir la condició de funcionari públic a efectes penals una persona amb contracte laboral que participa en l'exercici de funcions públiques per nomenament de l'autoritat competent?
+    opcions:
+      - |-
+        No, perquè només ho és el personal funcionari de carrera.
+      - |-
+        Sí, perquè el concepte penal de funcionari és funcional.
+      - |-
+        No, perquè el personal laboral sempre respon com a particular.
+      - |-
+        Només si té la condició d'autoritat per raó del seu càrrec.
+    correcta: B
+    explicacio: |-
+      L'art. 24.2 CP considera funcionari públic qui **participa en l'exercici de funcions públiques** per disposició de la llei, per elecció o per nomenament d'autoritat competent. És un **concepte funcional** que pot abastar el personal de carrera, l'interí i el laboral. L'autoritat (art. 24.1) és una categoria diferent: per exemple, els membres de les assemblees legislatives.
+    referencia: |-
+      Art. 24 CP
+    revisio: revisada
+
+  - id: G35-014
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Penes: multa
+    origen: |-
+      test2024: tema 35, pregunta 4
+    enunciat: |-
+      En el sistema de dies multa, quin és l'interval de la quota diària per a les persones físiques?
+    opcions:
+      - |-
+        De 2 a 400 euros.
+      - |-
+        De 30 a 5.000 euros.
+      - |-
+        De 3 a 500 euros.
+      - |-
+        De 6 a 1.000 euros.
+    correcta: A
+    explicacio: |-
+      L'art. 50.4 CP fixa una quota diària de **2 a 400 euros** per a les **persones físiques** i de 30 a 5.000 euros per a les persones jurídiques. Les penes poden ser privatives de llibertat, privatives de drets (inhabilitació, suspensió) o de multa (art. 32).
+    referencia: |-
+      Arts. 32 i 50 CP
+    revisio: revisada
+
+  - id: G35-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Responsabilitat penal de les persones jurídiques
+    origen: |-
+      test2024: tema 35, pregunta 5
+    enunciat: |-
+      En quins delictes contra l'Administració pública preveu expressament el Codi penal la responsabilitat de les persones jurídiques?
+    opcions:
+      - |-
+        En la prevaricació, la desobediència i el nomenament il·legal.
+      - |-
+        En tots els delictes del títol XIX, sense cap excepció.
+      - |-
+        En cap: d'aquests delictes només en responen les persones físiques.
+      - |-
+        En el suborn, el tràfic d'influències i la malversació, entre d'altres.
+    correcta: D
+    explicacio: |-
+      La responsabilitat penal de les persones jurídiques requereix **previsió expressa** i els requisits de l'art. 31 bis. En el títol XIX, el CP la preveu, entre altres, en el **suborn** (art. 427 bis), el **tràfic d'influències** (art. 430) i la **malversació** (art. 435.5). Els particulars, a més, poden respondre com a partícips o com a autors de tipus com el suborn actiu. L'art. 31 quinquies exclou l'Estat i les administracions públiques.
+    referencia: |-
+      Arts. 31 bis, 427 bis, 430 i 435 CP
+    revisio: revisada
+
+  - id: G35-016
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Prevaricació administrativa: elements
+    origen: |-
+      test2024: tema 35, pregunta 6
+    enunciat: |-
+      Una autoritat dicta un acte administratiu que posteriorment s'anul·la per un vici de nul·litat. Comet per aquest sol fet un delicte de prevaricació?
+    opcions:
+      - |-
+        Sí, perquè la nul·litat de l'acte acredita l'arbitrarietat.
+      - |-
+        No necessàriament: cal arbitrarietat i saber que és injust.
+      - |-
+        Sí, si l'acte anul·lat ha causat un perjudici a tercers.
+      - |-
+        No, perquè la prevaricació només afecta els reglaments.
+    correcta: B
+    explicacio: |-
+      La **prevaricació administrativa** (art. 404 CP) exigeix una **resolució** en un assumpte administratiu, **arbitrària** (sense cap justificació jurídica mínimament raonable) i dictada **sabent que és injusta**. Una infracció administrativa, fins i tot si comporta la nul·litat, no acredita per si sola aquests elements. La pena és d'inhabilitació especial de nou a quinze anys.
+    referencia: |-
+      Art. 404 CP
+    revisio: revisada
+
+  - id: G35-017
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Nomenament il·legal: conductes
+    origen: |-
+      test2024: tema 35, pregunta 7
+    enunciat: |-
+      Quines conductes castiga l'article 405 del Codi penal en relació amb els nomenaments il·legals?
+    opcions:
+      - |-
+        Proposar, nomenar o donar possessió a qui no compleix els requisits.
+      - |-
+        Només nomenar, però no proposar ni donar possessió del càrrec.
+      - |-
+        Nomenar per error una persona que no compleix els requisits.
+      - |-
+        Acceptar un nomenament sabent que no es compleixen els requisits.
+    correcta: A
+    explicacio: |-
+      L'art. 405 castiga l'autoritat o el funcionari que, coneixent la il·legalitat, **proposa, nomena o dona possessió** d'un càrrec públic a una persona que no compleix els requisits legals: la proposta ja és una conducta tipificada. Cal coneixement, no n'hi ha prou amb un error. L'**acceptació** conscient és un altre tipus, l'art. 406.
+    referencia: |-
+      Arts. 405 i 406 CP
+    revisio: revisada
+
+  - id: G35-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Nomenament il·legal: penes
+    origen: |-
+      test2024: tema 35, pregunta 8
+    enunciat: |-
+      Quina pena preveu l'article 405 del Codi penal per a l'autoritat que nomena conscientment una persona que no compleix els requisits legals?
+    opcions:
+      - |-
+        Presó de sis mesos a dos anys i inhabilitació especial.
+      - |-
+        Inhabilitació especial per a càrrec públic de nou a quinze anys.
+      - |-
+        Multa de tres a vuit mesos i suspensió d'un a tres anys.
+      - |-
+        Només multa, igual que la persona que accepta.
+    correcta: C
+    explicacio: |-
+      L'art. 405 preveu **multa de tres a vuit mesos i suspensió** d'ocupació o càrrec públic **d'un a tres anys**. L'art. 406 castiga amb la mateixa multa, i **exclusivament amb multa**, qui accepta el nomenament sabent que no compleix els requisits. La inhabilitació de nou a quinze anys és la pena de la prevaricació.
+    referencia: |-
+      Arts. 405 i 406 CP
+    revisio: revisada
+
+  - id: G35-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Abandó de destinació i omissió del deure de perseguir delictes
+    origen: |-
+      test2024: tema 35, pregunta 9
+    enunciat: |-
+      Un funcionari abandona la seva destinació amb la finalitat específica d'evitar perseguir un delicte. Quin tipus penal s'hi aplica?
+    opcions:
+      - |-
+        L'omissió del deure de perseguir delictes (art. 408).
+      - |-
+        L'abandó individual de destinació (art. 407).
+      - |-
+        L'abandó col·lectiu d'un servei públic (art. 409).
+      - |-
+        La desobediència a una ordre superior (art. 410).
+    correcta: B
+    explicacio: |-
+      L'**art. 407** castiga l'abandó de destinació amb la **finalitat específica** d'evitar impedir o perseguir un delicte o d'executar una pena. L'**art. 408**, en canvi, se centra en la **inacció deliberada** de qui té el deure funcional de perseguir el delicte, encara que continuï al seu lloc. L'art. 409 regula l'abandó col·lectiu.
+    referencia: |-
+      Arts. 407 a 409 CP
+    revisio: revisada
+
+  - id: G35-020
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Falsedat documental: modalitats
+    origen: |-
+      test2024: tema 35, pregunta 10
+    enunciat: |-
+      En exercici de les seves funcions, un funcionari fa constar en una acta autèntica un resultat d'inspecció que sap que és fals. Quina modalitat de l'article 390.1 del Codi penal és?
+    opcions:
+      - |-
+        Alterar un element essencial d'un document.
+      - |-
+        Simular un document per induir a error.
+      - |-
+        Atribuir manifestacions a qui no les va fer.
+      - |-
+        Faltar a la veritat en la narració dels fets.
+    correcta: D
+    explicacio: |-
+      L'art. 390.1 distingeix quatre modalitats: alterar un element essencial, simular un document, fingir la intervenció de persones o atribuir-los manifestacions diferents, i **faltar a la veritat en la narració dels fets** (falsedat ideològica). Fer constar en una acta autèntica un resultat fals és aquesta última, que només pot cometre l'autoritat o funcionari: als particulars només se'ls apliquen les tres primeres (art. 392).
+    referencia: |-
+      Arts. 390 i 392 CP
+    revisio: revisada
+
+  - id: G35-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Títol XIX del Codi penal
+    enunciat: |-
+      En quins articles del Codi penal es regula el títol XIX, dels delictes contra l'Administració pública?
+    opcions:
+      - |-
+        Arts. 404 a 445.
+      - |-
+        Arts. 390 a 400 bis.
+      - |-
+        Arts. 446 a 471 bis.
+      - |-
+        Arts. 472 a 484.
+    correcta: A
+    explicacio: |-
+      El **títol XIX** del llibre II del CP (**arts. 404 a 445**) protegeix el funcionament de l'Administració al servei objectiu dels interessos generals (art. 103.1 CE). Els arts. 390 a 400 bis regulen les falsedats documentals i de certificats (títol XVIII), els arts. 446 a 471 bis són els delictes contra l'Administració de justícia (títol XX) i els arts. 472 a 484 regulen la rebel·lió.
+    referencia: |-
+      Títol XIX del llibre II del CP (LO 10/1995); art. 103.1 CE
+    revisio: revisada
+
+  - id: G35-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Desobediència
+    enunciat: |-
+      Quina conducta castiga l'art. 410.1 del Codi penal (desobediència)?
+    opcions:
+      - |-
+        No prestar l'auxili degut que ha requerit una autoritat competent per a un servei públic.
+      - |-
+        Negar-se obertament a complir resolucions judicials o ordres superiors dictades dins la competència.
+      - |-
+        Abandonar la destinació amb la finalitat d'evitar perseguir un delicte del qual es té notícia.
+      - |-
+        Revelar secrets o informacions que coneix per raó del càrrec i que s'han de mantenir reservats.
+    correcta: B
+    explicacio: |-
+      L'art. 410.1 castiga l'autoritat o funcionari que **es nega obertament** a complir resolucions judicials o decisions o ordres de l'autoritat superior, adoptades dins l'àmbit de la seva competència i amb les formalitats legals. No prestar l'auxili requerit és la denegació d'auxili (art. 412), l'abandó amb aquesta finalitat és l'art. 407 i la revelació de secrets, l'art. 417.
+    referencia: |-
+      Art. 410.1 CP
+    revisio: revisada
+
+  - id: G35-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Malversació per apropiació
+    enunciat: |-
+      Un funcionari que gestiona la caixa d'un servei es queda per a ell diners públics que té al seu càrrec per raó de les funcions. Quin delicte comet?
+    opcions:
+      - |-
+        Prevaricació, perquè actua arbitràriament en un assumpte administratiu.
+      - |-
+        Frau, perquè utilitza un artifici per defraudar l'ens públic on treballa.
+      - |-
+        Malversació, perquè s'apropia amb ànim de lucre de patrimoni públic.
+      - |-
+        Tràfic d'influències, perquè es prevaleix del càrrec per obtenir un benefici.
+    correcta: C
+    explicacio: |-
+      L'art. 432 castiga l'autoritat o funcionari que, amb **ànim de lucre**, **s'apropia** del patrimoni públic que té a càrrec seu per raó o amb ocasió de les funcions, o consent que un tercer se n'apropiï. La prevaricació exigeix dictar una resolució, el frau de l'art. 436 es produeix en actes de contractació o de liquidació i el tràfic d'influències consisteix a influir en una altra autoritat perquè resolgui.
+    referencia: |-
+      Art. 432 CP
+    revisio: revisada
+
+  - id: G35-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Suborn actiu
+    enunciat: |-
+      Un empresari ofereix diners a un funcionari perquè resolgui a favor seu un expedient. Quin delicte comet l'empresari?
+    opcions:
+      - |-
+        Cap, perquè el suborn és un delicte especial que només pot cometre el funcionari.
+      - |-
+        Tràfic d'influències, perquè pretén obtenir una resolució que el beneficiï.
+      - |-
+        Només temptativa de suborn passiu, en cas que el funcionari rebutgi l'oferta.
+      - |-
+        Suborn actiu, que castiga el particular que ofereix o lliura l'avantatge.
+    correcta: D
+    explicacio: |-
+      L'art. 424 tipifica el **suborn actiu**: el particular que **ofereix o lliura** un regal, favor o retribució a una autoritat o funcionari, també quan ho fa responent a una sol·licitud d'aquest. El suborn passiu (arts. 419 a 422) és el que comet el funcionari. Oferir un avantatge a qui ha de resoldre és la conducta pròpia del suborn, no del tràfic d'influències.
+    referencia: |-
+      Art. 424 CP
+    revisio: revisada
+
+  - id: G35-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Exaccions il·legals
+    enunciat: |-
+      Un funcionari exigeix als ciutadans el pagament d'una taxa per un import superior al que fixa la normativa, sense quedar-se els diners. Quin delicte comet?
+    opcions:
+      - |-
+        Exaccions il·legals, perquè exigeix drets o tarifes no deguts o superiors als legals.
+      - |-
+        Malversació, perquè dona als ingressos públics una destinació diferent de la prevista.
+      - |-
+        Suborn passiu, perquè rep una quantitat a canvi d'un acte propi del seu càrrec.
+      - |-
+        Cap, perquè l'import es cobra per a l'Administració i no en profit propi.
+    correcta: A
+    explicacio: |-
+      L'art. 437 castiga l'autoritat o funcionari que **exigeix**, directament o indirectament, drets, tarifes aranzelàries o minutes **no deguts o per un import superior al legal**. El tipus se centra en l'exigència del pagament, sense perjudici del reintegrament que correspongui, i no requereix que l'autor se n'apropiï. No hi ha desviament del patrimoni públic (malversació) ni contrapartida per un acte (suborn).
+    referencia: |-
+      Art. 437 CP
+    revisio: revisada
+
+  - id: G35-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte de document
+    enunciat: |-
+      Segons l'art. 26 del Codi penal, què es considera document a efectes penals?
+    opcions:
+      - |-
+        L'escrit en paper que incorpora una declaració de voluntat i la signatura manuscrita de l'autor.
+      - |-
+        El suport material que incorpora dades, fets o narracions amb eficàcia probatòria o rellevància jurídica.
+      - |-
+        El suport en paper o electrònic expedit per una autoritat o funcionari en l'exercici de les funcions.
+      - |-
+        El suport inscrit en un registre públic que acredita fets o actes jurídics amb efectes davant tercers.
+    correcta: B
+    explicacio: |-
+      L'art. 26 CP considera document **tot suport material que expressi o incorpori dades, fets o narracions amb eficàcia probatòria** o qualsevol altre tipus de rellevància jurídica. Pot ser electrònic i no cal que l'expedeixi una autoritat: els documents privats també poden ser objecte de falsedat, i la inscripció registral no és un requisit.
+    referencia: |-
+      Art. 26 CP
+    revisio: revisada
+
+  - id: G35-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Tràfic d'influències
+    enunciat: |-
+      Un particular aprofita la seva amistat amb el director general per influir-hi i aconseguir una resolució que li reportarà un benefici econòmic. Quin delicte pot cometre?
+    opcions:
+      - |-
+        Cap, perquè el tràfic d'influències només el pot cometre una autoritat o un funcionari.
+      - |-
+        Suborn actiu, perquè pretén que l'autoritat dicti una resolució que el beneficiï.
+      - |-
+        Tràfic d'influències, perquè l'art. 429 castiga també el particular que influeix.
+      - |-
+        Prevaricació com a autor, perquè promou la resolució injusta que es dicta.
+    correcta: C
+    explicacio: |-
+      L'art. 429 castiga el **particular** que influeix en una autoritat o funcionari **prevalent-se d'una relació personal** amb aquest o amb una altra autoritat per obtenir una resolució que li pugui generar un **benefici econòmic**, directe o indirecte. L'art. 428 regula la mateixa conducta quan l'autor és una autoritat o funcionari. Cal un aprofitament real de la relació: la mera petició o recomanació no n'hi ha prou. La prevaricació, delicte especial, només la comet com a autor qui dicta la resolució.
+    referencia: |-
+      Arts. 428 i 429 CP
+    revisio: revisada
+
+  - id: G35-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Temptativa
+    enunciat: |-
+      Segons l'art. 16 del Codi penal, quan hi ha temptativa de delicte?
+    opcions:
+      - |-
+        Quan l'autor desisteix voluntàriament de l'execució i impedeix que es produeixi el resultat.
+      - |-
+        Quan el subjecte prepara els mitjans per al delicte, encara que no n'iniciï l'execució.
+      - |-
+        Quan el subjecte executa tots els actes i el resultat es produeix més tard del previst.
+      - |-
+        Quan s'inicia l'execució per fets exteriors i el resultat no es produeix per causes alienes.
+    correcta: D
+    explicacio: |-
+      Hi ha **temptativa** quan el subjecte dona **principi a l'execució** del delicte directament per fets exteriors, practicant tots o part dels actes que objectivament haurien de produir el resultat, i aquest **no es produeix per causes independents de la seva voluntat** (art. 16.1). Els simples actes preparatoris no són temptativa, i el desistiment voluntari que evita el resultat eximeix de la responsabilitat pel delicte intentat (art. 16.2). Si el resultat es produeix, el delicte és consumat.
+    referencia: |-
+      Arts. 15 i 16 CP
+    revisio: revisada
+
+  - id: G35-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Retroactivitat de la llei penal favorable
+    enunciat: |-
+      Una reforma del Codi penal redueix la pena d'un delicte. Una persona condemnada per aquest delicte amb sentència ferma ja està complint la pena. Pot beneficiar-se de la reforma?
+    opcions:
+      - |-
+        Sí, perquè la llei penal favorable té efecte retroactiu encara que hi hagi sentència ferma.
+      - |-
+        No, perquè la reforma només s'aplica als fets comesos després de la seva entrada en vigor.
+      - |-
+        Només si el procés no havia arribat al judici oral quan la reforma va entrar en vigor.
+      - |-
+        Només si la llei de reforma ho preveu expressament en una disposició transitòria.
+    correcta: A
+    explicacio: |-
+      Les lleis penals que afavoreixen el reu tenen **efecte retroactiu**, **encara que en entrar en vigor hi hagi sentència ferma** i la persona estigui complint condemna (art. 2.2 CP). La irretroactivitat protegeix davant les lleis penals desfavorables (art. 9.3 CE). Les disposicions transitòries poden concretar com es revisen les condemnes, però no són la font del dret a la retroactivitat.
+    referencia: |-
+      Art. 2.2 CP; arts. 9.3 i 25.1 CE
+    revisio: revisada
+
+  - id: G35-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Prevaricació en òrgans col·legiats
+    enunciat: |-
+      Un òrgan col·legiat aprova per majoria una resolució arbitrària en un assumpte administratiu. Qui en pot respondre com a autor de prevaricació?
+    opcions:
+      - |-
+        Només qui presideix l'òrgan, perquè és qui signa la resolució adoptada.
+      - |-
+        Els membres que hi voten a favor sabent que la resolució és arbitrària.
+      - |-
+        Tots els membres de l'òrgan, inclosos els que hi voten en contra.
+      - |-
+        Només el secretari, perquè és qui certifica l'acord i n'estén l'acta.
+    correcta: B
+    explicacio: |-
+      En un **òrgan col·legiat**, el **vot favorable** pot integrar la participació en la decisió si concorren la resta d'elements de l'art. 404: una resolució en un assumpte administratiu, arbitrària i adoptada **amb coneixement de la seva injustícia**. Qui hi vota en contra no participa en la decisió, i la signatura del president o la certificació del secretari no desplacen la responsabilitat dels qui l'han adoptada.
+    referencia: |-
+      Art. 404 CP
+    revisio: revisada
+
+  - id: G35-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Desobediència: límit del deure d'obediència
+    enunciat: |-
+      Un funcionari rep una ordre del seu superior que infringeix de manera manifesta, clara i terminant un precepte legal, i es nega a complir-la. Quina conseqüència penal té la negativa?
+    opcions:
+      - |-
+        Comet desobediència, perquè l'ordre s'ha de complir i impugnar-la després.
+      - |-
+        Comet desobediència atenuada, perquè actua per un motiu legítim.
+      - |-
+        No incorre en responsabilitat penal per desobediència (art. 410.2).
+      - |-
+        Només queda exempt si ha advertit abans el superior per escrit.
+    correcta: C
+    explicacio: |-
+      L'art. 410.2 exclou la responsabilitat criminal per desobediència quan el mandat constitueix una **infracció manifesta, clara i terminant** d'un precepte de llei o de qualsevol altra disposició general. És una regla específica d'aquest delicte: no la configura com una atenuant ni exigeix cap advertiment previ per escrit.
+    referencia: |-
+      Art. 410.2 CP
+    revisio: revisada
+
+  - id: G35-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Infidelitat en la custòdia de documents
+    enunciat: |-
+      Un funcionari amaga en un armari un expedient que té confiat per raó del càrrec perquè ningú no el trobi, però no el destrueix ni l'altera. Quina és la qualificació més adequada?
+    opcions:
+      - |-
+        No és delicte, perquè el document es conserva íntegre i es pot recuperar.
+      - |-
+        Prevaricació per omissió, perquè impedeix que l'expedient es resolgui.
+      - |-
+        Només una falta disciplinària, perquè no hi ha sostracció del document.
+      - |-
+        Infidelitat en la custòdia de documents, perquè ocultar-lo és conducta típica.
+    correcta: D
+    explicacio: |-
+      L'art. 413 castiga l'autoritat o funcionari que **sostreu, destrueix, inutilitza o oculta**, totalment o parcialment, documents la custòdia dels quals li està encomanada per raó del càrrec. L'**ocultació** ja integra la conducta encara que el document es conservi intacte. La prevaricació exigeix dictar una resolució arbitrària.
+    referencia: |-
+      Art. 413 CP
+    revisio: revisada
+
+  - id: G35-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Aprofitament de secrets pel particular
+    enunciat: |-
+      Un funcionari revela a un empresari una informació reservada que coneix pel càrrec, i l'empresari l'aprofita per obtenir un benefici. Quin precepte castiga específicament la conducta de l'empresari?
+    opcions:
+      - |-
+        L'art. 418, que castiga el particular que aprofita el secret obtingut d'un funcionari.
+      - |-
+        L'art. 417, que castiga la revelació de secrets coneguts per raó de l'ofici o el càrrec.
+      - |-
+        L'art. 415, que castiga l'accés indegut a documents secrets confiats per raó del càrrec.
+      - |-
+        L'art. 442, que castiga l'ús d'informació privilegiada per obtenir un benefici econòmic.
+    correcta: A
+    explicacio: |-
+      L'art. 418 castiga el **particular** que **aprofita** per a ell mateix o per a un tercer el secret o la informació privilegiada que ha obtingut d'una autoritat o funcionari. La revelació és la conducta del funcionari (art. 417), l'art. 415 es refereix al custodi de documents secrets i l'art. 442 castiga l'ús lucratiu que en fa el mateix titular del càrrec.
+    referencia: |-
+      Arts. 417, 418 i 442 CP
+    revisio: revisada
+
+  - id: G35-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Suborn: recompensa posterior
+    enunciat: |-
+      Un funcionari rep un regal valuós d'una empresa com a recompensa per haver dictat a favor seu, sense cap pacte previ, una resolució contrària als deures del càrrec. Com es qualifica la recepció del regal?
+    opcions:
+      - |-
+        No és punible, perquè la resolució es va dictar abans i sense cap pacte previ.
+      - |-
+        Suborn, amb les penes de l'acte contrari al càrrec, com a recompensa posterior.
+      - |-
+        Només com a regal en consideració al càrrec, perquè no hi va haver cap pacte.
+      - |-
+        Tràfic d'influències, perquè la resolució ha generat un benefici econòmic.
+    correcta: B
+    explicacio: |-
+      L'art. 421 aplica les penes dels arts. 419 o 420 quan l'avantatge se sol·licita o es rep **com a recompensa** per la conducta descrita en aquests articles. Si l'acte recompensat era contrari als deures del càrrec, s'aplica la pena de l'art. 419. El regal en consideració al càrrec (art. 422) no està vinculat a cap acte concret, i aquí el regal premia una resolució determinada.
+    referencia: |-
+      Arts. 419, 421 i 422 CP
+    revisio: revisada
+
+  - id: G35-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Penes: inhabilitació i suspensió
+    enunciat: |-
+      Quina diferència hi ha entre la pena d'inhabilitació especial per a ocupació o càrrec públic i la de suspensió d'ocupació o càrrec públic?
+    opcions:
+      - |-
+        Cap de substancial: totes dues impedeixen exercir el càrrec temporalment i després s'hi torna.
+      - |-
+        La suspensió comporta la pèrdua definitiva del càrrec, i la inhabilitació només temporal.
+      - |-
+        La inhabilitació comporta la pèrdua definitiva del càrrec, i la suspensió n'impedeix l'exercici.
+      - |-
+        La inhabilitació especial abasta tots els càrrecs públics, i la suspensió només el que s'ocupa.
+    correcta: C
+    explicacio: |-
+      La **inhabilitació especial** comporta la **pèrdua definitiva** del càrrec o ocupació sobre el qual recau i impedeix obtenir-lo, o obtenir-ne un d'anàleg, durant la condemna (art. 42 CP). La **suspensió** només priva de l'**exercici** del càrrec mentre dura la pena (art. 43). Privar de tots els honors, ocupacions i càrrecs públics és propi de la inhabilitació absoluta (art. 41).
+    referencia: |-
+      Arts. 41 a 43 CP
+    revisio: revisada
+
+  - id: G35-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Frau a l'Administració
+    enunciat: |-
+      Sobre el frau de l'art. 436 del Codi penal en la contractació pública, quina afirmació és correcta?
+    opcions:
+      - |-
+        Requereix que el perjudici econòmic per a l'ens públic s'arribi a produir.
+      - |-
+        Només el pot cometre l'autoritat o funcionari, no el particular concertat.
+      - |-
+        Només s'aplica als contractes subjectes a regulació harmonitzada.
+      - |-
+        Es consuma amb el concert o l'artifici, encara que no es causi perjudici.
+    correcta: D
+    explicacio: |-
+      L'art. 436 castiga l'autoritat o funcionari que, intervenint per raó del càrrec en actes de **contractació pública** o en **liquidacions d'efectes o havers públics**, **es concerta** amb els interessats o utilitza un altre artifici **per defraudar** un ens públic. El tipus se centra en el concert o l'artifici amb finalitat defraudatòria i **no exigeix que el perjudici es materialitzi**. El particular concertat també és castigat, i el precepte no es limita a cap categoria de contractes.
+    referencia: |-
+      Art. 436 CP
+    revisio: revisada
+
+  - id: G35-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Actes preparatoris punibles
+    enunciat: |-
+      Dos funcionaris es posen d'acord per apropiar-se de fons públics que gestionen, però són descoberts abans de començar a executar el pla. Quin tractament penal té el fet?
+    opcions:
+      - |-
+        És punible com a conspiració, amb la pena inferior en un o dos graus a la del delicte.
+      - |-
+        No és punible, perquè no han arribat a iniciar l'execució del delicte de malversació.
+      - |-
+        És punible com a temptativa de malversació, perquè ja hi havia un acord ferm i concret.
+      - |-
+        Només és punible si han proposat a un tercer que participi en l'apropiació dels fons.
+    correcta: A
+    explicacio: |-
+      L'art. 445 declara punibles la **provocació, la conspiració i la proposició** per cometre els delictes del títol XIX, amb la **pena inferior en un o dos graus**. El concert de dues o més persones que decideixen executar un delicte és conspiració (art. 17.1). No cal cap proposició a un tercer: el simple acord ja és punible en virtut de l'art. 445.
+    referencia: |-
+      Arts. 17 i 445 CP
+    revisio: revisada
+
+  - id: G35-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Suborn: exempció del particular que denuncia
+    enunciat: |-
+      Un particular accedeix ocasionalment a la sol·licitud de suborn d'un funcionari i li paga. Segons l'art. 426 del Codi penal, en quines condicions queda exempt de pena?
+    opcions:
+      - |-
+        Si denuncia el fet abans de la sentència ferma, amb independència del temps transcorregut.
+      - |-
+        Si el denuncia abans que s'obri el procediment i dins dels dos mesos següents als fets.
+      - |-
+        Si el denuncia dins dels sis mesos següents i retorna l'avantatge que n'hagi obtingut.
+      - |-
+        Si el denuncia dins l'any següent, encara que ja s'hagi obert el procediment penal.
+    correcta: B
+    explicacio: |-
+      L'art. 426 eximeix de pena el particular que ha **accedit ocasionalment** a la sol·licitud de suborn d'una autoritat o funcionari si **denuncia el fet** davant l'autoritat que té el deure d'investigar-lo **abans de l'obertura del procediment** i **dins dels dos mesos** següents a la data dels fets. Les dues condicions són acumulatives, i la denúncia posterior a l'obertura del procediment no dona lloc a l'exempció.
+    referencia: |-
+      Art. 426 CP
+    revisio: revisada
+
+  - id: G35-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Malversació per usos privats
+    enunciat: |-
+      Un funcionari destina temporalment a usos privats un vehicle públic que té encomanat, sense ànim d'apropiar-se'l (art. 432 bis CP). Quan s'apliquen les penes de la malversació per apropiació?
+    opcions:
+      - |-
+        Si no el retorna dins el mes següent a la comunicació de l'Administració.
+      - |-
+        Si no el retorna abans que es dicti la sentència de primera instància.
+      - |-
+        Si no el reintegra dins dels deu dies següents a la incoació del procés.
+      - |-
+        Si l'ús privat dura més de tres mesos, amb independència del reintegrament.
+    correcta: C
+    explicacio: |-
+      L'art. 432 bis castiga la destinació del patrimoni públic a **usos privats** sense ànim d'apropiar-se'l. Si els **mateixos elements patrimonials** no es reintegren **dins dels deu dies següents a la incoació del procés**, s'imposen les penes de l'art. 432. El termini es compta des de la incoació del procés, no des d'un requeriment administratiu, i la durada de l'ús no és el criteri que fixa el precepte.
+    referencia: |-
+      Art. 432 bis CP (LO 14/2022)
+    revisio: revisada
+
+  - id: G35-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Malversació: circumstàncies agreujants
+    enunciat: |-
+      En la malversació per apropiació, quina de les circumstàncies següents agreuja la pena segons l'art. 432.2 del Codi penal?
+    opcions:
+      - |-
+        Que l'autor tingui la condició d'autoritat i no la de simple funcionari.
+      - |-
+        Que l'apropiació es produeixi en una entitat del sector públic instrumental.
+      - |-
+        Que l'autor, en lloc d'apropiar-se'ls, consenti que un tercer se n'apropiï.
+      - |-
+        Que el perjudici o el valor del patrimoni apropiat excedeixi de 50.000 euros.
+    correcta: D
+    explicacio: |-
+      L'art. 432.2 agreuja la pena, entre altres casos, quan hi ha un dany o entorpiment greu al servei públic, quan el perjudici o el valor del patrimoni apropiat **excedeix de 50.000 euros**, quan els béns tenen valor artístic, històric, cultural o científic, o quan són efectes destinats a pal·liar una calamitat pública. Si excedeix de 250.000 euros, la presó s'imposa en la meitat superior. Consentir que un tercer s'apropiï dels béns ja forma part del tipus bàsic, i la condició d'autoritat no és cap agreujant.
+    referencia: |-
+      Art. 432.2 i 3 CP
+    revisio: revisada
+
+  - id: G35-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Malversació: reparació del perjudici
+    enunciat: |-
+      Segons l'art. 434 del Codi penal, quin efecte té que el culpable de malversació repari efectivament i íntegrament el perjudici causat abans de l'inici del judici oral?
+    opcions:
+      - |-
+        Permet imposar la pena inferior en un o dos graus.
+      - |-
+        Exclou la pena de presó i deixa només la inhabilitació.
+      - |-
+        Exclou tota responsabilitat penal pel delicte comès.
+      - |-
+        Permet suspendre la pena si no supera cinc anys de presó.
+    correcta: A
+    explicacio: |-
+      L'art. 434 permet als tribunals imposar la **pena inferior en un o dos graus** si el culpable **repara de manera efectiva i íntegra el perjudici** causat al patrimoni públic **abans de l'inici del judici oral**, o si col·labora activament i eficaçment en l'obtenció de proves decisives en els termes del precepte. No és una excusa absolutòria: la responsabilitat penal subsisteix, però amb una pena reduïda.
+    referencia: |-
+      Art. 434 CP
+    revisio: revisada
+
+  - id: G35-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Enriquiment injustificat
+    enunciat: |-
+      Quin d'aquests requisits exigeix el delicte d'enriquiment injustificat de l'art. 438 bis del Codi penal?
+    opcions:
+      - |-
+        Que l'increment patrimonial no justificat superi els 50.000 euros.
+      - |-
+        Que el subjecte es negui obertament a atendre els requeriments de comprovació.
+      - |-
+        Que l'increment patrimonial s'hagi produït exclusivament durant el càrrec.
+      - |-
+        Que el subjecte sigui qualsevol funcionari, encara que no tingui la condició d'autoritat.
+    correcta: B
+    explicacio: |-
+      L'art. 438 bis s'aplica a l'**autoritat** que, durant el càrrec o **fins a cinc anys després del cessament**, obté un increment patrimonial o una cancel·lació de deutes o obligacions per un valor **superior a 250.000 euros** respecte dels ingressos acreditats i **es nega obertament** a atendre els requeriments dels òrgans competents per comprovar-ne la justificació. Cal tant el desfasament patrimonial com la negativa.
+    referencia: |-
+      Art. 438 bis CP
+    revisio: revisada
+
+  - id: G35-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Abandó de destinació
+    enunciat: |-
+      L'abandó de destinació de l'art. 407 del Codi penal rep un tractament més greu quan l'autoritat o funcionari abandona la destinació per no impedir o no perseguir delictes de quina mena?
+    opcions:
+      - |-
+        Del mateix títol XIX, contra l'Administració pública.
+      - |-
+        Contra la vida, la integritat física o la llibertat sexual.
+      - |-
+        Dels títols XXI a XXIV, com els delictes contra la Constitució.
+      - |-
+        Castigats amb una pena de presó superior a cinc anys.
+    correcta: C
+    explicacio: |-
+      L'art. 407 castiga l'abandó de destinació amb el propòsit de no impedir o no perseguir delictes o de no executar les penes. Si el propòsit es refereix a delictes dels **títols XXI a XXIV** (contra la Constitució, contra l'ordre públic, de traïció i contra la pau o la independència de l'Estat i relatius a la defensa nacional, i contra la comunitat internacional), la pena és de **presó i inhabilitació absoluta**; per a qualsevol altre delicte, d'inhabilitació especial.
+    referencia: |-
+      Art. 407 CP
+    revisio: revisada
+
+  - id: G35-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Activitat professional o d'assessorament
+    enunciat: |-
+      Fora dels casos admesos legalment o reglamentàriament, l'art. 441 del Codi penal castiga l'autoritat o funcionari que presta una activitat professional o d'assessorament a particulars. A quins assumptes s'ha de referir aquesta activitat?
+    opcions:
+      - |-
+        A qualsevol assumpte de l'Administració on presta serveis, encara que l'instrueixi una altra conselleria.
+      - |-
+        Només als assumptes en què hagi dictat personalment la resolució que posa fi al procediment.
+      - |-
+        Als assumptes tramitats per la seva unitat durant els dos anys anteriors al nomenament.
+      - |-
+        A assumptes en què ha intervingut o ha d'intervenir pel càrrec, o que es tramiten a la seva oficina.
+    correcta: D
+    explicacio: |-
+      L'art. 441 castiga l'activitat professional o d'assessorament, **permanent o accidental**, al servei d'entitats privades o de particulars, directament o per persona interposada, **en un assumpte en què hagi d'intervenir o hagi intervingut per raó del càrrec**, o en els que es tramiten, s'informen o es resolen a l'**oficina o centre directiu** on estigui destinat o del qual depengui. No cal haver dictat la resolució final, i el precepte no s'estén a qualsevol assumpte de la mateixa administració.
+    referencia: |-
+      Art. 441 CP
+    revisio: revisada
+
+  - id: G35-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Abandó col·lectiu d'un servei públic
+    enunciat: |-
+      Segons l'art. 409 del Codi penal, sobre l'abandó col·lectiu d'un servei públic, quina afirmació és correcta?
+    opcions:
+      - |-
+        Castiga qui el promou, dirigeix o organitza; la mera participació, si el servei és essencial i hi ha perjudici greu.
+      - |-
+        Castiga amb la mateixa pena tots els funcionaris que s'hi sumen, sigui quin sigui el seu paper en l'abandó.
+      - |-
+        Només castiga els funcionaris amb comandament; la resta de participants responen per via disciplinària.
+      - |-
+        Només castiga l'abandó que es manté més de quinze dies, amb independència del servei afectat.
+    correcta: A
+    explicacio: |-
+      L'art. 409 castiga les autoritats o funcionaris que **promouen, dirigeixen o organitzen** l'abandó col·lectiu i manifestament il·legal d'un servei públic. Els qui **només hi prenen part** responen quan es tracta d'un **servei públic essencial** i hi ha **perjudici greu** per al servei o per a la comunitat, amb una pena menys greu. El precepte no fixa cap durada mínima ni limita la responsabilitat als comandaments.
+    referencia: |-
+      Art. 409 CP
+    revisio: revisada
+
+  - id: G35-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Denegació d'auxili
+    enunciat: |-
+      Segons l'art. 412.3 del Codi penal, en quin cas rep la resposta penal més greu l'autoritat o funcionari que, requerit per un particular, no presta l'auxili que ha de prestar per raó del càrrec?
+    opcions:
+      - |-
+        Quan l'auxili havia de servir per evitar un delicte contra el patrimoni públic.
+      - |-
+        Quan l'auxili havia de servir per evitar un delicte contra la vida de les persones.
+      - |-
+        Quan el particular havia formulat el requeriment per escrit i amb antelació suficient.
+      - |-
+        Quan l'auxili havia de servir per evitar un delicte contra la llibertat de les persones.
+    correcta: B
+    explicacio: |-
+      L'art. 412.3 gradua la pena segons el mal que l'auxili havia d'evitar: és més greu quan es tractava d'evitar un **delicte contra la vida** de les persones, intermèdia si era un delicte contra la **integritat, la llibertat sexual, la salut o la llibertat**, i menor per a **qualsevol altre delicte o mal**. La forma del requeriment no és el criteri de graduació. Quan el requeriment el fa una autoritat competent, s'apliquen els apartats 1 i 2.
+    referencia: |-
+      Art. 412 CP
+    revisio: revisada
+
+  - id: G35-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Custòdia de documents per particulars
+    enunciat: |-
+      Un particular encarregat accidentalment, per encàrrec públic, de la custòdia de documents oficials els destrueix conscientment. Quin tractament li dona l'art. 416 del Codi penal?
+    opcions:
+      - |-
+        No és punible per aquests preceptes, perquè no té la condició de funcionari.
+      - |-
+        S'hi apliquen les mateixes penes que a l'autoritat o funcionari custodi.
+      - |-
+        S'hi aplica la pena de presó o multa immediatament inferior a la prevista.
+      - |-
+        Només respon per danys, perquè el tipus és un delicte especial propi.
+    correcta: C
+    explicacio: |-
+      L'art. 416 estén les conductes dels arts. 413 a 415 als **particulars encarregats accidentalment** del despatx o de la custòdia de documents per encàrrec de les autoritats o funcionaris als quals han estat confiats per raó del càrrec. Se'ls imposa la **pena de presó o multa immediatament inferior** a la prevista en cada cas.
+    referencia: |-
+      Arts. 413 a 416 CP
+    revisio: revisada
+
+  - id: G35-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Falsificació de certificats
+    enunciat: |-
+      L'art. 398 del Codi penal castiga amb suspensió l'autoritat o funcionari que expedeix una certificació falsa d'escassa transcendència jurídica. Quins certificats exclou expressament d'aquest tipus?
+    opcions:
+      - |-
+        Els certificats mèdics expedits per facultatius en l'exercici de la professió.
+      - |-
+        Els certificats d'antecedents penals i els de naturalesa registral o notarial.
+      - |-
+        Els certificats acreditatius del grau de discapacitat o de dependència.
+      - |-
+        Els certificats relatius a la Seguretat Social i a la hisenda pública.
+    correcta: D
+    explicacio: |-
+      L'art. 398 castiga amb **suspensió** de sis mesos a dos anys l'autoritat o funcionari que lliura una certificació falsa d'**escassa transcendència** en el tràfic jurídic, però n'exclou expressament els certificats relatius a la **Seguretat Social i a la hisenda pública**. El certificat fals del facultatiu té un tipus propi (art. 397).
+    referencia: |-
+      Arts. 397 a 399 CP
+    revisio: revisada
+
+  - id: G35-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ús d'informació privilegiada
+    enunciat: |-
+      Als efectes de l'art. 442 del Codi penal (ús de secrets o d'informació privilegiada per l'autoritat o funcionari), què és informació privilegiada?
+    opcions:
+      - |-
+        La informació concreta coneguda només pel càrrec que encara no s'ha notificat, publicat ni divulgat.
+      - |-
+        Qualsevol informació d'un expedient en tràmit, encara que ja s'hagi publicat en un diari oficial.
+      - |-
+        La informació classificada com a secreta per acord del Consell de Ministres o del Govern.
+      - |-
+        Les dades personals de terceres persones que consten en els fitxers de l'Administració.
+    correcta: A
+    explicacio: |-
+      L'art. 442 entén per **informació privilegiada** tota informació de caràcter **concret** que es tingui **exclusivament per raó de l'ofici o càrrec** públic i que **no hagi estat notificada, publicada o divulgada**. El delicte castiga l'autoritat o funcionari que en fa ús amb la finalitat d'obtenir un **benefici econòmic** propi o d'un tercer. Les dades personals i la informació classificada es protegeixen per altres vies.
+    referencia: |-
+      Art. 442 CP
+    revisio: revisada
+
+  - id: G35-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Falsedat de l'autoritat o funcionari: pena
+    enunciat: |-
+      Quina pena preveu l'art. 390.1 del Codi penal per a l'autoritat o funcionari que, en l'exercici de les seves funcions, comet falsedat en un document?
+    opcions:
+      - |-
+        Presó de sis mesos a tres anys i multa de sis a dotze mesos, sense inhabilitació.
+      - |-
+        Presó de tres a sis anys, multa i inhabilitació especial de dos a sis anys.
+      - |-
+        Presó d'un a quatre anys i inhabilitació absoluta de sis a deu anys.
+      - |-
+        Multa i suspensió d'ocupació o càrrec públic, sense pena de presó.
+    correcta: B
+    explicacio: |-
+      L'art. 390.1 castiga l'autoritat o funcionari que, en l'exercici de les funcions, comet falsedat amb **presó de tres a sis anys, multa de sis a vint-i-quatre mesos i inhabilitació especial de dos a sis anys**. La presó de sis mesos a tres anys i la multa de sis a dotze mesos són les del particular (art. 392), i la multa amb suspensió correspon a la falsedat per imprudència greu (art. 391).
+    referencia: |-
+      Arts. 390 a 392 CP
+    revisio: revisada

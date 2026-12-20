@@ -1,51 +1,51 @@
 # Estat del banc de preguntes
 
-Generat automàticament per `scripts/construir_banc.R` el 2026-12-19 09:37. No l'editeu a mà:
+Generat automàticament per `scripts/construir_banc.R` el 2026-12-20 21:01. No l'editeu a mà:
 les notes de seguiment van a `banc/REGISTRE.md`.
 
-- Total: **3010** preguntes (objectiu inicial: 50 per tema, 4250 en total).
-- Per font: apunts 850 · test2024 160 · nova 2000.
-- Per dificultat: baixa 513 · mitjana 1564 · alta 933.
+- Total: **4250** preguntes (objectiu inicial: 50 per tema, 4250 en total).
+- Per font: apunts 850 · test2024 400 · nova 3000.
+- Per dificultat: baixa 848 · mitjana 1962 · alta 1440.
 - Pendents de revisió: 350.
-- Posició de la correcta: A 781 · B 781 · C 722 · D 726.
+- Posició de la correcta: A 1114 · B 1113 · C 1010 · D 1013.
 
 | Tema | Títol | Total | Falten | Apunts | Test 2024 | Noves | B/M/A | T/P | Pendents |
 |---|---|---:|---:|---:|---:|---:|---|---|---:|
-| G01 | Bon govern i govern obert | 20 | 30 | 10 | 10 | 0 | 1/14/5 | 20/0 | 10 |
-| G02 | Governança de dades i administració digital | 20 | 30 | 10 | 10 | 0 | 0/16/4 | 20/0 | 10 |
-| G03 | Transparència i accés a la informació pública | 20 | 30 | 10 | 10 | 0 | 1/14/5 | 20/0 | 10 |
-| G04 | Garanties de la transparència i dret d'accés | 20 | 30 | 10 | 10 | 0 | 1/12/7 | 20/0 | 10 |
-| G05 | Protecció de dades de caràcter personal | 20 | 30 | 10 | 10 | 0 | 1/14/5 | 20/0 | 10 |
-| G06 | Institucions de control i de garantia | 20 | 30 | 10 | 10 | 0 | 1/13/6 | 20/0 | 10 |
-| G07 | Marc constitucional | 20 | 30 | 10 | 10 | 0 | 1/13/6 | 20/0 | 10 |
-| G08 | Marc estatutari | 20 | 30 | 10 | 10 | 0 | 0/13/7 | 20/0 | 10 |
-| G09 | Organització institucional de Catalunya | 20 | 30 | 10 | 10 | 0 | 2/14/4 | 20/0 | 10 |
-| G10 | Organització de l'Administració de la Generalitat de Catalunya | 20 | 30 | 10 | 10 | 0 | 0/13/7 | 20/0 | 10 |
-| G11 | Sector públic instrumental de l'Administració de la Generalitat de Catalunya | 20 | 30 | 10 | 10 | 0 | 1/13/6 | 20/0 | 10 |
-| G12 | La Unió Europea | 20 | 30 | 10 | 10 | 0 | 4/12/4 | 20/0 | 10 |
-| G13 | Administració pública i potestats administratives | 30 | 20 | 10 | 20 | 0 | 2/19/9 | 30/0 | 10 |
-| G14 | La competència administrativa | 20 | 30 | 10 | 10 | 0 | 0/13/7 | 20/0 | 10 |
-| G15 | El reglament | 20 | 30 | 10 | 10 | 0 | 0/14/6 | 20/0 | 10 |
-| G16 | L'acte administratiu | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G17 | El procediment administratiu | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G18 | Accés electrònic, atenció ciutadana i registre | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G19 | Tramitació electrònica i interoperabilitat | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G20 | Revisió en via administrativa i recursos administratius | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G21 | Control jurisdiccional de l'Administració | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G22 | Avaluació i control de les polítiques públiques | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G23 | L'avaluació econòmica de les polítiques públiques | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G24 | Contractació pública | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G25 | Gestió dels serveis públics, foment i subvencions | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G26 | Patrimoni públic i expropiació | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G27 | Inspecció i potestat sancionadora | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G28 | Responsabilitat patrimonial | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G29 | Pressupostos de la Generalitat | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G30 | Gestió i control pressupostari | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G31 | Ingressos, despesa i finançament | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G32 | Ocupació pública i gestió del personal | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G33 | Drets i règim del personal públic | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G34 | Igualtat i no-discriminació | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
-| G35 | Delictes contra l'Administració pública | 10 | 40 | 10 | 0 | 0 | 0/10/0 | 10/0 | 10 |
+| G01 | Bon govern i govern obert | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G02 | Governança de dades i administració digital | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G03 | Transparència i accés a la informació pública | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G04 | Garanties de la transparència i dret d'accés | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G05 | Protecció de dades de caràcter personal | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G06 | Institucions de control i de garantia | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G07 | Marc constitucional | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G08 | Marc estatutari | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G09 | Organització institucional de Catalunya | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G10 | Organització de l'Administració de la Generalitat de Catalunya | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G11 | Sector públic instrumental de l'Administració de la Generalitat de Catalunya | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G12 | La Unió Europea | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G13 | Administració pública i potestats administratives | 50 | 0 | 10 | 20 | 20 | 10/23/17 | 50/0 | 10 |
+| G14 | La competència administrativa | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G15 | El reglament | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G16 | L'acte administratiu | 50 | 0 | 10 | 20 | 20 | 10/23/17 | 50/0 | 10 |
+| G17 | El procediment administratiu | 50 | 0 | 10 | 20 | 20 | 10/23/17 | 50/0 | 10 |
+| G18 | Accés electrònic, atenció ciutadana i registre | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G19 | Tramitació electrònica i interoperabilitat | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G20 | Revisió en via administrativa i recursos administratius | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G21 | Control jurisdiccional de l'Administració | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G22 | Avaluació i control de les polítiques públiques | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G23 | L'avaluació econòmica de les polítiques públiques | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G24 | Contractació pública | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G25 | Gestió dels serveis públics, foment i subvencions | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G26 | Patrimoni públic i expropiació | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G27 | Inspecció i potestat sancionadora | 50 | 0 | 10 | 20 | 20 | 10/23/17 | 50/0 | 10 |
+| G28 | Responsabilitat patrimonial | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G29 | Pressupostos de la Generalitat | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G30 | Gestió i control pressupostari | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G31 | Ingressos, despesa i finançament | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G32 | Ocupació pública i gestió del personal | 50 | 0 | 10 | 20 | 20 | 10/23/17 | 50/0 | 10 |
+| G33 | Drets i règim del personal públic | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G34 | Igualtat i no-discriminació | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
+| G35 | Delictes contra l'Administració pública | 50 | 0 | 10 | 10 | 30 | 10/23/17 | 50/0 | 10 |
 | E01 | Governança de l'estadística catalana | 50 | 0 | 10 | 0 | 40 | 9/25/16 | 28/22 | 0 |
 | E02 | Sistemes estadístics estatal i europeu | 50 | 0 | 10 | 0 | 40 | 9/24/17 | 25/25 | 0 |
 | E03 | Secret estadístic i control de la revelació | 50 | 0 | 10 | 0 | 40 | 10/22/18 | 26/24 | 0 |

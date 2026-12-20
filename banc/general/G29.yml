@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       Segons l'art. 33 del TRLFPC, la pròrroga automàtica pren com a base els crèdits inicials. Se n'exclouen els crèdits dels serveis o programes que han finalitzat durant l'exercici del pressupost prorrogat.
     revisio: pendent
+
+  - id: G29-011
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Marc legal del pressupost
+    origen: |-
+      test2024: tema 29, pregunta 1
+    enunciat: |-
+      Quina és la norma general que regula el contingut, l'elaboració i l'execució del pressupost de la Generalitat?
+    opcions:
+      - |-
+        El text refós de la Llei de finances públiques de Catalunya.
+      - |-
+        El text refós de la Llei general pressupostària de l'Estat.
+      - |-
+        La Llei orgànica 2/2012, d'estabilitat pressupostària.
+      - |-
+        La llei anual de mesures fiscals, financeres i administratives.
+    correcta: A
+    explicacio: |-
+      El **Decret legislatiu 3/2002** aprova el text refós de la Llei de finances públiques de Catalunya (TRLFPC), norma general sobre el contingut i l'elaboració del pressupost, els crèdits i les modificacions, l'execució, la tresoreria, la comptabilitat i el control. Les regles d'estabilitat (LO 2/2012) completen el marc, i la llei de mesures acompanya cada llei de pressupostos.
+    referencia: |-
+      Decret legislatiu 3/2002 (TRLFPC)
+    revisio: revisada
+
+  - id: G29-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Concepte del pressupost: estats de despeses i d'ingressos
+    origen: |-
+      test2024: tema 29, pregunta 2
+    enunciat: |-
+      Quina diferència hi ha entre l'efecte de l'estat de despeses i el de l'estat d'ingressos del pressupost de la Generalitat?
+    opcions:
+      - |-
+        Tots dos fixen límits màxims que no es poden superar durant l'exercici.
+      - |-
+        L'estat d'ingressos limita la recaptació; el de despeses és estimatiu.
+      - |-
+        Els crèdits autoritzen i limiten la despesa; els ingressos s'estimen.
+      - |-
+        Cap dels dos té efectes jurídics: són previsions de caràcter comptable.
+    correcta: C
+    explicacio: |-
+      L'art. 27 TRLFPC defineix el pressupost a partir de les **obligacions que es poden reconèixer com a màxim** i dels **drets que es preveu liquidar**. Els crèdits de despesa autoritzen la despesa, en delimiten la destinació i en fixen l'import màxim; l'estat d'ingressos és una **estimació**: si un tribut recapta més del previst, es continua exigint d'acord amb la seva normativa.
+    referencia: |-
+      Art. 27 TRLFPC
+    revisio: revisada
+
+  - id: G29-013
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Classificació econòmica: nivells
+    origen: |-
+      test2024: tema 29, pregunta 3
+    enunciat: |-
+      Quin és l'ordre dels nivells de la classificació econòmica del pressupost, del més general al més detallat?
+    opcions:
+      - |-
+        Àrea, política, programa i aplicació.
+      - |-
+        Capítol, article, concepte i aplicació.
+      - |-
+        Secció, servei, capítol i concepte.
+      - |-
+        Capítol, concepte, article i partida.
+    correcta: B
+    explicacio: |-
+      La classificació econòmica va del **capítol** a l'**article**, al **concepte** i a l'**aplicació econòmica**, que n'és el darrer nivell (per exemple, capítol 2 → article 22 → concepte 226 → aplicació concreta). Àrea, política i programa són els nivells de la classificació per programes; secció i servei, de l'orgànica.
+    referencia: |-
+      Classificació econòmica del pressupost
+    revisio: revisada
+
+  - id: G29-014
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Classificació orgànica
+    origen: |-
+      test2024: tema 29, pregunta 4
+    enunciat: |-
+      En la presentació orgànica dels pressupostos de la Generalitat, què és una agrupació departamental?
+    opcions:
+      - |-
+        El conjunt de programes d'una mateixa política de despesa.
+      - |-
+        La suma de tots els capítols de despesa d'una secció.
+      - |-
+        Un servei pressupostari amb un pressupost diferenciat.
+      - |-
+        El departament juntament amb les entitats que té adscrites.
+    correcta: D
+    explicacio: |-
+      La classificació **orgànica** indica qui gestiona els recursos: les **seccions** (departaments i altres òrgans) es desglossen en **serveis pressupostaris**. Una **agrupació departamental** reuneix el departament i les **entitats que té adscrites**, cosa que permet analitzar els recursos de tot l'àmbit departamental, inclosos els que gestionen entitats amb pressupost propi.
+    referencia: |-
+      Classificació orgànica del pressupost
+    revisio: revisada
+
+  - id: G29-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Classificació econòmica: operacions corrents, de capital i financeres
+    origen: |-
+      test2024: tema 29, pregunta 5
+    enunciat: |-
+      En l'estat de despeses, quins capítols són operacions corrents i quin correspon al fons de contingència?
+    opcions:
+      - |-
+        Els capítols 1 a 4 són corrents i el 5 és el fons de contingència.
+      - |-
+        Els capítols 1 a 5 són corrents, igual que en l'estat d'ingressos.
+      - |-
+        Els capítols 1 a 3 són corrents i el 4 és el fons de contingència.
+      - |-
+        Els capítols 1 a 6 són corrents i el 7 és el fons de contingència.
+    correcta: A
+    explicacio: |-
+      La classificació econòmica separa les operacions corrents, de capital i financeres. En les **despeses**, els capítols **1 a 4** són corrents i el **5** és el **fons de contingència**; el 6 i el 7 són de capital; el 8 i el 9, financers. En els **ingressos**, en canvi, els capítols 1 a 5 són corrents (el 5 són ingressos patrimonials).
+    referencia: |-
+      Classificació econòmica del pressupost
+    revisio: revisada
+
+  - id: G29-016
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Classificació per programes: memòries i indicadors
+    origen: |-
+      test2024: tema 29, pregunta 6
+    enunciat: |-
+      En la memòria del programa 521, Carreteres, quin dels indicadors següents mesura un resultat i no un producte o l'execució financera?
+    opcions:
+      - |-
+        Els quilòmetres de ferm renovat durant l'exercici.
+      - |-
+        La millora de l'estat de conservació de la xarxa.
+      - |-
+        El percentatge executat del crèdit del programa.
+      - |-
+        El nombre de contractes d'obra adjudicats a l'any.
+    correcta: B
+    explicacio: |-
+      Les **memòries de programa** vinculen recursos, objectius i indicadors. En un programa de carreteres, els quilòmetres de ferm renovat mesuren un **producte** de l'activitat; la **millora de l'estat de la xarxa** és un **resultat**; i el percentatge de crèdit executat mesura l'execució financera. Per saber si s'ha assolit l'objectiu cal examinar els indicadors de resultat.
+    referencia: |-
+      Classificació per programes: memòries
+    revisio: revisada
+
+  - id: G29-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Classificació econòmica: deute
+    origen: |-
+      test2024: tema 29, pregunta 7
+    enunciat: |-
+      La Generalitat paga els interessos d'un préstec que va rebre i n'amortitza una part del principal. On s'imputen aquestes despeses?
+    opcions:
+      - |-
+        Totes dues al capítol 9 de despeses, com a passius financers.
+      - |-
+        Els interessos al capítol 9 i l'amortització al capítol 3.
+      - |-
+        Els interessos al capítol 3 i l'amortització al capítol 9.
+      - |-
+        Els interessos al capítol 3 i l'amortització al capítol 8.
+    correcta: C
+    explicacio: |-
+      Els **interessos** del deute són despeses financeres del **capítol 3**. L'**amortització del principal** és una variació de passius financers del **capítol 9** de despeses (l'emissió de deute és un ingrés del capítol 9). El capítol 8 recull els actius financers, com un préstec que concedeix la Generalitat.
+    referencia: |-
+      Classificació econòmica del pressupost
+    revisio: revisada
+
+  - id: G29-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Classificació per programes (funcional)
+    origen: |-
+      test2024: tema 29, pregunta 8
+    enunciat: |-
+      Segons quin criteri agrupa les despeses la classificació per programes o funcional?
+    opcions:
+      - |-
+        Segons la finalitat que persegueix la despesa.
+      - |-
+        Segons l'òrgan o l'entitat que gestiona el crèdit.
+      - |-
+        Segons la naturalesa econòmica de l'operació.
+      - |-
+        Segons l'àmbit comarcal on s'executa la inversió.
+    correcta: A
+    explicacio: |-
+      La classificació **per programes** indica **per a què** es gasta (la finalitat), en una jerarquia d'àrea, política i programa. L'**econòmica** indica en què es gasta (naturalesa de l'operació) i l'**orgànica**, qui gestiona els recursos. La classificació territorial de la inversió és una altra presentació que preveu l'art. 30 TRLFPC.
+    referencia: |-
+      Art. 30 TRLFPC
+    revisio: revisada
+
+  - id: G29-019
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Transparència pressupostària
+    origen: |-
+      test2024: tema 29, pregunta 9
+    enunciat: |-
+      Què obliga a publicar al web de la Generalitat l'article 32.2 del text refós de la Llei de finances públiques de Catalunya?
+    opcions:
+      - |-
+        Les esmenes dels grups parlamentaris abans del debat de totalitat.
+      - |-
+        L'execució mensual de cada aplicació al Portal de la Transparència.
+      - |-
+        Les actes de les reunions de preparació entre els departaments.
+      - |-
+        El projecte de llei de pressupostos i la seva documentació annexa.
+    correcta: D
+    explicacio: |-
+      La transparència pressupostària permet conèixer els objectius de la política fiscal, les previsions, els comptes i els resultats. L'art. 32.2 TRLFPC obliga a publicar al web el **projecte de llei** i la **documentació complementària**. Per la seva banda, l'art. 11.1.a de la Llei 19/2014 exigeix publicar el pressupost, l'execució **trimestral**, la liquidació i el compliment dels objectius d'estabilitat.
+    referencia: |-
+      Art. 32.2 TRLFPC; art. 11.1.a Llei 19/2014
+    revisio: revisada
+
+  - id: G29-020
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Pressupostos participatius: fases
+    origen: |-
+      test2024: tema 29, pregunta 10
+    enunciat: |-
+      En un procés de pressupostos participatius, què correspon a l'Administració en la fase de valoració tècnica de les propostes?
+    opcions:
+      - |-
+        Aprovar definitivament el pressupost amb les propostes més votades.
+      - |-
+        Comprovar competència, cost i viabilitat i motivar les exclusions.
+      - |-
+        Prioritzar les propostes segons el criteri polític del Govern de torn.
+      - |-
+        Adjudicar directament els contractes de les propostes guanyadores.
+    correcta: B
+    explicacio: |-
+      En un pressupost participatiu, la ciutadania intervé en la priorització d'**una part delimitada** del pressupost. En la **valoració tècnica**, l'Administració comprova la **competència**, l'**encaix jurídic**, el **cost** i la **viabilitat**, i el procés ha de permetre conèixer per què s'exclou una proposta. Després es prioritzen les viables segons les regles; l'execució segueix les normes pressupostàries i de contractació, i l'aprovació formal correspon a l'òrgan competent.
+    referencia: |-
+      Pressupostos participatius
+    revisio: revisada
+
+  - id: G29-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte i funcions del pressupost
+    enunciat: |-
+      Quina funció del pressupost de la Generalitat expressa que el Parlament n'autoritza la despesa mitjançant una llei?
+    opcions:
+      - |-
+        La funció jurídica.
+      - |-
+        La funció política.
+      - |-
+        La funció comptable i de gestió.
+      - |-
+        La funció redistributiva.
+    correcta: A
+    explicacio: |-
+      El pressupost té una funció **política** (reflecteix les prioritats públiques), una funció **jurídica** (el Parlament autoritza la despesa per llei) i una funció **comptable i de gestió** (permet registrar, seguir i comparar les operacions de l'exercici). La funció redistributiva és una de les funcions clàssiques de l'activitat financera pública, però no és la que expressa l'autorització parlamentària.
+    referencia: |-
+      Art. 212 EAC; art. 27 TRLFPC (Decret legislatiu 3/2002)
+    revisio: revisada
+
+  - id: G29-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Principis pressupostaris: anualitat
+    enunciat: |-
+      D'acord amb el principi d'anualitat, amb quin període coincideix l'exercici pressupostari de la Generalitat?
+    opcions:
+      - |-
+        Amb el període de dotze mesos que comença l'1 de juliol.
+      - |-
+        Amb l'any natural, de l'1 de gener al 31 de desembre.
+      - |-
+        Amb el període de vigència de cada legislatura.
+      - |-
+        Amb els dotze mesos posteriors a la publicació de la llei.
+    correcta: B
+    explicacio: |-
+      Per l'**anualitat**, l'exercici pressupostari coincideix amb l'**any natural**. L'autorització pressupostària correspon a cada exercici, mentre que els escenaris pluriennals només orienten l'assignació de recursos a mitjà termini. Si el pressupost no s'ha aprovat quan comença l'exercici, s'aplica la pròrroga.
+    referencia: |-
+      Art. 28 TRLFPC
+    revisio: revisada
+
+  - id: G29-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Lleis anuals de pressupostos i llei de mesures
+    enunciat: |-
+      Quina norma pot complementar la llei de pressupostos amb modificacions de caràcter fiscal, financer o administratiu?
+    opcions:
+      - |-
+        L'ordre anual d'elaboració del pressupost.
+      - |-
+        El decret de desplegament de la llei de pressupostos.
+      - |-
+        La llei de mesures que acompanya la de pressupostos.
+      - |-
+        L'informe econòmic i financer del projecte de llei.
+    correcta: C
+    explicacio: |-
+      La **llei de mesures** complementa la llei de pressupostos amb modificacions fiscals, financeres o administratives. Per al 2026, la Llei 10/2026, de 9 de juliol, aprova els pressupostos i la Llei 11/2026 estableix mesures fiscals, financeres, administratives i del sector públic. Ni una ordre ni un decret poden modificar normes amb rang de llei, i l'informe econòmic i financer és documentació que acompanya el projecte.
+    referencia: |-
+      Llei 10/2026 i Llei 11/2026
+    revisio: revisada
+
+  - id: G29-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Contingut del projecte de llei
+    enunciat: |-
+      D'acord amb el text refós de la Llei de finances públiques de Catalunya, de quines parts està format el projecte de llei de pressupostos?
+    opcions:
+      - |-
+        De la memòria explicativa i de l'informe econòmic i financer.
+      - |-
+        Dels estats de despeses i de l'annex d'inversions reals.
+      - |-
+        Del text articulat i de la liquidació de l'exercici anterior.
+      - |-
+        Del text articulat i dels estats d'ingressos i de despeses.
+    correcta: D
+    explicacio: |-
+      El projecte de llei està format pel **text articulat** i pels **estats d'ingressos i de despeses**, amb el grau de vinculació que s'hi estableixi. També hi figuren els estats de recursos i dotacions de les entitats de caràcter empresarial que indica l'art. 29. Les memòries, els informes, els annexos i les dades d'execució són documentació complementària, que permet interpretar i justificar les dotacions.
+    referencia: |-
+      Arts. 29 i 31 TRLFPC
+    revisio: revisada
+
+  - id: G29-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Transparència pressupostària
+    enunciat: |-
+      Què és el Pressupost Ciutadà que publica la Generalitat?
+    opcions:
+      - |-
+        Un document divulgatiu que explica els comptes en un format accessible.
+      - |-
+        Un procés en què la ciutadania prioritza una part de la despesa pública.
+      - |-
+        La part del pressupost que gestionen directament les entitats ciutadanes.
+      - |-
+        Un informe que avalua l'impacte del pressupost en la qualitat de vida.
+    correcta: A
+    explicacio: |-
+      El **Pressupost Ciutadà** és una eina de **transparència**: presenta els comptes en un format accessible perquè la ciutadania en pugui comprendre el contingut. És un document divulgatiu, no un procés de decisió ni una part del pressupost amb gestió pròpia.
+    referencia: |-
+      Temari T29 (transparència pressupostària)
+    revisio: revisada
+
+  - id: G29-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Cicle pressupostari: elaboració
+    enunciat: |-
+      Qui estima els ingressos i prepara el projecte de pressupostos a partir de les propostes de despesa dels departaments?
+    opcions:
+      - |-
+        La Intervenció General de la Generalitat.
+      - |-
+        El departament competent en finances públiques.
+      - |-
+        La comissió parlamentària competent en pressupostos.
+      - |-
+        La Sindicatura de Comptes de Catalunya.
+    correcta: B
+    explicacio: |-
+      En la fase d'**elaboració**, el **departament competent en finances públiques** estima els ingressos i prepara el projecte a partir de les propostes de despesa dels departaments i dels avantprojectes de les entitats adscrites. Després el **Govern** aprova el projecte i el tramet al Parlament. La Intervenció General exerceix el control intern i la Sindicatura fiscalitza; cap de les dues elabora el pressupost.
+    referencia: |-
+      Art. 212 EAC; art. 31 TRLFPC
+    revisio: revisada
+
+  - id: G29-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Classificació econòmica: personal
+    enunciat: |-
+      En quin capítol de l'estat de despeses s'imputen el sou del personal i les cotitzacions socials a càrrec de l'Administració?
+    opcions:
+      - |-
+        Al capítol 2, de béns i serveis corrents.
+      - |-
+        Al capítol 4, de transferències corrents.
+      - |-
+        Al capítol 1, de remuneracions del personal.
+      - |-
+        Al capítol 3, de despeses financeres.
+    correcta: C
+    explicacio: |-
+      El **capítol 1** recull les **remuneracions del personal**, incloses les **cotitzacions socials a càrrec de l'ocupador**. Les cotitzacions no són una transferència corrent a la Seguretat Social (capítol 4) ni una despesa financera (capítol 3).
+    referencia: |-
+      Estructures pressupostàries 2026 (classificació econòmica)
+    revisio: revisada
+
+  - id: G29-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Lleis anuals i ordre d'elaboració
+    enunciat: |-
+      Quin instrument fixa cada any les instruccions, els formats i el calendari amb què es prepara el projecte de pressupostos?
+    opcions:
+      - |-
+        La llei de mesures fiscals i financeres de l'exercici.
+      - |-
+        L'informe d'orientacions pressupostàries.
+      - |-
+        El Reglament del Parlament de Catalunya.
+      - |-
+        L'ordre anual d'elaboració dels pressupostos.
+    correcta: D
+    explicacio: |-
+      L'**ordre anual d'elaboració** concreta el calendari, les instruccions i els formats de la preparació del projecte. El Reglament del Parlament regula la tramitació parlamentària, no la preparació interna del projecte; la llei de mesures modifica normes fiscals, financeres o administratives, i l'informe d'orientacions no és un instrument normatiu.
+    referencia: |-
+      Temari T29 (lleis anuals de pressupostos)
+    revisio: revisada
+
+  - id: G29-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Principis pressupostaris: pressupost brut
+    enunciat: |-
+      Un museu de la Generalitat ingressa la venda d'entrades i té costos de funcionament. Com s'han de reflectir en el pressupost, d'acord amb el principi de pressupost brut?
+    opcions:
+      - |-
+        Pel seu import íntegre: els ingressos i els costos es registren separadament.
+      - |-
+        Pel resultat net, de manera que només figura la diferència entre tots dos.
+      - |-
+        Com a menor despesa del capítol 2 del museu, fins a l'import dels costos.
+      - |-
+        Fora del pressupost, perquè són ingressos afectats a la mateixa activitat.
+    correcta: A
+    explicacio: |-
+      Pel principi de **pressupost brut** (art. 34 TRLFPC), els ingressos liquidats i les obligacions reconegudes s'apliquen pel seu **import íntegre**, sense compensar-los entre si. Per això els ingressos per entrades i els costos de funcionament del museu es registren separadament.
+    referencia: |-
+      Art. 34 TRLFPC
+    revisio: revisada
+
+  - id: G29-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Principis pressupostaris: especialitat
+    enunciat: |-
+      Quines dimensions té el principi d'especialitat del crèdit pressupostari?
+    opcions:
+      - |-
+        Orgànica, funcional i econòmica.
+      - |-
+        Qualitativa, quantitativa i temporal.
+      - |-
+        Qualitativa, quantitativa i territorial.
+      - |-
+        Anual, única i universal.
+    correcta: B
+    explicacio: |-
+      Cada crèdit té una destinació **qualitativa** (la finalitat autoritzada), un límit **quantitatiu** (l'import disponible al nivell de vinculació) i un àmbit **temporal** (les regles d'imputació a l'exercici). Orgànica, funcional i econòmica són classificacions del pressupost, i l'anualitat, la unitat i la universalitat són altres principis pressupostaris.
+    referencia: |-
+      Temari T29 (principis pressupostaris)
+    revisio: revisada
+
+  - id: G29-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Marc estatutari
+    enunciat: |-
+      Segons l'article 212 de l'Estatut d'autonomia, quines característiques i quin abast té el pressupost de la Generalitat?
+    opcions:
+      - |-
+        És anual i únic i només inclou l'Administració i els seus organismes autònoms.
+      - |-
+        És biennal i inclou la Generalitat i les entitats que en depenen.
+      - |-
+        És anual i únic i inclou la Generalitat i els ens i empreses que en depenen.
+      - |-
+        És anual, però les empreses públiques s'aproven en pressupostos separats.
+    correcta: C
+    explicacio: |-
+      L'art. 212 EAC estableix que el pressupost és **anual** i **únic** i inclou tots els ingressos i les despeses de la Generalitat i dels **organismes, institucions i empreses que en depenen**. Per tant, no exclou el sector públic empresarial ni té caràcter biennal.
+    referencia: |-
+      Art. 212 EAC
+    revisio: revisada
+
+  - id: G29-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Classificació econòmica: béns i serveis
+    enunciat: |-
+      La Generalitat contracta amb una empresa la neteja d'un edifici administratiu i un curs de formació per al seu personal. En quin capítol de despeses s'imputen?
+    opcions:
+      - |-
+        La neteja al capítol 2 i la formació al capítol 1.
+      - |-
+        Totes dues al capítol 1, perquè beneficien el personal.
+      - |-
+        La neteja al capítol 6 i la formació al capítol 2.
+      - |-
+        Totes dues al capítol 2, de béns i serveis corrents.
+    correcta: D
+    explicacio: |-
+      La **neteja contractada** i la **formació contractada** per al personal són adquisicions de serveis a tercers i s'imputen al **capítol 2**, de béns i serveis corrents. Que el servei beneficiï el personal no el converteix en despesa de personal, i la neteja no és una inversió del capítol 6.
+    referencia: |-
+      Estructures pressupostàries 2026 (classificació econòmica)
+    revisio: revisada
+
+  - id: G29-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Classificació econòmica: inversions i alienacions
+    enunciat: |-
+      La Generalitat compra un edifici per instal·lar-hi un servei i, en el mateix exercici, ven un altre edifici de la seva propietat. Com es classifiquen les dues operacions?
+    opcions:
+      - |-
+        Compra: capítol 6 de despeses; venda: capítol 6 d'ingressos, d'alienació d'inversions reals.
+      - |-
+        Compra: capítol 6 de despeses; venda: capítol 5 d'ingressos, d'ingressos patrimonials.
+      - |-
+        Compra: capítol 2 de despeses; venda: capítol 3 d'ingressos, de venda de béns i serveis.
+      - |-
+        Compra: capítol 8 de despeses; venda: capítol 8 d'ingressos, de variació d'actius financers.
+    correcta: A
+    explicacio: |-
+      La compra d'un edifici per als serveis propis és una **inversió real** (capítol 6 de despeses). La venda d'un immoble propi és una **alienació d'inversions reals** (capítol 6 d'ingressos). Els ingressos patrimonials (capítol 5) són les rendes que produeix el patrimoni, no el preu de venda, i el capítol 8 recull actius financers, no immobles.
+    referencia: |-
+      Estructures pressupostàries 2026 (classificació econòmica)
+    revisio: revisada
+
+  - id: G29-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Classificació econòmica: transferències
+    enunciat: |-
+      La Generalitat fa una aportació a un consorci perquè financi les seves despeses de funcionament ordinari. En quin capítol de despeses s'imputa?
+    opcions:
+      - |-
+        Al capítol 7, de transferències de capital.
+      - |-
+        Al capítol 4, de transferències corrents.
+      - |-
+        Al capítol 2, de béns i serveis corrents.
+      - |-
+        Al capítol 8, de variació d'actius financers.
+    correcta: B
+    explicacio: |-
+      Una aportació sense contraprestació destinada a finançar el **funcionament ordinari** d'una altra entitat és una **transferència corrent** (capítol 4). Seria una transferència de capital (capítol 7) si financés una inversió del perceptor. No és una compra de béns i serveis, perquè la Generalitat no rep cap prestació, ni una variació d'actius financers, perquè no s'ha de retornar.
+    referencia: |-
+      Estructures pressupostàries 2026 (classificació econòmica)
+    revisio: revisada
+
+  - id: G29-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Pròrroga pressupostària
+    enunciat: |-
+      Si l'1 de gener no s'ha aprovat el pressupost de la Generalitat, fins quan es manté la pròrroga automàtica del de l'any anterior?
+    opcions:
+      - |-
+        Fins al 31 de març, data a partir de la qual cal una llei de crèdits provisionals.
+      - |-
+        Durant un màxim de sis mesos, prorrogables pel Parlament per sis mesos més.
+      - |-
+        Fins que s'aproven i es publiquen al DOGC els pressupostos nous.
+      - |-
+        Fins que el Parlament aprova el projecte en el debat de totalitat.
+    correcta: C
+    explicacio: |-
+      Segons l'art. 33 TRLFPC, la pròrroga és **automàtica** i dura **fins que s'aproven i es publiquen al DOGC** els nous pressupostos. No té un termini màxim ni requereix una llei de crèdits provisionals, i superar el debat de totalitat no hi posa fi, perquè la llei encara no s'ha aprovat.
+    referencia: |-
+      Art. 33 TRLFPC
+    revisio: revisada
+
+  - id: G29-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Transparència i comparació d'imports
+    enunciat: |-
+      Es volen comparar dues xifres publicades de despesa d'un mateix programa i exercici. Quina comprovació és imprescindible abans de fer-ho?
+    opcions:
+      - |-
+        Si totes dues s'han publicat en format de dades obertes reutilitzables.
+      - |-
+        Si totes dues xifres tenen el mateix nivell de vinculació jurídica.
+      - |-
+        Si el programa disposa d'una memòria amb indicadors de resultat.
+      - |-
+        Si són xifres del projecte, de l'aprovat, del definitiu o de la liquidació.
+    correcta: D
+    explicacio: |-
+      Els imports d'un programa canvien al llarg del cicle: el **projecte** es pot esmenar, el pressupost **aprovat** recull la dotació inicial, el **definitiu** hi incorpora les modificacions i la **liquidació** mostra l'execució. També convé saber quines entitats inclou el perímetre. El format de publicació o l'existència d'indicadors no afecten la comparabilitat dels imports.
+    referencia: |-
+      Temari T29 (transparència pressupostària)
+    revisio: revisada
+
+  - id: G29-037
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Lleis de pressupostos i tributs
+    enunciat: |-
+      D'acord amb l'article 212 de l'Estatut, quin límit té la llei de pressupostos de la Generalitat en matèria tributària?
+    opcions:
+      - |-
+        No pot crear tributs i només els pot modificar si una llei tributària substantiva ho preveu.
+      - |-
+        Pot crear tributs propis si es tramiten com a disposició addicional amb majoria absoluta.
+      - |-
+        Pot modificar els tipus dels tributs propis, però no pot alterar-ne el fet imposable.
+      - |-
+        Pot crear i modificar tributs si el projecte s'acompanya d'una memòria econòmica.
+    correcta: A
+    explicacio: |-
+      L'art. 212 EAC estableix que la llei de pressupostos **no pot crear tributs** i que només els pot **modificar** quan una **llei tributària substantiva** ho preveu. La llei de pressupostos té un contingut material delimitat: aprova els estats d'ingressos i de despeses i les normes directament relacionades amb la seva gestió.
+    referencia: |-
+      Art. 212 EAC
+    revisio: revisada
+
+  - id: G29-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tramitació parlamentària: esmenes
+    enunciat: |-
+      Segons l'article 131.5 del Reglament del Parlament, quin requisit ha de complir una esmena al projecte de pressupostos que augmenta un crèdit?
+    opcions:
+      - |-
+        Ha d'anar acompanyada d'un informe favorable de la Intervenció General.
+      - |-
+        Ha de proposar una baixa almenys equivalent en el mateix departament o en els seus ens.
+      - |-
+        Ha de tenir el suport de dos grups parlamentaris o d'una cinquena part dels diputats.
+      - |-
+        Ha de proposar un increment equivalent de la previsió d'algun ingrés tributari.
+    correcta: B
+    explicacio: |-
+      L'art. 131.5 del Reglament exigeix que l'esmena que **augmenta un crèdit** proposi una **baixa almenys equivalent** en un altre concepte del **mateix departament** o del conjunt d'ens que en depenen, en els termes de l'article. Així es preserva l'equilibri del projecte: l'augment no es pot compensar amb una previsió d'ingressos més alta.
+    referencia: |-
+      Art. 131.5 del Reglament del Parlament de Catalunya
+    revisio: revisada
+
+  - id: G29-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Imputació temporal (art. 28 TRLFPC)
+    enunciat: |-
+      Quines obligacions s'imputen a l'exercici pressupostari d'acord amb l'article 28 del TRLFPC?
+    opcions:
+      - |-
+        Les reconegudes fins al 31 de març següent, si la despesa es va autoritzar dins l'exercici.
+      - |-
+        Únicament les reconegudes fins al 31 de desembre, data de tancament de l'exercici.
+      - |-
+        Les reconegudes fins al 31 de gener següent per despeses fetes abans d'acabar l'exercici.
+      - |-
+        Les reconegudes fins al 28 de febrer següent, si el pagament es va ordenar dins l'exercici.
+    correcta: C
+    explicacio: |-
+      L'art. 28 TRLFPC imputa a l'exercici les obligacions reconegudes fins al **31 de gener** de l'any següent que corresponguin a **despeses efectuades abans d'acabar l'exercici** i amb càrrec als seus crèdits. El criteri és que la despesa s'hagi fet dins l'exercici, no que s'hagi autoritzat o se n'hagi ordenat el pagament.
+    referencia: |-
+      Art. 28 TRLFPC
+    revisio: revisada
+
+  - id: G29-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Liquidació (art. 51 TRLFPC)
+    enunciat: |-
+      Segons l'article 51.1 del TRLFPC, quan es liquida el pressupost pel que fa a la recaptació d'ingressos i al pagament d'obligacions, i què passa amb els pendents?
+    opcions:
+      - |-
+        El 31 de març següent; els pendents s'anul·len i es reconeixen de nou l'exercici següent.
+      - |-
+        El 31 de desembre; els pendents s'incorporen com a crèdits al pressupost següent.
+      - |-
+        El 30 de juny següent; els pendents s'inclouen en el Compte general com a romanents.
+      - |-
+        El 30 d'abril següent; els cobraments i pagaments pendents queden a càrrec de la Tresoreria.
+    correcta: D
+    explicacio: |-
+      L'art. 51.1 TRLFPC fixa el **30 d'abril** de l'any següent per liquidar el pressupost pel que fa a la recaptació d'ingressos i al pagament d'obligacions. Els cobraments i els pagaments que queden pendents en aquesta data passen a càrrec de la **Tresoreria**.
+    referencia: |-
+      Art. 51.1 TRLFPC
+    revisio: revisada
+
+  - id: G29-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Elaboració: informe d'orientacions pressupostàries
+    enunciat: |-
+      Quin document s'ha de publicar i presentar a la comissió parlamentària competent abans del 30 de juny, segons l'article 31.3 bis del TRLFPC?
+    opcions:
+      - |-
+        L'informe d'orientacions pressupostàries, amb l'execució de l'any en curs i el marc del pressupost següent.
+      - |-
+        El Compte general de l'exercici anterior, amb la liquidació del pressupost i els estats consolidats.
+      - |-
+        L'avantprojecte de llei de pressupostos, perquè els grups parlamentaris hi presentin esmenes prèvies.
+      - |-
+        L'informe de compliment dels objectius d'estabilitat i del límit de deute de l'exercici anterior.
+    correcta: A
+    explicacio: |-
+      L'art. 31.3 bis TRLFPC preveu que, **abans del 30 de juny**, es publiqui i es presenti a la comissió parlamentària competent l'**informe d'orientacions pressupostàries**, amb l'execució i la previsió de liquidació de l'any en curs i el marc del pressupost següent. El Compte general segueix un altre calendari, i al Parlament no s'hi envia l'avantprojecte sinó el projecte aprovat pel Govern.
+    referencia: |-
+      Art. 31.3 bis TRLFPC
+    revisio: revisada
+
+  - id: G29-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Documentació complementària
+    enunciat: |-
+      Quin dels documents següents forma part de la documentació complementària del projecte de pressupostos de la Generalitat, d'acord amb l'article 31.4 del TRLFPC?
+    opcions:
+      - |-
+        L'informe de fiscalització de la Sindicatura de Comptes sobre el Compte general de l'any en curs.
+      - |-
+        El càlcul de la balança fiscal amb l'Administració central amb les darreres dades definitives.
+      - |-
+        El dictamen del Consell de Garanties Estatutàries sobre l'adequació del projecte a l'Estatut.
+      - |-
+        La memòria d'impacte normatiu de cadascun dels articles de la llei de pressupostos.
+    correcta: B
+    explicacio: |-
+      La documentació complementària de l'art. 31.4 TRLFPC inclou, entre altres documents, les **memòries dels programes**, la memòria explicativa, l'informe econòmic i financer, els informes de **perspectiva de gènere interseccional** i de **perspectiva climàtica i ambiental**, els annexos de personal, de subvencions i d'inversions, la memòria de beneficis fiscals, la liquidació de l'any anterior, l'estat d'execució del pressupost vigent i el **càlcul de la balança fiscal** amb l'Administració central amb les darreres dades definitives disponibles. Els dictàmens del Consell de Garanties Estatutàries i els informes de la Sindicatura no en formen part.
+    referencia: |-
+      Art. 31.4 TRLFPC
+    revisio: revisada
+
+  - id: G29-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pressupost agregat i consolidat
+    enunciat: |-
+      Un departament transfereix 8 milions d'euros a una entitat adscrita, que obté 3 milions més d'ingressos de tercers i aplica els 11 milions a prestar serveis. Tots dos són dins el perímetre. Considerant només aquestes operacions, quina és la despesa agregada i quina la consolidada?
+    opcions:
+      - |-
+        Agregada de 19 milions i consolidada de 8 milions.
+      - |-
+        Agregada d'11 milions i consolidada d'11 milions.
+      - |-
+        Agregada de 19 milions i consolidada d'11 milions.
+      - |-
+        Agregada de 22 milions i consolidada d'11 milions.
+    correcta: C
+    explicacio: |-
+      L'**agregat** suma les despeses de totes dues entitats: 8 (transferència del departament) + 11 (serveis de l'entitat) = **19 milions**. El **consolidat** elimina la transferència interna de 8 milions, que és despesa del departament i ingrés de l'entitat dins el mateix perímetre, i manté la despesa final en serveis: **11 milions**. Els 3 milions d'ingressos de tercers no s'eliminen.
+    referencia: |-
+      Temari T29 (pressupost agregat i consolidat)
+    revisio: revisada
+
+  - id: G29-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tramitació parlamentària
+    enunciat: |-
+      Quin és l'ordre de les fases de la tramitació parlamentària del projecte de llei de pressupostos?
+    opcions:
+      - |-
+        Examen en comissió, debat de totalitat al Ple i dictamen de la Sindicatura de Comptes.
+      - |-
+        Votació al Ple de l'articulat i, després, examen en comissió dels estats de despeses.
+      - |-
+        Examen en comissió de cada secció i, després, debat de totalitat i votació final al Ple.
+      - |-
+        Debat de totalitat, examen en comissió i, finalment, debat i votació al Ple.
+    correcta: D
+    explicacio: |-
+      La tramitació comprèn primer els **debats de totalitat**, després l'**examen en comissió**, on es discuteixen les esmenes a l'articulat i a les seccions, i finalment el **debat i la votació al Ple**. La Sindicatura de Comptes no intervé en la tramitació de la llei: fiscalitza posteriorment la gestió econòmica.
+    referencia: |-
+      Arts. 131 a 134 del Reglament del Parlament de Catalunya
+    revisio: revisada
+
+  - id: G29-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Lectura d'un estat de despeses
+    enunciat: |-
+      En liquidar una partida, el crèdit definitiu és de 800.000 euros, les obligacions reconegudes netes són de 700.000 euros i els pagaments fets amb càrrec a aquestes obligacions, de 650.000 euros. Quina part del crèdit no s'ha traduït en obligacions i quant resta pendent de pagament?
+    opcions:
+      - |-
+        100.000 euros de crèdit i 50.000 euros pendents de pagament.
+      - |-
+        150.000 euros de crèdit i 50.000 euros pendents de pagament.
+      - |-
+        100.000 euros de crèdit i 150.000 euros pendents de pagament.
+      - |-
+        50.000 euros de crèdit i 100.000 euros pendents de pagament.
+    correcta: A
+    explicacio: |-
+      La part del crèdit no convertida en obligacions és la diferència entre el crèdit definitiu i les obligacions reconegudes: 800.000 − 700.000 = **100.000 euros**. Les obligacions pendents de pagament són les reconegudes menys les pagades: 700.000 − 650.000 = **50.000 euros**. La primera xifra mesura crèdit no executat; la segona és deute amb tercers per obligacions ja reconegudes.
+    referencia: |-
+      Temari T29 (lectura d'un estat de despeses)
+    revisio: revisada
+
+  - id: G29-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Lectura d'un estat d'ingressos
+    enunciat: |-
+      L'estat d'ingressos preveu 200.000 euros per un concepte. Es liquiden drets nets per 180.000 euros i se'n recapten 150.000 euros. Quin percentatge de la previsió s'ha liquidat i quin import queda pendent de cobrament?
+    opcions:
+      - |-
+        El 75 % de la previsió i 30.000 euros pendents de cobrament.
+      - |-
+        El 90 % de la previsió i 30.000 euros pendents de cobrament.
+      - |-
+        El 90 % de la previsió i 50.000 euros pendents de cobrament.
+      - |-
+        El 111 % de la previsió i 20.000 euros pendents de cobrament.
+    correcta: B
+    explicacio: |-
+      Drets liquidats sobre la previsió: 180.000 / 200.000 × 100 = **90 %**. Pendent de cobrament: drets liquidats menys recaptació, 180.000 − 150.000 = **30.000 euros**. El 75 % compara la recaptació amb la previsió, i els 50.000 euros són la diferència entre la previsió i la recaptació, que no és cap dret pendent de cobrar.
+    referencia: |-
+      Temari T29 (lectura d'un estat d'ingressos)
+    revisio: revisada
+
+  - id: G29-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Entitats de caràcter empresarial
+    enunciat: |-
+      Quina naturalesa tenen, amb caràcter general, els estats de recursos i dotacions de les entitats de caràcter empresarial incloses en el pressupost de la Generalitat?
+    opcions:
+      - |-
+        Limitativa i vinculant al nivell de capítol, com els crèdits de l'Administració.
+      - |-
+        Limitativa per a les dotacions d'explotació i estimativa per a les de capital.
+      - |-
+        Estimativa, sens perjudici dels límits que estableixi la normativa aplicable.
+      - |-
+        Merament informativa, perquè no s'integren en la llei de pressupostos.
+    correcta: C
+    explicacio: |-
+      En les entitats de caràcter empresarial, els estats de **recursos i dotacions**, d'explotació i de capital, tenen amb caràcter general **naturalesa estimativa**, sens perjudici dels límits que estableixi la normativa aplicable. S'integren en el pressupost (art. 29 TRLFPC), però no funcionen com els crèdits limitatius de l'Administració.
+    referencia: |-
+      Art. 29 TRLFPC
+    revisio: revisada
+
+  - id: G29-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Lectura d'una partida
+    enunciat: |-
+      Un servei de la Generalitat construeix directament un tram nou de carretera de la seva xarxa i també en contracta el manteniment ordinari. Com es classifiquen les dues despeses?
+    opcions:
+      - |-
+        Mateix programa i capítol 6 per a totes dues, perquè afecten béns destinats a l'ús general.
+      - |-
+        Programa 521 i capítol 6 per a l'obra; programa de serveis generals i capítol 2 per al manteniment.
+      - |-
+        Programa 521 i capítol 6 per a l'obra; mateix programa i capítol 7 per al manteniment.
+      - |-
+        Programa 521 per a totes dues; capítol 6 per a l'obra i capítol 2 per al manteniment.
+    correcta: D
+    explicacio: |-
+      La **finalitat** és la mateixa (programa 521, *Carreteres*) i la classificació orgànica es pot mantenir. Canvia la **naturalesa econòmica**: l'obra pròpia és una inversió real (capítol 6), mentre que el manteniment ordinari és una despesa de béns i serveis corrents (capítol 2). El capítol 7 correspondria a una subvenció perquè una altra administració fes la seva pròpia obra.
+    referencia: |-
+      Temari T29 (exemple de lectura d'una partida)
+    revisio: revisada
+
+  - id: G29-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Publicació i vinculació dels crèdits
+    enunciat: |-
+      Una partida de despesa es publica amb el detall de l'aplicació econòmica. Què se'n pot deduir sobre el nivell al qual el crèdit és jurídicament vinculant?
+    opcions:
+      - |-
+        Res de manera automàtica: el detall publicat pot ser més fi que el nivell de vinculació.
+      - |-
+        Que el crèdit vincula a nivell d'aplicació, perquè és el nivell amb què s'ha publicat.
+      - |-
+        Que el crèdit vincula a nivell de capítol, perquè l'aplicació només té valor estadístic.
+      - |-
+        Que la vinculació és per programa, perquè la classificació econòmica no és vinculant.
+    correcta: A
+    explicacio: |-
+      El nivell de detall amb què es publica una partida pot ser **més fi** que el nivell al qual el crèdit és **jurídicament vinculant**. La vinculació la fixen la llei de pressupostos i les normes d'execució per a cada tipus de crèdit, de manera que s'ha de consultar aquesta regla i no deduir-la del format de publicació.
+    referencia: |-
+      Temari T29; regles de vinculació de la llei de pressupostos
+    revisio: revisada
+
+  - id: G29-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pressupostos participatius
+    enunciat: |-
+      Les bases d'un procés de pressupostos participatius de la Generalitat dotat amb 75.000 euros excloïen les inversions. Com s'ha de valorar aquesta exclusió?
+    opcions:
+      - |-
+        Com a contrària a la naturalesa del procés, perquè aquests pressupostos han de finançar inversions.
+      - |-
+        Com a vàlida, perquè el tipus de despesa admissible depèn de les regles que fixa cada procés.
+      - |-
+        Com a vàlida només si el Parlament l'autoritza expressament en la llei de pressupostos.
+      - |-
+        Com a contrària a la Llei 19/2014, que reserva aquests processos a la despesa de capital.
+    correcta: B
+    explicacio: |-
+      En la **definició del procés** es determinen l'import disponible, qui hi pot participar, les **actuacions admissibles** i les regles de selecció. El tipus de despesa admissible depèn, doncs, de les regles de cada procés: el de *Pressupostos participatius i tercer sector ambiental*, amb 75.000 euros per a actuacions del 2019, excloïa les inversions. Cap norma obliga a destinar aquests processos a la despesa de capital.
+    referencia: |-
+      Participa Gencat (pressupostos participatius del tercer sector ambiental)
+    revisio: revisada

@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       Concepte i principis de les dades obertes
     revisio: revisada
+
+  - id: G01-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Principis d'actuació de la Llei 19/2013
+    enunciat: |-
+      Segons els principis d'actuació de l'article 26 de la Llei 19/2013, què han de fer els alts càrrecs amb els fets i les informacions que coneixen en exercici de les seves competències?
+    opcions:
+      - |-
+        Mantenir-ne la deguda reserva.
+      - |-
+        Publicar-los al portal de transparència.
+      - |-
+        Comunicar-los a l'òrgan de control intern.
+      - |-
+        Inscriure'ls en el registre de grups d'interès.
+    correcta: A
+    explicacio: |-
+      Un dels nou **principis d'actuació** de l'art. 26 de la Llei 19/2013 és **mantenir la deguda reserva** sobre els fets i les informacions coneguts en exercici de les competències pròpies. Un altre principi obliga a informar els òrgans competents de les actuacions irregulars, però no de tota la informació coneguda.
+    referencia: |-
+      Art. 26 Llei 19/2013
+    revisio: revisada
+
+  - id: G01-022
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Abast del títol II de la Llei 19/2013
+    enunciat: |-
+      Quin abast té el títol II de la Llei 19/2013, relatiu al bon govern?
+    opcions:
+      - |-
+        Només s'aplica a l'Administració General de l'Estat.
+      - |-
+        S'aplica a les comunitats autònomes si l'assumeixen per llei.
+      - |-
+        Té caràcter bàsic i s'aplica a totes les administracions públiques.
+      - |-
+        Només s'aplica als alts càrrecs dels ens locals sense llei pròpia.
+    correcta: C
+    explicacio: |-
+      El títol II de la Llei 19/2013 té **caràcter bàsic** i és aplicable a **totes les administracions públiques**, sens perjudici de la normativa autonòmica complementària o de desenvolupament (a Catalunya, la Llei 19/2014). Les seves exigències s'adrecen principalment als alts càrrecs i al personal directiu.
+    referencia: |-
+      Títol II Llei 19/2013
+    revisio: revisada
+
+  - id: G01-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Principis de bon govern de la Llei 19/2013
+    enunciat: |-
+      Quants principis generals i quants principis d'actuació distingeix l'article 26 de la Llei 19/2013?
+    opcions:
+      - |-
+        Nou principis generals i set principis d'actuació.
+      - |-
+        Set principis generals i nou principis d'actuació.
+      - |-
+        Sis principis generals i deu principis d'actuació.
+      - |-
+        Set principis generals i set principis d'actuació.
+    correcta: B
+    explicacio: |-
+      L'art. 26 distingeix **set principis generals** (transparència, dedicació al servei públic, imparcialitat, igualtat de tracte, diligència deguda, conducta digna i responsabilitat) i **nou principis d'actuació**. Tots informen la interpretació i l'aplicació del règim sancionador.
+    referencia: |-
+      Art. 26 Llei 19/2013
+    revisio: revisada
+
+  - id: G01-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Règim sancionador de la Llei 19/2013
+    enunciat: |-
+      En el règim sancionador de bon govern de la Llei 19/2013, quina matèria regula l'article 28?
+    opcions:
+      - |-
+        Les infraccions en matèria de conflictes d'interessos.
+      - |-
+        Les infraccions disciplinàries dels alts càrrecs i directius.
+      - |-
+        La prescripció de les infraccions i de les sancions.
+      - |-
+        Les infraccions de gestió economicopressupostària.
+    correcta: D
+    explicacio: |-
+      El règim sancionador de la Llei 19/2013 s'ordena així: art. 27, infraccions en matèria de **conflictes d'interessos**; **art. 28, infraccions en matèria de gestió economicopressupostària**; art. 29, infraccions **disciplinàries**; art. 30, sancions; art. 31, procediment, i art. 32, **prescripció**.
+    referencia: |-
+      Arts. 27 a 32 Llei 19/2013
+    revisio: revisada
+
+  - id: G01-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Ètica pública i TREBEP
+    enunciat: |-
+      Quina norma regula els deures i el codi de conducta dels empleats públics?
+    opcions:
+      - |-
+        La Llei 19/2014, de transparència i bon govern.
+      - |-
+        El text refós de l'Estatut bàsic de l'empleat públic.
+      - |-
+        La Llei 26/2010, de règim jurídic i de procediment.
+      - |-
+        La Llei 37/2007, de reutilització de la informació.
+    correcta: B
+    explicacio: |-
+      El **text refós de l'Estatut bàsic de l'empleat públic** (Reial decret legislatiu 5/2015, TREBEP) regula els deures i el codi de conducta dels empleats públics: l'**art. 53** recull els principis ètics i l'**art. 54**, els principis de conducta.
+    referencia: |-
+      Arts. 53 i 54 TREBEP
+    revisio: revisada
+
+  - id: G01-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Ètica pública
+    enunciat: |-
+      Quina és la finalitat de l'ètica pública?
+    opcions:
+      - |-
+        Substituir les normes jurídiques per codis de conducta voluntaris.
+      - |-
+        Reduir la despesa de personal de les administracions públiques.
+      - |-
+        Evitar l'ús arbitrari del poder i reforçar la confiança ciutadana.
+      - |-
+        Garantir la neutralitat tecnològica dels serveis electrònics.
+    correcta: C
+    explicacio: |-
+      L'ètica pública aplica un sistema de valors a l'actuació de les administracions per **evitar l'ús arbitrari del poder públic**, garantir la satisfacció de l'interès general i **reforçar la confiança de la ciutadania** en les institucions. L'eficiència, la transparència i el retiment de comptes en són elements essencials.
+    referencia: |-
+      Temari, tema 1 (ètica pública)
+    revisio: revisada
+
+  - id: G01-027
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Codi ètic del servei públic de Catalunya
+    enunciat: |-
+      Quin dels valors inherents al servei públic que recull el Codi ètic del servei públic de Catalunya presta una atenció especial a la bretxa digital?
+    opcions:
+      - |-
+        La centralitat de les persones.
+      - |-
+        La professionalitat, l'eficàcia i l'eficiència.
+      - |-
+        La responsabilitat envers el bé comú.
+      - |-
+        L'obertura i l'accessibilitat.
+    correcta: D
+    explicacio: |-
+      El valor d'**obertura i accessibilitat** demana organitzacions digitals, inclusives, transparents i adaptables, amb **especial atenció a la bretxa digital**. La centralitat de les persones orienta el servei als seus interessos i necessitats, i la responsabilitat envers el bé comú inclou el respecte dels drets humans i la no-discriminació.
+    referencia: |-
+      Codi ètic del servei públic de Catalunya
+    revisio: revisada
+
+  - id: G01-028
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Codi ètic: valors de confiança pública
+    enunciat: |-
+      Segons el Codi ètic del servei públic de Catalunya, quin valor exigeix tractar els fets i les dades amb independència dels prejudicis o de les valoracions personals?
+    opcions:
+      - |-
+        L'objectivitat.
+      - |-
+        La imparcialitat.
+      - |-
+        La integritat.
+      - |-
+        La transparència.
+    correcta: A
+    explicacio: |-
+      Dins del grup de **confiança pública**, l'**objectivitat** exigeix tractar els fets i les dades amb independència dels prejudicis o valoracions personals. La **imparcialitat** implica actuar sense discriminació ni tracte de favor, i la **integritat**, actuar d'acord amb l'ordenament jurídic i els valors ètics i socials.
+    referencia: |-
+      Codi ètic del servei públic de Catalunya
+    revisio: revisada
+
+  - id: G01-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Bona administració a la Carta dels Drets Fonamentals de la UE
+    enunciat: |-
+      Segons l'article 41 de la Carta dels Drets Fonamentals de la Unió Europea, quin dret té una persona abans que s'adopti contra ella una mesura individual desfavorable?
+    opcions:
+      - |-
+        El dret a recórrer davant el Tribunal de Justícia.
+      - |-
+        El dret a la suspensió automàtica de la mesura.
+      - |-
+        El dret a una indemnització pels perjudicis previsibles.
+      - |-
+        El dret a ser escoltada.
+    correcta: D
+    explicacio: |-
+      L'art. 41 de la Carta inclou el **dret a ser escoltat** abans que s'adopti una mesura individual desfavorable, a més del tractament imparcial i equitatiu en un termini raonable, l'accés a l'expedient propi, l'obligació de motivar les decisions, la reparació dels danys causats per la Unió i el dret a adreçar-s'hi en qualsevol llengua dels tractats.
+    referencia: |-
+      Art. 41 Carta dels Drets Fonamentals de la UE
+    revisio: revisada
+
+  - id: G01-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Bona administració a la Carta dels Drets Fonamentals de la UE
+    enunciat: |-
+      Segons l'article 41 de la Carta dels Drets Fonamentals de la Unió Europea, en quina llengua es pot adreçar una persona a les institucions de la Unió?
+    opcions:
+      - |-
+        En qualsevol llengua dels tractats, amb resposta en la mateixa llengua.
+      - |-
+        En anglès, francès o alemany, que són les llengües de treball de la Unió.
+      - |-
+        En la llengua oficial del seu estat, amb resposta en una llengua de treball.
+      - |-
+        En qualsevol llengua, si hi adjunta una traducció jurada a una llengua oficial.
+    correcta: A
+    explicacio: |-
+      L'art. 41 reconeix el dret d'adreçar-se a les institucions de la Unió en **qualsevol de les llengües dels tractats** i de **rebre una resposta en la mateixa llengua**.
+    referencia: |-
+      Art. 41 Carta dels Drets Fonamentals de la UE
+    revisio: revisada
+
+  - id: G01-031
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dret a una bona administració a la Llei 26/2010
+    enunciat: |-
+      Quin d'aquests drets forma part del dret a una bona administració, segons l'article 22 de la Llei 26/2010?
+    opcions:
+      - |-
+        No pagar taxes pels serveis públics bàsics.
+      - |-
+        Escollir el funcionari que tramita el procediment.
+      - |-
+        No aportar dades o documents que ja té l'Administració.
+      - |-
+        Obtenir una resolució favorable si no hi ha oposició.
+    correcta: C
+    explicacio: |-
+      L'art. 22 de la Llei 26/2010 inclou el dret a **no aportar dades o documents que estiguin en poder de les administracions** o dels quals puguin disposar. També hi figuren la proporcionalitat, la participació (audiència i al·legacions), les decisions motivades, la resolució expressa en termini i el coneixement de l'estat de tramitació.
+    referencia: |-
+      Art. 22 Llei 26/2010
+    revisio: revisada
+
+  - id: G01-032
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cartes de serveis: àmbit d'aplicació
+    enunciat: |-
+      Com es garanteix la qualitat dels serveis públics finalistes de gestió indirecta, segons el règim de les cartes de serveis posterior a la Llei 5/2020?
+    opcions:
+      - |-
+        Amb una carta de serveis aprovada per l'entitat concessionària.
+      - |-
+        Amb els mecanismes de control de l'execució previstos a la legislació.
+      - |-
+        Amb una carta base aprovada pel Govern per a tots els contractistes.
+      - |-
+        Amb una auditoria anual de la Sindicatura de Comptes.
+    correcta: B
+    explicacio: |-
+      L'obligació d'incorporar cartes de serveis es refereix als serveis finalistes de **gestió directa**. En els de **gestió indirecta**, la qualitat es garanteix mitjançant els **mecanismes de control de l'execució** previstos a la legislació aplicable (per exemple, la de contractes).
+    referencia: |-
+      Art. 59 Llei 19/2014
+    revisio: revisada
+
+  - id: G01-033
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cartes de serveis: xarxes de serveis
+    enunciat: |-
+      Quan uns serveis es presten mitjançant una xarxa de dues o més unitats, què preveu el règim de les cartes de serveis?
+    opcions:
+      - |-
+        Cada unitat ha d'aprovar una carta pròpia, sense estàndards comuns.
+      - |-
+        Només el centre més gran de la xarxa pot aprovar una carta de serveis.
+      - |-
+        Una carta base amb estàndards mínims comuns, millorables pels centres.
+      - |-
+        Una carta única, que els centres no poden modificar ni ampliar.
+    correcta: C
+    explicacio: |-
+      Per als serveis prestats en **xarxa**, es poden aprovar **cartes base** que fixin estàndards mínims comuns, i cada centre pot aprovar una **carta pròpia amb estàndards més exigents**.
+    referencia: |-
+      Art. 59 Llei 19/2014
+    revisio: revisada
+
+  - id: G01-034
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cartes de serveis: aprovació
+    enunciat: |-
+      En l'Administració de la Generalitat, com s'aproven les cartes de serveis?
+    opcions:
+      - |-
+        Per resolució del titular del departament, amb informe previ de qualitat.
+      - |-
+        Per decret del Govern, amb dictamen previ de la Comissió Jurídica Assessora.
+      - |-
+        Per ordre del conseller, després d'un tràmit d'informació pública.
+      - |-
+        Per acord del secretari general, amb informe previ de l'Oficina Antifrau.
+    correcta: A
+    explicacio: |-
+      Des de la Llei 5/2020 les cartes **no tenen naturalesa reglamentària**: s'aproven per **resolució de la persona titular del departament** competent, amb **informe favorable previ de la unitat competent en matèria de qualitat**. En el sector públic institucional, els màxims òrgans de govern n'aproven la proposta i el departament d'adscripció, l'aprovació definitiva.
+    referencia: |-
+      Art. 59 Llei 19/2014
+    revisio: revisada
+
+  - id: G01-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Cartes de serveis: entrada en vigor
+    enunciat: |-
+      Quan entren en vigor les cartes de serveis i les seves actualitzacions?
+    opcions:
+      - |-
+        Quan les aprova l'òrgan competent, sense cap requisit de publicitat.
+      - |-
+        A partir de la seva publicació en els diaris oficials corresponents.
+      - |-
+        Un mes després de comunicar-les a la unitat competent en qualitat.
+      - |-
+        L'1 de gener de l'any següent a la seva aprovació definitiva.
+    correcta: B
+    explicacio: |-
+      Les cartes de serveis i les seves actualitzacions **entren en vigor a partir de la publicació en els diaris oficials** corresponents. L'informe de la unitat de qualitat és previ a l'aprovació, no un requisit de vigència.
+    referencia: |-
+      Art. 59 Llei 19/2014
+    revisio: revisada
+
+  - id: G01-036
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cartes de serveis: suspensió excepcional
+    enunciat: |-
+      Segons l'article 59.5 de la LTC, què cal per suspendre temporalment un estàndard d'una carta de serveis de la Generalitat?
+    opcions:
+      - |-
+        Un acord del Govern, que en fixa una durada màxima de sis mesos.
+      - |-
+        Una comunicació prèvia als usuaris amb un mes d'antelació.
+      - |-
+        Una autorització del Síndic de Greuges a petició del departament.
+      - |-
+        Una resolució motivada del titular del departament que la va aprovar.
+    correcta: D
+    explicacio: |-
+      Si concorren **circumstàncies excepcionals sobrevingudes** que afecten extraordinàriament el servei, es poden suspendre temporalment estàndards i els drets que se'n deriven per **resolució motivada de la persona titular del departament que va aprovar la carta**. La resolució n'identifica la causa, l'abast i les conseqüències. La durada no té un màxim fix: no pot excedir la persistència de la causa i el temps estrictament necessari per eliminar-ne els efectes.
+    referencia: |-
+      Art. 59.5 Llei 19/2014
+    revisio: revisada
+
+  - id: G01-037
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cartes de serveis: règims especials
+    enunciat: |-
+      La disposició addicional desena de la LTC permet substituir les cartes de serveis per altres sistemes de gestió de la qualitat en determinats àmbits. Quin d'aquests àmbits no hi és inclòs?
+    opcions:
+      - |-
+        La salut assistencial.
+      - |-
+        Els serveis penitenciaris.
+      - |-
+        El transport públic.
+      - |-
+        L'educació reglada.
+    correcta: C
+    explicacio: |-
+      La DA 10a de la LTC preveu aquesta substitució en quatre àmbits: **salut assistencial, serveis socials, serveis penitenciaris i educació reglada**. Els sistemes alternatius s'han de publicar al web de l'administració titular o de l'entitat prestadora, amb els indicadors de qualitat i els informes d'avaluació.
+    referencia: |-
+      DA 10a Llei 19/2014
+    revisio: revisada
+
+  - id: G01-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Avaluació permanent dels serveis públics
+    enunciat: |-
+      Segons l'article 60 de la LTC, quina garantia han de complir les consultes periòdiques sobre la satisfacció amb els serveis públics?
+    opcions:
+      - |-
+        Han de garantir l'anonimat dels participants.
+      - |-
+        Han de ser obligatòries per a tots els usuaris.
+      - |-
+        Les ha de fer sempre un organisme independent.
+      - |-
+        S'han de repetir cada any amb la mateixa mostra.
+    correcta: A
+    explicacio: |-
+      Les consultes de l'art. 60 s'adrecen preferentment als usuaris del servei (poden tenir abast general en els serveis bàsics) i han de **garantir l'anonimat dels participants**. L'administració responsable en fixa els indicadors i la periodicitat, i els resultats es publiquen al **Portal de la Transparència**.
+    referencia: |-
+      Art. 60 Llei 19/2014
+    revisio: revisada
+
+  - id: G01-039
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte de govern obert
+    enunciat: |-
+      Quins són els tres pilars del govern obert?
+    opcions:
+      - |-
+        Legalitat, eficàcia i eficiència.
+      - |-
+        Transparència, participació i col·laboració.
+      - |-
+        Simplificació, digitalització i interoperabilitat.
+      - |-
+        Imparcialitat, objectivitat i integritat.
+    correcta: B
+    explicacio: |-
+      El govern obert es basa en la **transparència** (accés a la informació sobre l'actuació pública), la **participació** (incorporar la ciutadania a les decisions) i la **col·laboració** (treball conjunt entre administracions, ciutadania i agents socials).
+    referencia: |-
+      Temari, tema 1 (govern obert)
+    revisio: revisada
+
+  - id: G01-040
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Govern obert i bon govern
+    enunciat: |-
+      Què distingeix el govern obert del bon govern?
+    opcions:
+      - |-
+        El govern obert regula el codi de conducta dels alts càrrecs.
+      - |-
+        El bon govern només s'aplica a les entitats locals.
+      - |-
+        El govern obert se centra en la qualitat normativa interna.
+      - |-
+        El govern obert posa l'accent en la relació amb la ciutadania.
+    correcta: D
+    explicacio: |-
+      El **bon govern** se centra en la qualitat institucional, l'ètica i el funcionament de l'Administració (codi de conducta dels alts càrrecs, qualitat normativa…). El **govern obert** posa l'accent en la **relació entre l'Administració i la ciutadania**, que s'incorpora a la definició, l'aplicació i l'avaluació de les polítiques públiques.
+    referencia: |-
+      Temari, tema 1 (govern obert)
+    revisio: revisada
+
+  - id: G01-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Garanties del govern obert
+    enunciat: |-
+      Segons la LTC, quina d'aquestes conductes constitueix una infracció greu en matèria de govern obert?
+    opcions:
+      - |-
+        Convocar un procés participatiu sense un pressupost específic.
+      - |-
+        No valorar el resultat del procés participatiu en la decisió final.
+      - |-
+        Adoptar una decisió final diferent de la proposada pels participants.
+      - |-
+        Fer un procés participatiu exclusivament per mitjans electrònics.
+    correcta: B
+    explicacio: |-
+      Són infraccions greus, entre altres, **no valorar el resultat del procés participatiu** en la decisió final, subministrar informació parcial o incompleta que en pugui alterar el resultat o amb la voluntat de dificultar-ne la comprensió, i no aplicar mecanismes de govern obert preceptius. La decisió final no ha de coincidir amb la proposta: el que cal és valorar-la. Els instruments electrònics són el mitjà preferent.
+    referencia: |-
+      Llei 19/2014 (garanties del govern obert)
+    revisio: revisada
+
+  - id: G01-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pla de Govern Obert i Bon Govern
+    enunciat: |-
+      Quina estructura té el Pla de Govern Obert i Bon Govern aprovat per l'Acord GOV/114/2024?
+    opcions:
+      - |-
+        Cinc àmbits estratègics, tres eixos transversals i 55 objectius operatius.
+      - |-
+        Tres àmbits estratègics, cinc eixos transversals i 55 objectius operatius.
+      - |-
+        Cinc àmbits estratègics, tres eixos transversals i 100 objectius operatius.
+      - |-
+        Set àmbits estratègics, dos eixos transversals i 45 objectius operatius.
+    correcta: A
+    explicacio: |-
+      El Pla (Acord GOV/114/2024, de 7 de maig) té **cinc àmbits estratègics** (transparència, dades obertes, participació ciutadana, integritat pública i qualitat institucional), **tres eixos transversals** (infraestructura, qualitat, i coneixement, recerca i difusió) i **55 objectius operatius**, amb un horitzó de dos anys.
+    referencia: |-
+      Acord GOV/114/2024
+    revisio: revisada
+
+  - id: G01-043
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Concepte de dades obertes
+    enunciat: |-
+      Com defineix la Llei 37/2007 les dades obertes?
+    opcions:
+      - |-
+        Les que l'Administració publica de manera gratuïta però sense dret de redistribució.
+      - |-
+        Les que es poden reutilitzar només amb finalitats no comercials i amb llicència prèvia.
+      - |-
+        Les que qualsevol pot usar, reutilitzar i redistribuir, amb el límit de citar la font.
+      - |-
+        Les que s'obtenen d'una sol·licitud d'accés a la informació pública estimada.
+    correcta: C
+    explicacio: |-
+      Segons la Llei 37/2007, les dades obertes són les que **qualsevol persona és lliure d'utilitzar, reutilitzar i redistribuir**, amb l'**únic límit**, si escau, de l'**atribució de la font** o el reconeixement de l'autoria. El Decret 76/2020 les presenta com una solució tecnològica per obrir les dades a la societat.
+    referencia: |-
+      Llei 37/2007; Decret 76/2020
+    revisio: revisada
+
+  - id: G01-044
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Datasets i metadades
+    enunciat: |-
+      Quina funció tenen les metadades d'un conjunt de dades obertes?
+    opcions:
+      - |-
+        Xifrar les dades personals abans de publicar el conjunt.
+      - |-
+        Substituir el conjunt de dades quan és massa voluminós.
+      - |-
+        Limitar l'accés al conjunt a les persones registrades.
+      - |-
+        Descriure, indexar i localitzar el conjunt de dades.
+    correcta: D
+    explicacio: |-
+      Les **metadades** permeten **descriure, indexar i localitzar** els conjunts de dades (*datasets*) amb informació sobre el contingut, el format, la freqüència d'actualització i la llicència d'ús.
+    referencia: |-
+      Temari, tema 1 (dades obertes)
+    revisio: revisada
+
+  - id: G01-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dades d'alt valor
+    enunciat: |-
+      Segons la normativa de reutilització, com s'han de proporcionar, amb caràcter general, les dades d'alt valor?
+    opcions:
+      - |-
+        Previ pagament d'un preu públic que cobreixi el cost de producció.
+      - |-
+        Gratuïtament, llegibles per màquina i mitjançant API.
+      - |-
+        Només per descàrrega massiva i amb registre previ de l'usuari.
+      - |-
+        En format PDF signat electrònicament per garantir-ne la integritat.
+    correcta: B
+    explicacio: |-
+      Les **dades d'alt valor** s'han de proporcionar, amb caràcter general, **gratuïtament**, en **formats llegibles per màquina**, mitjançant **API** i, quan escaigui, per descàrrega massiva. El Reglament d'execució (UE) 2023/138, aplicable des del 9 de juny de 2024, en fixa els conjunts concrets.
+    referencia: |-
+      Directiva (UE) 2019/1024; Reglament d'execució (UE) 2023/138
+    revisio: revisada
+
+  - id: G01-046
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Reutilització de la informació pública
+    enunciat: |-
+      Què permet la reutilització de la informació del sector públic?
+    opcions:
+      - |-
+        Usar-la per a finalitats diferents de l'original, incloses les comercials.
+      - |-
+        Usar-la només per a la mateixa finalitat per a la qual es va generar.
+      - |-
+        Usar-la per a recerca i docència, però no amb finalitats comercials.
+      - |-
+        Usar-la només dins de l'Administració que l'ha produïda.
+    correcta: A
+    explicacio: |-
+      La reutilització permet utilitzar la informació del sector públic per a **finalitats diferents** d'aquelles per a les quals es va generar, **incloses les comercials**. Segons l'art. 16 de la LTC, es pot reutilitzar amb qualsevol finalitat lícita, inclosa la creació de productes i serveis amb valor afegit.
+    referencia: |-
+      Llei 37/2007; art. 16 Llei 19/2014
+    revisio: revisada
+
+  - id: G01-047
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Reutilització al Decret 8/2021
+    enunciat: |-
+      Segons l'article 75 del Decret 8/2021, a quina llicència queda subjecta, amb caràcter general, la reutilització de la informació pública?
+    opcions:
+      - |-
+        A una llicència específica aprovada expressament per a cada conjunt de dades.
+      - |-
+        A una llicència de pagament fixada pel departament titular.
+      - |-
+        A la Llicència oberta d'ús d'informació – Catalunya o a Creative Commons.
+      - |-
+        A la llicència que triï lliurement cada persona reutilitzadora.
+    correcta: C
+    explicacio: |-
+      Amb caràcter general, la reutilització queda subjecta a la **Llicència oberta d'ús d'informació – Catalunya** o a llicències de **Creative Commons**. Les llicències específiques són l'excepció: han de ser clares, precises i no discriminatòries.
+    referencia: |-
+      Art. 75 Decret 8/2021
+    revisio: revisada
+
+  - id: G01-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Condicions generals de reutilització
+    enunciat: |-
+      Quina d'aquestes és una condició general de reutilització de l'article 75 del Decret 8/2021?
+    opcions:
+      - |-
+        Comunicar a l'Administració cada nova reutilització amb fins comercials.
+      - |-
+        Obtenir una autorització prèvia quan la informació inclou metadades.
+      - |-
+        Pagar una contraprestació si la reutilització genera ingressos.
+      - |-
+        No revertir l'anonimització creuant-la amb dades d'altres fonts.
+    correcta: D
+    explicacio: |-
+      Les condicions generals són: no alterar el contingut (metadades incloses), no desnaturalitzar-ne el sentit, citar la font, indicar la data de la darrera actualització, especificar les finalitats autoritzades si hi ha dades personals i **no revertir els processos d'anonimització o pseudonimització** amb dades d'altres fonts. La reutilització és lliure i sota la responsabilitat exclusiva de qui reutilitza.
+    referencia: |-
+      Art. 75 Decret 8/2021
+    revisio: revisada
+
+  - id: G01-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Llicències específiques de reutilització
+    enunciat: |-
+      En l'àmbit de la Generalitat i del seu sector públic, què requereixen les llicències específiques de reutilització?
+    opcions:
+      - |-
+        Un informe favorable de l'Autoritat Catalana de Protecció de Dades.
+      - |-
+        L'aprovació prèvia del departament competent en transparència.
+      - |-
+        L'aprovació per acord del Govern i la publicació al DOGC.
+      - |-
+        Un dictamen previ de la Comissió de Garantia del Dret d'Accés.
+    correcta: B
+    explicacio: |-
+      Les llicències específiques requereixen l'**aprovació prèvia del departament competent en matèria de transparència**. Han de ser clares, precises i no discriminatòries, i no poden restringir injustificadament la reutilització ni limitar la competència. Les seves condicions vinculen qui obté la informació o hi accedeix.
+    referencia: |-
+      Art. 75 Decret 8/2021
+    revisio: revisada
+
+  - id: G01-050
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Beneficis de les dades obertes
+    enunciat: |-
+      Quin benefici de les dades obertes s'atribueix principalment a les empreses?
+    opcions:
+      - |-
+        Nous productes, serveis i oportunitats de negoci.
+      - |-
+        Més participació democràtica en les polítiques públiques.
+      - |-
+        Més interoperabilitat entre les administracions.
+      - |-
+        Més control dels alts càrrecs i dels seus interessos.
+    correcta: A
+    explicacio: |-
+      Per a les **empreses**, les dades obertes generen riquesa, **nous productes i serveis i oportunitats de negoci**. A la ciutadania li aporten informació i participació democràtica, i a les administracions, transparència, eficiència, confiança i interoperabilitat.
+    referencia: |-
+      Temari, tema 1 (dades obertes)
+    revisio: revisada

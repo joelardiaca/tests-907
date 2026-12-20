@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       L'anunci es publica al **perfil de contractant** de l'òrgan de contractació, allotjat a la **Plataforma de serveis de contractació pública**. En els supòsits en què la llei també exigeix la publicació al DOUE, aquesta s'afegeix a la publicació en el perfil (art. 135 de la LCSP).
     revisio: pendent
+
+  - id: G24-011
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Marc normatiu: directives i transposició
+    origen: |-
+      test2024: tema 24, pregunta 1
+    enunciat: |-
+      Quina norma conté el règim de transposició de la Directiva 2014/25/UE, relativa a la contractació en els sectors de l'aigua, l'energia, els transports i els serveis postals?
+    opcions:
+      - |-
+        La Llei 9/2017, de contractes del sector públic.
+      - |-
+        La Llei 31/2007, de procediments en aquests sectors.
+      - |-
+        El Reial decret llei 3/2020, de 4 de febrer.
+      - |-
+        El Reial decret 817/2009, de desplegament parcial.
+    correcta: C
+    explicacio: |-
+      La LCSP transposa les directives 2014/23/UE (concessions) i 2014/24/UE (contractació pública). La Directiva 2014/25/UE, dels anomenats sectors especials (aigua, energia, transports i serveis postals), té el seu règim de transposició en el **Reial decret llei 3/2020**, que va substituir la Llei 31/2007. El RD 817/2009 desplegava la llei de contractes del 2007.
+    referencia: |-
+      Llei 9/2017; RDL 3/2020
+    revisio: revisada
+
+  - id: G24-012
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Principis de la contractació pública
+    origen: |-
+      test2024: tema 24, pregunta 2
+    enunciat: |-
+      Quin dels següents no és un principi de la contractació pública d'acord amb l'article 1 de la Llei 9/2017?
+    opcions:
+      - |-
+        La llibertat d'accés a les licitacions.
+      - |-
+        La salvaguarda de la lliure competència.
+      - |-
+        La integritat dels procediments.
+      - |-
+        La proximitat geogràfica del licitador.
+    correcta: D
+    explicacio: |-
+      L'art. 1 de la LCSP garanteix la llibertat d'accés a les licitacions, la publicitat i transparència, la igualtat de tracte i no-discriminació, la integritat, la definició prèvia de les necessitats, la salvaguarda de la competència i l'ús eficient dels fons públics. La **proximitat geogràfica** del licitador, per si sola, no és un principi d'adjudicació: afavorir-la seria discriminatori.
+    referencia: |-
+      Art. 1 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Accés de les pimes: divisió en lots
+    origen: |-
+      test2024: tema 24, pregunta 3
+    enunciat: |-
+      Per facilitar l'accés de les pimes a la contractació pública, quina regla estableix la Llei 9/2017 sobre la divisió de l'objecte del contracte en lots?
+    opcions:
+      - |-
+        Cal preveure lots si l'objecte ho permet, llevat d'un motiu vàlid justificat.
+      - |-
+        Només es pot dividir en lots un contracte d'obres de valor superior al llindar.
+      - |-
+        La divisió en lots és potestativa i no fer-la no exigeix cap justificació.
+      - |-
+        Cal dividir sempre en lots els contractes de serveis, sense cap excepció.
+    correcta: A
+    explicacio: |-
+      La LCSP vol facilitar l'accés de les pimes i de les empreses d'economia social. Per això, si la naturalesa o l'objecte del contracte ho permeten, cal preveure'n l'execució separada mitjançant **lots**, **llevat que hi hagi un motiu vàlid degudament justificat** per no fer-ho. En canvi, no es pot fraccionar l'objecte per reduir-ne la quantia i eludir la publicitat o el procediment.
+    referencia: |-
+      Art. 99.3 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Exclusions de la regulació harmonitzada (art. 19.2)
+    origen: |-
+      test2024: tema 24, pregunta 4
+    enunciat: |-
+      Quin dels contractes següents queda exclòs de la regulació harmonitzada sigui quin sigui el seu valor estimat?
+    opcions:
+      - |-
+        El transport de pacients en ambulància prestat per una entitat sense ànim de lucre.
+      - |-
+        Una concessió d'enginyeria hidràulica on l'aigua potable supera el 20% del volum.
+      - |-
+        Un servei de protecció civil prestat per una societat mercantil amb ànim de lucre.
+      - |-
+        Un subministrament d'equips informàtics adjudicat per un hospital de la Generalitat.
+    correcta: B
+    explicacio: |-
+      L'art. 19.2 de la LCSP exclou de la regulació harmonitzada, amb independència del valor estimat, determinades concessions en matèria d'aigua, com les relatives a projectes d'**enginyeria hidràulica, irrigació o drenatge** en què l'aigua destinada a abastament potable supera el 20% del volum disponible. L'exclusió de l'art. 19.2.f per a serveis de protecció civil prestats per entitats sense ànim de lucre no s'estén a una societat mercantil, i el **transport de pacients en ambulància** n'està expressament exceptuat. Un subministrament ordinari serà SARA si arriba al llindar.
+    referencia: |-
+      Art. 19.2 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Valor estimat i llindars SARA
+    origen: |-
+      test2024: tema 24, pregunta 5
+    enunciat: |-
+      La Generalitat licita un contracte de serveis ordinaris d'un any, amb un pressupost de 110.000 euros sense IVA i una pròrroga possible d'un any pel mateix import. Amb els llindars de 2026, està subjecte a regulació harmonitzada?
+    opcions:
+      - |-
+        Sí, perquè el valor estimat, amb la pròrroga inclosa, és de 220.000 euros.
+      - |-
+        No, perquè el valor estimat no inclou les pròrrogues i és de 110.000 euros.
+      - |-
+        No, perquè el llindar aplicable a la Generalitat és de 221.000 euros.
+      - |-
+        Sí, perquè el pressupost anual amb IVA supera el llindar de 216.000 euros.
+    correcta: A
+    explicacio: |-
+      El **valor estimat** (art. 101) es calcula sense IVA i inclou les eventuals pròrrogues: 110.000 + 110.000 = **220.000 euros**. Des de l'1 de gener de 2026, el llindar dels subministraments i serveis ordinaris dels poders adjudicadors no estatals és de **216.000 euros** (Ordre HAC/1517/2025); els 221.000 euros eren el llindar de 2024–2025. L'IVA no compta, i el pressupost anual amb IVA (133.100 euros) tampoc arribaria al llindar.
+    referencia: |-
+      Arts. 22 i 101 Llei 9/2017; Ordre HAC/1517/2025
+    revisio: revisada
+
+  - id: G24-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Tipus contractuals: subministrament
+    origen: |-
+      test2024: tema 24, pregunta 6
+    enunciat: |-
+      Un ajuntament lloga, sense opció de compra, deu vehicles per a la policia local durant quatre anys. Com es qualifica aquest contracte?
+    opcions:
+      - |-
+        Com un contracte de serveis, perquè no n'adquireix la propietat.
+      - |-
+        Com un contracte patrimonial d'arrendament, exclòs de la LCSP.
+      - |-
+        Com un contracte de subministrament de béns mobles.
+      - |-
+        Com una concessió de serveis, per la durada pluriennal.
+    correcta: C
+    explicacio: |-
+      L'art. 16 de la LCSP qualifica de **subministrament** l'adquisició, l'arrendament financer o l'**arrendament, amb opció de compra o sense**, de productes o béns mobles. Els vehicles són béns mobles; l'arrendament d'immobles sí que és un negoci patrimonial exclòs. No hi ha concessió perquè no es transfereix cap risc operacional d'explotació.
+    referencia: |-
+      Art. 16 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Contractes privats: jurisdicció en la fase d'execució
+    origen: |-
+      test2024: tema 24, pregunta 7
+    enunciat: |-
+      En un contracte privat d'un poder adjudicador, quina qüestió de la fase d'execució correspon a l'ordre contenciós administratiu i no al civil?
+    opcions:
+      - |-
+        La reclamació del contractista per la demora en el pagament.
+      - |-
+        La resolució del contracte per incompliment dels terminis.
+      - |-
+        La reclamació de danys per una execució defectuosa.
+      - |-
+        La impugnació d'una modificació que exigia nova licitació.
+    correcta: D
+    explicacio: |-
+      En els contractes privats, la preparació i l'adjudicació són objecte de control contenciós administratiu, però els **efectes i l'extinció** entre les parts corresponen, com a regla general, a l'ordre **civil**. L'art. 27 n'estableix excepcions, com la impugnació de les **modificacions** contractuals que s'haurien hagut de fer mitjançant una nova adjudicació, que van al contenciós.
+    referencia: |-
+      Art. 27 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Criteris d'adjudicació: pes de la qualitat
+    origen: |-
+      test2024: tema 24, pregunta 8
+    enunciat: |-
+      En un contracte que té per objecte una prestació de caràcter intel·lectual, com l'elaboració d'un estudi estadístic, quin pes han de tenir els criteris relacionats amb la qualitat?
+    opcions:
+      - |-
+        Almenys el 60% de la puntuació assignable.
+      - |-
+        Almenys el 51% de la puntuació assignable.
+      - |-
+        Almenys el 40% de la puntuació assignable.
+      - |-
+        El que fixi el plec, sense cap mínim legal.
+    correcta: B
+    explicacio: |-
+      L'art. 145.4 de la LCSP disposa que en els contractes de serveis de l'annex IV i en els que tenen per objecte **prestacions de caràcter intel·lectual**, els criteris relacionats amb la qualitat han de representar **almenys el 51%** de la puntuació assignable. En aquestes prestacions, a més, no es pot utilitzar el preu com a únic criteri.
+    referencia: |-
+      Art. 145.4 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-019
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Prerrogatives de l'Administració (art. 190)
+    origen: |-
+      test2024: tema 24, pregunta 9
+    enunciat: |-
+      Quina de les facultats següents no forma part de les prerrogatives de l'òrgan de contractació en els contractes administratius?
+    opcions:
+      - |-
+        Interpretar-los i resoldre els dubtes que n'ofereixi el compliment.
+      - |-
+        Prorrogar-los tàcitament quan n'acaba el termini de durada inicial.
+      - |-
+        Declarar la responsabilitat imputable al contractista per l'execució.
+      - |-
+        Suspendre'n l'execució i acordar-ne la resolució i els seus efectes.
+    correcta: B
+    explicacio: |-
+      L'art. 190 de la LCSP atribueix a l'òrgan de contractació les prerrogatives d'**interpretar** els contractes, resoldre'n els dubtes, **modificar-los** per raons d'interès públic, **declarar la responsabilitat** del contractista, **suspendre**'n l'execució, **acordar-ne la resolució** i determinar-ne els efectes, a més de les facultats d'inspecció. La pròrroga l'acorda l'òrgan de contractació de manera expressa: **no es pot produir per consentiment tàcit** (art. 29).
+    referencia: |-
+      Arts. 29 i 190 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-020
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Eines de contractació a Catalunya: RPC
+    origen: |-
+      test2024: tema 24, pregunta 10
+    enunciat: |-
+      En el sistema corporatiu de Catalunya, quina eina recull la informació dels contractes adjudicats que l'òrgan de contractació hi ha de comunicar?
+    opcions:
+      - |-
+        El Registre públic de contractes (RPC).
+      - |-
+        El Registre d'empreses licitadores (RELIC).
+      - |-
+        La Plataforma de serveis de contractació.
+      - |-
+        L'eina de licitació electrònica Sobre digital.
+    correcta: A
+    explicacio: |-
+      El **Registre públic de contractes** recull la informació sobre els contractes adjudicats i les altres dades contractuals que s'hi han de comunicar. El RELIC (abans RELI) conté dades acreditatives de les empreses; la PSCP allotja els perfils de contractant, on es publica la licitació; i el Sobre digital serveix per presentar les ofertes.
+    referencia: |-
+      Eines de contractació pública a Catalunya
+    revisio: revisada
+
+  - id: G24-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Contracte menor
+    enunciat: |-
+      Per sota de quin valor estimat un contracte de serveis o de subministrament té la consideració de contracte menor?
+    opcions:
+      - |-
+        15.000 euros.
+      - |-
+        40.000 euros.
+      - |-
+        60.000 euros.
+      - |-
+        18.000 euros.
+    correcta: A
+    explicacio: |-
+      Són **contractes menors** els d'obres de valor estimat inferior a **40.000 euros** i els de serveis o subministraments de valor estimat inferior a **15.000 euros** (art. 118 LCSP). Es poden adjudicar directament a un empresari amb capacitat i habilitació suficients. Els 18.000 euros eren el llindar dels contractes menors de serveis i subministraments abans de la Llei 9/2017.
+    referencia: |-
+      Art. 118 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Mesa de contractació
+    enunciat: |-
+      Quina funció té la mesa de contractació?
+    opcions:
+      - |-
+        És l'òrgan que adjudica el contracte i en signa la formalització amb l'empresa.
+      - |-
+        És l'òrgan d'assistència tècnica de l'òrgan de contractació, que en proposa l'adjudicació.
+      - |-
+        És l'òrgan independent que resol els recursos contra els actes de la licitació.
+      - |-
+        És l'òrgan que supervisa l'execució del contracte i dona instruccions al contractista.
+    correcta: B
+    explicacio: |-
+      La **mesa de contractació** és l'òrgan d'**assistència tècnica** de l'òrgan de contractació (art. 326 LCSP): qualifica la documentació, valora les ofertes i **proposa** l'adjudicació, però no adjudica. Els recursos especials els resol, a Catalunya, el Tribunal Català de Contractes del Sector Públic, i la supervisió de l'execució correspon al responsable del contracte.
+    referencia: |-
+      Art. 326 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Criteris d'adjudicació
+    enunciat: |-
+      Amb caràcter general, sobre quina base s'adjudiquen els contractes del sector públic?
+    opcions:
+      - |-
+        Sobre l'oferta de preu més baix, sempre que compleixi el plec de prescripcions tècniques.
+      - |-
+        Sobre l'experiència prèvia de l'empresa en contractes similars amb la mateixa Administració.
+      - |-
+        Sobre la millor relació qualitat-preu, avaluada amb una pluralitat de criteris d'adjudicació.
+      - |-
+        Sobre la valoració discrecional de l'òrgan de contractació, d'acord amb l'interès públic.
+    correcta: C
+    explicacio: |-
+      La regla general és adjudicar amb una **pluralitat de criteris** sobre la **millor relació qualitat-preu** (art. 145 LCSP). Els criteris han d'estar vinculats a l'objecte, ser objectius i comprovables i estar anunciats prèviament, i poden ser econòmics (preu, cost del cicle de vida) i qualitatius (valor tècnic, accessibilitat, aspectes socials i ambientals). L'experiència de l'empresa és, en general, un element de solvència, no un criteri per comparar ofertes, i la valoració no és discrecional.
+    referencia: |-
+      Art. 145 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Procediments d'adjudicació
+    enunciat: |-
+      Quin procediment d'adjudicació permet que qualsevol empresa interessada que compleixi els requisits presenti una oferta, sense negociar els termes del contracte?
+    opcions:
+      - |-
+        El procediment restringit.
+      - |-
+        La licitació amb negociació.
+      - |-
+        El diàleg competitiu.
+      - |-
+        El procediment obert.
+    correcta: D
+    explicacio: |-
+      En el **procediment obert** qualsevol empresa interessada que compleixi els requisits pot presentar una oferta, i no es negocien els termes del contracte. En el **restringit** qualsevol empresa pot sol·licitar participar-hi, però només presenten oferta les seleccionades i convidades; en la **licitació amb negociació** es negocien aspectes de les ofertes, i en el **diàleg competitiu** només hi participen els candidats seleccionats.
+    referencia: |-
+      Arts. 156 a 158 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Plecs
+    enunciat: |-
+      Quin document de l'expedient de contractació defineix les característiques tècniques de la prestació?
+    opcions:
+      - |-
+        El plec de prescripcions tècniques particulars.
+      - |-
+        El plec de clàusules administratives particulars.
+      - |-
+        La memòria justificativa de la necessitat del contracte.
+      - |-
+        El document de formalització del contracte.
+    correcta: A
+    explicacio: |-
+      El **plec de prescripcions tècniques particulars (PPT)** defineix les característiques tècniques de la prestació. El **plec de clàusules administratives particulars (PCAP)** regula les condicions jurídiques i econòmiques de la licitació i del contracte. La justificació de la necessitat i la idoneïtat és un altre contingut de l'expedient, i la formalització documenta el contracte un cop adjudicat.
+    referencia: |-
+      Arts. 116, 122 i 124 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Garanties
+    enunciat: |-
+      Quin és l'import de la garantia definitiva que ha de constituir el licitador que ha presentat la millor oferta?
+    opcions:
+      - |-
+        El 3 % del pressupost base de licitació, IVA exclòs.
+      - |-
+        El 5 % del preu final ofert, IVA exclòs.
+      - |-
+        El 5 % del pressupost base de licitació, IVA inclòs.
+      - |-
+        El 10 % del preu final ofert, IVA inclòs.
+    correcta: B
+    explicacio: |-
+      La **garantia definitiva** (art. 107 LCSP) és del **5 % del preu final ofert, IVA exclòs**: es calcula sobre el preu de l'oferta seleccionada, no sobre el pressupost base de licitació. En casos especials es pot exigir una garantia complementària de fins a un 5 % més, de manera que el total pot arribar al 10 %. Es pot constituir en efectiu o valors de deute públic, mitjançant aval o amb assegurança de caució.
+    referencia: |-
+      Arts. 107 i 108 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Contracte menor
+    enunciat: |-
+      Quina durada poden tenir els contractes menors?
+    opcions:
+      - |-
+        Fins a dos anys, sense possibilitat de pròrroga.
+      - |-
+        Fins a un any, amb una pròrroga d'un any més com a màxim.
+      - |-
+        Fins a un any, sense possibilitat de pròrroga.
+      - |-
+        La que fixi l'òrgan de contractació, sense un límit legal.
+    correcta: C
+    explicacio: |-
+      Els **contractes menors** no poden tenir una durada superior a **un any** ni ser objecte de **pròrroga** (art. 29.8 LCSP). La tramitació exigeix justificar-ne la necessitat i que no s'altera l'objecte per eludir els llindars, aprovar la despesa i incorporar-hi la factura.
+    referencia: |-
+      Arts. 29.8 i 118 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Contractació electrònica
+    enunciat: |-
+      Quina és la regla general de la Llei 9/2017 sobre la presentació d'ofertes i sol·licituds de participació?
+    opcions:
+      - |-
+        Es poden presentar en paper o electrònicament, a elecció de l'empresa licitadora.
+      - |-
+        Només és electrònica en els contractes subjectes a regulació harmonitzada.
+      - |-
+        S'han de presentar en paper al registre de l'òrgan de contractació, en sobre tancat.
+      - |-
+        S'han de presentar per mitjans electrònics, amb les excepcions previstes a la llei.
+    correcta: D
+    explicacio: |-
+      La LCSP estableix com a regla general l'ús de **mitjans electrònics** en les comunicacions, les notificacions i la presentació d'ofertes i sol·licituds. Les excepcions s'han de fonamentar en els supòsits de la **disposició addicional quinzena**, per exemple quan cal presentar un model físic que no es pot transmetre electrònicament. La regla no depèn del caràcter harmonitzat del contracte.
+    referencia: |-
+      DA 15a Llei 9/2017
+    revisio: revisada
+
+  - id: G24-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Procediment obert simplificat
+    enunciat: |-
+      Amb els llindars vigents el 2026, fins a quin valor estimat es pot utilitzar el procediment obert simplificat en un contracte de serveis?
+    opcions:
+      - |-
+        Inferior a 140.000 euros.
+      - |-
+        Inferior a 216.000 euros.
+      - |-
+        Igual o inferior a 2 milions d'euros.
+      - |-
+        Inferior a 100.000 euros.
+    correcta: A
+    explicacio: |-
+      L'**obert simplificat** (art. 159.1 LCSP) es pot utilitzar en obres de valor estimat igual o inferior a **2 milions d'euros** i en subministraments i serveis de valor estimat inferior a **140.000 euros** amb els llindars actuals (el llindar harmonitzat dels òrgans estatals). Els 216.000 euros són el llindar harmonitzat dels subministraments i serveis de la resta de poders adjudicadors, com la Generalitat.
+    referencia: |-
+      Art. 159.1 Llei 9/2017 i Ordre HAC/1517/2025
+    revisio: revisada
+
+  - id: G24-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Diàleg competitiu
+    enunciat: |-
+      En què consisteix el diàleg competitiu?
+    opcions:
+      - |-
+        L'òrgan de contractació negocia el preu amb una sola empresa quan concorren raons d'exclusivitat.
+      - |-
+        Es dialoga amb els candidats seleccionats per identificar les solucions aptes per a les necessitats de l'òrgan.
+      - |-
+        Un jurat selecciona plans o projectes d'arquitectura o urbanisme a partir de les propostes presentades.
+      - |-
+        Les empreses que acrediten els requisits s'incorporen a un sistema electrònic obert durant la seva vigència.
+    correcta: B
+    explicacio: |-
+      En el **diàleg competitiu** l'òrgan de contractació dialoga amb els candidats seleccionats per identificar les solucions aptes per satisfer les seves necessitats; un cop tancat el diàleg, es presenten les ofertes finals. La negociació amb una sola empresa per exclusivitat és un supòsit de **negociat sense publicitat**; la selecció de projectes per un jurat és el **concurs de projectes**, i el sistema electrònic obert és el **sistema dinàmic d'adquisició**.
+    referencia: |-
+      Arts. 172 a 176 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ofertes anormalment baixes
+    enunciat: |-
+      Què ha de fer l'òrgan de contractació davant d'una oferta que presenta valors anormalment baixos?
+    opcions:
+      - |-
+        Excloure-la automàticament, perquè posa en risc l'execució correcta del contracte.
+      - |-
+        Adjudicar-li el contracte, perquè és l'oferta més avantatjosa des del punt de vista econòmic.
+      - |-
+        Demanar-ne la justificació i valorar-ne la viabilitat abans d'acordar-ne l'exclusió.
+      - |-
+        Exigir-li una garantia complementària del 5 % i adjudicar-li el contracte sense més tràmits.
+    correcta: C
+    explicacio: |-
+      Davant una oferta **anormalment baixa**, l'òrgan de contractació ha de **demanar-ne la justificació** al licitador i **valorar-ne la viabilitat** abans d'acordar-ne l'exclusió (art. 149 LCSP). L'exclusió no és automàtica, i la possibilitat d'exigir una garantia complementària en casos especials no substitueix aquest tràmit.
+    referencia: |-
+      Art. 149 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Durada dels contractes
+    enunciat: |-
+      Amb caràcter general, quina és la durada màxima d'un contracte de serveis de prestació successiva?
+    opcions:
+      - |-
+        Quatre anys, incloses les pròrrogues.
+      - |-
+        Cinc anys, sense comptar les pròrrogues.
+      - |-
+        Sis anys, incloses les pròrrogues.
+      - |-
+        Cinc anys, incloses les pròrrogues.
+    correcta: D
+    explicacio: |-
+      Els contractes de **subministraments i serveis de prestació successiva** tenen una durada màxima de **cinc anys, incloses les pròrrogues** (art. 29.4 LCSP), amb les excepcions legals. La durada es fixa segons la naturalesa de les prestacions, les característiques del finançament i la necessitat de sotmetre-les periòdicament a concurrència.
+    referencia: |-
+      Art. 29.4 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Pròrroga dels contractes
+    enunciat: |-
+      Quan és obligatòria per al contractista la pròrroga d'un contracte de serveis prevista al plec?
+    opcions:
+      - |-
+        Quan l'òrgan de contractació l'acorda i la preavisa almenys dos mesos abans que acabi el contracte.
+      - |-
+        Només quan el contractista hi dona la conformitat per escrit abans que acabi el contracte.
+      - |-
+        Quan l'òrgan de contractació l'acorda i la preavisa almenys quinze dies abans de la finalització.
+      - |-
+        Sempre, encara que no es preavisi, perquè la pròrroga es produeix pel simple transcurs del termini.
+    correcta: A
+    explicacio: |-
+      La **pròrroga** l'acorda l'òrgan de contractació i és **obligatòria per al contractista** si se li preavisa amb almenys **dos mesos** d'antelació a la finalització del contracte, llevat que el plec en prevegi un termini més llarg (art. 29.2 LCSP). No requereix la conformitat del contractista i no es pot produir mai pel consentiment tàcit de les parts.
+    referencia: |-
+      Art. 29.2 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Valoració de les ofertes
+    enunciat: |-
+      En quin ordre s'avaluen els criteris d'adjudicació quan n'hi ha que depenen d'un judici de valor i n'hi ha que s'apliquen mitjançant fórmules?
+    opcions:
+      - |-
+        Primer els avaluables mitjançant fórmules, perquè són objectius i permeten descartar ofertes.
+      - |-
+        Primer els que depenen d'un judici de valor, i després els que s'apliquen mitjançant fórmules.
+      - |-
+        Simultàniament, en un únic acte públic d'obertura de tots els sobres de les ofertes.
+      - |-
+        En l'ordre que decideixi la mesa de contractació en la sessió de valoració de les ofertes.
+    correcta: B
+    explicacio: |-
+      Els criteris que depenen d'un **judici de valor** s'avaluen **abans** dels que s'apliquen mitjançant **fórmules** (art. 146.2 LCSP), perquè la valoració subjectiva no es vegi condicionada pel coneixement del preu i dels altres elements automàtics. Per això les dues parts de l'oferta es presenten en sobres separats.
+    referencia: |-
+      Art. 146.2 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Mesa de contractació
+    enunciat: |-
+      Un procediment negociat sense publicitat no es fonamenta en una urgència imperiosa. Quin règim s'aplica a la mesa de contractació?
+    opcions:
+      - |-
+        És obligatòria, com en la resta de procediments d'adjudicació.
+      - |-
+        No es pot constituir, perquè l'adjudicació correspon a la Junta Consultiva.
+      - |-
+        És potestativa: l'òrgan de contractació decideix si la constitueix.
+      - |-
+        És obligatòria només si el valor estimat supera els 100.000 euros.
+    correcta: C
+    explicacio: |-
+      La mesa és **obligatòria** en els procediments obert, obert simplificat, restringit, de diàleg competitiu, de licitació amb negociació i d'associació per a la innovació. En el **negociat sense publicitat** és **potestativa**, llevat que es fonamenti en una urgència imperiosa (art. 326.1 LCSP). La seva constitució no depèn del valor estimat, i la Junta Consultiva no adjudica contractes.
+    referencia: |-
+      Art. 326.1 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Procediments d'adjudicació
+    enunciat: |-
+      Quin procediment s'utilitza quan es necessita un producte, servei o obra innovadors que el mercat encara no ofereix, i n'integra el desenvolupament i l'adquisició posterior?
+    opcions:
+      - |-
+        El diàleg competitiu.
+      - |-
+        El concurs de projectes.
+      - |-
+        La licitació amb negociació.
+      - |-
+        L'associació per a la innovació.
+    correcta: D
+    explicacio: |-
+      L'**associació per a la innovació** s'utilitza quan cal un producte, servei o obra innovadors que el mercat encara no ofereix en les condicions requerides; integra el desenvolupament i l'**adquisició posterior** si es compleixen els nivells de rendiment i els costos pactats. El diàleg competitiu serveix per identificar solucions, sense una fase de desenvolupament, i el concurs de projectes obté plans o projectes seleccionats per un jurat.
+    referencia: |-
+      Arts. 177 a 182 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Obligacions del contractista
+    enunciat: |-
+      Durant l'execució d'unes obres, el contractista causa danys a un veí. Qui els ha d'indemnitzar, com a regla general?
+    opcions:
+      - |-
+        El contractista, llevat que el dany derivi directament d'una ordre de l'Administració.
+      - |-
+        L'Administració, perquè l'obra és pública i respon sempre dels danys que en deriven.
+      - |-
+        El contractista i l'Administració solidàriament, a parts iguals entre tots dos.
+      - |-
+        L'Administració, que després pot repetir contra el contractista l'import pagat.
+    correcta: A
+    explicacio: |-
+      L'execució es fa a **risc i ventura del contractista**, que ha d'indemnitzar els danys causats a tercers per les operacions d'execució. L'Administració en respon, entre altres supòsits, quan el dany és **conseqüència immediata i directa d'una ordre seva** (art. 196 LCSP). No hi ha una responsabilitat solidària general ni una responsabilitat directa de l'Administració per tots els danys de l'obra.
+    referencia: |-
+      Art. 196 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pressupost base de licitació
+    enunciat: |-
+      Es licita un servei de dos anys amb un pressupost anual de 50.000 euros sense IVA (IVA del 21 %) i una pròrroga possible d'un any pel mateix import. Si no hi ha altres conceptes, quin és el pressupost base de licitació?
+    opcions:
+      - |-
+        150.000 euros.
+      - |-
+        121.000 euros.
+      - |-
+        181.500 euros.
+      - |-
+        100.000 euros.
+    correcta: B
+    explicacio: |-
+      El **pressupost base de licitació** (art. 100) és el límit màxim de despesa que es compromet amb el contracte, **IVA inclòs**: 2 × 50.000 = 100.000 euros, més el 21 % d'IVA = **121.000 euros**. Les **pròrrogues** no s'hi inclouen, perquè no es comprometen d'entrada; sí que computen en el **valor estimat** (art. 101), que es calcula sense IVA: 3 × 50.000 = 150.000 euros.
+    referencia: |-
+      Arts. 100 i 101 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Procediment obert simplificat abreujat
+    enunciat: |-
+      Quin d'aquests contractes es pot tramitar per la modalitat més abreujada del procediment obert simplificat (art. 159.6 LCSP)?
+    opcions:
+      - |-
+        Un servei d'elaboració d'un estudi estadístic amb un valor estimat de 40.000 euros.
+      - |-
+        Unes obres de reforma d'un edifici amb un valor estimat de 95.000 euros.
+      - |-
+        Un subministrament de mobiliari d'oficina amb un valor estimat de 45.000 euros.
+      - |-
+        Un servei de neteja d'unes oficines amb un valor estimat de 70.000 euros.
+    correcta: C
+    explicacio: |-
+      La tramitació abreujada de l'**art. 159.6** és per a obres de valor estimat inferior a **80.000 euros** i subministraments i serveis de valor estimat inferior a **60.000 euros**, i en queden **excloses les prestacions de caràcter intel·lectual**. El subministrament de 45.000 euros hi encaixa. L'estudi estadístic és una prestació intel·lectual, i les obres de 95.000 euros i el servei de neteja de 70.000 euros superen els llindars.
+    referencia: |-
+      Art. 159.6 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Procediment obert simplificat
+    enunciat: |-
+      En el procediment obert simplificat ordinari, quin pes màxim poden tenir els criteris avaluables per judici de valor si el contracte no té per objecte prestacions de caràcter intel·lectual?
+    opcions:
+      - |-
+        El 45 % de la ponderació total.
+      - |-
+        El 51 % de la ponderació total.
+      - |-
+        El 35 % de la ponderació total.
+      - |-
+        El 25 % de la ponderació total.
+    correcta: D
+    explicacio: |-
+      En l'**obert simplificat** (art. 159.1.b LCSP), els criteris avaluables per judici de valor no poden superar el **25 %** de la ponderació total, o el **45 %** en prestacions de caràcter intel·lectual. El 51 % és el pes mínim que han de tenir els criteris relacionats amb la qualitat en les prestacions intel·lectuals i en els serveis de l'annex IV.
+    referencia: |-
+      Art. 159.1.b Llei 9/2017
+    revisio: revisada
+
+  - id: G24-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Garanties
+    enunciat: |-
+      Quina afirmació sobre la garantia provisional és correcta?
+    opcions:
+      - |-
+        Només s'exigeix excepcionalment i motivadament, fins a un 3 % del pressupost base, IVA exclòs.
+      - |-
+        És obligatòria en tots els procediments oberts i equival al 5 % del valor estimat del contracte.
+      - |-
+        La constitueix només l'adjudicatari i respon de la correcta execució de les prestacions.
+      - |-
+        S'exigeix en els contractes harmonitzats i es retorna quan es formalitza el contracte.
+    correcta: A
+    explicacio: |-
+      Com a regla general, la **garantia provisional** no s'exigeix (art. 106 LCSP). Excepcionalment, l'òrgan de contractació la pot exigir **motivadament** fins a un **3 % del pressupost base de licitació, IVA exclòs**, i respon del manteniment de l'oferta fins a l'adjudicació. La garantia que constitueix l'adjudicatari i respon de la correcta execució és la **definitiva**.
+    referencia: |-
+      Art. 106 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Garanties
+    enunciat: |-
+      En quin termini ha de constituir la garantia definitiva el licitador que ha presentat la millor oferta?
+    opcions:
+      - |-
+        En quinze dies hàbils des de la notificació de l'adjudicació.
+      - |-
+        En deu dies hàbils des del requeriment de l'òrgan de contractació.
+      - |-
+        En deu dies naturals des de la formalització del contracte.
+      - |-
+        En cinc dies hàbils des de la proposta d'adjudicació de la mesa.
+    correcta: B
+    explicacio: |-
+      El licitador que presenta la millor oferta ha de constituir la **garantia definitiva** en el termini de **deu dies hàbils** des del **requeriment** (art. 150.2 LCSP), juntament amb la resta de documentació exigida, abans de l'adjudicació. Si no ho fa, s'entén que ha retirat l'oferta. Per tant, la garantia es constitueix abans d'adjudicar i formalitzar el contracte, no després.
+    referencia: |-
+      Art. 150.2 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Modificació dels contractes
+    enunciat: |-
+      Quin límit màxim té una modificació d'un contracte prevista en el plec de clàusules administratives particulars?
+    opcions:
+      - |-
+        El 10 % del preu inicial.
+      - |-
+        El 15 % del preu inicial.
+      - |-
+        El 20 % del preu inicial.
+      - |-
+        El 50 % del preu inicial.
+    correcta: C
+    explicacio: |-
+      Les modificacions **previstes al plec** (art. 204 LCSP) s'han d'ajustar a una clàusula formulada de manera clara, precisa i inequívoca i no poden superar el **20 % del preu inicial**. Les **no previstes** només es poden aprovar en els supòsits i amb les condicions de l'art. 205; fora d'aquests règims, cal examinar la resolució del contracte i una nova licitació.
+    referencia: |-
+      Arts. 204 i 205 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Formalització
+    enunciat: |-
+      Si un contracte és susceptible de recurs especial en matèria de contractació, quant de temps cal esperar, com a regla general, per formalitzar-lo?
+    opcions:
+      - |-
+        Deu dies hàbils des de la publicació de l'adjudicació al perfil de contractant.
+      - |-
+        Un mes des que la mesa de contractació formula la proposta d'adjudicació.
+      - |-
+        Cinc dies naturals des que l'adjudicatari constitueix la garantia definitiva.
+      - |-
+        Quinze dies hàbils des de la remissió de la notificació de l'adjudicació.
+    correcta: D
+    explicacio: |-
+      La **formalització** és l'acte que documenta el contracte. Si és susceptible de **recurs especial**, no es pot formalitzar fins que hagin passat, com a regla general, almenys **quinze dies hàbils** des de la **remissió de la notificació de l'adjudicació** (art. 153.3 LCSP), perquè els licitadors puguin recórrer abans que el contracte es formalitzi.
+    referencia: |-
+      Art. 153.3 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Recurs especial en matèria de contractació
+    enunciat: |-
+      Quin efecte té la interposició del recurs especial en matèria de contractació contra l'acord d'adjudicació?
+    opcions:
+      - |-
+        Suspèn automàticament la tramitació de l'expedient fins que el Tribunal resolgui.
+      - |-
+        Cap efecte suspensiu, llevat que el recurrent ho demani i el Tribunal ho acordi.
+      - |-
+        Suspèn la formalització només si el recurrent presta una caució suficient.
+      - |-
+        Obliga l'òrgan de contractació a revocar l'adjudicació i a tornar a valorar les ofertes.
+    correcta: A
+    explicacio: |-
+      Si l'acte recorregut és l'**adjudicació**, la tramitació de l'expedient queda **suspesa automàticament** fins que el Tribunal resolgui (art. 53 LCSP). Per a la resta d'actes recurribles, el recurrent pot sol·licitar **mesures cautelars**. La interposició no comporta per si mateixa la revocació de l'adjudicació, i la resolució del Tribunal és directament executiva i només es pot impugnar davant la jurisdicció contenciosa administrativa.
+    referencia: |-
+      Arts. 53 i 59 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mesa de contractació
+    enunciat: |-
+      Quins membres han de figurar necessàriament entre els vocals de la mesa de contractació?
+    opcions:
+      - |-
+        Un tècnic de la unitat promotora del contracte i un representant del personal.
+      - |-
+        Un funcionari encarregat de l'assessorament jurídic i un interventor.
+      - |-
+        El responsable del contracte i un tècnic de l'àrea de pressupostos.
+      - |-
+        Un membre del Tribunal Català de Contractes i un expert independent.
+    correcta: B
+    explicacio: |-
+      La mesa la integren un **president**, els **vocals** i un **secretari**. Entre els vocals hi ha d'haver necessàriament un **funcionari encarregat de l'assessorament jurídic** de l'òrgan de contractació i un **interventor** (o els òrgans que tinguin atribuïdes aquestes funcions). El Tribunal Català de Contractes és un òrgan independent de resolució de recursos i no forma part de les meses.
+    referencia: |-
+      Art. 326 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Recurs especial en matèria de contractació
+    enunciat: |-
+      En un contracte que supera els llindars, quin d'aquests actes es pot impugnar mitjançant el recurs especial en matèria de contractació?
+    opcions:
+      - |-
+        La imposició de penalitats al contractista per demora en l'execució.
+      - |-
+        La resolució del contracte per incompliment culpable del contractista.
+      - |-
+        La formalització d'un encàrrec a un mitjà propi de l'Administració.
+      - |-
+        La liquidació del contracte un cop rebuda la prestació de conformitat.
+    correcta: C
+    explicacio: |-
+      Són recurribles els anuncis, els plecs i els documents contractuals; els actes de tràmit qualificats (p. ex., l'exclusió d'un licitador); els acords d'adjudicació; les modificacions basades en un incompliment dels arts. 204 i 205; la **formalització d'encàrrecs a mitjans propis**, i els acords de **rescat de concessions** (art. 44.2 LCSP). Les penalitats, la resolució per incompliment i la liquidació són actes de la fase d'execució que no hi estan inclosos: s'impugnen amb els recursos ordinaris.
+    referencia: |-
+      Art. 44.2 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Contractes mixtos
+    enunciat: |-
+      Un contracte inclou el subministrament d'uns equips, amb un valor estimat de 300.000 euros, i el servei de manteniment, de 180.000 euros, directament vinculats. Com a regla general, quines normes de preparació i adjudicació s'apliquen?
+    opcions:
+      - |-
+        Les del contracte de serveis, perquè el manteniment és una prestació successiva.
+      - |-
+        Les de tots dos tipus de contracte, aplicades acumulativament a cada prestació.
+      - |-
+        Les del tipus de contracte que tingui un règim de publicitat més exigent.
+      - |-
+        Les del subministrament, perquè és la prestació amb el valor estimat més alt.
+    correcta: D
+    explicacio: |-
+      En un **contracte mixt** que combina subministraments i serveis, com a regla general s'apliquen les normes de la prestació amb el **valor estimat més alt** (art. 18 LCSP). Aquí el subministrament (300.000 euros) supera el manteniment (180.000 euros). Per contractar-les conjuntament, les prestacions han d'estar directament vinculades i formar una unitat funcional.
+    referencia: |-
+      Art. 18 Llei 9/2017
+    revisio: revisada
+
+  - id: G24-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Regulació harmonitzada
+    enunciat: |-
+      Amb els llindars aplicables des de l'1 de gener de 2026, a partir de quin valor estimat un contracte d'obres queda subjecte a regulació harmonitzada?
+    opcions:
+      - |-
+        5.404.000 euros.
+      - |-
+        5.538.000 euros.
+      - |-
+        3.000.000 euros.
+      - |-
+        2.000.000 euros.
+    correcta: A
+    explicacio: |-
+      Des de l'1 de gener de 2026 (Ordre HAC/1517/2025), els contractes d'**obres**, de **concessió d'obres** i de **concessió de serveis** són harmonitzats a partir d'un valor estimat de **5.404.000 euros**, inclòs aquest import. Els 5.538.000 euros eren el llindar del bienni 2024–2025 (els llindars es revisen cada dos anys). Els 3 milions són el llindar del recurs especial en obres i concessions, i els 2 milions, el límit de l'obert simplificat en obres.
+    referencia: |-
+      Art. 20 Llei 9/2017 i Ordre HAC/1517/2025
+    revisio: revisada
+
+  - id: G24-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mesa de contractació
+    enunciat: |-
+      L'òrgan de contractació no està d'acord amb la proposta d'adjudicació formulada per la mesa. Què pot fer?
+    opcions:
+      - |-
+        Res: la proposta de la mesa és vinculant i crea un dret a favor del licitador proposat.
+      - |-
+        Apartar-se'n, motivant la decisió, perquè la proposta no crea cap dret a favor del proposat.
+      - |-
+        Apartar-se'n lliurement, sense motivar-ho, perquè la mesa és només un òrgan d'assistència.
+      - |-
+        Demanar un informe vinculant al Tribunal Català de Contractes abans de separar-se'n.
+    correcta: B
+    explicacio: |-
+      La **proposta d'adjudicació** de la mesa **no crea cap dret** a favor del licitador proposat. L'òrgan de contractació se'n pot apartar, però ha de **motivar** la decisió. No és vinculant ni es pot ignorar sense motivació, i no cal cap informe del Tribunal Català de Contractes, que és un òrgan de resolució de recursos.
+    referencia: |-
+      Arts. 157.6 i 326 Llei 9/2017
+    revisio: revisada

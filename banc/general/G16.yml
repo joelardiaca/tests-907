@@ -225,3 +225,1003 @@ preguntes:
     explicacio: |-
       L'art. 40.3 dona efectes a la notificació incompleta amb text íntegre quan l'interessat interposa el recurs procedent o actua demostrant coneixement.
     revisio: pendent
+
+  - id: G16-011
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Concepte d'acte administratiu
+    origen: |-
+      test2024: tema 16, pregunta 1
+    enunciat: |-
+      Quina d'aquestes actuacions no té la consideració d'acte administratiu?
+    opcions:
+      - |-
+        El nomenament d'una persona interina pel Parlament de Catalunya.
+      - |-
+        Un acord del Govern que reconeix una indemnització a una empresa.
+      - |-
+        La reparació d'un carrer per la brigada municipal.
+      - |-
+        Un certificat que constata una dada d'un registre administratiu.
+    correcta: C
+    explicacio: |-
+      L'acte administratiu és una declaració de voluntat, de judici, de coneixement o de desig: un certificat és una declaració de coneixement. Les actuacions materials, com la reparació d'un carrer, no declaren res. Els actes de personal dels òrgans constitucionals i estatutaris, com el Parlament, se sotmeten al dret administratiu (art. 1.3 LJCA).
+    referencia: |-
+      Concepte d'acte administratiu
+    revisio: revisada
+
+  - id: G16-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Actes de tràmit no qualificats
+    origen: |-
+      test2024: tema 16, pregunta 2
+    enunciat: |-
+      Quin d'aquests actes de tràmit no és qualificat i, per tant, no es pot recórrer separadament?
+    opcions:
+      - |-
+        Un informe preceptiu.
+      - |-
+        La denegació de la condició d'interessat.
+      - |-
+        La inadmissió d'una sol·licitud.
+      - |-
+        Un acte que produeix indefensió.
+    correcta: A
+    explicacio: |-
+      Són qualificats, i recurribles separadament, els actes de tràmit que decideixen directament o indirectament el fons, determinen la impossibilitat de continuar el procediment o produeixen indefensió o perjudici irreparable (art. 112.1 Llei 39/2015). La denegació de la condició d'interessat i la inadmissió d'una sol·licitud ho són; un informe preceptiu, no.
+    referencia: |-
+      Art. 112.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Actes que posen fi a la via administrativa
+    origen: |-
+      test2024: tema 16, pregunta 3
+    enunciat: |-
+      Quina d'aquestes resolucions no posa fi a la via administrativa, si cap llei no disposa una altra cosa?
+    opcions:
+      - |-
+        La resolució d'un recurs d'alçada.
+      - |-
+        La d'un òrgan que no té superior jeràrquic.
+      - |-
+        La d'un procediment de responsabilitat patrimonial.
+      - |-
+        La d'un òrgan que té superior jeràrquic.
+    correcta: D
+    explicacio: |-
+      Posen fi a la via administrativa, entre altres, les resolucions dels recursos d'alçada, les dels òrgans sense superior jeràrquic i les dels procediments de responsabilitat patrimonial (art. 114.1 Llei 39/2015). La resolució d'un òrgan amb superior jeràrquic es pot recórrer en alçada davant d'aquest.
+    referencia: |-
+      Art. 114.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Actes que s'han de motivar
+    origen: |-
+      test2024: tema 16, pregunta 4
+    enunciat: |-
+      Quins d'aquests actes no figuren entre els que l'article 35.1 de la Llei 39/2015 obliga expressament a motivar?
+    opcions:
+      - |-
+        Els que se separen del dictamen d'òrgans consultius.
+      - |-
+        Els acords d'ampliació de terminis.
+      - |-
+        Els que apliquen conceptes jurídics indeterminats.
+      - |-
+        Els acords d'adopció de mesures provisionals.
+    correcta: C
+    explicacio: |-
+      L'article 35.1 obliga a motivar, entre altres, els actes que se separen del criteri seguit en actuacions precedents o del dictamen d'òrgans consultius, els acords de suspensió i de mesures provisionals i els d'ampliació de terminis. L'aplicació d'un concepte jurídic indeterminat no hi figura com a supòsit propi.
+    referencia: |-
+      Art. 35.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-015
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Actes tàcits
+    origen: |-
+      test2024: tema 16, pregunta 5
+    enunciat: |-
+      Com s'anomena l'acte en què l'Administració no manifesta expressament la seva decisió, però aquesta es dedueix d'altres actuacions seves?
+    opcions:
+      - |-
+        Acte presumpte.
+      - |-
+        Acte tàcit.
+      - |-
+        Acte exprés.
+      - |-
+        Acte de tràmit.
+    correcta: B
+    explicacio: |-
+      L'acte tàcit es dedueix d'una altra actuació de l'Administració que el pressuposa. L'acte presumpte, en canvi, és el que la llei atribueix a la inactivitat de l'Administració quan venç el termini per resoldre sense resolució expressa (silenci administratiu).
+    referencia: |-
+      Classes d'actes administratius
+    revisio: revisada
+
+  - id: G16-016
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Separació del precedent
+    origen: |-
+      test2024: tema 16, pregunta 6
+    enunciat: |-
+      Pot un òrgan dictar un acte que se separi del criteri que ha seguit en casos precedents?
+    opcions:
+      - |-
+        No, perquè el precedent administratiu el vincula.
+      - |-
+        Sí, però ha de motivar-ho.
+      - |-
+        Sí, sense necessitat de motivar-ho.
+      - |-
+        Només si abans dona audiència a la persona interessada.
+    correcta: B
+    explicacio: |-
+      El precedent no vincula de manera absoluta l'Administració, però els actes que se separen del criteri seguit en actuacions precedents s'han de motivar (art. 35.1.c Llei 39/2015), cosa que permet controlar que el canvi no sigui arbitrari.
+    referencia: |-
+      Art. 35.1.c Llei 39/2015
+    revisio: revisada
+
+  - id: G16-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Actes dictats verbalment
+    origen: |-
+      test2024: tema 16, pregunta 7
+    enunciat: |-
+      Si un òrgan exerceix la competència verbalment i cal deixar-ne constància escrita, qui ho ha de fer?
+    opcions:
+      - |-
+        El titular de l'òrgan superior al que l'ha dictat.
+      - |-
+        El mateix titular de l'òrgan que l'ha dictat.
+      - |-
+        La persona que determini cada administració.
+      - |-
+        El titular de l'òrgan inferior o qui la rep oralment.
+    correcta: D
+    explicacio: |-
+      La constància escrita l'ha de fer i signar el titular de l'òrgan inferior o el funcionari que rep l'acte oralment, amb indicació de l'autoritat de què procedeix. Si es tracta de resolucions, el titular de la competència ha d'autoritzar una relació de les que ha dictat verbalment (art. 36.2 Llei 39/2015).
+    referencia: |-
+      Art. 36.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Falta de resolució en procediments d'ofici
+    origen: |-
+      test2024: tema 16, pregunta 8
+    enunciat: |-
+      En un procediment iniciat d'ofici del qual poden derivar drets favorables, venç el termini sense resolució notificada. Què poden entendre els interessats que hi han comparegut?
+    opcions:
+      - |-
+        Que les seves pretensions han estat estimades.
+      - |-
+        Que les seves pretensions han estat desestimades.
+      - |-
+        Que el procediment ha caducat.
+      - |-
+        Res, fins que es dicti la resolució expressa.
+    correcta: B
+    explicacio: |-
+      En els procediments d'ofici dels quals poden derivar drets o situacions favorables, els interessats compareguts poden entendre desestimades les seves pretensions. La caducitat es produeix en els procediments sancionadors o d'intervenció susceptibles de produir efectes desfavorables (art. 25 Llei 39/2015).
+    referencia: |-
+      Art. 25 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Doble silenci
+    origen: |-
+      test2024: tema 16, pregunta 9
+    enunciat: |-
+      Una persona recorre en alçada la desestimació per silenci de la seva sol·licitud d'inscripció en un registre administratiu, i l'Administració tampoc no resol l'alçada en termini. Quin efecte té aquest segon silenci?
+    opcions:
+      - |-
+        Estimatori.
+      - |-
+        Desestimatori, com en tots els recursos.
+      - |-
+        La caducitat del recurs d'alçada.
+      - |-
+        Cap, fins que hi hagi resolució expressa.
+    correcta: A
+    explicacio: |-
+      El silenci en els recursos és, en general, desestimatori, però si s'interposa un recurs d'alçada contra una desestimació per silenci i l'Administració no el resol en termini, s'entén estimat. No ho és si es tracta del dret de petició, del domini o el servei públic, del medi ambient o de responsabilitat patrimonial (art. 24.1 Llei 39/2015).
+    referencia: |-
+      Art. 24.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Certificat acreditatiu del silenci
+    origen: |-
+      test2024: tema 16, pregunta 10
+    enunciat: |-
+      Si la persona interessada sol·licita el certificat acreditatiu del silenci, en quin termini s'ha d'expedir?
+    opcions:
+      - |-
+        Deu dies des de la sol·licitud.
+      - |-
+        Quinze dies des de la sol·licitud.
+      - |-
+        Quinze dies des que va vèncer el termini per resoldre.
+      - |-
+        Un mes des de la sol·licitud.
+    correcta: B
+    explicacio: |-
+      L'òrgan competent ha d'expedir d'ofici el certificat en quinze dies des que venç el termini per resoldre. L'interessat el pot demanar en qualsevol moment, i llavors els quinze dies es compten des de la sol·licitud (art. 24.4 Llei 39/2015).
+    referencia: |-
+      Art. 24.4 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-021
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Supòsits de retroactivitat
+    origen: |-
+      test2024: tema 16bis, pregunta 1
+    enunciat: |-
+      En quins casos es pot atorgar excepcionalment eficàcia retroactiva a un acte administratiu (art. 39.3 Llei 39/2015)?
+    opcions:
+      - |-
+        Si substitueix un acte anul·lat o si és favorable, amb requisits.
+      - |-
+        Mai, llevat que una llei ho autoritzi expressament per a aquell cas.
+      - |-
+        Només quan es dicta en substitució d'un acte que ha estat anul·lat.
+      - |-
+        Sempre, perquè la retroactivitat és una prerrogativa de l'Administració.
+    correcta: A
+    explicacio: |-
+      Excepcionalment es pot atorgar eficàcia retroactiva als actes dictats en substitució d'actes anul·lats i als que produeixen efectes favorables a l'interessat, sempre que els supòsits de fet ja existissin en la data a què es retrotreu l'eficàcia i no es lesionin drets o interessos legítims d'altres persones.
+    referencia: |-
+      Art. 39.3 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-022
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Règim de les multes coercitives
+    origen: |-
+      test2024: tema 16bis, pregunta 2
+    enunciat: |-
+      Quina afirmació sobre les multes coercitives és correcta?
+    opcions:
+      - |-
+        Substitueixen la sanció imposada per la mateixa conducta.
+      - |-
+        Només es poden imposar una vegada per a cada acte incomplert.
+      - |-
+        Són compatibles amb les sancions i es poden reiterar.
+      - |-
+        Es poden imposar encara que cap llei no les autoritzi.
+    correcta: C
+    explicacio: |-
+      Les multes coercitives, quan les autoritzen les lleis, es poden imposar i reiterar per lapses de temps suficients per complir el que s'ha ordenat. Són independents de les sancions que es puguin imposar i compatibles amb elles (art. 103 Llei 39/2015).
+    referencia: |-
+      Art. 103 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-023
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Efecte suspensiu dels recursos
+    origen: |-
+      test2024: tema 16bis, pregunta 3
+    enunciat: |-
+      Quin efecte té, amb caràcter general, la interposició d'un recurs administratiu sobre l'execució de l'acte recorregut?
+    opcions:
+      - |-
+        No la suspèn.
+      - |-
+        La suspèn automàticament.
+      - |-
+        La suspèn sempre que el recurrent ho demani.
+      - |-
+        No la pot suspendre en cap cas.
+    correcta: A
+    explicacio: |-
+      La interposició d'un recurs no suspèn, en general, l'execució de l'acte (art. 117.1 Llei 39/2015). L'òrgan competent per resoldre pot acordar la suspensió en els supòsits que preveu la llei, i les resolucions sancionadores no són executives mentre s'hi pugui interposar recurs administratiu.
+    referencia: |-
+      Art. 117.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-024
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Compulsió sobre les persones
+    origen: |-
+      test2024: tema 16bis, pregunta 4
+    enunciat: |-
+      Quin mitjà d'execució forçosa és el propi de les obligacions personalíssimes de no fer o de suportar, com sotmetre's a una mesura sanitària, quan una llei l'autoritza expressament?
+    opcions:
+      - |-
+        El constrenyiment sobre el patrimoni.
+      - |-
+        L'execució subsidiària.
+      - |-
+        La compulsió sobre les persones.
+      - |-
+        La multa coercitiva.
+    correcta: C
+    explicacio: |-
+      La compulsió sobre les persones s'aplica a les obligacions personalíssimes de no fer o de suportar, només si una llei l'autoritza expressament i amb respecte a la dignitat i als drets constitucionals (art. 104 Llei 39/2015). L'execució subsidiària és per a actes no personalíssims, i la multa coercitiva, per als personalíssims en què no escau la compulsió.
+    referencia: |-
+      Art. 104 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-025
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Pluralitat d'interessats
+    origen: |-
+      test2024: tema 16bis, pregunta 5
+    enunciat: |-
+      Una sol·licitud signada per deu persones interessades dona lloc a un procediment. A qui s'ha de notificar la resolució?
+    opcions:
+      - |-
+        A cadascuna de les deu persones, de manera individual i per separat.
+      - |-
+        Al representant o interessat assenyalat o, si no, al primer que hi figura.
+      - |-
+        A ningú: n'hi ha prou amb publicar-la, perquè són diverses persones.
+      - |-
+        Al representant que han de designar obligatòriament en aquest cas.
+    correcta: B
+    explicacio: |-
+      Quan en una sol·licitud figuren diversos interessats, les actuacions s'efectuen amb el representant o l'interessat que hagin assenyalat expressament i, si no n'hi ha, amb el que figuri en primer terme (art. 7 Llei 39/2015). La designació de representant no és obligatòria, i la publicació només substitueix la notificació en els casos de l'art. 45.
+    referencia: |-
+      Art. 7 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-026
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Notificació infructuosa
+    origen: |-
+      test2024: tema 16bis, pregunta 6
+    enunciat: |-
+      Els dos intents de notificació en paper al domicili de l'interessat han resultat infructuosos perquè no hi havia ningú. Com s'ha de fer la notificació?
+    opcions:
+      - |-
+        S'entén rebutjada i es dona per efectuat el tràmit.
+      - |-
+        Amb un tercer intent, dins dels tres dies següents.
+      - |-
+        S'entén practicada pel segon intent acreditat.
+      - |-
+        Per mitjà d'un anunci al Butlletí Oficial de l'Estat.
+    correcta: D
+    explicacio: |-
+      Quan, intentada la notificació, no s'ha pogut practicar, es fa per mitjà d'un anunci al Butlletí Oficial de l'Estat, i es pot publicar també en altres diaris oficials o al tauler d'edictes de l'ajuntament del darrer domicili (art. 44 Llei 39/2015). La notificació s'entén rebutjada quan la rebutja l'interessat o el seu representant.
+    referencia: |-
+      Art. 44 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-027
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Negativa d'un tercer a rebre la notificació
+    origen: |-
+      test2024: tema 16bis, pregunta 7
+    enunciat: |-
+      En intentar una notificació en paper, la persona interessada no hi és i el seu fill, de setze anys, diu que no vol fer-se'n càrrec. Què s'ha de fer?
+    opcions:
+      - |-
+        Considerar-la rebutjada i donar per efectuat el tràmit.
+      - |-
+        Considerar-la practicada, perquè el fill té més de catorze anys.
+      - |-
+        Fer-ne un segon intent en una hora diferent.
+      - |-
+        Notificar-la per anunci al Butlletí Oficial de l'Estat.
+    correcta: C
+    explicacio: |-
+      Qualsevol persona de més de catorze anys que sigui al domicili es pot fer càrrec de la notificació, però no hi està obligada. El rebuig només dona per practicat el tràmit si el fa l'interessat o el seu representant; si el tercer no se'n fa càrrec, és com si no hi hagués ningú, i cal un segon intent (art. 42.2 Llei 39/2015).
+    referencia: |-
+      Art. 42.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-028
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Repetició de l'intent de notificació
+    origen: |-
+      test2024: tema 16bis, pregunta 8
+    enunciat: |-
+      Si en intentar una notificació en paper no hi ha ningú al domicili que se'n pugui fer càrrec, què preveu la Llei 39/2015?
+    opcions:
+      - |-
+        Repetir l'intent una sola vegada, en una hora diferent dins dels tres dies següents.
+      - |-
+        Deixar un avís a la bústia perquè l'interessat la reculli a l'oficina de correus.
+      - |-
+        Repetir l'intent tantes vegades com calgui fins que es pugui practicar.
+      - |-
+        Passar directament a la notificació per anunci al diari oficial.
+    correcta: A
+    explicacio: |-
+      Si no hi ha ningú, es fa constar a l'expedient, amb el dia i l'hora, i l'intent es repeteix una sola vegada en una hora diferent dins dels tres dies següents. Si el primer intent es va fer abans de les 15.00 h, el segon s'ha de fer després, i a l'inrevés, amb un marge mínim de tres hores (art. 42.2 Llei 39/2015).
+    referencia: |-
+      Art. 42.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-029
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Actuacions fora de termini
+    origen: |-
+      test2024: tema 16bis, pregunta 9
+    enunciat: |-
+      L'òrgan competent resol un recurs de reposició quan ja ha passat el termini d'un mes per fer-ho. Quin vici té la resolució?
+    opcions:
+      - |-
+        És nul·la de ple dret.
+      - |-
+        És anul·lable i no es pot convalidar.
+      - |-
+        És anul·lable, però es pot convalidar.
+      - |-
+        És una irregularitat no invalidant.
+    correcta: D
+    explicacio: |-
+      Les actuacions fora del temps establert només impliquen anul·labilitat quan ho imposi la naturalesa del termini (art. 48.3 Llei 39/2015). L'obligació de resoldre subsisteix després de vèncer el termini, i la resolució tardana és vàlida: és una irregularitat no invalidant.
+    referencia: |-
+      Art. 48.3 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-030
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Incompetència material
+    origen: |-
+      test2024: tema 16bis, pregunta 10
+    enunciat: |-
+      Quin vici té una resolució dictada per un òrgan manifestament incompetent per raó de la matèria?
+    opcions:
+      - |-
+        És anul·lable, i la pot convalidar l'òrgan competent.
+      - |-
+        És anul·lable, però no es pot convalidar.
+      - |-
+        És una irregularitat no invalidant.
+      - |-
+        És nul·la de ple dret.
+    correcta: D
+    explicacio: |-
+      Els actes dictats per un òrgan manifestament incompetent per raó de la matèria o del territori són nuls de ple dret (art. 47.1.b Llei 39/2015) i no es poden convalidar. La incompetència jeràrquica, en canvi, només produeix anul·labilitat, i l'acte el pot convalidar l'òrgan competent si és superior jeràrquic del que el va dictar.
+    referencia: |-
+      Art. 47.1.b Llei 39/2015
+    revisio: revisada
+
+  - id: G16-031
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Classes d'actes
+    enunciat: |-
+      Com es classifica una llicència segons el seu contingut?
+    opcions:
+      - |-
+        Acte favorable.
+      - |-
+        Acte de gravamen.
+      - |-
+        Acte de tràmit.
+      - |-
+        Acte presumpte.
+    correcta: A
+    explicacio: |-
+      Pel contingut, els actes són **favorables**, si amplien drets, com una llicència, o **de gravamen**, si els limiten, com una sanció.
+    referencia: |-
+      Temari, tema 16 (classes d'actes)
+    revisio: revisada
+
+  - id: G16-032
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Eficàcia de l'acte
+    enunciat: |-
+      Quina presumpció tenen els actes de les administracions públiques segons l'article 39.1 de la Llei 39/2015?
+    opcions:
+      - |-
+        Presumpció de nul·litat.
+      - |-
+        Presumpció de validesa.
+      - |-
+        Presumpció d'anul·labilitat.
+      - |-
+        Presumpció de retroactivitat.
+    correcta: B
+    explicacio: |-
+      Els actes de les administracions es **presumeixen vàlids** i produeixen efectes des de la data en què es dicten, llevat que s'hi disposi una altra cosa. Qui en discuteixi la validesa els ha d'impugnar.
+    referencia: |-
+      Art. 39.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-033
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      L'obligació de resoldre
+    enunciat: |-
+      Quin és el termini màxim per resoldre un procediment si la norma reguladora no en fixa cap?
+    opcions:
+      - |-
+        Un mes.
+      - |-
+        Sis mesos.
+      - |-
+        Tres mesos.
+      - |-
+        Dos mesos.
+    correcta: C
+    explicacio: |-
+      Si la norma no fixa el termini, aquest és de **tres mesos** (art. 21.3 Llei 39/2015). Quan la norma el fixa, no pot excedir sis mesos, llevat que una llei o el dret de la UE en prevegin un de superior.
+    referencia: |-
+      Art. 21 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-034
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      El silenci administratiu
+    enunciat: |-
+      Quina és la regla general del silenci administratiu en els procediments iniciats a sol·licitud de l'interessat?
+    opcions:
+      - |-
+        El silenci desestimatori.
+      - |-
+        La caducitat del procediment.
+      - |-
+        L'arxivament de la sol·licitud.
+      - |-
+        El silenci estimatori.
+    correcta: D
+    explicacio: |-
+      En els procediments iniciats a sol·licitud, la regla general és el **silenci estimatori** (art. 24.1 Llei 39/2015), amb les excepcions que preveu la mateixa llei.
+    referencia: |-
+      Art. 24 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-035
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Notificació electrònica
+    enunciat: |-
+      Quan s'entén practicada una notificació electrònica?
+    opcions:
+      - |-
+        En el moment en què es produeix l'accés al contingut.
+      - |-
+        En el moment en què s'envia l'avís a l'adreça electrònica.
+      - |-
+        L'endemà de la posada a disposició a la seu electrònica.
+      - |-
+        Quan l'òrgan signa electrònicament la resolució.
+    correcta: A
+    explicacio: |-
+      La notificació electrònica s'entén practicada en el moment en què es produeix l'**accés al contingut**. La manca de l'avís no impedeix considerar-la vàlida.
+    referencia: |-
+      Art. 43 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-036
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      La forma dels actes
+    enunciat: |-
+      Com es produeixen, com a regla general, els actes administratius segons l'article 36.1 de la Llei 39/2015?
+    opcions:
+      - |-
+        Verbalment, amb constància posterior a l'expedient.
+      - |-
+        Per escrit a través de mitjans electrònics.
+      - |-
+        Per escrit en paper, amb signatura manuscrita.
+      - |-
+        En la forma que esculli lliurement la persona interessada.
+    correcta: B
+    explicacio: |-
+      Els actes es produeixen **per escrit a través de mitjans electrònics**, llevat que la seva naturalesa exigeixi una altra forma més adequada d'expressió i constància.
+    referencia: |-
+      Art. 36.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-037
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Notificació en paper
+    enunciat: |-
+      Qui es pot fer càrrec d'una notificació en paper si la persona interessada no és al seu domicili?
+    opcions:
+      - |-
+        Només un familiar de primer grau major d'edat.
+      - |-
+        Qualsevol persona major d'edat que hi visqui.
+      - |-
+        Qualsevol persona de més de catorze anys que s'identifiqui.
+      - |-
+        Només el representant acreditat de la persona interessada.
+    correcta: C
+    explicacio: |-
+      Se'n pot fer càrrec **qualsevol persona de més de catorze anys** que sigui al domicili i que faci constar la seva identitat (art. 42.2 Llei 39/2015).
+    referencia: |-
+      Art. 42 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-038
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Requisits de la notificació
+    enunciat: |-
+      En quin termini s'ha de cursar la notificació d'un acte des que es dicta?
+    opcions:
+      - |-
+        Tres dies.
+      - |-
+        Quinze dies.
+      - |-
+        Un mes.
+      - |-
+        Deu dies.
+    correcta: D
+    explicacio: |-
+      La notificació s'ha de **cursar en el termini de deu dies** des que es dicta l'acte, i ha de contenir el text íntegre de la resolució i la indicació dels recursos, l'òrgan i el termini.
+    referencia: |-
+      Art. 40.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      L'obligació de resoldre
+    enunciat: |-
+      Quin límit té el termini màxim per resoldre que pot fixar la norma reguladora d'un procediment?
+    opcions:
+      - |-
+        No pot excedir sis mesos, llevat d'una llei o del dret de la UE.
+      - |-
+        No pot excedir un any, llevat que una norma reglamentària ho prevegi.
+      - |-
+        No pot excedir tres mesos, en cap cas.
+      - |-
+        No té límit, si la norma ho justifica.
+    correcta: A
+    explicacio: |-
+      El termini màxim **no pot excedir sis mesos**, llevat que una **norma amb rang de llei** o el **dret de la UE** en prevegin un de superior. Els tres mesos són el termini supletori.
+    referencia: |-
+      Art. 21.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-040
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Notificació electrònica
+    enunciat: |-
+      Quan s'entén rebutjada una notificació electrònica posada a disposició de l'interessat?
+    opcions:
+      - |-
+        Si passen cinc dies hàbils sense que s'hi accedeixi.
+      - |-
+        Si passen deu dies naturals sense que s'hi accedeixi.
+      - |-
+        Si passen quinze dies hàbils sense que s'hi accedeixi.
+      - |-
+        Si passa un mes sense que s'hi accedeixi.
+    correcta: B
+    explicacio: |-
+      S'entén **rebutjada** si transcorren **deu dies naturals** des de la posada a disposició sense que s'hi accedeixi, i el tràmit es dona per efectuat (art. 43.2 Llei 39/2015).
+    referencia: |-
+      Art. 43.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-041
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      El silenci administratiu
+    enunciat: |-
+      Quin d'aquests supòsits és una excepció legal a la regla del silenci estimatori?
+    opcions:
+      - |-
+        Que la sol·licitud la presenti una persona jurídica.
+      - |-
+        Que el procediment tingui un termini superior a tres mesos.
+      - |-
+        Que l'estimació transfereixi facultats sobre el domini públic.
+      - |-
+        Que la sol·licitud afecti una pluralitat d'interessats.
+    correcta: C
+    explicacio: |-
+      El silenci és desestimatori, entre altres casos, quan l'estimació **transferiria facultats relatives al domini públic o al servei públic**, en el dret de petició, en activitats que puguin danyar el medi ambient, en la responsabilitat patrimonial i en els recursos i la revisió d'ofici.
+    referencia: |-
+      Art. 24.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-042
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Efectes del silenci
+    enunciat: |-
+      Si una sol·licitud s'ha desestimat per silenci, quin contingut pot tenir la resolució expressa posterior?
+    opcions:
+      - |-
+        Només pot confirmar la desestimació.
+      - |-
+        Només pot estimar la sol·licitud.
+      - |-
+        Cap: l'Administració ja no pot resoldre.
+      - |-
+        Qualsevol, sense quedar-hi vinculada.
+    correcta: D
+    explicacio: |-
+      La desestimació per silenci només permet interposar el recurs que correspongui, i la resolució expressa posterior es dicta **sense vinculació al sentit del silenci**. En canvi, si el silenci és estimatori, la resolució posterior només pot ser confirmatòria.
+    referencia: |-
+      Art. 24.3 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-043
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Falta de resolució en procediments d'ofici
+    enunciat: |-
+      Què passa si venç el termini per resoldre un procediment sancionador sense que s'hagi notificat la resolució?
+    opcions:
+      - |-
+        Es produeix la caducitat i s'arxiven les actuacions.
+      - |-
+        S'entén imposada la sanció proposada.
+      - |-
+        La infracció queda prescrita automàticament.
+      - |-
+        El termini s'amplia automàticament tres mesos.
+    correcta: A
+    explicacio: |-
+      En els procediments sancionadors o d'intervenció amb efectes desfavorables es produeix la **caducitat**, i la resolució declara l'**arxivament** de les actuacions. La caducitat no interromp la prescripció.
+    referencia: |-
+      Art. 25.1.b Llei 39/2015
+    revisio: revisada
+
+  - id: G16-044
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Anul·labilitat
+    enunciat: |-
+      Quan determina l'anul·labilitat un defecte de forma?
+    opcions:
+      - |-
+        Sempre, perquè tota infracció formal invalida l'acte.
+      - |-
+        Si falten requisits indispensables o causa indefensió.
+      - |-
+        Només si l'acte és de gravamen.
+      - |-
+        Només si el defecte afecta la notificació.
+    correcta: B
+    explicacio: |-
+      El defecte de forma només determina l'anul·labilitat si l'acte **no té els requisits formals indispensables** per assolir la seva finalitat o si dona lloc a **indefensió** (art. 48.2 Llei 39/2015).
+    referencia: |-
+      Art. 48.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Suspensió del termini per resoldre
+    enunciat: |-
+      Quin és el termini màxim de suspensió del termini per resoldre quan s'ha de sol·licitar un informe preceptiu?
+    opcions:
+      - |-
+        Un mes.
+      - |-
+        Dos mesos.
+      - |-
+        Tres mesos.
+      - |-
+        Sis mesos.
+    correcta: C
+    explicacio: |-
+      Quan s'ha de sol·licitar un informe preceptiu, el termini per resoldre es pot suspendre pel temps que hi hagi entre la petició i la recepció de l'informe, amb un **màxim de tres mesos** (art. 22.1.d Llei 39/2015).
+    referencia: |-
+      Art. 22 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ampliació del termini per resoldre
+    enunciat: |-
+      Quina d'aquestes afirmacions sobre l'ampliació del termini màxim per resoldre (art. 23 Llei 39/2015) és correcta?
+    opcions:
+      - |-
+        Es pot acordar sense motivació si l'interessat no s'hi oposa.
+      - |-
+        Pot arribar fins al doble del termini inicial.
+      - |-
+        Contra l'acord d'ampliació hi cap recurs d'alçada.
+      - |-
+        No pot superar el termini inicial i no admet recurs.
+    correcta: D
+    explicacio: |-
+      L'ampliació és excepcional, exigeix haver esgotat els mitjans disponibles i motivació, **no pot superar el termini inicial** i contra l'acord **no hi cap recurs**.
+    referencia: |-
+      Art. 23 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Límits a l'extensió de la invalidesa
+    enunciat: |-
+      Com s'anomena la regla segons la qual un acte invàlid que conté els elements constitutius d'un altre de diferent produeix els efectes d'aquest?
+    opcions:
+      - |-
+        Conversió.
+      - |-
+        Conservació.
+      - |-
+        Convalidació.
+      - |-
+        Invalidesa parcial.
+    correcta: A
+    explicacio: |-
+      És la **conversió** (art. 50 Llei 39/2015). La **conservació** manté els actes i tràmits que no haurien canviat sense la infracció, i la **convalidació** esmena els vicis dels actes anul·lables.
+    referencia: |-
+      Arts. 50 a 52 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Execució forçosa
+    enunciat: |-
+      Quina d'aquestes afirmacions sobre l'execució subsidiària és correcta?
+    opcions:
+      - |-
+        S'aplica als actes personalíssims de fer.
+      - |-
+        L'import es pot liquidar abans d'executar-la.
+      - |-
+        Requereix sempre autorització judicial prèvia.
+      - |-
+        Només la pot fer l'Administració, mai un tercer.
+    correcta: B
+    explicacio: |-
+      L'**execució subsidiària** s'aplica als actes **no personalíssims**, que l'Administració o un tercer executen a costa de l'obligat. L'import es pot **liquidar provisionalment abans de l'execució**, a reserva de la liquidació definitiva (art. 102 Llei 39/2015).
+    referencia: |-
+      Art. 102 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      L'obligació de resoldre
+    enunciat: |-
+      En quin termini ha d'informar l'Administració l'interessat del termini per resoldre i dels efectes del silenci?
+    opcions:
+      - |-
+        Cinc dies des de la recepció de la sol·licitud.
+      - |-
+        Quinze dies des de la presentació de la sol·licitud.
+      - |-
+        Deu dies des de la recepció de la sol·licitud.
+      - |-
+        Un mes des de l'inici del procediment.
+    correcta: C
+    explicacio: |-
+      L'Administració ha d'informar l'interessat del termini màxim i dels efectes del silenci en una comunicació, dins dels **deu dies** següents a la **recepció de la sol·licitud** al registre de l'òrgan competent (art. 21.4 Llei 39/2015).
+    referencia: |-
+      Art. 21.4 Llei 39/2015
+    revisio: revisada
+
+  - id: G16-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Requisits de la notificació
+    enunciat: |-
+      Què és suficient per entendre complert el deure de notificar dins del termini màxim del procediment?
+    opcions:
+      - |-
+        La signatura de la resolució abans que venci el termini.
+      - |-
+        La publicació de la resolució a la seu electrònica.
+      - |-
+        L'enviament de l'avís a l'adreça de correu de l'interessat.
+      - |-
+        L'intent de notificació degudament acreditat.
+    correcta: D
+    explicacio: |-
+      N'hi ha prou amb la notificació que contingui el text íntegre de la resolució o amb l'**intent de notificació degudament acreditat** (art. 40.4 Llei 39/2015).
+    referencia: |-
+      Art. 40.4 Llei 39/2015
+    revisio: revisada

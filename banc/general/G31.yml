@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       La ràtio disminueix quan el denominador, el PIB nominal, creix proporcionalment més que el numerador, el deute nominal.
     revisio: pendent
+
+  - id: G31-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Cistella tributària: cessió parcial
+    origen: |-
+      test2024: tema 31, pregunta 1
+    enunciat: |-
+      En el model de la Llei 22/2009, quin percentatge general de cessió tenen els impostos especials de fabricació sobre l'alcohol, el tabac i els hidrocarburs?
+    opcions:
+      - |-
+        El 50% del rendiment.
+      - |-
+        El 100% del rendiment.
+      - |-
+        El 58% del rendiment.
+      - |-
+        El 56,5% del rendiment.
+    correcta: C
+    explicacio: |-
+      En el model de la Llei 22/2009, la cessió parcial és del **50% de l'IRPF** i del **50% de l'IVA**, i la participació general en diversos **impostos especials de fabricació** (alcohol, tabac, hidrocarburs) és del **58%**. Successions i donacions, transmissions patrimonials i AJD o el patrimoni es cedeixen totalment. El 56,5% és la cessió de l'IVA que preveu la proposta de reforma del 2026.
+    referencia: |-
+      Llei 22/2009; Llei 16/2010
+    revisio: revisada
+
+  - id: G31-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Impostos propis: límits de la LOFCA
+    origen: |-
+      test2024: tema 31, pregunta 2
+    enunciat: |-
+      Quin límit estableix la LOFCA a la potestat de les comunitats autònomes per crear impostos propis, com el de les begudes ensucrades envasades?
+    opcions:
+      - |-
+        No poden gravar fets imposables que ja grava l'Estat.
+      - |-
+        Només poden crear taxes, però no impostos propis.
+      - |-
+        Cada impost propi requereix l'autorització de les Corts.
+      - |-
+        Només poden gravar activitats turístiques o ambientals.
+    correcta: A
+    explicacio: |-
+      Un **impost propi** és creat per la comunitat autònoma en exercici de la seva potestat tributària (begudes ensucrades envasades, estades en establiments turístics, habitatges buits...). La **LOFCA** limita aquesta potestat, entre altres aspectes, per evitar **gravar fets imposables que ja grava l'Estat** i per garantir la territorialitat i la lliure circulació.
+    referencia: |-
+      Art. 157 CE; LOFCA
+    revisio: revisada
+
+  - id: G31-013
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Proposta de reforma del model (2026)
+    origen: |-
+      test2024: tema 31, pregunta 3
+    enunciat: |-
+      Quins percentatges de cessió de l'IRPF i de l'IVA preveu l'acord del Consell de Política Fiscal i Financera de 2026 sobre la reforma del model de finançament?
+    opcions:
+      - |-
+        IRPF 50% i IVA 58%, amb aplicació ja el 2026.
+      - |-
+        IRPF 55% i IVA 56,5%, amb aplicació des del 2027.
+      - |-
+        IRPF 58% i IVA 55%, amb aplicació des del 2027.
+      - |-
+        IRPF 55% i IVA 50%, amb aplicació ja el 2026.
+    correcta: B
+    explicacio: |-
+      L'acord del CPFF preveu elevar la cessió de l'**IRPF al 55%** i la de l'**IVA al 56,5%**, amb aplicació projectada a partir del **2027** i pendent del desplegament legislatiu. En el règim aplicable al 2026 continuen els percentatges de la Llei 22/2009: 50% de l'IRPF i 50% de l'IVA.
+    referencia: |-
+      Llei 22/2009; proposta de reforma del CPFF (2026)
+    revisio: revisada
+
+  - id: G31-014
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Cistella tributària: cessió total
+    origen: |-
+      test2024: tema 31, pregunta 4
+    enunciat: |-
+      Quin dels impostos següents és un tribut estatal el rendiment del qual es cedeix totalment a la Generalitat?
+    opcions:
+      - |-
+        L'impost sobre transmissions patrimonials i AJD.
+      - |-
+        L'impost sobre la renda de les persones físiques.
+      - |-
+        L'impost sobre les estades en establiments turístics.
+      - |-
+        L'impost especial sobre els hidrocarburs.
+    correcta: A
+    explicacio: |-
+      L'**impost sobre transmissions patrimonials i actes jurídics documentats** és un tribut estatal de **cessió total**, com el de successions i donacions, el de patrimoni o els tributs sobre el joc. L'IRPF es cedeix al 50% i l'impost sobre hidrocarburs al 58%; l'impost sobre les estades turístiques és un impost propi de la Generalitat.
+    referencia: |-
+      Llei 22/2009; Llei 16/2010
+    revisio: revisada
+
+  - id: G31-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Taxes i preus públics: matrícules universitàries
+    origen: |-
+      test2024: tema 31, pregunta 5
+    enunciat: |-
+      Com es qualifiquen els imports de matrícula en estudis oficials d'una universitat pública, d'acord amb l'article 57 de la Llei orgànica 2/2023 del sistema universitari?
+    opcions:
+      - |-
+        Com a taxes de la Generalitat pel servei d'educació superior.
+      - |-
+        Com a impostos propis de la Generalitat sobre l'educació.
+      - |-
+        Com a transferències corrents de l'Estat a la universitat.
+      - |-
+        Com a preus públics i drets, que són ingressos de la universitat.
+    correcta: D
+    explicacio: |-
+      Per classificar una matrícula en estudis oficials cal aplicar la normativa universitària: l'art. 57 de la LO 2/2023 parla de **preus públics i drets** fixats per l'administració competent, i les matrícules constitueixen **ingressos de la universitat** corresponent. Pressupostàriament, el capítol III d'ingressos agrupa taxes, preus públics i altres ingressos.
+    referencia: |-
+      Art. 57 LO 2/2023
+    revisio: revisada
+
+  - id: G31-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Taxes i preus públics
+    origen: |-
+      test2024: tema 31, pregunta 6
+    enunciat: |-
+      Quina diferència hi ha entre una taxa i un preu públic?
+    opcions:
+      - |-
+        Tots dos són tributs, però el preu públic només el fixen els ens locals.
+      - |-
+        La taxa és un tribut; el preu públic paga un servei de demanda voluntària.
+      - |-
+        La taxa grava serveis que també presta el sector privat; el preu públic, no.
+      - |-
+        El preu públic és un tribut i la taxa és una contraprestació no tributària.
+    correcta: B
+    explicacio: |-
+      La **taxa** és un **tribut**: grava l'ús privatiu o l'aprofitament especial del domini públic, o determinats serveis o activitats de dret públic que afecten particularment la persona interessada. El **preu públic** és una contraprestació per un servei o activitat de dret públic quan la sol·licitud és **voluntària** i el servei **també el presta el sector privat**.
+    referencia: |-
+      Taxes i preus públics
+    revisio: revisada
+
+  - id: G31-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Fons de garantia: població ajustada
+    origen: |-
+      test2024: tema 31, pregunta 7
+    enunciat: |-
+      Quina de les variables següents té la ponderació més alta en el càlcul de la població ajustada que determina la participació en el Fons de garantia dels serveis públics fonamentals?
+    opcions:
+      - |-
+        La població protegida equivalent per edats.
+      - |-
+        La població general empadronada a la comunitat.
+      - |-
+        La població en edat escolar, de 0 a 16 anys.
+      - |-
+        La població de més de 65 anys d'edat.
+    correcta: A
+    explicacio: |-
+      L'art. 9 de la Llei 22/2009 pondera: **població protegida equivalent per edats** per a la sanitat, **38%**; població general, 30%; població de 0 a 16 anys, 20,5%; població de més de 65 anys, 8,5%; superfície, 1,8%; dispersió, 0,6%, i insularitat, 0,6%. La població ajustada aproxima les necessitats de despesa en sanitat, educació i serveis socials.
+    referencia: |-
+      Art. 9 Llei 22/2009
+    revisio: revisada
+
+  - id: G31-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Classificació econòmica: préstecs concedits
+    origen: |-
+      test2024: tema 31, pregunta 8
+    enunciat: |-
+      La Generalitat concedeix un préstec a una empresa pública, que el retorna al cap de tres anys. On es registren la concessió i el reintegrament del principal?
+    opcions:
+      - |-
+        Al capítol IX de despeses i al capítol IX d'ingressos.
+      - |-
+        Al capítol VII de despeses i al capítol VII d'ingressos.
+      - |-
+        Al capítol VIII de despeses i al capítol VIII d'ingressos.
+      - |-
+        Al capítol VIII d'ingressos i al capítol VIII de despeses.
+    correcta: C
+    explicacio: |-
+      Si la Generalitat **concedeix** un préstec, adquireix un dret de cobrament: és una variació d'**actius financers** del **capítol VIII de despeses**, i el reintegrament del principal és un ingrés del **capítol VIII**. En canvi, si **rep** un préstec, l'entrada és del capítol IX d'ingressos i l'amortització, del capítol IX de despeses.
+    referencia: |-
+      Classificació econòmica del pressupost
+    revisio: revisada
+
+  - id: G31-019
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Regles fiscals europees
+    origen: |-
+      test2024: tema 31, pregunta 9
+    enunciat: |-
+      Quins són els valors de referència del Protocol de Dèficit Excessiu per al conjunt de les administracions públiques de cada Estat?
+    opcions:
+      - |-
+        Un dèficit estructural nul i un deute del 60% del PIB.
+      - |-
+        Un dèficit del 3% del PIB i un deute del 13% del PIB.
+      - |-
+        Un dèficit de l'1% del PIB i un deute del 100% del PIB.
+      - |-
+        Un dèficit del 3% del PIB i un deute del 60% del PIB.
+    correcta: D
+    explicacio: |-
+      En el marc europeu, els valors de referència del **Protocol de Dèficit Excessiu** són el **3% del PIB** per al dèficit públic i el **60% del PIB** per al deute públic. La LOEPSF hi afegeix l'equilibri o superàvit estructural i els límits de deute per subsectors (per exemple, el 13% del PIB regional per a cada comunitat autònoma).
+    referencia: |-
+      Protocol de Dèficit Excessiu; LO 2/2012
+    revisio: revisada
+
+  - id: G31-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Regla de despesa (art. 12 LOEPSF)
+    origen: |-
+      test2024: tema 31, pregunta 10
+    enunciat: |-
+      Quins conceptes exclou, entre d'altres, el càlcul de la despesa computable de la regla de despesa de l'article 12 de la Llei orgànica 2/2012?
+    opcions:
+      - |-
+        Les despeses de personal i les transferències corrents.
+      - |-
+        Els interessos i certes despeses amb fons finalistes.
+      - |-
+        Les inversions reals i les transferències de capital.
+      - |-
+        Les despeses en sanitat, educació i serveis socials.
+    correcta: B
+    explicacio: |-
+      La **regla de despesa** limita el creixement de la despesa computable a una taxa de referència. El càlcul exclou, entre altres conceptes, els **interessos del deute** i determinades **despeses finançades amb fons finalistes**. Els canvis normatius que augmenten o redueixen permanentment la recaptació poden ajustar la despesa computable.
+    referencia: |-
+      Art. 12 LO 2/2012
+    revisio: revisada
+
+  - id: G31-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Marc jurídic del finançament
+    enunciat: |-
+      Quin article de la Constitució reconeix l'autonomia financera de les comunitats autònomes per desenvolupar i executar les seves competències?
+    opcions:
+      - |-
+        L'article 156.
+      - |-
+        L'article 135.
+      - |-
+        L'article 149.
+      - |-
+        L'article 103.
+    correcta: A
+    explicacio: |-
+      L'**art. 156 CE** reconeix l'**autonomia financera** de les comunitats autònomes per desenvolupar i executar les seves competències, d'acord amb els principis de coordinació amb la hisenda estatal i de solidaritat. L'art. 157 n'enumera els recursos. L'art. 135 regula l'estabilitat pressupostària i l'art. 149, les competències exclusives de l'Estat.
+    referencia: |-
+      Arts. 156 i 157 CE
+    revisio: revisada
+
+  - id: G31-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Règim comú i règims forals
+    enunciat: |-
+      Quines comunitats tenen un règim de finançament foral, diferent del règim comú en què s'integra Catalunya?
+    opcions:
+      - |-
+        Les Illes Balears i les Canàries, per la insularitat.
+      - |-
+        El País Basc i Navarra, mitjançant el concert i el conveni econòmic.
+      - |-
+        Catalunya i el País Basc, en virtut dels seus estatuts d'autonomia.
+      - |-
+        Navarra i Aragó, pels seus drets històrics reconeguts a l'Estatut.
+    correcta: B
+    explicacio: |-
+      Catalunya forma part del **règim comú**, regulat per la LOFCA i la Llei 22/2009. El **País Basc** i **Navarra** tenen règims forals articulats, respectivament, mitjançant el **concert** i el **conveni econòmic**. La insularitat és una variable del model comú, no un règim propi.
+    referencia: |-
+      LOFCA; Llei 22/2009
+    revisio: revisada
+
+  - id: G31-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dèficit i deute
+    enunciat: |-
+      Quina diferència conceptual hi ha entre el deute públic i el dèficit públic?
+    opcions:
+      - |-
+        El deute és un flux anual i el dèficit és un estoc acumulat.
+      - |-
+        Tots dos són fluxos, però el deute inclou les operacions financeres.
+      - |-
+        El deute és un estoc en una data i el dèficit és un flux d'un període.
+      - |-
+        Tots dos són estocs, però el dèficit només inclou les operacions corrents.
+    correcta: C
+    explicacio: |-
+      El **deute públic** és un **estoc** d'obligacions financeres pendents en una data determinada. El **dèficit** és un **flux**: el resultat de les operacions no financeres d'un període. El dèficit acostuma a augmentar les necessitats d'endeutament, però el deute també varia per altres causes.
+    referencia: |-
+      Reglament (UE) 549/2013 (SEC 2010)
+    revisio: revisada
+
+  - id: G31-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Endeutament: prioritat del deute
+    enunciat: |-
+      Quina prioritat consagra l'article 135.3 de la Constitució?
+    opcions:
+      - |-
+        La del pagament de les nòmines del personal al servei de les administracions.
+      - |-
+        La del finançament dels serveis públics fonamentals davant d'altres despeses.
+      - |-
+        La de les transferències a les corporacions locals davant del deute autonòmic.
+      - |-
+        La del pagament dels interessos i del capital del deute públic.
+    correcta: D
+    explicacio: |-
+      L'**art. 135.3 CE** consagra la **prioritat absoluta** del pagament dels **interessos i del capital del deute públic** de les administracions. Aquesta regla es va introduir en la reforma constitucional del 2011, juntament amb el principi d'estabilitat pressupostària.
+    referencia: |-
+      Art. 135.3 CE
+    revisio: revisada
+
+  - id: G31-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Saldo SEC: capacitat o necessitat de finançament
+    enunciat: |-
+      Com es denomina, en el SEC 2010, el saldo B.9 quan és negatiu?
+    opcions:
+      - |-
+        Necessitat de finançament, és a dir, dèficit.
+      - |-
+        Capacitat de finançament, és a dir, dèficit.
+      - |-
+        Saldo primari negatiu, és a dir, superàvit.
+      - |-
+        Romanent de tresoreria negatiu.
+    correcta: A
+    explicacio: |-
+      La magnitud de referència del SEC 2010 és la **capacitat o necessitat de finançament** (saldo **B.9**): ingressos no financers menys despeses no financeres, en termes SEC. Si és positiu, hi ha **capacitat de finançament** o superàvit; si és negatiu, hi ha **necessitat de finançament** o dèficit.
+    referencia: |-
+      Reglament (UE) 549/2013 (SEC 2010)
+    revisio: revisada
+
+  - id: G31-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Coordinació financera
+    enunciat: |-
+      Quin és l'òrgan de coordinació financera entre l'Estat i el conjunt de les comunitats autònomes?
+    opcions:
+      - |-
+        La Comissió Mixta d'Afers Econòmics i Fiscals.
+      - |-
+        El Consell de Política Fiscal i Financera.
+      - |-
+        La Conferència de Presidents autonòmics.
+      - |-
+        El Consell Superior de Coordinació Tributària.
+    correcta: B
+    explicacio: |-
+      El **Consell de Política Fiscal i Financera** és l'òrgan de **coordinació financera** entre l'Estat i les comunitats autònomes, de caràcter multilateral. Per exemple, és on s'ha adoptat l'acord sobre la reforma del model de finançament. Els altres òrgans tenen un altre àmbit o una altra funció.
+    referencia: |-
+      LOFCA
+    revisio: revisada
+
+  - id: G31-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Evolució de la despesa
+    enunciat: |-
+      Què pot reflectir un creixement de la despesa de la Generalitat mesurat en euros corrents?
+    opcions:
+      - |-
+        Només un augment del volum de serveis prestats.
+      - |-
+        Només un increment dels preus dels béns i serveis.
+      - |-
+        Tant un augment del volum de serveis com un increment dels preus.
+      - |-
+        Només l'efecte de les liquidacions del model de finançament.
+    correcta: C
+    explicacio: |-
+      Una sèrie en **euros corrents** no descompta l'efecte dels preus. Per això, un creixement pot incloure tant un augment del **volum de serveis** com un **increment dels preus** (retribucions, costos dels serveis). Per aïllar el creixement real cal deflactar la sèrie.
+    referencia: |-
+      Temari T31 (composició i evolució de la despesa)
+    revisio: revisada
+
+  - id: G31-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Mecanismes de liquiditat
+    enunciat: |-
+      Què és el Fons de Liquiditat Autonòmic (FLA)?
+    opcions:
+      - |-
+        Un fons de convergència que redueix les diferències de finançament per habitant.
+      - |-
+        Un fons europeu que finança inversions per a la recuperació econòmica.
+      - |-
+        Un fons del model que garanteix els serveis públics fonamentals.
+      - |-
+        Un mecanisme estatal que finança venciments i necessitats autoritzades.
+    correcta: D
+    explicacio: |-
+      El **Fons de Liquiditat Autonòmic (FLA)** és un dels **mecanismes estatals de liquiditat**: facilita finançament a les comunitats per atendre **venciments** i **necessitats autoritzades**. Des del 2012 aquests mecanismes han augmentat el pes de l'Estat com a creditor de la Generalitat. No forma part dels fons del model de finançament.
+    referencia: |-
+      Temari T31 (endeutament de la Generalitat)
+    revisio: revisada
+
+  - id: G31-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Equilibri del pressupost
+    enunciat: |-
+      El pressupost de la Generalitat s'aprova equilibrat. Quines operacions es tenen en compte en aquest equilibri?
+    opcions:
+      - |-
+        El total d'ingressos i de despeses, incloses les operacions financeres.
+      - |-
+        Només les operacions no financeres, és a dir, els capítols I a VII.
+      - |-
+        Només les operacions corrents, és a dir, els capítols I a V.
+      - |-
+        Les operacions no financeres i el fons de contingència, sense el deute.
+    correcta: A
+    explicacio: |-
+      El pressupost s'aprova equilibrat entre el **total d'ingressos** i el **total de despeses**, i aquest equilibri compta també les **operacions financeres**. Per això es pot aprovar un pressupost equilibrat encara que les despeses no financeres superin els ingressos no financers, si la diferència es preveu cobrir amb l'emissió de deute.
+    referencia: |-
+      Art. 27 TRLFPC; temari T31
+    revisio: revisada
+
+  - id: G31-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Saldo observat i estructural
+    enunciat: |-
+      Què corregeix el saldo estructural respecte del saldo observat?
+    opcions:
+      - |-
+        La despesa per interessos del deute.
+      - |-
+        L'efecte del cicle econòmic i de les mesures temporals.
+      - |-
+        Els ajustos de perímetre i de meritació del SEC.
+      - |-
+        L'efecte de la inflació sobre ingressos i despeses.
+    correcta: B
+    explicacio: |-
+      El **saldo observat** recull el resultat efectiu del període. El **saldo estructural** corregeix l'efecte del **cicle econòmic** i de les **mesures temporals o no recurrents**, per aproximar la posició de fons de les finances públiques. Els ajustos de perímetre i de meritació serveixen per passar del saldo pressupostari al saldo SEC.
+    referencia: |-
+      LOEPSF; temari T31
+    revisio: revisada
+
+  - id: G31-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Saldo en percentatge del PIB
+    enunciat: |-
+      Una comunitat té una necessitat de finançament de 900 milions d'euros i un PIB de 300.000 milions. Quin és el seu saldo en percentatge del PIB?
+    opcions:
+      - |-
+        −3 % del PIB.
+      - |-
+        −0,03 % del PIB.
+      - |-
+        −0,3 % del PIB.
+      - |-
+        +0,3 % del PIB.
+    correcta: C
+    explicacio: |-
+      −900 / 300.000 × 100 = **−0,3 %** del PIB, és a dir, un dèficit del 0,3 %. El signe és negatiu perquè es tracta d'una necessitat de finançament. Els altres valors resulten d'errors en l'ordre de magnitud o en el signe.
+    referencia: |-
+      Temari T31 (saldo SEC)
+    revisio: revisada
+
+  - id: G31-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Fons de Compensació Interterritorial
+    enunciat: |-
+      Quin fonament jurídic i quina finalitat principal té el Fons de Compensació Interterritorial?
+    opcions:
+      - |-
+        La Llei 22/2009; anivellar el finançament dels serveis fonamentals.
+      - |-
+        L'article 156 CE; finançar la despesa corrent sanitària de les comunitats.
+      - |-
+        La LOFCA; compensar les liquidacions negatives del model de finançament.
+      - |-
+        L'article 158.2 CE; té una finalitat principalment inversora.
+    correcta: D
+    explicacio: |-
+      El **Fons de Compensació Interterritorial** té un fonament jurídic propi a l'**art. 158.2 CE** i una finalitat **principalment inversora**, al servei de l'equilibri econòmic territorial. L'anivellament dels serveis fonamentals correspon a un altre fons del model de la Llei 22/2009.
+    referencia: |-
+      Art. 158.2 CE
+    revisio: revisada
+
+  - id: G31-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Principis de la LOEPSF: pluriennalitat
+    enunciat: |-
+      Què implica el principi de pluriennalitat de l'article 5 de la Llei orgànica 2/2012?
+    opcions:
+      - |-
+        Que els pressupostos anuals s'integren en un marc pressupostari a mitjà termini.
+      - |-
+        Que els crèdits no utilitzats es poden incorporar durant quatre exercicis.
+      - |-
+        Que els pressupostos es poden aprovar per a dos exercicis consecutius.
+      - |-
+        Que els objectius d'estabilitat es fixen per a tota la legislatura.
+    correcta: A
+    explicacio: |-
+      Per la **pluriennalitat** (art. 5 LOEPSF), els pressupostos anuals s'integren en un **marc pressupostari a mitjà termini** que permet valorar els efectes futurs de les decisions. No altera l'anualitat del pressupost ni permet aprovar-lo per a més d'un exercici.
+    referencia: |-
+      Art. 5 LO 2/2012
+    revisio: revisada
+
+  - id: G31-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Principis de la LOEPSF: sostenibilitat financera
+    enunciat: |-
+      Com defineix l'article 4 de la Llei orgànica 2/2012 la sostenibilitat financera?
+    opcions:
+      - |-
+        Una situació d'equilibri o de superàvit en termes estructurals, amb les excepcions previstes.
+      - |-
+        Poder finançar compromisos de despesa presents i futurs dins els límits de dèficit, deute i morositat.
+      - |-
+        Un creixement de la despesa computable que no superi la taxa de referència del PIB a mitjà termini.
+      - |-
+        La garantia que el deute de cada administració no superi el 60 % del seu producte interior brut.
+    correcta: B
+    explicacio: |-
+      L'art. 4 LOEPSF defineix la **sostenibilitat financera** com la **capacitat de finançar els compromisos de despesa presents i futurs** dins els límits de dèficit i de deute i d'acord amb la normativa sobre **morositat del deute comercial**. L'equilibri o superàvit estructural defineix l'estabilitat pressupostària i el creixement de la despesa computable és l'objecte de la regla de despesa.
+    referencia: |-
+      Art. 4 LO 2/2012
+    revisio: revisada
+
+  - id: G31-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Relacions bilaterals
+    enunciat: |-
+      Quin és l'òrgan bilateral entre l'Estat i la Generalitat en matèria econòmica i fiscal previst a l'Estatut?
+    opcions:
+      - |-
+        El Consell de Política Fiscal i Financera.
+      - |-
+        El Consell Superior per a la Direcció i Coordinació de la Gestió Tributària.
+      - |-
+        La Comissió Mixta d'Afers Econòmics i Fiscals Estat-Generalitat.
+      - |-
+        La Conferència Sectorial d'Hisenda i Administracions Públiques.
+    correcta: C
+    explicacio: |-
+      La **Comissió Mixta d'Afers Econòmics i Fiscals Estat-Generalitat** és l'**òrgan bilateral** previst a l'Estatut per a les relacions financeres entre l'Estat i la Generalitat. Les altres opcions són òrgans multilaterals o de coordinació de la gestió tributària.
+    referencia: |-
+      Art. 210 EAC
+    revisio: revisada
+
+  - id: G31-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Del saldo pressupostari al saldo SEC
+    enunciat: |-
+      Quin criteri temporal aplica el SEC per registrar les operacions, a diferència del pressupost?
+    opcions:
+      - |-
+        El de caixa: registra l'operació quan es cobra o es paga.
+      - |-
+        El del reconeixement pressupostari: quan es reconeix l'obligació.
+      - |-
+        El d'autorització: quan l'òrgan competent aprova la despesa.
+      - |-
+        El de meritació: quan es produeix el fet econòmic.
+    correcta: D
+    explicacio: |-
+      El SEC aplica el criteri de **meritació**: registra l'operació **quan es produeix el fet econòmic**, amb independència del moment del reconeixement pressupostari o del pagament. Per això, per passar del saldo pressupostari al saldo SEC calen ajustos de moment de registre, a més dels de perímetre i de naturalesa econòmica.
+    referencia: |-
+      Reglament (UE) 549/2013 (SEC 2010)
+    revisio: revisada
+
+  - id: G31-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Evolució dels ingressos
+    enunciat: |-
+      Per interpretar l'evolució dels ingressos de la Generalitat al llarg dels anys, quins components convé distingir?
+    opcions:
+      - |-
+        La recaptació recurrent, les liquidacions d'exercicis anteriors i les aportacions extraordinàries.
+      - |-
+        Els ingressos dels departaments, dels organismes autònoms i de les empreses públiques.
+      - |-
+        Els ingressos previstos, els drets liquidats i els drets anul·lats de cada exercici.
+      - |-
+        Els impostos directes, els indirectes i les taxes, sense tenir en compte les transferències.
+    correcta: A
+    explicacio: |-
+      Per interpretar la sèrie cal distingir la **recaptació recurrent**, les **liquidacions d'exercicis anteriors** del model de finançament i les **aportacions extraordinàries o finalistes**, com els recursos transferits per l'Estat el 2020 per la pandèmia o els fons europeus. Sense aquesta distinció, una liquidació positiva o una aportació puntual es pot confondre amb un augment estructural.
+    referencia: |-
+      Temari T31 (evolució dels ingressos)
+    revisio: revisada
+
+  - id: G31-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Saldo primari
+    enunciat: |-
+      Una administració té un saldo no financer de −250 milions d'euros, que inclou 60 milions de despesa per interessos. Quin és el seu saldo primari?
+    opcions:
+      - |-
+        −310 milions d'euros.
+      - |-
+        −190 milions d'euros.
+      - |-
+        +190 milions d'euros.
+      - |-
+        −250 milions d'euros.
+    correcta: B
+    explicacio: |-
+      El **saldo primari** exclou la despesa per **interessos**. Com que els 60 milions són una despesa inclosa en el saldo, cal sumar-los-hi: −250 + 60 = **−190 milions**. Restar-los (−310) duplicaria l'efecte dels interessos.
+    referencia: |-
+      Temari T31 (saldo primari)
+    revisio: revisada
+
+  - id: G31-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Del saldo pressupostari al saldo SEC
+    enunciat: |-
+      Una administració té 2.000 milions d'euros d'ingressos i 2.150 milions de despeses no financeres. El SEC hi incorpora 30 milions de despesa meritada no registrada, i es rep un préstec de 200 milions per finançar el desequilibri. Si no hi ha altres ajustos, quin és el saldo B.9?
+    opcions:
+      - |-
+        −150 milions d'euros.
+      - |-
+        +20 milions d'euros.
+      - |-
+        −180 milions d'euros.
+      - |-
+        −120 milions d'euros.
+    correcta: C
+    explicacio: |-
+      El saldo pressupostari no financer és 2.000 − 2.150 = −150 milions. La despesa meritada no registrada augmenta la despesa no financera SEC: −150 − 30 = **−180 milions**. El **préstec** és una **operació financera** i no modifica el B.9; sumar-lo donaria erròniament +20 milions.
+    referencia: |-
+      Reglament (UE) 549/2013 (SEC 2010)
+    revisio: revisada
+
+  - id: G31-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fons de garantia: càlcul
+    enunciat: |-
+      Una comunitat té una capacitat tributària normativa de 200 unitats i una participació en el Fons de garantia dels serveis públics fonamentals de 160 unitats. Quina és la seva transferència de garantia?
+    opcions:
+      - |-
+        −40 unitats.
+      - |-
+        +40 unitats.
+      - |-
+        −10 unitats.
+      - |-
+        +10 unitats.
+    correcta: D
+    explicacio: |-
+      La comunitat aporta al fons el 75 % de la seva capacitat tributària normativa: 0,75 × 200 = 150 unitats. La transferència és TG = P − 0,75 T = 160 − 150 = **+10 unitats**: és positiva perquè la participació supera l'aportació. Els ±40 resulten de comparar la participació amb el 100 % de la capacitat tributària.
+    referencia: |-
+      Llei 22/2009
+    revisio: revisada
+
+  - id: G31-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ajustos entre fluxos i estocs
+    enunciat: |-
+      La Generalitat emet deute per augmentar la seva tresoreria, sense finançar cap despesa nova. Quin efecte té aquesta operació?
+    opcions:
+      - |-
+        Incrementa l'estoc de deute sense augmentar el dèficit SEC.
+      - |-
+        Augmenta el dèficit SEC en l'import emès.
+      - |-
+        No afecta el deute, perquè es compensa amb la tresoreria.
+      - |-
+        Redueix la ràtio deute/PIB, perquè millora la liquiditat.
+    correcta: A
+    explicacio: |-
+      L'emissió augmenta l'**estoc de deute**. Com que no finança cap despesa no financera, el **dèficit SEC no varia**: la diferència entre la variació del deute i el dèficit és un **ajust entre fluxos i estocs**, com també ho són determinades adquisicions d'actius financers. El fet de disposar de més tresoreria no redueix el deute computat.
+    referencia: |-
+      Temari T31 (endeutament)
+    revisio: revisada
+
+  - id: G31-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ajustos de naturalesa econòmica
+    enunciat: |-
+      La Generalitat fa una aportació de capital a una empresa pública, registrada al capítol VIII, per cobrir pèrdues recurrents sense expectativa suficient de rendiment. Com la pot tractar el SEC?
+    opcions:
+      - |-
+        Com a actiu financer, sense cap efecte sobre el saldo B.9.
+      - |-
+        Com a transferència de capital, que empitjora el saldo B.9.
+      - |-
+        Com a despesa corrent de béns i serveis de la Generalitat.
+      - |-
+        Com a menor ingrés tributari de l'exercici en què es fa.
+    correcta: B
+    explicacio: |-
+      En el pas al saldo SEC hi ha ajustos per **naturalesa econòmica**. Una aportació registrada pressupostàriament com a **actiu financer** es pot tractar com a **transferència de capital** si, segons el SEC, cobreix pèrdues i no representa una inversió amb expectativa suficient de rendiment. En aquest cas passa a ser despesa no financera i empitjora el saldo.
+    referencia: |-
+      Reglament (UE) 549/2013 (SEC 2010)
+    revisio: revisada
+
+  - id: G31-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Deute segons el PDE
+    enunciat: |-
+      Com es mesura el deute segons el Protocol de Dèficit Excessiu?
+    opcions:
+      - |-
+        En termes nets de tresoreria i a valor de mercat.
+      - |-
+        En termes bruts, a valor de mercat i sense consolidar.
+      - |-
+        En termes bruts, a valor nominal i de forma consolidada.
+      - |-
+        En termes nets d'actius financers i a valor nominal.
+    correcta: C
+    explicacio: |-
+      El **deute PDE** comprèn l'efectiu i els dipòsits, els valors representatius de deute i els préstecs, i es mesura en termes **bruts**, a **valor nominal** i de forma **consolidada** dins el perímetre corresponent. No es descompten la tresoreria ni els actius financers.
+    referencia: |-
+      Reglament (UE) 549/2013; Protocol de Dèficit Excessiu
+    revisio: revisada
+
+  - id: G31-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Límits de deute de la LOEPSF
+    enunciat: |-
+      Com reparteix l'article 13 de la Llei orgànica 2/2012 la referència de deute del 60 % del PIB nacional entre els subsectors?
+    opcions:
+      - |-
+        45 % l'Administració central, 13 % les comunitats i 2 % les corporacions locals.
+      - |-
+        47 % l'Administració central, 10 % les comunitats i 3 % les corporacions locals.
+      - |-
+        42 % l'Administració central, 13 % les comunitats i 5 % les corporacions locals.
+      - |-
+        44 % l'Administració central, 13 % les comunitats i 3 % les corporacions locals.
+    correcta: D
+    explicacio: |-
+      L'art. 13 LOEPSF reparteix el 60 % del PIB nacional en un **44 %** per a l'**Administració central**, un **13 %** per al **conjunt de comunitats autònomes** i un **3 %** per al **conjunt de corporacions locals**. La valoració d'un exercici requereix examinar també els objectius i les regles que hi siguin aplicables.
+    referencia: |-
+      Art. 13 LO 2/2012
+    revisio: revisada
+
+  - id: G31-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fons de suficiència global
+    enunciat: |-
+      Com es determina el Fons de suficiència global en l'any base del model de la Llei 22/2009?
+    opcions:
+      - |-
+        Per diferència entre les necessitats de finançament i la capacitat tributària més la transferència de garantia.
+      - |-
+        Amb el 75 % de la capacitat tributària normativa de les comunitats i una aportació addicional de l'Estat.
+      - |-
+        En funció del PIB per habitant, de la densitat de població i del creixement demogràfic de cada comunitat.
+      - |-
+        Amb recursos addicionals de l'Estat per a les comunitats amb finançament per habitant inferior a la mitjana.
+    correcta: A
+    explicacio: |-
+      El **Fons de suficiència global** tanca el càlcul de les necessitats globals de finançament de l'any base: és la **diferència entre aquestes necessitats** i la suma de la **capacitat tributària** i la **transferència de garantia**. Per això pot ser **positiu o negatiu**. Les altres opcions descriuen la dotació o els criteris d'altres fons del sistema.
+    referencia: |-
+      Llei 22/2009
+    revisio: revisada
+
+  - id: G31-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fons de convergència
+    enunciat: |-
+      Quins fons integren els fons de convergència autonòmica i com es doten?
+    opcions:
+      - |-
+        El de garantia i el de suficiència, amb part de la capacitat tributària autonòmica.
+      - |-
+        El de competitivitat i el de cooperació, amb recursos addicionals de l'Estat.
+      - |-
+        El de compensació interterritorial i el de cooperació, amb fons de la Unió Europea.
+      - |-
+        El de competitivitat i el de suficiència, amb aportacions de les comunitats més riques.
+    correcta: B
+    explicacio: |-
+      Els **dos fons de convergència autonòmica** són el **Fons de competitivitat**, que redueix diferències de finançament homogeni per habitant ajustat, i el **Fons de cooperació**, que afavoreix el desenvolupament regional i la convergència en renda. Es doten amb **recursos addicionals de l'Estat**.
+    referencia: |-
+      Arts. 23 i 24 Llei 22/2009
+    revisio: revisada
+
+  - id: G31-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fons de cooperació
+    enunciat: |-
+      Quins criteris utilitza l'article 24 de la Llei 22/2009 per al Fons de cooperació?
+    opcions:
+      - |-
+        La població ajustada i la capacitat tributària normativa.
+      - |-
+        L'índex de capacitat fiscal i el finançament per habitant ajustat.
+      - |-
+        El PIB per habitant, la densitat i el creixement demogràfic.
+      - |-
+        La superfície, la dispersió i la insularitat del territori.
+    correcta: C
+    explicacio: |-
+      L'art. 24 de la Llei 22/2009 utilitza criteris de **PIB per habitant**, **densitat** i **creixement demogràfic** per al Fons de cooperació. L'índex de capacitat fiscal i el finançament per habitant ajustat són referències del Fons de competitivitat (art. 23), i la superfície, la dispersió i la insularitat són variables de la població ajustada.
+    referencia: |-
+      Art. 24 Llei 22/2009
+    revisio: revisada
+
+  - id: G31-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Composició dels pressupostos del 2026
+    enunciat: |-
+      Segons el resum dels pressupostos aprovats del 2026 per al conjunt del sector públic de la Generalitat, quina partida té més pes en la despesa no financera?
+    opcions:
+      - |-
+        Les transferències corrents, amb gairebé un 38 % del total.
+      - |-
+        Els béns corrents i serveis, amb gairebé un 33 % del total.
+      - |-
+        Les inversions reals, amb aproximadament un 23 % del total.
+      - |-
+        Les remuneracions de personal, amb prop d'un 33 % del total.
+    correcta: D
+    explicacio: |-
+      Segons el resum del Departament d'Economia i Finances, en la despesa no financera del 2026 les **remuneracions de personal** representen aproximadament el **33 %**, les **transferències corrents** el **32,3 %** i els **béns i serveis** el **23 %**. A l'estat d'ingressos, els impostos directes i indirectes són el 72,3 % dels ingressos no financers. Són xifres dels comptes aprovats; l'execució s'obté amb la liquidació.
+    referencia: |-
+      Llei 10/2026; Departament d'Economia i Finances, pressupostos del 2026
+    revisio: revisada
+
+  - id: G31-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Evolució del dèficit a Catalunya
+    enunciat: |-
+      Amb les dades de la IGAE recollides pel Ministeri d'Hisenda a 1 de desembre de 2026, quin saldo va registrar Catalunya el 2025?
+    opcions:
+      - |-
+        Un dèficit del 0,60 % del PIB.
+      - |-
+        Un dèficit del 0,51 % del PIB.
+      - |-
+        Un superàvit del 0,12 % del PIB.
+      - |-
+        Un dèficit del 1,10 % del PIB.
+    correcta: A
+    explicacio: |-
+      Segons aquestes dades, Catalunya va registrar un saldo del **−0,51 %** del PIB el 2024 i del **−0,60 %** el **2025**. El saldo **acumulat fins al setembre del 2026** era del **+0,12 %**, una xifra parcial que pot variar amb els mesos restants.
+    referencia: |-
+      Ministeri d'Hisenda, fitxa de Catalunya d'1 de desembre de 2026 (dades IGAE)
+    revisio: revisada
+
+  - id: G31-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Evolució de l'endeutament a Catalunya
+    enunciat: |-
+      Segons el Banc d'Espanya, quina ràtio de deute PDE sobre el PIB tenia Catalunya al segon trimestre del 2026 i quin saldo aproximat?
+    opcions:
+      - |-
+        Un 29,4 % del PIB, amb uns 92.770 milions d'euros.
+      - |-
+        Un 28,1 % del PIB, amb uns 92.770 milions d'euros.
+      - |-
+        Un 28,1 % del PIB, amb uns 82.700 milions d'euros.
+      - |-
+        Un 32,5 % del PIB, amb uns 87.000 milions d'euros.
+    correcta: B
+    explicacio: |-
+      Al **segon trimestre del 2026**, el Banc d'Espanya situava el deute PDE de Catalunya en el **28,1 %** del PIB, amb un saldo aproximat de **92.770 milions d'euros**. El 29,4 % correspon al tancament del 2024. Per interpretar l'evolució cal llegir conjuntament la quantia en euros, el percentatge del PIB i la data de referència.
+    referencia: |-
+      Banc d'Espanya, deute segons el PDE (quadre 13.6), segon trimestre del 2026
+    revisio: revisada

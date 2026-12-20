@@ -225,3 +225,1003 @@ preguntes:
     explicacio: |-
       En la promoció interna es pot conservar el grau personal ja consolidat quan està inclòs en l'interval de nivells del cos al qual s'accedeix. En el supòsit plantejat es conserva el grau 22.
     revisio: pendent
+
+  - id: G32-011
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Ordenació dels llocs: RLT
+    origen: |-
+      test2024: tema 32, pregunta 1
+    enunciat: |-
+      Quin instrument identifica i classifica els llocs de treball i n'estableix, entre altres elements, el sistema de provisió i les retribucions complementàries?
+    opcions:
+      - |-
+        La plantilla de personal.
+      - |-
+        La descripció del lloc de treball.
+      - |-
+        La relació de llocs de treball.
+      - |-
+        L'oferta d'ocupació pública.
+    correcta: C
+    explicacio: |-
+      La **relació de llocs de treball** (RLT) és l'instrument públic que identifica i classifica els llocs: denominació, grups, cossos o escales d'adscripció, **sistema de provisió**, requisits i **retribucions complementàries** (art. 74 TREBEP i art. 29 DL 1/1997). La plantilla és el conjunt de places dotades; la descripció detalla missió i funcions; l'OEP recull les necessitats de nou ingrés.
+    referencia: |-
+      Art. 74 TREBEP; art. 29 DL 1/1997
+    revisio: revisada
+
+  - id: G32-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Classes de personal: personal eventual
+    origen: |-
+      test2024: tema 32, pregunta 2
+    enunciat: |-
+      Quina afirmació és correcta sobre el personal eventual, d'acord amb l'article 12 del TREBEP?
+    opcions:
+      - |-
+        Cessa en tot cas quan cessa l'autoritat a la qual assessora.
+      - |-
+        La seva condició és un mèrit per a la promoció interna.
+      - |-
+        Es nomena mitjançant un concurs de mèrits amb publicitat.
+      - |-
+        Pot exercir les funcions de gestió ordinària dels serveis.
+    correcta: A
+    explicacio: |-
+      El **personal eventual** exerceix exclusivament funcions de **confiança o assessorament especial** mitjançant un nomenament no permanent. El nomenament i el cessament són lliures, i **cessa en tot cas quan cessa l'autoritat** a la qual presta la funció. La condició d'eventual **no pot constituir mèrit** per accedir a la funció pública ni per a la promoció interna.
+    referencia: |-
+      Art. 12 TREBEP
+    revisio: revisada
+
+  - id: G32-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Personal funcionari interí: programes temporals
+    origen: |-
+      test2024: tema 32, pregunta 3
+    enunciat: |-
+      Quina durada màxima admet el TREBEP per a un nomenament de personal funcionari interí per executar un programa de caràcter temporal?
+    opcions:
+      - |-
+        Dos anys, ampliables sis mesos més per les lleis de funció pública.
+      - |-
+        Tres anys, ampliables dotze mesos més per les lleis de funció pública.
+      - |-
+        Nou mesos dins d'un període de divuit mesos, sense cap ampliació.
+      - |-
+        Tres anys improrrogables, sense possibilitat d'ampliació per llei.
+    correcta: B
+    explicacio: |-
+      L'art. 10.1.c TREBEP admet l'interinatge per a programes temporals de fins a **tres anys**, que les lleis de funció pública de desplegament poden ampliar **dotze mesos més**. Els nou mesos dins d'un període de divuit corresponen a l'excés o acumulació de tasques. L'interinatge per vacant també té un màxim de tres anys.
+    referencia: |-
+      Art. 10 TREBEP
+    revisio: revisada
+
+  - id: G32-014
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Personal directiu professional
+    origen: |-
+      test2024: tema 32, pregunta 4
+    enunciat: |-
+      Quina afirmació és correcta sobre el personal directiu professional, d'acord amb l'article 13 del TREBEP?
+    opcions:
+      - |-
+        Les seves condicions d'ocupació són matèria de negociació col·lectiva.
+      - |-
+        S'avalua segons criteris d'economia i d'austeritat en la despesa.
+      - |-
+        Si és personal laboral, té sempre una relació laboral ordinària.
+      - |-
+        Es designa per mèrit, capacitat i idoneïtat, amb publicitat i concurrència.
+    correcta: D
+    explicacio: |-
+      La designació del **personal directiu professional** atén els principis de **mèrit i capacitat** i criteris d'**idoneïtat**, amb procediments que garanteixin **publicitat i concurrència**. S'avalua segons l'eficàcia i l'eficiència, la responsabilitat en la gestió i el control de resultats. Les seves condicions d'ocupació queden fora de la negociació col·lectiva, i si és laboral està sotmès a la relació especial d'alta direcció.
+    referencia: |-
+      Art. 13 TREBEP
+    revisio: revisada
+
+  - id: G32-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Reserva per a persones amb discapacitat
+    origen: |-
+      test2024: tema 32, pregunta 5
+    enunciat: |-
+      Quin objectiu progressiu persegueix la reserva de places de l'article 59 del TREBEP i quin grau de discapacitat s'exigeix, com a llindar ordinari, a la via de reserva de la Generalitat?
+    opcions:
+      - |-
+        Que el 2% dels efectius tinguin discapacitat; grau igual o superior al 33%.
+      - |-
+        Que el 7% dels efectius tinguin discapacitat; grau igual o superior al 33%.
+      - |-
+        Que el 2% dels efectius tinguin discapacitat; grau igual o superior al 45%.
+      - |-
+        Que el 5% dels efectius tinguin discapacitat; grau igual o superior al 65%.
+    correcta: A
+    explicacio: |-
+      L'art. 59 TREBEP reserva com a mínim el 7% de les vacants de l'OEP (amb almenys un 2% del total per a discapacitat intel·lectual) per assolir progressivament que les persones amb discapacitat siguin el **2% dels efectius totals** de cada administració. A la Generalitat, el llindar ordinari de la via de reserva és un grau **igual o superior al 33%**.
+    referencia: |-
+      Art. 59 TREBEP; Decret 66/1999
+    revisio: revisada
+
+  - id: G32-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Requisits generals d'accés
+    origen: |-
+      test2024: tema 32, pregunta 6
+    enunciat: |-
+      Quin requisit d'edat estableix el TREBEP, amb caràcter general, per accedir a l'ocupació pública?
+    opcions:
+      - |-
+        Haver complert divuit anys i no tenir-ne més de seixanta-cinc.
+      - |-
+        Haver complert setze anys, sense cap límit màxim d'edat.
+      - |-
+        Haver complert setze anys i no excedir l'edat de jubilació forçosa.
+      - |-
+        Haver complert divuit anys i no excedir l'edat de jubilació forçosa.
+    correcta: C
+    explicacio: |-
+      L'art. 56 TREBEP exigeix haver complert **setze anys** i **no excedir l'edat màxima de jubilació forçosa**, sens perjudici dels límits que estableixi una llei. També cal complir els requisits de nacionalitat, capacitat funcional, titulació i absència de separació o inhabilitació. L'accés es regeix pels principis d'igualtat, mèrit i capacitat (art. 55).
+    referencia: |-
+      Arts. 55 i 56 TREBEP
+    revisio: revisada
+
+  - id: G32-017
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Cossos i grups de classificació
+    origen: |-
+      test2024: tema 32, pregunta 7
+    enunciat: |-
+      Quin cos d'administració general de la Generalitat correspon al subgrup C1, l'antic grup C?
+    opcions:
+      - |-
+        El cos auxiliar d'administració.
+      - |-
+        El cos administratiu.
+      - |-
+        El cos de gestió d'administració.
+      - |-
+        El cos superior d'administració.
+    correcta: B
+    explicacio: |-
+      L'art. 76 TREBEP classifica els cossos segons la titulació. A la Generalitat, el **cos administratiu** correspon al **C1** (antic grup C, batxiller o tècnic); el cos auxiliar, al C2 (antic D); el cos de gestió, a l'A2; i el cos superior, a l'A1.
+    referencia: |-
+      Art. 76 TREBEP
+    revisio: revisada
+
+  - id: G32-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Oferta d'ocupació pública: llistes de vacants
+    origen: |-
+      test2024: tema 32, pregunta 8
+    enunciat: |-
+      Quines vacants recullen les llistes preparatòries de l'oferta d'ocupació pública previstes a l'article 10 del Decret 28/1986?
+    opcions:
+      - |-
+        Les vacants pressupostades de personal funcionari i laboral, amb les jubilacions previstes.
+      - |-
+        Les vacants de personal funcionari, laboral i eventual, agrupades en una sola llista.
+      - |-
+        Només les vacants de personal funcionari, sense la previsió de jubilacions de l'exercici.
+      - |-
+        Les vacants que es proveeixen per lliure designació o per comissió de serveis.
+    correcta: A
+    explicacio: |-
+      Les llistes de l'art. 10 del Decret 28/1986 recullen **separadament** les vacants pressupostades de personal **funcionari i laboral**, amb la **previsió de jubilacions** de l'exercici. Les funcionarials s'ordenen per grups, cossos i escales, amb la població de destinació i la distinció entre les que es cobriran durant l'exercici i més endavant. El personal **eventual** figura a la plantilla, però no en aquestes llistes.
+    referencia: |-
+      Art. 10 Decret 28/1986
+    revisio: revisada
+
+  - id: G32-019
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Adquisició de la condició de funcionari de carrera
+    origen: |-
+      test2024: tema 32, pregunta 9
+    enunciat: |-
+      A la Generalitat, com s'expressa l'acatament de la Constitució, l'Estatut i la resta de l'ordenament que cal per adquirir la condició de funcionari de carrera?
+    opcions:
+      - |-
+        Necessàriament mitjançant un jurament davant l'autoritat.
+      - |-
+        No cal cap acte d'acatament: n'hi ha prou amb la presa de possessió.
+      - |-
+        Mitjançant una declaració responsable presentada per via electrònica.
+      - |-
+        Mitjançant jurament o promesa: no és obligatori jurar.
+    correcta: D
+    explicacio: |-
+      L'art. 62 TREBEP exigeix superar el procés selectiu, ser nomenat, fer l'**acte d'acatament** i prendre possessió. A la Generalitat, l'art. 34 DL 1/1997 preveu que l'acatament s'expressi mitjançant **jurament o promesa**: es pot prendre possessió amb una promesa sense haver de prestar jurament.
+    referencia: |-
+      Art. 62 TREBEP; art. 34 DL 1/1997
+    revisio: revisada
+
+  - id: G32-020
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Òrgans de selecció
+    origen: |-
+      test2024: tema 32, pregunta 10
+    enunciat: |-
+      D'acord amb l'article 60 del TREBEP, qui no pot formar part d'un tribunal qualificador?
+    opcions:
+      - |-
+        El personal funcionari de carrera d'un altre departament.
+      - |-
+        El personal funcionari interí, encara que sigui del mateix cos.
+      - |-
+        El personal funcionari de carrera d'una altra administració.
+      - |-
+        El personal funcionari de carrera d'un cos del mateix subgrup.
+    correcta: B
+    explicacio: |-
+      El **tribunal qualificador** desenvolupa i qualifica les proves, valora els mèrits i formula la proposta. És col·legiat i la pertinença és a títol individual. L'art. 60 TREBEP n'exclou el personal d'elecció o designació política, el **personal funcionari interí** i el personal eventual: una persona interina no hi pot ser pel fet de conèixer les funcions del cos.
+    referencia: |-
+      Art. 60 TREBEP
+    revisio: revisada
+
+  - id: G32-021
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Concursos: renúncia a la participació
+    origen: |-
+      test2024: tema 32bis, pregunta 1
+    enunciat: |-
+      En un concurs de provisió de la Generalitat, en quin termini es poden presentar les renúncies a la participació i les esmenes a la sol·licitud?
+    opcions:
+      - |-
+        En els quinze dies hàbils següents a la resolució del concurs.
+      - |-
+        Fins a la presa de possessió de la destinació adjudicada.
+      - |-
+        En els deu dies hàbils següents al tancament de les sol·licituds.
+      - |-
+        En els cinc dies hàbils següents a la publicació de la convocatòria.
+    correcta: C
+    explicacio: |-
+      Les sol·licituds es presenten, com a regla general, en quinze dies hàbils. Les **renúncies a la participació** i les esmenes es poden presentar en els **deu dies hàbils següents al tancament** del termini de sol·licituds; les posteriors es poden acceptar per causes justificades. Un cop adjudicada, la destinació és en general irrenunciable, amb les excepcions de l'art. 73 del Decret 123/1997.
+    referencia: |-
+      Decret 123/1997, modificat pel Decret 255/2025
+    revisio: revisada
+
+  - id: G32-022
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Provisió definitiva: lliure designació
+    origen: |-
+      test2024: tema 32bis, pregunta 2
+    enunciat: |-
+      Quin és el sistema de provisió definitiva dels llocs de secretaria d'alt càrrec a l'Administració de la Generalitat?
+    opcions:
+      - |-
+        La lliure designació.
+      - |-
+        El concurs específic.
+      - |-
+        El concurs general.
+      - |-
+        La comissió de serveis.
+    correcta: A
+    explicacio: |-
+      L'art. 63 DL 1/1997 preveu que es proveeixin per **lliure designació**, amb convocatòria pública, els llocs de **subdirecció general** i de **secretaria d'alt càrrec**, i els altres llocs directius o d'especial responsabilitat que determini l'RLT. La comissió de serveis és una forma de provisió provisional.
+    referencia: |-
+      Art. 63 DL 1/1997
+    revisio: revisada
+
+  - id: G32-023
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Situacions administratives: concepte
+    origen: |-
+      test2024: tema 32bis, pregunta 3
+    enunciat: |-
+      Quines són les situacions administratives bàsiques del personal funcionari de carrera que estableix l'article 85 del TREBEP?
+    opcions:
+      - |-
+        Servei actiu, comissió de serveis, excedència i suspensió de funcions.
+      - |-
+        Servei actiu, serveis especials, expectativa de destinació i excedència forçosa.
+      - |-
+        Servei actiu, encàrrec de funcions, excedència voluntària i jubilació.
+      - |-
+        Servei actiu, serveis especials, altres administracions, excedència i suspensió.
+    correcta: D
+    explicacio: |-
+      Les situacions administratives determinen el règim del personal funcionari segons si presta serveis, on i per quina causa ha deixat de fer-ho. L'art. 85 TREBEP estableix **servei actiu, serveis especials, servei en altres administracions públiques, excedència i suspensió de funcions**. La comissió de serveis manté el servei actiu, i l'expectativa de destinació i l'excedència forçosa són especialitats del DL 1/1997.
+    referencia: |-
+      Art. 85 TREBEP
+    revisio: revisada
+
+  - id: G32-024
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Situacions administratives: competència
+    origen: |-
+      test2024: tema 32bis, pregunta 4
+    enunciat: |-
+      A qui atribueix l'article 6.1.i del Decret legislatiu 1/1997 la competència general per declarar les situacions administratives del personal funcionari de la Generalitat?
+    opcions:
+      - |-
+        Al Govern, a proposta de la persona titular del departament.
+      - |-
+        A la persona titular del departament competent en funció pública.
+      - |-
+        A la direcció general de Funció Pública, sense possibilitat d'atribució.
+      - |-
+        A cada secretaria general, sense intervenció del departament de funció pública.
+    correcta: B
+    explicacio: |-
+      L'art. 6.1.i DL 1/1997 atribueix la competència general a la **persona titular del departament competent en funció pública**. L'art. 6.3 permet atribuir-ne l'exercici als departaments; l'Acord GOV/117/2022, modificat per l'Acord GOV/173/2025, regula aquesta atribució. Cal distingir l'atribució legal de l'òrgan que l'exerceix respecte del personal adscrit.
+    referencia: |-
+      Art. 6 DL 1/1997
+    revisio: revisada
+
+  - id: G32-025
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Servei en altres administracions públiques
+    origen: |-
+      test2024: tema 32bis, pregunta 5
+    enunciat: |-
+      Quins efectes té, en el règim de la Generalitat, la situació de servei en altres administracions públiques?
+    opcions:
+      - |-
+        Es perd la condició de funcionari de carrera de la Generalitat.
+      - |-
+        Es conserva la condició, amb reserva de destinació durant dos anys.
+      - |-
+        Es conserva la condició, sense reserva de plaça ni de destinació.
+      - |-
+        Comporta passar a l'excedència voluntària per incompatibilitats.
+    correcta: C
+    explicacio: |-
+      En la situació de **servei en altres administracions públiques** (art. 88 TREBEP i art. 87 DL 1/1997), la persona **conserva la condició funcionarial d'origen** i queda sotmesa al règim de l'administració on presta serveis. En el règim de la Generalitat, aquesta situació **no comporta reserva** de plaça i destinació d'origen.
+    referencia: |-
+      Art. 88 TREBEP; art. 87 DL 1/1997
+    revisio: revisada
+
+  - id: G32-026
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Excedència voluntària per interès particular: requisits
+    origen: |-
+      test2024: tema 32bis, pregunta 6
+    enunciat: |-
+      Quins requisits temporals té l'excedència voluntària per interès particular a la Generalitat, d'acord amb l'article 86.2.a del Decret legislatiu 1/1997?
+    opcions:
+      - |-
+        Cinc anys de serveis previs en qualsevol administració i dos de permanència.
+      - |-
+        Cinc anys de serveis en la mateixa administració i dos de permanència.
+      - |-
+        Dos anys de serveis previs en qualsevol administració i cinc de permanència.
+      - |-
+        Tres anys de serveis previs en qualsevol administració i un de permanència.
+    correcta: A
+    explicacio: |-
+      L'art. 86.2.a DL 1/1997 exigeix haver prestat serveis efectius en **qualsevol administració pública** durant els **cinc anys immediatament anteriors**, amb una permanència mínima de **dos anys continuats**. La concessió queda subordinada a les necessitats del servei, i aquesta excedència no comporta retribucions, reserva de destinació ni còmput de triennis o grau.
+    referencia: |-
+      Art. 86.2.a DL 1/1997
+    revisio: revisada
+
+  - id: G32-027
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Obligació de participar en els concursos
+    origen: |-
+      test2024: tema 32bis, pregunta 7
+    enunciat: |-
+      Un funcionari ocupa provisionalment un lloc base sense tenir destinació definitiva i, un cop notificada la convocatòria, no participa en el concurs general del seu cos. Quina conseqüència té?
+    opcions:
+      - |-
+        Se li adjudica definitivament el lloc que ocupa de manera provisional.
+      - |-
+        Passa a la situació d'expectativa de destinació durant un any.
+      - |-
+        Cap, perquè participar en els concursos de provisió és voluntari.
+      - |-
+        Se'l declara d'ofici en excedència voluntària per interès particular.
+    correcta: D
+    explicacio: |-
+      El personal que ocupa provisionalment un **lloc base** sense destinació definitiva està **obligat a participar** en els concursos generals del seu cos, escala o especialitat. La manca de participació comporta la **declaració d'ofici d'excedència voluntària per interès particular** (art. 62 bis DL 1/1997 i art. 61 bis del Reglament). Si hi participa i no obté cap lloc, se li pot adjudicar una vacant o una nova adscripció provisional.
+    referencia: |-
+      Art. 62 bis DL 1/1997
+    revisio: revisada
+
+  - id: G32-028
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Excedència per interès particular i expedient disciplinari
+    origen: |-
+      test2024: tema 32bis, pregunta 8
+    enunciat: |-
+      Es pot concedir l'excedència voluntària per interès particular a una persona funcionària que té un expedient disciplinari en instrucció?
+    opcions:
+      - |-
+        Sí, perquè l'excedència no depèn de la situació disciplinària.
+      - |-
+        No, mentre s'instrueix l'expedient o està pendent la sanció.
+      - |-
+        Sí, i l'expedient s'arxiva d'ofici en concedir-la.
+      - |-
+        Només si la falta que se li imputa és qualificada de lleu.
+    correcta: B
+    explicacio: |-
+      L'excedència per interès particular **no es pot concedir mentre s'instrueix un expedient disciplinari** o es resta pendent de complir una sanció. A més, cal haver prestat cinc anys de serveis efectius en qualsevol administració i la concessió queda subordinada a les necessitats del servei.
+    referencia: |-
+      Art. 86 DL 1/1997
+    revisio: revisada
+
+  - id: G32-029
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Excedència voluntària per incompatibilitats
+    origen: |-
+      test2024: tema 32bis, pregunta 9
+    enunciat: |-
+      Una funcionària accedeix com a funcionària de carrera a un altre cos i hi queda en servei actiu. Quina situació i quins efectes pot tenir en el cos d'origen?
+    opcions:
+      - |-
+        Serveis especials, amb reserva de plaça i de destinació.
+      - |-
+        Excedència per incompatibilitats, amb reserva de destinació.
+      - |-
+        Excedència per incompatibilitats, sense retribucions ni reserva.
+      - |-
+        Servei actiu en tots dos cossos, amb dues retribucions.
+    correcta: C
+    explicacio: |-
+      L'**excedència voluntària per incompatibilitats** (art. 86.2.c DL 1/1997) s'aplica quan la persona queda en **servei actiu en un altre cos** o escala, o passa a prestar serveis en el sector públic, sense compatibilitat autoritzada. En el cos d'origen **no percep retribucions ni té reserva** de plaça i destinació. Un nou nomenament interí no hi habilita.
+    referencia: |-
+      Art. 86.2.c DL 1/1997
+    revisio: revisada
+
+  - id: G32-030
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Grau personal: accés per torn lliure
+    origen: |-
+      test2024: tema 32bis, pregunta 10
+    enunciat: |-
+      Un funcionari del cos administratiu amb el grau personal 22 consolidat ingressa al cos superior de la mateixa administració per torn lliure. Què passa amb el grau personal?
+    opcions:
+      - |-
+        Conserva el grau 22, perquè és dins l'interval del cos superior.
+      - |-
+        Consolida d'ofici el nivell mínim del cos superior més dos nivells.
+      - |-
+        Conserva el grau 22 si fa dos anys que és al cos administratiu.
+      - |-
+        No el conserva automàticament: es tracta com un nou ingrés.
+    correcta: D
+    explicacio: |-
+      En l'**accés per torn lliure**, la consolidació s'examina com a **nou ingrés**: la presa de possessió inicia, en general, el còmput del grau inicial del nou cos, de manera que no es consolida automàticament el grau 22. En canvi, en la **promoció interna** es conserva el grau consolidat si queda dins l'interval del cos de destinació (art. 60.2 DL 1/1997).
+    referencia: |-
+      Arts. 60 i 80-82 DL 1/1997
+    revisio: revisada
+
+  - id: G32-031
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Classes de personal
+    enunciat: |-
+      Quines classes d'empleats públics distingeix l'article 8 del TREBEP?
+    opcions:
+      - |-
+        Personal funcionari de carrera, funcionari interí, laboral i eventual.
+      - |-
+        Personal funcionari de carrera, funcionari interí, laboral i directiu.
+      - |-
+        Personal funcionari de carrera, laboral, eventual i directiu professional.
+      - |-
+        Personal funcionari, laboral, contractat administratiu i eventual.
+    correcta: A
+    explicacio: |-
+      L'art. 8 TREBEP distingeix quatre classes: personal **funcionari de carrera**, **funcionari interí**, **laboral** (fix, per temps indefinit o temporal) i **eventual**. El **personal directiu professional** es regula separadament a l'art. 13, i la contractació administrativa de personal no és una classe d'empleat públic.
+    referencia: |-
+      Art. 8 TREBEP
+    revisio: revisada
+
+  - id: G32-032
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Personal funcionari de carrera
+    enunciat: |-
+      Quines funcions queden reservades al personal funcionari, d'acord amb l'article 9 del TREBEP?
+    opcions:
+      - |-
+        Les que requereixen una titulació universitària de grau o una titulació equivalent.
+      - |-
+        Les que impliquen exercir potestats públiques o salvaguardar els interessos generals.
+      - |-
+        Les de direcció d'unitats administratives que tenen personal adscrit al seu càrrec.
+      - |-
+        Totes les que es presten amb caràcter permanent en qualsevol administració pública.
+    correcta: B
+    explicacio: |-
+      L'art. 9 TREBEP reserva al personal funcionari les funcions que impliquen la **participació directa o indirecta en l'exercici de potestats públiques** o en la **salvaguarda dels interessos generals**, en els termes de la legislació de desplegament. El caràcter permanent de la funció o el nivell de titulació no determinen per si sols aquesta reserva.
+    referencia: |-
+      Art. 9.2 TREBEP
+    revisio: revisada
+
+  - id: G32-033
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Cossos i escales
+    enunciat: |-
+      Quin tipus de norma pot crear, modificar o suprimir cossos i escales de personal funcionari?
+    opcions:
+      - |-
+        Un decret del Govern, a proposta del departament de funció pública.
+      - |-
+        Una ordre de la persona titular del departament de funció pública.
+      - |-
+        Una llei.
+      - |-
+        La relació de llocs de treball aprovada per cada departament.
+    correcta: C
+    explicacio: |-
+      D'acord amb l'**art. 75 TREBEP**, els cossos i escales de personal funcionari **es creen, modifiquen i suprimeixen per llei**. Agrupen funcionaris segons les competències, capacitats i coneixements comuns acreditats en el procés selectiu. L'RLT ordena llocs de treball, no cossos.
+    referencia: |-
+      Art. 75 TREBEP
+    revisio: revisada
+
+  - id: G32-034
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Sistemes selectius
+    enunciat: |-
+      Quin sistema selectiu combina proves de capacitat i valoració de mèrits?
+    opcions:
+      - |-
+        L'oposició.
+      - |-
+        El concurs de mèrits.
+      - |-
+        La lliure designació.
+      - |-
+        El concurs oposició.
+    correcta: D
+    explicacio: |-
+      L'**oposició** valora la capacitat mitjançant una o més proves; el **concurs oposició** combina proves i valoració de mèrits, amb una puntuació dels mèrits proporcionada que no pot determinar per si sola el resultat. El concurs de mèrits com a sistema únic és excepcional per al personal funcionari de carrera i requereix una llei, i la lliure designació és un sistema de provisió, no de selecció.
+    referencia: |-
+      Art. 61 TREBEP
+    revisio: revisada
+
+  - id: G32-035
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Promoció interna
+    enunciat: |-
+      En què consisteix la promoció interna horitzontal?
+    opcions:
+      - |-
+        En l'accés a un altre cos o escala del mateix subgrup.
+      - |-
+        En l'accés a un cos o escala d'un subgrup superior.
+      - |-
+        En l'obtenció d'un lloc de nivell superior per concurs.
+      - |-
+        En la consolidació d'un grau personal més alt.
+    correcta: A
+    explicacio: |-
+      La **promoció interna horitzontal** permet accedir a un **altre cos o escala del mateix subgrup**, d'acord amb la normativa aplicable. La **vertical** és l'accés a un cos o escala d'un grup o subgrup **superior**. Obtenir un lloc de nivell superior és provisió, i el grau personal és un element diferent de la carrera.
+    referencia: |-
+      Art. 18 TREBEP; art. 59 DL 1/1997
+    revisio: revisada
+
+  - id: G32-036
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Provisió de llocs
+    enunciat: |-
+      Quins són els sistemes de provisió definitiva de llocs de personal funcionari, d'acord amb l'article 78 del TREBEP?
+    opcions:
+      - |-
+        L'oposició i el concurs oposició, amb convocatòria pública.
+      - |-
+        El concurs i la lliure designació amb convocatòria pública.
+      - |-
+        La comissió de serveis i l'adscripció provisional al lloc.
+      - |-
+        El concurs i l'encàrrec de funcions de comandament.
+    correcta: B
+    explicacio: |-
+      La **provisió** assigna una destinació a qui ja té la condició funcionarial. Es regeix per igualtat, mèrit, capacitat i publicitat, i els sistemes són el **concurs** (general o específic) i la **lliure designació amb convocatòria pública**. El sistema aplicable a cada lloc ha de constar a l'RLT. L'oposició i el concurs oposició són sistemes de selecció, i les altres figures són formes de provisió provisional o de cobertura temporal.
+    referencia: |-
+      Art. 78 TREBEP
+    revisio: revisada
+
+  - id: G32-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Requisits d'accés: nacionalitat
+    enunciat: |-
+      D'acord amb l'article 57 del TREBEP, com poden accedir a l'ocupació pública les persones estrangeres amb residència legal a Espanya que no són nacionals d'un estat de la Unió Europea ni familiars emparats?
+    opcions:
+      - |-
+        Com a personal funcionari, en igualtat de condicions amb els espanyols.
+      - |-
+        Com a personal funcionari, excepte en llocs que impliquin exercici de poder públic.
+      - |-
+        Com a personal laboral, en igualtat de condicions amb els espanyols.
+      - |-
+        Només com a personal eventual o en programes de caràcter temporal.
+    correcta: C
+    explicacio: |-
+      L'art. 57 TREBEP permet als **nacionals d'altres estats de la Unió Europea** (i, en les condicions legals, als cònjuges no separats de dret i als descendents) accedir com a **personal funcionari**, llevat dels llocs que impliquin exercici de poder públic o salvaguarda dels interessos generals. Les persones estrangeres amb **residència legal a Espanya** poden accedir com a **personal laboral** en igualtat de condicions amb els espanyols.
+    referencia: |-
+      Art. 57 TREBEP
+    revisio: revisada
+
+  - id: G32-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Provisió provisional: comissió de serveis
+    enunciat: |-
+      Quines característiques té la comissió de serveis en el règim de la Generalitat?
+    opcions:
+      - |-
+        Comporta el pas a serveis especials i té una durada màxima d'un any.
+      - |-
+        No comporta reserva del lloc d'origen i dura fins al concurs següent.
+      - |-
+        És una forma de provisió definitiva reservada als llocs de comandament.
+      - |-
+        És temporal, amb reserva del lloc que s'ocupava i un màxim de dos anys.
+    correcta: D
+    explicacio: |-
+      La **comissió de serveis** permet destinar **temporalment** una persona funcionària a un altre lloc per necessitats del servei, amb **reserva del lloc** que ocupava i una durada màxima de **dos anys** en els termes del Decret legislatiu 1/1997. No altera la situació administrativa de servei actiu.
+    referencia: |-
+      Decret legislatiu 1/1997; Decret 123/1997
+    revisio: revisada
+
+  - id: G32-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Expectativa de destinació i excedència forçosa
+    enunciat: |-
+      Quina durada màxima té l'expectativa de destinació en el règim de la Generalitat i què passa quan s'acaba?
+    opcions:
+      - |-
+        Un any; després es passa a l'excedència forçosa.
+      - |-
+        Dos anys; després es passa a l'excedència voluntària per interès particular.
+      - |-
+        Sis mesos; després es passa a la suspensió de funcions.
+      - |-
+        Un any; després es reingressa automàticament al lloc d'origen.
+    correcta: A
+    explicacio: |-
+      L'**expectativa de destinació** pot derivar d'un procés de redistribució d'efectius sense assignació immediata d'un lloc. Té una durada màxima d'**un any**, després del qual es passa a l'**excedència forçosa**, que comporta l'obligació de participar en els concursos adequats al cos o escala.
+    referencia: |-
+      Decret legislatiu 1/1997
+    revisio: revisada
+
+  - id: G32-040
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Suspensió de funcions
+    enunciat: |-
+      Quina conseqüència té una suspensió de funcions ferma superior a sis mesos, d'acord amb l'article 90 del TREBEP?
+    opcions:
+      - |-
+        La separació del servei i la pèrdua de la condició de funcionari.
+      - |-
+        La pèrdua del lloc de treball.
+      - |-
+        El pas automàtic a l'excedència forçosa.
+      - |-
+        La pèrdua del grau personal consolidat.
+    correcta: B
+    explicacio: |-
+      La **suspensió de funcions** priva temporalment de l'exercici de les funcions i dels drets inherents a la condició. Pot ser **provisional**, com a mesura cautelar, o **ferma**, per sentència penal o sanció disciplinària. La suspensió ferma **superior a sis mesos** comporta la **pèrdua del lloc de treball**, però no la de la condició funcionarial.
+    referencia: |-
+      Art. 90 TREBEP
+    revisio: revisada
+
+  - id: G32-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interinatge per vacant
+    enunciat: |-
+      Una persona funcionària interina ocupa una vacant des de fa tres anys. En quin cas pot continuar excepcionalment fins a la resolució del procés selectiu?
+    opcions:
+      - |-
+        Si el lloc consta a l'RLT i la persona interina ha superat algun exercici del procés.
+      - |-
+        Si la persona interina sol·licita la pròrroga abans que es compleixin els tres anys.
+      - |-
+        Si la convocatòria s'ha publicat dins els tres anys i es resol dins els terminis de l'art. 70.
+      - |-
+        Si el departament acredita necessitats del servei i ho autoritza la direcció general de funció pública.
+    correcta: C
+    explicacio: |-
+      En l'interinatge per vacant, al cap de **tres anys** acaba la relació d'interinitat i la vacant s'ha de cobrir amb personal funcionari de carrera. **Excepcionalment**, la persona interina pot continuar fins a la resolució si la **convocatòria s'ha publicat dins els tres anys** següents al nomenament i **es resol dins els terminis de l'art. 70 TREBEP**. Si el procés queda desert, es pot fer un nou nomenament interí.
+    referencia: |-
+      Art. 10.4 TREBEP
+    revisio: revisada
+
+  - id: G32-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Interinatge: compensació per incompliment
+    enunciat: |-
+      Quina compensació preveu la disposició addicional dissetena del TREBEP quan s'incompleix el termini màxim de permanència del personal funcionari interí?
+    opcions:
+      - |-
+        Quaranta-cinc dies de retribucions per any de servei, amb un màxim de vint-i-quatre mensualitats.
+      - |-
+        Trenta-tres dies de retribucions per any de servei, amb un màxim de vint-i-quatre mensualitats.
+      - |-
+        Dotze dies de retribucions per any de servei, sense cap límit de mensualitats.
+      - |-
+        Vint dies de retribucions fixes per any de servei, amb un màxim de dotze mensualitats.
+    correcta: D
+    explicacio: |-
+      Quan s'incompleix el termini màxim, la **DA 17a del TREBEP** preveu una compensació de **vint dies de retribucions fixes per any de servei**, amb un **màxim de dotze mensualitats**, en els termes del precepte. El cessament ordinari (cobertura reglada, amortització del lloc, venciment del termini o desaparició de la causa) té un règim diferent.
+    referencia: |-
+      DA 17a TREBEP
+    revisio: revisada
+
+  - id: G32-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Oferta d'ocupació pública: places addicionals
+    enunciat: |-
+      Fins a quin percentatge de places addicionals poden incloure les convocatòries de processos selectius, en els termes de l'article 70 del TREBEP i de l'article 56 del Decret legislatiu 1/1997?
+    opcions:
+      - |-
+        Fins a un 10 %.
+      - |-
+        Fins a un 5 %.
+      - |-
+        Fins a un 20 %.
+      - |-
+        Fins a un 25 %.
+    correcta: A
+    explicacio: |-
+      Les convocatòries poden incloure fins a un **10 % de places addicionals** en els termes de l'art. 70 TREBEP i de l'art. 56 del Decret legislatiu 1/1997. Fins a la resolució, les places convocades només es poden amortitzar, transformar o modificar substancialment amb subjecció a les normes de procediment administratiu.
+    referencia: |-
+      Art. 70 TREBEP; art. 56 DL 1/1997
+    revisio: revisada
+
+  - id: G32-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Promoció interna: límits a la Generalitat
+    enunciat: |-
+      A la Generalitat, quins límits percentuals s'apliquen a les vacants de promoció interna de l'oferta d'ocupació pública?
+    opcions:
+      - |-
+        No poden superar el 50 % de les places, amb un mínim del 25 % si hi ha un cos inferior de la mateixa àrea.
+      - |-
+        No poden superar el 65 % de les places, amb un mínim del 20 % si hi ha un cos inferior de la mateixa àrea.
+      - |-
+        No poden superar el 65 % de les places, sense cap mínim garantit per a la promoció interna.
+      - |-
+        No poden superar el 75 % de les places, amb un mínim del 10 % si hi ha un cos inferior de la mateixa àrea.
+    correcta: B
+    explicacio: |-
+      A la Generalitat, les vacants de promoció interna **no poden superar el 65 %** de les places de l'oferta, i s'ha de garantir un **mínim del 20 %** quan existeix un cos o escala inferior de la mateixa àrea o especialitat. Per al personal laboral fix, la DT 2a del TREBEP preveu un règim específic.
+    referencia: |-
+      Art. 59 DL 1/1997
+    revisio: revisada
+
+  - id: G32-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Promoció interna vertical: requisits
+    enunciat: |-
+      Quina antiguitat mínima s'exigeix per participar en la promoció interna vertical, d'acord amb l'article 18 del TREBEP?
+    opcions:
+      - |-
+        Un any de servei actiu en qualsevol cos de la mateixa administració.
+      - |-
+        Tres anys de servei actiu en el grup o subgrup inferior.
+      - |-
+        Dos anys de servei actiu en el grup o subgrup inferior.
+      - |-
+        Cinc anys de serveis efectius en qualsevol administració pública.
+    correcta: C
+    explicacio: |-
+      Per a la **promoció interna vertical** cal tenir la titulació exigida, acreditar com a mínim **dos anys de servei actiu** en el **grup o subgrup inferior**, complir les bases i superar el procés selectiu (art. 18 TREBEP i art. 59 DL 1/1997).
+    referencia: |-
+      Art. 18 TREBEP
+    revisio: revisada
+
+  - id: G32-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Proposta del tribunal i relació complementària
+    enunciat: |-
+      El tribunal ha proposat tantes persones aspirants com places convocades, però abans de la presa de possessió hi ha renúncies. Què pot fer l'òrgan convocant, d'acord amb l'article 61.8 del TREBEP?
+    opcions:
+      - |-
+        Convocar un nou procés selectiu restringit a les persones que van superar algun exercici.
+      - |-
+        Acumular les places a la convocatòria de l'any següent sense cap altre tràmit.
+      - |-
+        Nomenar persones funcionàries interines entre les que van quedar a la reserva.
+      - |-
+        Demanar una relació complementària de les persones següents per ordre de qualificació.
+    correcta: D
+    explicacio: |-
+      Com a regla general, la proposta no pot superar les places convocades. Però, si hi ha **renúncies** abans del nomenament o de la presa de possessió, l'òrgan convocant pot demanar a l'òrgan de selecció una **relació complementària** amb les persones aspirants següents per **ordre de qualificació** (art. 61.8 TREBEP), per assegurar la cobertura de les places.
+    referencia: |-
+      Art. 61.8 TREBEP
+    revisio: revisada
+
+  - id: G32-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Àrees d'especialitat
+    enunciat: |-
+      Quins efectes té l'adscripció d'un lloc a una àrea d'especialitat prevista a l'article 33 bis del Decret legislatiu 1/1997, introduït per la Llei 11/2026?
+    opcions:
+      - |-
+        Ha de constar a l'RLT i, per si sola, no modifica el nivell del lloc ni les seves retribucions.
+      - |-
+        Comporta l'increment d'un nivell del lloc i el reconeixement d'un complement específic propi.
+      - |-
+        Crea una nova escala dins el cos, amb accés restringit al personal que ocupa aquests llocs.
+      - |-
+        Exclou el lloc del concurs general i en permet la provisió per lliure designació.
+    correcta: A
+    explicacio: |-
+      L'art. 33 bis DL 1/1997, introduït per la **Llei 11/2026**, permet agrupar llocs en **àrees d'especialitat** segons els coneixements, les competències, els perfils i les funcions requerits. Poden servir per ordenar la selecció, la provisió, la mobilitat, la formació i la carrera. L'adscripció ha de **constar a l'RLT** i, **per si sola, no modifica el nivell** del lloc **ni les retribucions**.
+    referencia: |-
+      Art. 33 bis DL 1/1997 (Llei 11/2026)
+    revisio: revisada
+
+  - id: G32-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tramitació dels concursos
+    enunciat: |-
+      D'acord amb el Decret 123/1997, quin òrgan de valoració intervé en el concurs general i quin en el concurs específic?
+    opcions:
+      - |-
+        La junta de mèrits i capacitats en el general i la comissió d'avaluació en l'específic.
+      - |-
+        La comissió d'avaluació en el general i la junta de mèrits i capacitats en l'específic.
+      - |-
+        El tribunal qualificador en tots dos, amb la incorporació d'un expert en l'específic.
+      - |-
+        La comissió d'avaluació en tots dos, amb una entrevista obligatòria en l'específic.
+    correcta: B
+    explicacio: |-
+      En la provisió de la Generalitat, la **comissió d'avaluació** intervé en el **concurs general** i la **junta de mèrits i capacitats** en el **concurs específic**. L'òrgan de valoració formula la proposta i l'òrgan convocant resol. El Decret 255/2025 hi ha afegit la presentació electrònica de sol·licituds, l'acreditació electrònica dels mèrits i la valoració automatitzada quan sigui possible.
+    referencia: |-
+      Decret 123/1997, modificat pel Decret 255/2025
+    revisio: revisada
+
+  - id: G32-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Grau personal: salt de nivell
+    enunciat: |-
+      Una funcionària amb el grau personal 22 consolidat obté una destinació definitiva de nivell 26. Quin grau consolidarà després de dos anys de serveis continuats en aquest lloc?
+    opcions:
+      - |-
+        El grau 26, perquè coincideix amb el nivell del lloc que ocupa.
+      - |-
+        El grau 23, perquè s'avança un nivell per cada dos anys.
+      - |-
+        El grau 24, perquè s'avancen dos nivells per cada dos anys.
+      - |-
+        Cap, perquè el lloc supera en més de dos nivells el grau consolidat.
+    correcta: C
+    explicacio: |-
+      Quan s'obté un lloc que supera en **més de dos nivells** el grau consolidat, la regla legal és avançar **dos nivells per cada dos anys** de serveis continuats, sense superar el nivell del lloc ni el màxim del grup. Amb grau 22 i un lloc de nivell 26, es consolida primer el **24** i, si es continua prou temps al lloc, es pot arribar al 26.
+    referencia: |-
+      Arts. 80 a 82 DL 1/1997
+    revisio: revisada
+
+  - id: G32-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Grau personal: consolidació
+    enunciat: |-
+      Quina és la regla general per consolidar el grau personal a la Generalitat?
+    opcions:
+      - |-
+        Ocupar llocs del nivell corresponent durant un any continuat o dos amb interrupció.
+      - |-
+        Ocupar llocs del nivell corresponent durant tres anys continuats o quatre amb interrupció.
+      - |-
+        Superar un concurs de mèrits i ocupar el lloc obtingut durant un any com a mínim.
+      - |-
+        Ocupar llocs del nivell corresponent durant dos anys consecutius o tres amb interrupció.
+    correcta: D
+    explicacio: |-
+      Com a regla general, el grau es consolida després d'ocupar un o més llocs del nivell corresponent durant **dos anys consecutius o tres amb interrupció**. La consolidació s'inicia en el nivell mínim del cos o escala i, un cop consolidat el grau inicial, els graus successius es vinculen en general a una destinació definitiva. En servei actiu es té dret, com a mínim, al complement de destinació del grau consolidat.
+    referencia: |-
+      Arts. 80 a 82 DL 1/1997
+    revisio: revisada

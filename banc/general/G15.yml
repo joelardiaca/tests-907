@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       Art. 112.3 Llei 39/2015 i art. 46.1 LJCA
     revisio: revisada
+
+  - id: G15-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte de reglament
+    enunciat: |-
+      Quin rang té el reglament en el sistema de fonts?
+    opcions:
+      - |-
+        Inferior a la llei.
+      - |-
+        Igual al de la llei.
+      - |-
+        Superior a la llei ordinària.
+      - |-
+        Igual al dels decrets legislatius.
+    correcta: A
+    explicacio: |-
+      El reglament és una norma escrita de caràcter general i de **rang inferior a la llei**, que dicta el poder executiu. Està subordinat a la llei pel principi de jerarquia normativa (art. 9.3 CE).
+    referencia: |-
+      Art. 9.3 CE
+    revisio: revisada
+
+  - id: G15-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Titulars de la potestat reglamentària
+    enunciat: |-
+      A qui atribueix la Constitució la potestat reglamentària en l'àmbit estatal?
+    opcions:
+      - |-
+        Al Consell d'Estat.
+      - |-
+        Al Govern.
+      - |-
+        A les Corts Generals.
+      - |-
+        Al rei.
+    correcta: B
+    explicacio: |-
+      L'**art. 97 CE** atribueix la potestat reglamentària al **Govern**. Els ministres la tenen en les matèries pròpies del seu departament quan una llei els ho atribueix.
+    referencia: |-
+      Art. 97 CE
+    revisio: revisada
+
+  - id: G15-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Forma i rang a la Generalitat
+    enunciat: |-
+      Quina forma prenen les disposicions reglamentàries del Govern de la Generalitat?
+    opcions:
+      - |-
+        Ordre.
+      - |-
+        Resolució.
+      - |-
+        Decret.
+      - |-
+        Instrucció.
+    correcta: C
+    explicacio: |-
+      Les disposicions del Govern i del president prenen la forma de **decret**; les dels consellers, la forma d'**ordre**.
+    referencia: |-
+      Arts. 39 i 40 Llei 13/2008
+    revisio: revisada
+
+  - id: G15-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Forma i rang a la Generalitat
+    enunciat: |-
+      Quina relació jeràrquica hi ha entre un decret del Govern de la Generalitat i una ordre d'un conseller?
+    opcions:
+      - |-
+        Tenen el mateix rang i preval la posterior.
+      - |-
+        L'ordre té rang superior perquè és més específica.
+      - |-
+        Depèn de la matèria que regulin.
+      - |-
+        El decret té rang superior a l'ordre.
+    correcta: D
+    explicacio: |-
+      Hi ha jerarquia entre les disposicions reglamentàries: el **decret té rang superior a l'ordre**, i cap disposició no pot vulnerar els preceptes d'una altra de rang superior (art. 128.3 Llei 39/2015).
+    referencia: |-
+      Art. 128.3 Llei 39/2015
+    revisio: revisada
+
+  - id: G15-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Publicació i entrada en vigor
+    enunciat: |-
+      Quin requisit és necessari perquè un reglament de la Generalitat entri en vigor?
+    opcions:
+      - |-
+        La publicació íntegra al DOGC.
+      - |-
+        La comunicació al Parlament de Catalunya.
+      - |-
+        La notificació individual a tots els afectats.
+      - |-
+        La inscripció en el Registre de normes de l'Estat.
+    correcta: A
+    explicacio: |-
+      La **publicació íntegra** al diari oficial, que en el cas de la Generalitat és el **DOGC**, és necessària perquè la disposició entri en vigor i produeixi efectes (art. 131 Llei 39/2015 i art. 9.3 CE).
+    referencia: |-
+      Art. 131 Llei 39/2015
+    revisio: revisada
+
+  - id: G15-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Publicació i entrada en vigor
+    enunciat: |-
+      Si un reglament no diu res sobre la seva entrada en vigor, quan entra en vigor?
+    opcions:
+      - |-
+        L'endemà de la publicació.
+      - |-
+        Als vint dies de la publicació completa.
+      - |-
+        Al cap d'un mes de la publicació.
+      - |-
+        Als quinze dies hàbils de l'aprovació.
+    correcta: B
+    explicacio: |-
+      Si la disposició no ho estableix, entra en vigor als **vint dies de la publicació completa** (art. 2.1 del Codi civil).
+    referencia: |-
+      Art. 2.1 Codi civil
+    revisio: revisada
+
+  - id: G15-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Normes que no són reglaments
+    enunciat: |-
+      Quin rang tenen els reglaments parlamentaris, com el del Parlament de Catalunya?
+    opcions:
+      - |-
+        Rang de reglament executiu.
+      - |-
+        Rang d'ordre.
+      - |-
+        Rang de llei.
+      - |-
+        Rang de decret.
+    correcta: C
+    explicacio: |-
+      Els reglaments parlamentaris regulen el funcionament de les cambres i tenen **rang de llei**: no són fruit de la potestat reglamentària de l'executiu.
+    referencia: |-
+      Temari, tema 15 (normes que no són reglaments)
+    revisio: revisada
+
+  - id: G15-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Les ordenances locals
+    enunciat: |-
+      Quin òrgan aprova les ordenances locals?
+    opcions:
+      - |-
+        L'alcalde, per decret.
+      - |-
+        La junta de govern local.
+      - |-
+        El secretari de la corporació.
+      - |-
+        El Ple de la corporació.
+    correcta: D
+    explicacio: |-
+      Les ordenances locals les aprova el **Ple** de la corporació: aprovació inicial, informació pública i audiència, resolució de reclamacions i aprovació definitiva (art. 49 LBRL).
+    referencia: |-
+      Art. 49 Llei 7/1985
+    revisio: revisada
+
+  - id: G15-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Classes de reglaments
+    enunciat: |-
+      Com s'anomenen els reglaments que desenvolupen o executen una llei?
+    opcions:
+      - |-
+        Executius.
+      - |-
+        Independents.
+      - |-
+        De necessitat.
+      - |-
+        Organitzatius.
+    correcta: A
+    explicacio: |-
+      Els reglaments **executius** desenvolupen o executen una llei o una norma de la UE i requereixen el dictamen de la Comissió Jurídica Assessora. Els independents regulen matèries no regulades per llei, sobretot organitzatives.
+    referencia: |-
+      Art. 69 Llei 26/2010
+    revisio: revisada
+
+  - id: G15-030
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Classes de reglaments
+    enunciat: |-
+      Com s'anomenen els reglaments que regulen l'organització i el funcionament de la mateixa Administració?
+    opcions:
+      - |-
+        Jurídics o ad extra.
+      - |-
+        Organitzatius o ad intra.
+      - |-
+        Executius.
+      - |-
+        De necessitat.
+    correcta: B
+    explicacio: |-
+      Els reglaments **organitzatius** o *ad intra* regulen l'organització i el funcionament de l'Administració. Els jurídics o *ad extra* regulen les relacions amb la ciutadania i n'afecten els drets i deures.
+    referencia: |-
+      Temari, tema 15 (classes de reglaments)
+    revisio: revisada
+
+  - id: G15-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Relació entre la llei i el reglament
+    enunciat: |-
+      Què caracteritza una reserva de llei relativa?
+    opcions:
+      - |-
+        Que exclou qualsevol intervenció del reglament.
+      - |-
+        Que només s'aplica a les lleis orgàniques.
+      - |-
+        Que la llei fixa els elements essencials i el reglament els completa.
+      - |-
+        Que el reglament pot regular la matèria si la llei no ho ha fet.
+    correcta: C
+    explicacio: |-
+      En la reserva **relativa**, la llei fixa els **elements essencials** i el reglament pot **completar-los**. La reserva **absoluta** exclou el reglament.
+    referencia: |-
+      Temari, tema 15 (relació entre la llei i el reglament)
+    revisio: revisada
+
+  - id: G15-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Relació entre la llei i el reglament
+    enunciat: |-
+      Com s'anomena l'operació per la qual una llei rebaixa el rang d'una matèria no reservada perquè la pugui regular un reglament?
+    opcions:
+      - |-
+        Remissió normativa.
+      - |-
+        Reserva de llei.
+      - |-
+        Delegació legislativa.
+      - |-
+        Deslegalització.
+    correcta: D
+    explicacio: |-
+      És la **deslegalització**: el reglament pot regular la matèria, fins i tot modificant lleis anteriors. En la remissió normativa, la llei crida el reglament perquè la completi segons els criteris que fixa.
+    referencia: |-
+      Temari, tema 15 (relació entre la llei i el reglament)
+    revisio: revisada
+
+  - id: G15-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Forma i rang a la Generalitat
+    enunciat: |-
+      Quina d'aquestes normes de la Generalitat no és un reglament, malgrat la denominació?
+    opcions:
+      - |-
+        Un decret legislatiu.
+      - |-
+        Un decret del Govern.
+      - |-
+        Una ordre d'un conseller.
+      - |-
+        Un decret del president.
+    correcta: A
+    explicacio: |-
+      Els **decrets legislatius** i els decrets llei, malgrat la denominació, tenen **rang de llei** i no són reglaments. Els decrets del Govern i del president i les ordres dels consellers sí que ho són.
+    referencia: |-
+      Arts. 63 i 64 EAC
+    revisio: revisada
+
+  - id: G15-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Titulars de la potestat reglamentària
+    enunciat: |-
+      En quines matèries tenen potestat reglamentària els consellers de la Generalitat?
+    opcions:
+      - |-
+        En qualsevol matèria de competència del seu departament.
+      - |-
+        En l'organització del departament i en les que se'ls autoritzi.
+      - |-
+        Només en matèries que no afectin drets de la ciutadania.
+      - |-
+        Només per desplegar decrets del president de la Generalitat.
+    correcta: B
+    explicacio: |-
+      Els consellers tenen potestat reglamentària en matèria d'**organització del seu departament** i en altres matèries **quan una llei o un decret del Govern els ho autoritzi expressament**. El titular ordinari és el Govern.
+    referencia: |-
+      Art. 68.1 EAC; art. 39 Llei 13/2008
+    revisio: revisada
+
+  - id: G15-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Procediment d'elaboració
+    enunciat: |-
+      En quin termini ha d'emetre l'informe jurídic l'assessoria jurídica del departament en l'elaboració d'un reglament?
+    opcions:
+      - |-
+        10 dies.
+      - |-
+        Un mes.
+      - |-
+        15 dies.
+      - |-
+        Dos mesos.
+    correcta: C
+    explicacio: |-
+      L'**informe jurídic** l'emet l'assessoria jurídica del departament o el Gabinet Jurídic en el termini de **15 dies** (art. 65 Llei 26/2010). Els dos mesos són el termini del dictamen de la Comissió Jurídica Assessora.
+    referencia: |-
+      Art. 65 Llei 26/2010
+    revisio: revisada
+
+  - id: G15-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Procediment d'elaboració
+    enunciat: |-
+      En quins projectes de reglament cal fer la consulta interdepartamental de l'article 66 de la Llei 26/2010?
+    opcions:
+      - |-
+        En tots els projectes de reglament de la Generalitat.
+      - |-
+        Només en els que afecten els ens locals.
+      - |-
+        Només en els que tenen impacte pressupostari.
+      - |-
+        Només en els que ha d'aprovar el Govern.
+    correcta: D
+    explicacio: |-
+      La **consulta interdepartamental** només es fa en els projectes que **ha d'aprovar el Govern**, per mitjans electrònics, perquè la resta de departaments hi puguin formular observacions.
+    referencia: |-
+      Art. 66 Llei 26/2010
+    revisio: revisada
+
+  - id: G15-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Procediment d'elaboració
+    enunciat: |-
+      Quin és el termini mínim del tràmit d'audiència en l'elaboració d'un reglament de la Generalitat?
+    opcions:
+      - |-
+        15 dies hàbils, reduïble motivadament a 7.
+      - |-
+        20 dies hàbils, reduïble motivadament a 10.
+      - |-
+        Un mes, reduïble motivadament a 15 dies.
+      - |-
+        10 dies hàbils, sense possibilitat de reducció.
+    correcta: A
+    explicacio: |-
+      L'**audiència** té un termini mínim de **15 dies hàbils**, reduïble motivadament a **7** (art. 67 Llei 26/2010). La informació pública, facultativa, té els mateixos terminis.
+    referencia: |-
+      Arts. 67 i 68 Llei 26/2010
+    revisio: revisada
+
+  - id: G15-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Planificació i avaluació normativa
+    enunciat: |-
+      Què han de fer públic anualment les administracions segons l'article 132 de la Llei 39/2015?
+    opcions:
+      - |-
+        Una memòria de les sentències que han anul·lat reglaments.
+      - |-
+        Un pla normatiu amb les iniciatives de l'any següent.
+      - |-
+        Un informe sobre els recursos indirectes interposats.
+      - |-
+        Un catàleg de tots els reglaments vigents.
+    correcta: B
+    explicacio: |-
+      Les administracions han de fer públic anualment un **pla normatiu** amb les iniciatives legals o reglamentàries que s'aprovaran l'any següent. També han de revisar periòdicament la normativa vigent (avaluació *ex post*, art. 130).
+    referencia: |-
+      Arts. 130 i 132 Llei 39/2015
+    revisio: revisada
+
+  - id: G15-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Impugnació dels reglaments
+    enunciat: |-
+      Quin òrgan judicial coneix del recurs contenciós directe contra un reglament del Govern de la Generalitat?
+    opcions:
+      - |-
+        Els jutjats contenciosos administratius.
+      - |-
+        L'Audiència Nacional.
+      - |-
+        El Tribunal Superior de Justícia de Catalunya.
+      - |-
+        El Tribunal Suprem.
+    correcta: C
+    explicacio: |-
+      Els reglaments del Govern de la Generalitat i dels consellers els coneix el **Tribunal Superior de Justícia de Catalunya**; els del Consell de Ministres, el Tribunal Suprem.
+    referencia: |-
+      Art. 10 Llei 29/1998
+    revisio: revisada
+
+  - id: G15-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Les ordenances locals
+    enunciat: |-
+      Què passa si durant la informació pública d'una ordenança local no es presenta cap reclamació?
+    opcions:
+      - |-
+        Cal una nova aprovació inicial pel Ple.
+      - |-
+        L'alcalde l'aprova definitivament per decret.
+      - |-
+        S'ha d'obrir un segon període d'informació pública.
+      - |-
+        L'acord inicial esdevé definitiu.
+    correcta: D
+    explicacio: |-
+      Després de l'aprovació inicial, hi ha informació pública i audiència durant un mínim de trenta dies. Si **no s'ha presentat cap reclamació**, l'**acord inicial esdevé definitiu** (art. 49 LBRL).
+    referencia: |-
+      Art. 49 Llei 7/1985
+    revisio: revisada
+
+  - id: G15-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Les ordenances locals
+    enunciat: |-
+      Quan entren en vigor les ordenances locals?
+    opcions:
+      - |-
+        Un cop publicades i passat el termini de quinze dies hàbils.
+      - |-
+        L'endemà mateix de l'aprovació definitiva pel Ple.
+      - |-
+        Als vint dies de la publicació, com a regla supletòria.
+      - |-
+        Un mes després de la comunicació a la Generalitat.
+    correcta: A
+    explicacio: |-
+      S'ha de publicar el text íntegre al butlletí oficial de la província, i entren en vigor quan ha **transcorregut el termini de quinze dies hàbils** de l'art. 65.2 LBRL (art. 70.2).
+    referencia: |-
+      Arts. 65.2 i 70.2 Llei 7/1985
+    revisio: revisada
+
+  - id: G15-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Impugnació en via administrativa
+    enunciat: |-
+      Pot una persona interessada instar la revisió d'ofici d'una disposició general nul·la?
+    opcions:
+      - |-
+        Sí, en qualsevol moment, davant l'òrgan que la va aprovar.
+      - |-
+        No: només es pot iniciar d'ofici, amb dictamen favorable.
+      - |-
+        Sí, però només en el termini de quatre anys.
+      - |-
+        Només si ha impugnat abans un acte d'aplicació.
+    correcta: B
+    explicacio: |-
+      L'Administració pot declarar d'ofici la nul·litat de les disposicions generals dels supòsits de l'art. 47.2, amb **dictamen favorable** del Consell d'Estat o de la Comissió Jurídica Assessora. Els interessats **no la poden instar**: només s'inicia d'ofici (art. 106.2 Llei 39/2015).
+    referencia: |-
+      Art. 106.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G15-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Impugnació davant el Tribunal Constitucional
+    enunciat: |-
+      Quin efecte té la impugnació pel Govern de l'Estat d'una disposició autonòmica sense força de llei (art. 161.2 CE)?
+    opcions:
+      - |-
+        Cap efecte fins que el TC admeti la impugnació.
+      - |-
+        La nul·litat automàtica de la disposició impugnada.
+      - |-
+        La suspensió, que el TC ha de ratificar o aixecar en cinc mesos.
+      - |-
+        La suspensió, que el TC ha de ratificar o aixecar en tres mesos.
+    correcta: C
+    explicacio: |-
+      La impugnació produeix la **suspensió** de la disposició, que el Tribunal Constitucional ha de **ratificar o aixecar en un termini màxim de cinc mesos** (art. 161.2 CE i arts. 76 i 77 LOTC).
+    referencia: |-
+      Art. 161.2 CE; arts. 76 i 77 LOTC
+    revisio: revisada
+
+  - id: G15-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La qüestió d'il·legalitat
+    enunciat: |-
+      En quin termini ha de plantejar el jutge la qüestió d'il·legalitat?
+    opcions:
+      - |-
+        Dins dels quinze dies següents a la sentència.
+      - |-
+        Dins dels dos mesos següents a la publicació del reglament.
+      - |-
+        Abans de dictar la sentència del recurs indirecte.
+      - |-
+        Dins dels cinc dies següents a la fermesa de la sentència.
+    correcta: D
+    explicacio: |-
+      La qüestió d'il·legalitat es planteja dins dels **cinc dies següents a la fermesa de la sentència**, per interlocutòria. Les parts poden comparèixer i formular al·legacions en quinze dies.
+    referencia: |-
+      Arts. 27 i 123 a 126 Llei 29/1998
+    revisio: revisada
+
+  - id: G15-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La qüestió d'il·legalitat
+    enunciat: |-
+      Quin efecte té la sentència que resol la qüestió d'il·legalitat sobre la situació jurídica derivada de la sentència del recurs indirecte?
+    opcions:
+      - |-
+        No l'afecta.
+      - |-
+        L'anul·la si declara vàlida la disposició.
+      - |-
+        La confirma només si declara nul·la la disposició.
+      - |-
+        L'obliga a revisar en el termini de dos mesos.
+    correcta: A
+    explicacio: |-
+      La sentència que resol la qüestió d'il·legalitat **no afecta la situació jurídica concreta** derivada de la sentència dictada en el recurs indirecte (art. 126.5 LJCA).
+    referencia: |-
+      Art. 126 Llei 29/1998
+    revisio: revisada
+
+  - id: G15-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Efectes de l'anul·lació d'un reglament
+    enunciat: |-
+      Quins efectes té la sentència que anul·la una disposició general?
+    opcions:
+      - |-
+        Efectes retroactius sobre tots els actes que l'han aplicat.
+      - |-
+        Efectes generals des de la publicació, sense afectar actes ferms.
+      - |-
+        Efectes només entre les parts del procés.
+      - |-
+        Efectes generals des de l'entrada en vigor de la disposició.
+    correcta: B
+    explicacio: |-
+      L'anul·lació té **efectes generals des de la publicació** de la sentència i **no afecta els actes ni les sentències fermes** que hagin aplicat la disposició, llevat que comporti la no-aplicació de sancions no executades completament (art. 73 LJCA).
+    referencia: |-
+      Arts. 72 i 73 Llei 29/1998
+    revisio: revisada
+
+  - id: G15-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Consulta pública prèvia
+    enunciat: |-
+      En quin d'aquests casos es pot prescindir motivadament de la consulta pública prèvia?
+    opcions:
+      - |-
+        Normes que afecten drets de la ciutadania.
+      - |-
+        Reglaments executius de lleis sectorials.
+      - |-
+        Normes pressupostàries o organitzatives.
+      - |-
+        Normes amb impacte econòmic significatiu.
+    correcta: C
+    explicacio: |-
+      Es pot prescindir motivadament de la consulta prèvia en **normes organitzatives o pressupostàries**, en refoses o en compliment d'un mandat legal delimitat, per raons greus d'interès públic o quan la norma no té impacte significatiu.
+    referencia: |-
+      Art. 66 bis Llei 26/2010; art. 133 Llei 39/2015
+    revisio: revisada
+
+  - id: G15-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Diferència amb les instruccions
+    enunciat: |-
+      Quina conseqüència té, segons la jurisprudència, una instrucció que conté una regulació encoberta que afecta tercers?
+    opcions:
+      - |-
+        És vàlida, però només obliga els òrgans subordinats.
+      - |-
+        És anul·lable i es pot convalidar per decret.
+      - |-
+        S'ha de tramitar de nou com a ordre.
+      - |-
+        És nul·la de ple dret.
+    correcta: D
+    explicacio: |-
+      Les instruccions no tenen caràcter normatiu i s'impugnen com els actes. Si contenen una **regulació encoberta que afecta tercers**, la jurisprudència les considera **nul·les de ple dret**, perquè no han seguit el procediment d'elaboració de disposicions generals.
+    referencia: |-
+      Art. 6 Llei 40/2015
+    revisio: revisada
+
+  - id: G15-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Marc normatiu del procediment
+    enunciat: |-
+      Quina conseqüència va tenir la STC 55/2018 sobre els articles de la Llei 39/2015 relatius a la iniciativa normativa?
+    opcions:
+      - |-
+        Bona part no són bàsics i només s'apliquen a l'Estat.
+      - |-
+        Els va declarar nuls i va eliminar la consulta prèvia.
+      - |-
+        Els va declarar aplicables només a les entitats locals.
+      - |-
+        Va declarar-los bàsics i d'aplicació directa a totes.
+    correcta: A
+    explicacio: |-
+      La STC 55/2018 va declarar que **bona part dels arts. 127 a 133** de la Llei 39/2015 **no són bàsics** i només s'apliquen a l'Estat. La Llei 26/2010 hi va incorporar la consulta prèvia (art. 66 bis).
+    referencia: |-
+      STC 55/2018
+    revisio: revisada
+
+  - id: G15-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Normes que no són reglaments
+    enunciat: |-
+      Quina d'aquestes figures municipals té caràcter normatiu?
+    opcions:
+      - |-
+        Un ban ordinari que recorda obligacions de les ordenances.
+      - |-
+        Un ban de necessitat dictat en una situació d'urgència.
+      - |-
+        Una instrucció de l'alcalde als serveis municipals.
+      - |-
+        Una circular interna de la secretaria municipal.
+    correcta: B
+    explicacio: |-
+      Els **bans de necessitat**, dictats en situacions excepcionals o d'urgència, tenen **caràcter normatiu**. Els bans ordinaris normalment només recorden obligacions d'altres normes, i les instruccions i circulars internes no són normatives.
+    referencia: |-
+      Temari, tema 15 (normes que no són reglaments)
+    revisio: revisada

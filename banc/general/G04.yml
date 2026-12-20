@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       Arts. 38 i 39 Llei 19/2014
     revisio: revisada
+
+  - id: G04-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Règim sancionador: infraccions
+    enunciat: |-
+      Com es classifiquen les infraccions en el règim sancionador de l'LTC?
+    opcions:
+      - |-
+        En administratives, penals i disciplinàries.
+      - |-
+        En principals i accessòries.
+      - |-
+        En molt greus, greus i lleus.
+      - |-
+        En doloses i imprudents.
+    correcta: C
+    explicacio: |-
+      L'LTC classifica les infraccions en **molt greus** (art. 77), **greus** (art. 78) i **lleus** (art. 79). Les molt greus i greus es distingeixen segons l'àmbit: publicitat activa, dret d'accés, bon govern i govern obert.
+    referencia: |-
+      Arts. 77 a 79 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Procediment sancionador
+    enunciat: |-
+      Com s'inicia el procediment sancionador de l'LTC?
+    opcions:
+      - |-
+        Sempre d'ofici, per acord de l'òrgan competent.
+      - |-
+        A instància de la persona perjudicada per la infracció.
+      - |-
+        Per denúncia de la GAIP, que n'és l'òrgan instructor.
+      - |-
+        D'ofici o a instància de part, segons la gravetat.
+    correcta: A
+    explicacio: |-
+      El procediment sancionador (arts. 85 a 89 LTC) s'inicia **sempre d'ofici**, per acord de l'òrgan competent. Una denúncia o la petició del Síndic, la Sindicatura o l'OAC poden motivar-ne la incoació, però no la substitueixen.
+    referencia: |-
+      Art. 85 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Protecció de dades en el dret d'accés
+    enunciat: |-
+      Quin règim s'aplica si una persona sol·licita informació que es refereix exclusivament a les seves pròpies dades personals?
+    opcions:
+      - |-
+        El de l'LTC, amb ponderació de l'interès públic.
+      - |-
+        El de la legislació d'arxius i gestió documental.
+      - |-
+        El del procediment administratiu en tràmit.
+      - |-
+        El dret d'accés de la normativa de protecció de dades.
+    correcta: D
+    explicacio: |-
+      Segons l'art. 24.3 de l'LTC, si la informació es refereix exclusivament a dades personals de la mateixa persona sol·licitant, s'aplica el **dret d'accés de la normativa de protecció de dades**.
+    referencia: |-
+      Art. 24.3 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Sol·licitud d'accés
+    enunciat: |-
+      Què ha d'incloure una sol·licitud d'accés pel que fa a la informació demanada?
+    opcions:
+      - |-
+        La referència exacta del document i de l'expedient on consta.
+      - |-
+        La informació precisa, encara que no s'identifiqui cap document.
+      - |-
+        La norma que reconeix el dret a obtenir aquella informació.
+      - |-
+        Els motius pels quals se sol·licita i l'ús que se'n farà.
+    correcta: B
+    explicacio: |-
+      La sol·licitud ha de deixar constància de la identitat de la persona sol·licitant, la **informació precisa** a la qual vol accedir, **sense necessitat d'identificar un document concret**, el format preferit i una adreça de contacte. La motivació és voluntària i no cal invocar cap norma.
+    referencia: |-
+      Art. 26 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Termini de resolució
+    enunciat: |-
+      Quin és el termini màxim per resoldre i notificar una sol·licitud d'accés a la informació pública segons l'LTC?
+    opcions:
+      - |-
+        Quinze dies hàbils, prorrogables quinze dies més.
+      - |-
+        Tres mesos, sense possibilitat de pròrroga.
+      - |-
+        Un mes, prorrogable fins a la meitat d'aquest termini.
+      - |-
+        Dos mesos, prorrogables per un termini igual.
+    correcta: C
+    explicacio: |-
+      El termini és d'**un mes** des de la recepció de la sol·licitud (art. 33). Si el volum o la complexitat ho justifiquen, es pot prorrogar per un termini addicional equivalent a la **meitat del termini inicial**, comunicant-ho i indicant-ne les causes.
+    referencia: |-
+      Art. 33 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Gratuïtat de l'accés
+    enunciat: |-
+      En quin cas és gratuït l'accés a la informació pública segons l'article 37 de l'LTC?
+    opcions:
+      - |-
+        Quan es consulta on és dipositada o es lliura electrònicament.
+      - |-
+        Quan la persona sol·licitant és menor de vint-i-cinc anys.
+      - |-
+        Quan la informació ocupa menys de cent pàgines en paper.
+      - |-
+        Sempre, incloses les còpies en paper i els canvis de format.
+    correcta: A
+    explicacio: |-
+      L'accés és gratuït quan la informació es **consulta en el lloc on és dipositada** o quan existeix en format electrònic i **es lliura per aquesta via**. L'expedició de còpies i la transposició a altres formats poden estar subjectes a taxes o preus públics, dels quals s'ha d'informar prèviament.
+    referencia: |-
+      Art. 37 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Reclamació davant la GAIP
+    enunciat: |-
+      Quin termini té la GAIP per resoldre i notificar una reclamació?
+    opcions:
+      - |-
+        Quinze dies.
+      - |-
+        Un mes.
+      - |-
+        Tres mesos.
+      - |-
+        Dos mesos.
+    correcta: D
+    explicacio: |-
+      La GAIP ha de resoldre i notificar en **dos mesos**, ampliables fins a 15 dies si s'han sol·licitat informes. El silenci és desestimatori i les seves resolucions exhaureixen la via administrativa.
+    referencia: |-
+      Llei 19/2014; Decret 111/2017
+    revisio: revisada
+
+  - id: G04-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Règim sancionador: prescripció
+    enunciat: |-
+      Quins són els terminis de prescripció de les infraccions molt greus, greus i lleus de l'LTC, respectivament?
+    opcions:
+      - |-
+        Cinc anys, tres anys i un any.
+      - |-
+        Tres anys, dos anys i un any.
+      - |-
+        Quatre anys, dos anys i sis mesos.
+      - |-
+        Tres anys, un any i sis mesos.
+    correcta: B
+    explicacio: |-
+      Segons l'art. 90 de l'LTC, les infraccions i també les sancions prescriuen als **tres anys** (molt greus), als **dos anys** (greus) i a l'**any** (lleus).
+    referencia: |-
+      Art. 90 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Límits al dret d'accés: principis
+    enunciat: |-
+      En l'aplicació d'un límit al dret d'accés, en què consisteix el test del dany?
+    opcions:
+      - |-
+        A valorar si la divulgació causaria un perjudici efectiu al bé protegit.
+      - |-
+        A calcular el cost econòmic de preparar la informació sol·licitada.
+      - |-
+        A comprovar si la sol·licitud pot danyar el suport original.
+      - |-
+        A avaluar els danys que la denegació causa a la persona sol·licitant.
+    correcta: A
+    explicacio: |-
+      La concurrència d'un límit no comporta necessàriament la denegació: cal valorar si la divulgació produeix un **perjudici efectiu al bé jurídic protegit** (**test del dany**) i si hi ha un interès públic o privat superior que justifiqui l'accés.
+    referencia: |-
+      Arts. 20 a 22 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Configuració del sistema de garanties
+    enunciat: |-
+      En quin títol regula l'LTC el sistema de garanties de la transparència?
+    opcions:
+      - |-
+        En el títol III, dedicat al dret d'accés.
+      - |-
+        En el títol VII (arts. 71 a 90).
+      - |-
+        En el títol VIII, dedicat a l'avaluació de la llei.
+      - |-
+        En el títol II, dedicat a la transparència.
+    correcta: B
+    explicacio: |-
+      El sistema de garanties es regula principalment en el **títol VII (arts. 71 a 90)**: recursos i reclamacions, intervenció d'institucions externes i règim sancionador. Es completa amb l'avaluació externa del Síndic de Greuges, regulada en el títol VIII.
+    referencia: |-
+      Títol VII Llei 19/2014
+    revisio: revisada
+
+  - id: G04-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Intervenció d'institucions externes
+    enunciat: |-
+      Si una persona presenta una queixa davant el Síndic de Greuges per un incompliment de l'LTC, què passa amb els terminis per recórrer?
+    opcions:
+      - |-
+        Se suspenen fins que el Síndic resolgui la queixa.
+      - |-
+        S'amplien automàticament un mes més.
+      - |-
+        No se suspenen: continuen corrent.
+      - |-
+        Es reinicien quan el Síndic notifica la resolució.
+    correcta: C
+    explicacio: |-
+      Es poden presentar queixes davant el Síndic de Greuges o l'Oficina Antifrau sense perjudici dels recursos i reclamacions procedents, però la seva intervenció **no suspèn els terminis** d'interposició (art. 75 LTC).
+    referencia: |-
+      Art. 75 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sancions als alts càrrecs
+    enunciat: |-
+      Quina multa es pot imposar a un alt càrrec per una infracció molt greu de l'LTC?
+    opcions:
+      - |-
+        D'entre 600 i 6.000 euros.
+      - |-
+        D'entre 12.001 i 30.000 euros.
+      - |-
+        D'entre 3.001 i 6.000 euros.
+      - |-
+        D'entre 6.001 i 12.000 euros.
+    correcta: D
+    explicacio: |-
+      Per a les infraccions molt greus, l'art. 81 preveu la destitució, una **multa d'entre 6.001 i 12.000 euros**, la pèrdua de la pensió indemnitzatòria i la inhabilitació d'1 a 5 anys. La mateixa forquilla de multa s'aplica als subjectes privats (art. 84).
+    referencia: |-
+      Arts. 81 i 84 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Graduació de les sancions
+    enunciat: |-
+      A més dels criteris generals de proporcionalitat, quin criteri específic de graduació de les sancions preveu l'LTC?
+    opcions:
+      - |-
+        La repercussió de la conducta en la ciutadania.
+      - |-
+        L'antiguitat de l'infractor en el càrrec.
+      - |-
+        El nombre de sol·licituds d'accés afectades.
+      - |-
+        La categoria professional de l'infractor.
+    correcta: A
+    explicacio: |-
+      A més dels criteris de l'art. 29 de la Llei 40/2015, l'LTC afegeix els **perjudicis causats a l'interès públic**, la **repercussió de la conducta en la ciutadania** i els **danys econòmics o patrimonials** produïts.
+    referencia: |-
+      Llei 19/2014; art. 29 Llei 40/2015
+    revisio: revisada
+
+  - id: G04-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Procediment sancionador
+    enunciat: |-
+      Què ha de fer l'òrgan competent si rep una denúncia amb indicis mínimament consistents d'una infracció de l'LTC?
+    opcions:
+      - |-
+        Traslladar-la a la GAIP perquè decideixi si s'ha d'incoar.
+      - |-
+        Incoar el procediment sancionador.
+      - |-
+        Arxivar-la si el denunciant no acredita un interès legítim.
+      - |-
+        Obrir un període d'informació prèvia de sis mesos.
+    correcta: B
+    explicacio: |-
+      Si una denúncia presenta **indicis mínimament consistents o creïbles** d'infracció, l'òrgan competent **ha d'incoar** el procediment sancionador (art. 85.3 LTC).
+    referencia: |-
+      Art. 85.3 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Avaluació externa del compliment de la llei
+    enunciat: |-
+      Què ha d'incloure l'informe anual que el Síndic de Greuges presenta al Parlament sobre el compliment de l'LTC?
+    opcions:
+      - |-
+        La proposta de sancions per als alts càrrecs incomplidors.
+      - |-
+        Les resolucions de la GAIP que estableixen criteris generals.
+      - |-
+        Una avaluació específica de l'aplicació del règim sancionador.
+      - |-
+        El pla estratègic d'aplicació de la llei per al període següent.
+    correcta: C
+    explicacio: |-
+      El Síndic fixa els indicadors d'avaluació i presenta anualment al Parlament un informe general que ha d'**avaluar específicament l'aplicació del règim sancionador** (arts. 92 i 93). El pla estratègic d'aplicació de la llei l'aprova el **Govern** (art. 95).
+    referencia: |-
+      Arts. 92, 93 i 95 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Règims especials d'accés
+    enunciat: |-
+      Segons la disposició addicional primera de l'LTC, per quina normativa es regeix l'accés de les persones interessades als documents d'un procediment administratiu en tràmit?
+    opcions:
+      - |-
+        Per l'LTC, amb els mateixos límits que la resta d'informació.
+      - |-
+        Per la normativa d'arxius i gestió documental.
+      - |-
+        Per la normativa de protecció de dades personals.
+      - |-
+        Per la legislació de procediment administratiu.
+    correcta: D
+    explicacio: |-
+      L'accés de les persones interessades als documents dels procediments **en tràmit** es regeix per la **legislació de procediment administratiu**. Les matèries amb règim especial (informació ambiental, accés dels càrrecs electes locals…) es regeixen per la seva normativa i, supletòriament, per l'LTC.
+    referencia: |-
+      DA 1a Llei 19/2014
+    revisio: revisada
+
+  - id: G04-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sol·licituds imprecises
+    enunciat: |-
+      Si una sol·licitud d'accés és imprecisa, quin termini s'ha de donar a la persona sol·licitant perquè la concreti?
+    opcions:
+      - |-
+        Un termini no inferior a deu dies hàbils.
+      - |-
+        Un termini màxim de cinc dies naturals.
+      - |-
+        Un termini de tres dies hàbils, improrrogable.
+      - |-
+        Un termini no superior a quinze dies naturals.
+    correcta: A
+    explicacio: |-
+      Segons l'art. 28, cal requerir la persona perquè concreti la informació en un termini **no inferior a deu dies hàbils**, amb assessorament i assistència. El requeriment **suspèn el termini de resolució** i, si no s'atén, es considera que la persona ha desistit.
+    referencia: |-
+      Art. 28 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Resolució del procediment d'accés
+    enunciat: |-
+      Quina d'aquestes resolucions d'accés s'ha de motivar obligatòriament?
+    opcions:
+      - |-
+        La que estima íntegrament la sol·licitud en el format demanat.
+      - |-
+        La que estima la sol·licitud malgrat l'oposició de tercers.
+      - |-
+        La que facilita un enllaç a la informació ja publicada.
+      - |-
+        La que es dicta dins del primer terç del termini.
+    correcta: B
+    explicacio: |-
+      L'art. 34 obliga a motivar les resolucions que **desestimen** total o parcialment la sol·licitud, les que l'**estimen malgrat l'oposició de tercers** i les que fixen un **format diferent** del sol·licitat.
+    referencia: |-
+      Art. 34 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Execució de la resolució
+    enunciat: |-
+      Si s'estima una sol·licitud d'accés, en quin termini s'ha de facilitar la informació?
+    opcions:
+      - |-
+        En deu dies naturals.
+      - |-
+        En dos mesos.
+      - |-
+        En trenta dies hàbils.
+      - |-
+        En quinze dies hàbils.
+    correcta: C
+    explicacio: |-
+      Segons l'art. 36, la informació s'ha de facilitar en **30 dies hàbils**, en principi en el format sol·licitat. Es pot usar un altre format en els supòsits legals (alternativa més econòmica, informació ja publicada, risc per al suport original…).
+    referencia: |-
+      Art. 36 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-040
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Execució de la resolució
+    enunciat: |-
+      Quina d'aquestes actuacions inclou, amb caràcter general, el dret d'accés a la informació pública?
+    opcions:
+      - |-
+        L'elaboració expressa de certificats.
+      - |-
+        La traducció de documents a una altra llengua.
+      - |-
+        L'expedició de còpies autèntiques dels documents.
+      - |-
+        L'obtenció de còpies o reproduccions.
+    correcta: D
+    explicacio: |-
+      El dret d'accés inclou l'**obtenció de còpies o reproduccions**, però no l'elaboració expressa de **certificats**, **còpies autèntiques**, indexacions d'expedients o **traduccions**.
+    referencia: |-
+      Art. 36 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Configuració del sistema de garanties
+    enunciat: |-
+      Quina diferència hi ha entre la GAIP i el Consell de Transparència i Bon Govern (CTBG) estatal pel que fa a la publicitat activa?
+    opcions:
+      - |-
+        La GAIP en sanciona els incompliments i el CTBG només en fa informes.
+      - |-
+        El CTBG en controla el compliment i la GAIP no hi té funcions de garantia.
+      - |-
+        Tots dos resolen reclamacions sobre publicitat activa i dret d'accés.
+      - |-
+        La GAIP en controla l'Administració local i el CTBG, la Generalitat.
+    correcta: B
+    explicacio: |-
+      El **CTBG** controla la publicitat activa de l'Administració General de l'Estat (art. 9 LTE). La **GAIP no té funcions de garantia de la publicitat activa**: les seves funcions es refereixen al dret d'accés. Els incompliments de publicitat activa es canalitzen per recursos, reclamacions, institucions externes i el règim sancionador.
+    referencia: |-
+      Art. 9 Llei 19/2013; títol VII Llei 19/2014
+    revisio: revisada
+
+  - id: G04-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Recursos i reclamacions en publicitat activa
+    enunciat: |-
+      Quin termini té l'òrgan competent per resoldre una reclamació de l'article 73 de l'LTC contra una entitat de dret públic per incompliment de la publicitat activa?
+    opcions:
+      - |-
+        Tres mesos, i la resolució exhaureix la via administrativa.
+      - |-
+        Un mes, i contra la resolució es pot interposar alçada.
+      - |-
+        Dos mesos, i la resolució es pot recórrer davant la GAIP.
+      - |-
+        Sis mesos, amb silenci estimatori si no hi ha resolució.
+    correcta: A
+    explicacio: |-
+      Davant actes o omissions de les entitats de dret públic, societats i fundacions públiques i consorcis en l'exercici de funcions públiques, es pot reclamar davant l'òrgan sota l'autoritat del qual s'exerceix l'activitat. El termini per resoldre és de **tres mesos** i la resolució **exhaureix la via administrativa**.
+    referencia: |-
+      Art. 73 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sancions al personal
+    enunciat: |-
+      Un empleat públic comet uns fets tipificats com a infracció tant a l'LTC com a la legislació de funció pública. Quin règim s'hi aplica?
+    opcions:
+      - |-
+        El de l'LTC, perquè és la llei especial en transparència.
+      - |-
+        Tots dos, acumulant les sancions de cada règim.
+      - |-
+        El de la legislació de funció pública.
+      - |-
+        El que triï l'òrgan instructor en cada cas.
+    correcta: C
+    explicacio: |-
+      Al personal s'hi apliquen les sancions de la legislació de funció pública per a les faltes disciplinàries. Si els fets també són infracció en aquesta legislació, s'aplica la **legislació de funció pública** i no el règim sancionador de l'LTC (art. 82).
+    referencia: |-
+      Art. 82 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sancions als subjectes privats
+    enunciat: |-
+      Quina d'aquestes sancions es pot imposar a un subjecte privat per una infracció molt greu de l'LTC?
+    opcions:
+      - |-
+        La suspensió de contractar amb l'Administració durant tres anys.
+      - |-
+        La suspensió de contractar amb l'Administració fins a sis mesos.
+      - |-
+        La inhabilitació per rebre ajuts públics durant deu anys.
+      - |-
+        La dissolució de l'entitat i la liquidació del seu patrimoni.
+    correcta: B
+    explicacio: |-
+      L'art. 84 preveu, per a infraccions molt greus dels subjectes privats, una multa de 6.001 a 12.000 euros, la **suspensió de la possibilitat de contractar** amb l'Administració durant un **màxim de sis mesos**, la inhabilitació per ser beneficiari d'ajuts públics d'1 a 5 anys i la cancel·lació definitiva de la inscripció en el Registre de grups d'interès.
+    referencia: |-
+      Art. 84 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Procediment sancionador: competència per incoar
+    enunciat: |-
+      Qui és competent per incoar el procediment sancionador de l'LTC per una infracció comesa pel portaveu del Govern?
+    opcions:
+      - |-
+        La persona titular del departament competent en Administració pública.
+      - |-
+        La GAIP, a proposta del Síndic de Greuges.
+      - |-
+        La Mesa del Parlament de Catalunya.
+      - |-
+        El Govern.
+    correcta: D
+    explicacio: |-
+      Segons l'art. 86, el **Govern** incoa els procediments per infraccions dels membres del Govern, el secretari del Govern, el **portaveu del Govern** i els secretaris generals. Per a la resta d'alts càrrecs de la Generalitat és competent la persona titular del departament competent en Administració pública.
+    referencia: |-
+      Art. 86 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Causes d'inadmissió
+    enunciat: |-
+      Quina d'aquestes circumstàncies és causa d'inadmissió d'una sol·licitud d'accés segons l'article 29 de l'LTC?
+    opcions:
+      - |-
+        Que la informació estigui en elaboració i s'hagi de publicar en tres mesos.
+      - |-
+        Que la informació no estigui publicada al portal de transparència.
+      - |-
+        Que la informació no estigui recollida en un únic document.
+      - |-
+        Que la informació estigui en elaboració i s'hagi de publicar en un any.
+    correcta: A
+    explicacio: |-
+      És causa d'inadmissió que la informació estigui **en fase d'elaboració** i s'hagi de publicar en compliment de les obligacions de transparència en un termini de **tres mesos**. El fet que la informació no estigui publicada o no consti en un únic document **no justifica** la inadmissió.
+    referencia: |-
+      Art. 29 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Derivació de les sol·licituds
+    enunciat: |-
+      Segons l'article 58 del RLTC, en quin termini s'ha de fer la derivació interna d'una sol·licitud d'accés dins de l'Administració de la Generalitat?
+    opcions:
+      - |-
+        En quinze dies naturals, i se suspèn el termini de resolució.
+      - |-
+        En cinc dies hàbils, i no se suspèn el termini de resolució.
+      - |-
+        En deu dies hàbils, i se suspèn el termini de resolució.
+      - |-
+        En cinc dies naturals, i se suspèn el termini de resolució.
+    correcta: B
+    explicacio: |-
+      El Decret 8/2021 redueix el termini de **derivació interna** a **cinc dies hàbils**, i en els cinc dies hàbils següents s'ha d'informar la persona sol·licitant. La derivació interna **no suspèn** el termini de resolució. Els quinze dies naturals són el termini general de derivació de l'art. 30 de l'LTC.
+    referencia: |-
+      Art. 58 Decret 8/2021; art. 30 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Audiència de terceres persones
+    enunciat: |-
+      Quan es dona trasllat d'una sol·licitud d'accés a terceres persones afectades, què ha d'incloure?
+    opcions:
+      - |-
+        La identitat de la persona sol·licitant, que és obligatòria.
+      - |-
+        La proposta de resolució que l'òrgan pensa dictar.
+      - |-
+        Els motius de la sol·licitud, si s'han expressat.
+      - |-
+        Una còpia íntegra de la informació demanada.
+    correcta: C
+    explicacio: |-
+      El trasllat ha d'incloure els **motius de la sol·licitud, si s'han expressat**, però no és obligatori revelar la identitat de la persona sol·licitant. Els tercers tenen **deu dies hàbils** per al·legar i el tràmit suspèn el termini de resolució. La seva oposició no comporta automàticament la denegació.
+    referencia: |-
+      Art. 31 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Procediment simplificat
+    enunciat: |-
+      Quan es pot substituir la resolució d'accés per una comunicació (procediment simplificat de l'article 34.8 de l'LTC)?
+    opcions:
+      - |-
+        Quan s'estima íntegrament la sol·licitud i no hi ha oposició de tercers.
+      - |-
+        Quan s'estima parcialment la sol·licitud i se'n justifica el límit.
+      - |-
+        Quan s'estima la sol·licitud, però en un format diferent del demanat.
+      - |-
+        Quan s'inadmet la sol·licitud per manca de concreció.
+    correcta: A
+    explicacio: |-
+      El procediment simplificat s'aplica quan escau **estimar íntegrament** la sol·licitud i **no hi ha oposició de tercers**, o en sol·licituds idèntiques a altres ja estimades. No s'aplica si l'accés és parcial, restringit o en un format diferent. La comunicació exhaureix la via administrativa i ha d'indicar la possibilitat de reclamar davant la GAIP.
+    referencia: |-
+      Art. 34.8 Llei 19/2014
+    revisio: revisada
+
+  - id: G04-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mediació davant la GAIP
+    enunciat: |-
+      En el procediment de reclamació davant la GAIP, què passa si les altres parts accepten la mediació?
+    opcions:
+      - |-
+        L'Administració s'hi pot oposar si motiva la seva decisió.
+      - |-
+        La mediació requereix l'autorització prèvia de l'APDCAT.
+      - |-
+        El termini per resoldre la reclamació continua corrent.
+      - |-
+        L'Administració no s'hi pot oposar.
+    correcta: D
+    explicacio: |-
+      L'**Administració no es pot oposar a la mediació** si les altres parts l'accepten. La mediació **suspèn** el termini per resoldre. Si no hi ha acord en **un mes** des de l'acceptació, es passa al procediment ordinari.
+    referencia: |-
+      Art. 42 Llei 19/2014; Decret 111/2017
+    revisio: revisada

@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       El reintegrament té finalitat **restitutòria**: recuperar els fons percebuts que no s'han aplicat a la finalitat subvencionada. Si la conducta també constitueix una infracció tipificada i es compleixen els requisits legals, es pot imposar una sanció mitjançant el procediment corresponent (art. 37 i títol IV de la Llei 38/2003).
     revisio: pendent
+
+  - id: G25-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Principis del servei públic: igualtat
+    origen: |-
+      test2024: tema 25, pregunta 1
+    enunciat: |-
+      Un servei públic de transport aplica una tarifa social reduïda, prevista en el règim del servei, a les persones amb rendes baixes. Com s'ha de valorar d'acord amb els principis del servei públic?
+    opcions:
+      - |-
+        Vulnera el principi d'igualtat, que exigeix la mateixa tarifa per a tothom.
+      - |-
+        És compatible amb la igualtat, perquè es fonamenta en criteris objectius.
+      - |-
+        És una manifestació del principi de mutabilitat o adaptació del servei.
+      - |-
+        Només és admissible si l'Administració presta el servei de manera directa.
+    correcta: B
+    explicacio: |-
+      El principi d'**igualtat** exigeix que les persones que es troben en la mateixa situació accedeixin al servei en les mateixes condicions, però admet diferències de tracte fonamentades en **criteris objectius**, com una tarifa social prevista en el règim del servei. La mutabilitat es refereix a l'adaptació a noves necessitats i avenços tècnics, i el principi és el mateix tant en gestió directa com indirecta.
+    referencia: |-
+      Principis del servei públic
+    revisio: revisada
+
+  - id: G25-012
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Principis del servei públic: mutabilitat
+    origen: |-
+      test2024: tema 25, pregunta 2
+    enunciat: |-
+      De quin principi del servei públic és una manifestació la clàusula de progrés, que la Llei 9/2017 concreta en la concessió d'obres?
+    opcions:
+      - |-
+        Del principi de continuïtat.
+      - |-
+        Del principi d'igualtat d'accés.
+      - |-
+        Del principi de mutabilitat.
+      - |-
+        Del principi d'equilibri financer.
+    correcta: C
+    explicacio: |-
+      La **clàusula de progrés** obliga a adaptar la prestació als avenços tècnics i és una manifestació del principi de **mutabilitat o adaptació**. En la concessió d'obres, l'art. 259.4 de la LCSP la concreta en l'obligació de mantenir l'obra d'acord amb els avenços que resultin aplicables. La continuïtat es refereix a la regularitat de la prestació.
+    referencia: |-
+      Art. 259.4 Llei 9/2017
+    revisio: revisada
+
+  - id: G25-013
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Gestió directa local: requisits per triar la forma
+    origen: |-
+      test2024: tema 25, pregunta 3
+    enunciat: |-
+      Un ajuntament vol gestionar un servei mitjançant una societat mercantil local de capital íntegrament públic. Què ha d'acreditar, d'acord amb l'article 85 de la Llei 7/1985?
+    opcions:
+      - |-
+        Que aquesta forma és més sostenible i eficient que la gestió per la mateixa entitat o per un organisme autònom.
+      - |-
+        Que el servei no es pot adjudicar en concessió perquè cap empresa privada n'assumiria el risc operacional.
+      - |-
+        Que ha obtingut l'autorització prèvia del departament de la Generalitat competent en administració local.
+      - |-
+        Que el capital social de la societat supera el mínim que fixa la llei per a les societats de gestió de serveis.
+    correcta: A
+    explicacio: |-
+      La forma de gestió dels serveis locals s'escull segons criteris de **sostenibilitat i eficiència**. Per optar per una entitat pública empresarial local o per una societat mercantil local, cal acreditar en una **memòria** que la forma escollida és més sostenible i eficient que la gestió per la mateixa entitat o per un organisme autònom, amb l'informe de la intervenció local (art. 85.2 LRBRL).
+    referencia: |-
+      Art. 85.2 Llei 7/1985
+    revisio: revisada
+
+  - id: G25-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Concessió de serveis: equilibri econòmic i risc
+    origen: |-
+      test2024: tema 25, pregunta 4
+    enunciat: |-
+      En una concessió de serveis, la demanda real és un 30% inferior a la que preveien els estudis de viabilitat. Pot el concessionari reclamar el restabliment de l'equilibri econòmic del contracte?
+    opcions:
+      - |-
+        Sí, perquè qualsevol desviació de la demanda prevista dona dret a restablir-lo.
+      - |-
+        Sí, perquè la desviació supera el 20% de la demanda prevista en els estudis.
+      - |-
+        No, perquè en les concessions de serveis mai no es pot restablir l'equilibri.
+      - |-
+        No, perquè la disminució de la demanda forma part del risc operacional.
+    correcta: D
+    explicacio: |-
+      El restabliment de l'equilibri econòmic només procedeix en els supòsits legals (determinades modificacions, actuacions obligatòries de l'Administració o força major amb els efectes de l'art. 290). Una demanda inferior a la prevista, per si sola, no hi dona dret: forma part del **risc operacional** que el concessionari ha assumit i que distingeix la concessió del contracte de serveis.
+    referencia: |-
+      Arts. 15 i 290 Llei 9/2017
+    revisio: revisada
+
+  - id: G25-015
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Modalitats tradicionals de gestió indirecta: concert
+    origen: |-
+      test2024: tema 25, pregunta 5
+    enunciat: |-
+      Quina característica tenia el concert tradicional com a modalitat del contracte de gestió de serveis públics?
+    opcions:
+      - |-
+        Es formalitzava amb una entitat que ja prestava serveis anàlegs.
+      - |-
+        Comportava crear una societat amb capital públic i capital privat.
+      - |-
+        L'Administració i el gestor participaven en els resultats pactats.
+      - |-
+        El gestor explotava el servei a canvi de cobrar tarifes als usuaris.
+    correcta: A
+    explicacio: |-
+      El **concert** tradicional es formalitzava amb una persona o entitat que **ja prestava serveis anàlegs**, i era habitual en àmbits assistencials en què coexistien prestadors públics i privats. La participació en els resultats era pròpia de la gestió interessada, el capital mixt de la societat d'economia mixta i l'explotació amb tarifes de la concessió. Amb la LCSP, la qualificació depèn de qui assumeix el risc operacional.
+    referencia: |-
+      Gestió indirecta: modalitats tradicionals
+    revisio: revisada
+
+  - id: G25-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Durada de les concessions
+    origen: |-
+      test2024: tema 25, pregunta 6
+    enunciat: |-
+      Quina durada màxima, incloses les pròrrogues, pot tenir una concessió de serveis no sanitaris que consisteix només en l'explotació del servei, sense execució d'obres?
+    opcions:
+      - |-
+        40 anys.
+      - |-
+        25 anys.
+      - |-
+        10 anys.
+      - |-
+        20 anys.
+    correcta: B
+    explicacio: |-
+      L'art. 29.6 de la LCSP fixa, incloses les pròrrogues, **40 anys** per a les concessions d'obres i les de serveis que comprenen execució d'obres i explotació, **25 anys** per a les concessions de serveis no sanitaris consistents en l'explotació del servei, i **10 anys** per a les de serveis sanitaris no incloses en el primer supòsit.
+    referencia: |-
+      Art. 29.6 Llei 9/2017
+    revisio: revisada
+
+  - id: G25-017
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Obligacions del concessionari (art. 288)
+    origen: |-
+      test2024: tema 25, pregunta 7
+    enunciat: |-
+      Una concessió de serveis s'extingeix per compliment i el nou contracte encara no s'ha formalitzat. Què ha de fer el concessionari, d'acord amb l'article 288 de la Llei 9/2017?
+    opcions:
+      - |-
+        Cessar-ne la prestació a la data de venciment i revertir les instal·lacions.
+      - |-
+        Continuar-lo només si l'Administració li aprova una nova tarifa més alta.
+      - |-
+        Continuar prestant el servei fins que es formalitzi el nou contracte.
+      - |-
+        Continuar-lo, però sense quedar subjecte als poders de policia del servei.
+    correcta: C
+    explicacio: |-
+      Entre les obligacions de l'art. 288 hi ha la de prestar el servei amb **continuïtat** i, quan el contracte s'extingeix per compliment, **continuar prestant-lo fins que es formalitzi el nou contracte** (art. 288.a). L'Administració conserva en tot moment els poders de policia necessaris per assegurar la bona marxa del servei.
+    referencia: |-
+      Art. 288 Llei 9/2017
+    revisio: revisada
+
+  - id: G25-018
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Foment, prestació i limitació
+    origen: |-
+      test2024: tema 25, pregunta 8
+    enunciat: |-
+      Un ajuntament encarrega a una empresa, a canvi d'un preu, l'organització d'un programa cultural que ha dissenyat el mateix ajuntament. Quin tipus d'activitat administrativa és?
+    opcions:
+      - |-
+        Foment econòmic, perquè finança una activitat cultural d'interès general.
+      - |-
+        Una subvenció, perquè l'import es vincula a una finalitat d'interès social.
+      - |-
+        Limitació, perquè l'ajuntament fixa les condicions en què s'ha de prestar.
+      - |-
+        Una prestació contractual: l'ajuntament obté una prestació a canvi del preu.
+    correcta: D
+    explicacio: |-
+      En el **foment**, l'Administració estimula una activitat pròpia de la persona destinatària (per exemple, subvenciona el projecte cultural d'una associació). Si encomana a una empresa un programa que ha dissenyat ella mateixa, a canvi d'un preu, obté una prestació: és una **prestació contractual**. La subvenció exigeix absència de contraprestació directa, i la limitació condiciona l'activitat dels particulars.
+    referencia: |-
+      Activitat de foment: concepte
+    revisio: revisada
+
+  - id: G25-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Subvenció i figures afins: transferència
+    origen: |-
+      test2024: tema 25, pregunta 9
+    enunciat: |-
+      Com es qualifica una aportació dinerària de la Generalitat destinada a finançar globalment l'activitat d'un ens del seu sector públic, sense vinculació a cap projecte concret?
+    opcions:
+      - |-
+        Com una subvenció nominativa de concessió directa.
+      - |-
+        Com una transferència, no com una subvenció.
+      - |-
+        Com un encàrrec a un mitjà propi personificat.
+      - |-
+        Com un ajut en espècie de la DA 5a de la LGS.
+    correcta: B
+    explicacio: |-
+      La subvenció exigeix vinculació a una finalitat concreta (un projecte, una activitat o una conducta). Una aportació destinada al **finançament global** d'un ens pot tenir naturalesa de **transferència** en els termes de l'art. 87 del TRLFPC. L'encàrrec a mitjà propi és una figura contractual, i la DA 5a de la Llei 38/2003 es refereix a béns, drets o serveis adquirits per lliurar-los a tercers.
+    referencia: |-
+      Art. 2 Llei 38/2003; art. 87 TRLFPC
+    revisio: revisada
+
+  - id: G25-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Competències de la Generalitat en subvencions (art. 114 EAC)
+    origen: |-
+      test2024: tema 25, pregunta 10
+    enunciat: |-
+      En les subvencions estatals territorialitzables sobre matèries de competència compartida, què correspon a la Generalitat d'acord amb l'article 114 de l'Estatut?
+    opcions:
+      - |-
+        Precisar normativament els objectius, completar les condicions d'atorgament i gestionar-les.
+      - |-
+        Només gestionar-les, cosa que inclou la tramitació i la concessió de les subvencions.
+      - |-
+        Especificar-ne els objectius i regular íntegrament totes les condicions d'atorgament.
+      - |-
+        Participar en la determinació del caràcter no territorialitzable i en la seva gestió.
+    correcta: A
+    explicacio: |-
+      L'art. 114 EAC distingeix segons la competència: en matèries **compartides**, la Generalitat pot **precisar normativament els objectius**, **completar** la regulació de les condicions d'atorgament i **gestionar** les subvencions. En les exclusives pot especificar els objectius i regular les condicions; en les executives li correspon la gestió (tramitació i concessió); en les no territorialitzables participa en la determinació d'aquest caràcter.
+    referencia: |-
+      Art. 114 EAC
+    revisio: revisada
+
+  - id: G25-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Gestió indirecta
+    enunciat: |-
+      En la gestió indirecta d'un servei públic, qui en conserva la titularitat?
+    opcions:
+      - |-
+        L'Administració, amb les facultats de regulació, supervisió i control que li corresponen.
+      - |-
+        El gestor privat, mentre duri el contracte, amb l'obligació de prestar el servei amb continuïtat.
+      - |-
+        El gestor i l'Administració conjuntament, en proporció a les inversions que hagi fet cadascun.
+      - |-
+        Les persones usuàries del servei, representades per l'Administració en la relació amb el gestor.
+    correcta: A
+    explicacio: |-
+      La **titularitat** i la **gestió** del servei són qüestions diferents. En la **gestió indirecta** la prestació s'encomana a un tercer, però l'Administració **conserva la titularitat** del servei i les facultats de regulació, supervisió i control que li corresponen, inclosos els poders de policia necessaris per assegurar-ne la bona marxa.
+    referencia: |-
+      Temari, tema 25: gestió directa i gestió indirecta
+    revisio: revisada
+
+  - id: G25-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Activitat de foment
+    enunciat: |-
+      En què consisteix l'activitat administrativa de foment?
+    opcions:
+      - |-
+        En la prestació directa d'un servei a la ciutadania per part de l'Administració o d'un gestor.
+      - |-
+        En l'estímul de conductes o activitats dels particulars que contribueixen a l'interès general.
+      - |-
+        En la limitació de l'activitat dels particulars mitjançant autoritzacions, ordres o inspeccions.
+      - |-
+        En l'adquisició d'obres, béns i serveis a canvi d'un preu per complir les finalitats públiques.
+    correcta: B
+    explicacio: |-
+      L'**activitat de foment** consisteix a **incentivar** conductes o activitats de la persona o entitat destinatària que contribueixen a una finalitat d'interès general. En l'activitat de **prestació**, l'Administració assumeix la responsabilitat de proporcionar un servei; en la de **limitació**, condiciona l'activitat dels particulars (autoritzacions, ordres, inspecció), i l'adquisició de prestacions a canvi d'un preu és contractació.
+    referencia: |-
+      Temari, tema 25: activitat administrativa de promoció
+    revisio: revisada
+
+  - id: G25-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte de subvenció
+    enunciat: |-
+      Quin requisit de la subvenció (art. 2 Llei 38/2003) implica que la persona beneficiària no lliura cap bé ni presta cap servei a l'Administració a canvi de l'import rebut?
+    opcions:
+      - |-
+        La vinculació a una finalitat concreta.
+      - |-
+        La finalitat pública de la mesura.
+      - |-
+        L'absència de contraprestació directa.
+      - |-
+        La disposició dinerària a favor del beneficiari.
+    correcta: C
+    explicacio: |-
+      L'art. 2 de la Llei 38/2003 exigeix tres requisits: **absència de contraprestació directa** (la persona beneficiària no lliura un bé ni presta un servei com a contrapartida), **vinculació a una finalitat concreta** (complir un objectiu, executar un projecte, adoptar una conducta…) i **finalitat pública** (fomentar una activitat d'utilitat pública o interès social). Si hi ha contraprestació directa, la relació és contractual.
+    referencia: |-
+      Art. 2 Llei 38/2003
+    revisio: revisada
+
+  - id: G25-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Procediments d'atorgament
+    enunciat: |-
+      Quin és el procediment preferent per concedir subvencions?
+    opcions:
+      - |-
+        La concessió directa.
+      - |-
+        La concurrència no competitiva simple.
+      - |-
+        La concessió successiva per ordre d'entrada.
+      - |-
+        La concurrència competitiva.
+    correcta: D
+    explicacio: |-
+      La **concurrència competitiva** és el procediment preferent: es comparen les sol·licituds d'acord amb criteris prèviament publicats, s'estableix una prelació i s'adjudiquen els imports dins del crèdit disponible. Les modalitats de concurrència no competitiva s'han de preveure a les bases, i la concessió directa només és possible en els supòsits legals.
+    referencia: |-
+      Art. 22 Llei 38/2003
+    revisio: revisada
+
+  - id: G25-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Planificació de les subvencions
+    enunciat: |-
+      Quin instrument programa els objectius, els efectes previstos, el termini, els costos i les fonts de finançament de les subvencions?
+    opcions:
+      - |-
+        El pla estratègic de subvencions.
+      - |-
+        Les bases reguladores.
+      - |-
+        La convocatòria de la línia.
+      - |-
+        El pressupost de l'òrgan concedent.
+    correcta: A
+    explicacio: |-
+      El **pla estratègic de subvencions** programa els objectius, els efectes previstos, el termini, els costos i les fonts de finançament. A la Generalitat, cada departament aprova el seu pla, que inclou les línies dels ens del sector públic que té adscrits. La previsió d'una línia al pla no implica, per si sola, cap concessió.
+    referencia: |-
+      Art. 8 Llei 38/2003
+    revisio: revisada
+
+  - id: G25-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Bases i convocatòria
+    enunciat: |-
+      Quin instrument obre una línia concreta de subvencions, hi assigna el crèdit i fixa el termini de sol·licitud?
+    opcions:
+      - |-
+        Les bases reguladores.
+      - |-
+        La convocatòria.
+      - |-
+        El pla estratègic de subvencions.
+      - |-
+        La resolució de concessió.
+    correcta: B
+    explicacio: |-
+      La **convocatòria** obre una línia concreta, hi assigna crèdit i fixa el termini de sol·licitud. Les **bases reguladores** n'estableixen l'objecte, les persones beneficiàries, els requisits, els criteris de concessió, la quantia, les obligacions i el règim de justificació i pagament, i la **resolució de concessió** determina les persones beneficiàries i els imports atorgats.
+    referencia: |-
+      Temari, tema 25: pla estratègic, bases reguladores i convocatòria
+    revisio: revisada
+
+  - id: G25-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Acabament de la concessió
+    enunciat: |-
+      Què succeeix quan s'acaba una concessió de serveis, d'acord amb l'art. 291 de la Llei 9/2017?
+    opcions:
+      - |-
+        Les obres i instal·lacions passen a ser propietat del concessionari, que les pot vendre.
+      - |-
+        El servei públic se suprimeix fins que l'Administració aprovi un nou règim jurídic.
+      - |-
+        Es produeix la reversió: el concessionari lliura les obres i instal·lacions en bon estat.
+      - |-
+        El concessionari té dret a una pròrroga automàtica si ha amortitzat les inversions.
+    correcta: C
+    explicacio: |-
+      En acabar la concessió de serveis té lloc la **reversió** en els termes del contracte: el concessionari ha de lliurar les obres i instal·lacions a què estigui obligat en un estat de conservació i funcionament adequat (art. 291 LCSP). La titularitat del servei sempre ha estat de l'Administració, i les concessions no es prorroguen automàticament.
+    referencia: |-
+      Art. 291 Llei 9/2017
+    revisio: revisada
+
+  - id: G25-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concessió directa
+    enunciat: |-
+      Quin d'aquests és un supòsit de concessió directa de subvencions?
+    opcions:
+      - |-
+        Les subvencions de quantia inferior a 3.000 euros per persona beneficiària.
+      - |-
+        Les subvencions finançades amb fons europeus sense cofinançament propi.
+      - |-
+        Les subvencions adreçades a entitats sense ànim de lucre d'utilitat pública.
+      - |-
+        Les subvencions imposades a l'Administració per una norma amb rang de llei.
+    correcta: D
+    explicacio: |-
+      Són supòsits de **concessió directa** les subvencions **nominatives** previstes al pressupost, les **imposades per una norma amb rang de llei** i els casos excepcionals en què es justifica la impossibilitat de promoure la concurrència pública (art. 22.2 Llei 38/2003 i arts. 90 i 94 TRLFPC). La quantia, l'origen dels fons o la naturalesa de la persona beneficiària no habiliten, per si sols, la concessió directa.
+    referencia: |-
+      Art. 22.2 Llei 38/2003
+    revisio: revisada
+
+  - id: G25-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Concurrència no competitiva
+    enunciat: |-
+      En la concurrència no competitiva simple de l'art. 94.1 TRLFPC, quin és el criteri de prelació de les sol·licituds?
+    opcions:
+      - |-
+        La data de presentació, que n'és l'únic criteri de prelació.
+      - |-
+        La puntuació obtinguda segons els criteris de les bases.
+      - |-
+        El moment en què cada expedient queda complet.
+      - |-
+        Un sorteig públic entre les sol·licituds vàlides presentades.
+    correcta: A
+    explicacio: |-
+      En la **concurrència no competitiva simple**, la **data de presentació** és l'únic criteri de prelació: l'òrgan instructor formula una **proposta única** per a les sol·licituds vàlides que compleixen els requisits, fins a esgotar el crèdit, i si en acabar el termini n'hi ha prou per a totes no cal establir cap prelació. Resoldre segons el moment en què cada expedient està complet és propi de la **concessió successiva**, i la comparació per puntuació, de la concurrència competitiva.
+    referencia: |-
+      Art. 94.1 Decret legislatiu 3/2002 (redacció de la Llei 11/2026)
+    revisio: revisada
+
+  - id: G25-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Reintegrament
+    enunciat: |-
+      Quin és el termini general de prescripció del dret de l'Administració a reconèixer o liquidar el reintegrament d'una subvenció?
+    opcions:
+      - |-
+        Cinc anys.
+      - |-
+        Quatre anys.
+      - |-
+        Deu anys.
+      - |-
+        Dos anys.
+    correcta: B
+    explicacio: |-
+      El termini general de **prescripció** del dret a reconèixer o liquidar el reintegrament és de **quatre anys** (art. 39 Llei 38/2003). No s'ha de confondre amb el termini per **tramitar l'expedient** de revocació a la Generalitat (art. 100 TRLFPC), que és un termini de procediment.
+    referencia: |-
+      Art. 39 Llei 38/2003
+    revisio: revisada
+
+  - id: G25-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Excés de finançament
+    enunciat: |-
+      Una activitat subvencionada costa 25.000 euros i rep dues subvencions compatibles per a la mateixa finalitat, de 15.000 i de 13.000 euros. Què cal fer?
+    opcions:
+      - |-
+        Res, perquè les bases de totes dues línies permeten la compatibilitat dels ajuts.
+      - |-
+        Reintegrar íntegrament la segona subvenció, que és la que ha generat l'excés.
+      - |-
+        Regularitzar l'excés de 3.000 euros, perquè el finançament no pot superar el cost.
+      - |-
+        Reintegrar 2.000 euros, que és la diferència entre totes dues subvencions.
+    correcta: C
+    explicacio: |-
+      La suma dels recursos que financen l'activitat **no pot superar-ne el cost**, encara que les bases permetin la compatibilitat amb altres subvencions. Aquí 15.000 + 13.000 = 28.000 euros, per a un cost de 25.000 euros: cal regularitzar l'**excés de 3.000 euros**. L'excés de finançament és una causa de reintegrament, però només per l'import que supera el cost, no per tota la segona subvenció.
+    referencia: |-
+      Art. 19.3 Llei 38/2003
+    revisio: revisada
+
+  - id: G25-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Entitats col·laboradores
+    enunciat: |-
+      Quina afirmació sobre les entitats col·laboradores en la gestió de subvencions és correcta?
+    opcions:
+      - |-
+        Són les persones beneficiàries que executen l'activitat subvencionada en col·laboració amb altres.
+      - |-
+        Integren en el seu patrimoni els fons que reben, que després distribueixen lliurement.
+      - |-
+        Concedeixen les subvencions en nom propi, amb càrrec als fons que els transfereix l'Administració.
+      - |-
+        Lliuren els fons o col·laboren en la gestió en nom i per compte de l'òrgan concedent.
+    correcta: D
+    explicacio: |-
+      Les **entitats col·laboradores** poden lliurar els fons a les persones beneficiàries o col·laborar en la gestió i la comprovació **en nom i per compte de l'òrgan concedent**. Els fons que gestionen amb aquesta finalitat **no s'integren en el seu patrimoni**, i no concedeixen les subvencions en nom propi.
+    referencia: |-
+      Art. 12 Llei 38/2003
+    revisio: revisada
+
+  - id: G25-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Justificació i pagament
+    enunciat: |-
+      A la Generalitat, quan es produeixen, com a regla general, el reconeixement de l'obligació i el pagament d'una subvenció?
+    opcions:
+      - |-
+        Després que l'òrgan concedent comprovi la justificació i el compliment de la finalitat.
+      - |-
+        En el moment de la resolució de concessió, i la justificació es comprova després.
+      - |-
+        Quan la Intervenció General n'emet l'informe de control financer favorable.
+      - |-
+        En el moment de la convocatòria, per l'import total del crèdit assignat a la línia.
+    correcta: A
+    explicacio: |-
+      Com a regla general, el reconeixement de l'obligació i el pagament es produeixen **després** que l'òrgan concedent comprovi la **justificació** i el compliment de la finalitat i les condicions (art. 98 TRLFPC). La normativa i les bases poden preveure **pagaments a compte o bestretes** i, si escau, exigir garanties.
+    referencia: |-
+      Art. 98 Decret legislatiu 3/2002
+    revisio: revisada
+
+  - id: G25-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Justificació i pagament
+    enunciat: |-
+      Quina d'aquestes és una modalitat de justificació de subvencions que poden preveure les bases?
+    opcions:
+      - |-
+        L'acta de recepció de conformitat signada pel responsable del contracte.
+      - |-
+        La justificació per mòduls.
+      - |-
+        La memòria de sol·licitud presentada abans de la concessió.
+      - |-
+        La comunicació d'altres ajuts obtinguts per a la mateixa finalitat.
+    correcta: B
+    explicacio: |-
+      Segons les bases, la justificació es pot fer mitjançant **compte justificatiu**, **mòduls** o **estats comptables**, i ha d'acreditar que s'ha complert l'objecte i que els fons s'han aplicat correctament. L'acta de recepció és pròpia dels contractes; la memòria de sol·licitud és prèvia a la concessió, i la comunicació d'altres ajuts és una obligació de la persona beneficiària, no una forma de justificació.
+    referencia: |-
+      Art. 30 Llei 38/2003
+    revisio: revisada
+
+  - id: G25-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Règim de la concessió de serveis
+    enunciat: |-
+      Quins serveis queden exclosos de la gestió indirecta mitjançant una concessió de serveis, d'acord amb l'art. 284 de la Llei 9/2017?
+    opcions:
+      - |-
+        Els serveis de caràcter social, sanitari o educatiu adreçats a persones.
+      - |-
+        Els serveis que requereixen inversions superiors al valor estimat del contracte.
+      - |-
+        Els que impliquen l'exercici de l'autoritat inherent als poders públics.
+      - |-
+        Els serveis de titularitat local que no consten a l'inventari municipal.
+    correcta: C
+    explicacio: |-
+      Els serveis que impliquen l'**exercici de l'autoritat inherent als poders públics** queden exclosos de la gestió contractual indirecta (art. 284 LCSP). Els serveis socials o sanitaris sí que es poden gestionar en concessió, amb límits de durada específics en el cas dels sanitaris.
+    referencia: |-
+      Art. 284 Llei 9/2017
+    revisio: revisada
+
+  - id: G25-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Subvenció i figures afins
+    enunciat: |-
+      Quina relació hi ha entre els conceptes d'ajut públic i de subvenció?
+    opcions:
+      - |-
+        Són sinònims: tot ajut públic és una subvenció i s'hi aplica la Llei 38/2003.
+      - |-
+        La subvenció és més àmplia, perquè inclou també els beneficis fiscals i les garanties.
+      - |-
+        Són excloents: l'ajut públic sempre és en espècie i la subvenció, sempre dinerària.
+      - |-
+        L'ajut públic és més ampli: pot ser un préstec avantatjós, una garantia o un benefici fiscal.
+    correcta: D
+    explicacio: |-
+      L'**ajut públic** és una categoria més àmplia que la subvenció: pot adoptar la forma de **préstec avantatjós**, **garantia**, **benefici fiscal** o **ajut en espècie**, segons el règim aplicable. La subvenció és una disposició dinerària que compleix els requisits de l'art. 2 de la Llei 38/2003. Les mesures que es destinen a empreses també s'han d'examinar d'acord amb la normativa europea d'ajuts d'estat.
+    referencia: |-
+      Temari, tema 25: subvenció, transferència, contracte i ajut
+    revisio: revisada
+
+  - id: G25-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Durada de la concessió
+    enunciat: |-
+      Si la durada d'una concessió de serveis supera els cinc anys, a què s'ha de vincular?
+    opcions:
+      - |-
+        Al temps raonable per recuperar les inversions i obtenir un rendiment del capital.
+      - |-
+        A la durada del mandat de l'òrgan de govern que n'ha aprovat l'adjudicació.
+      - |-
+        Al període de vigència del pla estratègic del departament que la promou.
+      - |-
+        Al termini de garantia de les obres i instal·lacions afectes al servei públic.
+    correcta: A
+    explicacio: |-
+      La durada de la concessió es fixa atenent les obres i els serveis objecte del contracte. Si supera **cinc anys**, s'ha de vincular al **temps raonable per recuperar les inversions** i obtenir un rendiment del capital invertit, sempre dins dels límits màxims de l'art. 29.6 de la Llei 9/2017.
+    referencia: |-
+      Art. 29.6 Llei 9/2017
+    revisio: revisada
+
+  - id: G25-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Competències de la Generalitat (art. 114 EAC)
+    enunciat: |-
+      En les subvencions estatals territorialitzables sobre matèries de competència exclusiva de la Generalitat, què li correspon segons l'art. 114 de l'Estatut?
+    opcions:
+      - |-
+        Precisar normativament els objectius i completar la regulació de les condicions d'atorgament.
+      - |-
+        Especificar els objectius, regular les condicions d'atorgament i gestionar-les.
+      - |-
+        Només la gestió, incloses la tramitació i la concessió, segons la normativa estatal.
+      - |-
+        Participar en la gestió i tramitació en els termes que fixi l'Estat.
+    correcta: B
+    explicacio: |-
+      L'art. 114 EAC gradua les facultats segons el tipus de competència. En matèries de **competència exclusiva**, la Generalitat pot **especificar els objectius**, **regular les condicions d'atorgament** i **gestionar** les subvencions territorialitzables. En les de competència **compartida**, pot precisar normativament els objectius, completar la regulació de les condicions i gestionar-les; en les de competència **executiva**, li correspon la gestió, incloses la tramitació i la concessió, i en les **no territorialitzables** participa en la gestió en els termes que fixi l'Estat.
+    referencia: |-
+      Art. 114 Estatut d'autonomia de Catalunya
+    revisio: revisada
+
+  - id: G25-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Revocació
+    enunciat: |-
+      A la Generalitat, quin termini hi ha per concloure l'expedient de revocació d'una subvenció (art. 100 TRLFPC)?
+    opcions:
+      - |-
+        Sis mesos des de la resolució d'inici, prorrogables tres mesos més.
+      - |-
+        Dotze mesos des de la resolució d'inici, sense possibilitat de pròrroga.
+      - |-
+        Dotze mesos des de la resolució d'inici, prorrogables fins a sis mesos més.
+      - |-
+        Sis mesos des de la notificació de l'incompliment, sense possibilitat de pròrroga.
+    correcta: C
+    explicacio: |-
+      L'art. 100 TRLFPC fixa un termini de **dotze mesos** des de la resolució d'inici per concloure l'expedient de revocació, **prorrogable motivadament fins a sis mesos més** en els termes del precepte. És un termini de tramitació de l'expedient, diferent del termini de prescripció del dret a reconèixer o liquidar el reintegrament.
+    referencia: |-
+      Art. 100 Decret legislatiu 3/2002
+    revisio: revisada
+
+  - id: G25-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Concurrència no competitiva
+    enunciat: |-
+      Quina condició estableix l'art. 94.1 TRLFPC per a la concurrència no competitiva amb concessió successiva?
+    opcions:
+      - |-
+        Que la línia tingui un import total inferior al que fixin les bases generals del departament.
+      - |-
+        Que les sol·licituds es comparin entre elles i es prioritzin segons els criteris de valoració.
+      - |-
+        Que totes les sol·licituds es resolguin en una proposta única quan acabi el termini.
+      - |-
+        Que sigui excepcional i justificada, i que les bases adverteixin que els fons són limitats.
+    correcta: D
+    explicacio: |-
+      La **concessió successiva** és **excepcional** i s'ha de **justificar**. Les sol·licituds es resolen a mesura que els expedients estan complets, fins a esgotar el crèdit; per això les bases han d'indicar que els **fons són limitats** i establir les conseqüències de l'esgotament, que s'ha de fer públic al **DOGC**. La proposta única al final del termini és pròpia de la modalitat simple, i la comparació per criteris, de la concurrència competitiva.
+    referencia: |-
+      Art. 94.1 Decret legislatiu 3/2002 (redacció de la Llei 11/2026)
+    revisio: revisada
+
+  - id: G25-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Subvencions nominatives
+    enunciat: |-
+      Quina afirmació sobre les subvencions nominatives és correcta?
+    opcions:
+      - |-
+        El pressupost n'identifica la beneficiària, però cal formalitzar la concessió i justificar-la.
+      - |-
+        No s'han de justificar, perquè la llei de pressupostos ja n'acredita la finalitat pública.
+      - |-
+        S'atorguen per concurrència competitiva entre les entitats que figuren al pressupost.
+      - |-
+        Són les que imposa una norma amb rang de llei diferent de la llei de pressupostos.
+    correcta: A
+    explicacio: |-
+      En una **subvenció nominativa**, la previsió pressupostària identifica la persona beneficiària i dona cobertura al crèdit. La concessió és directa, però s'ha de **formalitzar** amb l'instrument que correspongui (habitualment una resolució o un conveni) i manté les **obligacions de justificació i control**.
+    referencia: |-
+      Art. 22.2.a Llei 38/2003
+    revisio: revisada
+
+  - id: G25-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ajuts en espècie
+    enunciat: |-
+      Quin règim s'aplica als ajuts consistents en béns, drets o serveis que l'Administració adquireix amb la finalitat exclusiva de lliurar-los a tercers?
+    opcions:
+      - |-
+        El de la contractació pública, perquè l'Administració adquireix els béns a canvi d'un preu.
+      - |-
+        El règim subvencional, en els termes reglamentaris, segons la DA 5a de la Llei 38/2003.
+      - |-
+        El de les transferències de l'art. 87 TRLFPC, perquè no hi ha disposició dinerària.
+      - |-
+        Cap règim específic, perquè els lliuraments en espècie són actes de pura liberalitat.
+    correcta: B
+    explicacio: |-
+      La **disposició addicional cinquena** de la Llei 38/2003 preveu l'aplicació del **règim subvencional**, en els termes reglamentaris, als ajuts en espècie consistents en béns, drets o serveis adquirits amb la finalitat exclusiva de lliurar-los a tercers. L'adquisició dels béns se sotmet a la normativa de contractes, però el lliurament a les persones beneficiàries segueix el règim de les subvencions.
+    referencia: |-
+      DA 5a Llei 38/2003
+    revisio: revisada
+
+  - id: G25-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Gestió directa dels serveis locals
+    enunciat: |-
+      Segons el ROAS (Decret 179/1995), quines modalitats inclou la gestió d'un servei local per la mateixa entitat local?
+    opcions:
+      - |-
+        La gestió per un organisme autònom local i per una entitat pública empresarial local.
+      - |-
+        La concessió del servei i la gestió interessada amb participació en els resultats.
+      - |-
+        La prestació amb l'organització ordinària i amb una organització especial desconcentrada.
+      - |-
+        La societat de capital íntegrament públic i la societat d'economia mixta amb majoria pública.
+    correcta: C
+    explicacio: |-
+      El **ROAS** (Decret 179/1995) distingeix, dins de la gestió per la mateixa entitat, la prestació mitjançant l'**organització ordinària** i la prestació amb una **organització especial desconcentrada**. L'organisme autònom, l'entitat pública empresarial i la societat de capital íntegrament públic són altres formes de gestió directa (art. 85.2.A Llei 7/1985), mentre que la concessió i la gestió interessada eren modalitats de gestió indirecta.
+    referencia: |-
+      Decret 179/1995 (ROAS) i art. 85.2.A Llei 7/1985
+    revisio: revisada
+
+  - id: G25-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Societat d'economia mixta
+    enunciat: |-
+      Un ajuntament vol adjudicar la concessió d'un servei a una societat d'economia mixta, amb capital públic i privat. Quina afirmació és correcta?
+    opcions:
+      - |-
+        És una forma de gestió directa, perquè l'Administració participa en el capital de la societat.
+      - |-
+        Se li pot encomanar directament com a mitjà propi, sense cap procediment de licitació.
+      - |-
+        Només és possible si el capital públic és majoritari, i llavors no cal licitar.
+      - |-
+        Es pot fer en els termes i amb els requisits de la disposició addicional 22a de la Llei 9/2017.
+    correcta: D
+    explicacio: |-
+      La **societat d'economia mixta** combina capital públic i privat. La participació pública parcial no la converteix en la societat mercantil de capital **íntegrament** públic prevista com a forma de gestió directa a l'art. 85.2.A de la Llei 7/1985. L'adjudicació d'una concessió a una societat mixta es pot produir en els termes i amb els requisits de la **disposició addicional vint-i-dosena** de la Llei 9/2017.
+    referencia: |-
+      DA 22a Llei 9/2017
+    revisio: revisada
+
+  - id: G25-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Provisió de serveis socials
+    enunciat: |-
+      En la provisió de serveis de la Xarxa de Serveis Socials d'Atenció Pública (Decret 69/2020), què és la gestió delegada?
+    opcions:
+      - |-
+        Una forma no contractual per la qual una entitat privada acreditada gestiona serveis de titularitat pública.
+      - |-
+        Una forma no contractual que integra a la xarxa serveis de titularitat privada gestionats per entitats acreditades.
+      - |-
+        Una modalitat de concessió de serveis amb transferència del risc operacional a l'entitat gestora.
+      - |-
+        L'encàrrec d'un servei social a un mitjà propi personificat de l'Administració de la Generalitat.
+    correcta: A
+    explicacio: |-
+      El Decret 69/2020 regula formes de provisió **no contractuals**. La **gestió delegada** permet que una entitat privada acreditada gestioni serveis de **titularitat pública**. El **concert social**, en canvi, integra a la xarxa serveis de **titularitat privada** gestionats per entitats acreditades. Totes dues figures es regeixen per la normativa sectorial, no per la de contractes.
+    referencia: |-
+      Decret 69/2020
+    revisio: revisada
+
+  - id: G25-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Règim de la concessió de serveis
+    enunciat: |-
+      Què cal fer abans de contractar la concessió d'un servei públic, d'acord amb la Llei 9/2017?
+    opcions:
+      - |-
+        Obtenir l'informe favorable del Tribunal Català de Contractes sobre la viabilitat de la concessió.
+      - |-
+        Establir-ne el règim jurídic, que el declari servei propi de l'Administració i en reguli les prestacions.
+      - |-
+        Constituir una societat de capital íntegrament públic que actuï com a titular del servei concedit.
+      - |-
+        Aprovar una ordenança fiscal que fixi les tarifes que pagaran les persones usuàries del servei.
+    correcta: B
+    explicacio: |-
+      Abans de contractar la concessió d'un servei públic cal establir-ne el **règim jurídic**, que ha de declarar que l'Administració assumeix el servei com a **propi**, determinar les prestacions a favor de les persones usuàries i regular-ne els aspectes jurídics, econòmics i administratius (art. 284.2 LCSP). L'Administració conserva la titularitat i els poders de policia necessaris per assegurar la bona marxa del servei.
+    referencia: |-
+      Art. 284.2 Llei 9/2017
+    revisio: revisada
+
+  - id: G25-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Control de les subvencions
+    enunciat: |-
+      A la Generalitat, quin òrgan exerceix el control financer de les subvencions, a més de la comprovació que fa l'òrgan concedent?
+    opcions:
+      - |-
+        La Sindicatura de Comptes, de manera exclusiva.
+      - |-
+        L'Oficina Antifrau de Catalunya.
+      - |-
+        La Intervenció General, en el seu àmbit.
+      - |-
+        La Comissió Jurídica Assessora.
+    correcta: C
+    explicacio: |-
+      L'**òrgan concedent** comprova el compliment de les condicions i la justificació, i la **Intervenció General** exerceix el **control financer** en l'àmbit que li correspon. La Sindicatura de Comptes fa el control extern, però no de manera exclusiva ni en substitució del control intern; l'Oficina Antifrau i la Comissió Jurídica Assessora tenen altres funcions.
+    referencia: |-
+      Temari, tema 25: comprovació, control financer i publicitat
+    revisio: revisada
+
+  - id: G25-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Publicitat de les subvencions
+    enunciat: |-
+      A més de la Base de dades nacional de subvencions, quin registre articula la publicitat de les subvencions i els ajuts a Catalunya?
+    opcions:
+      - |-
+        El Registre públic de contractes de la Generalitat (RPC).
+      - |-
+        El Registre electrònic d'empreses licitadores (RELIC).
+      - |-
+        El Registre de grups d'interès de l'Administració de la Generalitat.
+      - |-
+        El Registre de subvencions i ajuts de Catalunya (RAISC).
+    correcta: D
+    explicacio: |-
+      La publicitat subvencional s'articula, entre altres instruments, mitjançant la **Base de dades nacional de subvencions (BDNS)** i el **Registre de subvencions i ajuts de Catalunya (RAISC)**. El RPC recull dades dels contractes adjudicats, el RELIC dades de les empreses licitadores i el Registre de grups d'interès, les persones i organitzacions que fan activitats d'influència.
+    referencia: |-
+      Temari, tema 25: comprovació, control financer i publicitat
+    revisio: revisada
+
+  - id: G25-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Revocació i reintegrament
+    enunciat: |-
+      Quina d'aquestes situacions és una causa de revocació i, si escau, de reintegrament d'una subvenció?
+    opcions:
+      - |-
+        L'obstrucció de la persona beneficiària a les actuacions de comprovació i control.
+      - |-
+        El cobrament d'una bestreta que preveien expressament les bases reguladores.
+      - |-
+        La comunicació a l'òrgan concedent d'altres ajuts compatibles per a la mateixa finalitat.
+      - |-
+        La subcontractació d'una part de l'activitat, quan les bases l'autoritzen.
+    correcta: A
+    explicacio: |-
+      Entre les causes habituals de revocació hi ha l'obtenció de l'ajut falsejant les condicions, l'incompliment de la finalitat, la manca de justificació, l'**obstrucció a les comprovacions** i l'excés de finançament sobre el cost de l'activitat. Cobrar una bestreta prevista, comunicar altres ajuts o subcontractar dins del que autoritzen les bases són conductes conformes amb el règim de la subvenció.
+    referencia: |-
+      Art. 37 Llei 38/2003
+    revisio: revisada
+
+  - id: G25-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Revocació i reintegrament
+    enunciat: |-
+      Una subvenció es revoca per incompliment abans que la persona beneficiària n'hagi cobrat cap import. Quina conseqüència té la revocació?
+    opcions:
+      - |-
+        Cal reintegrar l'import total concedit, més els interessos de demora corresponents.
+      - |-
+        Es perd el dret a percebre-la, sense reintegrament perquè no s'ha cobrat res.
+      - |-
+        Cal tramitar un procediment sancionador, perquè la revocació és una sanció.
+      - |-
+        No té efectes fins que l'òrgan concedent no faci el pagament de la subvenció.
+    correcta: B
+    explicacio: |-
+      La **revocació** per incompliment afecta el **dret a percebre o a conservar** la subvenció. Només si els fons ja s'han cobrat dona lloc al **reintegrament** total o parcial, amb els interessos que corresponguin. La revocació no és una sanció: la sanció té finalitat punitiva i requereix una infracció tipificada i el procediment corresponent.
+    referencia: |-
+      Temari, tema 25: revocació, reintegrament i sancions
+    revisio: revisada

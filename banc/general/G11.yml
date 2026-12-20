@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       Art. 331-2 Codi civil de Catalunya
     revisio: revisada
+
+  - id: G11-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Organismes autònoms
+    enunciat: |-
+      Quina naturalesa jurídica té l'Institut d'Estadística de Catalunya (Idescat)?
+    opcions:
+      - |-
+        Organisme autònom de caràcter administratiu.
+      - |-
+        Entitat de dret públic sotmesa al dret privat.
+      - |-
+        Societat mercantil amb participació majoritària.
+      - |-
+        Consorci adscrit a la Generalitat de Catalunya.
+    correcta: A
+    explicacio: |-
+      L'**Idescat**, com l'EAPC i el Servei Català de Trànsit, és un **organisme autònom de caràcter administratiu**: entitat de dret públic amb personalitat pròpia, sotmesa principalment al dret administratiu i adscrita a un departament.
+    referencia: |-
+      Temari, tema 11 (organismes autònoms)
+    revisio: revisada
+
+  - id: G11-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Característiques del sector públic instrumental
+    enunciat: |-
+      Quin principi fa que les entitats instrumentals es creïn per desenvolupar funcions determinades, a diferència de les administracions territorials?
+    opcions:
+      - |-
+        El principi de jerarquia.
+      - |-
+        El principi d'especialitat.
+      - |-
+        El principi de subsidiarietat.
+      - |-
+        El principi de desconcentració.
+    correcta: B
+    explicacio: |-
+      Pel **principi d'especialitat**, les entitats instrumentals es creen per a unes funcions o finalitats determinades, mentre que les administracions territorials tenen una pluralitat de competències.
+    referencia: |-
+      Temari, tema 11 (característiques generals)
+    revisio: revisada
+
+  - id: G11-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Consorcis
+    enunciat: |-
+      Quina indicació ha d'incloure necessàriament la denominació d'un consorci?
+    opcions:
+      - |-
+        La sigla de l'administració d'adscripció.
+      - |-
+        L'expressió «entitat pública».
+      - |-
+        La indicació «consorci» o l'abreviatura «C».
+      - |-
+        L'any de constitució del consorci.
+    correcta: C
+    explicacio: |-
+      La denominació d'un consorci ha d'incloure necessàriament la indicació **«consorci»** o l'abreviatura **«C»** (art. 118 Llei 40/2015).
+    referencia: |-
+      Art. 118 Llei 40/2015
+    revisio: revisada
+
+  - id: G11-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Consorcis
+    enunciat: |-
+      Quina és la característica distintiva dels consorcis respecte de les altres entitats instrumentals?
+    opcions:
+      - |-
+        La personalitat jurídica privada.
+      - |-
+        La creació per llei del Parlament.
+      - |-
+        La sotmissió plena al dret mercantil.
+      - |-
+        El caràcter associatiu.
+    correcta: D
+    explicacio: |-
+      Els consorcis es distingeixen pel **caràcter associatiu**: neixen de la cooperació entre diverses administracions o entitats. Són entitats de dret públic i es creen per conveni.
+    referencia: |-
+      Art. 118 Llei 40/2015
+    revisio: revisada
+
+  - id: G11-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Fundacions
+    enunciat: |-
+      Quin article de la Constitució reconeix el dret de fundació per a finalitats d'interès general?
+    opcions:
+      - |-
+        L'article 34.
+      - |-
+        L'article 22.
+      - |-
+        L'article 38.
+      - |-
+        L'article 103.
+    correcta: A
+    explicacio: |-
+      L'**art. 34 CE** reconeix el dret de fundació per a finalitats d'interès general. L'art. 22 regula el dret d'associació; l'art. 38, la llibertat d'empresa, i l'art. 103, els principis de l'Administració.
+    referencia: |-
+      Art. 34 CE
+    revisio: revisada
+
+  - id: G11-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Consorcis: creació
+    enunciat: |-
+      Mitjançant quin instrument es creen els consorcis segons l'article 123 de la Llei 40/2015?
+    opcions:
+      - |-
+        Una llei del Parlament.
+      - |-
+        Un conveni subscrit per les entitats participants.
+      - |-
+        Un decret del Govern de la Generalitat.
+      - |-
+        Una escriptura pública inscrita al Registre Mercantil.
+    correcta: B
+    explicacio: |-
+      Els consorcis es creen mitjançant un **conveni** subscrit per les entitats participants. En canvi, els organismes autònoms i les entitats de dret públic sotmeses al dret privat requereixen llei.
+    referencia: |-
+      Art. 123 Llei 40/2015
+    revisio: revisada
+
+  - id: G11-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Societats mercantils
+    enunciat: |-
+      Quina d'aquestes entitats té personalitat jurídica privada?
+    opcions:
+      - |-
+        El Consorci Administració Oberta de Catalunya.
+      - |-
+        Ferrocarrils de la Generalitat de Catalunya.
+      - |-
+        Infraestructures de la Generalitat de Catalunya, SA.
+      - |-
+        L'Escola d'Administració Pública de Catalunya.
+    correcta: C
+    explicacio: |-
+      **Infraestructures de la Generalitat de Catalunya, SA** és una societat mercantil, amb personalitat jurídica **privada**. El Consorci AOC és un consorci, FGC una entitat de dret públic sotmesa al dret privat i l'EAPC un organisme autònom: tots tres tenen personalitat pública.
+    referencia: |-
+      Temari, tema 11 (societats mercantils)
+    revisio: revisada
+
+  - id: G11-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Àmbit subjectiu del sector públic institucional
+    enunciat: |-
+      A més dels organismes públics i les entitats de dret privat vinculades, quines entitats integren el sector públic institucional segons les lleis 39/2015 i 40/2015?
+    opcions:
+      - |-
+        Les comunitats autònomes.
+      - |-
+        Les entitats locals.
+      - |-
+        Les corporacions de dret públic.
+      - |-
+        Les universitats públiques.
+    correcta: D
+    explicacio: |-
+      El sector públic institucional comprèn els organismes públics i entitats de dret públic, les entitats de dret privat vinculades o dependents i les **universitats públiques**, que es regeixen per la seva normativa específica. Les comunitats autònomes i les entitats locals són administracions territorials.
+    referencia: |-
+      Art. 2.2 Llei 39/2015 i Llei 40/2015
+    revisio: revisada
+
+  - id: G11-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Fundacions: constitució
+    enunciat: |-
+      Com s'ha de formalitzar la carta fundacional d'una fundació?
+    opcions:
+      - |-
+        Mitjançant escriptura pública.
+      - |-
+        Mitjançant document privat davant el Protectorat.
+      - |-
+        Mitjançant acord del Govern publicat al DOGC.
+      - |-
+        Mitjançant conveni entre els fundadors.
+    correcta: A
+    explicacio: |-
+      La carta fundacional s'ha de formalitzar en **escriptura pública** i ha d'incloure, entre altres, els fundadors, la denominació, els estatuts, la dotació inicial i el patronat inicial. La personalitat definitiva s'adquireix amb la inscripció al Registre de Fundacions.
+    referencia: |-
+      Llibre tercer del Codi civil de Catalunya
+    revisio: revisada
+
+  - id: G11-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Principis generals d'actuació i control
+    enunciat: |-
+      Què ha de permetre comprovar el sistema de supervisió contínua que les administracions han d'establir sobre les seves entitats dependents?
+    opcions:
+      - |-
+        El compliment de la jornada laboral del personal de l'entitat.
+      - |-
+        La subsistència dels motius que en van justificar la creació.
+      - |-
+        L'adequació de les retribucions a les del sector privat.
+      - |-
+        La legalitat de cada contracte abans de la seva signatura.
+    correcta: B
+    explicacio: |-
+      La **supervisió contínua** (art. 81 Llei 40/2015) ha de permetre comprovar la **subsistència dels motius** que van justificar la creació, la **sostenibilitat financera** i la conveniència del manteniment, la transformació o l'extinció de l'entitat.
+    referencia: |-
+      Art. 81 Llei 40/2015
+    revisio: revisada
+
+  - id: G11-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Inventari d'entitats del sector públic institucional
+    enunciat: |-
+      En quin termini s'ha de comunicar a l'Inventari d'entitats del sector públic institucional la creació o l'extinció d'una entitat?
+    opcions:
+      - |-
+        10 dies hàbils.
+      - |-
+        15 dies naturals.
+      - |-
+        30 dies hàbils.
+      - |-
+        Un mes.
+    correcta: C
+    explicacio: |-
+      La creació, transformació, fusió i extinció s'han d'inscriure a l'Inventari, i l'òrgan competent ha de comunicar la informació en el termini de **30 dies hàbils** des del fet inscriptible.
+    referencia: |-
+      Arts. 82 i 83 Llei 40/2015
+    revisio: revisada
+
+  - id: G11-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Àmbit subjectiu del sector públic institucional
+    enunciat: |-
+      Quan estan subjectes en tot cas a les lleis 39/2015 i 40/2015 les entitats de dret privat del sector públic institucional?
+    opcions:
+      - |-
+        Quan reben subvencions de l'Administració matriu.
+      - |-
+        Quan el seu capital és íntegrament públic.
+      - |-
+        Quan contracten personal laboral temporal.
+      - |-
+        Quan exerceixen potestats administratives.
+    correcta: D
+    explicacio: |-
+      Les entitats de dret privat vinculades **no són administracions públiques**, però resten subjectes als preceptes de les lleis 39/2015 i 40/2015 que els siguin específicament aplicables i, en tot cas, **quan exerceixen potestats administratives**.
+    referencia: |-
+      Art. 2 Llei 39/2015 i Llei 40/2015
+    revisio: revisada
+
+  - id: G11-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Relació amb l'Administració matriu
+    enunciat: |-
+      Poden les entitats de dret públic vinculades interposar recurs contenciós administratiu contra l'activitat de l'Administració de la qual depenen?
+    opcions:
+      - |-
+        No, llevat que una llei els doni un estatut específic d'autonomia.
+      - |-
+        Sí, sempre que ho autoritzi prèviament el consell d'administració.
+      - |-
+        Només si el recurs es refereix a actes de contingut pressupostari.
+      - |-
+        Sí, perquè tenen personalitat jurídica pròpia i diferenciada.
+    correcta: A
+    explicacio: |-
+      L'art. 20.c de la Llei 29/1998 impedeix a les entitats de dret públic dependents o vinculades recórrer contra l'activitat de l'Administració matriu, **llevat que una llei els hagi dotat d'un estatut específic d'autonomia**.
+    referencia: |-
+      Art. 20.c Llei 29/1998
+    revisio: revisada
+
+  - id: G11-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Organismes autònoms
+    enunciat: |-
+      Quin instrument cal per crear una entitat autònoma de la Generalitat?
+    opcions:
+      - |-
+        Un decret del Govern.
+      - |-
+        Una norma amb rang de llei.
+      - |-
+        Una ordre del conseller d'adscripció.
+      - |-
+        Un acord del consell d'administració.
+    correcta: B
+    explicacio: |-
+      La creació de les entitats autònomes requereix una **norma amb rang de llei**, que en determina les finalitats, les funcions, els òrgans de govern, els recursos i el departament d'adscripció.
+    referencia: |-
+      Temari, tema 11 (organismes autònoms)
+    revisio: revisada
+
+  - id: G11-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Societats vinculades
+    enunciat: |-
+      Quina participació mínima en el capital ha de tenir la Generalitat perquè una societat que gestiona serveis públics seus es consideri societat vinculada, si no té facultats per designar-ne els òrgans de direcció?
+    opcions:
+      - |-
+        Més del 50%.
+      - |-
+        El 25%.
+      - |-
+        El 5%.
+      - |-
+        El 10%.
+    correcta: C
+    explicacio: |-
+      Són societats vinculades les que gestionen serveis públics de la Generalitat o hi han subscrit convenis i en les quals la Generalitat pot designar tots o part dels òrgans de direcció o **participa almenys en un 5% del capital**. No s'ha de confondre amb la participació majoritària.
+    referencia: |-
+      Art. 1.c Decret legislatiu 2/2002
+    revisio: revisada
+
+  - id: G11-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Entitats autònomes comercials, industrials o financeres
+    enunciat: |-
+      Quina d'aquestes entitats és una entitat autònoma de caràcter comercial, industrial o financer?
+    opcions:
+      - |-
+        L'Idescat.
+      - |-
+        L'Agència Catalana de l'Aigua.
+      - |-
+        El Consorci AOC.
+      - |-
+        L'EADOP.
+    correcta: D
+    explicacio: |-
+      L'**Entitat Autònoma del Diari Oficial i de Publicacions (EADOP)** és una entitat autònoma comercial, industrial o financera. L'Idescat és un organisme autònom administratiu; l'ACA, una entitat de dret públic sotmesa al dret privat, i l'AOC, un consorci.
+    referencia: |-
+      Cap. II Decret legislatiu 2/2002
+    revisio: revisada
+
+  - id: G11-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Consorcis: règim pressupostari
+    enunciat: |-
+      A quin règim de pressupostació, comptabilitat i control estan sotmesos els consorcis?
+    opcions:
+      - |-
+        Al de l'Administració pública a la qual estan adscrits.
+      - |-
+        Al que fixin lliurement els seus estatuts.
+      - |-
+        Al de la normativa mercantil de les societats de capital.
+      - |-
+        Al de cadascuna de les administracions, en proporció a la participació.
+    correcta: A
+    explicacio: |-
+      Els consorcis estan sotmesos al règim de pressupostació, comptabilitat i control de l'**Administració d'adscripció**. Els comptes s'auditen sota la responsabilitat del seu òrgan de control i s'integren als seus pressupostos i compte general.
+    referencia: |-
+      Art. 122 Llei 40/2015
+    revisio: revisada
+
+  - id: G11-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Fundacions: inscripció
+    enunciat: |-
+      Quin document cal presentar al Protectorat com a requisit per inscriure una fundació?
+    opcions:
+      - |-
+        Un pla estratègic de les activitats dels cinc primers anys.
+      - |-
+        Un projecte de viabilitat econòmica dels dos primers anys.
+      - |-
+        Un informe d'auditoria externa sobre la dotació inicial.
+      - |-
+        Un pla de viabilitat econòmica limitat al primer exercici.
+    correcta: B
+    explicacio: |-
+      Cal presentar un **projecte de viabilitat econòmica dels dos primers anys** de funcionament i de les activitats previstes (art. 331-7 del Codi civil de Catalunya).
+    referencia: |-
+      Art. 331-7 Codi civil de Catalunya
+    revisio: revisada
+
+  - id: G11-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Fundacions: el Protectorat
+    enunciat: |-
+      A qui correspon el protectorat de les fundacions del sector públic segons l'article 134 de la Llei 40/2015?
+    opcions:
+      - |-
+        Al protectorat estatal de fundacions.
+      - |-
+        Al patronat de cada fundació.
+      - |-
+        A l'òrgan competent de l'Administració d'adscripció.
+      - |-
+        A la Intervenció General de l'Administració de l'Estat.
+    correcta: C
+    explicacio: |-
+      El protectorat de les fundacions del sector públic correspon a l'**òrgan competent de l'Administració pública d'adscripció**. El patronat és l'òrgan de govern de la fundació, no de supervisió.
+    referencia: |-
+      Art. 134 Llei 40/2015
+    revisio: revisada
+
+  - id: G11-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Consorcis: adscripció
+    enunciat: |-
+      En l'adscripció d'un consorci, quin criteri s'aplica immediatament després del de disposar de la majoria de vots en els òrgans de govern?
+    opcions:
+      - |-
+        Finançar més del 50% de l'activitat del consorci.
+      - |-
+        Tenir la participació més alta en el fons patrimonial.
+      - |-
+        Tenir més habitants o una extensió territorial superior.
+      - |-
+        Poder nomenar o destituir la majoria dels òrgans executius.
+    correcta: D
+    explicacio: |-
+      L'art. 120 fixa criteris per ordre de prioritat: majoria de vots; facultat de **nomenar o destituir la majoria dels membres dels òrgans executius**; el mateix respecte del personal directiu; més control per normativa especial; nomenar la majoria de l'òrgan de govern; finançament; fons patrimonial, i habitants o territori.
+    referencia: |-
+      Art. 120 Llei 40/2015
+    revisio: revisada
+
+  - id: G11-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Consorcis: adscripció
+    enunciat: |-
+      Quina conseqüència té un canvi d'adscripció d'un consorci a una altra administració?
+    opcions:
+      - |-
+        Comporta la modificació dels estatuts del consorci.
+      - |-
+        Comporta la dissolució i la creació d'un nou consorci.
+      - |-
+        Requereix una llei de l'Administració que l'assumeix.
+      - |-
+        Té efectes immediats en el mateix exercici pressupostari.
+    correcta: A
+    explicacio: |-
+      L'adscripció es determina segons la situació del primer dia de l'exercici pressupostari i es manté durant tot l'exercici. **Qualsevol canvi d'adscripció comporta la modificació dels estatuts** del consorci.
+    referencia: |-
+      Art. 120 Llei 40/2015
+    revisio: revisada
+
+  - id: G11-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Consorcis: separació i dissolució
+    enunciat: |-
+      Què passa, com a regla general, quan un membre se separa d'un consorci?
+    opcions:
+      - |-
+        Continua automàticament, amb la resta de membres i el mateix estatut.
+      - |-
+        Es dissol, llevat que els membres restants n'acordin la continuïtat.
+      - |-
+        Es dissol només si qui se separa era l'Administració d'adscripció.
+      - |-
+        Continua, però el membre separat respon de tots els deutes pendents.
+    correcta: B
+    explicacio: |-
+      La separació d'un membre comporta, com a regla general, la **dissolució**, llevat que la resta **n'acordin la continuïtat** i hi romanguin almenys dues administracions, o entitats públiques vinculades o dependents de més d'una administració. El compliment de les finalitats és en tot cas causa de dissolució.
+    referencia: |-
+      Arts. 125 a 127 Llei 40/2015
+    revisio: revisada
+
+  - id: G11-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Consorcis: creació i adhesió
+    enunciat: |-
+      En el procediment de l'article 115 de la Llei 26/2010, quin tràmit no és exigible en cas d'adhesió a un consorci ja existent?
+    opcions:
+      - |-
+        L'acord d'inici del procediment per l'òrgan competent.
+      - |-
+        La informació pública i l'audiència del projecte d'estatuts.
+      - |-
+        La constitució formal en una reunió del màxim òrgan de govern.
+      - |-
+        La publicació dels estatuts al diari oficial corresponent.
+    correcta: C
+    explicacio: |-
+      El procediment comprèn l'acord d'inici, l'audiència i informació pública dels estatuts, la seva aprovació per totes les entitats, la publicació i la **constitució formal en una reunió del màxim òrgan de govern**. En cas d'adhesió, aquest darrer tràmit no és exigible.
+    referencia: |-
+      Art. 115 Llei 26/2010
+    revisio: revisada
+
+  - id: G11-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Òrgans de govern de les empreses públiques
+    enunciat: |-
+      En quants consells d'administració d'entitats autònomes comercials i empreses de la Generalitat poden ser designats, com a màxim, els alts càrrecs i funcionaris de la Generalitat?
+    opcions:
+      - |-
+        En un.
+      - |-
+        En tres.
+      - |-
+        En cinc.
+      - |-
+        En dos.
+    correcta: D
+    explicacio: |-
+      Els alts càrrecs i funcionaris de la Generalitat **no poden ser designats per a més de dos consells d'administració** d'aquestes entitats i de les empreses de la Generalitat (arts. 17 i 18 DL 2/2002).
+    referencia: |-
+      Arts. 17 i 18 Decret legislatiu 2/2002
+    revisio: revisada
+
+  - id: G11-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Òrgans de govern de les empreses públiques
+    enunciat: |-
+      Quin dret retributiu tenen els alts càrrecs i funcionaris de la Generalitat que formen part dels consells d'administració d'aquestes entitats?
+    opcions:
+      - |-
+        Cap retribució, excepte les dietes.
+      - |-
+        Una retribució fixa anual aprovada pel Govern.
+      - |-
+        Una retribució variable segons els resultats.
+      - |-
+        La mateixa retribució que els vocals independents.
+    correcta: A
+    explicacio: |-
+      Els alts càrrecs i funcionaris que formen part dels consells d'administració **no tenen dret a retribució, excepte les dietes**. A més, els diputats no hi poden formar part llevat d'autorització expressa per llei.
+    referencia: |-
+      Arts. 17 i 18 Decret legislatiu 2/2002
+    revisio: revisada
+
+  - id: G11-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Societats vinculades: règim econòmic
+    enunciat: |-
+      En quin termini han de trametre les societats vinculades al departament competent en finances públiques el pressupost aprovat pel consell d'administració?
+    opcions:
+      - |-
+        10 dies des de l'aprovació.
+      - |-
+        15 dies des de l'aprovació.
+      - |-
+        Un mes des de l'aprovació.
+      - |-
+        30 dies hàbils des de l'aprovació.
+    correcta: B
+    explicacio: |-
+      Les societats vinculades han de trametre el pressupost i el programa d'inversions i finançament aprovats pel consell d'administració en el termini de **15 dies** des de l'aprovació.
+    referencia: |-
+      Decret legislatiu 2/2002
+    revisio: revisada
+
+  - id: G11-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Societats amb participació majoritària
+    enunciat: |-
+      Quina condició s'ha de respectar en nomenar representants sindicals als consells d'administració de les societats amb participació majoritària?
+    opcions:
+      - |-
+        Que no superin el 10% del total dels membres del consell.
+      - |-
+        Que siguin treballadors amb més de cinc anys d'antiguitat.
+      - |-
+        Que es mantingui la majoria de representants del capital públic.
+      - |-
+        Que el nomenament l'autoritzi prèviament el Parlament.
+    correcta: C
+    explicacio: |-
+      S'hi han de nomenar representants dels òrgans sindicals més representatius de l'empresa, **sempre que es mantingui la majoria de la representació del capital públic** (art. 37 DL 2/2002).
+    referencia: |-
+      Art. 37 Decret legislatiu 2/2002
+    revisio: revisada
+
+  - id: G11-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Societats mercantils: autoritzacions del Govern
+    enunciat: |-
+      Quina d'aquestes operacions d'una societat participada per la Generalitat requereix autorització del Govern segons el Decret legislatiu 2/2002?
+    opcions:
+      - |-
+        La contractació del director gerent de la societat.
+      - |-
+        L'aprovació anual dels comptes per la junta general.
+      - |-
+        La formalització de contractes d'obra de la societat.
+      - |-
+        L'augment o la reducció del capital social.
+    correcta: D
+    explicacio: |-
+      Requereixen autorització del Govern la modificació dels estatuts, l'**augment i la reducció del capital**, els negocis sobre accions pròpies, l'adquisició o alienació d'actius essencials, la transformació, fusió, escissió o cessió global, i la dissolució.
+    referencia: |-
+      Art. 35 Decret legislatiu 2/2002
+    revisio: revisada
+
+  - id: G11-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Societats mercantils: representació de la Generalitat
+    enunciat: |-
+      Qui exerceix la representació de l'Administració de la Generalitat com a soci únic en les societats participades directament i íntegrament per aquesta?
+    opcions:
+      - |-
+        El titular de l'òrgan responsable del patrimoni de la Generalitat.
+      - |-
+        La persona titular del departament d'adscripció de la societat.
+      - |-
+        El president del consell d'administració de la societat.
+      - |-
+        El conseller primer o, si no n'hi ha, el vicepresident.
+    correcta: A
+    explicacio: |-
+      La persona titular de l'**òrgan administratiu responsable del patrimoni** de la Generalitat exerceix la representació com a soci únic en les societats participades íntegrament i a les juntes generals de les altres societats participades directament.
+    referencia: |-
+      Decret legislatiu 2/2002
+    revisio: revisada
+
+  - id: G11-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Entitats autònomes comercials, industrials o financeres
+    enunciat: |-
+      Quina limitació patrimonial tenen les entitats autònomes comercials, industrials o financeres?
+    opcions:
+      - |-
+        No poden tenir béns en patrimoni propi, només béns adscrits.
+      - |-
+        No poden alienar béns afectats permanentment a la seva finalitat.
+      - |-
+        No poden adquirir béns immobles sense una llei del Parlament.
+      - |-
+        Han de retornar tots els béns a la Generalitat cada exercici.
+    correcta: B
+    explicacio: |-
+      Poden tenir béns adscrits i béns propis, però **no poden alienar els béns afectats permanentment i directament** al compliment de la seva finalitat. En cas de dissolució, els actius s'incorporen al patrimoni de la Generalitat.
+    referencia: |-
+      Cap. II Decret legislatiu 2/2002
+    revisio: revisada

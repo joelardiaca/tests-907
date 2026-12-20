@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       Art. 113 EAC
     revisio: revisada
+
+  - id: G08-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Fonament constitucional de l'Estatut
+    enunciat: |-
+      Quin article de la Constitució defineix els estatuts d'autonomia com la norma institucional bàsica de cada comunitat autònoma?
+    opcions:
+      - |-
+        L'article 147.1.
+      - |-
+        L'article 149.1.
+      - |-
+        L'article 150.2.
+      - |-
+        L'article 137.
+    correcta: A
+    explicacio: |-
+      L'**art. 147.1 CE** defineix els estatuts com la **norma institucional bàsica** de cada comunitat autònoma. L'art. 149.1 enumera les competències exclusives de l'Estat i l'art. 150.2 regula les lleis orgàniques de transferència o delegació.
+    referencia: |-
+      Art. 147 CE
+    revisio: revisada
+
+  - id: G08-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Evolució històrica de l'Estatut
+    enunciat: |-
+      Durant quin període es va aprovar el primer Estatut d'autonomia de Catalunya, el de 1932?
+    opcions:
+      - |-
+        Durant la Mancomunitat de Catalunya.
+      - |-
+        Durant la dictadura de Primo de Rivera.
+      - |-
+        Durant la Segona República.
+      - |-
+        Durant la Transició, abans de la Constitució.
+    correcta: C
+    explicacio: |-
+      L'**Estatut de 1932** es va aprovar durant la **Segona República**. El de 1979 (LO 4/1979) es va aprovar en el marc de la Constitució de 1978, i el vigent, el de 2006, per la LO 6/2006.
+    referencia: |-
+      Temari, tema 8 (evolució històrica)
+    revisio: revisada
+
+  - id: G08-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Estructura de l'Estatut
+    enunciat: |-
+      Quants articles té l'Estatut d'autonomia de Catalunya de 2006?
+    opcions:
+      - |-
+        169.
+      - |-
+        223.
+      - |-
+        245.
+      - |-
+        57.
+    correcta: B
+    explicacio: |-
+      L'Estatut de 2006 té un preàmbul, un títol preliminar, set títols numerats i **223 articles**, més disposicions addicionals, transitòries, derogatòria i finals. La Constitució en té 169.
+    referencia: |-
+      Estatut d'autonomia de Catalunya
+    revisio: revisada
+
+  - id: G08-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Estructura de l'Estatut
+    enunciat: |-
+      Quin títol de l'Estatut regula les competències de la Generalitat?
+    opcions:
+      - |-
+        El títol I.
+      - |-
+        El títol II.
+      - |-
+        El títol VI.
+      - |-
+        El títol IV.
+    correcta: D
+    explicacio: |-
+      El **títol IV** (arts. 110 a 173) regula les competències. El títol I recull els drets, deures i principis rectors; el títol II, les institucions, i el títol VI, el finançament.
+    referencia: |-
+      Títol IV EAC
+    revisio: revisada
+
+  - id: G08-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Règim lingüístic
+    enunciat: |-
+      Quin règim té l'aranès segons l'article 6 de l'Estatut?
+    opcions:
+      - |-
+        És la llengua pròpia de l'Aran i és oficial a Catalunya.
+      - |-
+        És oficial només a l'Aran i no a la resta de Catalunya.
+      - |-
+        És una modalitat del català sense caràcter oficial.
+      - |-
+        És cooficial amb el català només en l'ensenyament.
+    correcta: A
+    explicacio: |-
+      La llengua occitana, denominada **aranès** a l'Aran, és la **llengua pròpia d'aquest territori** i és **oficial a Catalunya** (art. 6.5 EAC). L'Aran és una entitat territorial singular amb règim jurídic especial (art. 11).
+    referencia: |-
+      Arts. 6 i 11 EAC
+    revisio: revisada
+
+  - id: G08-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Símbols nacionals
+    enunciat: |-
+      Quins són els símbols nacionals de Catalunya segons l'article 8 de l'Estatut?
+    opcions:
+      - |-
+        L'escut, la Diada de Sant Jordi i El cant de la senyera.
+      - |-
+        La senyera, la Diada de l'Onze de Setembre i Els segadors.
+      - |-
+        La senyera, la Diada de Sant Jordi i Els segadors.
+      - |-
+        L'escut, la Diada de l'Onze de Setembre i El cant de la senyera.
+    correcta: B
+    explicacio: |-
+      Els símbols nacionals són la **bandera** (la senyera de quatre barres vermelles en fons groc), la **festa** (la Diada de l'Onze de Setembre) i l'**himne** (Els segadors).
+    referencia: |-
+      Art. 8 EAC
+    revisio: revisada
+
+  - id: G08-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Principis rectors
+    enunciat: |-
+      Quin principi rector de l'Estatut es refereix a la protecció i promoció de la llengua catalana i de l'aranès?
+    opcions:
+      - |-
+        El de memòria històrica (art. 54).
+      - |-
+        El de mitjans de comunicació social (art. 52).
+      - |-
+        El de foment i difusió del català (art. 50).
+      - |-
+        El de foment de la participació (art. 43).
+    correcta: C
+    explicacio: |-
+      L'**art. 50** (foment i difusió del català) demana protegir i promoure la llengua catalana i l'aranès. Els principis rectors (arts. 39 a 54) informen la legislació, la pràctica judicial i l'actuació dels poders públics.
+    referencia: |-
+      Arts. 39 a 54 EAC
+    revisio: revisada
+
+  - id: G08-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Drets lingüístics
+    enunciat: |-
+      Quina validesa tenen els actes jurídics fets en qualsevol de les dues llengües oficials, segons l'article 32 de l'Estatut?
+    opcions:
+      - |-
+        Només són vàlids si es fan en català davant l'Administració.
+      - |-
+        Els fets en castellà requereixen traducció per ser eficaços.
+      - |-
+        Tenen validesa, però el català preval en cas de discrepància.
+      - |-
+        Tenen plena validesa i eficàcia.
+    correcta: D
+    explicacio: |-
+      L'art. 32 reconeix el dret a no ser discriminat per raons lingüístiques i disposa que els actes jurídics fets en qualsevol de les dues llengües oficials tenen **plena validesa i eficàcia**.
+    referencia: |-
+      Art. 32 EAC
+    revisio: revisada
+
+  - id: G08-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Conflictes de competència
+    enunciat: |-
+      Quin òrgan resol els conflictes de competència entre l'Estat i la Generalitat?
+    opcions:
+      - |-
+        El Tribunal Constitucional.
+      - |-
+        El Tribunal Suprem.
+      - |-
+        El Consell de Garanties Estatutàries.
+      - |-
+        La Comissió Bilateral Generalitat-Estat.
+    correcta: A
+    explicacio: |-
+      Els conflictes de competència, positius o negatius, entre l'Estat i les comunitats autònomes o entre aquestes els resol el **Tribunal Constitucional**, determinant el titular de la competència d'acord amb el bloc de la constitucionalitat. La Comissió Bilateral pot contribuir a prevenir-los, però no els resol jurisdiccionalment.
+    referencia: |-
+      Art. 161 CE; LO 2/1979
+    revisio: revisada
+
+  - id: G08-030
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Títol preliminar
+    enunciat: |-
+      Com defineix l'article 1 de l'Estatut Catalunya?
+    opcions:
+      - |-
+        Com una nació sobirana que exerceix el seu autogovern com a estat propi.
+      - |-
+        Com una nacionalitat que exerceix l'autogovern constituïda en comunitat autònoma.
+      - |-
+        Com una regió que gaudeix d'autonomia administrativa dins de l'Estat espanyol.
+      - |-
+        Com una província amb un règim foral propi reconegut per la Constitució.
+    correcta: B
+    explicacio: |-
+      Segons l'art. 1 EAC, Catalunya, **com a nacionalitat**, exerceix el seu autogovern **constituïda en comunitat autònoma** d'acord amb la Constitució i l'Estatut. Les referències del preàmbul a Catalunya com a nació no tenen eficàcia jurídica interpretativa (STC 31/2010).
+    referencia: |-
+      Art. 1 EAC
+    revisio: revisada
+
+  - id: G08-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contingut necessari dels estatuts
+    enunciat: |-
+      Quin d'aquests continguts ha d'incloure necessàriament un estatut d'autonomia segons l'article 147.2 de la Constitució?
+    opcions:
+      - |-
+        El catàleg de drets i deures de la ciutadania.
+      - |-
+        El règim de finançament de la comunitat autònoma.
+      - |-
+        La delimitació del territori.
+      - |-
+        La regulació del sistema electoral propi.
+    correcta: C
+    explicacio: |-
+      L'art. 147.2 CE exigeix que l'estatut contingui la **denominació** de la comunitat, la **delimitació del territori**, la denominació, organització i seu de les **institucions** i les **competències** assumides. Altres continguts, com el catàleg de drets, són possibles però no obligatoris.
+    referencia: |-
+      Art. 147.2 CE
+    revisio: revisada
+
+  - id: G08-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Evolució històrica de l'Estatut
+    enunciat: |-
+      Quan va entrar en vigor l'Estatut d'autonomia de Catalunya de 2006?
+    opcions:
+      - |-
+        El 18 de juny de 2006, dia del referèndum.
+      - |-
+        El 19 de juliol de 2006, data de la llei orgànica.
+      - |-
+        L'1 de gener de 2007.
+      - |-
+        El 9 d'agost de 2006.
+    correcta: D
+    explicacio: |-
+      L'Estatut de 2006 (LO 6/2006, de 19 de juliol) es va ratificar en referèndum el 18 de juny de 2006 i va **entrar en vigor el 9 d'agost de 2006**.
+    referencia: |-
+      LO 6/2006
+    revisio: revisada
+
+  - id: G08-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Relacions amb l'Estat
+    enunciat: |-
+      Segons l'article 3 de l'Estatut, en quin principi es fonamenten les relacions de la Generalitat amb l'Estat?
+    opcions:
+      - |-
+        En la lleialtat institucional mútua.
+      - |-
+        En la jerarquia de l'Estat sobre la Generalitat.
+      - |-
+        En la subsidiarietat de l'acció estatal.
+      - |-
+        En la tutela administrativa de l'Estat.
+    correcta: A
+    explicacio: |-
+      Les relacions de la Generalitat amb l'Estat es fonamenten en la **lleialtat institucional mútua** i es regeixen pels principis d'**autonomia, bilateralitat i multilateralitat** (art. 3 EAC).
+    referencia: |-
+      Art. 3 EAC
+    revisio: revisada
+
+  - id: G08-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Territori
+    enunciat: |-
+      Quin és el territori de Catalunya segons l'article 9 de l'Estatut?
+    opcions:
+      - |-
+        El de les quatre províncies, més els territoris històrics de parla catalana.
+      - |-
+        El dels límits geogràfics i administratius en entrar en vigor l'Estatut.
+      - |-
+        El que fixi una llei del Parlament de Catalunya aprovada per 2/3.
+      - |-
+        El que determini cada cinc anys el padró municipal.
+    correcta: B
+    explicacio: |-
+      El territori de Catalunya és el que correspon als **límits geogràfics i administratius de la Generalitat en el moment de l'entrada en vigor de l'Estatut** (art. 9 EAC).
+    referencia: |-
+      Art. 9 EAC
+    revisio: revisada
+
+  - id: G08-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Drets en l'àmbit de l'educació
+    enunciat: |-
+      Segons l'article 21.2 de l'Estatut, quin caràcter té l'ensenyament a les escoles de titularitat pública?
+    opcions:
+      - |-
+        Confessional, d'acord amb les creences majoritàries de la societat.
+      - |-
+        Plurilingüe, amb el castellà com a única llengua vehicular.
+      - |-
+        Laic, sense perjudici de la formació religiosa que vulguin els pares.
+      - |-
+        Optatiu a partir dels dotze anys, segons la decisió de les famílies.
+    correcta: C
+    explicacio: |-
+      L'ensenyament és **laic a les escoles de titularitat pública**, sens perjudici del dret dels pares a la formació religiosa i moral dels fills d'acord amb les seves conviccions (art. 21.2 EAC).
+    referencia: |-
+      Art. 21 EAC
+    revisio: revisada
+
+  - id: G08-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Drets en l'àmbit dels serveis socials
+    enunciat: |-
+      Quin dret reconeix l'article 24.3 de l'Estatut a les persones o famílies en situació de pobresa?
+    opcions:
+      - |-
+        Accedir a una renda garantida de ciutadania.
+      - |-
+        Rebre un habitatge públic en propietat.
+      - |-
+        Quedar exemptes de tots els tributs de la Generalitat.
+      - |-
+        Accedir gratuïtament a l'ensenyament universitari.
+    correcta: A
+    explicacio: |-
+      L'art. 24.3 reconeix el dret de les persones o famílies en situació de pobresa a accedir a una **renda garantida de ciutadania**, en les condicions que estableixi la llei.
+    referencia: |-
+      Art. 24 EAC
+    revisio: revisada
+
+  - id: G08-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Drets en l'àmbit polític
+    enunciat: |-
+      Quin d'aquests drets inclou el dret de participació de l'article 29 de l'Estatut?
+    opcions:
+      - |-
+        Vetar les lleis que hagi aprovat el Parlament.
+      - |-
+        Proposar el nomenament dels membres del Govern.
+      - |-
+        Revocar el mandat dels diputats abans d'hora.
+      - |-
+        Promoure la convocatòria de consultes populars.
+    correcta: D
+    explicacio: |-
+      L'art. 29 inclou el dret d'elegir representants i ser-ne candidat, promoure iniciatives legislatives populars, participar en l'elaboració de les lleis, adreçar peticions i queixes i **promoure la convocatòria de consultes populars**, en els termes legals.
+    referencia: |-
+      Art. 29 EAC
+    revisio: revisada
+
+  - id: G08-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Garanties dels drets estatutaris
+    enunciat: |-
+      Si una actuació vulnera un dret estatutari, es pot interposar un recurs d'empara davant el Tribunal Constitucional?
+    opcions:
+      - |-
+        Sí, l'Estatut crea un recurs d'empara estatutari autònom.
+      - |-
+        Només si la vulneració afecta drets protegits per l'article 53.2 CE.
+      - |-
+        Sí, sempre que el dret figuri a la Carta de drets i deures.
+      - |-
+        No, perquè els drets estatutaris no tenen cap garantia jurisdiccional.
+    correcta: B
+    explicacio: |-
+      L'Estatut **no crea un recurs d'empara estatutari** davant el TC. Només es pot interposar recurs d'empara constitucional si la vulneració afecta algun dels **drets protegits per l'art. 53.2 CE**. Els drets estatutaris sí que tenen garantia jurisdiccional davant el TSJC.
+    referencia: |-
+      Art. 38 EAC; art. 53.2 CE
+    revisio: revisada
+
+  - id: G08-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Modificació extraestatutària de competències
+    enunciat: |-
+      Què permeten les lleis marc de l'article 150.1 de la Constitució?
+    opcions:
+      - |-
+        Transferir facultats de titularitat estatal per llei orgànica, amb mitjans financers.
+      - |-
+        Harmonitzar les normes autonòmiques quan ho exigeix l'interès general.
+      - |-
+        Que les comunitats legislin en matèries estatals dins d'un marc fixat per l'Estat.
+      - |-
+        Delegar en el Govern de l'Estat l'aprovació de textos refosos.
+    correcta: C
+    explicacio: |-
+      Amb les **lleis marc** (art. 150.1), les Corts poden atribuir a les comunitats la facultat de **dictar normes legislatives en matèries estatals**, dins dels principis, bases i directrius d'una llei estatal. La transferència per llei orgànica és l'art. 150.2 i l'harmonització, l'art. 150.3.
+    referencia: |-
+      Art. 150 CE
+    revisio: revisada
+
+  - id: G08-040
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Competència en estadística
+    enunciat: |-
+      Segons l'article 135 de l'Estatut, què inclou en tot cas la competència exclusiva de la Generalitat sobre estadística d'interès propi?
+    opcions:
+      - |-
+        L'elaboració del cens de població i habitatges de tot l'Estat.
+      - |-
+        La coordinació de l'Institut Nacional d'Estadística a Catalunya.
+      - |-
+        L'aprovació de les estadístiques per a fins estatals referides a Catalunya.
+      - |-
+        La planificació, l'organització i un sistema estadístic oficial propi.
+    correcta: D
+    explicacio: |-
+      La competència exclusiva sobre **estadística d'interès de la Generalitat** inclou en tot cas la **planificació estadística**, l'**organització administrativa** i la **creació d'un sistema estadístic oficial propi**. La Generalitat participa en les estadístiques d'abast supraautonòmic, i l'estadística per a fins estatals és competència de l'Estat (art. 149.1.31 CE).
+    referencia: |-
+      Art. 135 EAC; art. 149.1.31 CE
+    revisio: revisada
+
+  - id: G08-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Drets històrics
+    enunciat: |-
+      Quin paper tenen els drets històrics a què es refereix l'article 5 de l'Estatut?
+    opcions:
+      - |-
+        Són un fonament autònom de competències al marge de la Constitució.
+      - |-
+        Fonamenten l'autogovern dins del marc constitucional, no al marge.
+      - |-
+        Permeten a la Generalitat no aplicar les lleis estatals bàsiques.
+      - |-
+        Equivalen als drets forals del País Basc i de Navarra.
+    correcta: B
+    explicacio: |-
+      L'autogovern es fonamenta també en els drets històrics, les institucions seculars i la tradició jurídica catalana, però **dins del marc constitucional**. Els drets històrics **no són un fonament autònom de competències** al marge de la Constitució.
+    referencia: |-
+      Art. 5 EAC
+    revisio: revisada
+
+  - id: G08-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Condició política de catalans
+    enunciat: |-
+      Quina diferència hi ha entre el veïnatge administratiu i el veïnatge civil?
+    opcions:
+      - |-
+        L'administratiu depèn del padró; el civil determina el dret civil aplicable.
+      - |-
+        L'administratiu dona la nacionalitat; el civil, el dret de vot.
+      - |-
+        Són sinònims a l'efecte de la condició política de catalans.
+      - |-
+        El civil determina la condició política de catalans; l'administratiu, no.
+    correcta: A
+    explicacio: |-
+      El **veïnatge administratiu** està vinculat a la residència i al **padró**, i és el que dona la condició política de catalans (art. 7 EAC). El **veïnatge civil** determina la subjecció a un **dret civil** determinat.
+    referencia: |-
+      Art. 7 EAC
+    revisio: revisada
+
+  - id: G08-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reforma de l'Estatut: iniciativa
+    enunciat: |-
+      En el procediment de reforma de l'article 222 de l'Estatut, quantes signatures de ciutadans calen per proposar al Parlament l'exercici de la iniciativa?
+    opcions:
+      - |-
+        50.000 signatures acreditades.
+      - |-
+        500.000 signatures acreditades.
+      - |-
+        300.000 signatures acreditades.
+      - |-
+        100.000 signatures acreditades.
+    correcta: C
+    explicacio: |-
+      Poden proposar al Parlament l'exercici de la iniciativa un mínim de **300.000 signatures** de ciutadans de Catalunya amb dret de vot i els ajuntaments (20% dels plens que representin el 20% de la població). La iniciativa correspon al Parlament (a proposta d'una cinquena part dels diputats) i al Govern.
+    referencia: |-
+      Art. 222 EAC
+    revisio: revisada
+
+  - id: G08-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reforma de l'Estatut: procediments
+    enunciat: |-
+      En el procediment de l'article 222, què passa si les Corts Generals es declaren afectades per la reforma dins dels trenta dies següents a la consulta?
+    opcions:
+      - |-
+        La reforma queda rebutjada i no es pot tornar a proposar en un any.
+      - |-
+        S'ha de seguir el procediment de reforma de l'article 223.
+      - |-
+        Cal sotmetre la reforma a dictamen del Tribunal Constitucional.
+      - |-
+        El Parlament ha d'aprovar-la de nou per majoria absoluta.
+    correcta: B
+    explicacio: |-
+      Si les Corts Generals es declaren afectades en el termini de **30 dies** des de la recepció de la consulta, s'ha de seguir el **procediment de l'art. 223**. El termini d'un any per tornar a proposar una reforma s'aplica quan la proposta no s'aprova o no es confirma en referèndum.
+    referencia: |-
+      Arts. 222 i 223 EAC
+    revisio: revisada
+
+  - id: G08-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dret a la protecció de dades
+    enunciat: |-
+      Segons l'article 31 de l'Estatut, qui ha de vetllar pel respecte del dret a la protecció de dades en els fitxers de competència de la Generalitat?
+    opcions:
+      - |-
+        El Síndic de Greuges, com a defensor dels drets estatutaris.
+      - |-
+        L'Agència Espanyola de Protecció de Dades.
+      - |-
+        Un òrgan del Govern adscrit al departament de justícia.
+      - |-
+        Una autoritat independent designada pel Parlament.
+    correcta: D
+    explicacio: |-
+      L'art. 31 EAC encarrega aquesta funció a **una autoritat independent, designada pel Parlament**: l'Autoritat Catalana de Protecció de Dades (Llei 32/2010).
+    referencia: |-
+      Art. 31 EAC
+    revisio: revisada
+
+  - id: G08-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Garanties dels drets estatutaris
+    enunciat: |-
+      Quins drets lingüístics de l'Estatut vinculen també l'Administració general de l'Estat a Catalunya?
+    opcions:
+      - |-
+        Els dels articles 32 i 33.
+      - |-
+        Els dels articles 34 i 35.
+      - |-
+        Només els de l'article 36, relatius a l'aranès.
+      - |-
+        Els del capítol III sencer, sense excepció.
+    correcta: A
+    explicacio: |-
+      Els drets dels capítols I, II i III vinculen tots els poders públics de Catalunya i, segons la naturalesa del dret, els particulars. Els drets dels **arts. 32 i 33** (no-discriminació lingüística i drets davant les administracions) vinculen també l'**Administració general de l'Estat a Catalunya**.
+    referencia: |-
+      Art. 37 EAC
+    revisio: revisada
+
+  - id: G08-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Garanties dels drets estatutaris
+    enunciat: |-
+      Davant de quin òrgan es poden recórrer els actes que vulneren els drets dels capítols I, II i III del títol I de l'Estatut?
+    opcions:
+      - |-
+        Davant el Consell de Garanties Estatutàries, amb efectes vinculants.
+      - |-
+        Davant el Tribunal Constitucional, mitjançant un recurs d'empara estatutari.
+      - |-
+        Davant el Tribunal Superior de Justícia de Catalunya.
+      - |-
+        Davant el Síndic de Greuges, que pot anul·lar l'acte.
+    correcta: C
+    explicacio: |-
+      La **garantia jurisdiccional** permet recórrer els actes que vulneren aquests drets i la Carta dels drets i deures davant el **Tribunal Superior de Justícia de Catalunya** (art. 38.2 EAC). El CGE i el Síndic són garanties institucionals, sense potestat d'anul·lació.
+    referencia: |-
+      Art. 38 EAC
+    revisio: revisada
+
+  - id: G08-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Activitat de foment
+    enunciat: |-
+      En matèries de competència executiva, què correspon a la Generalitat respecte de les subvencions estatals territorialitzables (art. 114 EAC)?
+    opcions:
+      - |-
+        Especificar-ne els objectius i regular-ne les condicions d'atorgament.
+      - |-
+        Gestionar-les, incloses la tramitació i la concessió.
+      - |-
+        Precisar normativament els objectius i completar les condicions.
+      - |-
+        Només informar-ne els beneficiaris de Catalunya.
+    correcta: B
+    explicacio: |-
+      En competència **executiva**, la Generalitat **gestiona** les subvencions, incloses la **tramitació i la concessió**. En competència **exclusiva** n'especifica els objectius i en regula les condicions, i en competència **compartida** precisa normativament els objectius i completa les condicions.
+    referencia: |-
+      Art. 114 EAC
+    revisio: revisada
+
+  - id: G08-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Modificació extraestatutària de competències
+    enunciat: |-
+      Qui aprecia la necessitat d'una llei d'harmonització de l'article 150.3 de la Constitució i amb quina majoria?
+    opcions:
+      - |-
+        El Tribunal Constitucional, per majoria absoluta del Ple.
+      - |-
+        El Govern, amb dictamen previ del Consell d'Estat.
+      - |-
+        El Congrés, per majoria de 3/5.
+      - |-
+        Les Corts Generals, per majoria absoluta de cada cambra.
+    correcta: D
+    explicacio: |-
+      L'Estat pot dictar lleis que estableixin els principis necessaris per **harmonitzar** les disposicions autonòmiques, fins i tot en matèries de competència autonòmica, quan ho exigeixi l'interès general. Aquesta necessitat l'aprecien les **Corts Generals per majoria absoluta de cada cambra**.
+    referencia: |-
+      Art. 150.3 CE
+    revisio: revisada
+
+  - id: G08-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Comissió Bilateral Generalitat-Estat
+    enunciat: |-
+      Com s'exerceix la presidència de la Comissió Bilateral Generalitat-Estat?
+    opcions:
+      - |-
+        Alternativament per les dues parts, en torns d'un any.
+      - |-
+        Sempre pel ministre competent en política territorial.
+      - |-
+        Pel president de la Generalitat, de manera permanent.
+      - |-
+        Per un president independent elegit pel Senat.
+    correcta: A
+    explicacio: |-
+      La **Comissió Bilateral** (art. 183 EAC), marc general i permanent de relació entre els governs, la integra un nombre igual de representants de cada part. La presidència s'exerceix **alternativament en torns d'un any**, i es reuneix en plenari almenys dues vegades l'any i sempre que ho demani una de les parts.
+    referencia: |-
+      Art. 183 EAC
+    revisio: revisada

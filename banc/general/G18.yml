@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       L'art. 16.5 preveu digitalització i retorn, amb excepcions de custòdia o quan es tracta d'objectes o suports no digitalitzables.
     revisio: pendent
+
+  - id: G18-011
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Sistemes de signatura admesos
+    origen: |-
+      test2024: tema 18, pregunta 1
+    enunciat: |-
+      Segons l'article 10 de la Llei 39/2015, en quin tipus de certificats s'han de basar la signatura electrònica qualificada i l'avançada que s'admeten?
+    opcions:
+      - |-
+        En certificats electrònics qualificats de la llista de confiança.
+      - |-
+        En certificats electrònics avançats de qualsevol prestador.
+      - |-
+        En qualsevol certificat emès per una administració pública.
+      - |-
+        Només en el certificat inclòs al DNI electrònic.
+    correcta: A
+    explicacio: |-
+      Es consideren vàlids els sistemes de signatura electrònica qualificada i avançada basats en certificats electrònics qualificats expedits per prestadors inclosos a la llista de confiança, els de segell electrònic qualificat i avançat basats en certificats qualificats de segell i qualsevol altre sistema que les administracions considerin vàlid (art. 10.2 Llei 39/2015).
+    referencia: |-
+      Art. 10.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G18-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      La T-CAT
+    origen: |-
+      test2024: tema 18, pregunta 2
+    enunciat: |-
+      Quina naturalesa té la T-CAT?
+    opcions:
+      - |-
+        És un sistema de clau concertada per a la ciutadania.
+      - |-
+        És un segell d'òrgan per a actuacions automatitzades.
+      - |-
+        És un certificat qualificat del personal públic català.
+      - |-
+        És una identificació amb codi d'un sol ús enviat al mòbil.
+    correcta: C
+    explicacio: |-
+      La T-CAT és un certificat qualificat, en targeta o al núvol, per al personal de les administracions catalanes. L'idCAT Mòbil és un sistema d'identificació sense certificat amb un codi d'un sol ús, i el segell d'òrgan s'utilitza en les actuacions automatitzades. El prestador és el Consorci AOC.
+    referencia: |-
+      Sistemes d'identificació i signatura a Catalunya
+    revisio: revisada
+
+  - id: G18-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Obligació dels empleats públics
+    origen: |-
+      test2024: tema 18, pregunta 3
+    enunciat: |-
+      En quins tràmits estan obligats els empleats públics a relacionar-se electrònicament amb les administracions (art. 14.2.e Llei 39/2015)?
+    opcions:
+      - |-
+        En tots els tràmits, tant els oficials com els particulars.
+      - |-
+        En els que facin per raó de la seva condició.
+      - |-
+        En cap: com a persones físiques, sempre poden escollir.
+      - |-
+        Només en els processos selectius en què participin.
+    correcta: B
+    explicacio: |-
+      Els empleats públics estan obligats a relacionar-se electrònicament en els tràmits que facin per raó de la seva condició, en la forma que determini cada administració. En els altres tràmits, com qualsevol persona física, poden escollir el canal. També hi estan obligades les persones jurídiques i els professionals col·legiats, en l'exercici de la seva activitat.
+    referencia: |-
+      Art. 14.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G18-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Destinataris de l'assistència
+    origen: |-
+      test2024: tema 18, pregunta 4
+    enunciat: |-
+      A qui han d'assistir les administracions en l'ús de mitjans electrònics, d'acord amb l'article 12 de la Llei 39/2015?
+    opcions:
+      - |-
+        A les persones jurídiques que ho sol·licitin.
+      - |-
+        Als interessats no obligats que ho sol·licitin.
+      - |-
+        A tothom, també als obligats, encara que no ho demanin.
+      - |-
+        Només a les persones que no tenen cap certificat.
+    correcta: B
+    explicacio: |-
+      Les administracions han de garantir que les persones no obligades a la via electrònica s'hi puguin relacionar, i les han d'assistir, si ho demanen, en la identificació i la signatura, la presentació a registre i l'obtenció de còpies autèntiques. Les persones jurídiques estan obligades a relacionar-se electrònicament.
+    referencia: |-
+      Art. 12 Llei 39/2015
+    revisio: revisada
+
+  - id: G18-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Drets de l'article 13
+    origen: |-
+      test2024: tema 18, pregunta 5
+    enunciat: |-
+      Quin d'aquests no és un dels drets que l'article 13 de la Llei 39/2015 reconeix a les persones en les seves relacions amb les administracions?
+    opcions:
+      - |-
+        Ser assistides en l'ús de mitjans electrònics.
+      - |-
+        Obtenir i utilitzar mitjans d'identificació i signatura.
+      - |-
+        La seguretat i confidencialitat de les seves dades.
+      - |-
+        Usar qualsevol llengua oficial davant qualsevol administració.
+    correcta: D
+    explicacio: |-
+      L'article 13 reconeix, entre altres, el dret a ser assistit en l'ús de mitjans electrònics, a obtenir i utilitzar els mitjans d'identificació i signatura i a la protecció de dades, en particular la seguretat i confidencialitat. El dret lingüístic és a utilitzar les llengües oficials al territori de la comunitat autònoma corresponent.
+    referencia: |-
+      Art. 13 Llei 39/2015
+    revisio: revisada
+
+  - id: G18-016
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      idCAT Mòbil
+    origen: |-
+      test2024: tema 18, pregunta 6
+    enunciat: |-
+      Quin sistema d'identificació funciona sense certificat, amb un codi d'un sol ús que s'envia al mòbil?
+    opcions:
+      - |-
+        L'idCAT Mòbil.
+      - |-
+        L'idCAT Certificat.
+      - |-
+        La T-CAT.
+      - |-
+        El segell d'òrgan.
+    correcta: A
+    explicacio: |-
+      L'idCAT Mòbil és un sistema d'identificació sense certificat, de clau concertada, amb un codi d'un sol ús enviat al mòbil. L'idCAT Certificat és un certificat qualificat de persona física per a la ciutadania, la T-CAT és el certificat qualificat del personal públic i el segell d'òrgan serveix per a les actuacions automatitzades.
+    referencia: |-
+      Sistemes d'identificació i signatura a Catalunya
+    revisio: revisada
+
+  - id: G18-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Règim especial de presentació
+    origen: |-
+      test2024: tema 18, pregunta 7
+    enunciat: |-
+      Una norma estableix un règim especial de presentació per a un tràmit, i una persona hi presenta un document per una altra via. Quina conseqüència té?
+    opcions:
+      - |-
+        Es tramet d'ofici a la via de presentació correcta.
+      - |-
+        És vàlid, perquè els registres són interoperables.
+      - |-
+        Es té per no presentat.
+      - |-
+        S'admet si s'ha presentat dins de termini.
+    correcta: C
+    explicacio: |-
+      El registre ha d'anotar també els documents presentats fora de termini o amb defectes, perquè no en valora el contingut. Però quan una norma estableix un règim especial de presentació, els documents presentats per una altra via es tenen per no presentats (art. 16.8 Llei 39/2015).
+    referencia: |-
+      Art. 16.8 Llei 39/2015
+    revisio: revisada
+
+  - id: G18-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Comunicacions que no s'anoten al registre
+    origen: |-
+      test2024: tema 18, pregunta 8
+    enunciat: |-
+      Quina d'aquestes comunicacions no s'anota com a entrada al registre?
+    opcions:
+      - |-
+        Una comunicació entre unitats del mateix registre.
+      - |-
+        Una sol·licitud presentada fora del termini fixat.
+      - |-
+        Unes al·legacions amb defectes de forma evidents.
+      - |-
+        Un escrit que s'adreça a una altra administració.
+    correcta: A
+    explicacio: |-
+      Les comunicacions internes entre unitats que comparteixen el mateix registre no s'hi anoten com a entrades. El registre ha d'anotar els documents presentats fora de termini o amb defectes, i també els adreçats a altres administracions, que es transmeten pels sistemes interoperables.
+    referencia: |-
+      Art. 16 Llei 39/2015
+    revisio: revisada
+
+  - id: G18-019
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Presentació a Correus
+    origen: |-
+      test2024: tema 18, pregunta 9
+    enunciat: |-
+      Es pot presentar a una oficina de Correus un document adreçat a l'Administració General de l'Estat?
+    opcions:
+      - |-
+        No, perquè Correus no és cap lloc de presentació.
+      - |-
+        Sí, en la forma reglamentària, amb el segell a la primera pàgina.
+      - |-
+        Sí, però només si l'oficina és a la mateixa comunitat autònoma.
+      - |-
+        Sí, però només si l'oficina té conveni amb l'òrgan destinatari.
+    correcta: B
+    explicacio: |-
+      Les oficines de Correus són un dels llocs de presentació de l'art. 16.4 de la Llei 39/2015, en la forma que s'estableixi reglamentàriament: en sobre obert, perquè s'hi estampi el segell de Correus a la primera pàgina del document. No cal conveni ni que l'oficina sigui a la mateixa comunitat.
+    referencia: |-
+      Art. 16.4.b Llei 39/2015
+    revisio: revisada
+
+  - id: G18-020
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Llocs de presentació
+    origen: |-
+      test2024: tema 18, pregunta 10
+    enunciat: |-
+      Quin d'aquests no és un lloc de presentació de documents previst per l'article 16.4 de la Llei 39/2015?
+    opcions:
+      - |-
+        El registre electrònic d'una altra administració.
+      - |-
+        Una oficina consular d'Espanya a l'estranger.
+      - |-
+        Una oficina d'assistència en matèria de registres.
+      - |-
+        L'adreça de correu electrònic ordinari de l'òrgan.
+    correcta: D
+    explicacio: |-
+      Es poden presentar documents al registre electrònic de l'administració destinatària o de qualsevol altra, a les oficines de Correus, a les representacions diplomàtiques i oficines consulars d'Espanya a l'estranger i a les oficines d'assistència en matèria de registres. Un correu electrònic ordinari no equival a una presentació registral.
+    referencia: |-
+      Art. 16.4 Llei 39/2015
+    revisio: revisada
+
+  - id: G18-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dret a escollir el canal
+    enunciat: |-
+      Una persona física no obligada comença un tràmit per mitjans electrònics. Pot passar al canal presencial durant la tramitació?
+    opcions:
+      - |-
+        Sí, pot escollir en tot moment el mitjà i canviar-lo durant la tramitació.
+      - |-
+        No, el canal triat en iniciar el tràmit la vincula fins a la resolució final.
+      - |-
+        Només si l'òrgan competent ho autoritza per resolució motivada i expressa.
+      - |-
+        Només si acredita que no disposa dels mitjans electrònics per continuar.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 14.1 Llei 39/2015**, les **persones físiques** poden escollir **en tot moment** si es comuniquen amb les administracions per mitjans electrònics o no, i el mitjà triat **es pot modificar en qualsevol moment**, llevat que estiguin obligades a la via electrònica. No cal autorització ni justificació. El canvi té efectes a partir del cinquè dia hàbil següent a aquell en què l'òrgan en té constància (art. 3.2 RD 203/2021).
+    referencia: |-
+      Art. 14.1 Llei 39/2015; art. 3 RD 203/2021.
+    revisio: revisada
+
+  - id: G18-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Identificació i signatura
+    enunciat: |-
+      Què acredita la signatura electrònica que no acredita la simple identificació electrònica?
+    opcions:
+      - |-
+        La residència de la persona i la seva capacitat d'obrar davant l'Administració.
+      - |-
+        La voluntat i el consentiment del signant, i la integritat del document.
+      - |-
+        La data i l'hora oficials en què el document entra al registre electrònic.
+      - |-
+        El pagament de les taxes que corresponen al tràmit que es presenta.
+    correcta: B
+    explicacio: |-
+      La **identificació** acredita **qui** actua. La **signatura** acredita, a més, l'**autenticitat de la voluntat i el consentiment** del signant i la **integritat i inalterabilitat** del document. Per això, amb caràcter general n'hi ha prou amb la identificació, i la signatura només s'exigeix en els actes de l'art. 11.2 Llei 39/2015. La data i l'hora de presentació les acredita el rebut de registre.
+    referencia: |-
+      Arts. 9 a 11 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Atenció multicanal: canal telefònic
+    enunciat: |-
+      Quin és el servei telefònic d'informació i atenció ciutadana de la Generalitat de Catalunya?
+    opcions:
+      - |-
+        El 112, servei d'atenció a les emergències de Catalunya.
+      - |-
+        El 060, servei d'informació administrativa general.
+      - |-
+        El 012, servei d'informació i atenció ciutadana.
+      - |-
+        El 010, servei d'atenció a la ciutadania de la Generalitat.
+    correcta: C
+    explicacio: |-
+      El canal telefònic de l'atenció ciutadana de la Generalitat és el **012**, que s'integra en el model multicanal amb les oficines d'atenció ciutadana (canal presencial) i el web gencat.cat i la Seu electrònica (canal digital). El 112 és el telèfon d'emergències, el 060 era el número d'informació de l'Administració General de l'Estat i el 010 l'utilitzen alguns ajuntaments.
+    referencia: |-
+      Decret 76/2020, d'Administració digital.
+    revisio: revisada
+
+  - id: G18-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Atenció omnicanal
+    enunciat: |-
+      Què caracteritza el model d'atenció omnicanal pel qual aposta el Decret 76/2020?
+    opcions:
+      - |-
+        Que cada canal tramita només un tipus de gestió diferent dels altres canals.
+      - |-
+        Que l'atenció es fa exclusivament per mitjans electrònics i sense oficines.
+      - |-
+        Que la persona ha de triar un sol canal per a totes les seves gestions.
+      - |-
+        Que la persona pot iniciar una gestió en un canal i continuar-la en un altre.
+    correcta: D
+    explicacio: |-
+      L'atenció **multicanal** combina canals presencials, telefònics i digitals. El model **omnicanal** del Decret 76/2020 va més enllà: **integra els canals** perquè la persona pugui **iniciar una gestió en un canal i continuar-la en un altre** amb informació coherent. No suprimeix l'atenció presencial ni obliga a triar un únic canal.
+    referencia: |-
+      Decret 76/2020, d'Administració digital.
+    revisio: revisada
+
+  - id: G18-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Atenció presencial
+    enunciat: |-
+      Segons l'art. 21 de la Llei 26/2010, en la redacció de la Llei 9/2025, com s'ha de garantir l'atenció presencial a la ciutadania?
+    opcions:
+      - |-
+        Sense cita prèvia obligatòria, tot i que es pot demanar cita voluntàriament.
+      - |-
+        Només amb cita prèvia, que s'ha de sol·licitar per mitjans electrònics.
+      - |-
+        Només per a les persones que no estan obligades a la via electrònica.
+      - |-
+        Amb cita prèvia obligatòria, excepte per presentar recursos administratius.
+    correcta: A
+    explicacio: |-
+      La **Llei 9/2025** va reforçar els drets d'atenció en el règim català: l'**art. 21 Llei 26/2010** garanteix l'**atenció presencial sense cita prèvia obligatòria**, sens perjudici que la persona pugui demanar cita voluntàriament. La garantia no es limita a les persones no obligades ni té excepcions per tipus de tràmit.
+    referencia: |-
+      Art. 21 Llei 26/2010 (modificat per la Llei 9/2025).
+    revisio: revisada
+
+  - id: G18-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Espai digital del ciutadà
+    enunciat: |-
+      Què és l'àrea privada de la Seu electrònica de la Generalitat?
+    opcions:
+      - |-
+        L'espai públic on es publiquen els anuncis i edictes de les administracions.
+      - |-
+        L'espai personal i autenticat on la persona consulta tràmits i notificacions.
+      - |-
+        L'aplicació interna on el personal públic tramita els expedients electrònics.
+      - |-
+        El servei que permet demanar cita prèvia a les oficines d'atenció ciutadana.
+    correcta: B
+    explicacio: |-
+      L'**àrea privada** de la Seu electrònica és l'**espai personal i autenticat** des del qual la ciutadania consulta l'estat dels seus tràmits, les seves dades i documents, i accedeix a les **notificacions** i altres serveis. Es distingeix de la informació pública, accessible sense identificació, com els anuncis o el catàleg de tràmits.
+    referencia: |-
+      Decret 76/2020, d'Administració digital.
+    revisio: revisada
+
+  - id: G18-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Còpies autèntiques
+    enunciat: |-
+      Quina validesa té una còpia autèntica d'un document expedida per l'òrgan competent?
+    opcions:
+      - |-
+        Té valor de simple còpia informativa, sense eficàcia jurídica pròpia.
+      - |-
+        Té validesa només dins del procediment per al qual s'ha expedit.
+      - |-
+        Té la mateixa validesa i eficàcia que el document original.
+      - |-
+        Té validesa durant un any, llevat que l'original es modifiqui abans.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 27 Llei 39/2015**, les **còpies autèntiques** de documents públics o privats, expedides pels òrgans que determini cada administració, tenen la **mateixa validesa i eficàcia que els documents originals**. Les poden expedir funcionaris habilitats o actuacions administratives automatitzades, i no tenen limitació temporal ni d'abast procedimental.
+    referencia: |-
+      Art. 27 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Representació electrònica a Catalunya
+    enunciat: |-
+      Quin servei del Consorci AOC gestiona les representacions de persones i empreses davant les administracions catalanes?
+    opcions:
+      - |-
+        e-NOTUM.
+      - |-
+        Via Oberta.
+      - |-
+        e-TAULER.
+      - |-
+        Representa.
+    correcta: D
+    explicacio: |-
+      Quan una persona actua en nom d'una altra o d'una empresa, la representació ha de constar per un mitjà admès (certificat de representant, apoderament *apud acta* o inscripció en un registre d'apoderaments). A Catalunya, el servei **Representa** del Consorci AOC gestiona aquestes **representacions** davant les administracions catalanes. L'e-NOTUM serveix per notificar, Via Oberta per intercanviar dades entre administracions i l'e-TAULER per publicar anuncis i edictes.
+    referencia: |-
+      Art. 6 Llei 39/2015; serveis del Consorci AOC.
+    revisio: revisada
+
+  - id: G18-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Segell electrònic
+    enunciat: |-
+      Què garanteix el segell electrònic?
+    opcions:
+      - |-
+        L'origen i la integritat de les dades d'una persona jurídica.
+      - |-
+        La voluntat personal d'una persona física de signar un document.
+      - |-
+        La data i l'hora de recepció d'una notificació electrònica.
+      - |-
+        L'anonimat de qui presenta un document al registre electrònic.
+    correcta: A
+    explicacio: |-
+      El **segell electrònic** garanteix l'**origen i la integritat** de dades d'una **persona jurídica** o d'un òrgan administratiu, a diferència de la signatura, que expressa la voluntat d'una persona física. En les actuacions administratives automatitzades es pot fer servir el segell electrònic d'òrgan o el codi segur de verificació (art. 42 Llei 40/2015).
+    referencia: |-
+      Reglament (UE) 910/2014 (eIDAS); art. 42 Llei 40/2015.
+    revisio: revisada
+
+  - id: G18-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Obligats: professionals col·legiats
+    enunciat: |-
+      Una arquitecta, de col·legiació obligatòria, presenta a títol personal una sol·licitud d'ajut per als seus fills i, en un altre tràmit, un projecte en exercici de la professió. En quin cas està obligada a relacionar-se electrònicament, d'acord amb l'art. 14.2 Llei 39/2015?
+    opcions:
+      - |-
+        En els dos tràmits, perquè la col·legiació obligatòria l'obliga en tot cas.
+      - |-
+        Només en el tràmit que fa en exercici de la seva activitat professional.
+      - |-
+        En cap dels dos, perquè és una persona física i pot escollir sempre el canal.
+      - |-
+        Només en la sol·licitud d'ajut, perquè és un procediment de concurrència.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 14.2.c Llei 39/2015**, estan obligats a relacionar-se electrònicament els qui exerceixen una **activitat professional amb col·legiació obligatòria**, però només **en els tràmits que facin en exercici d'aquesta activitat** (també els notaris i els registradors). En la resta de tràmits, com un ajut personal, l'arquitecta actua com a persona física i pot triar el canal, llevat que una norma reglamentària l'hi obligui (art. 14.3).
+    referencia: |-
+      Art. 14.2 i 14.3 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Obligats: representants
+    enunciat: |-
+      Una persona física actua com a representant d'una societat limitada en un procediment. Per quin canal s'ha de relacionar amb l'Administració en aquest procediment?
+    opcions:
+      - |-
+        Pel canal que triï, perquè una persona física no hi està mai obligada.
+      - |-
+        Pel canal electrònic només si la societat ho ha previst en l'apoderament.
+      - |-
+        Per mitjans electrònics, perquè representa un interessat obligat.
+      - |-
+        Pel canal presencial, perquè la representació s'ha d'acreditar en persona.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 14.2.d Llei 39/2015**, estan obligats a relacionar-se electrònicament els qui **representin un interessat que estigui obligat** a fer-ho. Com que la societat limitada, com a persona jurídica, és obligada (art. 14.2.a), el seu representant també ho és en aquest procediment, tot i ser una persona física. La representació es pot acreditar electrònicament (apoderament *apud acta* o registre d'apoderaments).
+    referencia: |-
+      Art. 14.2 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Extensió reglamentària de l'obligació
+    enunciat: |-
+      Quin col·lectiu de persones físiques inclou el Decret 76/2020 entre els obligats a relacionar-se electrònicament amb l'Administració de la Generalitat?
+    opcions:
+      - |-
+        Les persones jubilades, en els tràmits de prestacions socials.
+      - |-
+        Els estudiants universitaris, en els tràmits de matrícula i de beques.
+      - |-
+        Les persones beneficiàries de la renda garantida de ciutadania.
+      - |-
+        Els autònoms, quan actuen en la seva condició d'empresaris.
+    correcta: D
+    explicacio: |-
+      L'**art. 14.3 Llei 39/2015** permet estendre reglamentàriament l'obligació a col·lectius de persones físiques que, per raó de la capacitat econòmica o tècnica, la dedicació professional o altres motius, tinguin accés i disponibilitat dels mitjans electrònics. A la Generalitat, el **Decret 76/2020** hi inclou, entre altres, els **autònoms** o empresaris individuals quan actuen en aquesta condició i els participants en determinats **processos selectius**. Els col·lectius de les altres opcions no hi figuren.
+    referencia: |-
+      Art. 14.3 Llei 39/2015; arts. 73 i 85 Decret 76/2020.
+    revisio: revisada
+
+  - id: G18-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Serveis proactius i personalitzats
+    enunciat: |-
+      Quin requisit exigeix l'art. 40 bis de la Llei 26/2010 perquè l'Administració presti a una persona serveis proactius i personalitzats?
+    opcions:
+      - |-
+        El consentiment exprés, informat i específic de la persona per a cada servei.
+      - |-
+        La inscripció prèvia de la persona en el registre de funcionaris habilitats.
+      - |-
+        Una sol·licitud formal per a cada actuació, presentada al registre electrònic.
+      - |-
+        El consentiment tàcit, que es presumeix si la persona no s'hi oposa en un mes.
+    correcta: A
+    explicacio: |-
+      L'**art. 40 bis Llei 26/2010**, introduït per la Llei 9/2025, regula els **serveis proactius i personalitzats**, que requereixen el **consentiment exprés, informat i específic** de la persona **per a cada servei**. La persona pot revocar el consentiment i rectificar les dades, i l'Administració gestiona aquestes autoritzacions mitjançant un **registre de consentiments**. No n'hi ha prou amb un consentiment tàcit, i la proactivitat fa innecessària una sol·licitud per a cada actuació.
+    referencia: |-
+      Art. 40 bis Llei 26/2010 (Llei 9/2025).
+    revisio: revisada
+
+  - id: G18-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Còpia en paper d'un document electrònic
+    enunciat: |-
+      Què ha d'incloure la còpia en paper d'un document electrònic perquè sigui autèntica?
+    opcions:
+      - |-
+        La signatura manuscrita del cap de la unitat que custodia l'original.
+      - |-
+        Un codi segur de verificació que permeti contrastar-la amb l'original.
+      - |-
+        El segell de registre de sortida i la data d'impressió del document.
+      - |-
+        Una diligència de l'oficina de registre que n'acrediti la digitalització.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 27.3 Llei 39/2015**, les còpies en paper de documents electrònics han d'incloure un **codi generat electrònicament o un altre sistema de verificació** (habitualment el **codi segur de verificació**, CSV) que permeti contrastar-ne l'autenticitat accedint als arxius electrònics de l'òrgan emissor. La còpia electrònica d'un document en paper, en canvi, s'obté per digitalització, amb la imatge i les metadades corresponents.
+    referencia: |-
+      Art. 27 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Arxiu electrònic únic
+    enunciat: |-
+      Quina obligació imposa l'art. 17 de la Llei 39/2015 a cada administració respecte als documents dels procediments finalitzats?
+    opcions:
+      - |-
+        Destruir-los un cop transcorreguts cinc anys des de la resolució.
+      - |-
+        Trametre'ls a l'Arxiu Nacional en paper en el termini d'un any.
+      - |-
+        Mantenir un arxiu electrònic únic que en garanteixi la conservació.
+      - |-
+        Publicar-los íntegrament al portal de transparència corresponent.
+    correcta: C
+    explicacio: |-
+      L'**art. 17 Llei 39/2015** obliga cada administració a mantenir un **arxiu electrònic únic** dels documents electrònics corresponents a **procediments finalitzats**, en un format que en garanteixi l'**autenticitat, la integritat i la conservació**, i també la consulta. No preveu una destrucció automàtica ni una tramesa en paper, i la publicitat activa es regeix per la normativa de transparència.
+    referencia: |-
+      Art. 17 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Actuació administrativa automatitzada
+    enunciat: |-
+      Quins sistemes de signatura pot utilitzar l'Administració en les actuacions administratives automatitzades (art. 42 Llei 40/2015)?
+    opcions:
+      - |-
+        Només la signatura qualificada del titular de l'òrgan que les aprova.
+      - |-
+        La signatura avançada del funcionari que supervisa el sistema informàtic.
+      - |-
+        Qualsevol sistema de clau concertada amb registre previ de l'òrgan.
+      - |-
+        El segell electrònic d'òrgan o el codi segur de verificació (CSV).
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 42 Llei 40/2015**, en l'actuació administrativa automatitzada cada administració pot determinar com a sistemes de signatura el **segell electrònic** d'administració pública, òrgan, organisme o entitat, basat en un certificat qualificat, o el **codi segur de verificació** (CSV) vinculat a l'òrgan, que permet contrastar la integritat del document accedint a la seu electrònica. No hi intervé directament cap persona física signant.
+    referencia: |-
+      Art. 42 Llei 40/2015.
+    revisio: revisada
+
+  - id: G18-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Funcionaris habilitats i apoderaments
+    enunciat: |-
+      Quina diferència hi ha entre el registre de funcionaris habilitats i el registre electrònic d'apoderaments?
+    opcions:
+      - |-
+        El primer acredita una habilitació per assistir; el segon, una representació de l'interessat.
+      - |-
+        El primer és estatal i el segon autonòmic, però tots dos acrediten la mateixa relació jurídica.
+      - |-
+        El primer inscriu els representants de les empreses; el segon, els dels particulars.
+      - |-
+        El primer és voluntari per a les administracions; el segon només existeix a l'Estat.
+    correcta: A
+    explicacio: |-
+      El **registre de funcionaris habilitats** (art. 12.3 Llei 39/2015) acredita una **habilitació d'assistència**: el personal que pot identificar o signar per les persones no obligades que ho demanin. El **registre electrònic d'apoderaments** (art. 6) acredita una **representació** conferida per l'interessat. Són relacions jurídiques diferents, i cada administració ha de mantenir tots dos registres, interoperables amb els de les altres administracions.
+    referencia: |-
+      Arts. 6 i 12 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Canvi de canal
+    enunciat: |-
+      Una persona física no obligada comunica a l'òrgan competent que vol deixar de relacionar-se per mitjans electrònics. Des de quan té efecte el canvi, segons el RD 203/2021?
+    opcions:
+      - |-
+        Des del mateix dia en què l'òrgan rep la comunicació de la persona.
+      - |-
+        Des del cinquè dia hàbil següent a aquell en què l'òrgan en té constància.
+      - |-
+        Des del desè dia hàbil següent a la presentació de la comunicació.
+      - |-
+        Des de l'inici del mes següent a aquell en què es presenta la comunicació.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 3.2 RD 203/2021**, l'opció de comunicar-se o no per mitjans electrònics, o la modificació d'aquesta opció, produeix efectes a partir del **cinquè dia hàbil següent** a aquell en què l'òrgan competent per tramitar el procediment **en tingui constància**. Així s'evita que un canvi sobtat de canal afecti notificacions que ja s'estaven practicant.
+    referencia: |-
+      Art. 3.2 RD 203/2021.
+    revisio: revisada
+
+  - id: G18-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sistemes de clau concertada
+    enunciat: |-
+      Una administració vol admetre un sistema d'identificació de clau concertada que no es basa en certificats electrònics. Quin requisit ha de complir?
+    opcions:
+      - |-
+        L'aprovació del Consell de Ministres, que la pot denegar per raons d'oportunitat.
+      - |-
+        Un informe favorable de l'Agència Espanyola de Protecció de Dades sobre el sistema.
+      - |-
+        L'autorització prèvia de l'Estat, que només es pot denegar per seguretat pública.
+      - |-
+        La inscripció del sistema a la llista europea de confiança de prestadors qualificats.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 9.2.c Llei 39/2015**, els sistemes de **clau concertada** i altres que les administracions considerin vàlids requereixen el registre previ de l'usuari. Si no es basen en certificats, cal l'**autorització prèvia de la Secretaria General d'Administració Digital** del ministeri competent, que **només es pot denegar per motius de seguretat pública**, amb un informe vinculant de la Secretaria d'Estat de Seguretat. La llista de confiança es refereix als prestadors de certificats qualificats.
+    referencia: |-
+      Art. 9.2 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Eficàcia dels sistemes acceptats per l'Estat
+    enunciat: |-
+      Quin efecte té que l'Administració General de l'Estat accepti un sistema d'identificació (art. 9.3 Llei 39/2015)?
+    opcions:
+      - |-
+        Obliga totes les administracions a utilitzar-lo com a sistema únic d'identificació.
+      - |-
+        Només permet acreditar la identitat en els procediments de competència estatal.
+      - |-
+        Permet acreditar la identitat davant les comunitats autònomes, però no davant els ens locals.
+      - |-
+        Permet acreditar la identitat davant totes les administracions, llevat de prova en contra.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 9.3 Llei 39/2015**, l'acceptació d'algun d'aquests sistemes per l'**Administració General de l'Estat** serveix per acreditar davant **totes les administracions públiques**, **llevat de prova en contra**, la identificació electrònica dels interessats. No converteix el sistema en únic ni obligatori, i no té cap limitació per nivells d'administració. A més, les administracions han de garantir que els sistemes basats en certificats qualificats es puguin fer servir en tots els procediments.
+    referencia: |-
+      Art. 9.3 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tipus de poders inscriptibles
+    enunciat: |-
+      Quins tipus de poders es poden inscriure en el registre electrònic d'apoderaments (art. 6.4 Llei 39/2015)?
+    opcions:
+      - |-
+        Generals, per actuar davant una administració o organisme concret, o per a tràmits determinats.
+      - |-
+        Només poders per a tràmits determinats, perquè els generals s'han d'atorgar davant notari.
+      - |-
+        Generals o especials, sempre que s'hagin atorgat prèviament en escriptura pública notarial.
+      - |-
+        Només poders generals, que habiliten per a qualsevol tràmit davant qualsevol administració.
+    correcta: A
+    explicacio: |-
+      L'**art. 6.4 Llei 39/2015** preveu tres tipus de poders inscriptibles: un **poder general** perquè el representant pugui actuar en nom del poderdant en qualsevol actuació administrativa i davant de qualsevol administració; un poder per actuar davant d'una **administració o organisme concret**, i un poder per fer únicament **determinats tràmits**. Es poden atorgar per compareixença electrònica o personal (*apud acta*), sense necessitat d'escriptura notarial.
+    referencia: |-
+      Art. 6 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Apoderament apud acta
+    enunciat: |-
+      Com es pot atorgar un apoderament *apud acta*?
+    opcions:
+      - |-
+        Només davant notari, que n'ha de trametre còpia autèntica al registre.
+      - |-
+        Per compareixença electrònica a la seu o personal a les oficines de registre.
+      - |-
+        Només per compareixença personal davant el secretari de l'òrgan que resol.
+      - |-
+        Mitjançant un document privat signat i presentat en paper a qualsevol registre.
+    correcta: B
+    explicacio: |-
+      L'apoderament *apud acta* es pot fer per **compareixença electrònica** a la seu electrònica corresponent o per **compareixença personal** a les **oficines d'assistència en matèria de registres** (art. 6.5 Llei 39/2015), que el tramiten presencialment. No exigeix notari ni es limita a una compareixença davant l'òrgan que resol, i un simple document privat no equival a aquesta forma d'apoderament.
+    referencia: |-
+      Art. 6.5 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Registre i termini per resoldre
+    enunciat: |-
+      En un procediment iniciat a sol·licitud, des de quan es compta el termini màxim per resoldre si la persona presenta l'escrit a l'oficina de registre d'una altra administració?
+    opcions:
+      - |-
+        Des de la data de presentació a l'oficina de l'altra administració, segons el rebut.
+      - |-
+        Des de la data en què l'òrgan instructor obre formalment l'expedient.
+      - |-
+        Des de la data d'entrada en el registre electrònic de l'administració competent.
+      - |-
+        Des de l'endemà de la notificació a l'interessat de l'acord d'iniciació.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 21.3.b Llei 39/2015**, en els procediments iniciats a sol·licitud, el termini màxim per resoldre es compta des de la data en què la sol·licitud **ha tingut entrada en el registre electrònic de l'administració o organisme competent** per tramitar-la, i aquesta data s'ha de comunicar a l'interessat. La data de presentació a l'oficina, que acredita el rebut, val per al compliment dels terminis de la persona interessada, però no per començar a comptar el termini de resolució.
+    referencia: |-
+      Arts. 21.3 i 31 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Classes de signatura (eIDAS)
+    enunciat: |-
+      Segons el Reglament eIDAS, què ha de reunir una signatura electrònica per ser qualificada?
+    opcions:
+      - |-
+        Ha d'estar vinculada al signant i permetre detectar canvis posteriors, sense més requisits.
+      - |-
+        Ha d'utilitzar un certificat qualificat, encara que no sigui una signatura avançada.
+      - |-
+        Ha de ser creada pel signant en presència d'un funcionari habilitat de l'Administració.
+      - |-
+        Ha de ser avançada, creada amb un dispositiu qualificat i basada en un certificat qualificat.
+    correcta: D
+    explicacio: |-
+      El **Reglament eIDAS** distingeix tres nivells: la signatura **simple**, l'**avançada** (vinculada al signant de manera única, que permet identificar-lo, creada amb dades que controla i que detecta qualsevol modificació posterior) i la **qualificada**, que és una **signatura avançada creada amb un dispositiu qualificat** de creació de signatura i **basada en un certificat qualificat**. Només la qualificada té un efecte jurídic equivalent a la signatura manuscrita. L'opció A descriu només l'avançada.
+    referencia: |-
+      Arts. 3 i 25 Reglament (UE) 910/2014 (eIDAS).
+    revisio: revisada
+
+  - id: G18-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Identificació admesa com a signatura
+    enunciat: |-
+      Quan es pot admetre un sistema d'identificació electrònica com a sistema de signatura (art. 10.4 Llei 39/2015)?
+    opcions:
+      - |-
+        Quan ho prevegi la normativa i permeti acreditar la voluntat i el consentiment.
+      - |-
+        Quan el sistema es basi en un certificat qualificat de segell d'una persona jurídica.
+      - |-
+        Quan l'interessat ho sol·liciti expressament en el formulari de la sol·licitud.
+      - |-
+        Mai, perquè la identificació i la signatura han de ser sistemes diferents.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 10.4 Llei 39/2015**, quan així ho disposi expressament la normativa reguladora aplicable, les administracions poden admetre els **sistemes d'identificació** com a **sistema de signatura** si permeten **acreditar l'autenticitat de l'expressió de la voluntat i el consentiment** dels interessats. Per tant, no està prohibit, però no depèn de la petició de l'interessat ni del tipus de certificat.
+    referencia: |-
+      Art. 10.4 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Registres dels organismes dependents
+    enunciat: |-
+      Poden els organismes públics vinculats o dependents d'una administració tenir un registre electrònic propi?
+    opcions:
+      - |-
+        No, perquè cada administració només pot tenir un registre electrònic general.
+      - |-
+        Sí, si és plenament interoperable i interconnectat amb el registre general.
+      - |-
+        Sí, però els documents que hi entrin no computen a efectes de terminis.
+      - |-
+        Només si la seva llei de creació els exclou de l'aplicació de la Llei 39/2015.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 16.1 Llei 39/2015**, cada administració disposa d'un **registre electrònic general**, i els organismes públics vinculats o dependents **poden disposar del seu propi registre electrònic**, que ha de ser **plenament interoperable i interconnectat** amb el registre general de l'administració de la qual depenen. Els documents que hi entren produeixen els efectes registrals ordinaris.
+    referencia: |-
+      Art. 16.1 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Funcions de les oficines d'assistència
+    enunciat: |-
+      Quina d'aquestes funcions correspon a les oficines d'assistència en matèria de registres?
+    opcions:
+      - |-
+        Decidir sobre l'admissió dels escrits presentats fora del termini establert.
+      - |-
+        Inscriure les representacions en el registre de funcionaris habilitats.
+      - |-
+        Practicar notificacions per compareixença espontània si l'interessat ho demana.
+      - |-
+        Comprovar que la documentació és completa abans d'anotar-ne la presentació.
+    correcta: C
+    explicacio: |-
+      Les **oficines d'assistència en matèria de registres** informen i assisteixen en l'ús de mitjans electrònics, anoten la presentació i lliuren el rebut, digitalitzen els documents en paper, tramiten apoderaments *apud acta* presencials, **practiquen notificacions per compareixença espontània** quan l'interessat o el representant ho demanen i comuniquen el codi de l'òrgan destinatari. No valoren el contingut ni el termini dels escrits: l'admissió la decideix l'òrgan destinatari. El registre de funcionaris habilitats no inscriu representacions.
+    referencia: |-
+      Arts. 16, 41 i 66 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Oficines d'atenció i punts de registre
+    enunciat: |-
+      Quina distinció fa el Decret 76/2020 entre les oficines d'atenció ciutadana i els punts de registre i digitalització?
+    opcions:
+      - |-
+        Les oficines només atenen per telèfon; els punts, presencialment.
+      - |-
+        Les oficines són municipals; els punts depenen sempre de la Generalitat.
+      - |-
+        Les oficines només registren; els punts informen i assessoren la ciutadania.
+      - |-
+        Les oficines tenen funcions àmplies; els punts, funcions més limitades.
+    correcta: D
+    explicacio: |-
+      El **Decret 76/2020** distingeix les **oficines d'atenció ciutadana**, amb **funcions àmplies** d'informació i assistència, dels **punts de registre i digitalització**, amb **funcions més limitades** (bàsicament, anotar la presentació i digitalitzar documents). Tots dos són canals presencials; l'atenció telefònica correspon al 012. Les administracions han de publicar a la seu electrònica la relació actualitzada de les seves oficines.
+    referencia: |-
+      Decret 76/2020, d'Administració digital.
+    revisio: revisada
+
+  - id: G18-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Aportació de còpies i acarament
+    enunciat: |-
+      Una persona aporta la còpia d'un document en un procediment. Quan pot l'Administració demanar-li l'original?
+    opcions:
+      - |-
+        Motivadament, si la rellevància del document o dubtes sobre la còpia ho exigeixen.
+      - |-
+        Sempre que l'òrgan ho consideri convenient, sense necessitat de motivar-ho.
+      - |-
+        Només si la persona no ha signat electrònicament la còpia que ha aportat.
+      - |-
+        Mai, perquè les còpies aportades tenen la mateixa validesa que els originals.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 28.5 Llei 39/2015**, els interessats aporten **còpies** i en responen de la veracitat, llevat que la normativa exigeixi els originals amb caràcter excepcional. **Excepcionalment**, quan la **rellevància del document** en el procediment ho exigeixi o hi hagi **dubtes derivats de la qualitat de la còpia**, l'Administració pot sol·licitar **de manera motivada** l'acarament amb l'original. Les còpies simples aportades no equivalen a còpies autèntiques.
+    referencia: |-
+      Art. 28 Llei 39/2015.
+    revisio: revisada
+
+  - id: G18-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reforma del Reglament eIDAS
+    enunciat: |-
+      Quina novetat principal introdueix el Reglament (UE) 2024/1183, que modifica el Reglament eIDAS?
+    opcions:
+      - |-
+        Suprimeix la signatura electrònica avançada com a categoria jurídica.
+      - |-
+        Crea la cartera europea d'identitat digital.
+      - |-
+        Imposa un únic prestador de confiança públic per a cada estat membre.
+      - |-
+        Equipara la signatura simple a la manuscrita en tots els estats membres.
+    correcta: B
+    explicacio: |-
+      El **Reglament (UE) 2024/1183** (conegut com a eIDAS 2) modifica el Reglament (UE) 910/2014 i crea la **cartera europea d'identitat digital**, que ha de permetre a les persones identificar-se i compartir atributs i documents de manera segura arreu de la Unió. Manté les categories de signatura (simple, avançada i qualificada), i només la qualificada té un efecte equivalent a la manuscrita. A l'Estat, la Llei 6/2020 regula aspectes dels serveis electrònics de confiança.
+    referencia: |-
+      Reglament (UE) 2024/1183; Llei 6/2020.
+    revisio: revisada

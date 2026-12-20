@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       Art. 117 CE
     revisio: revisada
+
+  - id: G07-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      La Constitució de 1978
+    enunciat: |-
+      En quina data va entrar en vigor la Constitució espanyola?
+    opcions:
+      - |-
+        El 6 de desembre de 1978, dia del referèndum.
+      - |-
+        El 31 d'octubre de 1978, quan la van aprovar les Corts.
+      - |-
+        El 29 de desembre de 1978, amb la publicació al BOE.
+      - |-
+        El 27 de desembre de 1978, quan la va sancionar el rei.
+    correcta: C
+    explicacio: |-
+      La Constitució es va aprovar a les Corts el 31 d'octubre de 1978, es va ratificar en referèndum el 6 de desembre, la va sancionar el rei el 27 de desembre i es va publicar al BOE el **29 de desembre de 1978**, data de la seva **entrada en vigor**.
+    referencia: |-
+      Constitució espanyola
+    revisio: revisada
+
+  - id: G07-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Estructura de la Constitució
+    enunciat: |-
+      Quines parts de la Constitució integren la part dogmàtica?
+    opcions:
+      - |-
+        El títol preliminar i el títol I.
+      - |-
+        Els títols II a X.
+      - |-
+        El preàmbul i les disposicions addicionals.
+      - |-
+        Els títols I, VIII i X.
+    correcta: A
+    explicacio: |-
+      La **part dogmàtica** comprèn el **títol preliminar i el títol I** (principis, valors i drets i deures fonamentals). La **part orgànica** comprèn els títols II a X (institucions, organització territorial i econòmica i reforma).
+    referencia: |-
+      Constitució espanyola
+    revisio: revisada
+
+  - id: G07-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Principis constitucionals
+    enunciat: |-
+      Quins valors superiors de l'ordenament jurídic propugna l'article 1 de la Constitució?
+    opcions:
+      - |-
+        La unitat, la solidaritat, l'autonomia i la igualtat.
+      - |-
+        La legalitat, la jerarquia, la publicitat i la seguretat jurídica.
+      - |-
+        L'eficàcia, la jerarquia, la descentralització i la coordinació.
+      - |-
+        La llibertat, la justícia, la igualtat i el pluralisme polític.
+    correcta: D
+    explicacio: |-
+      L'art. 1 CE configura Espanya com un Estat social i democràtic de dret que propugna com a valors superiors la **llibertat, la justícia, la igualtat i el pluralisme polític**. La legalitat i la jerarquia són principis de l'art. 9.3, i l'eficàcia i la coordinació, principis de l'Administració (art. 103).
+    referencia: |-
+      Arts. 1, 9.3 i 103 CE
+    revisio: revisada
+
+  - id: G07-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Principis constitucionals
+    enunciat: |-
+      Quina és la forma política de l'Estat espanyol segons la Constitució?
+    opcions:
+      - |-
+        La monarquia constitucional.
+      - |-
+        La monarquia parlamentària.
+      - |-
+        La república parlamentària.
+      - |-
+        L'Estat federal.
+    correcta: B
+    explicacio: |-
+      Segons l'art. 1.3 CE, la forma política de l'Estat espanyol és la **monarquia parlamentària**. La sobirania nacional resideix en el poble espanyol, del qual emanen els poders de l'Estat.
+    referencia: |-
+      Art. 1 CE
+    revisio: revisada
+
+  - id: G07-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Nacionalitat i majoria d'edat
+    enunciat: |-
+      A quina edat s'assoleix la majoria d'edat segons l'article 12 de la Constitució?
+    opcions:
+      - |-
+        Als 18 anys.
+      - |-
+        Als 16 anys.
+      - |-
+        Als 21 anys.
+      - |-
+        Als 14 anys.
+    correcta: A
+    explicacio: |-
+      L'art. 12 CE fixa la majoria d'edat als **18 anys**.
+    referencia: |-
+      Art. 12 CE
+    revisio: revisada
+
+  - id: G07-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Garanties dels drets
+    enunciat: |-
+      Quin tipus de llei ha de desenvolupar els drets fonamentals i les llibertats públiques dels articles 15 a 29 de la Constitució?
+    opcions:
+      - |-
+        Una llei ordinària de les Corts Generals.
+      - |-
+        Un decret legislatiu del Govern.
+      - |-
+        Una llei orgànica.
+      - |-
+        Una llei de bases.
+    correcta: C
+    explicacio: |-
+      El desenvolupament dels drets fonamentals i les llibertats públiques dels arts. 15 a 29 està reservat a **llei orgànica** (art. 81.1 CE). La regulació de l'exercici de tots els drets del capítol II requereix llei, que n'ha de respectar el contingut essencial (art. 53.1).
+    referencia: |-
+      Arts. 53 i 81 CE
+    revisio: revisada
+
+  - id: G07-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Composició del Congrés
+    enunciat: |-
+      Quants diputats fixa la LOREG per al Congrés dels Diputats?
+    opcions:
+      - |-
+        300.
+      - |-
+        350.
+      - |-
+        400.
+      - |-
+        266.
+    correcta: B
+    explicacio: |-
+      L'art. 68 CE estableix un mínim de 300 i un màxim de 400 diputats, i la LOREG (LO 5/1985) en fixa **350**. La circumscripció és la província, i Ceuta i Melilla elegeixen un diputat cadascuna.
+    referencia: |-
+      Art. 68 CE; LO 5/1985
+    revisio: revisada
+
+  - id: G07-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Organització jurisdiccional
+    enunciat: |-
+      En quants ordres s'estructura la jurisdicció ordinària?
+    opcions:
+      - |-
+        En dos: civil i penal.
+      - |-
+        En tres: civil, penal i constitucional.
+      - |-
+        En cinc: civil, penal, administratiu, social i militar.
+      - |-
+        En quatre: civil, penal, contenciós administratiu i social.
+    correcta: D
+    explicacio: |-
+      La jurisdicció ordinària té **quatre ordres**: **civil, penal, contenciós administratiu i social**. La jurisdicció militar queda limitada a l'àmbit estrictament castrense i a l'estat de setge, i la constitucional correspon al TC, que no forma part del poder judicial.
+    referencia: |-
+      Títol VI CE; LO 6/1985
+    revisio: revisada
+
+  - id: G07-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      El Govern i l'Administració
+    enunciat: |-
+      Quin és l'òrgan consultiu suprem del Govern segons l'article 107 de la Constitució?
+    opcions:
+      - |-
+        El Consell d'Estat.
+      - |-
+        El Consell General del Poder Judicial.
+      - |-
+        El Tribunal de Comptes.
+      - |-
+        El Consell Econòmic i Social.
+    correcta: A
+    explicacio: |-
+      El **Consell d'Estat** és l'**òrgan consultiu suprem del Govern** (art. 107 CE). El CGPJ és l'òrgan de govern del poder judicial.
+    referencia: |-
+      Art. 107 CE
+    revisio: revisada
+
+  - id: G07-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Reformes de la Constitució
+    enunciat: |-
+      Quin article de la Constitució es va reformar el 2011 per incorporar el principi d'estabilitat pressupostària?
+    opcions:
+      - |-
+        L'article 13.2.
+      - |-
+        L'article 135.
+      - |-
+        L'article 49.
+      - |-
+        L'article 31.
+    correcta: B
+    explicacio: |-
+      La Constitució s'ha reformat tres vegades, sempre pel procediment ordinari: el **1992** (art. 13.2, sufragi passiu dels estrangers en les eleccions municipals), el **2011** (**art. 135**, estabilitat pressupostària) i el **2024** (art. 49, persones amb discapacitat).
+    referencia: |-
+      Arts. 13.2, 49 i 135 CE
+    revisio: revisada
+
+  - id: G07-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Drets dels estrangers
+    enunciat: |-
+      Poden els estrangers exercir el dret de sufragi a Espanya segons l'article 13.2 de la Constitució?
+    opcions:
+      - |-
+        No, perquè l'article 23 només correspon als espanyols, sense excepcions.
+      - |-
+        Sí, en totes les eleccions, si tenen residència legal.
+      - |-
+        Sí, en les eleccions municipals, per tractat o llei i amb reciprocitat.
+      - |-
+        Només en les eleccions autonòmiques del territori on resideixen.
+    correcta: C
+    explicacio: |-
+      Els drets de l'art. 23 corresponen als espanyols, **llevat del sufragi actiu i passiu en les eleccions municipals**, que es pot reconèixer **per tractat o llei** atenent criteris de **reciprocitat** (art. 13.2, reformat el 1992 per incloure el sufragi passiu).
+    referencia: |-
+      Art. 13.2 CE
+    revisio: revisada
+
+  - id: G07-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dret de reunió
+    enunciat: |-
+      Què exigeix el dret de reunió quan es tracta d'una manifestació en un lloc de trànsit públic?
+    opcions:
+      - |-
+        Comunicació prèvia a l'autoritat.
+      - |-
+        Autorització prèvia de l'autoritat governativa.
+      - |-
+        Autorització judicial prèvia.
+      - |-
+        Inscripció prèvia en un registre públic.
+    correcta: A
+    explicacio: |-
+      El dret de reunió **no requereix autorització prèvia**. Les reunions en llocs de trànsit públic i les manifestacions exigeixen **comunicació prèvia** a l'autoritat, que només les pot prohibir per raons fonamentades d'alteració de l'ordre públic amb perill per a persones o béns (art. 21 CE).
+    referencia: |-
+      Art. 21 CE
+    revisio: revisada
+
+  - id: G07-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dret d'associació
+    enunciat: |-
+      Com poden ser dissoltes o suspeses les associacions segons l'article 22 de la Constitució?
+    opcions:
+      - |-
+        Per resolució del Govern, si alteren l'ordre públic.
+      - |-
+        Per acord del registre on estan inscrites.
+      - |-
+        Per decisió de la majoria absoluta del Congrés.
+      - |-
+        Únicament per resolució judicial motivada.
+    correcta: D
+    explicacio: |-
+      Les associacions només poden ser dissoltes o suspeses **per resolució judicial motivada**. S'inscriuen en un registre únicament a efectes de publicitat. Es prohibeixen les associacions secretes i les paramilitars.
+    referencia: |-
+      Art. 22 CE
+    revisio: revisada
+
+  - id: G07-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Legalitat penal i sancionadora
+    enunciat: |-
+      Pot l'Administració civil imposar sancions que impliquin privació de llibertat?
+    opcions:
+      - |-
+        Sí, si ho preveu una llei orgànica.
+      - |-
+        No, ni directament ni subsidiàriament.
+      - |-
+        Sí, però només de manera subsidiària, per impagament.
+      - |-
+        Només en matèria de seguretat ciutadana.
+    correcta: B
+    explicacio: |-
+      Segons l'art. 25.3 CE, l'Administració civil **no pot imposar sancions que impliquin, directament o subsidiàriament, privació de llibertat**.
+    referencia: |-
+      Art. 25 CE
+    revisio: revisada
+
+  - id: G07-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Funcions de la Corona
+    enunciat: |-
+      En quin termini ha de sancionar el rei les lleis aprovades per les Corts Generals?
+    opcions:
+      - |-
+        En un mes, i les pot retornar a les Corts.
+      - |-
+        En deu dies, amb dret de veto suspensiu.
+      - |-
+        En quinze dies, sense dret de veto.
+      - |-
+        En vint dies naturals, si no hi ha urgència.
+    correcta: C
+    explicacio: |-
+      El rei ha de sancionar les lleis aprovades per les Corts en el termini de **quinze dies** (art. 91 CE), i les promulga i n'ordena la publicació. **No disposa de dret de veto**.
+    referencia: |-
+      Art. 91 CE
+    revisio: revisada
+
+  - id: G07-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Funcions de la Corona
+    enunciat: |-
+      Quin límit té l'exercici del dret de gràcia pel rei?
+    opcions:
+      - |-
+        No pot indultar condemnats per delictes contra l'Administració.
+      - |-
+        Necessita l'autorització prèvia del Congrés dels Diputats.
+      - |-
+        Només pot exercir-lo durant les festes nacionals.
+      - |-
+        No pot autoritzar indults generals.
+    correcta: D
+    explicacio: |-
+      El rei exerceix el dret de gràcia d'acord amb la llei, però **no pot autoritzar indults generals** (art. 62.i CE).
+    referencia: |-
+      Art. 62 CE
+    revisio: revisada
+
+  - id: G07-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tribunal Constitucional: composició
+    enunciat: |-
+      Com es distribueixen les propostes de nomenament dels dotze magistrats del Tribunal Constitucional?
+    opcions:
+      - |-
+        Congrés 4, Senat 4, Govern 2 i CGPJ 2.
+      - |-
+        Congrés 6, Senat 4 i Govern 2.
+      - |-
+        Congrés 4, Senat 4 i CGPJ 4.
+      - |-
+        Congrés 3, Senat 3, Govern 3 i CGPJ 3.
+    correcta: A
+    explicacio: |-
+      Els 12 magistrats són nomenats pel rei a proposta del **Congrés (4)** i del **Senat (4)**, per majoria de 3/5, del **Govern (2)** i del **CGPJ (2)**. El mandat és de 9 anys i el Tribunal es renova per terceres parts cada 3 anys.
+    referencia: |-
+      Art. 159 CE
+    revisio: revisada
+
+  - id: G07-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Recurs d'inconstitucionalitat
+    enunciat: |-
+      En quin termini general s'ha d'interposar el recurs d'inconstitucionalitat?
+    opcions:
+      - |-
+        Un mes des de l'entrada en vigor de la norma.
+      - |-
+        Tres mesos des de la publicació de la norma.
+      - |-
+        Sis mesos des de la publicació de la norma.
+      - |-
+        Vint dies des de la notificació de la norma.
+    correcta: B
+    explicacio: |-
+      El termini general és de **tres mesos des de la publicació** de la norma, ampliable a nou mesos en determinats conflictes entre l'Estat i les comunitats autònomes (art. 33.2 LOTC). Estan legitimats el president del Govern, el Defensor del Poble, 50 diputats, 50 senadors i els òrgans executius i, si escau, les assemblees de les comunitats autònomes.
+    referencia: |-
+      Art. 162 CE; art. 33 LO 2/1979
+    revisio: revisada
+
+  - id: G07-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      El Ministeri Fiscal
+    enunciat: |-
+      D'acord amb quins principis actua el Ministeri Fiscal segons l'article 124 de la Constitució?
+    opcions:
+      - |-
+        Independència, inamovibilitat, responsabilitat i exclusivitat jurisdiccional.
+      - |-
+        Eficàcia, jerarquia, descentralització i coordinació.
+      - |-
+        Unitat d'actuació, dependència jeràrquica, legalitat i imparcialitat.
+      - |-
+        Oralitat, publicitat, gratuïtat i motivació.
+    correcta: C
+    explicacio: |-
+      El Ministeri Fiscal actua amb autonomia funcional d'acord amb els principis d'**unitat d'actuació, dependència jeràrquica, legalitat i imparcialitat**. La independència i la inamovibilitat són garanties dels jutges i magistrats. El fiscal general és nomenat pel rei a proposta del Govern, havent escoltat el CGPJ.
+    referencia: |-
+      Art. 124 CE
+    revisio: revisada
+
+  - id: G07-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reforma constitucional
+    enunciat: |-
+      A qui correspon la iniciativa de reforma constitucional?
+    opcions:
+      - |-
+        Al Govern, al Congrés i al Senat, però no a les comunitats autònomes.
+      - |-
+        Al Govern, a les Corts i a 500.000 ciutadans mitjançant iniciativa popular.
+      - |-
+        Només al Govern, amb l'autorització prèvia del Consell d'Estat.
+      - |-
+        Al Govern, al Congrés, al Senat i a les assemblees de les comunitats autònomes.
+    correcta: D
+    explicacio: |-
+      La iniciativa de reforma correspon al **Govern, al Congrés, al Senat i a les assemblees legislatives de les comunitats autònomes**. **No es preveu la iniciativa legislativa popular** en matèria de reforma constitucional.
+    referencia: |-
+      Art. 166 CE
+    revisio: revisada
+
+  - id: G07-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reforma constitucional: procediment ordinari
+    enunciat: |-
+      En el procediment ordinari de reforma constitucional, quan és preceptiu el referèndum de ratificació?
+    opcions:
+      - |-
+        Si ho sol·licita una desena part d'una cambra en quinze dies.
+      - |-
+        Sempre, igual que en el procediment agreujat de l'article 168.
+      - |-
+        Si ho sol·licita la majoria absoluta del Congrés en un mes.
+      - |-
+        Si ho demanen tres assemblees de comunitats autònomes.
+    correcta: A
+    explicacio: |-
+      En el procediment ordinari (art. 167 CE), el referèndum només es fa si ho sol·licita **una desena part dels membres de qualsevol de les cambres** dins dels **quinze dies** següents a l'aprovació. En el procediment agreujat (art. 168) el referèndum és **obligatori**.
+    referencia: |-
+      Arts. 167 i 168 CE
+    revisio: revisada
+
+  - id: G07-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Extradició
+    enunciat: |-
+      Quins delictes s'exclouen de l'extradició segons l'article 13.3 de la Constitució?
+    opcions:
+      - |-
+        Els delictes polítics, inclosos els actes de terrorisme.
+      - |-
+        Els delictes polítics, sense que el terrorisme ho sigui.
+      - |-
+        Els delictes castigats amb penes inferiors a un any.
+      - |-
+        Els delictes comesos per espanyols d'origen a l'estranger.
+    correcta: B
+    explicacio: |-
+      L'extradició es concedeix en compliment d'un tractat o de la llei, atenent el principi de reciprocitat. S'**exclouen els delictes polítics**, però els **actes de terrorisme no tenen aquesta consideració**.
+    referencia: |-
+      Art. 13.3 CE
+    revisio: revisada
+
+  - id: G07-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Suspensió dels drets
+    enunciat: |-
+      Quina diferència hi ha entre l'estat d'alarma i els estats d'excepció i setge pel que fa als drets?
+    opcions:
+      - |-
+        L'estat d'alarma permet suspendre més drets que els altres dos.
+      - |-
+        L'estat d'alarma permet suspendre els mateixos drets que l'excepció.
+      - |-
+        L'estat d'alarma pot limitar drets, però no suspendre'ls.
+      - |-
+        Només l'estat de setge permet suspendre el dret de vaga.
+    correcta: C
+    explicacio: |-
+      Els estats d'**excepció i setge** poden comportar la **suspensió** dels drets enumerats a l'art. 55.1 CE (llibertat personal, domicili, comunicacions, circulació, expressió, reunió, vaga i conflicte col·lectiu). L'**estat d'alarma** permet **limitar** determinats drets, però no suspendre'ls.
+    referencia: |-
+      Arts. 55 i 116 CE; LO 4/1981
+    revisio: revisada
+
+  - id: G07-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Successió i regència
+    enunciat: |-
+      Si no hi ha cap persona a qui correspongui la regència, qui la designa i com s'integra?
+    opcions:
+      - |-
+        El Govern, amb una sola persona de sang reial.
+      - |-
+        Les Corts Generals, amb una, tres o cinc persones.
+      - |-
+        El Tribunal Constitucional, amb tres magistrats.
+      - |-
+        El Congrés, amb dues persones elegides per 3/5.
+    correcta: B
+    explicacio: |-
+      Si no hi ha cap persona a qui correspongui la regència, la nomenen les **Corts Generals** i la integren **una, tres o cinc persones**. Per exercir-la cal ser espanyol i major d'edat (art. 59 CE).
+    referencia: |-
+      Art. 59 CE
+    revisio: revisada
+
+  - id: G07-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mandat dels parlamentaris
+    enunciat: |-
+      Quan s'han de celebrar les eleccions al Congrés després de la terminació del mandat?
+    opcions:
+      - |-
+        Entre els 15 i els 30 dies següents.
+      - |-
+        Dins dels 25 dies següents.
+      - |-
+        Entre els 45 i els 90 dies següents.
+      - |-
+        Entre els 30 i els 60 dies següents.
+    correcta: D
+    explicacio: |-
+      Les eleccions tenen lloc **entre els 30 i els 60 dies** des de la terminació del mandat, i el Congrés electe ha de ser convocat dins dels **25 dies** següents a les eleccions (art. 68.6 CE). El mandat és de quatre anys.
+    referencia: |-
+      Art. 68 CE
+    revisio: revisada
+
+  - id: G07-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Organització de les cambres
+    enunciat: |-
+      Quina composició mínima té la Diputació Permanent de cada cambra de les Corts Generals?
+    opcions:
+      - |-
+        Vint-i-un membres, en proporció a la importància dels grups.
+      - |-
+        Quinze membres, amb un mínim d'un per cada grup parlamentari.
+      - |-
+        Trenta membres, elegits pel Ple per una majoria de tres cinquenes parts.
+      - |-
+        Els membres de la Mesa i els portaveus dels grups.
+    correcta: A
+    explicacio: |-
+      Cada cambra té una **Diputació Permanent** d'un **mínim de 21 membres**, que representen els grups parlamentaris **en proporció a la seva importància numèrica**. Vetlla pels poders de la cambra quan no està reunida i en cas de dissolució o expiració del mandat (art. 78 CE).
+    referencia: |-
+      Art. 78 CE
+    revisio: revisada
+
+  - id: G07-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Procediment legislatiu: veto del Senat
+    enunciat: |-
+      Com pot el Congrés aixecar el veto que el Senat ha oposat a un projecte de llei?
+    opcions:
+      - |-
+        Només per majoria de 3/5 dels diputats.
+      - |-
+        Per majoria simple, immediatament després del veto.
+      - |-
+        Per majoria absoluta o, passats dos mesos, per majoria simple.
+      - |-
+        Per majoria absoluta, i només dins dels vint dies següents.
+    correcta: C
+    explicacio: |-
+      El Senat pot oposar un veto per majoria absoluta en dos mesos (vint dies naturals en els projectes urgents). El Congrés l'aixeca per **majoria absoluta** o, **transcorreguts dos mesos** des de la interposició, per **majoria simple** (art. 90 CE).
+    referencia: |-
+      Art. 90 CE
+    revisio: revisada
+
+  - id: G07-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Moció de censura
+    enunciat: |-
+      Quina d'aquestes afirmacions sobre la moció de censura és correcta?
+    opcions:
+      - |-
+        Es pot votar al cap de quaranta-vuit hores de la seva presentació.
+      - |-
+        No es pot votar fins que passin cinc dies des que es presenta.
+      - |-
+        L'ha de proposar almenys una cinquena part dels diputats.
+      - |-
+        Si no s'aprova, els signants en poden presentar una altra l'endemà.
+    correcta: B
+    explicacio: |-
+      La moció l'ha de proposar almenys **una desena part** dels diputats, ha d'incloure un candidat i **no es pot votar fins que passin cinc dies** des de la presentació (en els dos primers es poden presentar mocions alternatives). Si no s'aprova, els signants no en poden presentar una altra **durant el mateix període de sessions** (art. 113 CE).
+    referencia: |-
+      Art. 113 CE
+    revisio: revisada
+
+  - id: G07-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Estats d'alarma, excepció i setge
+    enunciat: |-
+      Com es declara l'estat de setge?
+    opcions:
+      - |-
+        Per decret del Govern, amb autorització prèvia i expressa del Congrés.
+      - |-
+        Per decret del Govern, donant-ne compte al Congrés.
+      - |-
+        Per acord del Congrés i del Senat, per majoria de 3/5.
+      - |-
+        Per majoria absoluta del Congrés, a proposta exclusiva del Govern.
+    correcta: D
+    explicacio: |-
+      L'**estat de setge** el declara el **Congrés per majoria absoluta**, a **proposta exclusiva del Govern**, i en fixa l'àmbit, la durada i les condicions. L'estat d'alarma el declara el Govern i en dona compte al Congrés, i l'estat d'excepció el declara el Govern amb autorització prèvia del Congrés.
+    referencia: |-
+      Art. 116 CE; LO 4/1981
+    revisio: revisada
+
+  - id: G07-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Recurs d'inconstitucionalitat: suspensió
+    enunciat: |-
+      Quin efecte té que el Govern invoqui l'article 161.2 de la Constitució en impugnar una disposició d'una comunitat autònoma?
+    opcions:
+      - |-
+        La suspensió, que el TC ha de ratificar o aixecar en cinc mesos.
+      - |-
+        La nul·litat immediata de la disposició, sense necessitat de sentència.
+      - |-
+        La suspensió automàtica durant tot el procés, fins a la sentència.
+      - |-
+        L'ampliació del termini d'interposició fins a nou mesos.
+    correcta: A
+    explicacio: |-
+      Amb caràcter general, l'admissió del recurs no suspèn la norma. Si el Govern invoca l'**art. 161.2 CE** contra disposicions o resolucions autonòmiques, se'n produeix la **suspensió**, que el TC ha de **ratificar o aixecar en un termini màxim de cinc mesos**.
+    referencia: |-
+      Art. 161.2 CE
+    revisio: revisada

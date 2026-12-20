@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       Serveis públics digitals, proactius i personalitzats
     revisio: revisada
+
+  - id: G02-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte de dada
+    enunciat: |-
+      Segons la Norma Tècnica d'Interoperabilitat de Reutilització de recursos de la informació, què és una dada?
+    opcions:
+      - |-
+        Qualsevol document administratiu signat electrònicament.
+      - |-
+        Un conjunt d'informació publicat en un portal de dades obertes.
+      - |-
+        Una representació formalitzada de fets, conceptes o instruccions.
+      - |-
+        Un registre amb dades personals inscrit en un fitxer públic.
+    correcta: C
+    explicacio: |-
+      La NTI de Reutilització defineix la **dada** com una **representació formalitzada de fets, conceptes o instruccions**, adequada per a la comunicació, la interpretació o el processament per mitjans automàtics o humans.
+    referencia: |-
+      NTI de Reutilització de recursos de la informació
+    revisio: revisada
+
+  - id: G02-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Característiques de les dades obertes
+    enunciat: |-
+      Quina característica de les dades obertes implica que no cal identificar-se ni registrar-se prèviament per obtenir-les?
+    opcions:
+      - |-
+        Sense registre.
+      - |-
+        Públiques.
+      - |-
+        Accessibles.
+      - |-
+        Lliures.
+    correcta: A
+    explicacio: |-
+      Les dades obertes són **sense registre**: no requereixen identificació ni registre previ. Les **públiques** no tenen més restriccions de privacitat o seguretat que les legals, les **accessibles** no tenen barreres administratives ni restriccions de finalitat, i les **lliures** no estan sotmeses a drets o patents que en restringeixin la reutilització.
+    referencia: |-
+      Temari, tema 2 (característiques de les dades obertes)
+    revisio: revisada
+
+  - id: G02-023
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Característiques de les dades obertes
+    enunciat: |-
+      Què vol dir que les dades obertes es publiquin «en format obert»?
+    opcions:
+      - |-
+        Que es publiquen sense cap restricció de privacitat ni de seguretat.
+      - |-
+        Que es poden descarregar sense identificació ni registre previ.
+      - |-
+        Que s'actualitzen amb una freqüència que en preserva el valor.
+      - |-
+        Que el format no depèn d'una empresa ni en restringeix l'ús.
+    correcta: D
+    explicacio: |-
+      El **format obert** és el que no depèn d'una empresa concreta ni té restriccions d'ús. Les altres opcions descriuen altres característiques: públiques (sense restriccions de privacitat o seguretat, llevat de les legals), sense registre i actualitzades.
+    referencia: |-
+      Temari, tema 2 (característiques de les dades obertes)
+    revisio: revisada
+
+  - id: G02-024
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Característiques de les dades obertes
+    enunciat: |-
+      Quina característica de les dades obertes exigeix que estiguin disponibles sense barreres administratives ni restriccions de finalitat?
+    opcions:
+      - |-
+        Lliures.
+      - |-
+        Accessibles.
+      - |-
+        Públiques.
+      - |-
+        Detallades.
+    correcta: B
+    explicacio: |-
+      Les dades **accessibles** no tenen barreres administratives ni restriccions de finalitat. Les **lliures** no estan sotmeses a drets o patents que en restringeixin la reutilització, les **públiques** no tenen restriccions de privacitat o seguretat més enllà de les legals, i les **detallades** són primàries, originals i sense processar.
+    referencia: |-
+      Temari, tema 2 (característiques de les dades obertes)
+    revisio: revisada
+
+  - id: G02-025
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Decret 76/2020: àmbit subjectiu
+    enunciat: |-
+      Quan s'aplica el Decret 76/2020, d'Administració digital, als concessionaris de serveis públics?
+    opcions:
+      - |-
+        En tot cas, quant a les actuacions vinculades al servei concedit.
+      - |-
+        Quan presten el servei en més d'un municipi de Catalunya.
+      - |-
+        Quan ho disposa el títol concessional.
+      - |-
+        Quan ho acorda el Consell Estratègic d'Administració Digital.
+    correcta: C
+    explicacio: |-
+      L'àmbit subjectiu del Decret 76/2020 comprèn l'Administració de la Generalitat, el seu sector públic, els **concessionaris de serveis públics quan ho disposi el títol concessional** i les corporacions de dret públic en exercici de potestats administratives, quan ho aprovin els seus òrgans de govern.
+    referencia: |-
+      Decret 76/2020 (àmbit d'aplicació)
+    revisio: revisada
+
+  - id: G02-026
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Decret 76/2020: lideratge estratègic
+    enunciat: |-
+      Segons el Decret 76/2020, quin paper té el Consell Estratègic d'Administració Digital (CeAD) en l'aprovació del model d'Administració digital?
+    opcions:
+      - |-
+        N'aprova la proposta i l'eleva al Govern, que l'aprova definitivament.
+      - |-
+        L'aprova definitivament, a proposta del departament competent.
+      - |-
+        N'emet un informe no vinculant abans que l'aprovi el Parlament.
+      - |-
+        L'aprova definitivament, després d'escoltar la seva Comissió Tècnica.
+    correcta: A
+    explicacio: |-
+      El **CeAD**, creat pel Decret 228/2019, exerceix el lideratge estratègic (art. 5 del Decret 76/2020): **aprova la proposta del model** d'Administració digital i **l'eleva al Govern**, que l'aprova definitivament.
+    referencia: |-
+      Art. 5 Decret 76/2020
+    revisio: revisada
+
+  - id: G02-027
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Decret 76/2020: competències professionals
+    enunciat: |-
+      Segons l'article 8 del Decret 76/2020, qui ha d'aprovar el pla de capacitació dels empleats públics en Administració digital?
+    opcions:
+      - |-
+        El Consell Estratègic d'Administració Digital, cada dos anys.
+      - |-
+        L'Escola d'Administració Pública, dins del seu pla de formació.
+      - |-
+        Cada departament, per a la seva plantilla, de manera autònoma.
+      - |-
+        Els departaments d'administració digital i d'administració pública.
+    correcta: D
+    explicacio: |-
+      L'art. 8 obliga els **departaments competents en administració digital i en administració pública** a aprovar un **pla de capacitació** dels empleats públics. També disposa que els processos de selecció i provisió incorporin les competències transversals de l'Administració digital.
+    referencia: |-
+      Art. 8 Decret 76/2020
+    revisio: revisada
+
+  - id: G02-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Govern de les dades
+    enunciat: |-
+      Què és el govern de les dades?
+    opcions:
+      - |-
+        L'òrgan que aprova la publicació de dades al Portal de dades obertes.
+      - |-
+        Els principis i mesures que en garanteixen la qualitat i la seguretat.
+      - |-
+        La competència estatal per regular l'intercanvi de dades personals.
+      - |-
+        El sistema de signatura electrònica de les dades administratives.
+    correcta: B
+    explicacio: |-
+      El **govern de les dades** és el conjunt de **principis i mesures** que garanteixen la **qualitat, la disponibilitat i la seguretat** de les dades durant tot el seu cicle de vida. El model de govern de les dades n'és l'instrument organitzatiu i es desplega mitjançant un protocol.
+    referencia: |-
+      Decret 76/2020 (govern de les dades)
+    revisio: revisada
+
+  - id: G02-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Criteris del model de govern de les dades
+    enunciat: |-
+      Quin criteri del model de govern de les dades (article 10 del Decret 76/2020) té per objecte maximitzar la reutilització de les dades?
+    opcions:
+      - |-
+        Claredat i utilitat.
+      - |-
+        Seguretat.
+      - |-
+        Abast i proporcionalitat.
+      - |-
+        Actiu digital compartit.
+    correcta: D
+    explicacio: |-
+      El criteri d'**actiu digital compartit** busca **maximitzar la reutilització** de les dades. Claredat i utilitat vol informació clara i significativa per decidir; seguretat, traçabilitat, integritat i confidencialitat, entre altres; i abast i proporcionalitat, incloure les dades fonamentals i sectorials segons la complexitat.
+    referencia: |-
+      Art. 10 Decret 76/2020
+    revisio: revisada
+
+  - id: G02-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Criteris del model de govern de les dades
+    enunciat: |-
+      Quin criteri del model de govern de les dades consisteix a identificar unívocament la font més fiable de cada dada, si escau en origen?
+    opcions:
+      - |-
+        Dada única.
+      - |-
+        Homogeneïtat semàntica i sintàctica.
+      - |-
+        Model comú i corresponsabilitat.
+      - |-
+        Actiu digital compartit.
+    correcta: A
+    explicacio: |-
+      El criteri de **dada única** identifica unívocament la font més fiable de cada dada. L'homogeneïtat semàntica i sintàctica garanteix el mateix significat i estructura amb estàndards comuns, i el model comú i corresponsabilitat assigna rols a totes les unitats durant el cicle de vida.
+    referencia: |-
+      Art. 10 Decret 76/2020
+    revisio: revisada
+
+  - id: G02-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Model de govern de les dades de 2023
+    enunciat: |-
+      Quina metodologia internacional adapta el Model de govern de les dades aprovat per l'Acord GOV/158/2023?
+    opcions:
+      - |-
+        ITIL, de gestió de serveis de tecnologies de la informació.
+      - |-
+        COBIT, de govern corporatiu de les tecnologies de la informació.
+      - |-
+        DAMA, de bones pràctiques de gestió de dades al llarg del cicle de vida.
+      - |-
+        ISO 27001, de sistemes de gestió de la seguretat de la informació digital.
+    correcta: C
+    explicacio: |-
+      El model adapta la metodologia **DAMA (Data Management Association)**, que fixa bones pràctiques de gestió de dades durant tot el cicle de vida: metadades, qualitat, seguretat, arquitectura, ètica, analítica i preservació, entre altres.
+    referencia: |-
+      Acord GOV/158/2023
+    revisio: revisada
+
+  - id: G02-032
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Model de govern de les dades de 2023
+    enunciat: |-
+      En el Model de govern de les dades de 2023, com es distribueixen les funcions entre la funció central i la federal?
+    opcions:
+      - |-
+        La central correspon a cada departament i la federal, al CTTI.
+      - |-
+        La central lidera i coordina; els departaments despleguen el model sectorialment.
+      - |-
+        La central aprova les dades d'alt valor; la federal, les dades obertes locals.
+      - |-
+        La central correspon al Govern de l'Estat i la federal, a la Generalitat.
+    correcta: B
+    explicacio: |-
+      La **funció central** correspon a la Direcció General de Serveis Digitals i Experiència Ciutadana, que **lidera, coordina i assessora** la gestió de les dades. La **funció federal** correspon als **departaments i al seu sector públic**, que despleguen el model en els seus àmbits sectorials.
+    referencia: |-
+      Acord GOV/158/2023
+    revisio: revisada
+
+  - id: G02-033
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte d'Administració digital
+    enunciat: |-
+      Què diferencia l'Administració digital de l'Administració electrònica?
+    opcions:
+      - |-
+        Transforma l'organització, els processos i les competències.
+      - |-
+        Només afecta les relacions amb les empreses, no amb la ciutadania.
+      - |-
+        Substitueix el procediment administratiu per decisions automatitzades.
+      - |-
+        Prescindeix de l'atenció presencial i telefònica a la ciutadania.
+    correcta: A
+    explicacio: |-
+      L'**Administració electrònica** incorpora els mitjans electrònics a l'activitat administrativa. L'**Administració digital** va més enllà: **transforma l'organització, els processos i les competències professionals** mitjançant la tecnologia per generar valor públic.
+    referencia: |-
+      Temari, tema 2 (Administració digital)
+    revisio: revisada
+
+  - id: G02-034
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte d'Administració digital
+    enunciat: |-
+      Quin d'aquests és un dels principals riscos de l'Administració digital?
+    opcions:
+      - |-
+        L'augment dels terminis de resolució dels procediments.
+      - |-
+        La desaparició del dret d'accés a la informació pública.
+      - |-
+        La fractura digital.
+      - |-
+        La pèrdua de validesa jurídica dels documents electrònics.
+    correcta: C
+    explicacio: |-
+      Els principals riscos de l'Administració digital són la **fractura digital**, la vulneració de la seguretat i la privacitat, la manca de recursos, els problemes d'interoperabilitat i les mancances de competències digitals.
+    referencia: |-
+      Temari, tema 2 (Administració digital)
+    revisio: revisada
+
+  - id: G02-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Àmbits del model català d'Administració digital
+    enunciat: |-
+      En quins quatre àmbits es fonamenta el model català d'Administració digital?
+    opcions:
+      - |-
+        Relació, gestió, innovació i seguretat.
+      - |-
+        Persones, processos, dades i tecnologia.
+      - |-
+        Transparència, participació, col·laboració i dades.
+      - |-
+        Infraestructura, govern, agregació i explotació.
+    correcta: B
+    explicacio: |-
+      El model es fonamenta en quatre àmbits: **persones, processos, dades i tecnologia**, que es despleguen amb tres palanques de canvi (models de relació, de gestió i d'innovació tecnològica). Govern, infraestructura, capacitats d'agregació i explotació són els eixos del Model de govern de les dades de 2023.
+    referencia: |-
+      Temari, tema 2 (model català d'Administració digital)
+    revisio: revisada
+
+  - id: G02-036
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Actors de l'Administració digital
+    enunciat: |-
+      Quina naturalesa té el Comitè d'Ètica de les Dades creat per l'Acord GOV/6/2021?
+    opcions:
+      - |-
+        És un òrgan sancionador en matèria de protecció de dades.
+      - |-
+        És una unitat administrativa del CTTI que audita els algoritmes.
+      - |-
+        És un òrgan de control extern que depèn del Parlament.
+      - |-
+        És un òrgan consultiu i assessor de caràcter multidisciplinari.
+    correcta: D
+    explicacio: |-
+      El **Comitè d'Ètica de les Dades** (Acord GOV/6/2021) és un **òrgan consultiu i assessor multidisciplinari** que promou la reflexió ètica més enllà del compliment normatiu. Està vinculat al CeAD i a la Xarxa de Comitès d'Ètica de Catalunya.
+    referencia: |-
+      Acord GOV/6/2021
+    revisio: revisada
+
+  - id: G02-037
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Actors de l'Administració digital
+    enunciat: |-
+      Quin organisme presta els serveis de ciberseguretat de la Generalitat i fomenta la ciberseguretat en l'àmbit local?
+    opcions:
+      - |-
+        L'Agència de Ciberseguretat de Catalunya.
+      - |-
+        El Centre de Telecomunicacions i Tecnologies de la Informació (CTTI).
+      - |-
+        El Consorci Administració Oberta de Catalunya (Consorci AOC).
+      - |-
+        L'Autoritat Catalana de Protecció de Dades.
+    correcta: A
+    explicacio: |-
+      L'**Agència de Ciberseguretat de Catalunya** presta els serveis de ciberseguretat de la Generalitat i fomenta la ciberseguretat en l'àmbit local. El CTTI gestiona les telecomunicacions i els sistemes d'informació, i el Consorci AOC impulsa les TIC, la interoperabilitat i la gestió d'identitats a les administracions catalanes.
+    referencia: |-
+      Temari, tema 2 (actors)
+    revisio: revisada
+
+  - id: G02-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Òrgans col·legiats estratègics
+    enunciat: |-
+      A més dels òrgans en administració digital, quins altres òrgans col·legiats regula el Decret 228/2019?
+    opcions:
+      - |-
+        La Comissió Jurídica Assessora i el Consell de Treball, Econòmic i Social.
+      - |-
+        La Comissió de Govern Local i la Comissió Bilateral Generalitat-Estat.
+      - |-
+        La Comissió del Sector Públic Institucional i la de Retribucions.
+      - |-
+        El Comitè d'Ètica de les Dades i la Comissió de Garantia del Dret d'Accés.
+    correcta: C
+    explicacio: |-
+      El Decret 228/2019 regula els òrgans col·legiats estratègics en administració digital (el CeAD, la seva Comissió Tècnica i la CodAD), en empleats públics i en governança del sector públic institucional: la **Comissió del Sector Públic Institucional** i la **Comissió de Retribucions i Despeses de Personal**.
+    referencia: |-
+      Decret 228/2019
+    revisio: revisada
+
+  - id: G02-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Òrgans col·legiats estratègics
+    enunciat: |-
+      Quina d'aquestes funcions correspon a la Comissió de Desplegament de l'Administració Digital (CodAD)?
+    opcions:
+      - |-
+        Aprovar la proposta del model d'Administració digital.
+      - |-
+        Elevar a la Comissió Tècnica les necessitats dels serveis finalistes.
+      - |-
+        Proposar al Govern l'estratègia i els plans de ciberseguretat.
+      - |-
+        Decidir sobre els aspectes no estratègics de l'Administració digital.
+    correcta: B
+    explicacio: |-
+      La **CodAD** (art. 9 del Decret 228/2019) coordina el desplegament digital amb els serveis finalistes i **eleva a la Comissió Tècnica** les seves necessitats de solucions corporatives i de seguretat digital. Aprovar la proposta del model i proposar l'estratègia de ciberseguretat són funcions del **CeAD**; decidir els aspectes no estratègics correspon a la **Comissió Tècnica**.
+    referencia: |-
+      Arts. 5, 7 i 9 Decret 228/2019
+    revisio: revisada
+
+  - id: G02-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Drets digitals: desconnexió digital
+    enunciat: |-
+      Segons l'article 88 de la LOPDGDD, què ha de fer l'ocupador per garantir el dret a la desconnexió digital?
+    opcions:
+      - |-
+        Elaborar una política interna, amb audiència dels representants, aplicable també als directius.
+      - |-
+        Desconnectar automàticament els dispositius a l'hora de sortida, excepte els dels directius.
+      - |-
+        Pactar amb cada treballador un horari de disponibilitat digital individual.
+      - |-
+        Comunicar a l'Agència de Protecció de Dades el protocol de desconnexió adoptat.
+    correcta: A
+    explicacio: |-
+      Les modalitats de la **desconnexió digital** s'estableixen per negociació col·lectiva o per acord amb els representants. L'ocupador, amb **audiència prèvia** d'aquests, ha d'elaborar una **política interna aplicable també als directius**, amb especial protecció del treball a distància. El dret també correspon als empleats públics.
+    referencia: |-
+      Art. 88 LO 3/2018
+    revisio: revisada
+
+  - id: G02-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Drets digitals: educació digital
+    enunciat: |-
+      Segons l'article 83 de la LOPDGDD, quins temaris d'accés a la funció pública han d'incloure els drets digitals?
+    opcions:
+      - |-
+        Els de tots els cossos i escales de totes les administracions.
+      - |-
+        Només els dels cossos d'informàtica i telecomunicacions.
+      - |-
+        Només els dels cossos que exerceixen funcions d'inspecció i control.
+      - |-
+        Els dels cossos superiors i els que solen accedir a dades personals.
+    correcta: D
+    explicacio: |-
+      L'art. 83 (educació digital) disposa que els temaris d'accés als **cossos superiors** i als cossos que **habitualment accedeixen a dades personals** han d'incloure els drets digitals. També preveu la formació de l'alumnat i del professorat i la incorporació de competències digitals als currículums.
+    referencia: |-
+      Art. 83 LO 3/2018
+    revisio: revisada
+
+  - id: G02-042
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Drets digitals: rectificació a Internet
+    enunciat: |-
+      Segons l'article 85 de la LOPDGDD, què han de fer els mitjans de comunicació digitals quan s'exerceix el dret de rectificació?
+    opcions:
+      - |-
+        Eliminar la informació original i substituir-la per la rectificada.
+      - |-
+        Publicar un avís aclaridor visible al costat de la informació original.
+      - |-
+        Publicar la rectificació en una secció específica al cap d'un mes.
+      - |-
+        Comunicar la rectificació a l'Agència Espanyola de Protecció de Dades.
+    correcta: B
+    explicacio: |-
+      Els mitjans digitals han de **publicar un avís aclaridor visible al costat de la informació original**. Les xarxes socials, per la seva banda, han d'establir protocols de rectificació d'acord amb la LO 2/1984.
+    referencia: |-
+      Art. 85 LO 3/2018
+    revisio: revisada
+
+  - id: G02-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Llei 39/2015: registres d'apoderaments
+    enunciat: |-
+      Segons l'article 6 de la Llei 39/2015, quina validesa màxima tenen els poders inscrits en el registre electrònic d'apoderaments?
+    opcions:
+      - |-
+        Dos anys des de la inscripció.
+      - |-
+        Tres anys des de l'atorgament.
+      - |-
+        Cinc anys des de la inscripció.
+      - |-
+        Deu anys des de l'atorgament.
+    correcta: C
+    explicacio: |-
+      Els registres electrònics d'apoderaments són obligatoris i han d'estar interconnectats. Els poders inscrits tenen una **validesa màxima de cinc anys des de la data d'inscripció**.
+    referencia: |-
+      Art. 6 Llei 39/2015
+    revisio: revisada
+
+  - id: G02-044
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Llei 39/2015: assistència en l'ús de mitjans electrònics
+    enunciat: |-
+      Segons l'article 12 de la Llei 39/2015, a qui han d'assistir les administracions en l'ús dels mitjans electrònics?
+    opcions:
+      - |-
+        Només a les persones jurídiques que ho sol·licitin.
+      - |-
+        Al personal empleat públic de nova incorporació.
+      - |-
+        Als professionals amb col·legiació obligatòria.
+      - |-
+        A les persones interessades no obligades a usar-los.
+    correcta: D
+    explicacio: |-
+      L'art. 12 obliga les administracions a **assistir en l'ús de mitjans electrònics les persones interessades que no hi estan obligades**. Les persones jurídiques i els professionals col·legiats sí que hi estan obligats (art. 14.2).
+    referencia: |-
+      Arts. 12 i 14 Llei 39/2015
+    revisio: revisada
+
+  - id: G02-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Llei 29/2010: principis
+    enunciat: |-
+      Quin principi de l'article 4 de la Llei 29/2010 exigeix que les garanties, les mesures de seguretat i les dades requerides s'adeqüin al tràmit o servei de què es tracti?
+    opcions:
+      - |-
+        Proporcionalitat.
+      - |-
+        Seguretat.
+      - |-
+        Simplificació, eficàcia, eficiència i economia.
+      - |-
+        Legalitat.
+    correcta: A
+    explicacio: |-
+      El principi de **proporcionalitat** demana garanties, mesures de seguretat i dades proporcionades al tràmit o servei. El de **seguretat** es refereix a la identitat, la integritat, la conservació i, si escau, la confidencialitat, i el de **legalitat**, a preservar les garanties jurídiques de la ciutadania.
+    referencia: |-
+      Art. 4 Llei 29/2010
+    revisio: revisada
+
+  - id: G02-046
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Decret 76/2020: principis d'actuació
+    enunciat: |-
+      Quin principi del Decret 76/2020 exigeix preservar la informació i mantenir-la accessible durant el temps necessari?
+    opcions:
+      - |-
+        Qualitat.
+      - |-
+        Continuïtat digital.
+      - |-
+        Confiança i ciberseguretat.
+      - |-
+        Innovació i adaptació contínua.
+    correcta: B
+    explicacio: |-
+      El principi de **continuïtat digital** exigeix la **preservació i l'accessibilitat de la informació durant el temps necessari**. És un dels dotze principis que el Decret 76/2020 afegeix als de la Llei 29/2010.
+    referencia: |-
+      Decret 76/2020 (principis)
+    revisio: revisada
+
+  - id: G02-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Obligació de relacionar-se electrònicament
+    enunciat: |-
+      Segons l'article 73 del Decret 76/2020, quins subjectes, a més dels de l'article 14.2 de la Llei 39/2015, estan obligats a relacionar-se electrònicament amb la Generalitat?
+    opcions:
+      - |-
+        Les persones físiques majors d'edat amb certificat digital.
+      - |-
+        Les persones beneficiàries de prestacions socials.
+      - |-
+        Els empresaris individuals i autònoms, en aquesta condició.
+      - |-
+        Els estudiants universitaris en els tràmits acadèmics.
+    correcta: C
+    explicacio: |-
+      L'art. 73 del Decret 76/2020 hi obliga, a més dels subjectes de l'art. 14.2 de la Llei 39/2015, els **empresaris individuals i autònoms** en les actuacions que fan **en aquesta condició**, i permet ampliar l'obligació per ordre.
+    referencia: |-
+      Art. 73 Decret 76/2020
+    revisio: revisada
+
+  - id: G02-048
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Decret 76/2020: REPRESENTA
+    enunciat: |-
+      Què és REPRESENTA?
+    opcions:
+      - |-
+        La plataforma d'intercanvi de dades entre administracions catalanes.
+      - |-
+        El registre electrònic de representacions de la Generalitat.
+      - |-
+        El registre dels funcionaris habilitats de les oficines de registre.
+      - |-
+        El portal de dades obertes de la Generalitat de Catalunya.
+    correcta: B
+    explicacio: |-
+      **REPRESENTA** és el **registre electrònic de representacions** de persones físiques i jurídiques, accessible des de la Seu electrònica i interoperable amb els registres d'altres administracions. La plataforma d'intercanvi de dades és la PICA i el registre de funcionaris habilitats el regula l'art. 51 del Decret 76/2020.
+    referencia: |-
+      Decret 76/2020
+    revisio: revisada
+
+  - id: G02-049
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Decret 76/2020: aspirants a la funció pública
+    enunciat: |-
+      Segons l'article 85 del Decret 76/2020, com han de fer els aspirants els tràmits dels processos selectius de la Generalitat?
+    opcions:
+      - |-
+        Per mitjans electrònics, només en la presentació de la sol·licitud.
+      - |-
+        En paper o electrònicament, a elecció de cada aspirant.
+      - |-
+        Electrònicament, excepte en les borses de personal temporal.
+      - |-
+        Electrònicament, inclosos els de les borses de personal temporal.
+    correcta: D
+    explicacio: |-
+      L'art. 85 obliga els aspirants a fer **electrònicament tots els tràmits** dels processos selectius, i l'obligació també s'aplica a les **borses de treball del personal temporal**. L'art. 83 obliga els empleats públics a relacionar-se electrònicament amb l'Administració.
+    referencia: |-
+      Arts. 83 i 85 Decret 76/2020
+    revisio: revisada
+
+  - id: G02-050
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Decret 76/2020: tramitació digital
+    enunciat: |-
+      Quins canals integra l'atenció omnicanal que preveu el Decret 76/2020?
+    opcions:
+      - |-
+        Presencial, telefònic i digital.
+      - |-
+        Només el digital, a través de la Seu electrònica.
+      - |-
+        Digital i postal, amb exclusió del presencial.
+      - |-
+        Telefònic i digital, amb cita prèvia obligatòria.
+    correcta: A
+    explicacio: |-
+      Dins de la tramitació digital, el Decret 76/2020 preveu una **atenció omnicanal**: **presencial, telefònica i digital**. Aquesta àrea també inclou el registre electrònic general, el registre de funcionaris habilitats, la identificació i signatura i el document i l'expedient electrònics.
+    referencia: |-
+      Decret 76/2020 (tramitació digital)
+    revisio: revisada

@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       Art. 12 Llei 40/2015 i art. 11 Llei 26/2010
     revisio: revisada
+
+  - id: G14-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Naturalesa de la competència
+    enunciat: |-
+      Quina característica té la competència administrativa segons l'article 8.1 de la Llei 40/2015?
+    opcions:
+      - |-
+        És irrenunciable.
+      - |-
+        És renunciable amb autorització del superior.
+      - |-
+        És transmissible per conveni.
+      - |-
+        Es perd si no s'exerceix en cinc anys.
+    correcta: A
+    explicacio: |-
+      La competència és **irrenunciable** i l'han d'exercir els òrgans que la tenen atribuïda com a pròpia, llevat dels casos de delegació o avocació previstos legalment.
+    referencia: |-
+      Art. 8.1 Llei 40/2015; art. 6 Llei 26/2010
+    revisio: revisada
+
+  - id: G14-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte i classes de competència
+    enunciat: |-
+      Com s'anomena la competència que correspon a l'administració o ens públic com a tal, i no a cadascun dels seus òrgans?
+    opcions:
+      - |-
+        Competència orgànica.
+      - |-
+        Competència subjectiva.
+      - |-
+        Competència material.
+      - |-
+        Competència territorial.
+    correcta: B
+    explicacio: |-
+      La **competència subjectiva** correspon a l'administració o ens públic, que en pot exigir el respecte a altres administracions. La **competència orgànica** correspon a cada òrgan dins de l'ens.
+    referencia: |-
+      Temari, tema 14 (concepte i classes)
+    revisio: revisada
+
+  - id: G14-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Criteris de delimitació
+    enunciat: |-
+      Quin criteri de delimitació de la competència distingeix entre serveis centrals i serveis territorials?
+    opcions:
+      - |-
+        El criteri material.
+      - |-
+        El criteri jeràrquic.
+      - |-
+        El criteri territorial.
+      - |-
+        El criteri funcional.
+    correcta: C
+    explicacio: |-
+      El criteri **territorial** delimita la circumscripció en què actua l'òrgan. El material distribueix per matèries i el jeràrquic, per nivells segons la importància de l'assumpte.
+    referencia: |-
+      Temari, tema 14 (criteris de delimitació)
+    revisio: revisada
+
+  - id: G14-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Naturalesa de la competència
+    enunciat: |-
+      Quines dues figures alteren l'exercici de la competència com a excepció a la seva irrenunciabilitat?
+    opcions:
+      - |-
+        La suplència i la substitució.
+      - |-
+        L'encàrrec de gestió i la signatura.
+      - |-
+        La desconcentració i la coordinació.
+      - |-
+        La delegació i l'avocació.
+    correcta: D
+    explicacio: |-
+      Les excepcions que alteren l'exercici de la competència són la **delegació** i l'**avocació**. L'encàrrec de gestió, la delegació de signatura i la suplència no alteren la titularitat, tot i que afecten alguns elements de l'exercici.
+    referencia: |-
+      Art. 8.1 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Instruccions i ordres de servei
+    enunciat: |-
+      Quina naturalesa tenen les instruccions i les ordres de servei?
+    opcions:
+      - |-
+        No són disposicions normatives ni tenen efectes davant tercers.
+      - |-
+        Són reglaments interns amb efectes davant la ciutadania.
+      - |-
+        Són actes administratius recurribles per qualsevol interessat.
+      - |-
+        Són disposicions generals que cal aprovar per decret.
+    correcta: A
+    explicacio: |-
+      Les instruccions i ordres de servei dirigeixen l'activitat dels òrgans jeràrquicament dependents; **no són disposicions normatives** i **no tenen efectes davant tercers**.
+    referencia: |-
+      Art. 6 Llei 40/2015; art. 7 Llei 26/2010
+    revisio: revisada
+
+  - id: G14-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      La delegació de competències
+    enunciat: |-
+      Quan pot revocar l'òrgan delegant una delegació de competències?
+    opcions:
+      - |-
+        Només quan hagi passat el termini fixat a la delegació.
+      - |-
+        En qualsevol moment.
+      - |-
+        Només amb l'acord de l'òrgan delegat.
+      - |-
+        Només per causa d'incompliment de l'òrgan delegat.
+    correcta: B
+    explicacio: |-
+      La delegació és **revocable en qualsevol moment** per l'òrgan delegant. La revocació, com la delegació, s'ha de publicar al diari oficial corresponent.
+    referencia: |-
+      Art. 9 Llei 40/2015; art. 8 Llei 26/2010
+    revisio: revisada
+
+  - id: G14-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      La suplència
+    enunciat: |-
+      En quin d'aquests casos s'aplica la suplència?
+    opcions:
+      - |-
+        Inactivitat de l'òrgan competent.
+      - |-
+        Manca de mitjans tècnics idonis.
+      - |-
+        Malaltia del titular de l'òrgan.
+      - |-
+        Conveniència tècnica d'assumir un assumpte.
+    correcta: C
+    explicacio: |-
+      La **suplència** cobreix incidències temporals en la persona titular: **vacant, absència, malaltia, abstenció o recusació**. La inactivitat dona lloc a la substitució; la manca de mitjans, a l'encàrrec de gestió, i la conveniència tècnica, a l'avocació.
+    referencia: |-
+      Art. 13 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      La delegació de competències
+    enunciat: |-
+      A quin òrgan s'imputen les resolucions dictades per delegació?
+    opcions:
+      - |-
+        A l'òrgan delegat, que n'assumeix la titularitat.
+      - |-
+        Al superior jeràrquic de tots dos òrgans.
+      - |-
+        Conjuntament a l'òrgan delegant i al delegat.
+      - |-
+        A l'òrgan delegant.
+    correcta: D
+    explicacio: |-
+      Les resolucions dictades per delegació ho han d'indicar expressament i **es consideren dictades per l'òrgan delegant**. La delegació transfereix l'exercici, no la titularitat.
+    referencia: |-
+      Art. 9.4 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Relacions interorgàniques i intersubjectives
+    enunciat: |-
+      Com s'anomenen les relacions entre administracions diferents, o entre una administració i els seus ens instrumentals?
+    opcions:
+      - |-
+        Intersubjectives.
+      - |-
+        Interorgàniques.
+      - |-
+        Jeràrquiques.
+      - |-
+        Intradepartamentals.
+    correcta: A
+    explicacio: |-
+      Són relacions **intersubjectives** i es regeixen pels arts. 140 i següents de la Llei 40/2015. Les **interorgàniques** són les que mantenen òrgans d'una mateixa administració.
+    referencia: |-
+      Art. 140 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-030
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Relacions interadministratives
+    enunciat: |-
+      Quina d'aquestes tècniques de relació interadministrativa té caràcter voluntari?
+    opcions:
+      - |-
+        La coordinació.
+      - |-
+        La cooperació.
+      - |-
+        La col·laboració.
+      - |-
+        La jerarquia.
+    correcta: B
+    explicacio: |-
+      La **cooperació** és **voluntària**: dues o més administracions assumeixen compromisos específics per a una acció comuna. La col·laboració és un deure general, i la coordinació és obligatòria en els supòsits legals. La jerarquia no opera entre administracions diferents.
+    referencia: |-
+      Arts. 140 a 143 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Infracció dels criteris de competència
+    enunciat: |-
+      Quina conseqüència té un acte dictat per un òrgan manifestament incompetent per raó de la matèria?
+    opcions:
+      - |-
+        És anul·lable i es pot convalidar pel superior.
+      - |-
+        És vàlid, però genera responsabilitat disciplinària.
+      - |-
+        És nul de ple dret.
+      - |-
+        És irregular, sense efectes invalidants.
+    correcta: C
+    explicacio: |-
+      L'acte dictat per un òrgan **manifestament incompetent per raó de la matèria o del territori** és **nul de ple dret** (art. 47.1.b Llei 39/2015). La incompetència jeràrquica, en canvi, produeix anul·labilitat.
+    referencia: |-
+      Art. 47.1.b Llei 39/2015
+    revisio: revisada
+
+  - id: G14-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Infracció dels criteris de competència
+    enunciat: |-
+      Quina conseqüència té, en general, la incompetència jeràrquica?
+    opcions:
+      - |-
+        La nul·litat de ple dret de l'acte.
+      - |-
+        La inexistència de l'acte dictat.
+      - |-
+        Cap, si l'acte és favorable a l'interessat.
+      - |-
+        L'anul·labilitat, amb possible convalidació.
+    correcta: D
+    explicacio: |-
+      La incompetència jeràrquica produeix **anul·labilitat**, i l'acte es pot **convalidar** per l'òrgan competent quan sigui superior jeràrquic del que el va dictar (art. 52.3 Llei 39/2015).
+    referencia: |-
+      Art. 52.3 Llei 39/2015
+    revisio: revisada
+
+  - id: G14-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Formes d'atribució
+    enunciat: |-
+      Com s'anomena la forma d'atribució en què dos òrgans poden exercir la mateixa funció, però l'exercici per un exclou l'altre en el mateix assumpte?
+    opcions:
+      - |-
+        Alternativa.
+      - |-
+        Indistinta.
+      - |-
+        Concurrent.
+      - |-
+        Conjunta.
+    correcta: A
+    explicacio: |-
+      És l'atribució **alternativa**. En la indistinta, diversos òrgans la poden exercir en condicions ordinàries; en la conjunta han d'intervenir alhora, i en la concurrent intervenen independentment per títols diferents sobre la mateixa realitat.
+    referencia: |-
+      Temari, tema 14 (formes d'atribució)
+    revisio: revisada
+
+  - id: G14-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Formes d'atribució
+    enunciat: |-
+      Quan un òrgan instrueix un procediment sancionador i un altre el resol, quina forma d'atribució de competència es dona?
+    opcions:
+      - |-
+        Conjunta.
+      - |-
+        Successiva.
+      - |-
+        Concurrent.
+      - |-
+        Alternativa.
+    correcta: B
+    explicacio: |-
+      En l'atribució **successiva**, cada òrgan actua en una fase diferent del procediment, com passa amb la separació entre instrucció i resolució en els procediments sancionadors.
+    referencia: |-
+      Temari, tema 14 (formes d'atribució)
+    revisio: revisada
+
+  - id: G14-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Declinatòria
+    enunciat: |-
+      Què ha de fer un òrgan que es considera incompetent per tramitar un assumpte, si el competent és de la mateixa administració?
+    opcions:
+      - |-
+        Arxivar l'expedient i comunicar-ho a l'interessat.
+      - |-
+        Plantejar un conflicte d'atribucions al Govern.
+      - |-
+        Remetre directament les actuacions a l'òrgan competent.
+      - |-
+        Requerir l'interessat perquè presenti una nova sol·licitud.
+    correcta: C
+    explicacio: |-
+      L'òrgan que es consideri incompetent ha de **remetre directament les actuacions** a l'òrgan que consideri competent, si pertany a la mateixa administració, i n'ha d'informar els interessats (art. 14.1 Llei 40/2015).
+    referencia: |-
+      Art. 14.1 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      L'avocació
+    enunciat: |-
+      Es pot recórrer l'acord d'avocació?
+    opcions:
+      - |-
+        Sí, en alçada davant el superior de l'òrgan avocant.
+      - |-
+        Sí, en reposició, en el termini d'un mes.
+      - |-
+        Només si l'avocació l'ha acordat un òrgan no superior.
+      - |-
+        No, sens perjudici d'impugnar-lo amb la resolució final.
+    correcta: D
+    explicacio: |-
+      Contra l'acord d'avocació **no hi cap recurs**, sens perjudici que es pugui impugnar en el recurs que s'interposi contra la resolució del procediment (art. 10.2 Llei 40/2015).
+    referencia: |-
+      Art. 10.2 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      La substitució
+    enunciat: |-
+      Què requereix la substitució d'un òrgan o una administració per inactivitat o incompliment?
+    opcions:
+      - |-
+        Una previsió en una norma amb rang de llei.
+      - |-
+        Un acord motivat del superior jeràrquic, sense més requisits.
+      - |-
+        La conformitat de l'òrgan o l'administració substituïts.
+      - |-
+        Una resolució judicial que declari l'incompliment.
+    correcta: A
+    explicacio: |-
+      Ni la Llei 40/2015 ni la Llei 26/2010 regulen la substitució amb caràcter general: requereix una **previsió en una norma amb rang de llei**, com la substitució de les entitats locals que incompleixen obligacions legals (art. 60 LBRL).
+    referencia: |-
+      Art. 60 Llei 7/1985
+    revisio: revisada
+
+  - id: G14-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      L'encàrrec de gestió
+    enunciat: |-
+      Pot un encàrrec de gestió tenir per objecte prestacions pròpies dels contractes del sector públic?
+    opcions:
+      - |-
+        Sí, si l'ens que rep l'encàrrec és una entitat de dret públic.
+      - |-
+        No; en aquest cas s'aplica la legislació de contractes.
+      - |-
+        Sí, sempre que es formalitzi mitjançant conveni.
+      - |-
+        Només si l'import no supera el llindar dels contractes menors.
+    correcta: B
+    explicacio: |-
+      L'encàrrec de gestió **no pot tenir per objecte prestacions pròpies dels contractes** del sector públic; si és el cas, s'aplica la legislació de contractes.
+    referencia: |-
+      Art. 11 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      La delegació de signatura
+    enunciat: |-
+      Cal publicar o notificar l'autorització o delegació de signatura perquè sigui vàlida?
+    opcions:
+      - |-
+        Cal publicar-la al diari oficial, però no notificar-la.
+      - |-
+        Cal notificar-la als interessats, però no publicar-la.
+      - |-
+        No cal publicar-la ni notificar-la als interessats.
+      - |-
+        Cal publicar-la i notificar-la abans de signar.
+    correcta: C
+    explicacio: |-
+      La delegació o autorització de signatura no altera la competència i **no cal publicar-la ni notificar-la** als interessats per ser vàlida (art. 11.6 Llei 26/2010). Sí que s'ha de fer constar en els actes signats.
+    referencia: |-
+      Art. 12 Llei 40/2015; art. 11 Llei 26/2010
+    revisio: revisada
+
+  - id: G14-040
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Relacions interadministratives
+    enunciat: |-
+      Quina tècnica de relació interadministrativa és obligatòria en els supòsits previstos per la llei i pressuposa una posició de superioritat?
+    opcions:
+      - |-
+        La cooperació.
+      - |-
+        La col·laboració.
+      - |-
+        La lleialtat institucional.
+      - |-
+        La coordinació.
+    correcta: D
+    explicacio: |-
+      La **coordinació** és **obligatòria** en els supòsits legals i pressuposa una posició de superioritat: una administració, normalment l'Estat, garanteix la coherència de les actuacions de les altres. La cooperació és voluntària.
+    referencia: |-
+      Art. 140.1.e Llei 40/2015
+    revisio: revisada
+
+  - id: G14-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La delegació de competències
+    enunciat: |-
+      Es pot delegar una competència que ja s'exerceix per delegació?
+    opcions:
+      - |-
+        No, llevat que una llei ho autoritzi expressament.
+      - |-
+        Sí, amb l'autorització de l'òrgan delegant originari.
+      - |-
+        Sí, sempre que l'òrgan subdelegat sigui dependent.
+      - |-
+        Només en òrgans col·legiats i per majoria absoluta.
+    correcta: A
+    explicacio: |-
+      Les competències que s'exerceixen per delegació **no es poden delegar** (subdelegació), **llevat que una llei ho autoritzi expressament** (art. 9.5 Llei 40/2015).
+    referencia: |-
+      Art. 9.5 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La delegació de competències
+    enunciat: |-
+      Quin efecte té sobre una delegació de competències el canvi de la persona titular de l'òrgan delegant, segons la Llei 26/2010?
+    opcions:
+      - |-
+        L'extingeix automàticament.
+      - |-
+        No l'extingeix.
+      - |-
+        L'extingeix si no es confirma en un mes.
+      - |-
+        La suspèn fins que el nou titular la ratifiqui.
+    correcta: B
+    explicacio: |-
+      El **canvi de titular dels òrgans no extingeix la delegació** (art. 8.7 Llei 26/2010). El delegant també es pot reservar facultats de control i sotmetre la delegació a condició o termini.
+    referencia: |-
+      Art. 8 Llei 26/2010
+    revisio: revisada
+
+  - id: G14-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La delegació de competències
+    enunciat: |-
+      En un òrgan col·legiat, amb quina majoria s'ha d'adoptar l'acord de delegar una competència que exigeix majoria especial?
+    opcions:
+      - |-
+        Per majoria simple dels presents.
+      - |-
+        Per majoria absoluta, en tot cas.
+      - |-
+        Amb la mateixa majoria especial.
+      - |-
+        Per unanimitat dels membres.
+    correcta: C
+    explicacio: |-
+      L'acord de delegar una competència que exigeix quòrum o majoria especial s'ha d'adoptar **amb aquest mateix quòrum o majoria** (art. 9.7 Llei 40/2015).
+    referencia: |-
+      Art. 9.7 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La delegació de competències
+    enunciat: |-
+      Segons l'article 8.8 de la Llei 26/2010, què s'ha d'indicar en una resolució dictada per delegació?
+    opcions:
+      - |-
+        Només la menció «per delegació» i el nom de l'òrgan delegat.
+      - |-
+        La menció «per autorització» i la data de l'autorització.
+      - |-
+        El número de registre de l'expedient de delegació.
+      - |-
+        «Per delegació», amb la data de la delegació i la de publicació.
+    correcta: D
+    explicacio: |-
+      Cal indicar **«per delegació»** abans de la signatura, amb la **data de la resolució de delegació** i la de la seva **publicació**. La menció «per autorització» correspon a la signatura.
+    referencia: |-
+      Art. 8.8 Llei 26/2010
+    revisio: revisada
+
+  - id: G14-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La delegació de signatura
+    enunciat: |-
+      Quan es pot fer una autorització de signatura per a un procediment concret?
+    opcions:
+      - |-
+        En qualsevol moment abans de la resolució.
+      - |-
+        Només abans d'iniciar la instrucció del procediment.
+      - |-
+        Només després de l'informe preceptiu, si n'hi ha.
+      - |-
+        En el moment de la incoació, per acord publicat.
+    correcta: A
+    explicacio: |-
+      L'autorització de signatura pot ser general o per a un procediment concret; en aquest darrer cas es pot fer **en qualsevol moment abans de la resolució**.
+    referencia: |-
+      Art. 11 Llei 26/2010
+    revisio: revisada
+
+  - id: G14-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      La suplència a la Generalitat
+    enunciat: |-
+      A l'Administració de la Generalitat, qui supleix, llevat de designació expressa, el titular d'un òrgan inferior a director general?
+    opcions:
+      - |-
+        Qui designi en cada cas el conseller titular del departament.
+      - |-
+        L'òrgan immediatament inferior; si n'hi ha diversos, el més antic.
+      - |-
+        El secretari general del departament, per delegació del conseller.
+      - |-
+        El funcionari de més edat de la unitat administrativa afectada.
+    correcta: B
+    explicacio: |-
+      Segons l'art. 45 de la Llei 13/1989, els titulars d'òrgans inferiors a director general són suplerts pel **titular de l'òrgan immediatament inferior** i, si n'hi ha diversos, **pel més antic en el càrrec**. Els d'òrgans inferiors a conseller són suplerts per qui designi el conseller.
+    referencia: |-
+      Art. 45 Llei 13/1989
+    revisio: revisada
+
+  - id: G14-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      L'encàrrec de gestió
+    enunciat: |-
+      Quina condició té, respecte de les dades personals, l'ens que rep un encàrrec de gestió?
+    opcions:
+      - |-
+        Responsable del tractament.
+      - |-
+        Corresponsable del tractament amb l'òrgan encarregant.
+      - |-
+        Encarregat del tractament.
+      - |-
+        Tercer cessionari de les dades.
+    correcta: C
+    explicacio: |-
+      L'ens que rep l'encàrrec té la condició d'**encarregat del tractament** de les dades personals a què accedeix; el responsable continua sent l'òrgan que fa l'encàrrec.
+    referencia: |-
+      Art. 11 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tècniques de cooperació
+    enunciat: |-
+      Com a regla general, per a qui són d'obligat compliment els acords de les conferències sectorials, segons l'article 151 de la Llei 40/2015?
+    opcions:
+      - |-
+        Per a les administracions presents en la votació, hagin votat o no.
+      - |-
+        Només per a l'Administració general de l'Estat.
+      - |-
+        Per a cap administració: només tenen valor de recomanació.
+      - |-
+        Per a les administracions que hi han votat a favor.
+    correcta: D
+    explicacio: |-
+      Els acords de les conferències sectorials són d'obligat compliment per a les **administracions que hi han votat a favor**, i poden tenir valor de recomanació per a la resta. Hi ha règims especials quan l'Estat exerceix funcions de coordinació.
+    referencia: |-
+      Art. 151 Llei 40/2015
+    revisio: revisada
+
+  - id: G14-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Coordinació a la Generalitat
+    enunciat: |-
+      Qui crea a la Generalitat les comissions interdepartamentals per coordinar assumptes que afecten diversos departaments?
+    opcions:
+      - |-
+        El Govern.
+      - |-
+        El president de la Generalitat.
+      - |-
+        Els consellers afectats, de comú acord.
+      - |-
+        El secretari del Govern.
+    correcta: A
+    explicacio: |-
+      Les **comissions interdepartamentals** les crea el **Govern**, i la norma de creació en fixa la composició, la presidència, les funcions, la durada i el funcionament (art. 51 Llei 13/1989).
+    referencia: |-
+      Art. 51 Llei 13/1989
+    revisio: revisada
+
+  - id: G14-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Delegació de funcions públiques
+    enunciat: |-
+      Segons l'article 10.8 de la Llei 26/2010, en quines entitats poden delegar les administracions catalanes funcions públiques de comprovació i verificació?
+    opcions:
+      - |-
+        En les entitats col·laboradores de certificació privades.
+      - |-
+        En els col·legis professionals.
+      - |-
+        En les cambres de comerç.
+      - |-
+        En les associacions declarades d'utilitat pública.
+    correcta: B
+    explicacio: |-
+      L'art. 10.8 de la Llei 26/2010 permet a les administracions catalanes delegar funcions públiques de comprovació i verificació en els **col·legis professionals**.
+    referencia: |-
+      Art. 10.8 Llei 26/2010
+    revisio: revisada

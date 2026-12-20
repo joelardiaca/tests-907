@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       L'eficàcia mesura el grau d'assoliment dels objectius, mentre que l'eficiència relaciona els resultats obtinguts amb els recursos utilitzats. Una intervenció pot assolir els objectius i, alhora, ser menys eficient que una alternativa.
     revisio: pendent
+
+  - id: G22-011
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Objecte de l'avaluació
+    origen: |-
+      test2024: tema 22, pregunta 1
+    enunciat: |-
+      Quin és l'objecte de l'avaluació de polítiques públiques?
+    opcions:
+      - |-
+        La intervenció pública, sigui quina sigui la forma que adopti.
+      - |-
+        L'execució del pressupost, en la seva vessant econòmica.
+      - |-
+        L'aplicació de les normes que s'han aprovat.
+      - |-
+        L'activitat dels òrgans de control de l'Administració.
+    correcta: A
+    explicacio: |-
+      L'objecte de l'avaluació és la intervenció pública en qualsevol de les seves formes: polítiques, plans i programes, prestació de serveis, regulació, infraestructures, subvencions i instruments tributaris que volen modificar comportaments.
+    referencia: |-
+      Avaluació de polítiques públiques: objecte
+    revisio: revisada
+
+  - id: G22-012
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Pregunta d'efectivitat
+    origen: |-
+      test2024: tema 22, pregunta 2
+    enunciat: |-
+      Quina és la pregunta més habitual que es planteja en avaluar una política pública?
+    opcions:
+      - |-
+        Quant ha costat la política.
+      - |-
+        Si assoleix els objectius i n'és responsable.
+      - |-
+        Amb quina rapidesa s'ha implementat.
+      - |-
+        Quantes persones s'hi han vist afectades.
+    correcta: B
+    explicacio: |-
+      La pregunta més habitual és la relativa a l'efectivitat: si la política assoleix els objectius perseguits i en quina mesura és responsable dels resultats observats. L'avaluació també analitza el disseny, la implementació, la cobertura i si els resultats justifiquen els recursos.
+    referencia: |-
+      Avaluació de polítiques públiques: objecte
+    revisio: revisada
+
+  - id: G22-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Regulació de l'avaluació a Catalunya
+    origen: |-
+      test2024: tema 22, pregunta 3
+    enunciat: |-
+      On es regula el concepte d'avaluació de polítiques públiques de l'Administració de la Generalitat?
+    opcions:
+      - |-
+        Al capítol X del Text refós de la Llei de finances públiques.
+      - |-
+        A la Llei 19/2014, com a part de la regulació del bon govern.
+      - |-
+        A cada llei de pressupostos de la Generalitat.
+      - |-
+        Enlloc: és un concepte elaborat per la doctrina.
+    correcta: A
+    explicacio: |-
+      La Llei 5/2020 va introduir el capítol X del Decret legislatiu 3/2002, Text refós de la Llei de finances públiques de Catalunya, dedicat a l'avaluació de polítiques públiques. L'article 109 la defineix com la valoració de les intervencions pel que fa al funcionament, els productes i els impactes, amb relació a les necessitats que es volen satisfer.
+    referencia: |-
+      Arts. 109 a 115 Decret legislatiu 3/2002
+    revisio: revisada
+
+  - id: G22-014
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Classificacions de les guies d'Ivàlua
+    origen: |-
+      test2024: tema 22, pregunta 4
+    enunciat: |-
+      Quins dos criteris fan servir les guies d'Ivàlua per classificar els tipus d'avaluació?
+    opcions:
+      - |-
+        Les necessitats i l'impacte.
+      - |-
+        El cost i l'efectivitat.
+      - |-
+        L'enfocament i la fase de la intervenció.
+      - |-
+        El caràcter intern o extern de l'avaluador.
+    correcta: C
+    explicacio: |-
+      Les guies d'Ivàlua classifiquen les avaluacions segons l'enfocament (de necessitats, del disseny, de la implementació, d'impacte i de l'eficiència) i segons la fase de la intervenció (ex ante, intermèdia i ex post). Les necessitats i l'impacte són dos dels enfocaments.
+    referencia: |-
+      Tipologies d'avaluació
+    revisio: revisada
+
+  - id: G22-015
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Avaluació ex ante
+    origen: |-
+      test2024: tema 22, pregunta 5
+    enunciat: |-
+      Quins enfocaments d'avaluació són els habituals en la fase ex ante, abans de la implementació?
+    opcions:
+      - |-
+        Els d'impacte i d'eficiència.
+      - |-
+        Els d'implementació i d'impacte.
+      - |-
+        Només el d'eficiència.
+      - |-
+        Els de necessitats i de disseny.
+    correcta: D
+    explicacio: |-
+      Segons la fase, l'avaluació pot ser ex ante (abans de la implementació: necessitats i disseny), intermèdia (durant la implementació: implementació i disseny) o ex post (intervenció madura o finalitzada: impacte, implementació i eficiència).
+    referencia: |-
+      Tipologies d'avaluació segons la fase
+    revisio: revisada
+
+  - id: G22-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Metodologia quantitativa i qualitativa
+    origen: |-
+      test2024: tema 22, pregunta 6
+    enunciat: |-
+      Quina afirmació sobre les metodologies quantitativa i qualitativa d'avaluació és correcta?
+    opcions:
+      - |-
+        La quantitativa té un disseny més obert i flexible.
+      - |-
+        La qualitativa té un disseny més obert i flexible.
+      - |-
+        La qualitativa té una lògica habitualment deductiva.
+      - |-
+        La quantitativa vol comprendre com es viu la política.
+    correcta: B
+    explicacio: |-
+      La metodologia qualitativa vol comprendre i interpretar, amb dades textuals i observacionals, un disseny més obert i flexible i una lògica habitualment inductiva. La quantitativa vol mesurar i contrastar, amb dades numèriques, un disseny més estructurat i una lògica deductiva. Són complementàries.
+    referencia: |-
+      Tipologies d'avaluació segons la metodologia
+    revisio: revisada
+
+  - id: G22-017
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Saturació en la recerca qualitativa
+    origen: |-
+      test2024: tema 22, pregunta 7
+    enunciat: |-
+      En una avaluació qualitativa, quan es considera que s'ha arribat a la saturació?
+    opcions:
+      - |-
+        Quan la mostra és estadísticament representativa.
+      - |-
+        Quan s'han entrevistat tots els informants previstos.
+      - |-
+        Quan noves dades ja no aporten elements nous.
+      - |-
+        Quan les dades quantitatives confirmen les qualitatives.
+    correcta: C
+    explicacio: |-
+      En la recerca qualitativa, la saturació es produeix quan noves dades ja no aporten elements substancialment nous. Aquesta metodologia fa una selecció intencional d'informants, no una mostra representativa. Combinar fonts o tècniques per reforçar els resultats és la triangulació.
+    referencia: |-
+      Tipologies d'avaluació segons la metodologia
+    revisio: revisada
+
+  - id: G22-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Funcions d'Ivàlua
+    origen: |-
+      test2024: tema 22, pregunta 8
+    enunciat: |-
+      Quina d'aquestes funcions no correspon a l'Institut Català d'Avaluació de Polítiques Públiques (Ivàlua)?
+    opcions:
+      - |-
+        Avaluar polítiques per encàrrec de les administracions.
+      - |-
+        Establir estàndards de qualitat de l'avaluació.
+      - |-
+        Formar en matèria d'avaluació de polítiques públiques.
+      - |-
+        Fiscalitzar els comptes de les entitats avaluades.
+    correcta: D
+    explicacio: |-
+      Ivàlua és un consorci públic (Generalitat, Diputació de Barcelona i Universitat Pompeu Fabra) que avalua polítiques per encàrrec, dissenya instruments, forma, investiga, estableix estàndards de qualitat i en difon els resultats. No és un òrgan jurisdiccional ni una institució de fiscalització comptable.
+    referencia: |-
+      Ivàlua: funcions
+    revisio: revisada
+
+  - id: G22-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Plans d'avaluació pluriennals
+    origen: |-
+      test2024: tema 22, pregunta 9
+    enunciat: |-
+      Quina obligació estableix l'article 112 del Decret legislatiu 3/2002 per als departaments de la Generalitat i les seves entitats?
+    opcions:
+      - |-
+        Dur a terme avaluacions i elaborar plans d'avaluació pluriennals.
+      - |-
+        Encarregar totes les avaluacions a Ivàlua, amb caràcter exclusiu.
+      - |-
+        Avaluar només les intervencions que el Govern declari prioritàries.
+      - |-
+        Sotmetre cada avaluació a l'aprovació prèvia del Parlament.
+    correcta: A
+    explicacio: |-
+      Els departaments i les entitats que en depenen han de dur a terme avaluacions i elaborar plans d'avaluació pluriennals de les polítiques que hagin dissenyat o executat, sens perjudici del pla pluriennal d'avaluacions que ha d'aprovar el Govern per a les intervencions prioritàries. Les avaluacions s'han de publicar segons la normativa de transparència (art. 115).
+    referencia: |-
+      Art. 112 Decret legislatiu 3/2002
+    revisio: revisada
+
+  - id: G22-020
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Funcions dels indicadors
+    origen: |-
+      test2024: tema 22, pregunta 10
+    enunciat: |-
+      Quina d'aquestes no és una funció de la informació que proporcionen els indicadors de gestió?
+    opcions:
+      - |-
+        La planificació i la definició d'objectius.
+      - |-
+        Substituir les decisions polítiques.
+      - |-
+        La gestió dels serveis i dels mitjans tècnics.
+      - |-
+        La preparació del pressupost anual.
+    correcta: B
+    explicacio: |-
+      Els indicadors serveixen per a la planificació, la gestió dels serveis, la millora de la prestació, la preparació del pressupost i el control de les instàncies superiors. En el pressupost orienten l'assignació de recursos, però no substitueixen les decisions polítiques sobre les prioritats.
+    referencia: |-
+      Funcions dels indicadors
+    revisio: revisada
+
+  - id: G22-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte d'avaluació
+    enunciat: |-
+      Què és l'avaluació de les polítiques públiques?
+    opcions:
+      - |-
+        La valoració sistemàtica de les intervencions en relació amb les necessitats.
+      - |-
+        La comprovació que la despesa s'ha executat d'acord amb el pressupost aprovat.
+      - |-
+        L'enjudiciament de la responsabilitat comptable dels gestors de fons públics.
+      - |-
+        La consulta a la ciutadania sobre les seves preferències polítiques.
+    correcta: A
+    explicacio: |-
+      L'avaluació de polítiques públiques és la **valoració sistemàtica** de les intervencions públiques, del seu funcionament, dels productes que generen i dels impactes que produeixen, **en relació amb les necessitats** que pretenen satisfer (art. 109 Decret legislatiu 3/2002). La seva finalitat és proporcionar informació rigorosa per a la presa de decisions. La comprovació de l'execució pressupostària és control financer, i la responsabilitat comptable correspon als òrgans de fiscalització.
+    referencia: |-
+      Art. 109 Decret legislatiu 3/2002.
+    revisio: revisada
+
+  - id: G22-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Teoria del canvi
+    enunciat: |-
+      Què és la teoria del canvi d'una intervenció pública?
+    opcions:
+      - |-
+        El conjunt de normes que autoritzen l'Administració a modificar un programa.
+      - |-
+        La lògica causal que explica com la intervenció ha de resoldre el problema.
+      - |-
+        L'anàlisi dels canvis polítics que poden fer desaparèixer una política pública.
+      - |-
+        El calendari de revisions periòdiques previst en un pla estratègic.
+    correcta: B
+    explicacio: |-
+      La **teoria del canvi** o teoria de la intervenció és la representació de la **lògica causal** que explica com una intervenció pública ha de contribuir a resoldre o mitigar el problema que en justifica l'existència. Identifica els elements de la intervenció i les hipòtesis que relacionen **recursos, activitats, productes i resultats** esperats.
+    referencia: |-
+      Ivàlua, guies pràctiques d'avaluació.
+    revisio: revisada
+
+  - id: G22-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Components de la teoria del canvi
+    enunciat: |-
+      En la teoria del canvi d'un programa de formació, quin d'aquests elements és un recurs (input)?
+    opcions:
+      - |-
+        El nombre de persones que han completat la formació.
+      - |-
+        La reducció de l'atur entre els participants.
+      - |-
+        El pressupost i el personal destinats al programa.
+      - |-
+        Les sessions formatives que s'han impartit.
+    correcta: C
+    explicacio: |-
+      Els **recursos** (*inputs*) són els mitjans **humans, econòmics, materials i tecnològics** necessaris per desenvolupar la intervenció, com el pressupost i el personal. Les sessions impartides són activitats; les persones que han completat la formació, productes (*outputs*), i la reducció de l'atur, un resultat o impacte.
+    referencia: |-
+      Ivàlua, guies pràctiques d'avaluació.
+    revisio: revisada
+
+  - id: G22-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Població diana
+    enunciat: |-
+      Què és la població diana o població objectiu d'una intervenció pública?
+    opcions:
+      - |-
+        El conjunt de persones que han rebut efectivament el servei durant l'any.
+      - |-
+        La població total del territori on s'aplica la política pública.
+      - |-
+        El grup de persones que formen el grup de control en una avaluació.
+      - |-
+        El conjunt de persones, empreses o territoris als quals s'adreça la intervenció.
+    correcta: D
+    explicacio: |-
+      La **població diana** o població objectiu (*target*) és el conjunt de **persones, empreses, territoris** o altres subjectes **als quals s'adreça la intervenció**. No coincideix necessàriament amb les persones ateses (la relació entre totes dues és la **cobertura**) ni amb tota la població del territori.
+    referencia: |-
+      Ivàlua, guies pràctiques d'avaluació.
+    revisio: revisada
+
+  - id: G22-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Criteris d'avaluació
+    enunciat: |-
+      Quin criteri d'avaluació valora l'adequació dels objectius d'una intervenció a les necessitats i problemes existents?
+    opcions:
+      - |-
+        La pertinència.
+      - |-
+        L'eficiència.
+      - |-
+        La sostenibilitat.
+      - |-
+        L'economia.
+    correcta: A
+    explicacio: |-
+      La **pertinència o rellevància** valora l'**adequació dels objectius** de la intervenció a les **necessitats i problemes** existents. L'eficiència relaciona resultats i recursos; la sostenibilitat, el manteniment dels beneficis en el temps, i l'economia, l'obtenció dels recursos amb el menor cost possible mantenint la qualitat.
+    referencia: |-
+      Temari (criteris generals d'avaluació).
+    revisio: revisada
+
+  - id: G22-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Control intern i extern
+    enunciat: |-
+      Què distingeix el control intern del control extern d'una política pública?
+    opcions:
+      - |-
+        El control intern és sempre formal i el control extern, sempre informal.
+      - |-
+        L'intern el fan unitats de la mateixa organització; l'extern, entitats alienes.
+      - |-
+        El control intern només en revisa la legalitat i l'extern, només els resultats.
+      - |-
+        El control intern es fa abans de la intervenció i l'extern, un cop ha acabat.
+    correcta: B
+    explicacio: |-
+      El **control intern** el desenvolupen persones o unitats de la **mateixa organització** responsable de la intervenció, i hauria de ser permanent i abastar tot el cicle de la política. El **control extern** el fan persones, entitats o institucions **alienes** a l'organització: consultores, universitats, institucions de fiscalització, òrgans jurisdiccionals, etc. El caràcter intern o extern és **independent** del caràcter formal o informal del control.
+    referencia: |-
+      Temari (concepte i tipologies de control).
+    revisio: revisada
+
+  - id: G22-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Seguiment, control i avaluació
+    enunciat: |-
+      En què consisteix el seguiment o monitoratge d'una intervenció pública?
+    opcions:
+      - |-
+        En l'atribució causal dels resultats observats a la intervenció.
+      - |-
+        En la sanció dels gestors que no assoleixen els objectius fixats.
+      - |-
+        En la recollida sistemàtica i continuada d'informació sobre l'execució.
+      - |-
+        En l'elaboració del pla estratègic abans d'iniciar la intervenció.
+    correcta: C
+    explicacio: |-
+      El **seguiment o monitoratge** consisteix en la **recollida sistemàtica i continuada d'informació** sobre l'execució i l'evolució d'una intervenció, habitualment mitjançant indicadors de recursos, activitats, productes i resultats. Proporciona informació per al control i l'avaluació, però no la substitueix: un sistema d'indicadors pot detectar canvis, però no permet necessàriament atribuir-los causalment a la intervenció.
+    referencia: |-
+      Temari (seguiment, control i avaluació).
+    revisio: revisada
+
+  - id: G22-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Organismes d'avaluació sectorials
+    enunciat: |-
+      Quin organisme especialitzat avalua les polítiques en l'àmbit sanitari a Catalunya?
+    opcions:
+      - |-
+        L'Agència per a la Qualitat del Sistema Universitari de Catalunya (AQU).
+      - |-
+        La Sindicatura de Comptes de Catalunya.
+      - |-
+        L'Oficina Antifrau de Catalunya.
+      - |-
+        L'Agència de Qualitat i Avaluació Sanitàries de Catalunya (AQuAS).
+    correcta: D
+    explicacio: |-
+      A més d'Ivàlua, hi ha organismes d'avaluació sectorials: l'**Agència de Qualitat i Avaluació Sanitàries de Catalunya (AQuAS)**, en l'àmbit **sanitari**; l'AQU Catalunya, en l'universitari, i els organismes d'avaluació del sistema educatiu. La Sindicatura de Comptes fa el control extern de la gestió economicofinancera, i l'Oficina Antifrau, la prevenció i la investigació del frau i la corrupció.
+    referencia: |-
+      Temari (altres organismes d'avaluació).
+    revisio: revisada
+
+  - id: G22-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Criteris d'avaluació
+    enunciat: |-
+      Quin criteri d'avaluació analitza com es distribueixen els beneficis, els costos i els resultats d'una intervenció entre grups socials o territorials?
+    opcions:
+      - |-
+        L'equitat.
+      - |-
+        La coherència.
+      - |-
+        L'eficàcia.
+      - |-
+        L'impacte.
+    correcta: A
+    explicacio: |-
+      L'**equitat** valora la **distribució dels beneficis, costos i resultats** entre els diferents grups socials o territorials. La **coherència** analitza la consistència interna del disseny i la compatibilitat amb altres polítiques; l'**eficàcia**, el grau d'assoliment dels objectius, i l'**impacte**, els efectes de la intervenció, previstos o no, positius o negatius.
+    referencia: |-
+      Temari (criteris generals d'avaluació).
+    revisio: revisada
+
+  - id: G22-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Economia i eficiència
+    enunciat: |-
+      Quina diferència hi ha entre els criteris d'economia i d'eficiència?
+    opcions:
+      - |-
+        L'economia mesura l'assoliment d'objectius; l'eficiència, l'impacte a llarg termini.
+      - |-
+        L'economia és obtenir recursos al menor cost; l'eficiència, la relació resultats-recursos.
+      - |-
+        L'economia és un criteri qualitatiu; l'eficiència, l'únic criteri quantitatiu.
+      - |-
+        L'economia valora la distribució entre grups; l'eficiència, el manteniment dels beneficis.
+    correcta: B
+    explicacio: |-
+      L'**economia** consisteix a obtenir els **recursos necessaris amb el menor cost possible**, mantenint la qualitat adequada (mira els *inputs*). L'**eficiència** és la **relació entre els resultats obtinguts i els recursos utilitzats**. L'assoliment d'objectius és l'eficàcia; la distribució entre grups, l'equitat, i el manteniment dels beneficis, la sostenibilitat.
+    referencia: |-
+      Temari (criteris generals d'avaluació).
+    revisio: revisada
+
+  - id: G22-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Indicador de cobertura
+    enunciat: |-
+      Un programa d'ajuts s'adreça a una població objectiu de 4.800 famílies i n'ha atès 1.200. Quin és l'indicador de cobertura?
+    opcions:
+      - |-
+        400 %.
+      - |-
+        4 %.
+      - |-
+        25 %.
+      - |-
+        75 %.
+    correcta: C
+    explicacio: |-
+      L'indicador de **cobertura** mesura el grau en què la intervenció arriba a la població objectiu: cobertura = població destinatària atesa / població objectiu × 100 = 1.200 / 4.800 × 100 = **25 %**. El 75 % correspon a la població objectiu no atesa, i el 400 % resulta d'invertir el quocient. La cobertura permet identificar necessitats no ateses i diferències d'accés entre grups.
+    referencia: |-
+      Temari (indicadors d'eficàcia, eficiència i cobertura).
+    revisio: revisada
+
+  - id: G22-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Indicadors de processos
+    enunciat: |-
+      En un servei d'atenció social, quin d'aquests és un indicador de procés?
+    opcions:
+      - |-
+        El pressupost anual assignat al servei.
+      - |-
+        El nombre de persones que el servei ha atès.
+      - |-
+        El percentatge de persones que han superat la situació de risc.
+      - |-
+        El temps mitjà d'espera per obtenir la primera entrevista.
+    correcta: D
+    explicacio: |-
+      Els **indicadors de processos** mesuren els procediments i les activitats desenvolupats per l'organització, com el **temps de tramitació**, el **temps d'espera**, la càrrega de treball o el compliment dels protocols. El pressupost és un indicador de recursos; el nombre de persones ateses, de producte, i el percentatge que supera la situació de risc, de resultat.
+    referencia: |-
+      Temari (tipologies d'indicadors).
+    revisio: revisada
+
+  - id: G22-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Triangulació
+    enunciat: |-
+      En avaluació, què és la triangulació?
+    opcions:
+      - |-
+        La combinació de fonts, tècniques o perspectives per reforçar-ne la credibilitat.
+      - |-
+        L'assignació aleatòria dels participants a tres grups de tractament diferents.
+      - |-
+        La comparació dels resultats d'un programa en tres moments del temps.
+      - |-
+        La validació dels resultats per tres avaluadors externs independents.
+    correcta: A
+    explicacio: |-
+      La **triangulació** combina **fonts, tècniques o perspectives** diferents per **reforçar la credibilitat** dels resultats d'una avaluació. És habitual en els **mètodes mixtos**, que combinen les metodologies quantitativa i qualitativa, complementàries entre si. No té res a veure amb el nombre de grups, de moments o d'avaluadors.
+    referencia: |-
+      Temari (tipologies i metodologies d'avaluació).
+    revisio: revisada
+
+  - id: G22-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Validesa interna i externa
+    enunciat: |-
+      Què és la validesa externa d'una avaluació d'impacte?
+    opcions:
+      - |-
+        El grau en què l'efecte observat es pot atribuir a la intervenció avaluada.
+      - |-
+        El grau en què els resultats es poden generalitzar a altres contextos.
+      - |-
+        La conformitat de l'avaluació amb els estàndards de qualitat d'Ivàlua.
+      - |-
+        La revisió de l'avaluació per un organisme extern a l'Administració.
+    correcta: B
+    explicacio: |-
+      La **validesa interna** és el grau en què l'efecte observat es pot **atribuir a la intervenció**; la **validesa externa**, el grau en què els resultats es poden **generalitzar a altres contextos**, poblacions o moments. Un disseny experimental pot tenir molta validesa interna i, tot i així, resultats poc generalitzables. La validesa externa no depèn de qui fa l'avaluació.
+    referencia: |-
+      Temari (avaluació d'impacte).
+    revisio: revisada
+
+  - id: G22-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Indicadors de qualitat
+    enunciat: |-
+      Quina relació hi ha entre la satisfacció declarada pels usuaris i les mesures objectives de qualitat d'un servei?
+    opcions:
+      - |-
+        La satisfacció substitueix les mesures objectives, que ja no cal recollir.
+      - |-
+        Les mesures objectives prevalen sempre i la satisfacció no s'ha de mesurar.
+      - |-
+        Poden no coincidir, i les dues perspectives són complementàries.
+      - |-
+        Coincideixen necessàriament si el servei compleix la carta de serveis.
+    correcta: C
+    explicacio: |-
+      Els **indicadors de qualitat** mesuren les característiques dels serveis en relació amb els estàndards i les necessitats dels usuaris: accessibilitat, temps de resposta, compliment de les cartes de serveis, queixes i **satisfacció**. Les valoracions subjectives dels usuaris **poden no coincidir** amb les mesures objectives de l'Administració, i **totes dues perspectives són complementàries**.
+    referencia: |-
+      Temari (tipologies d'indicadors).
+    revisio: revisada
+
+  - id: G22-036
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sistemàtica de l'avaluació (art. 112)
+    enunciat: |-
+      Segons l'art. 112 del Decret legislatiu 3/2002, quin paper té el departament competent en finances públiques en l'avaluació de polítiques públiques?
+    opcions:
+      - |-
+        Aprova en exclusiva totes les avaluacions que fan els altres departaments.
+      - |-
+        Fiscalitza els comptes de les entitats avaluades i n'exigeix les responsabilitats.
+      - |-
+        Només pot avaluar les polítiques que li encomani el Parlament de Catalunya.
+      - |-
+        Promou, coordina i impulsa l'avaluació de les intervencions amb impacte pressupostari.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 112 Decret legislatiu 3/2002**, el departament competent en matèria de finances públiques, en col·laboració amb els departaments i les entitats del sector públic, **promou, coordina i impulsa** la pràctica de l'avaluació de les intervencions que **afecten els ingressos i les despeses** de la Generalitat, per assegurar la rellevància, l'eficiència i l'efectivitat de les polítiques. També pot fer avaluacions per maximitzar el valor social dels recursos públics, **sens perjudici de les competències d'avaluació dels altres departaments**. No fiscalitza comptes ni aprova en exclusiva les avaluacions.
+    referencia: |-
+      Art. 112 Decret legislatiu 3/2002.
+    revisio: revisada
+
+  - id: G22-037
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Heterogeneïtat dels impactes
+    enunciat: |-
+      Una política d'ocupació té efectes molt positius en els joves i gairebé nuls en les persones de més de 55 anys. Com s'anomena aquest fenomen?
+    opcions:
+      - |-
+        Heterogeneïtat dels impactes.
+      - |-
+        Saturació de la mostra.
+      - |-
+        Biaix de selecció.
+      - |-
+        Validesa externa.
+    correcta: A
+    explicacio: |-
+      La **heterogeneïtat dels impactes** es produeix quan una mateixa política genera **efectes diferents segons les característiques dels grups destinataris** de la població diana. La saturació és un concepte de la recerca qualitativa; el biaix de selecció apareix quan els grups comparats difereixen d'entrada, i la validesa externa és la capacitat de generalitzar els resultats a altres contextos.
+    referencia: |-
+      Temari (teoria del canvi: població diana).
+    revisio: revisada
+
+  - id: G22-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dissenys d'avaluació d'impacte
+    enunciat: |-
+      Quin d'aquests dissenys d'avaluació d'impacte és quasi experimental?
+    opcions:
+      - |-
+        L'assignació aleatòria dels candidats als grups de tractament i control.
+      - |-
+        Les diferències en diferències entre beneficiaris i un grup de comparació.
+      - |-
+        La comparació simple de la situació dels beneficiaris abans i després.
+      - |-
+        Les entrevistes en profunditat a una selecció intencional d'informants.
+    correcta: B
+    explicacio: |-
+      Com que el **contrafactual** no es pot observar, s'aproxima amb un grup de comparació. Els **dissenys experimentals** fan una **assignació aleatòria** als grups de tractament i de control. Els **quasi experimentals** no aleatoritzen i inclouen les **diferències en diferències**, l'aparellament (*matching*), la regressió discontínua i les variables instrumentals. Una simple comparació abans-després no identifica per si mateixa l'impacte causal, i les entrevistes en profunditat són una tècnica qualitativa.
+    referencia: |-
+      Temari (avaluació d'impacte).
+    revisio: revisada
+
+  - id: G22-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Atribució causal
+    enunciat: |-
+      Després d'aplicar un programa, la taxa d'ocupació dels participants passa del 40 % al 55 %. Què es pot concloure, sense cap altra informació?
+    opcions:
+      - |-
+        Que el programa ha tingut un impacte de 15 punts percentuals.
+      - |-
+        Que el programa ha tingut un impacte del 37,5 % sobre l'ocupació.
+      - |-
+        Que no es pot atribuir causalment tota la millora al programa.
+      - |-
+        Que el programa no ha tingut impacte, perquè no arriba al 60 %.
+    correcta: C
+    explicacio: |-
+      L'**impacte** és la diferència entre el resultat amb intervenció i el **contrafactual**, és a dir, el que hauria passat sense la intervenció. Una **simple comparació abans-després** no identifica per si mateixa l'impacte causal: la millora pot deure's a la conjuntura econòmica, als canvis demogràfics o a altres polítiques que actuen alhora (factors contextuals). Per això cal un grup de comparació adequat.
+    referencia: |-
+      Temari (avaluació d'impacte; factors contextuals).
+    revisio: revisada
+
+  - id: G22-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Avaluació segons la fase
+    enunciat: |-
+      Segons les guies d'Ivàlua, quins enfocaments d'avaluació són habituals en la fase intermèdia, durant la implementació d'una intervenció?
+    opcions:
+      - |-
+        Els de necessitats i d'impacte.
+      - |-
+        Els d'impacte i d'eficiència.
+      - |-
+        Els de necessitats i d'eficiència.
+      - |-
+        Els d'implementació i de disseny.
+    correcta: D
+    explicacio: |-
+      Segons la fase, les avaluacions **ex ante** (abans de la implementació) solen ser de necessitats i de disseny; les **intermèdies** (durant la implementació), d'**implementació i de disseny**, i les **ex post** (intervenció madura o finalitzada), d'impacte, d'implementació i d'eficiència. Avaluar l'impacte en les fases inicials pot ser prematur.
+    referencia: |-
+      Ivàlua, guies pràctiques d'avaluació.
+    revisio: revisada
+
+  - id: G22-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Avaluabilitat
+    enunciat: |-
+      Quina d'aquestes no és una condició d'avaluabilitat d'una intervenció pública?
+    opcions:
+      - |-
+        Que la intervenció hagi finalitzat i no s'hi puguin introduir canvis.
+      - |-
+        Que tingui objectius explícits, realistes i mesurables.
+      - |-
+        Que es disposi d'informació sobre recursos, activitats i resultats.
+      - |-
+        Que tingui una teoria del canvi coherent i una població objectiu identificable.
+    correcta: A
+    explicacio: |-
+      L'**avaluabilitat** és el grau en què una intervenció presenta les condicions necessàries per ser avaluada de manera rigorosa i útil: definició clara del problema, **objectius explícits, realistes i mesurables**, una **teoria del canvi coherent**, una **població objectiu identificable**, informació suficient sobre recursos, activitats i resultats, indicadors adequats i disponibilitat de dades i recursos. No cal que la intervenció hagi acabat: de fet, planificar l'avaluació des del disseny facilita obtenir evidències.
+    referencia: |-
+      Temari (avaluabilitat de les polítiques públiques).
+    revisio: revisada
+
+  - id: G22-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Objectius estratègics i operatius
+    enunciat: |-
+      En una política de foment del transport públic, quin d'aquests és un objectiu operatiu i no estratègic?
+    opcions:
+      - |-
+        Reduir la contaminació atmosfèrica a l'àrea metropolitana.
+      - |-
+        Incrementar la freqüència de pas dels autobusos.
+      - |-
+        Millorar la salut respiratòria de la població.
+      - |-
+        Reduir la congestió del trànsit en hores punta.
+    correcta: B
+    explicacio: |-
+      Els **objectius estratègics** (finalitats) fan referència als **impactes esperats** en el problema que motiva la intervenció, com reduir la contaminació, la congestió o els problemes de salut. Els **objectius operatius** (de gestió) fan referència a les **actuacions** necessàries per assolir-los: la gestió dels recursos, l'execució de les activitats i els productes immediats, com **incrementar la freqüència dels autobusos**. No s'ha de confondre el que fa un programa amb el que pretén aconseguir.
+    referencia: |-
+      Temari (control estratègic i control de gestió).
+    revisio: revisada
+
+  - id: G22-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Característiques dels indicadors
+    enunciat: |-
+      Un indicador dona sempre el mateix valor quan es mesura la mateixa realitat, però no mesura el que realment es vol mesurar. Quina característica li falta?
+    opcions:
+      - |-
+        La fiabilitat.
+      - |-
+        La comparabilitat.
+      - |-
+        La validesa.
+      - |-
+        L'oportunitat.
+    correcta: C
+    explicacio: |-
+      Un indicador **vàlid** mesura efectivament allò que pretén mesurar; un indicador **fiable** proporciona **mesures consistents**. L'indicador de l'enunciat és fiable (sempre dona el mateix valor) però **no és vàlid**. La comparabilitat permet comparacions temporals o entre unitats, i l'oportunitat exigeix que estigui disponible quan cal prendre decisions.
+    referencia: |-
+      Temari (característiques dels indicadors).
+    revisio: revisada
+
+  - id: G22-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Criteris SMART
+    enunciat: |-
+      Què signifiquen els criteris SMART que han de complir, preferentment, els objectius associats als indicadors?
+    opcions:
+      - |-
+        Simples, motivadors, amplis, revisables i transparents per a la ciutadania.
+      - |-
+        Sostenibles, mesurables, aprovats pel Govern, rendibles i territorialitzats.
+      - |-
+        Socials, multidimensionals, adequats, raonables i temporalment flexibles.
+      - |-
+        Específics, mesurables, assolibles, rellevants i delimitats temporalment.
+    correcta: D
+    explicacio: |-
+      Els objectius associats als indicadors han de ser, preferentment, **específics, mesurables, assolibles, rellevants i delimitats temporalment** (criteris **SMART**, de l'anglès *specific, measurable, achievable, relevant, time-bound*). A més, els indicadors han de ser rellevants, vàlids, fiables, mesurables, comparables, comprensibles, oportuns i proporcionats.
+    referencia: |-
+      Temari (característiques dels indicadors).
+    revisio: revisada
+
+  - id: G22-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Impactes intermedis i finals
+    enunciat: |-
+      En una política d'inserció laboral, què és l'adquisició de competències professionals pels participants, segons el temari?
+    opcions:
+      - |-
+        Un resultat o impacte intermedi.
+      - |-
+        Un indicador de recursos.
+      - |-
+        Un impacte final de la política.
+      - |-
+        Un indicador de procés.
+    correcta: A
+    explicacio: |-
+      Els indicadors de resultats i impactes distingeixen entre **impactes intermedis**, canvis que contribueixen a assolir la finalitat però que no ho són en si mateixos, i **impactes finals**, els resultats últims que persegueix la intervenció. En una política d'inserció laboral, l'**adquisició de competències** és un resultat **intermedi**, i la **inserció laboral efectiva**, el resultat final. Tot i així, mesurar un resultat final no demostra que sigui causalment atribuïble a la intervenció.
+    referencia: |-
+      Temari (tipologies d'indicadors).
+    revisio: revisada
+
+  - id: G22-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Indicadors d'eficàcia i d'eficiència
+    enunciat: |-
+      Un programa preveia formar 400 persones i n'ha format 320, amb un cost total de 96.000 euros. Quins són l'indicador d'eficàcia i el cost unitari per persona formada?
+    opcions:
+      - |-
+        125 % i 240 euros.
+      - |-
+        80 % i 300 euros.
+      - |-
+        80 % i 240 euros.
+      - |-
+        20 % i 300 euros.
+    correcta: B
+    explicacio: |-
+      L'**eficàcia** = resultat assolit / resultat previst × 100 = 320 / 400 × 100 = **80 %**. El **cost unitari**, indicador d'eficiència, = cost total / unitats produïdes = 96.000 / 320 = **300 euros** per persona formada. Dividir el cost entre les 400 persones previstes donaria 240 euros, que no és el cost real per unitat produïda; el 20 % és la part de l'objectiu no assolida, i el 125 % resulta d'invertir el quocient.
+    referencia: |-
+      Temari (indicadors d'eficàcia, eficiència i cobertura).
+    revisio: revisada
+
+  - id: G22-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Finalitats dels indicadors per a la direcció
+    enunciat: |-
+      Des de la perspectiva directiva, els indicadors serveixen per a vuit finalitats. Quina d'aquestes no n'és una?
+    opcions:
+      - |-
+        Motivar.
+      - |-
+        Celebrar.
+      - |-
+        Sancionar.
+      - |-
+        Convèncer.
+    correcta: C
+    explicacio: |-
+      Des de la perspectiva directiva, els indicadors serveixen per **avaluar, controlar, pressupostar, motivar, convèncer, celebrar, aprendre i millorar**. **Sancionar** no figura entre aquestes finalitats: els indicadors són instruments de suport a la gestió, i usar-los com a mecanisme punitiu pot incentivar conductes orientades a millorar l'indicador sense millorar el servei.
+    referencia: |-
+      Temari (funcions dels indicadors).
+    revisio: revisada
+
+  - id: G22-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Limitacions dels indicadors
+    enunciat: |-
+      Un hospital redueix la llista d'espera que mesura l'indicador derivant els casos més complexos a altres centres, sense millorar l'atenció. Quina limitació dels sistemes d'indicadors il·lustra?
+    opcions:
+      - |-
+        La manca de comparabilitat entre organitzacions amb característiques diferents.
+      - |-
+        La influència de factors contextuals aliens a la intervenció.
+      - |-
+        La dificultat de mesurar determinats resultats socials.
+      - |-
+        El risc d'incentivar conductes que milloren l'indicador sense millorar el servei.
+    correcta: D
+    explicacio: |-
+      Entre les limitacions dels sistemes d'indicadors hi ha el **risc d'incentivar conductes orientades a millorar l'indicador sense millorar realment el servei**, i també el de prioritzar els aspectes fàcilment mesurables en detriment de les finalitats més importants. També hi ha la dificultat de mesurar alguns resultats socials, la manca de comparabilitat, la influència de factors contextuals i la dificultat d'atribució causal. Els indicadors són instruments de suport, no una finalitat en si mateixos.
+    referencia: |-
+      Temari (limitacions dels sistemes d'indicadors).
+    revisio: revisada
+
+  - id: G22-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Transparència i retiment de comptes
+    enunciat: |-
+      Segons l'art. 12 de la Llei 19/2014, quina informació s'ha de publicar sobre els plans i programes que estableixen les directrius estratègiques de les polítiques públiques?
+    opcions:
+      - |-
+        Les actuacions, els mitjans, els terminis, la metodologia d'avaluació i els resultats d'aquesta.
+      - |-
+        Només el títol del pla i l'òrgan que l'ha aprovat, per preservar la reserva de les deliberacions.
+      - |-
+        Només la memòria econòmica, perquè la resta de documents són informació auxiliar.
+      - |-
+        Els noms dels funcionaris que l'executen i les seves avaluacions de l'acompliment.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 12 Llei 19/2014**, les administracions han de publicar els **plans i programes anuals i pluriennals** que estableixen les directrius estratègiques de les polítiques públiques, amb les **actuacions previstes**, els **mitjans** necessaris, els **terminis** de compliment, la **memòria econòmica**, els estudis i informes justificatius, els **criteris i la metodologia per avaluar-ne el compliment** i els **resultats de l'avaluació** un cop executats. També s'han de publicar les auditories internes i externes d'avaluació de la qualitat dels serveis públics.
+    referencia: |-
+      Art. 12 Llei 19/2014.
+    revisio: revisada
+
+  - id: G22-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ivàlua: òrgans de govern
+    enunciat: |-
+      Quins organismes participen en la representació de la Generalitat al Consell Rector d'Ivàlua?
+    opcions:
+      - |-
+        La Sindicatura de Comptes de Catalunya i l'Oficina Antifrau de Catalunya.
+      - |-
+        El Consell Interuniversitari de Catalunya i el Consell de Treball, Econòmic i Social.
+      - |-
+        L'Institut d'Estadística de Catalunya i l'Agència Tributària de Catalunya.
+      - |-
+        L'AQuAS i l'Agència per a la Qualitat del Sistema Universitari de Catalunya (AQU).
+    correcta: B
+    explicacio: |-
+      **Ivàlua** és un consorci públic adscrit a l'Administració de la Generalitat mitjançant el departament competent en economia i finances, format per la **Generalitat**, la **Diputació de Barcelona** i la **Universitat Pompeu Fabra**. En la representació de la Generalitat al **Consell Rector** també hi participen el **Consell Interuniversitari de Catalunya** i el **Consell de Treball, Econòmic i Social de Catalunya**.
+    referencia: |-
+      Temari (Ivàlua: naturalesa jurídica i composició).
+    revisio: revisada

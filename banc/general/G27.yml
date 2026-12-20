@@ -225,3 +225,1003 @@ preguntes:
     explicacio: |-
       El còmput comença **l'endemà del venciment del termini legal per resoldre la reposició**. L'art. 30.3 de la Llei 40/2015 estableix expressament aquesta regla per al recurs d'alçada desestimat presumptament. La STS 1627/2020, de 30 de novembre, aplica el mateix criteri al recurs de reposició.
     revisio: pendent
+
+  - id: G27-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Marc normatiu de la inspecció
+    origen: |-
+      test2024: tema 27, pregunta 1
+    enunciat: |-
+      En el règim d'inspecció de les administracions públiques de Catalunya, quin paper té la legislació sectorial respecte de la Llei 26/2010?
+    opcions:
+      - |-
+        Només s'aplica com a dret supletori quan la Llei 26/2010 no regula una qüestió.
+      - |-
+        Concreta en cada matèria les habilitacions, les facultats i les mesures possibles.
+      - |-
+        Ha quedat desplaçada per la Llei 39/2015, que és bàsica i posterior a la catalana.
+      - |-
+        Només pot regular les infraccions, però no les facultats del personal inspector.
+    correcta: B
+    explicacio: |-
+      Els arts. 88 a 101 de la **Llei 26/2010** estableixen el règim general de la inspecció a Catalunya. La **legislació sectorial** concreta, en cada matèria, les habilitacions del personal, les facultats d'accés i comprovació, els deures de col·laboració i les mesures que es poden adoptar. La Llei 39/2015 no desplaça aquest règim.
+    referencia: |-
+      Arts. 88-101 Llei 26/2010
+    revisio: revisada
+
+  - id: G27-012
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Concepte i finalitat de la potestat inspectora
+    origen: |-
+      test2024: tema 27, pregunta 2
+    enunciat: |-
+      Quina és la finalitat de la potestat inspectora de l'Administració?
+    opcions:
+      - |-
+        Comprovar que les activitats compleixen els requisits que els són aplicables.
+      - |-
+        Protegir l'interès particular de la persona que ha denunciat uns fets.
+      - |-
+        Imposar directament les sancions per les infraccions que es detectin.
+      - |-
+        Garantir la competitivitat del mercat i la innovació de les empreses.
+    correcta: A
+    explicacio: |-
+      La **potestat inspectora** permet comprovar si les persones, les activitats i les instal·lacions **compleixen els requisits** aplicables, i protegeix així els interessos generals tutelats per la normativa sectorial (salut, seguretat, medi ambient...). La sanció correspon, si escau, a un procediment sancionador diferent.
+    referencia: |-
+      Llei 26/2010: inspecció i control
+    revisio: revisada
+
+  - id: G27-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Iniciació de la inspecció i del procediment sancionador
+    origen: |-
+      test2024: tema 27, pregunta 3
+    enunciat: |-
+      Quina diferència hi ha entre l'activitat inspectora i el procediment sancionador pel que fa a la manera d'iniciar-se?
+    opcions:
+      - |-
+        Tots dos es poden iniciar d'ofici o a instància de part si hi ha una denúncia.
+      - |-
+        La inspecció s'inicia sempre d'ofici; el sancionador, també a instància de part.
+      - |-
+        La inspecció pot ser d'ofici o a instància de part; el sancionador, sempre d'ofici.
+      - |-
+        Tots dos s'inicien sempre d'ofici, per ordre superior o per petició raonada.
+    correcta: C
+    explicacio: |-
+      D'acord amb l'art. 89.1 de la Llei 26/2010, les funcions d'**inspecció** s'exerceixen **d'ofici o a instància de part**. El procediment **sancionador**, en canvi, s'inicia **sempre d'ofici** per acord de l'òrgan competent, encara que l'Administració conegui els fets arran d'una denúncia.
+    referencia: |-
+      Art. 89.1 Llei 26/2010; art. 63 Llei 39/2015
+    revisio: revisada
+
+  - id: G27-014
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Principis de l'actuació inspectora: proporcionalitat
+    origen: |-
+      test2024: tema 27, pregunta 4
+    enunciat: |-
+      Una comprovació es pot fer revisant documentació a distància o amb una visita que obliga a aturar l'activitat. Si totes dues opcions permeten la mateixa comprovació, quin principi obliga a triar la primera?
+    opcions:
+      - |-
+        El d'objectivitat i imparcialitat.
+      - |-
+        El d'eficàcia i eficiència.
+      - |-
+        El de transparència i reserva.
+      - |-
+        El de proporcionalitat.
+    correcta: D
+    explicacio: |-
+      La **proporcionalitat** exigeix que l'actuació sigui idònia i es limiti al necessari: si diverses actuacions permeten la mateixa comprovació, cal triar la que **interfereixi menys** en els drets i l'activitat de la persona inspeccionada.
+    referencia: |-
+      Principis de l'actuació inspectora
+    revisio: revisada
+
+  - id: G27-015
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Principis de l'actuació inspectora: transparència i reserva
+    origen: |-
+      test2024: tema 27, pregunta 5
+    enunciat: |-
+      Quina afirmació és correcta sobre la transparència en l'actuació inspectora?
+    opcions:
+      - |-
+        Els plans es poden donar a conèixer, però les dades obtingudes són confidencials.
+      - |-
+        Cal publicar amb antelació la data de cada visita d'inspecció que s'hagi de fer.
+      - |-
+        Les dades obtingudes en la inspecció són públiques un cop s'ha tancat l'acta.
+      - |-
+        La transparència impedeix fer cap inspecció sense avisar abans la persona.
+    correcta: A
+    explicacio: |-
+      El principi de **transparència i reserva** permet donar a conèixer els criteris generals i els plans en els termes legals, mentre que les dades obtingudes durant les inspeccions estan subjectes als deures de **secret professional i confidencialitat**. La publicació d'un pla i l'avís d'una visita concreta tenen funcions diferents: la necessitat de preavís depèn de la normativa aplicable.
+    referencia: |-
+      Principis de l'actuació inspectora
+    revisio: revisada
+
+  - id: G27-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Finalitat preventiva i correctora de la inspecció
+    origen: |-
+      test2024: tema 27, pregunta 6
+    enunciat: |-
+      Quina de les actuacions següents respon a la finalitat correctora, i no a la preventiva, de la inspecció?
+    opcions:
+      - |-
+        Programar visites per dissuadir d'incomplir en un sector de risc.
+      - |-
+        Requerir l'esmena d'una deficiència detectada durant la visita.
+      - |-
+        Publicar el pla anual amb les prioritats d'inspecció del sector.
+      - |-
+        Seleccionar per mostreig les activitats que s'han de comprovar.
+    correcta: B
+    explicacio: |-
+      La inspecció té una finalitat **preventiva**, perquè dissuadeix d'incomplir i permet detectar riscos abans que es materialitzin (programació, publicació del pla, mostreig), i una finalitat **correctora**, perquè permet identificar deficiències i **exigir-ne l'esmena**. També pot aportar proves per iniciar un procediment sancionador.
+    referencia: |-
+      Potestat inspectora: finalitats
+    revisio: revisada
+
+  - id: G27-017
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Plans d'inspecció: naturalesa
+    origen: |-
+      test2024: tema 27, pregunta 7
+    enunciat: |-
+      Quina afirmació és correcta sobre la naturalesa dels plans d'inspecció i control?
+    opcions:
+      - |-
+        Tenen caràcter reglamentari i poden tipificar noves infraccions.
+      - |-
+        Tenen una vessant correctora i s'han d'aprovar sempre per decret.
+      - |-
+        Són sobretot preventius i no tenen caràcter de disposició normativa.
+      - |-
+        Són reglaments organitzatius que vinculen les persones inspeccionades.
+    correcta: C
+    explicacio: |-
+      El **pla d'inspecció** és un instrument de programació que fixa prioritats, objectius i recursos. Té una vessant principalment **preventiva** i, com a regla general, **no té caràcter reglamentari**: les obligacions que es comproven i les infraccions que es poden apreciar provenen de la normativa aplicable.
+    referencia: |-
+      Plans d'inspecció i control
+    revisio: revisada
+
+  - id: G27-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Deures de la persona inspeccionada
+    origen: |-
+      test2024: tema 27, pregunta 8
+    enunciat: |-
+      En una inspecció, el titular d'una activitat no mostra un document que la normativa l'obliga a tenir a disposició de la inspecció. Quina conseqüència pot tenir?
+    opcions:
+      - |-
+        Constitueix sempre una obstrucció, per manca de col·laboració amb la inspecció.
+      - |-
+        Cap, perquè el dret a no declarar contra un mateix l'eximeix de mostrar-lo.
+      - |-
+        Cap, si no hi ha una autorització judicial que confirmi el requeriment fet.
+      - |-
+        Se li pot imputar la infracció específica de no disposar del document obligatori.
+    correcta: D
+    explicacio: |-
+      Cal distingir entre **no disposar d'un document de tinença obligatòria**, que pot integrar una infracció específica, i negar-se a exhibir-lo, que pot ser obstrucció si la conducta encaixa en el tipus sectorial (no ho és «sempre»). El dret a no declarar contra un mateix no empara la negativa a lliurar registres preexistents de tinença obligatòria, i el requeriment de documents no exigeix autorització judicial.
+    referencia: |-
+      Llei 26/2010: deures de col·laboració
+    revisio: revisada
+
+  - id: G27-019
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Mesures provisionals: principis
+    origen: |-
+      test2024: tema 27, pregunta 9
+    enunciat: |-
+      Quins principis han de respectar les mesures provisionals que s'adopten en el marc de l'activitat inspectora?
+    opcions:
+      - |-
+        Motivació, proporcionalitat, efectivitat i menor onerositat.
+      - |-
+        Legalitat, publicitat, igualtat i reversibilitat de la mesura.
+      - |-
+        Motivació, publicitat prèvia, audiència i durada indefinida.
+      - |-
+        Proporcionalitat, gratuïtat, transparència i audiència prèvia.
+    correcta: A
+    explicacio: |-
+      Les mesures provisionals (immobilització d'un producte, suspensió temporal d'una activitat...) han de ser **motivades, proporcionades, efectives i de la menor onerositat possible**. El personal inspector només les pot adoptar directament si té atribuïda aquesta facultat. No tenen durada indefinida.
+    referencia: |-
+      Llei 26/2010; art. 56 Llei 39/2015
+    revisio: revisada
+
+  - id: G27-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Entitats col·laboradores
+    origen: |-
+      test2024: tema 27, pregunta 10
+    enunciat: |-
+      Quina afirmació és correcta sobre les entitats col·laboradores habilitades en funcions d'inspecció i control?
+    opcions:
+      - |-
+        Els seus informes tenen menys valor jurídic que els del personal públic.
+      - |-
+        No poden subcontractar les actuacions vinculades a les funcions habilitades.
+      - |-
+        Només han d'acreditar solvència tècnica, i l'assegurança és potestativa.
+      - |-
+        Un cop habilitades, queden exemptes de la supervisió de l'Administració.
+    correcta: B
+    explicacio: |-
+      Les entitats col·laboradores (arts. 91-97 Llei 26/2010) han d'acreditar **solvència tècnica i financera**, actuar amb imparcialitat, confidencialitat i responsabilitat, i disposar d'una **assegurança** que cobreixi els riscos. Han de mantenir els requisits, se sotmeten a supervisió i tenen **prohibit subcontractar** les actuacions habilitades. Els seus actes i certificacions tenen la mateixa validesa jurídica que els equivalents del personal de l'Administració (art. 95).
+    referencia: |-
+      Arts. 91-97 Llei 26/2010
+    revisio: revisada
+
+  - id: G27-021
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Naturalesa sancionadora de les mesures
+    origen: |-
+      test2024: tema 27bis, pregunta 1
+    enunciat: |-
+      Quin dels actes següents no té naturalesa sancionadora?
+    opcions:
+      - |-
+        Una multa imposada per haver comès una infracció greu.
+      - |-
+        La clausura temporal d'un local imposada com a sanció.
+      - |-
+        L'obligació de reintegrar una subvenció per incompliment.
+      - |-
+        La suspensió d'una llicència imposada com a sanció.
+    correcta: C
+    explicacio: |-
+      La **sanció** té finalitat punitiva (multa, clausura temporal o suspensió imposades com a sanció). El **reintegrament** d'una subvenció per incompliment de les seves condicions té naturalesa **restitutòria**, i és compatible amb una eventual sanció per la mateixa conducta si concorren els requisits legals.
+    referencia: |-
+      Arts. 25-31 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-022
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Principi de tipicitat
+    origen: |-
+      test2024: tema 27bis, pregunta 2
+    enunciat: |-
+      L'exigència que les infraccions estiguin predeterminades i classificades en lleus, greus i molt greus és una manifestació de quin principi de la potestat sancionadora?
+    opcions:
+      - |-
+        Del principi de legalitat.
+      - |-
+        Del principi de tipicitat.
+      - |-
+        Del principi de proporcionalitat.
+      - |-
+        Del principi de responsabilitat.
+    correcta: B
+    explicacio: |-
+      La **tipicitat** (art. 27 Llei 40/2015) exigeix que les conductes infractores i les sancions estiguin predeterminades, i que les infraccions es classifiquin en **lleus, greus i molt greus**. La legalitat exigeix que la potestat estigui reconeguda per una norma amb rang de llei.
+    referencia: |-
+      Art. 27 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-023
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Irretroactivitat i retroactivitat favorable
+    origen: |-
+      test2024: tema 27bis, pregunta 3
+    enunciat: |-
+      Una llei nova redueix la sanció prevista per a una infracció. Una persona té una sanció imposada amb la norma anterior i encara pendent de compliment. Què s'hi aplica?
+    opcions:
+      - |-
+        La sanció anterior, perquè la resolució ja s'havia dictat.
+      - |-
+        La norma nova, però només si la persona interposa recurs.
+      - |-
+        La norma nova, només per als fets posteriors a la vigència.
+      - |-
+        La norma nova, que té efecte retroactiu també en aquest cas.
+    correcta: D
+    explicacio: |-
+      S'aplica la norma vigent en el moment dels fets, però les disposicions sancionadores posteriors tenen **efecte retroactiu favorable** pel que fa a la tipificació, la sanció i els terminis de prescripció, **també respecte de les sancions pendents de compliment** quan entra en vigor la nova norma (art. 26.2 Llei 40/2015).
+    referencia: |-
+      Art. 26 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-024
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Tipicitat: prohibició de l'analogia
+    origen: |-
+      test2024: tema 27bis, pregunta 4
+    enunciat: |-
+      Una conducta no està tipificada com a infracció, però és molt semblant a una que sí que ho està. Es pot sancionar?
+    opcions:
+      - |-
+        No, perquè les normes sancionadores no admeten aplicació analògica.
+      - |-
+        Sí, si la conducta té la mateixa gravetat que la infracció tipificada.
+      - |-
+        Sí, si un reglament dictat posteriorment ho preveu de manera expressa.
+      - |-
+        Només si es tracta d'una conducta que es qualificaria d'infracció lleu.
+    correcta: A
+    explicacio: |-
+      El principi de **tipicitat** garanteix la seguretat jurídica: només es poden sancionar les conductes predeterminades com a infracció, i es **prohibeix l'aplicació analògica** de les normes que defineixen infraccions i sancions (art. 27.4 Llei 40/2015). Un reglament posterior no permetria sancionar fets anteriors.
+    referencia: |-
+      Art. 27 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-025
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Criteris de graduació: reincidència
+    origen: |-
+      test2024: tema 27bis, pregunta 5
+    enunciat: |-
+      Una empresa va cometre fa vuit mesos una infracció de la mateixa naturalesa, però la resolució que la sanciona encara no és ferma en via administrativa. Es pot apreciar la reincidència?
+    opcions:
+      - |-
+        Sí, perquè n'hi ha prou que l'altra infracció s'hagi comès dins de l'any.
+      - |-
+        Sí, però només si la primera infracció era greu o molt greu.
+      - |-
+        No, perquè cal que s'hagi declarat per resolució ferma en via administrativa.
+      - |-
+        No, perquè la reincidència exigeix un termini de dos anys entre infraccions.
+    correcta: C
+    explicacio: |-
+      L'art. 29.3.d de la Llei 40/2015 defineix la **reincidència** com la comissió, en el termini d'**un any**, de més d'una infracció de la mateixa naturalesa **quan així s'hagi declarat per resolució ferma en via administrativa**. Els altres criteris de graduació són la culpabilitat o intencionalitat, la continuïtat o persistència i la naturalesa dels perjudicis.
+    referencia: |-
+      Art. 29.3 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-026
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Actuacions prèvies
+    origen: |-
+      test2024: tema 27bis, pregunta 6
+    enunciat: |-
+      Abans d'incoar un procediment sancionador, què permet l'article 55 de la Llei 39/2015?
+    opcions:
+      - |-
+        Imposar una sanció provisional fins que es resolgui l'expedient.
+      - |-
+        Reconèixer la condició d'interessada a la persona denunciant.
+      - |-
+        Fixar la sanció de manera definitiva quan els fets són evidents.
+      - |-
+        Fer actuacions prèvies per concretar els fets i els responsables.
+    correcta: D
+    explicacio: |-
+      L'art. 55 de la Llei 39/2015 permet practicar **actuacions prèvies** per concretar els fets, identificar els possibles responsables i aclarir les circumstàncies rellevants abans d'incoar. Després, el procediment s'inicia sempre d'ofici. La denúncia, per si sola, no confereix la condició de persona interessada.
+    referencia: |-
+      Art. 55 Llei 39/2015
+    revisio: revisada
+
+  - id: G27-027
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Acord d'iniciació i plec de càrrecs
+    origen: |-
+      test2024: tema 27bis, pregunta 7
+    enunciat: |-
+      En el procediment sancionador de la Llei 39/2015, quan es pot formular un plec de càrrecs posterior a l'acord d'iniciació?
+    opcions:
+      - |-
+        Excepcionalment, si en incoar falten elements per qualificar els fets.
+      - |-
+        Sempre, perquè l'acord d'iniciació no ha d'incloure els fets imputats.
+      - |-
+        Només en els procediments per infraccions lleus de tramitació simplificada.
+      - |-
+        Quan la persona interessada ho demana en el tràmit d'al·legacions.
+    correcta: A
+    explicacio: |-
+      L'acord d'iniciació ha d'incloure, entre altres elements, els presumptes responsables, **els fets, la seva possible qualificació i les sancions** aplicables, l'instructor i l'òrgan competent per resoldre. El **plec de càrrecs posterior** és **excepcional**: es pot utilitzar si en el moment d'incoar falten elements per qualificar els fets (art. 64.3).
+    referencia: |-
+      Art. 64 Llei 39/2015
+    revisio: revisada
+
+  - id: G27-028
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Prescripció de les infraccions: interrupció
+    origen: |-
+      test2024: tema 27bis, pregunta 8
+    enunciat: |-
+      La iniciació de l'expedient sancionador ha interromput la prescripció de la infracció. En quin cas es reprèn el còmput del termini?
+    opcions:
+      - |-
+        Si l'expedient es paralitza més de tres mesos per qualsevol causa.
+      - |-
+        Si es paralitza més d'un mes per causa no imputable al responsable.
+      - |-
+        Si es paralitza per causa imputable al presumpte responsable.
+      - |-
+        En cap cas: queda suspès fins que es dicta la resolució final.
+    correcta: B
+    explicacio: |-
+      La iniciació de l'expedient amb coneixement de la persona interessada **interromp** la prescripció de la infracció, i el termini es **reprèn** si l'expedient està paralitzat **més d'un mes per causa no imputable al presumpte responsable** (art. 30.2 Llei 40/2015). A manca de terminis específics, les infraccions molt greus prescriuen als 3 anys, les greus als 2 i les lleus als 6 mesos.
+    referencia: |-
+      Art. 30 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-029
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Executivitat i suspensió cautelar de la sanció
+    origen: |-
+      test2024: tema 27bis, pregunta 9
+    enunciat: |-
+      Una resolució sancionadora ja és executiva. En quin cas se'n pot suspendre cautelarment l'execució d'acord amb l'article 90.3 de la Llei 39/2015?
+    opcions:
+      - |-
+        Automàticament, si se'n sol·licita la revisió d'ofici.
+      - |-
+        Només si la persona aporta un aval pel doble de l'import.
+      - |-
+        En cap cas, perquè ja no és recurrible en via administrativa.
+      - |-
+        Si la persona manifesta que hi interposarà recurs contenciós.
+    correcta: D
+    explicacio: |-
+      La resolució sancionadora és executiva quan ja no s'hi pot interposar cap recurs ordinari en via administrativa. Un cop executiva, es pot **suspendre cautelarment** si la persona interessada **manifesta la intenció d'interposar recurs contenciós administratiu**; la suspensió s'acaba, per exemple, si passa el termini sense que l'hagi interposat (art. 90.3).
+    referencia: |-
+      Art. 90.3 Llei 39/2015
+    revisio: revisada
+
+  - id: G27-030
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Caducitat de l'expedient sancionador
+    origen: |-
+      test2024: tema 27bis, pregunta 10
+    enunciat: |-
+      Què passa si venç el termini màxim per resoldre un expedient sancionador sense que s'hagi notificat la resolució?
+    opcions:
+      - |-
+        S'entén estimada per silenci la pretensió de la persona interessada.
+      - |-
+        Caduca i la infracció es considera prescrita de manera automàtica.
+      - |-
+        Caduca; si la infracció no ha prescrit, se'n pot iniciar un de nou.
+      - |-
+        Es pot resoldre fora de termini, perquè aquest termini no és essencial.
+    correcta: C
+    explicacio: |-
+      Quan venç el termini màxim sense notificar la resolució, l'expedient **caduca**: cal declarar-ho i arxivar-lo. Si la infracció encara no ha prescrit, **se'n pot iniciar un de nou**, però l'expedient caducat no interromp la prescripció (arts. 25 i 95.3 Llei 39/2015). A Catalunya, a manca de regulació específica, el termini per resoldre és de sis mesos (art. 106.2 Llei 26/2010).
+    referencia: |-
+      Arts. 25 i 95 Llei 39/2015
+    revisio: revisada
+
+  - id: G27-031
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Principis de la potestat sancionadora
+    enunciat: |-
+      Quin principi de la potestat sancionadora exigeix que aquesta potestat estigui reconeguda expressament per una norma amb rang de llei?
+    opcions:
+      - |-
+        El principi de legalitat.
+      - |-
+        El principi de tipicitat.
+      - |-
+        El principi de proporcionalitat.
+      - |-
+        El principi de responsabilitat.
+    correcta: A
+    explicacio: |-
+      El **principi de legalitat** exigeix que la potestat sancionadora estigui reconeguda expressament per una **norma amb rang de llei**; l'exercici correspon a l'òrgan que en tingui atribuïda la competència per una disposició legal o reglamentària (art. 25 Llei 40/2015). La **tipicitat** exigeix que les infraccions i les sancions estiguin predeterminades, la **proporcionalitat** afecta la graduació de la sanció i la **responsabilitat** determina qui pot ser sancionat.
+    referencia: |-
+      Art. 25 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-032
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Principi de responsabilitat
+    enunciat: |-
+      A títol de què es pot sancionar una persona per una infracció administrativa, segons l'art. 28 de la Llei 40/2015?
+    opcions:
+      - |-
+        A títol de responsabilitat objectiva, pel sol resultat de la conducta.
+      - |-
+        A títol de dol o culpa.
+      - |-
+        Només a títol de dol, quan hi ha intenció d'infringir la norma.
+      - |-
+        Només si la conducta ha causat un perjudici econòmic a l'Administració.
+    correcta: B
+    explicacio: |-
+      Només es pot sancionar qui resulti responsable a títol de **dol o culpa** (art. 28.1 Llei 40/2015): no hi ha responsabilitat sancionadora objectiva, però tampoc no cal intenció, perquè n'hi ha prou amb la culpa o negligència. La causació d'un perjudici no és un requisit general de la infracció.
+    referencia: |-
+      Art. 28.1 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-033
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Principis de l'actuació inspectora
+    enunciat: |-
+      Quin principi de l'actuació inspectora exigeix que la selecció dels subjectes inspeccionats i la valoració dels fets es basin en criteris justificables i en comprovacions documentades?
+    opcions:
+      - |-
+        El principi de proporcionalitat.
+      - |-
+        El principi d'eficàcia i eficiència.
+      - |-
+        El principi d'objectivitat i imparcialitat.
+      - |-
+        El principi de transparència i reserva.
+    correcta: C
+    explicacio: |-
+      El principi d'**objectivitat i imparcialitat** exigeix que la selecció dels subjectes i la valoració dels fets es basin en **criteris justificables** i en **comprovacions documentades**. La proporcionalitat obliga a triar l'actuació menys interferent; l'eficàcia i l'eficiència orienten els recursos segons els riscos i les prioritats, i la transparència i reserva combinen la difusió dels criteris generals amb la confidencialitat de les dades.
+    referencia: |-
+      Temari, tema 27: principis de l'actuació inspectora
+    revisio: revisada
+
+  - id: G27-034
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Prohibició de doble sanció
+    enunciat: |-
+      Quan impedeix el principi *non bis in idem* sancionar uns fets?
+    opcions:
+      - |-
+        Quan els fets ja han estat objecte d'una inspecció, encara que no s'hagin sancionat.
+      - |-
+        Quan la mateixa persona ha estat sancionada abans per qualsevol altra infracció.
+      - |-
+        Quan la infracció s'ha comès més d'una vegada en el termini d'un any.
+      - |-
+        Quan ja s'han sancionat i hi ha identitat de subjecte, fets i fonament.
+    correcta: D
+    explicacio: |-
+      El principi *non bis in idem* impedeix sancionar de nou uns fets ja sancionats **penalment o administrativament** quan coincideixen el **subjecte**, els **fets** i el **fonament** (art. 31 Llei 40/2015). Una inspecció prèvia no és una sanció, i cometre diverses infraccions en un any té rellevància com a reincidència, no com a doble sanció.
+    referencia: |-
+      Art. 31 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-035
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Mesures provisionals
+    enunciat: |-
+      Durant una inspecció, en un supòsit autoritzat per la normativa, s'immobilitza provisionalment un producte. Quina naturalesa té aquesta mesura?
+    opcions:
+      - |-
+        Cautelar: protegeix els interessos afectats o l'eficàcia de la resolució.
+      - |-
+        Punitiva: és una sanció anticipada per la infracció que s'ha detectat.
+      - |-
+        Restitutòria: busca reposar la situació alterada i reparar el perjudici.
+      - |-
+        Coercitiva: és un mitjà d'execució forçosa per obtenir el compliment.
+    correcta: A
+    explicacio: |-
+      Les **mesures provisionals** (immobilització d'un producte, suspensió temporal d'una activitat…) tenen **finalitat cautelar**: protegeixen els interessos afectats o asseguren l'eficàcia de la resolució final. No són sancions (finalitat punitiva), ni mesures de restabliment (finalitat restitutòria), ni multes coercitives (mitjà d'execució forçosa).
+    referencia: |-
+      Art. 56 Llei 39/2015
+    revisio: revisada
+
+  - id: G27-036
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Plans d'inspecció i control
+    enunciat: |-
+      Quin d'aquests és un criteri de risc adequat per seleccionar les activitats que inclou un pla d'inspecció?
+    opcions:
+      - |-
+        La facturació de cada empresa, amb independència del risc de l'activitat.
+      - |-
+        Els antecedents d'incompliment de les activitats que es poden inspeccionar.
+      - |-
+        La data d'inici de l'activitat, prioritzant sempre les més antigues.
+      - |-
+        La disponibilitat de l'equip inspector segons el calendari de vacances.
+    correcta: B
+    explicacio: |-
+      Un pla d'inspecció fixa prioritats, objectius i recursos. Els **criteris de risc** poden tenir en compte la **gravetat dels danys potencials**, el **nombre de persones exposades** o els **antecedents d'incompliment**; segons l'objectiu, també es poden programar comprovacions per mostreig. La facturació, l'antiguitat o la comoditat organitzativa no mesuren el risc.
+    referencia: |-
+      Temari, tema 27: plans d'inspecció i control
+    revisio: revisada
+
+  - id: G27-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Proporcionalitat i graduació
+    enunciat: |-
+      Quin d'aquests és un criteri de graduació de les sancions que preveu l'art. 29.3 de la Llei 40/2015?
+    opcions:
+      - |-
+        El nombre de denúncies presentades per particulars contra la persona infractora.
+      - |-
+        La notorietat pública o el càrrec que ocupa la persona infractora.
+      - |-
+        La continuïtat o persistència de la conducta infractora.
+      - |-
+        L'antiguitat de l'activitat en què s'ha comès la infracció.
+    correcta: C
+    explicacio: |-
+      L'art. 29.3 Llei 40/2015 estableix com a criteris de graduació el **grau de culpabilitat** o l'existència d'intencionalitat, la **continuïtat o persistència** de la conducta, la **naturalesa dels perjudicis** causats i la **reincidència** declarada per resolució ferma en via administrativa. El nombre de denúncies, la notorietat de la persona o l'antiguitat de l'activitat no hi figuren.
+    referencia: |-
+      Art. 29.3 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Proporcionalitat i graduació
+    enunciat: |-
+      Si la comissió d'una infracció comporta necessàriament la comissió d'una altra, quina sanció s'ha d'imposar?
+    opcions:
+      - |-
+        La suma de les sancions previstes per a totes dues infraccions.
+      - |-
+        La de la infracció que s'hagi comès en primer lloc.
+      - |-
+        La que triï la persona infractora entre totes dues.
+      - |-
+        La corresponent a la infracció més greu.
+    correcta: D
+    explicacio: |-
+      Quan la comissió d'una infracció comporta necessàriament la d'una altra, s'imposa únicament la sanció corresponent a la **infracció més greu** (art. 29.5 Llei 40/2015), per no sancionar dues vegades un mateix desvalor. Les sancions no se sumen automàticament.
+    referencia: |-
+      Art. 29.5 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Prohibició de doble sanció
+    enunciat: |-
+      Quin valor tenen en el procediment sancionador els fets declarats provats per una resolució judicial penal ferma?
+    opcions:
+      - |-
+        Vinculen l'Administració en el procediment sancionador.
+      - |-
+        Són un indici que l'Administració pot valorar lliurement.
+      - |-
+        Només tenen valor si la persona interessada els accepta.
+      - |-
+        Cap, perquè l'ordre penal i l'administratiu són independents.
+    correcta: A
+    explicacio: |-
+      Els **fets declarats provats** en una resolució judicial penal **ferma vinculen** les administracions públiques en els procediments sancionadors que tramitin (art. 77.4 Llei 39/2015). Així s'evita que l'Administració contradigui uns fets que el jutge penal ja ha fixat.
+    referencia: |-
+      Art. 77.4 Llei 39/2015
+    revisio: revisada
+
+  - id: G27-040
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Instrucció i resolució
+    enunciat: |-
+      Quina exigència estableix la Llei 39/2015 sobre els òrgans que intervenen en el procediment sancionador?
+    opcions:
+      - |-
+        La instrucció i la resolució han de correspondre sempre al mateix òrgan unipersonal.
+      - |-
+        La fase instructora i la sancionadora s'han d'encomanar a òrgans diferents.
+      - |-
+        La instrucció correspon a l'òrgan que ha fet la inspecció que va detectar els fets.
+      - |-
+        La resolució correspon sempre al Govern, sigui quina sigui la gravetat de la infracció.
+    correcta: B
+    explicacio: |-
+      En el procediment sancionador, la **fase instructora** i la **sancionadora** s'han d'encomanar a **òrgans diferents** (art. 63.1 Llei 39/2015), com a garantia d'imparcialitat. L'instructor practica les proves i formula la proposta de resolució, i l'òrgan competent resol.
+    referencia: |-
+      Art. 63.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G27-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Prescripció
+    enunciat: |-
+      Quan comença a córrer el termini de prescripció d'una sanció administrativa?
+    opcions:
+      - |-
+        El dia en què es va cometre la infracció que la sanció castiga.
+      - |-
+        L'endemà de la notificació de l'acord d'iniciació de l'expedient.
+      - |-
+        L'endemà que la resolució és executable o venç el termini per recórrer-la.
+      - |-
+        El dia en què l'Administració inicia el procediment d'execució forçosa.
+    correcta: C
+    explicacio: |-
+      El termini de **prescripció de la sanció** comença l'**endemà del dia en què la resolució esdevé executable** o venç el termini per recórrer-la (art. 30.3 Llei 40/2015). La iniciació del procediment d'execució amb coneixement de la persona interessada l'**interromp**, i torna a córrer si l'execució es paralitza més d'un mes per causa no imputable a l'infractor. El dia de la comissió és el punt de partida de la prescripció de la **infracció**.
+    referencia: |-
+      Art. 30.3 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Prescripció
+    enunciat: |-
+      En una infracció de caràcter permanent, quan comença a córrer el termini de prescripció de la infracció?
+    opcions:
+      - |-
+        El dia en què es va iniciar la conducta infractora.
+      - |-
+        El dia en què l'Administració en va tenir coneixement.
+      - |-
+        L'endemà de la notificació de l'acord d'incoació.
+      - |-
+        Quan finalitza la conducta infractora.
+    correcta: D
+    explicacio: |-
+      La prescripció de la infracció comença a comptar el **dia de la comissió**, però si la conducta és **continuada o permanent**, comença **quan finalitza** (art. 30.2 Llei 40/2015). El coneixement de l'Administració no és el punt de partida, i la incoació de l'expedient amb coneixement de la persona interessada no inicia el termini, sinó que l'interromp.
+    referencia: |-
+      Art. 30.2 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Proporcionalitat i graduació
+    enunciat: |-
+      Què és una infracció continuada, d'acord amb l'art. 29.6 de la Llei 40/2015?
+    opcions:
+      - |-
+        Diverses accions que vulneren preceptes iguals o semblants, seguint un pla preconcebut o aprofitant una ocasió idèntica.
+      - |-
+        Una infracció la comissió de la qual comporta necessàriament la comissió d'una altra de més greu.
+      - |-
+        La comissió de més d'una infracció de la mateixa naturalesa en el termini d'un any, declarada fermament.
+      - |-
+        Una única conducta que es manté en el temps sense interrupció, com l'exercici d'una activitat sense llicència.
+    correcta: A
+    explicacio: |-
+      La **infracció continuada** (art. 29.6 Llei 40/2015) consisteix en una **pluralitat d'accions o omissions** que vulneren preceptes administratius iguals o semblants, en execució d'un **pla preconcebut** o aprofitant una **ocasió idèntica**, i se sanciona com una sola infracció. Cometre diverses infraccions de la mateixa naturalesa en un any, declarades per resolució ferma, és **reincidència**, i una conducta única que es prolonga en el temps és una infracció **permanent**.
+    referencia: |-
+      Art. 29.6 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Resolució del procediment sancionador
+    enunciat: |-
+      En resoldre un expedient sancionador, l'òrgan competent considera que la infracció és més greu que la qualificada a la proposta de resolució. Què ha de fer?
+    opcions:
+      - |-
+        Imposar directament la sanció més greu, perquè no està vinculat per la proposta.
+      - |-
+        Concedir a la persona inculpada quinze dies perquè formuli al·legacions.
+      - |-
+        Retornar l'expedient a l'instructor perquè l'iniciï de nou amb la nova qualificació.
+      - |-
+        Imposar la sanció proposada, perquè no la pot agreujar en cap cas.
+    correcta: B
+    explicacio: |-
+      Si l'òrgan resolutori aprecia una **infracció o una sanció més greu** que la determinada a la proposta, ho ha de notificar a la persona inculpada perquè en **quinze dies** formuli les al·legacions que consideri convenients (art. 90.2 Llei 39/2015). Pot agreujar la qualificació, però no sense aquest tràmit de defensa.
+    referencia: |-
+      Art. 90.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G27-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Instrucció i resolució
+    enunciat: |-
+      En quin d'aquests casos pot l'instructor acordar la finalització del procediment sancionador i l'arxivament sense formular proposta de resolució (art. 89.1 Llei 39/2015)?
+    opcions:
+      - |-
+        Quan la persona interessada no ha presentat al·legacions a l'acord d'iniciació.
+      - |-
+        Quan la denúncia l'ha presentada una persona que no té la condició d'interessada.
+      - |-
+        Quan s'acredita que la infracció ha prescrit.
+      - |-
+        Quan la sanció que correspondria no arriba a un import mínim fixat per l'òrgan.
+    correcta: C
+    explicacio: |-
+      L'art. 89.1 Llei 39/2015 permet arxivar sense proposta, entre altres supòsits, quan els **fets no existeixen** o no s'acrediten, quan **no constitueixen manifestament una infracció**, quan **no hi ha cap persona responsable** identificable o quan la infracció **ha prescrit**. La manca d'al·legacions no impedeix continuar el procediment, i que el denunciant no sigui interessat no n'afecta la tramitació.
+    referencia: |-
+      Art. 89.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G27-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Mesures provisionals
+    enunciat: |-
+      Pot el personal inspector adoptar directament, durant una visita, una mesura provisional com la suspensió temporal d'una activitat?
+    opcions:
+      - |-
+        Sí, sempre, perquè té la consideració d'autoritat en l'exercici de les seves funcions.
+      - |-
+        No, mai: només les pot adoptar l'òrgan que ha de resoldre el procediment sancionador.
+      - |-
+        Sí, però només si la persona responsable de l'activitat hi dona el seu consentiment.
+      - |-
+        Només si en té atribuïda la facultat i en els supòsits que autoritza la normativa.
+    correcta: D
+    explicacio: |-
+      En els supòsits autoritzats per la normativa es poden adoptar mesures provisionals, com la immobilització d'un producte o la suspensió temporal d'una activitat. El personal inspector **només les pot adoptar directament quan tingui atribuïda aquesta facultat**: la condició d'autoritat no l'habilita per si sola, i el consentiment de la persona afectada no és el que en determina la procedència.
+    referencia: |-
+      Temari, tema 27: mesures provisionals
+    revisio: revisada
+
+  - id: G27-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tramitació simplificada
+    enunciat: |-
+      L'òrgan competent disposa d'elements suficients per qualificar una infracció de lleu i acorda la tramitació simplificada del procediment sancionador (art. 96.5 Llei 39/2015). Què passa si la persona interessada s'hi oposa?
+    opcions:
+      - |-
+        La seva oposició no impedeix la tramitació simplificada en aquest supòsit.
+      - |-
+        L'òrgan ha de continuar el procediment per la tramitació ordinària.
+      - |-
+        El procediment se suspèn fins que l'òrgan superior resolgui l'oposició.
+      - |-
+        L'expedient s'arxiva i s'ha de tornar a iniciar per la via ordinària.
+    correcta: A
+    explicacio: |-
+      L'art. 96.5 Llei 39/2015 permet la **tramitació simplificada** del procediment sancionador quan l'òrgan competent per iniciar té elements de judici suficients per qualificar la infracció de **lleu**, i en aquest cas **no hi és aplicable l'oposició expressa** que preveu amb caràcter general l'art. 96.2. El termini ordinari de la via simplificada és de **trenta dies** des de l'endemà de la notificació de l'acord.
+    referencia: |-
+      Art. 96.5 Llei 39/2015
+    revisio: revisada
+
+  - id: G27-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Principi de responsabilitat
+    enunciat: |-
+      A més de les persones físiques i jurídiques, qui pot ser responsable d'infraccions administratives, segons l'art. 28 de la Llei 40/2015?
+    opcions:
+      - |-
+        Les persones menors d'edat, encara que no tinguin capacitat d'obrar, per mitjà dels seus representants legals.
+      - |-
+        Grups d'afectats, unions sense personalitat o patrimonis autònoms, si una llei els dona capacitat d'obrar.
+      - |-
+        Les administracions públiques que han atorgat la llicència o l'autorització de l'activitat infractora.
+      - |-
+        Ningú més, perquè la responsabilitat sancionadora es limita a les persones físiques i jurídiques.
+    correcta: B
+    explicacio: |-
+      Poden ser sancionades les **persones físiques i jurídiques** i, quan una llei els reconegui capacitat d'obrar, els **grups d'afectats**, les **unions i entitats sense personalitat jurídica** i els **patrimonis independents o autònoms** que en resultin responsables (art. 28.1 Llei 40/2015).
+    referencia: |-
+      Art. 28.1 Llei 40/2015
+    revisio: revisada
+
+  - id: G27-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Plans d'inspecció i control
+    enunciat: |-
+      Una administració ha publicat el seu pla anual d'inspecció. Això l'obliga a preavisar cadascuna de les visites concretes que faci?
+    opcions:
+      - |-
+        Sí, perquè la publicació del pla converteix totes les visites en actuacions programades i anunciades.
+      - |-
+        Sí, perquè el principi de transparència obliga a comunicar sempre la data de cada visita.
+      - |-
+        No: el preavís de cada actuació depèn de la normativa aplicable i de la naturalesa de la comprovació.
+      - |-
+        No, i a més el pla publicat no pot incloure els criteris de selecció de les activitats.
+    correcta: C
+    explicacio: |-
+      La **publicació d'un pla** i l'**avís d'una visita concreta** tenen funcions diferents. La publicació permet conèixer les prioritats generals de l'activitat inspectora; la necessitat de preavisar cada actuació depèn de la **normativa aplicable** i de la **naturalesa de la comprovació** (una visita sense avís pot ser necessària perquè la comprovació sigui eficaç). Els plans poden incloure els criteris de selecció.
+    referencia: |-
+      Temari, tema 27: principis de l'actuació inspectora
+    revisio: revisada
+
+  - id: G27-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Potestat sancionadora i naturalesa de les mesures
+    enunciat: |-
+      Una empresa és sancionada per abocar residus en un espai protegit. Què més se li pot exigir, d'acord amb l'art. 28.2 de la Llei 40/2015?
+    opcions:
+      - |-
+        Res més, perquè el principi non bis in idem impedeix cap altra conseqüència.
+      - |-
+        Una segona multa per cada dia en què els residus continuïn a l'espai.
+      - |-
+        Només la indemnització dels danys, i únicament si no ha pagat la sanció.
+      - |-
+        La reposició de la situació alterada i la indemnització dels danys i perjudicis.
+    correcta: D
+    explicacio: |-
+      Les responsabilitats derivades d'un procediment sancionador són **compatibles** amb l'exigència de la **reposició de la situació alterada** al seu estat originari i amb la **indemnització pels danys i perjudicis** causats (art. 28.2 Llei 40/2015), que tenen naturalesa reparadora, no punitiva; per això no hi ha doble sanció. Una multa per cada dia no és una segona sanció automàtica: les multes coercitives, si una llei les autoritza, són un mitjà d'execució forçosa.
+    referencia: |-
+      Art. 28.2 Llei 40/2015
+    revisio: revisada

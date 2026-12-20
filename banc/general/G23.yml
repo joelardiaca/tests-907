@@ -230,3 +230,983 @@ preguntes:
     explicacio: |-
       El model inicial de la Generalitat combina revisions d'eficiència i estratègiques, amb caràcter anual i selectiu. Els programes pressupostaris constitueixen el principal objecte de revisió i els treballs es desenvolupen de manera compartida entre els òrgans de finances i els departaments gestors.
     revisio: pendent
+
+  - id: G23-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Concepte d'avaluació econòmica
+    origen: |-
+      test2024: tema 23, pregunta 1
+    enunciat: |-
+      Què és l'avaluació econòmica de les polítiques públiques?
+    opcions:
+      - |-
+        Una avaluació orientada al rendiment i l'eficiència social.
+      - |-
+        L'anàlisi dels ingressos i les despeses d'una intervenció.
+      - |-
+        L'estimació de l'impacte macroeconòmic d'una intervenció.
+      - |-
+        El control de la legalitat de la despesa d'un programa.
+    correcta: A
+    explicacio: |-
+      L'avaluació econòmica és una tipologia d'avaluació de polítiques públiques que analitza les alternatives d'intervenció en termes de costos i beneficis econòmics i socials, per determinar-ne el rendiment i l'eficiència social. No és una anàlisi estrictament financera o pressupostària.
+    referencia: |-
+      Avaluació econòmica: concepte
+    revisio: revisada
+
+  - id: G23-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Finalitats de l'avaluació econòmica
+    origen: |-
+      test2024: tema 23, pregunta 2
+    enunciat: |-
+      Quina d'aquestes no és una finalitat de l'avaluació econòmica de les polítiques públiques?
+    opcions:
+      - |-
+        Seleccionar i prioritzar entre alternatives d'intervenció.
+      - |-
+        Decidir sobre la continuïtat de programes existents.
+      - |-
+        Millorar l'eficiència en l'assignació dels recursos.
+      - |-
+        Verificar la legalitat comptable de cada despesa.
+    correcta: D
+    explicacio: |-
+      L'avaluació econòmica serveix per seleccionar i prioritzar alternatives, determinar si els beneficis justifiquen els costos, decidir sobre la continuïtat, modificació o supressió de programes i millorar l'eficiència en l'assignació dels recursos, per maximitzar-ne el valor social. El control de legalitat de la despesa és una funció de la intervenció i la fiscalització.
+    referencia: |-
+      Avaluació econòmica: finalitats
+    revisio: revisada
+
+  - id: G23-013
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Avaluació econòmica ex ante
+    origen: |-
+      test2024: tema 23, pregunta 3
+    enunciat: |-
+      Quin d'aquests casos és una avaluació econòmica ex ante?
+    opcions:
+      - |-
+        La d'una millora d'un tram de carretera durant les obres.
+      - |-
+        La d'una proposta de nou servei de suport a les empreses.
+      - |-
+        La dels beneficis d'un programa després de cinc anys.
+      - |-
+        La revisió dels costos reals d'un programa ja tancat.
+    correcta: B
+    explicacio: |-
+      L'avaluació econòmica ex ante estima els costos i beneficis futurs de les alternatives per decidir si s'intervé i com, abans de la implementació. La que es fa durant l'execució és in itinere, i la que valora si els resultats d'un programa madur o acabat justifiquen els recursos és ex post.
+    referencia: |-
+      Moment de realització de l'avaluació econòmica
+    revisio: revisada
+
+  - id: G23-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Transferències i beneficis socials
+    origen: |-
+      test2024: tema 23, pregunta 4
+    enunciat: |-
+      Des de la perspectiva del conjunt de la societat, quin d'aquests efectes no constitueix necessàriament un benefici social net?
+    opcions:
+      - |-
+        L'increment dels anys de vida amb qualitat dels pacients.
+      - |-
+        La reducció de les emissions de gasos contaminants.
+      - |-
+        L'import de la subvenció que cobren els beneficiaris.
+      - |-
+        La reducció del temps de desplaçament dels usuaris.
+    correcta: C
+    explicacio: |-
+      Una subvenció és una transferència: és una despesa per a l'Administració i un ingrés per al beneficiari, i per al conjunt de la societat no és necessàriament un benefici net. Els anys de vida amb qualitat guanyats, la reducció de la contaminació i l'estalvi de temps sí que són beneficis socials.
+    referencia: |-
+      Identificació dels costos i beneficis socials
+    revisio: revisada
+
+  - id: G23-015
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Costos socials
+    origen: |-
+      test2024: tema 23, pregunta 5
+    enunciat: |-
+      Quin d'aquests efectes d'una intervenció pública no és un cost social?
+    opcions:
+      - |-
+        El cost d'inversió i funcionament d'un nou tram de carretera.
+      - |-
+        Els robatoris evitats amb un nou protocol de patrulla nocturna.
+      - |-
+        La pèrdua de vendes dels comerços d'un barri durant unes obres.
+      - |-
+        Els danys causats perquè els bombers arriben un minut més tard.
+    correcta: B
+    explicacio: |-
+      Els costos socials són els recursos consumits i les pèrdues de benestar derivats d'una intervenció: costos d'inversió i funcionament, perjudicis a tercers (externalitats negatives) i danys humans o materials, com els que causa un increment del temps de resposta dels bombers. Els robatoris evitats són un benefici social.
+    referencia: |-
+      Identificació dels costos i beneficis socials
+    revisio: revisada
+
+  - id: G23-016
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Cost-benefici i cost-efectivitat
+    origen: |-
+      test2024: tema 23, pregunta 6
+    enunciat: |-
+      Què distingeix l'anàlisi cost-benefici de l'anàlisi cost-efectivitat?
+    opcions:
+      - |-
+        L'ACB monetitza també els resultats; l'ACE els mesura en unitats físiques.
+      - |-
+        L'ACB puntua i pondera criteris; l'ACE monetitza costos i beneficis.
+      - |-
+        L'ACE monetitza els resultats; l'ACB els mesura en unitats físiques.
+      - |-
+        L'ACB no compara alternatives; l'ACE només en compara dues.
+    correcta: A
+    explicacio: |-
+      L'anàlisi cost-benefici identifica, quantifica i monetitza els costos i els beneficis socials, cosa que permet calcular el benefici net (VAN) i ràtios d'eficiència. L'anàlisi cost-efectivitat relaciona els costos monetaris amb resultats expressats en unitats físiques o naturals, sense monetitzar els beneficis. Puntuar i ponderar criteris és propi de l'anàlisi multicriteri.
+    referencia: |-
+      Mètodes d'avaluació econòmica
+    revisio: revisada
+
+  - id: G23-017
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Anàlisi multicriteri
+    origen: |-
+      test2024: tema 23, pregunta 7
+    enunciat: |-
+      Quin mètode consisteix a definir criteris de valoració, assignar-los ponderacions i puntuar les alternatives segons el seu acompliment en cadascun?
+    opcions:
+      - |-
+        L'anàlisi cost-efectivitat.
+      - |-
+        L'anàlisi cost-minimització.
+      - |-
+        L'anàlisi multicriteri.
+      - |-
+        L'anàlisi de sensibilitat.
+    correcta: C
+    explicacio: |-
+      L'anàlisi multicriteri compara alternatives amb múltiples dimensions de resultat definint criteris, ponderant-los i puntuant cada alternativa: la puntuació total és la suma ponderada. L'anàlisi cost-efectivitat relaciona el cost amb un resultat en unitats físiques, i l'anàlisi de sensibilitat comprova com canvien els resultats si canvien els supòsits.
+    referencia: |-
+      Anàlisi multicriteri
+    revisio: revisada
+
+  - id: G23-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Taxa de descompte social
+    origen: |-
+      test2024: tema 23, pregunta 8
+    enunciat: |-
+      Què és la taxa de descompte social?
+    opcions:
+      - |-
+        La variable que converteix costos i beneficis futurs en valors actuals.
+      - |-
+        La taxa d'interès oficial, que s'aplica en totes les avaluacions.
+      - |-
+        Una mesura qualitativa de la preferència social pel present.
+      - |-
+        Una bonificació en taxes i preus públics per a certs col·lectius.
+    correcta: A
+    explicacio: |-
+      La taxa de descompte social permet convertir els costos i beneficis futurs en el seu valor actual equivalent, per comparar-los en un mateix moment. Reflecteix la preferència temporal social i el cost d'oportunitat dels recursos, i no equival necessàriament a la taxa d'interès oficial ni al cost de finançament de l'Administració.
+    referencia: |-
+      La taxa de descompte social
+    revisio: revisada
+
+  - id: G23-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Alternativa de referència
+    origen: |-
+      test2024: tema 23, pregunta 9
+    enunciat: |-
+      Quina alternativa ha d'incloure sempre l'informe d'impacte econòmic i social d'una nova iniciativa?
+    opcions:
+      - |-
+        La de menor cost pressupostari, encara que no sigui viable.
+      - |-
+        La que proposa el departament que impulsa la iniciativa.
+      - |-
+        La que ja s'ha aplicat amb èxit en una altra administració.
+      - |-
+        L'alternativa de referència, sense la nova intervenció.
+    correcta: D
+    explicacio: |-
+      L'IIES ha d'identificar alternatives realistes i comparables, i incloure-hi sempre una alternativa de referència: la situació sense la nova intervenció. A més del diagnòstic i els objectius, en quantifica els costos i beneficis per als destinataris i per a la societat, i no es limita a l'impacte pressupostari.
+    referencia: |-
+      Contingut de l'informe d'impacte econòmic i social
+    revisio: revisada
+
+  - id: G23-020
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Objecte de la revisió de la despesa
+    origen: |-
+      test2024: tema 23, pregunta 10
+    enunciat: |-
+      Quin és l'objecte dels processos de revisió de la despesa (spending reviews)?
+    opcions:
+      - |-
+        Determinar quins tributs han de finançar cada despesa.
+      - |-
+        Detectar guanys d'eficiència i eficàcia de la despesa.
+      - |-
+        Calcular el cost d'oportunitat de cada programa pressupostari.
+      - |-
+        Simplificar els tràmits administratius de la despesa.
+    correcta: B
+    explicacio: |-
+      La revisió de la despesa és l'escrutini sistemàtic dels components recurrents de la despesa per detectar guanys d'eficiència i eficàcia en la gestió dels recursos públics i maximitzar l'impacte social de la despesa. Analitza l'alineació estratègica, l'eficiència, l'efectivitat i les possibilitats de repriorització.
+    referencia: |-
+      Els processos de revisió de la despesa
+    revisio: revisada
+
+  - id: G23-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Vinculació amb el pressupost públic
+    enunciat: |-
+      Quin dels tres grans objectius del sistema pressupostari consisteix a destinar els recursos públics a les polítiques i programes que generen un major valor social?
+    opcions:
+      - |-
+        L'eficiència assignativa.
+      - |-
+        L'eficiència operativa.
+      - |-
+        La disciplina fiscal agregada.
+      - |-
+        L'estabilitat pressupostària.
+    correcta: A
+    explicacio: |-
+      Els tres grans objectius del sistema pressupostari són la **disciplina fiscal agregada** (garantir l'estabilitat pressupostària i la sostenibilitat financera), l'**eficiència assignativa** (destinar els recursos a les polítiques i programes que generen més valor social) i l'**eficiència operativa** (obtenir els millors resultats possibles amb els recursos assignats). L'estabilitat pressupostària és el contingut de la disciplina fiscal, no de l'assignació dels recursos entre polítiques.
+    referencia: |-
+      Temari, tema 23: vinculació de l'avaluació econòmica amb el pressupost públic
+    revisio: revisada
+
+  - id: G23-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Externalitats
+    enunciat: |-
+      En l'avaluació econòmica, què són les externalitats?
+    opcions:
+      - |-
+        Els costos i beneficis que la intervenció genera fora del territori de l'Administració que la promou.
+      - |-
+        Els efectes que una activitat genera sobre tercers i que no queden plenament reflectits en els preus de mercat.
+      - |-
+        Els costos de la intervenció que es financen amb recursos externs al pressupost de l'Administració.
+      - |-
+        Els efectes de la intervenció que es produeixen un cop acabat l'horitzó temporal de l'avaluació.
+    correcta: B
+    explicacio: |-
+      Les **externalitats** són efectes que una activitat genera sobre **tercers** i que el preu de mercat no recull plenament. Poden ser positives (la reducció de la contaminació d'una política de mobilitat) o negatives (el soroll d'una infraestructura). No es defineixen pel lloc on es produeixen, ni per la font de finançament, ni pel moment en què apareixen.
+    referencia: |-
+      Temari, tema 23: identificació dels costos i beneficis socials
+    revisio: revisada
+
+  - id: G23-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Moment de l'avaluació econòmica
+    enunciat: |-
+      Què fa l'avaluació econòmica *in itinere*?
+    opcions:
+      - |-
+        Estima els costos i beneficis futurs de les alternatives per decidir si s'intervé i com.
+      - |-
+        Valora, un cop executada la intervenció, si els resultats justifiquen els recursos utilitzats.
+      - |-
+        Contrasta, durant l'execució, els costos i resultats observats amb les previsions fetes.
+      - |-
+        Revisa els programes recurrents del pressupost per identificar-hi estalvis i reprioritzacions.
+    correcta: C
+    explicacio: |-
+      L'avaluació econòmica pot ser **ex ante** (estima costos i beneficis futurs per decidir si s'intervé i com), **in itinere** (contrasta, durant l'execució, els costos i resultats observats amb les previsions) o **ex post** (valora si els resultats justifiquen els recursos utilitzats; no exigeix que el programa hagi finalitzat). La revisió dels programes recurrents per obtenir estalvis és pròpia de la **revisió de la despesa**.
+    referencia: |-
+      Temari, tema 23: moment de realització de l'avaluació econòmica
+    revisio: revisada
+
+  - id: G23-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Costos enfonsats
+    enunciat: |-
+      Un departament ha de decidir si continua un programa en què ja ha invertit 2 milions d'euros que no pot recuperar. Com s'han de tractar aquests 2 milions en l'avaluació econòmica de la decisió?
+    opcions:
+      - |-
+        S'han de sumar als costos futurs, perquè formen part del cost total del programa.
+      - |-
+        S'han d'actualitzar amb la taxa de descompte social i restar-los dels beneficis.
+      - |-
+        S'han de considerar un benefici, perquè abandonar el programa en faria perdre el valor.
+      - |-
+        No s'han de tenir en compte, perquè la decisió actual ja no els pot modificar.
+    correcta: D
+    explicacio: |-
+      Són **costos enfonsats** (*sunk costs*): costos ja incorreguts que no es poden recuperar. En una decisió prospectiva sobre la continuïtat d'una intervenció no són costos diferencials futurs, perquè cap de les opcions (continuar o abandonar) els modifica. Només compten els costos i beneficis que encara depenen de la decisió.
+    referencia: |-
+      Temari, tema 23: identificació dels costos i beneficis socials
+    revisio: revisada
+
+  - id: G23-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Taxa interna de rendibilitat
+    enunciat: |-
+      Què és la taxa interna de rendibilitat (TIR) d'una intervenció pública?
+    opcions:
+      - |-
+        La taxa de descompte que fa que el valor actual net sigui igual a zero.
+      - |-
+        La taxa de descompte social oficial que fixa el Govern per a totes les avaluacions.
+      - |-
+        El quocient entre el valor actual dels beneficis i el valor actual dels costos.
+      - |-
+        El tipus d'interès al qual l'Administració es finança per executar el projecte.
+    correcta: A
+    explicacio: |-
+      La **TIR** és la taxa de descompte que iguala a zero el VAN: 0 = Σ (B_t − C_t) / (1 + TIR)^t. En projectes amb fluxos convencionals, una TIR superior a la taxa de descompte social indica una rendibilitat social positiva. El quocient entre beneficis i costos actualitzats és la **ràtio benefici-cost**, i la taxa de descompte social no equival necessàriament al tipus d'interès al qual es finança l'Administració.
+    referencia: |-
+      Temari, tema 23: anàlisi cost-benefici
+    revisio: revisada
+
+  - id: G23-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Anàlisi cost-minimització
+    enunciat: |-
+      Quin mètode d'avaluació econòmica és adequat quan les alternatives obtenen resultats equivalents i, per tant, n'hi ha prou de comparar-ne els costos?
+    opcions:
+      - |-
+        L'anàlisi cost-efectivitat.
+      - |-
+        L'anàlisi cost-minimització.
+      - |-
+        L'anàlisi cost-conseqüències.
+      - |-
+        L'anàlisi cost-utilitat.
+    correcta: B
+    explicacio: |-
+      L'**anàlisi cost-minimització (ACM)** s'aplica quan les alternatives presenten **resultats equivalents**: només es comparen els costos i es tria la que costa menys. La condició és que l'equivalència dels resultats estigui justificada amb evidència; si els efectes difereixen de manera rellevant, no és adequada. L'ACE i l'ACU comparen costos amb resultats diferents (en unitats físiques o d'utilitat), i l'ACC en presenta diversos per separat.
+    referencia: |-
+      Temari, tema 23: anàlisi cost-minimització
+    revisio: revisada
+
+  - id: G23-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Disposició a pagar
+    enunciat: |-
+      En la monetització dels efectes socials, què és la disposició a pagar?
+    opcions:
+      - |-
+        La compensació mínima que una persona exigiria per acceptar un perjudici o renunciar a un benefici.
+      - |-
+        El preu que el mercat fixa per a un bé quan hi ha competència i no hi ha distorsions significatives.
+      - |-
+        La quantitat màxima que una persona pagaria per obtenir un benefici o evitar un perjudici.
+      - |-
+        L'import que l'Administració pot destinar a la intervenció sense comprometre'n l'estabilitat.
+    correcta: C
+    explicacio: |-
+      La **disposició a pagar** és la quantitat màxima que una persona estaria disposada a pagar per obtenir un benefici o evitar un perjudici. La compensació mínima que exigiria per acceptar un perjudici o renunciar a un benefici és la **disposició a acceptar**. Totes dues serveixen per monetitzar efectes que no tenen preu de mercat.
+    referencia: |-
+      Temari, tema 23: valoració monetària dels efectes socials
+    revisio: revisada
+
+  - id: G23-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Ràtio benefici-cost
+    enunciat: |-
+      En una anàlisi cost-benefici, si el valor actual dels costos és positiu i la ràtio benefici-cost (RBC) és superior a 1, què indica?
+    opcions:
+      - |-
+        Que la intervenció té el VAN més alt de totes les alternatives comparades.
+      - |-
+        Que la TIR de la intervenció és inferior a la taxa de descompte social.
+      - |-
+        Que cada euro de cost genera més d'un euro de benefici sense actualitzar.
+      - |-
+        Que el valor actual dels beneficis supera el valor actual dels costos.
+    correcta: D
+    explicacio: |-
+      La **RBC** és el quocient entre el valor actual dels beneficis i el valor actual dels costos. Si els costos actualitzats són positius, RBC > 1 vol dir que els beneficis actualitzats superen els costos. No garanteix el VAN més alt, perquè les alternatives poden tenir dimensions diferents, i el càlcul es fa amb valors **actualitzats**, no amb imports sense descomptar. En fluxos convencionals, una intervenció amb beneficis actualitzats superiors als costos té una TIR superior a la taxa de descompte, no inferior.
+    referencia: |-
+      Temari, tema 23: anàlisi cost-benefici
+    revisio: revisada
+
+  - id: G23-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Espais fiscals
+    enunciat: |-
+      En el context de la revisió de la despesa, què s'entén per espais fiscals?
+    opcions:
+      - |-
+        Els recursos alliberats gràcies als estalvis pressupostaris, que es poden destinar a altres finalitats.
+      - |-
+        Les partides del pressupost que no es poden reduir perquè financen obligacions legals de l'Administració.
+      - |-
+        Els ingressos tributaris addicionals que s'obtenen en millorar la gestió i la recaptació dels tributs.
+      - |-
+        Els programes pressupostaris que el Govern selecciona cada any per sotmetre'ls a una revisió.
+    correcta: A
+    explicacio: |-
+      L'obtenció d'estalvis pressupostaris permet alliberar recursos i generar **espais fiscals**, que es poden destinar a finançar polítiques més prioritàries, atendre noves necessitats socials, millorar serveis existents o contribuir als objectius d'estabilitat pressupostària i sostenibilitat financera. Per això la revisió de la despesa no implica necessàriament reduir la despesa global: pot reassignar-la cap a usos de més valor social.
+    referencia: |-
+      Temari, tema 23: processos de revisió de la despesa
+    revisio: revisada
+
+  - id: G23-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Preus ombra
+    enunciat: |-
+      Què són els preus ombra en l'avaluació econòmica?
+    opcions:
+      - |-
+        Els preus que l'Administració fixa per als serveis que presta quan són inferiors al seu cost.
+      - |-
+        Estimacions del cost d'oportunitat social d'un recurs quan el preu de mercat no el reflecteix bé.
+      - |-
+        Els preus que es fan servir en l'anàlisi de sensibilitat per representar l'escenari pessimista.
+      - |-
+        Els valors que s'atribueixen als efectes intangibles mitjançant enquestes de valoració contingent.
+    correcta: B
+    explicacio: |-
+      Els **preus ombra** són estimacions del valor econòmic o **cost d'oportunitat social** d'un recurs quan el preu de mercat no el reflecteix adequadament (per distorsions o perquè no hi ha mercat). Quan els mercats són competitius i sense distorsions significatives, el preu de mercat ja pot aproximar el valor social. La valoració contingent és una tècnica de preferències declarades, no la definició de preu ombra.
+    referencia: |-
+      Temari, tema 23: valoració monetària dels efectes socials
+    revisio: revisada
+
+  - id: G23-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Preferències revelades i declarades
+    enunciat: |-
+      Quina d'aquestes tècniques de monetització d'efectes no comercialitzats es basa en preferències declarades?
+    opcions:
+      - |-
+        El mètode dels preus hedònics.
+      - |-
+        El mètode del cost del viatge.
+      - |-
+        La valoració contingent.
+      - |-
+        Els preus de mercat competitius.
+    correcta: C
+    explicacio: |-
+      Les tècniques de **preferències declarades** estimen valoracions a partir de les respostes dels individus davant situacions hipotètiques: la **valoració contingent** i els experiments d'elecció. Les de **preferències revelades** parteixen del comportament observat: els **preus hedònics** (p. ex., diferències en el preu dels habitatges segons el soroll) i el **cost del viatge**. Els preus de mercat competitius no requereixen cap tècnica de preferències.
+    referencia: |-
+      Temari, tema 23: valoració monetària dels efectes socials
+    revisio: revisada
+
+  - id: G23-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Actualització dels fluxos futurs
+    enunciat: |-
+      Amb una taxa de descompte social del 5 %, quin és el valor actual d'un benefici de 1.000 euros que es produirà d'aquí a dos anys?
+    opcions:
+      - |-
+        900,00 euros.
+      - |-
+        952,38 euros.
+      - |-
+        1.102,50 euros.
+      - |-
+        907,03 euros.
+    correcta: D
+    explicacio: |-
+      VA = V_t / (1 + r)^t = 1.000 / 1,05^2 = 1.000 / 1,1025 ≈ **907,03 euros**. 952,38 euros seria el valor actual si el benefici arribés d'aquí a un any; 1.102,50 euros és el valor futur de 1.000 euros capitalitzats dos anys, i 900 euros resulta de restar un 10 % lineal, que no és com es descompta.
+    referencia: |-
+      Temari, tema 23: la taxa de descompte social
+    revisio: revisada
+
+  - id: G23-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ràtio cost-efectivitat incremental
+    enunciat: |-
+      Un programa d'inserció laboral costa 200.000 euros i aconsegueix 40 insercions. Una alternativa costaria 290.000 euros i n'aconseguiria 70. Quina és la ràtio cost-efectivitat incremental (RCEI) de l'alternativa respecte del programa actual?
+    opcions:
+      - |-
+        3.000 euros per inserció addicional.
+      - |-
+        4.142,86 euros per inserció addicional.
+      - |-
+        5.000 euros per inserció addicional.
+      - |-
+        2.250 euros per inserció addicional.
+    correcta: A
+    explicacio: |-
+      RCEI = (C1 − C0) / (E1 − E0) = (290.000 − 200.000) / (70 − 40) = 90.000 / 30 = **3.000 euros per inserció addicional**. Indica el cost de cada unitat addicional de resultat i permet valorar si l'increment de resultats justifica l'increment de costos. 4.142,86 i 5.000 euros són els costos mitjans de cada alternativa (290.000 / 70 i 200.000 / 40), no el cost incremental, i 2.250 euros divideix l'increment de cost per les insercions inicials.
+    referencia: |-
+      Temari, tema 23: anàlisi cost-efectivitat
+    revisio: revisada
+
+  - id: G23-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Anàlisi cost-conseqüències
+    enunciat: |-
+      Quin mètode d'avaluació econòmica presenta separadament els costos i els diferents resultats de cada alternativa, sense agregar-los necessàriament en un únic indicador?
+    opcions:
+      - |-
+        L'anàlisi multicriteri.
+      - |-
+        L'anàlisi cost-conseqüències.
+      - |-
+        L'anàlisi cost-utilitat.
+      - |-
+        L'anàlisi cost-benefici.
+    correcta: B
+    explicacio: |-
+      L'**anàlisi cost-conseqüències (ACC)** mostra per separat els costos i els diversos resultats, sense sintetitzar-los en una sola unitat, perquè els responsables valorin explícitament cada dimensió; la seva limitació és que no ofereix un criteri únic per ordenar les alternatives. L'**anàlisi multicriteri** sí que agrega les puntuacions amb ponderacions (S_j = Σ w_i · s_ij); l'ACU agrega els resultats en AVAQ i l'ACB, en unitats monetàries.
+    referencia: |-
+      Temari, tema 23: anàlisi cost-conseqüències
+    revisio: revisada
+
+  - id: G23-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Valors reals i nominals
+    enunciat: |-
+      En una anàlisi cost-benefici, els fluxos de costos i beneficis s'han expressat en preus constants. Quina taxa s'ha d'utilitzar per actualitzar-los?
+    opcions:
+      - |-
+        Una taxa nominal que incorpori la inflació prevista.
+      - |-
+        El tipus d'interès al qual s'endeuta l'Administració.
+      - |-
+        Una taxa de descompte real.
+      - |-
+        La taxa d'inflació prevista per a l'horitzó temporal.
+    correcta: C
+    explicacio: |-
+      Cal **coherència entre valors reals i nominals**: els fluxos en **preus constants** s'actualitzen amb una **taxa de descompte real**, i els fluxos en **preus corrents**, amb una taxa nominal coherent amb la inflació considerada. Barrejar-los faria que la inflació es comptés dues vegades o cap. A més, la taxa de descompte social no equival necessàriament al tipus d'interès al qual es finança l'Administració.
+    referencia: |-
+      Temari, tema 23: la taxa de descompte social
+    revisio: revisada
+
+  - id: G23-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Pressupost base
+    enunciat: |-
+      En la revisió de la despesa, què representa el pressupost base (*baseline*)?
+    opcions:
+      - |-
+        La part del pressupost que el Parlament aprova sense esmenes respecte del projecte del Govern.
+      - |-
+        L'import mínim que cada departament rep per llei, independentment dels programes que gestiona.
+      - |-
+        La previsió d'ingressos de l'exercici que fixa el límit de la despesa no financera de l'any.
+      - |-
+        La despesa necessària per mantenir les polítiques i serveis existents sota supòsits de continuïtat.
+    correcta: D
+    explicacio: |-
+      El **pressupost base** o *baseline* és la despesa necessària per mantenir les polítiques i els serveis existents sota determinats supòsits de continuïtat. La revisió de la despesa l'analitza per detectar estalvis o millores i, a diferència de l'enfocament **incremental** (que pren com a referència les assignacions d'exercicis anteriors), qüestiona la justificació i l'eficiència de la despesa recurrent.
+    referencia: |-
+      Temari, tema 23: el pressupost base
+    revisio: revisada
+
+  - id: G23-037
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Doble comptabilització
+    enunciat: |-
+      L'ACB d'una nova línia de metro compta com a beneficis l'estalvi de temps dels usuaris i també l'augment del valor dels habitatges propers, que es deu precisament a la millor accessibilitat. Quin error metodològic hi ha?
+    opcions:
+      - |-
+        Doble comptabilització, perquè la revaloració dels habitatges reflecteix en part el mateix estalvi de temps.
+      - |-
+        Omissió d'externalitats, perquè l'augment del valor dels habitatges afecta tercers que no són usuaris.
+      - |-
+        Inclusió d'una transferència, perquè la revaloració és un ingrés fiscal per a l'Administració local.
+      - |-
+        Ús de costos enfonsats, perquè el valor previ dels habitatges ja estava incorporat al cadastre.
+    correcta: A
+    explicacio: |-
+      Cal evitar **comptabilitzar dues vegades** un mateix efecte. Si l'augment del preu dels habitatges es deu a la millor accessibilitat, en bona part **capitalitza** l'estalvi de temps que ja s'ha comptat com a benefici; sumar-ho tot sobrevalora els beneficis. No s'ha omès res (al contrari, s'ha comptat de més), i la revaloració no és una transferència fiscal ni té relació amb els costos enfonsats.
+    referencia: |-
+      Temari, tema 23: costos i beneficis directes i indirectes
+    revisio: revisada
+
+  - id: G23-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Anàlisi de riscos i sensibilitat
+    enunciat: |-
+      En l'anàlisi de riscos d'una avaluació econòmica, quina tècnica consisteix a determinar, per exemple, quin increment dels costos d'inversió faria que el VAN fos igual a zero?
+    opcions:
+      - |-
+        L'anàlisi de sensibilitat univariant.
+      - |-
+        El càlcul de valors llindar.
+      - |-
+        L'anàlisi d'escenaris.
+      - |-
+        L'anàlisi probabilística.
+    correcta: B
+    explicacio: |-
+      Els **valors llindar** indiquen el valor que hauria d'assolir una variable perquè canviés la conclusió de l'avaluació, com l'increment de costos que faria el VAN igual a zero. L'anàlisi **univariant** modifica una variable i manté constants les altres per identificar-ne la influència, però no busca el punt de canvi; la d'**escenaris** modifica diversos supòsits alhora (central, optimista i pessimista) i la **probabilística** assigna distribucions de probabilitat a les variables incertes (p. ex., amb simulació de Montecarlo).
+    referencia: |-
+      Temari, tema 23: anàlisi de riscos i sensibilitat
+    revisio: revisada
+
+  - id: G23-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Revisió de la despesa a la Generalitat
+    enunciat: |-
+      Quina norma va establir la realització d'un procés de revisió de la despesa de la Generalitat durant el període 2017–2020?
+    opcions:
+      - |-
+        Un decret del Govern sobre l'avaluació de les polítiques públiques.
+      - |-
+        La Llei 19/2014, de transparència, accés a la informació i bon govern.
+      - |-
+        La disposició addicional segona de la Llei de pressupostos per al 2017.
+      - |-
+        Una ordre del conseller d'Economia sobre l'elaboració del pressupost.
+    correcta: C
+    explicacio: |-
+      La **disposició addicional segona de la Llei de pressupostos de la Generalitat per a l'any 2017** va establir un procés de revisió de la despesa per al període 2017–2020, a càrrec del departament competent en economia i finances en col·laboració amb els departaments i les entitats del sector públic, sobre els principals programes de les polítiques de despesa. La Generalitat va ser la primera Administració pública de l'Estat a implementar aquest instrument.
+    referencia: |-
+      Temari, tema 23: la revisió de la despesa a la Generalitat
+    revisio: revisada
+
+  - id: G23-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Limitacions de la TIR
+    enunciat: |-
+      En quin dels casos següents la taxa interna de rendibilitat pot ser un criteri poc fiable per decidir entre alternatives?
+    opcions:
+      - |-
+        Quan la TIR del projecte és superior a la taxa de descompte social aplicable.
+      - |-
+        Quan els fluxos de costos i beneficis s'expressen tots en preus constants.
+      - |-
+        Quan l'horitzó temporal de l'avaluació supera el període de construcció.
+      - |-
+        Quan els fluxos nets canvien de signe diverses vegades al llarg del temps.
+    correcta: D
+    explicacio: |-
+      La TIR pot presentar limitacions quan els **fluxos nets canvien de signe diverses vegades** (pot haver-hi més d'una TIR o cap) o quan es comparen **projectes de dimensions diferents**. Una TIR superior a la taxa de descompte social indica, amb fluxos convencionals, rendibilitat social positiva; expressar els fluxos en preus constants és correcte si s'actualitzen amb una taxa real, i l'horitzó temporal no s'ha de limitar al període de construcció.
+    referencia: |-
+      Temari, tema 23: anàlisi cost-benefici
+    revisio: revisada
+
+  - id: G23-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      IIES: marc normatiu
+    enunciat: |-
+      Quin article del Decret legislatiu 3/2002 (Text refós de la Llei de finances públiques de Catalunya) estableix que les propostes d'intervencions públiques amb un impacte econòmic i social rellevant han d'incorporar una avaluació dels costos i beneficis?
+    opcions:
+      - |-
+        L'article 113.
+      - |-
+        L'article 112.
+      - |-
+        L'article 114.
+      - |-
+        L'article 111.
+    correcta: A
+    explicacio: |-
+      L'**art. 113** del Decret legislatiu 3/2002 exigeix que les propostes d'intervencions públiques amb un impacte econòmic i social rellevant incorporin una avaluació dels costos i beneficis per als destinataris i per a la realitat social i econòmica, mitjançant l'anàlisi cost-benefici o altres sistemes adequats; el Govern determina quines intervencions n'han de ser objecte i amb quins criteris. Dins del mateix capítol, l'art. 111 tracta els criteris per seleccionar les polítiques que s'avaluen, l'art. 112 la sistemàtica de l'avaluació i l'art. 114 els processos de revisió de la despesa.
+    referencia: |-
+      Art. 113 Decret legislatiu 3/2002
+    revisio: revisada
+
+  - id: G23-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      IIES: llindar d'exigència
+    enunciat: |-
+      En el marc de les directrius d'avaluació econòmica de la Generalitat, quin llindar d'impacte pressupostari constitueix una referència per determinar l'exigència de l'informe d'impacte econòmic i social?
+    opcions:
+      - |-
+        5 milions d'euros.
+      - |-
+        10 milions d'euros.
+      - |-
+        20 milions d'euros.
+      - |-
+        50 milions d'euros.
+    correcta: B
+    explicacio: |-
+      Les directrius d'avaluació econòmica de la Generalitat prenen com a referència un llindar de **10 milions d'euros d'impacte pressupostari** per determinar l'exigència de l'IIES, sens perjudici dels altres supòsits i criteris aplicables. És una referència, no l'únic criteri: l'informe s'emmarca en les iniciatives amb una incidència rellevant sobre els recursos públics.
+    referencia: |-
+      Acord del Govern de 20 de desembre de 2011 i directrius d'avaluació econòmica
+    revisio: revisada
+
+  - id: G23-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      IIES: marc normatiu
+    enunciat: |-
+      Quin instrument estableix directrius sobre el contingut i el procediment d'elaboració dels informes d'impacte pressupostari, econòmic i social de les iniciatives de la Generalitat?
+    opcions:
+      - |-
+        La Llei 19/2014, de transparència, accés a la informació i bon govern.
+      - |-
+        L'ordre anual del conseller d'Economia sobre l'elaboració del pressupost.
+      - |-
+        L'Acord del Govern de 20 de desembre de 2011.
+      - |-
+        Un decret de reestructuració del Departament d'Economia i Hisenda.
+    correcta: C
+    explicacio: |-
+      L'**Acord del Govern de 20 de desembre de 2011** estableix directrius sobre el contingut i el procediment d'elaboració dels informes d'impacte pressupostari, econòmic i social de les iniciatives de la Generalitat. El marc general de l'avaluació econòmica de les polítiques públiques es troba al capítol X del Decret legislatiu 3/2002 (Text refós de la Llei de finances públiques de Catalunya).
+    referencia: |-
+      Acord del Govern de 20 de desembre de 2011
+    revisio: revisada
+
+  - id: G23-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      IIES: responsabilitat de l'elaboració
+    enunciat: |-
+      A qui correspon elaborar l'informe d'impacte econòmic i social d'una iniciativa i justificar-ne l'alternativa proposada?
+    opcions:
+      - |-
+        A l'Institut Català d'Avaluació de Polítiques Públiques (Ivàlua).
+      - |-
+        A la Intervenció General, en el control previ de la despesa.
+      - |-
+        Al departament competent en matèria de finances públiques.
+      - |-
+        Al departament o a l'entitat promotora de la iniciativa.
+    correcta: D
+    explicacio: |-
+      Correspon al **departament o entitat promotora** de la iniciativa elaborar l'IIES i justificar l'alternativa proposada. Els òrgans competents en **finances públiques** intervenen en la **valoració** de l'informe d'acord amb el procediment aplicable, però no l'elaboren. Ni Ivàlua ni la Intervenció General tenen atribuïda aquesta funció.
+    referencia: |-
+      Temari, tema 23: l'informe d'impacte econòmic i social (marc normatiu)
+    revisio: revisada
+
+  - id: G23-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      IIES i impacte pressupostari
+    enunciat: |-
+      Quina afirmació sobre la distinció entre l'impacte pressupostari i l'impacte econòmic i social d'una iniciativa és correcta?
+    opcions:
+      - |-
+        L'impacte pressupostari adopta la perspectiva de l'Administració i en determina les necessitats de finançament.
+      - |-
+        L'impacte econòmic i social analitza sobretot els ingressos i les despeses de l'Administració que la impulsa.
+      - |-
+        L'impacte pressupostari mesura el valor social de la intervenció per al conjunt de la societat afectada.
+      - |-
+        Són anàlisis alternatives: si es fa l'una, l'altra deixa de ser necessària en la tramitació de la iniciativa.
+    correcta: A
+    explicacio: |-
+      L'**impacte pressupostari** adopta la perspectiva de l'**Administració**: analitza ingressos i despeses, n'avalua la viabilitat pressupostària i en dona les necessitats de finançament. L'**impacte econòmic i social** adopta la perspectiva del **conjunt de la societat**: costos i beneficis socials, rendibilitat i eficiència social i valor social de la intervenció. Les dues anàlisis són **complementàries**.
+    referencia: |-
+      Temari, tema 23: distinció respecte de l'impacte pressupostari
+    revisio: revisada
+
+  - id: G23-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Rendibilitat social i viabilitat pressupostària
+    enunciat: |-
+      L'avaluació d'una nova infraestructura dona un VAN social positiu i elevat, però el Govern no pot assumir-ne el finançament en l'exercici previst. Quina conclusió és correcta?
+    opcions:
+      - |-
+        Cal recalcular el VAN amb una taxa de descompte més alta fins que deixi de ser positiu.
+      - |-
+        La intervenció és socialment rendible, però no és pressupostàriament assumible ara.
+      - |-
+        El VAN està mal calculat, perquè un projecte rendible sempre és viable financerament.
+      - |-
+        La intervenció no és rendible socialment, perquè el cost pressupostari supera els beneficis.
+    correcta: B
+    explicacio: |-
+      Cal distingir la **rendibilitat social** (relació entre beneficis i costos per al conjunt de la societat) de la **viabilitat financera o pressupostària** (capacitat de finançar i assumir els compromisos econòmics derivats). Una intervenció pot ser socialment rendible però no assumible pressupostàriament en un moment determinat. L'avaluació econòmica informa la decisió, però no substitueix la decisió política, que també ha de considerar la viabilitat pressupostària, els efectes distributius i els riscos.
+    referencia: |-
+      Temari, tema 23: eficiència, equitat i presa de decisions
+    revisio: revisada
+
+  - id: G23-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      IIES: contingut
+    enunciat: |-
+      Segons les orientacions metodològiques de la Generalitat, en quin apartat de l'IIES s'ha de preveure el tipus i el moment de l'avaluació posterior i, si escau, un disseny experimental amb grup de control?
+    opcions:
+      - |-
+        Diagnòstic de la situació.
+      - |-
+        Anàlisi de riscos i sensibilitat.
+      - |-
+        Seguiment i avaluació.
+      - |-
+        Criteris de decisió.
+    correcta: C
+    explicacio: |-
+      L'IIES s'estructura en deu apartats. El de **seguiment i avaluació** recull els indicadors, els quadres de comandament, el tipus i el moment de l'avaluació posterior i la possibilitat d'un disseny experimental amb grup de control. El diagnòstic descriu el problema i la seva evolució previsible sense intervenció; l'anàlisi de riscos identifica les variables més influents, i els criteris de decisió són el VAN, la RBC, la TIR, el cost per unitat de resultat o les valoracions ponderades.
+    referencia: |-
+      Orientacions metodològiques per a l'elaboració de l'IIES
+    revisio: revisada
+
+  - id: G23-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Primera experiència de revisió de la despesa
+    enunciat: |-
+      Sobre quin programa pressupostari es va fer, el 2017, la primera revisió de la despesa de la Generalitat?
+    opcions:
+      - |-
+        El d'atenció primària i comunitària del sistema de salut.
+      - |-
+        El d'educació infantil i primària als centres públics.
+      - |-
+        El de la renda garantida de ciutadania i altres prestacions.
+      - |-
+        El de serveis penitenciaris i mesures penals alternatives.
+    correcta: D
+    explicacio: |-
+      La primera revisió (2017) va tractar el **programa 213, serveis penitenciaris i mesures penals alternatives**, i va servir per posar a prova la metodologia i els elements organitzatius del model. Va formular **35 recomanacions**, amb un estalvi potencial mitjà estimat del **5,6 %** de les despeses efectives del programa en el període 2018–2035 (uns 26 milions d'euros anuals), relacionades amb els recursos humans, els drets de superfície dels centres, la vigilància perimetral, els subministraments i els ingressos comercials del CIRE. Eren estimacions d'estalvi potencial, no estalvis materialitzats.
+    referencia: |-
+      Temari, tema 23: primera experiència de revisió de la despesa
+    revisio: revisada
+
+  - id: G23-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Limitacions de les revisions de despesa
+    enunciat: |-
+      Quina d'aquestes febleses van mostrar les primeres experiències de revisió de la despesa de la Generalitat?
+    opcions:
+      - |-
+        Un consum elevat d'hores del personal propi i uns processos massa llargs.
+      - |-
+        Una metodologia massa simple en relació amb els recursos disponibles.
+      - |-
+        Una dependència excessiva de consultores externes en els treballs tècnics.
+      - |-
+        Uns criteris de selecció dels programes massa rígids i formalitzats.
+    correcta: A
+    explicacio: |-
+      Les primeres experiències van mostrar un **consum elevat d'hores del personal propi**, **processos massa llargs**, una participació desigual dels agents, una metodologia **massa ambiciosa** (no massa simple) per als recursos disponibles, dificultats de planificació, poques competències tècniques als departaments gestors, **manca** de criteris formalitzats i publicats per seleccionar els programes i baixa institucionalització del procés. Els treballs tècnics es feien de manera compartida entre els òrgans de finances i els departaments gestors.
+    referencia: |-
+      Temari, tema 23: limitacions i reptes de les revisions de despesa
+    revisio: revisada
+
+  - id: G23-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Característiques del model de revisió de la despesa
+    enunciat: |-
+      Segons el disseny inicial del model de revisió de la despesa de la Generalitat, a qui havien de retornar majoritàriament els estalvis potencials identificats?
+    opcions:
+      - |-
+        Al fons de contingència, per atendre necessitats imprevistes.
+      - |-
+        Al departament que els havia generat amb la revisió.
+      - |-
+        Al departament d'Economia, per reduir el dèficit públic.
+      - |-
+        A un fons comú per finançar les noves prioritats del Govern.
+    correcta: B
+    explicacio: |-
+      Una de les característiques del model inicial era el **retorn majoritari dels estalvis potencials al departament que els genera**. Les altres eren la combinació de revisions d'eficiència i estratègiques, els programes pressupostaris com a objecte principal, el caràcter anual i selectiu, la realització compartida dels treballs tècnics entre els òrgans de finances i els departaments gestors i la identificació conjunta de les mesures d'estalvi.
+    referencia: |-
+      Temari, tema 23: la revisió de la despesa a la Generalitat
+    revisio: revisada

@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       L'art. 41.1.d del TREBEP fixa 30 hores mensuals retribuïdes, dins de la jornada, per a una unitat electoral de 251 a 500 funcionaris.
     revisio: pendent
+
+  - id: G33-011
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Principis de conducta: regals
+    origen: |-
+      test2024: tema 33, pregunta 1
+    enunciat: |-
+      Què estableixen els principis de conducta de l'article 54 del TREBEP sobre els regals que s'ofereixen al personal públic?
+    opcions:
+      - |-
+        Que es poden acceptar si es declaren al superior jeràrquic.
+      - |-
+        Que s'han de rebutjar sempre, sigui quin sigui el seu valor.
+      - |-
+        Que cal rebutjar els que excedeixin els usos socials.
+      - |-
+        Que es poden acceptar si no superen el 10% del sou mensual.
+    correcta: C
+    explicacio: |-
+      L'art. 54 TREBEP obliga a **rebutjar els regals, favors o serveis que excedeixin els usos socials i de cortesia**. Entre els principis de conducta també hi ha tractar amb respecte la ciutadania, complir la jornada i l'horari, conservar els recursos públics i mantenir actualitzada la formació.
+    referencia: |-
+      Art. 54 TREBEP
+    revisio: revisada
+
+  - id: G33-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Deures del personal: residència i horari
+    origen: |-
+      test2024: tema 33, pregunta 2
+    enunciat: |-
+      Quina afirmació és correcta sobre el deure de residència del personal de l'Administració de la Generalitat?
+    opcions:
+      - |-
+        Només es pot exigir si és necessari per raó del servei.
+      - |-
+        Cal residir a la localitat del lloc, llevat d'exempció expressa.
+      - |-
+        Cal residir a la mateixa comarca que el centre de treball.
+      - |-
+        No es pot exigir mai, perquè vulneraria la lliure circulació.
+    correcta: A
+    explicacio: |-
+      El deure de residir a la localitat on es treballa **només es pot exigir si és necessari per raó del servei**. En tot cas, el lloc de residència ha de permetre complir la jornada i l'horari. Excepcionalment, es pot exigir l'execució de tasques fora de l'horari ordinari (art. 108 DL 1/1997).
+    referencia: |-
+      Art. 108 DL 1/1997
+    revisio: revisada
+
+  - id: G33-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Incompatibilitats: àmbit personal
+    origen: |-
+      test2024: tema 33, pregunta 3
+    enunciat: |-
+      Quin personal inclou en el seu àmbit la Llei 21/1987, d'incompatibilitats del personal al servei de l'Administració de la Generalitat?
+    opcions:
+      - |-
+        Només el personal funcionari de carrera i interí de la Generalitat.
+      - |-
+        El funcionari, el laboral i l'eventual dels ens que enumera l'art. 1.
+      - |-
+        El personal funcionari i el laboral, però no el personal eventual.
+      - |-
+        Només el personal que cobra un complement per incompatibilitat.
+    correcta: B
+    explicacio: |-
+      La Llei 21/1987 s'aplica **amb independència de la naturalesa de la relació**: inclou el personal **funcionari, laboral i eventual** de les administracions i ens de l'art. 1 (Generalitat i ens dependents, corporacions locals, entitats gestores de la Seguretat Social, Sindicatura de Comptes...). En les empreses públiques, el capital ha de ser públic en més del 50%.
+    referencia: |-
+      Art. 1 Llei 21/1987
+    revisio: revisada
+
+  - id: G33-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Activitats exceptuades: creació científica
+    origen: |-
+      test2024: tema 33, pregunta 4
+    enunciat: |-
+      Un funcionari publica un article fruit d'una recerca personal. Un altre elabora un treball semblant per encàrrec de serveis d'una empresa. Quin règim d'incompatibilitats s'aplica a cadascun?
+    opcions:
+      - |-
+        El primer està exceptuat; el segon s'examina pel règim general.
+      - |-
+        Tots dos estan exceptuats, perquè fan creació científica.
+      - |-
+        Tots dos necessiten autorització, perquè són activitats privades.
+      - |-
+        El primer necessita autorització i el segon està exceptuat.
+    correcta: A
+    explicacio: |-
+      L'art. 2 de la Llei 21/1987 exceptua la creació literària, artística, científica o tècnica i les publicacions que en deriven quan l'activitat **s'origina fora d'una relació laboral o de prestació de serveis**. Un article fruit d'una recerca personal hi encaixa; si el treball es fa **per encàrrec de serveis**, cal examinar la compatibilitat segons el règim general.
+    referencia: |-
+      Art. 2 Llei 21/1987
+    revisio: revisada
+
+  - id: G33-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Segona activitat pública: límit retributiu
+    origen: |-
+      test2024: tema 33, pregunta 5
+    enunciat: |-
+      La retribució del lloc principal d'una persona del subgrup C1, en jornada ordinària, és de 30.000 euros anuals. Quin és el límit que resulta d'aquest criteri per a la remuneració conjunta de les activitats públiques autoritzades?
+    opcions:
+      - |-
+        39.000 euros.
+      - |-
+        40.500 euros.
+      - |-
+        43.500 euros.
+      - |-
+        42.000 euros.
+    correcta: D
+    explicacio: |-
+      L'art. 5 de la Llei 21/1987 permet incrementar la retribució del lloc principal en un 30% (A1), 35% (A2), **40% (C1)**, 45% (C2) o 50% (agrupacions professionals). Per a un C1: $30.000 \times 1{,}40 = 42.000$ euros. També cal respectar el límit del càrrec de director general o el que fixin els pressupostos.
+    referencia: |-
+      Art. 5 Llei 21/1987
+    revisio: revisada
+
+  - id: G33-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Compatibilitat: òrgan competent
+    origen: |-
+      test2024: tema 33, pregunta 6
+    enunciat: |-
+      D'acord amb l'article 22 de la Llei 21/1987, qui autoritza la compatibilitat del personal que té l'activitat principal en una universitat pública catalana?
+    opcions:
+      - |-
+        La persona titular del departament d'universitats.
+      - |-
+        El rector o la rectora de la universitat corresponent.
+      - |-
+        La persona titular del departament de funció pública.
+      - |-
+        El consell social de la universitat corresponent.
+    correcta: B
+    explicacio: |-
+      L'art. 22 distribueix la competència segons **l'activitat principal**: el **rector o rectora**, per al personal de la universitat; el titular de salut, per al personal sanitari; el d'educació, per al personal docent; el de funció pública, per a la resta del personal de la Generalitat (amb l'atribució als departaments de l'Acord GOV/91/2017); i el ple, per al personal local.
+    referencia: |-
+      Art. 22 Llei 21/1987
+    revisio: revisada
+
+  - id: G33-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Compatibilitat: informes
+    origen: |-
+      test2024: tema 33, pregunta 7
+    enunciat: |-
+      En la tramitació d'una sol·licitud de compatibilitat per a una segona activitat pública, quin informe és vinculant?
+    opcions:
+      - |-
+        Només l'informe desfavorable de l'òrgan competent.
+      - |-
+        Tant el favorable com el desfavorable del segon lloc.
+      - |-
+        Només el favorable, que permet iniciar l'activitat.
+      - |-
+        Cap, perquè tots els informes són facultatius.
+    correcta: A
+    explicacio: |-
+      Per a una segona activitat pública cal l'informe corresponent als llocs públics, i **només és vinculant l'informe desfavorable** emès per l'òrgan competent (art. 19 Llei 21/1987). L'autorització ha de ser expressa i prèvia; el termini és de tres mesos i el silenci és desestimatori.
+    referencia: |-
+      Arts. 17 i 19 Llei 21/1987
+    revisio: revisada
+
+  - id: G33-018
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Representació unitària: juntes de personal
+    origen: |-
+      test2024: tema 33, pregunta 8
+    enunciat: |-
+      Quants membres té una junta de personal en una unitat electoral de 101 a 250 funcionaris, d'acord amb l'article 39 del TREBEP?
+    opcions:
+      - |-
+        5 membres.
+      - |-
+        13 membres.
+      - |-
+        9 membres.
+      - |-
+        17 membres.
+    correcta: C
+    explicacio: |-
+      Les juntes de personal es constitueixen a partir de 50 funcionaris: **5** membres de 50 a 100, **9 de 101 a 250**, 13 de 251 a 500, 17 de 501 a 750 i 21 de 751 a 1.000. Per sota de 50 hi ha delegats de personal (un de 6 a 30 i tres de 31 a 49). En aquesta unitat, el crèdit horari mensual és de 20 hores.
+    referencia: |-
+      Arts. 39 i 41 TREBEP
+    revisio: revisada
+
+  - id: G33-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Negociació col·lectiva: autoorganització
+    origen: |-
+      test2024: tema 33, pregunta 9
+    enunciat: |-
+      L'Administració decideix fusionar dues unitats i la fusió comporta un canvi en el règim d'horaris del personal. Què s'ha de negociar, d'acord amb l'article 37 del TREBEP?
+    opcions:
+      - |-
+        La decisió de fusió, perquè afecta les condicions de treball.
+      - |-
+        Res: l'autoorganització queda exclosa amb tots els seus efectes.
+      - |-
+        Res: n'hi ha prou amb informar la junta de personal.
+      - |-
+        Les repercussions sobre l'horari, però no la decisió de fusió.
+    correcta: D
+    explicacio: |-
+      Les decisions d'**autoorganització** queden excloses de la negociació obligatòria, igual que les condicions de treball del personal directiu. Però quan repercuteixen sobre **condicions de treball** de l'art. 37.1 (jornada, horaris, calendari...), **cal negociar aquestes repercussions**. La fusió és organitzativa; el canvi d'horaris, no.
+    referencia: |-
+      Art. 37 TREBEP
+    revisio: revisada
+
+  - id: G33-020
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Faltes greus (art. 116 DL 1/1997)
+    origen: |-
+      test2024: tema 33, pregunta 10
+    enunciat: |-
+      Un funcionari de la Generalitat acumula deu hores d'incompliment injustificat de la jornada i l'horari en un mes natural. Com es qualifica aquesta conducta segons el Decret legislatiu 1/1997?
+    opcions:
+      - |-
+        Com a falta lleu.
+      - |-
+        Com a falta greu.
+      - |-
+        Com a falta molt greu.
+      - |-
+        No és falta si les recupera.
+    correcta: B
+    explicacio: |-
+      L'art. 116 DL 1/1997 tipifica com a **falta greu** acumular un mínim de **deu hores** d'incompliment injustificat de jornada i horari en un mes natural, i també eludir els sistemes de control horari. Les faltes molt greus les tipifica l'art. 95.2 TREBEP (ampliable per llei), i les greus i lleus, les lleis de funció pública.
+    referencia: |-
+      Art. 116 DL 1/1997; art. 95 TREBEP
+    revisio: revisada
+
+  - id: G33-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Drets del personal
+    enunciat: |-
+      Quin dels drets següents és, segons el TREBEP, un dret individual que s'exerceix col·lectivament?
+    opcions:
+      - |-
+        El dret de vaga.
+      - |-
+        El dret a la inamovibilitat en la condició de funcionari de carrera.
+      - |-
+        El dret a la formació contínua, preferentment en horari laboral.
+      - |-
+        El dret a la desconnexió digital.
+    correcta: A
+    explicacio: |-
+      L'art. 15 TREBEP recull els **drets individuals exercits col·lectivament**: llibertat sindical, negociació col·lectiva i participació en la determinació de les condicions de treball, **vaga**, plantejament de conflictes col·lectius i reunió. La inamovibilitat, la formació i la desconnexió digital són drets individuals de l'art. 14.
+    referencia: |-
+      Arts. 14 i 15 TREBEP
+    revisio: revisada
+
+  - id: G33-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Drets individuals: inamovibilitat
+    enunciat: |-
+      Què protegeix el dret a la inamovibilitat del personal funcionari de carrera?
+    opcions:
+      - |-
+        El lloc de treball concret que ocupa amb destinació definitiva.
+      - |-
+        La condició de funcionari de carrera.
+      - |-
+        El nivell retributiu del lloc que ocupa en cada moment.
+      - |-
+        La localitat on presta serveis, que no es pot canviar sense consentiment.
+    correcta: B
+    explicacio: |-
+      La **inamovibilitat** protegeix la **condició de funcionari de carrera**. La destinació concreta es regeix per les normes de provisió i mobilitat, de manera que aquest dret no garanteix la permanència en un lloc determinat ni en una localitat.
+    referencia: |-
+      Art. 14 TREBEP
+    revisio: revisada
+
+  - id: G33-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dret de vaga
+    enunciat: |-
+      Quin límit té l'exercici del dret de vaga del personal públic?
+    opcions:
+      - |-
+        Només el pot exercir el personal laboral, no el funcionari.
+      - |-
+        Requereix l'autorització prèvia de la persona titular del departament.
+      - |-
+        S'ha de garantir el manteniment dels serveis essencials de la comunitat.
+      - |-
+        Només es pot exercir fora de l'horari d'atenció a la ciutadania.
+    correcta: C
+    explicacio: |-
+      El TREBEP reconeix el dret de **vaga** al personal públic, inclòs el personal funcionari. En el seu exercici s'ha de garantir el **manteniment dels serveis essencials de la comunitat**. No requereix cap autorització administrativa prèvia.
+    referencia: |-
+      Art. 15 TREBEP
+    revisio: revisada
+
+  - id: G33-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Avaluació de l'acompliment
+    enunciat: |-
+      Què mesura i valora l'avaluació de l'acompliment, d'acord amb l'article 20 del TREBEP?
+    opcions:
+      - |-
+        Exclusivament l'antiguitat i la formació acreditada de la persona.
+      - |-
+        La idoneïtat de les persones candidates a un lloc de lliure designació.
+      - |-
+        La càrrega de treball de les unitats per dimensionar-ne la plantilla.
+      - |-
+        La conducta professional i el rendiment o l'assoliment de resultats.
+    correcta: D
+    explicacio: |-
+      L'**avaluació de l'acompliment** és el procediment que mesura i valora la **conducta professional** i el **rendiment o l'assoliment de resultats**. Ha de respectar els criteris de transparència, objectivitat, imparcialitat i no-discriminació, i cada administració en determina els efectes sobre la carrera horitzontal, la formació, la provisió i les retribucions complementàries.
+    referencia: |-
+      Art. 20 TREBEP
+    revisio: revisada
+
+  - id: G33-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Representació unitària: mandat
+    enunciat: |-
+      Quina durada té el mandat dels delegats i de les juntes de personal?
+    opcions:
+      - |-
+        Quatre anys, amb possibilitat de reelecció.
+      - |-
+        Tres anys, sense possibilitat de reelecció.
+      - |-
+        Cinc anys, amb una sola reelecció.
+      - |-
+        Dos anys, prorrogables automàticament.
+    correcta: A
+    explicacio: |-
+      El mandat dels representants unitaris dura **quatre anys** i és possible la **reelecció**. Si no s'han promogut noves eleccions, el mandat es prorroga, però els representants amb mandat prorrogat no computen per determinar la capacitat representativa dels sindicats.
+    referencia: |-
+      Art. 42 TREBEP
+    revisio: revisada
+
+  - id: G33-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Representació unitària del personal laboral
+    enunciat: |-
+      Quins són els òrgans de representació unitària del personal laboral?
+    opcions:
+      - |-
+        Les juntes de personal i les seccions sindicals.
+      - |-
+        Els delegats de personal i els comitès d'empresa.
+      - |-
+        Els delegats sindicals i les meses sectorials.
+      - |-
+        Les juntes de personal i els delegats de personal.
+    correcta: B
+    explicacio: |-
+      En el **personal laboral**, els òrgans unitaris són els **delegats de personal** i els **comitès d'empresa**, regulats per l'Estatut dels treballadors; com a regla general, es constitueix un comitè en centres de 50 persones treballadores o més. Les **juntes de personal** són òrgans unitaris del personal funcionari, i les seccions i els delegats sindicals formen part de la representació sindical.
+    referencia: |-
+      Art. 39 TREBEP; Estatut dels treballadors
+    revisio: revisada
+
+  - id: G33-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Sancions disciplinàries
+    enunciat: |-
+      A quines faltes es reserva la sanció de separació del servei del personal funcionari?
+    opcions:
+      - |-
+        A les faltes greus i molt greus.
+      - |-
+        A les faltes molt greus i a les greus reiterades.
+      - |-
+        A les faltes molt greus.
+      - |-
+        A qualsevol falta, si hi ha reincidència.
+    correcta: C
+    explicacio: |-
+      La **separació del servei** del personal funcionari i l'**acomiadament disciplinari** del personal laboral es reserven a les **faltes molt greus** (art. 96 TREBEP). En el personal funcionari interí, la separació comporta la revocació del nomenament. Per a les altres faltes hi ha sancions com la suspensió ferma, el trasllat forçós, el demèrit o l'advertiment.
+    referencia: |-
+      Art. 96 TREBEP
+    revisio: revisada
+
+  - id: G33-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Procediment disciplinari
+    enunciat: |-
+      Quina garantia d'organització té el procediment disciplinari ordinari del personal funcionari?
+    opcions:
+      - |-
+        La persona instructora és sempre la persona superior jeràrquica de l'expedientat.
+      - |-
+        La resolució correspon a la mateixa persona que ha instruït l'expedient.
+      - |-
+        L'expedient s'inicia sempre a instància de la persona perjudicada.
+      - |-
+        La instrucció i la resolució corresponen a òrgans diferents.
+    correcta: D
+    explicacio: |-
+      En el procediment disciplinari, la **instrucció i la resolució corresponen a òrgans diferents**. L'expedient s'inicia **d'ofici** per l'òrgan competent, que pot practicar una informació reservada prèvia, i en el procediment ordinari es designa una persona instructora i, quan correspon, una de secretària.
+    referencia: |-
+      Art. 98 TREBEP; Decret 243/1995
+    revisio: revisada
+
+  - id: G33-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Responsabilitat disciplinària
+    enunciat: |-
+      Qui pot incórrer en responsabilitat disciplinària, a més de la persona que comet la falta, d'acord amb l'article 93 del TREBEP?
+    opcions:
+      - |-
+        Qui la indueix i qui encobreix una falta greu o molt greu de la qual deriva un dany greu.
+      - |-
+        Qui la presencia sense denunciar-la, sigui quina sigui la gravetat de la falta.
+      - |-
+        La persona superior jeràrquica, en tot cas, per manca de vigilància.
+      - |-
+        Només qui la comet, perquè la responsabilitat disciplinària és estrictament personal.
+    correcta: A
+    explicacio: |-
+      Segons l'art. 93 TREBEP, respon qui comet la falta i també qui **indueix** una altra persona a cometre-la. També responen els qui **encobreixen** una falta **greu o molt greu** consumada si se'n deriva un **dany greu** per a l'Administració o la ciutadania. No hi ha una responsabilitat automàtica de la persona superior ni de qui simplement presencia els fets.
+    referencia: |-
+      Art. 93 TREBEP
+    revisio: revisada
+
+  - id: G33-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Concurrència amb la via penal
+    enunciat: |-
+      Durant la instrucció d'un expedient disciplinari apareixen indicis fonamentats de criminalitat. Què s'ha de fer?
+    opcions:
+      - |-
+        Continuar l'expedient i, en acabar-lo, trametre la resolució al jutjat.
+      - |-
+        Suspendre la tramitació i comunicar els fets al Ministeri Fiscal.
+      - |-
+        Arxivar definitivament l'expedient perquè la via penal té preferència.
+      - |-
+        Imposar la sanció disciplinària i comunicar-ho després a la policia.
+    correcta: B
+    explicacio: |-
+      Si durant la instrucció apareixen **indicis fonamentats de criminalitat**, **se suspèn la tramitació** i es **comuniquen els fets al Ministeri Fiscal**. Els fets declarats provats en resolucions judicials fermes vinculen l'Administració (art. 94.3 TREBEP), que pot reprendre el procediment disciplinari respectant aquesta vinculació.
+    referencia: |-
+      Art. 94.3 TREBEP
+    revisio: revisada
+
+  - id: G33-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Faltes greus i lleus a la Generalitat
+    enunciat: |-
+      Un funcionari de la Generalitat té una tercera absència injustificada en tres mesos, i les dues anteriors ja s'han sancionat com a faltes lleus. Com es qualifica, d'acord amb el Decret legislatiu 1/1997?
+    opcions:
+      - |-
+        Com a falta lleu, perquè cada absència és d'un sol dia.
+      - |-
+        Com a falta molt greu, per abandonament del servei.
+      - |-
+        Com a falta greu.
+      - |-
+        Com a falta lleu agreujada per reincidència.
+    correcta: C
+    explicacio: |-
+      Una absència injustificada d'un dia pot constituir falta lleu (art. 117 DL 1/1997). Però la **tercera absència injustificada en tres mesos** és **falta greu** si les dues anteriors ja s'han sancionat com a lleus (art. 116.p). L'abandonament del servei és un supòsit diferent, tipificat com a molt greu.
+    referencia: |-
+      Arts. 116.p i 117 DL 1/1997
+    revisio: revisada
+
+  - id: G33-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Prescripció de faltes i sancions
+    enunciat: |-
+      Quins són els terminis de prescripció de les faltes greus i de les sancions imposades per faltes greus, d'acord amb l'article 97 del TREBEP?
+    opcions:
+      - |-
+        Un any la falta i dos anys la sanció.
+      - |-
+        Tres anys la falta i tres anys la sanció.
+      - |-
+        Dos anys la falta i un any la sanció.
+      - |-
+        Dos anys la falta i dos anys la sanció.
+    correcta: D
+    explicacio: |-
+      L'art. 97 TREBEP estableix que les faltes **greus** prescriuen als **dos anys** i les sancions per faltes greus, també als **dos anys**. Les faltes molt greus i les seves sancions prescriuen als tres anys. Els terminis bàsics de l'art. 97 s'apliquen encara que el Decret legislatiu 1/1997 en prevegi d'altres.
+    referencia: |-
+      Art. 97 TREBEP
+    revisio: revisada
+
+  - id: G33-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Prescripció: còmput
+    enunciat: |-
+      Quan comença a comptar el termini de prescripció d'una falta disciplinària continuada?
+    opcions:
+      - |-
+        Quan cessa la comissió de la falta.
+      - |-
+        Quan es comet el primer dels fets que la integren.
+      - |-
+        Quan l'Administració té coneixement dels fets.
+      - |-
+        Quan s'incoa l'expedient disciplinari.
+    correcta: A
+    explicacio: |-
+      El termini de prescripció de la falta comença quan es comet o, si és **continuada**, **quan en cessa la comissió**. El de la sanció comença amb la fermesa de la resolució sancionadora. La prescripció és diferent de la **caducitat**, que afecta l'expedient que supera el termini màxim de tramitació.
+    referencia: |-
+      Art. 97 TREBEP
+    revisio: revisada
+
+  - id: G33-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Pactes i acords
+    enunciat: |-
+      Quina diferència hi ha entre els pactes i els acords de la negociació col·lectiva del personal funcionari, d'acord amb l'article 38 del TREBEP?
+    opcions:
+      - |-
+        Els pactes requereixen aprovació del Govern; els acords s'apliquen directament.
+      - |-
+        Els pactes s'apliquen directament; els acords requereixen aprovació expressa i formal.
+      - |-
+        Els pactes només afecten el personal laboral; els acords, el personal funcionari.
+      - |-
+        Els pactes tenen rang de llei; els acords tenen rang reglamentari.
+    correcta: B
+    explicacio: |-
+      Els **pactes** versen sobre matèries de competència de l'òrgan administratiu que els subscriu i **s'apliquen directament** al seu àmbit. Els **acords** versen sobre matèries de competència dels òrgans de govern i **requereixen l'aprovació expressa i formal** d'aquests òrgans.
+    referencia: |-
+      Art. 38 TREBEP
+    revisio: revisada
+
+  - id: G33-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Conflictes col·lectius
+    enunciat: |-
+      En els sistemes de solució extrajudicial de conflictes col·lectius de l'article 45 del TREBEP, quina diferència hi ha entre la mediació i l'arbitratge?
+    opcions:
+      - |-
+        La mediació és voluntària i vinculant; l'arbitratge és obligatori si el demana una part.
+      - |-
+        Totes dues són obligatòries si una part les demana, i les propostes sempre s'han d'acceptar.
+      - |-
+        La mediació s'imposa si una part la demana, però la proposta es pot rebutjar; l'arbitratge obliga.
+      - |-
+        La mediació la dirigeix un òrgan judicial i l'arbitratge, la mesa general de negociació.
+    correcta: C
+    explicacio: |-
+      La **mediació** és obligatòria si la demana una de les parts, però les parts poden **acceptar o rebutjar** les propostes del mediador. En l'**arbitratge**, les parts acorden voluntàriament encomanar la resolució a un tercer i es comprometen a **acceptar-la**.
+    referencia: |-
+      Art. 45 TREBEP
+    revisio: revisada
+
+  - id: G33-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dret de reunió
+    enunciat: |-
+      D'acord amb l'article 46 del TREBEP, quin percentatge del col·lectiu convocat ha de representar el personal que vol convocar per si mateix una reunió?
+    opcions:
+      - |-
+        Almenys el 10 %.
+      - |-
+        Almenys el 25 %.
+      - |-
+        Almenys el 33 %.
+      - |-
+        Almenys el 40 %.
+    correcta: D
+    explicacio: |-
+      Poden convocar reunions les organitzacions sindicals, els delegats sindicals, els delegats i les juntes de personal, els comitès d'empresa i el personal de l'àmbit afectat si representa almenys el **40 % del col·lectiu convocat**. Les reunions al centre de treball es fan fora de l'horari laboral, llevat d'acord amb l'òrgan competent en matèria de personal.
+    referencia: |-
+      Art. 46 TREBEP
+    revisio: revisada
+
+  - id: G33-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Negociació col·lectiva: legitimació
+    enunciat: |-
+      A més dels sindicats més representatius, quins sindicats estan legitimats per negociar en una mesa, d'acord amb l'article 33.1 del TREBEP?
+    opcions:
+      - |-
+        Els que han obtingut el 10 % dels representants en les eleccions de l'àmbit de la mesa.
+      - |-
+        Els que tenen almenys un 5 % d'afiliació entre el personal de l'àmbit de la mesa.
+      - |-
+        Els que han obtingut almenys el 15 % dels vots en les eleccions sindicals estatals.
+      - |-
+        Els que tenen implantació en almenys la meitat de les comunitats autònomes.
+    correcta: A
+    explicacio: |-
+      L'art. 33.1 TREBEP legitima els **sindicats més representatius** en l'àmbit estatal o de comunitat autònoma i els que hagin obtingut almenys el **10 % dels representants** en les eleccions a delegats i juntes de personal de les unitats electorals de l'àmbit de la mesa. El 10 % és un criteri de legitimació de cada sindicat.
+    referencia: |-
+      Art. 33.1 TREBEP
+    revisio: revisada
+
+  - id: G33-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Negociació col·lectiva: constitució de les meses
+    enunciat: |-
+      Quin requisit exigeix l'article 35 del TREBEP perquè una mesa de negociació es constitueixi vàlidament?
+    opcions:
+      - |-
+        Que hi siguin presents tots els sindicats legitimats, sigui quina sigui la seva representativitat.
+      - |-
+        Que els sindicats presents representin la majoria absoluta dels membres dels òrgans unitaris.
+      - |-
+        Que els sindicats presents hagin obtingut el 10 % dels vots en les eleccions sindicals estatals.
+      - |-
+        Que la constitució l'aprovi el Govern per acord previ, a proposta del departament competent.
+    correcta: B
+    explicacio: |-
+      L'art. 35 TREBEP exigeix, a més de la presència de l'Administració, que les organitzacions sindicals presents representin conjuntament, com a mínim, la **majoria absoluta dels membres dels òrgans unitaris** del seu àmbit. Tots els sindicats legitimats tenen dret a participar-hi proporcionalment a la seva representativitat. És un requisit de constitució de la mesa, diferent del criteri de legitimació de cada sindicat.
+    referencia: |-
+      Art. 35 TREBEP
+    revisio: revisada
+
+  - id: G33-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Meses generals i sectorials
+    enunciat: |-
+      Quina mesa preveu l'article 36.3 del TREBEP a cada administració pública?
+    opcions:
+      - |-
+        Una mesa sectorial per a cada departament, amb competència exclusiva sobre retribucions.
+      - |-
+        Una mesa per al personal directiu, que negocia les condicions de treball d'aquest personal.
+      - |-
+        Una mesa general per a les matèries comunes al personal funcionari, estatutari i laboral.
+      - |-
+        Una mesa general única que substitueix la negociació del conveni del personal laboral.
+    correcta: C
+    explicacio: |-
+      L'art. 36.3 TREBEP preveu que a cada administració es constitueixi una **mesa general per a les matèries comunes** al personal **funcionari, estatutari i laboral**. De les meses generals de funcionaris poden dependre meses sectorials per a col·lectius específics, i la negociació específica del personal laboral es continua regint per la legislació laboral.
+    referencia: |-
+      Art. 36.3 TREBEP
+    revisio: revisada
+
+  - id: G33-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sancions: suspensió ferma
+    enunciat: |-
+      Quina durada màxima té la sanció de suspensió ferma de funcions, d'acord amb el TREBEP?
+    opcions:
+      - |-
+        Un any.
+      - |-
+        Tres anys.
+      - |-
+        Sis mesos.
+      - |-
+        Sis anys.
+    correcta: D
+    explicacio: |-
+      La **suspensió ferma** de funcions o de feina i sou té una durada màxima de **sis anys** (art. 96 TREBEP). La sanció es gradua segons la intencionalitat, la negligència, el dany a l'interès públic, la reiteració o reincidència i el grau de participació.
+    referencia: |-
+      Art. 96 TREBEP
+    revisio: revisada
+
+  - id: G33-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Acords en matèries reservades a la llei
+    enunciat: |-
+      Un acord de la negociació col·lectiva ratificat pel Govern versa sobre una matèria reservada a la llei. Quina eficàcia té?
+    opcions:
+      - |-
+        No té eficàcia directa: cal tramitar la iniciativa legislativa corresponent.
+      - |-
+        Té eficàcia directa des de la ratificació, perquè l'acord equival a una llei.
+      - |-
+        És nul de ple dret, perquè les matèries reservades a la llei no es poden negociar.
+      - |-
+        Té eficàcia directa durant un any, mentre el Parlament no s'hi oposi.
+    correcta: A
+    explicacio: |-
+      Si la matèria està **reservada a la llei**, l'acord ratificat **no té eficàcia directa**: l'òrgan de govern ha de tramitar la **iniciativa legislativa** corresponent en els termes de l'art. 38 TREBEP. Això no impedeix negociar la matèria, però l'eficàcia depèn de l'aprovació de la norma amb rang de llei.
+    referencia: |-
+      Art. 38 TREBEP
+    revisio: revisada
+
+  - id: G33-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Procediment disciplinari: durada
+    enunciat: |-
+      Quina durada màxima té l'expedient disciplinari ordinari del personal funcionari de la Generalitat, d'acord amb l'article 118 del Decret legislatiu 1/1997?
+    opcions:
+      - |-
+        Sis mesos des de la incoació, sense possibilitat de cap pròrroga.
+      - |-
+        Vuit mesos, llevat de pròrroga justificada o de conducta dilatòria de l'expedientat.
+      - |-
+        Dotze mesos, prorrogables sis mesos més per acord de la persona instructora.
+      - |-
+        Tres mesos, el mateix termini que s'aplica al procediment sumari per faltes lleus.
+    correcta: B
+    explicacio: |-
+      L'art. 118 DL 1/1997 fixa en **vuit mesos** la durada màxima de l'expedient disciplinari ordinari, llevat de **pròrroga expressa justificada** o de **conducta dilatòria** de la persona expedientada.
+    referencia: |-
+      Art. 118 DL 1/1997
+    revisio: revisada
+
+  - id: G33-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Competència sancionadora
+    enunciat: |-
+      Com a regla general, a la Generalitat, quin òrgan sanciona les faltes molt greus del personal funcionari?
+    opcions:
+      - |-
+        La secretaria general del departament.
+      - |-
+        La direcció general de la qual depèn la persona.
+      - |-
+        La persona titular del departament.
+      - |-
+        La Comissió Tècnica de la Funció Pública.
+    correcta: C
+    explicacio: |-
+      Com a regla general, les faltes **lleus** les sancionen les secretaries generals, les direccions generals o els òrgans assimilats; les **greus**, la **secretaria general**; i les **molt greus**, la **persona titular del departament**. La Comissió Tècnica de la Funció Pública no imposa sancions.
+    referencia: |-
+      DL 1/1997; Decret 243/1995
+    revisio: revisada
+
+  - id: G33-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Separació del servei: tràmit
+    enunciat: |-
+      Quin tràmit específic requereix la imposició de la sanció de separació del servei a un funcionari de la Generalitat?
+    opcions:
+      - |-
+        L'autorització prèvia del Parlament de Catalunya.
+      - |-
+        El dictamen preceptiu de la Comissió Jurídica Assessora.
+      - |-
+        La conformitat de la junta de personal de la unitat.
+      - |-
+        L'informe previ de la Comissió Tècnica de la Funció Pública.
+    correcta: D
+    explicacio: |-
+      La **separació del servei** requereix l'**informe previ de la Comissió Tècnica de la Funció Pública**. Les juntes i els delegats de personal són informats de les sancions per faltes molt greus, però no cal la seva conformitat, i el dictamen de la Comissió Jurídica Assessora no és un tràmit del procediment disciplinari.
+    referencia: |-
+      DL 1/1997; Decret 243/1995
+    revisio: revisada
+
+  - id: G33-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Incompatibilitats: activitats privades
+    enunciat: |-
+      Es pot reconèixer la compatibilitat per a una activitat privada a una persona que ocupa un lloc amb complement específic pel factor d'incompatibilitat?
+    opcions:
+      - |-
+        No, d'acord amb l'art. 14 de la Llei 21/1987, llevat d'excepcions legals específiques.
+      - |-
+        Sí, sempre que l'activitat es faci fora de l'horari i no superi el 50 % de la jornada.
+      - |-
+        Sí, si la persona té una antiguitat mínima de cinc anys en el lloc que ocupa.
+      - |-
+        Només si ho autoritza el Govern per raons d'especial interès per al servei.
+    correcta: A
+    explicacio: |-
+      L'art. 14 de la Llei 21/1987 impedeix reconèixer la compatibilitat per a activitats privades als llocs que comporten un **complement específic pel factor d'incompatibilitat** o un concepte equiparable, **sens perjudici de les excepcions legals específiques**. Quan l'autorització és possible, ha de ser expressa i prèvia.
+    referencia: |-
+      Art. 14 Llei 21/1987
+    revisio: revisada
+
+  - id: G33-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Incompatibilitats: prohibicions
+    enunciat: |-
+      Segons l'article 11 de la Llei 21/1987, en quins assumptes no pot intervenir privadament el personal públic?
+    opcions:
+      - |-
+        En els que gestiona la seva unitat durant l'exercici en curs, encara que no hi hagi intervingut.
+      - |-
+        En els que intervé, ha intervingut en els dos anys anteriors o ha d'intervenir per raó del lloc.
+      - |-
+        En els que ha intervingut en els cinc anys anteriors, encara que hagi canviat de lloc.
+      - |-
+        Només en els que tramita en aquell moment i dins de l'horari de treball.
+    correcta: B
+    explicacio: |-
+      L'art. 11 de la Llei 21/1987 prohibeix intervenir privadament en assumptes en què la persona **intervé**, **ha intervingut en els dos anys anteriors** o **ha d'intervenir per raó del lloc**, i prestar serveis privats a persones a qui s'ha d'atendre en exercici del càrrec. La prohibició s'aplica també si l'activitat privada es fa fora de la jornada pública.
+    referencia: |-
+      Art. 11 Llei 21/1987
+    revisio: revisada
+
+  - id: G33-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Incompatibilitats: participació en empreses
+    enunciat: |-
+      Quina participació en el capital d'una empresa contractista o concessionària del sector públic de les previstes a l'article 11.d de la Llei 21/1987 queda prohibida al personal públic?
+    opcions:
+      - |-
+        Qualsevol participació, per petita que sigui.
+      - |-
+        Una participació superior al 5 %.
+      - |-
+        Una participació superior al 10 %.
+      - |-
+        Una participació superior al 25 %.
+    correcta: C
+    explicacio: |-
+      L'art. 11.d de la Llei 21/1987 prohibeix exercir càrrecs en determinades empreses, com algunes contractistes i concessionàries del sector públic, i tenir-hi una participació **superior al 10 %** del capital.
+    referencia: |-
+      Art. 11.d Llei 21/1987
+    revisio: revisada
+
+  - id: G33-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Incompatibilitats: jornada
+    enunciat: |-
+      En els supòsits de l'article 12 de la Llei 21/1987, quin límit ha de respectar la suma de les jornades de l'activitat pública principal i de l'activitat privada?
+    opcions:
+      - |-
+        No pot superar la jornada ordinària de l'Administració.
+      - |-
+        No pot superar la jornada ordinària incrementada en un 25 %.
+      - |-
+        No pot superar les quaranta hores setmanals en cap cas.
+      - |-
+        No pot superar la jornada ordinària incrementada en un 50 %.
+    correcta: D
+    explicacio: |-
+      En els supòsits de l'art. 12, la suma de les jornades de l'activitat pública principal i de la privada no pot superar la **jornada ordinària de l'Administració incrementada en un 50 %**. Si ja hi ha autoritzada una segona activitat pública, les dues jornades públiques plegades no poden superar la jornada màxima de l'Administració per poder reconèixer també una activitat privada.
+    referencia: |-
+      Art. 12 Llei 21/1987
+    revisio: revisada
+
+  - id: G33-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Avaluació: cessament en llocs de concurs
+    enunciat: |-
+      D'acord amb l'article 20 del TREBEP, quins requisits ha de complir el cessament d'una persona en un lloc obtingut per concurs per motiu de l'avaluació de l'acompliment?
+    opcions:
+      - |-
+        Un sistema objectiu d'avaluació aprovat prèviament, audiència a la persona i resolució motivada.
+      - |-
+        L'informe favorable de la junta de personal i l'acord exprés del Govern.
+      - |-
+        Dues avaluacions negatives consecutives i l'obertura d'un expedient disciplinari.
+      - |-
+        La conformitat de la persona afectada i la previsió expressa a la convocatòria del concurs.
+    correcta: A
+    explicacio: |-
+      La continuïtat en un lloc obtingut per **concurs** queda vinculada al sistema d'avaluació. Un eventual **cessament** per aquest motiu requereix un **sistema objectiu d'avaluació aprovat prèviament**, **audiència** a la persona interessada i **resolució motivada** (arts. 20.4 i 20.5 TREBEP). No és una sanció disciplinària.
+    referencia: |-
+      Art. 20 TREBEP
+    revisio: revisada
+
+  - id: G33-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Acomiadament disciplinari del personal laboral fix
+    enunciat: |-
+      Quin dret té el personal laboral fix si es declara improcedent l'acomiadament disciplinari acordat després d'incoar un expedient per falta molt greu, d'acord amb l'article 96.2 del TREBEP?
+    opcions:
+      - |-
+        A una indemnització de trenta-tres dies per any, sense opció de readmissió.
+      - |-
+        A la readmissió.
+      - |-
+        A optar entre la readmissió i una indemnització, a elecció de l'Administració.
+      - |-
+        A ser traslladat a un altre centre de treball amb la mateixa categoria.
+    correcta: B
+    explicacio: |-
+      L'art. 96.2 TREBEP reconeix al **personal laboral fix** el dret a la **readmissió** si es declara improcedent l'acomiadament disciplinari acordat amb motiu de la incoació d'un expedient per falta molt greu. És una especialitat respecte del règim laboral comú, en què l'empresa pot optar entre la readmissió i la indemnització.
+    referencia: |-
+      Art. 96.2 TREBEP
+    revisio: revisada

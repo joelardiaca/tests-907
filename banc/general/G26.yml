@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       En el procediment urgent, primer s'aixeca l'acta prèvia, es constitueix el dipòsit previ i, si escau, s'abona o es consigna la indemnització pels perjudicis de l'ocupació ràpida. Després s'ocupa el bé i es tramita la determinació definitiva del preu just i el seu pagament (art. 52 de la Llei d'expropiació forçosa).
     revisio: pendent
+
+  - id: G26-011
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Afectació, desafectació i mutació demanial
+    origen: |-
+      test2024: tema 26, pregunta 1
+    enunciat: |-
+      Un edifici de la Generalitat deixa d'allotjar les dependències d'un departament i passa a acollir un altre servei públic, sense perdre la condició demanial. Quina figura és?
+    opcions:
+      - |-
+        Una mutació demanial.
+      - |-
+        Una desafectació expressa.
+      - |-
+        Una afectació implícita.
+      - |-
+        Una reversió del bé.
+    correcta: A
+    explicacio: |-
+      La **mutació demanial** canvia la destinació del bé dins del domini públic: l'edifici passa a un altre servei públic i conserva la condició demanial. La desafectació posaria fi a la vinculació i el bé passaria al patrimoni privat; l'afectació el vincularia per primer cop a una finalitat pública; la reversió és un dret de la persona expropiada.
+    referencia: |-
+      Decret legislatiu 1/2002: afectació i mutació
+    revisio: revisada
+
+  - id: G26-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Inventari general i Registre de la Propietat
+    origen: |-
+      test2024: tema 26, pregunta 2
+    enunciat: |-
+      Quina afirmació és correcta sobre l'inventari general de béns i drets de la Generalitat?
+    opcions:
+      - |-
+        Només inclou els béns patrimonials, perquè els demanials ja consten al Registre.
+      - |-
+        Dona publicitat jurídica a la titularitat i a les càrregues dels immobles.
+      - |-
+        Inclou béns demanials i patrimonials, i també drets d'ús sobre immobles aliens.
+      - |-
+        Només hi consten els immobles inscrits prèviament al Registre de la Propietat.
+    correcta: C
+    explicacio: |-
+      L'**inventari general** és l'instrument administratiu d'identificació i gestió dels béns i drets de la Generalitat: inclou béns **demanials i patrimonials** i també **drets d'ús sobre immobles aliens**, com els arrendaments. La publicitat jurídica de la titularitat i les càrregues correspon al Registre de la Propietat, on la inscripció dels arrendaments és potestativa per a l'Administració.
+    referencia: |-
+      Decret legislatiu 1/2002; art. 36 Llei 33/2003
+    revisio: revisada
+
+  - id: G26-013
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Caràcter bàsic de la Llei 33/2003
+    origen: |-
+      test2024: tema 26, pregunta 3
+    enunciat: |-
+      Quin dels àmbits següents de la Llei 33/2003, del patrimoni de les administracions públiques, no té caràcter de legislació bàsica aplicable al patrimoni de la Generalitat?
+    opcions:
+      - |-
+        La recuperació d'ofici de la possessió (art. 55).
+      - |-
+        El règim d'infraccions i sancions del títol IX.
+      - |-
+        La presumpció de publicitat possessòria (art. 61).
+      - |-
+        La inscripció registral dels béns (art. 36.1).
+    correcta: B
+    explicacio: |-
+      La disposició final segona de la Llei 33/2003 identifica els preceptes bàsics. Hi figuren, entre d'altres, l'**art. 36.1** (inscripció registral), la **recuperació d'ofici** de l'art. 55 i la **publicitat possessòria** de l'art. 61. El **règim sancionador** del títol IX no té caràcter bàsic.
+    referencia: |-
+      DF 2a Llei 33/2003
+    revisio: revisada
+
+  - id: G26-014
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Ús privatiu: permís d'ocupació temporal i concessió demanial
+    origen: |-
+      test2024: tema 26, pregunta 4
+    enunciat: |-
+      En el règim general de la Generalitat, quin termini màxim tenen el permís d'ocupació temporal i la concessió demanial, respectivament?
+    opcions:
+      - |-
+        Quatre anys improrrogables i noranta-nou anys en total.
+      - |-
+        Un any prorrogable i cinquanta anys, amb pròrrogues.
+      - |-
+        Tres anys improrrogables i noranta-nou anys, amb pròrrogues.
+      - |-
+        Tres anys prorrogables i setanta-cinc anys en total.
+    correcta: D
+    explicacio: |-
+      El **permís d'ocupació temporal** (art. 28 del Decret legislatiu 1/2002) es pot atorgar per un màxim de **tres anys**, prorrogable per causa justificada, i l'Administració el pot revocar lliurement. La **concessió demanial** té un termini màxim de **75 anys**, pròrrogues incloses, llevat que la normativa especial en fixi un d'inferior.
+    referencia: |-
+      Arts. 28 i 29 Decret legislatiu 1/2002
+    revisio: revisada
+
+  - id: G26-015
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Competències en expropiació forçosa
+    origen: |-
+      test2024: tema 26, pregunta 5
+    enunciat: |-
+      Quina de les facultats següents no correspon a la Generalitat en matèria d'expropiació forçosa?
+    opcions:
+      - |-
+        Aprovar la legislació general sobre expropiació forçosa.
+      - |-
+        Determinar els supòsits i les causes d'exercici de la potestat.
+      - |-
+        Establir criteris de valoració d'acord amb la llei estatal.
+      - |-
+        Crear un òrgan propi per determinar el preu just.
+    correcta: A
+    explicacio: |-
+      La **legislació** sobre expropiació forçosa és competència exclusiva de l'Estat (art. 149.1.18 CE). L'art. 159.4 EAC atribueix a la Generalitat la competència executiva per determinar els supòsits, les causes i les condicions d'exercici de la potestat per les administracions catalanes, establir criteris de valoració d'acord amb la legislació estatal i crear un òrgan propi de determinació del preu just (el Jurat d'Expropiació de Catalunya).
+    referencia: |-
+      Art. 149.1.18 CE; art. 159.4 EAC
+    revisio: revisada
+
+  - id: G26-016
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Subjectes de l'expropiació: Administració expropiant
+    origen: |-
+      test2024: tema 26, pregunta 6
+    enunciat: |-
+      Quina és la posició de l'Administració expropiant en el procediment expropiatori?
+    opcions:
+      - |-
+        Assumeix sempre el pagament del preu just, encara que hi hagi beneficiari.
+      - |-
+        Exerceix la potestat i adopta els actes imperatius del procediment.
+      - |-
+        És sempre la Generalitat en les expropiacions que es fan a Catalunya.
+      - |-
+        La pot ocupar qualsevol concessionari habilitat legalment per la llei.
+    correcta: B
+    explicacio: |-
+      L'**Administració expropiant** és l'Administració territorial competent (Estat, Generalitat o ens local, segons la competència i la finalitat) que **exerceix la potestat** i adopta els actes imperatius. Quan hi ha un beneficiari diferent, és aquest qui assumeix les obligacions lligades al procediment, inclòs el pagament del preu just. Els concessionaris poden ser beneficiaris, no expropiants.
+    referencia: |-
+      LEF: subjectes de l'expropiació
+    revisio: revisada
+
+  - id: G26-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Subjectes de l'expropiació: beneficiari per interès social
+    origen: |-
+      test2024: tema 26, pregunta 7
+    enunciat: |-
+      En una expropiació per causa d'interès social, qui pot tenir la condició de beneficiari?
+    opcions:
+      - |-
+        Només una administració pública territorial.
+      - |-
+        Només un concessionari d'un servei públic.
+      - |-
+        Una persona que compleixi la llei especial.
+      - |-
+        Només la mateixa Administració expropiant.
+    correcta: C
+    explicacio: |-
+      Per causa d'**utilitat pública** poden ser beneficiàries les entitats i els concessionaris habilitats legalment. Per causa d'**interès social**, en canvi, ho pot ser qualsevol persona física o jurídica que compleixi els requisits de la llei especial. El beneficiari és el subjecte en favor del qual s'expropia.
+    referencia: |-
+      LEF i Reglament de 1957: beneficiari
+    revisio: revisada
+
+  - id: G26-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Necessitat d'ocupació: informació pública
+    origen: |-
+      test2024: tema 26, pregunta 8
+    enunciat: |-
+      Com a regla general, durant quin termini se sotmet a informació pública la relació concreta i individualitzada dels béns i drets que cal ocupar?
+    opcions:
+      - |-
+        Vint dies.
+      - |-
+        Deu dies.
+      - |-
+        Un mes.
+      - |-
+        Quinze dies.
+    correcta: D
+    explicacio: |-
+      La relació concreta i individualitzada dels béns i drets indispensables se sotmet, com a regla general, a **informació pública durant quinze dies**, perquè les persones afectades puguin corregir errors i al·legar sobre la necessitat d'ocupar-los. Després, l'acord de necessitat d'ocupació inicia l'expedient expropiatori. Els vint i els deu dies corresponen a les fulles d'apreuament.
+    referencia: |-
+      LEF: necessitat d'ocupació
+    revisio: revisada
+
+  - id: G26-019
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Jurat d'Expropiació de Catalunya: termini
+    origen: |-
+      test2024: tema 26, pregunta 9
+    enunciat: |-
+      En quin termini ha d'adoptar l'acord sobre el preu just la secció del Jurat d'Expropiació de Catalunya?
+    opcions:
+      - |-
+        Tres mesos des de l'entrada de l'expedient, prorrogable fins a sis.
+      - |-
+        Un mes des de l'entrada del full d'apreuament, sense pròrroga possible.
+      - |-
+        Sis mesos des de l'inici de l'expedient, prorrogable fins a un any.
+      - |-
+        Vint dies des de la remissió, amb pròrroga de deu dies més com a màxim.
+    correcta: A
+    explicacio: |-
+      La secció ha d'adoptar l'acord en **tres mesos** des de l'endemà del registre d'entrada de l'expedient, prorrogable excepcionalment fins a un màxim de **sis mesos**. Si venç sense acord, es pot entendre acceptat el preu fixat per l'Administració expropiant als efectes d'obrir la via de recurs. Els acords del Jurat exhaureixen la via administrativa.
+    referencia: |-
+      Llei 9/2005, del Jurat d'Expropiació de Catalunya
+    revisio: revisada
+
+  - id: G26-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Pagament del preu just i retaxació
+    origen: |-
+      test2024: tema 26, pregunta 10
+    enunciat: |-
+      Han passat quatre anys des de la determinació del preu just i l'Administració no l'ha pagat ni consignat. Què preveu l'article 58 de la Llei d'expropiació forçosa?
+    opcions:
+      - |-
+        La caducitat de l'expedient i la devolució del bé.
+      - |-
+        Una nova valoració del bé, és a dir, la retaxació.
+      - |-
+        L'aplicació automàtica d'un recàrrec del 5%.
+      - |-
+        El naixement del dret de reversió a favor seu.
+    correcta: B
+    explicacio: |-
+      El preu just s'ha de pagar dins de **sis mesos**. Si transcorren **quatre anys** sense pagar ni consignar, l'art. 58 LEF preveu una nova valoració: la **retaxació**. Un cop pagat o consignat, ja no és procedent. El 5% és el premi d'afecció, i la reversió depèn de la inexecució de l'obra, de sobrants o de la desafectació.
+    referencia: |-
+      Art. 58 LEF
+    revisio: revisada
+
+  - id: G26-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Béns de domini públic
+    enunciat: |-
+      Quins béns de titularitat pública tenen la condició de béns de domini públic o demanials?
+    opcions:
+      - |-
+        Els afectats a un ús general o a un servei públic, i els que una llei declara demanials.
+      - |-
+        Tots els béns immobles de les administracions, sigui quina sigui la seva destinació.
+      - |-
+        Els que figuren a l'inventari general i estan inscrits al Registre de la Propietat.
+      - |-
+        Els que l'Administració ha adquirit per expropiació forçosa o per atribució legal.
+    correcta: A
+    explicacio: |-
+      Són **demanials** els béns de titularitat pública afectats a un **ús general** (p. ex., una carretera oberta a la circulació) o a un **servei públic** (p. ex., l'immoble on hi ha les dependències d'un departament), i els que una llei declara expressament de domini públic. Els béns sense afectació són **patrimonials**, encara que siguin immobles o figurin a l'inventari, que inclou béns de totes dues classes.
+    referencia: |-
+      Llei 33/2003 i Decret legislatiu 1/2002
+    revisio: revisada
+
+  - id: G26-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Protecció del domini públic
+    enunciat: |-
+      Quines característiques tenen els béns de domini públic mentre mantenen l'afectació?
+    opcions:
+      - |-
+        Són alienables, però no es poden embargar ni hipotecar sense autorització del Govern.
+      - |-
+        Són inalienables, imprescriptibles i inembargables.
+      - |-
+        Són imprescriptibles, però es poden vendre si el preu és el de mercat.
+      - |-
+        Són inembargables, però es poden adquirir per usucapió al cap de trenta anys.
+    correcta: B
+    explicacio: |-
+      Els béns de domini públic són **inalienables** (no es poden vendre ni transmetre), **imprescriptibles** (no es poden adquirir per usucapió) i **inembargables** (no poden ser objecte d'embargament), d'acord amb l'art. 132 CE. Aquestes garanties es mantenen mentre dura l'afectació demanial.
+    referencia: |-
+      Art. 132 Constitució espanyola
+    revisio: revisada
+
+  - id: G26-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Afectació i desafectació
+    enunciat: |-
+      Quin efecte té la desafectació d'un bé de domini públic?
+    opcions:
+      - |-
+        Canvia la destinació del bé a un altre servei públic sense que perdi la condició demanial.
+      - |-
+        Transmet la propietat del bé a una altra administració pública per a un ús general.
+      - |-
+        Posa fi a la vinculació demanial i incorpora el bé al patrimoni privat de l'Administració.
+      - |-
+        Extingeix les concessions demanials vigents i obliga a indemnitzar els concessionaris.
+    correcta: C
+    explicacio: |-
+      La **desafectació** posa fi a la vinculació del bé a l'ús general o al servei públic i l'incorpora al **patrimoni privat** (béns patrimonials) de l'Administració. S'ha d'acordar en la forma que estableixi la normativa patrimonial. El canvi de destinació dins del domini públic és la **mutació demanial**.
+    referencia: |-
+      Decret legislatiu 1/2002
+    revisio: revisada
+
+  - id: G26-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Règims d'ús del domini públic
+    enunciat: |-
+      Quin tipus d'ús del domini públic fa una persona que circula per una carretera en les condicions generals de circulació?
+    opcions:
+      - |-
+        Un ús privatiu sense obres permanents.
+      - |-
+        Un ús comú especial, subjecte a llicència.
+      - |-
+        Un ús privatiu, subjecte a concessió.
+      - |-
+        Un ús comú general, lliure.
+    correcta: D
+    explicacio: |-
+      L'**ús comú general** és el que es fa en igualtat de condicions i de manera compatible amb el de la resta; és lliure, dins els límits de conservació, destinació del bé i ordre públic. L'ús **comú especial** (amb circumstàncies singulars d'intensitat, perill o similars) requereix llicència, i l'ús **privatiu** limita o exclou l'ús d'altres persones.
+    referencia: |-
+      Decret legislatiu 1/2002
+    revisio: revisada
+
+  - id: G26-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concessió demanial
+    enunciat: |-
+      Quin títol habilita un ús privatiu del domini públic que comporta obres permanents, com la construcció d'un quiosc fix?
+    opcions:
+      - |-
+        La concessió demanial.
+      - |-
+        El permís d'ocupació temporal.
+      - |-
+        La llicència d'ús comú especial.
+      - |-
+        La concessió de serveis.
+    correcta: A
+    explicacio: |-
+      L'ús **privatiu amb obres permanents** requereix una **concessió demanial**, atorgada per termini determinat i formalitzada en document administratiu. L'ús privatiu **sense obres permanents** (p. ex., un quiosc desmuntable) es pot habilitar amb un **permís d'ocupació temporal**, i la llicència és el títol de l'ús comú especial.
+    referencia: |-
+      Arts. 28 i 29 Decret legislatiu 1/2002
+    revisio: revisada
+
+  - id: G26-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Béns patrimonials
+    enunciat: |-
+      Quin d'aquests béns de la Generalitat és un bé patrimonial?
+    opcions:
+      - |-
+        Una carretera de titularitat autonòmica oberta a la circulació.
+      - |-
+        Un immoble seu que no té cap afectació pública.
+      - |-
+        L'edifici on hi ha les dependències d'un departament.
+      - |-
+        Un hospital públic on es presta el servei sanitari.
+    correcta: B
+    explicacio: |-
+      Són **patrimonials** els béns i drets de titularitat pública que **no tenen caràcter demanial**, com un immoble sense afectació pública, els drets d'arrendament, els drets de propietat intel·lectual o industrial i les participacions en societats mercantils. La carretera oberta a la circulació està afectada a l'ús general, i l'edifici administratiu i l'hospital, a un servei públic: són demanials.
+    referencia: |-
+      Temari, tema 26: béns patrimonials
+    revisio: revisada
+
+  - id: G26-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Expropiació forçosa: concepte i garanties
+    enunciat: |-
+      Quins requisits exigeix l'art. 33.3 de la Constitució per privar algú dels seus béns i drets?
+    opcions:
+      - |-
+        Una sentència judicial ferma que declari l'interès general de la privació.
+      - |-
+        El consentiment de la persona titular i el pagament del preu de mercat.
+      - |-
+        Causa d'utilitat pública o interès social, indemnització i actuació d'acord amb la llei.
+      - |-
+        Una llei singular per a cada expropiació i el pagament previ d'un premi del 5 %.
+    correcta: C
+    explicacio: |-
+      L'art. 33.3 CE només permet privar dels béns i drets per **causa justificada d'utilitat pública o interès social**, mitjançant la **indemnització** corresponent i **d'acord amb la llei**. L'expropiació és una privació singular i imperativa: no requereix el consentiment de la persona titular ni una sentència, i es regeix per la Llei d'expropiació forçosa de 1954 i el seu Reglament de 1957.
+    referencia: |-
+      Art. 33.3 Constitució espanyola
+    revisio: revisada
+
+  - id: G26-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Determinació del preu just
+    enunciat: |-
+      Es pot fixar el preu just d'una expropiació per acord entre l'Administració i la persona expropiada?
+    opcions:
+      - |-
+        No, el preu just sempre l'ha de fixar el Jurat d'Expropiació de Catalunya.
+      - |-
+        No, perquè la potestat expropiatòria és imperativa i no admet cap pacte.
+      - |-
+        Només si el bé té un valor inferior a un import fixat reglamentàriament.
+      - |-
+        Sí, per mutu acord; si no n'hi ha, es tramiten les fulles d'apreuament.
+    correcta: D
+    explicacio: |-
+      El **preu just** es pot fixar per **mutu acord** entre l'Administració i la persona expropiada (art. 24 LEF). Si no hi ha acord, s'obre la peça de valoració amb les **fulles d'apreuament**, i si persisteix el desacord l'expedient es remet al jurat competent (a Catalunya, el Jurat d'Expropiació de Catalunya).
+    referencia: |-
+      Art. 24 Llei d'expropiació forçosa
+    revisio: revisada
+
+  - id: G26-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Defensa del patrimoni
+    enunciat: |-
+      Quina potestat de defensa del patrimoni permet a l'Administració determinar els límits d'un immoble públic quan són imprecisos o hi ha indicis d'usurpació?
+    opcions:
+      - |-
+        L'atermenament.
+      - |-
+        La recuperació d'ofici.
+      - |-
+        La mutació demanial.
+      - |-
+        La investigació dels béns.
+    correcta: A
+    explicacio: |-
+      L'**atermenament** permet determinar els límits d'un immoble públic quan són imprecisos o hi ha indicis d'usurpació. La **recuperació d'ofici** serveix per recuperar la possessió indegudament perduda, la **investigació** comprova la titularitat de béns que es presumeixen públics, i la mutació demanial no és una potestat de defensa, sinó un canvi de destinació del bé dins del domini públic.
+    referencia: |-
+      Temari, tema 26: protecció i defensa del patrimoni
+    revisio: revisada
+
+  - id: G26-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Defensa del patrimoni
+    enunciat: |-
+      Ha vençut la concessió demanial d'un quiosc i l'antic concessionari no abandona l'espai. Quina potestat permet a l'Administració recuperar-ne la possessió?
+    opcions:
+      - |-
+        L'atermenament del bé.
+      - |-
+        El desnonament administratiu.
+      - |-
+        L'expropiació forçosa del quiosc.
+      - |-
+        L'acció reivindicatòria davant la jurisdicció civil.
+    correcta: B
+    explicacio: |-
+      En els béns demanials, el **desnonament administratiu** permet recuperar la possessió quan s'**extingeix el títol** que legitimava l'ocupació, com una concessió vençuda. L'Administració no ha d'acudir a la jurisdicció civil, perquè té aquesta prerrogativa; l'atermenament serveix per fixar límits imprecisos, i l'expropiació priva de béns privats, no de la possessió d'un bé que ja és públic.
+    referencia: |-
+      Temari, tema 26: protecció i defensa del patrimoni
+    revisio: revisada
+
+  - id: G26-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Afectació i desafectació
+    enunciat: |-
+      Segons el Decret legislatiu 1/2002, quin d'aquests supòsits comporta l'afectació d'un bé al domini públic?
+    opcions:
+      - |-
+        La inscripció del bé a l'inventari general de béns de la Generalitat.
+      - |-
+        La inscripció del bé al Registre de la Propietat a nom de la Generalitat.
+      - |-
+        L'ús de fet del bé per a una finalitat pública durant un any.
+      - |-
+        L'adquisició del bé per compravenda, sigui quina sigui la seva destinació.
+    correcta: C
+    explicacio: |-
+      L'**afectació** vincula un bé a l'ús general o al servei públic i li atribueix la condició demanial. El Decret legislatiu 1/2002 preveu l'afectació expressa i altres supòsits, com l'**ús de fet per a una finalitat pública durant un any**; també pot derivar de la llei o quedar implícita en un acte, com l'adquisició per expropiació per a una finalitat concreta. La inscripció a l'inventari o al Registre no afecta el bé, perquè s'hi inclouen també béns patrimonials.
+    referencia: |-
+      Decret legislatiu 1/2002
+    revisio: revisada
+
+  - id: G26-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Afectació i desafectació
+    enunciat: |-
+      Un immoble demanial de la Generalitat fa anys que no s'utilitza. Es pot vendre directament com a bé patrimonial?
+    opcions:
+      - |-
+        Sí, perquè el desús continuat fa perdre automàticament la condició demanial.
+      - |-
+        Sí, si fa més d'un any que no s'utilitza per a cap finalitat pública.
+      - |-
+        Sí, sempre que la venda es faci per subhasta pública al millor postor.
+      - |-
+        No, cal desafectar-lo prèviament; el simple desús no n'hi ha prou.
+    correcta: D
+    explicacio: |-
+      El **simple desús** d'un immoble no permet, per si sol, disposar-ne com a bé patrimonial. Com que els béns demanials són **inalienables** mentre mantenen l'afectació, cal acordar-ne la **desafectació** en la forma que estableixi la normativa patrimonial abans d'alienar-lo, llevat dels mecanismes específics de transmissió entre administracions.
+    referencia: |-
+      Decret legislatiu 1/2002
+    revisio: revisada
+
+  - id: G26-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Permís d'ocupació temporal
+    enunciat: |-
+      Diverses persones sol·liciten un permís d'ocupació temporal sobre el mateix espai del domini públic de la Generalitat. Com s'ha d'atorgar?
+    opcions:
+      - |-
+        Respectant els principis de publicitat i concurrència.
+      - |-
+        Per ordre de presentació de les sol·licituds completes.
+      - |-
+        Per adjudicació directa a qui ofereixi la contraprestació més alta.
+      - |-
+        Per adjudicació directa a la persona que ja n'hagi estat titular.
+    correcta: A
+    explicacio: |-
+      En el règim general de la Generalitat (art. 28 DL 1/2002), si hi ha més d'una persona sol·licitant d'un permís d'ocupació temporal, s'han de respectar la **publicitat** i la **concurrència**. El permís es pot atorgar per un màxim de tres anys, prorrogable per causa justificada, i pot ser gratuït o amb contraprestació.
+    referencia: |-
+      Art. 28 Decret legislatiu 1/2002
+    revisio: revisada
+
+  - id: G26-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Alienació de béns patrimonials
+    enunciat: |-
+      Quin és el procediment ordinari per alienar els immobles patrimonials de la Generalitat (art. 18 DL 1/2002)?
+    opcions:
+      - |-
+        El concurs públic.
+      - |-
+        La subhasta pública.
+      - |-
+        L'adjudicació directa.
+      - |-
+        La permuta amb altres béns.
+    correcta: B
+    explicacio: |-
+      L'art. 18 del Decret legislatiu 1/2002 preveu la **subhasta pública**, el **concurs públic** i l'**adjudicació directa** en els supòsits legals. La subhasta és el **procediment ordinari**; en el concurs es valora la proposició globalment més avantatjosa d'acord amb els criteris establerts, i l'adjudicació directa només és possible en els supòsits previstos.
+    referencia: |-
+      Art. 18 Decret legislatiu 1/2002
+    revisio: revisada
+
+  - id: G26-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Determinació del preu just
+    enunciat: |-
+      En la peça de valoració del preu just, de quin termini disposa la persona propietària per presentar el seu full d'apreuament?
+    opcions:
+      - |-
+        Deu dies.
+      - |-
+        Quinze dies.
+      - |-
+        Vint dies.
+      - |-
+        Un mes.
+    correcta: C
+    explicacio: |-
+      Sense mutu acord, es tramiten les **fulles d'apreuament**: la persona propietària disposa de **vint dies** per presentar la seva valoració motivada; l'Administració, de vint dies per acceptar-la o rebutjar-la i formular la seva, i la persona expropiada, de **deu dies** per acceptar o rebutjar la de l'Administració. Si persisteix el desacord, l'expedient es remet al jurat competent.
+    referencia: |-
+      Arts. 29 a 31 Llei d'expropiació forçosa
+    revisio: revisada
+
+  - id: G26-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Necessitat d'ocupació
+    enunciat: |-
+      S'expropia part d'una finca i conservar-ne la resta resulta antieconòmic per al propietari. Què pot fer?
+    opcions:
+      - |-
+        Exigir un premi d'afecció addicional per la part no expropiada.
+      - |-
+        Exercir el dret de reversió sobre la part expropiada de la finca.
+      - |-
+        Res, perquè l'expropiació s'ha de limitar als béns indispensables.
+      - |-
+        Demanar l'expropiació total de la finca, d'acord amb l'art. 23 LEF.
+    correcta: D
+    explicacio: |-
+      La necessitat d'ocupació es limita als béns i drets indispensables, però si només s'expropia part d'una finca i conservar-ne la resta és **antieconòmic**, el propietari pot demanar l'**expropiació total** (art. 23 LEF). El premi d'afecció i la reversió responen a altres supòsits.
+    referencia: |-
+      Art. 23 Llei d'expropiació forçosa
+    revisio: revisada
+
+  - id: G26-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Reversió
+    enunciat: |-
+      En quin d'aquests casos neix el dret de reversió de la persona expropiada?
+    opcions:
+      - |-
+        Quan resulta un sobrant de béns expropiats que no calen per a la finalitat.
+      - |-
+        Quan l'Administració paga el preu just amb retard respecte del termini legal.
+      - |-
+        Quan el Jurat fixa un preu just inferior al del full d'apreuament del propietari.
+      - |-
+        Quan passen quatre anys sense que s'hagi pagat ni consignat el preu just.
+    correcta: A
+    explicacio: |-
+      El **dret de reversió** (arts. 54 i 55 LEF) permet recuperar el bé o la part corresponent si **no s'executa l'obra** o no s'implanta el servei, si hi ha un **sobrant** d'expropiació o si **desapareix l'afectació** que la va justificar. El retard en el pagament genera interessos de demora, i quatre anys sense pagar ni consignar donen lloc a la retaxació, no a la reversió.
+    referencia: |-
+      Arts. 54 i 55 Llei d'expropiació forçosa
+    revisio: revisada
+
+  - id: G26-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Ocupació urgent
+    enunciat: |-
+      Quina és la diferència essencial entre el procediment expropiatori ordinari i l'ocupació urgent de l'art. 52 LEF?
+    opcions:
+      - |-
+        En l'ordinari el preu just el fixa el Jurat; en l'urgent, sempre l'Administració.
+      - |-
+        En l'urgent s'ocupa el bé abans de fixar definitivament i pagar el preu just.
+      - |-
+        En l'urgent no cal declarar la utilitat pública o l'interès social de l'obra.
+      - |-
+        En l'ordinari s'indemnitza la persona expropiada; en l'urgent, no.
+    correcta: B
+    explicacio: |-
+      La diferència essencial és l'**ordre entre ocupació i pagament**. En el procediment ordinari, el **pagament o la consignació precedeix l'ocupació**; en l'**ocupació urgent**, modalitat excepcional que requereix la declaració d'urgència, s'ocupa el bé **abans** de fixar definitivament i pagar el preu just, que després es continua tramitant. La causa expropiatòria i la indemnització són necessàries en tots dos casos.
+    referencia: |-
+      Art. 52 Llei d'expropiació forçosa
+    revisio: revisada
+
+  - id: G26-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Patrimoni públic i marc normatiu
+    enunciat: |-
+      D'acord amb l'art. 3 de la Llei 33/2003, com es regeixen els diners, els valors, els crèdits i els altres recursos financers de la hisenda pública?
+    opcions:
+      - |-
+        Formen part del domini públic i, per tant, són inalienables i inembargables.
+      - |-
+        Són béns patrimonials i es regeixen íntegrament per la Llei 33/2003.
+      - |-
+        Es regeixen per la normativa financera, no per la legislació patrimonial.
+      - |-
+        Es regeixen pel dret privat, com qualsevol bé patrimonial de l'Administració.
+    correcta: C
+    explicacio: |-
+      La legislació patrimonial distingeix béns demanials i patrimonials, però els **diners, els valors, els crèdits** i els altres recursos financers de la hisenda no s'inclouen en el patrimoni a aquests efectes: es regeixen per la **normativa financera**, en els termes de l'art. 3 de la Llei 33/2003.
+    referencia: |-
+      Art. 3 Llei 33/2003
+    revisio: revisada
+
+  - id: G26-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Concessió demanial
+    enunciat: |-
+      Quina diferència hi ha entre una concessió demanial i una concessió de serveis?
+    opcions:
+      - |-
+        La demanial només es pot atorgar a entitats públiques; la de serveis, a empreses privades.
+      - |-
+        La demanial sempre és gratuïta; la de serveis sempre comporta el pagament d'un cànon.
+      - |-
+        La demanial té una durada màxima de 25 anys; la de serveis, de 75 anys.
+      - |-
+        La demanial habilita per ocupar un bé públic; la de serveis té per objecte gestionar un servei.
+    correcta: D
+    explicacio: |-
+      La **concessió demanial** habilita per **ocupar o aprofitar** un bé de domini públic (amb un termini màxim de 75 anys a la Generalitat, pròrrogues incloses) i es regeix per la normativa patrimonial. La **concessió de serveis** té per objecte la **gestió d'un servei** i es regeix per la normativa de contractació pública. La concessió demanial pot ser gratuïta o amb contraprestació.
+    referencia: |-
+      Art. 29 Decret legislatiu 1/2002
+    revisio: revisada
+
+  - id: G26-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Explotació dels béns patrimonials
+    enunciat: |-
+      La Generalitat arrenda un immoble patrimonial a una empresa. Per quines normes es regeixen els efectes i l'extinció d'aquest negoci?
+    opcions:
+      - |-
+        Per la normativa patrimonial i, supletòriament, pel dret privat.
+      - |-
+        Exclusivament per la Llei 9/2017, de contractes del sector públic.
+      - |-
+        Per les normes administratives de competència i procediment.
+      - |-
+        Exclusivament pel dret civil, sense cap especialitat administrativa.
+    correcta: A
+    explicacio: |-
+      En els negocis d'explotació dels béns patrimonials, com l'arrendament, cal distingir els actes de **preparació i adjudicació**, sotmesos a les regles administratives de competència i procediment, dels **efectes i l'extinció**, que es regeixen per la **normativa patrimonial** i, supletòriament, pel **dret privat** quan correspongui.
+    referencia: |-
+      Temari, tema 26: concepte, adquisició i explotació dels béns patrimonials
+    revisio: revisada
+
+  - id: G26-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Cessió de béns patrimonials
+    enunciat: |-
+      Quina afirmació sobre la cessió gratuïta de béns patrimonials és correcta?
+    opcions:
+      - |-
+        Es pot acordar lliurement a favor de qualsevol persona, sempre que s'inscrigui al Registre.
+      - |-
+        Exigeix habilitació legal i una finalitat d'utilitat pública o interès social.
+      - |-
+        Només pot tenir per objecte la propietat del bé, mai el seu ús temporal.
+      - |-
+        És irrevocable, fins i tot si el cessionari incompleix la destinació del bé.
+    correcta: B
+    explicacio: |-
+      La **cessió gratuïta** exigeix **habilitació legal** i una finalitat d'**utilitat pública o interès social** en els termes de la norma. Cal diferenciar la cessió de la propietat de la cessió únicament de l'ús, i l'incompliment de la destinació o de les condicions pot donar lloc a la **reversió** en els termes del títol i de la legislació aplicable.
+    referencia: |-
+      Decret legislatiu 1/2002
+    revisio: revisada
+
+  - id: G26-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Demora i retaxació
+    enunciat: |-
+      Quan es meriten interessos per demora en la fixació del preu just, d'acord amb la Llei d'expropiació forçosa?
+    opcions:
+      - |-
+        Quan transcorren quatre anys des de la fixació del preu just sense que s'hagi pagat.
+      - |-
+        Quan el Jurat supera el termini de tres mesos per adoptar l'acord sobre el preu just.
+      - |-
+        Si passen sis mesos des de l'inici de l'expedient sense fixar-lo per causa de l'Administració.
+      - |-
+        Des del moment de l'ocupació del bé, sigui quin sigui el temps de tramitació de l'expedient.
+    correcta: C
+    explicacio: |-
+      Cal distingir dues demores. Hi ha interessos per demora en la **fixació** del preu just si transcorren **sis mesos** des de l'inici legal de l'expedient sense fixació definitiva i la demora és **imputable a l'Administració** expropiant (art. 56 LEF). Els interessos per demora en el **pagament** es meriten un cop passat el termini legal de pagament (art. 57 LEF). Quatre anys sense pagar ni consignar donen lloc a la retaxació.
+    referencia: |-
+      Arts. 56 i 57 Llei d'expropiació forçosa
+    revisio: revisada
+
+  - id: G26-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ocupació temporal
+    enunciat: |-
+      Quina figura de la LEF permet utilitzar un bé privat durant un període determinat, per exemple per facilitar l'execució d'una obra pública, indemnitzant els perjudicis?
+    opcions:
+      - |-
+        L'ocupació urgent de l'art. 52.
+      - |-
+        L'expropiació per zones o grups de béns.
+      - |-
+        La servitud administrativa de pas.
+      - |-
+        L'ocupació temporal del títol IV.
+    correcta: D
+    explicacio: |-
+      L'**ocupació temporal**, regulada al **títol IV** de la LEF, permet utilitzar un bé durant un període determinat (p. ex., per facilitar l'execució d'una obra pública), amb la indemnització dels perjudicis corresponents i sense privar-ne la propietat. L'ocupació urgent és una modalitat d'expropiació en què s'ocupa abans de pagar el preu just, i l'expropiació per zones ordena la valoració conjunta d'un conjunt ampli de béns.
+    referencia: |-
+      Títol IV Llei d'expropiació forçosa
+    revisio: revisada
+
+  - id: G26-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Procediments especials d'expropiació
+    enunciat: |-
+      Quin d'aquests és un procediment especial d'expropiació regulat al títol III de la LEF?
+    opcions:
+      - |-
+        L'expropiació per incompliment de la funció social de la propietat.
+      - |-
+        L'expropiació per desafectació d'un bé de domini públic.
+      - |-
+        L'expropiació per mutu acord entre dues administracions.
+      - |-
+        L'expropiació per prescripció adquisitiva a favor de l'Administració.
+    correcta: A
+    explicacio: |-
+      El títol III de la LEF regula procediments especials, entre els quals l'expropiació **per zones o grups de béns**, per **incompliment de la funció social de la propietat**, la de **béns de valor artístic, històric o arqueològic** i la derivada del **trasllat de poblacions**. La desafectació afecta béns que ja són públics, i la prescripció adquisitiva o els acords entre administracions no són procediments expropiatoris.
+    referencia: |-
+      Títol III Llei d'expropiació forçosa
+    revisio: revisada
+
+  - id: G26-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reversió
+    enunciat: |-
+      En quin d'aquests casos no hi ha dret de reversió, encara que desaparegui l'afectació que va justificar l'expropiació?
+    opcions:
+      - |-
+        Quan la persona expropiada ha cobrat el preu just íntegrament.
+      - |-
+        Quan l'afectació s'ha mantingut deu anys des de l'acabament de l'obra.
+      - |-
+        Quan el bé s'ha inscrit al Registre de la Propietat a nom de l'Administració.
+      - |-
+        Quan han passat més de tres anys des de la presa de possessió del bé.
+    correcta: B
+    explicacio: |-
+      No hi ha dret de reversió si, simultàniament a la desafectació, s'acorda justificadament una **nova afectació** a una finalitat d'utilitat pública o interès social, o si l'afectació s'ha mantingut durant **deu anys** des de l'acabament de l'obra o l'establiment del servei. El cobrament del preu just i la inscripció registral són pressupòsits normals de l'expropiació i no exclouen la reversió.
+    referencia: |-
+      Art. 54 Llei d'expropiació forçosa
+    revisio: revisada
+
+  - id: G26-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reversió
+    enunciat: |-
+      Si no s'ha notificat res a la persona expropiada, quan pot exercir el dret de reversió en cas que no s'hagi iniciat l'obra o el servei?
+    opcions:
+      - |-
+        Quan han passat dos anys des de la presa de possessió.
+      - |-
+        En qualsevol moment, sense cap termini mínim.
+      - |-
+        Quan han passat cinc anys des de la presa de possessió.
+      - |-
+        Quan han passat vint anys des de la presa de possessió.
+    correcta: C
+    explicacio: |-
+      El termini general per exercir la reversió és de **tres mesos** des de la notificació del fet que hi dona dret. Sense notificació, la LEF preveu regles específiques: si **no s'ha iniciat** l'obra o el servei, es pot exercir quan han passat **cinc anys** des de la presa de possessió; en cas de sobrant o desafectació, mentre no hagin passat **vint anys**, i en cas de suspensió de més de **dos anys** per causa imputable a l'Administració o al beneficiari, sense acord exprés de represa.
+    referencia: |-
+      Art. 54 Llei d'expropiació forçosa
+    revisio: revisada
+
+  - id: G26-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Reversió
+    enunciat: |-
+      Què ha de fer, com a regla general, la persona que exerceix el dret de reversió per recuperar el bé expropiat?
+    opcions:
+      - |-
+        Pagar el valor de mercat actual del bé, fixat pel Jurat d'Expropiació.
+      - |-
+        Res, perquè la reversió és una sanció per a l'Administració incomplidora.
+      - |-
+        Restituir la indemnització percebuda més el premi d'afecció del 5 %.
+      - |-
+        Restituir la indemnització percebuda, actualitzada segons l'IPC.
+    correcta: D
+    explicacio: |-
+      La reversió comporta, com a regla general, **restituir la indemnització percebuda, actualitzada segons l'IPC**. Només si el bé ha experimentat canvis que n'alteren la valoració, en els termes de l'art. 55 LEF, cal determinar-ne un nou valor. No és gratuïta ni s'hi afegeix cap recàrrec.
+    referencia: |-
+      Art. 55 Llei d'expropiació forçosa
+    revisio: revisada
+
+  - id: G26-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ocupació urgent
+    enunciat: |-
+      En l'ocupació urgent de l'art. 52 LEF, amb quina antelació mínima s'ha de convocar la persona interessada per aixecar l'acta prèvia a l'ocupació?
+    opcions:
+      - |-
+        Vuit dies.
+      - |-
+        Quinze dies.
+      - |-
+        Tres dies.
+      - |-
+        Un mes.
+    correcta: A
+    explicacio: |-
+      La persona interessada s'ha de convocar amb una antelació mínima de **vuit dies** per aixecar l'**acta prèvia a l'ocupació**, que descriu el bé, els drets afectats i els perjudicis que pot causar l'ocupació ràpida. Després es constitueix el dipòsit previ i, si escau, s'abona o consigna la indemnització per l'ocupació ràpida.
+    referencia: |-
+      Art. 52 Llei d'expropiació forçosa
+    revisio: revisada
+
+  - id: G26-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Ocupació urgent
+    enunciat: |-
+      Quin efecte té la declaració d'urgència sobre el tràmit de necessitat d'ocupació dels béns afectats (art. 52 LEF)?
+    opcions:
+      - |-
+        L'ajorna fins que s'hagi fixat i pagat el preu just definitiu.
+      - |-
+        El té per complert, sense que calgui tramitar-lo de manera separada.
+      - |-
+        L'obliga a repetir amb un termini d'informació pública de trenta dies.
+      - |-
+        El substitueix per una autorització judicial d'entrada en els immobles.
+    correcta: B
+    explicacio: |-
+      La **declaració d'urgència** de l'òrgan competent té per **complert el tràmit de necessitat d'ocupació** dels béns afectats (art. 52 LEF), de manera que es pot passar directament a l'acta prèvia, el dipòsit previ i l'ocupació, i continuar després la determinació del preu just.
+    referencia: |-
+      Art. 52 Llei d'expropiació forçosa
+    revisio: revisada

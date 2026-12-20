@@ -485,3 +485,723 @@ preguntes:
     referencia: |-
       Art. 77 LOPDGDD
     revisio: revisada
+
+  - id: G05-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Fonament del dret a la protecció de dades
+    enunciat: |-
+      De quin article de la Constitució espanyola deriva el dret fonamental a la protecció de dades personals?
+    opcions:
+      - |-
+        De l'article 20.1.
+      - |-
+        De l'article 105.b.
+      - |-
+        De l'article 24.1.
+      - |-
+        De l'article 18.4.
+    correcta: D
+    explicacio: |-
+      Deriva de l'**art. 18.4 CE**, que limita l'ús de la informàtica per garantir l'honor, la intimitat i el ple exercici dels drets. El dret a la intimitat és a l'art. 18.1, i l'accés als arxius i registres, a l'art. 105.b.
+    referencia: |-
+      Art. 18.4 CE
+    revisio: revisada
+
+  - id: G05-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Conceptes fonamentals
+    enunciat: |-
+      Segons l'article 4 del RGPD, qui és el responsable del tractament?
+    opcions:
+      - |-
+        Qui determina les finalitats i els mitjans del tractament.
+      - |-
+        Qui tracta les dades personals per compte d'una altra persona.
+      - |-
+        La persona física a qui es refereixen les dades.
+      - |-
+        Qui rep les dades comunicades, sigui o no un tercer.
+    correcta: A
+    explicacio: |-
+      El **responsable** és qui **determina les finalitats i els mitjans** del tractament. Qui tracta dades per compte del responsable és l'**encarregat**; la persona a qui es refereixen les dades és l'**interessat**, i qui les rep és el **destinatari**.
+    referencia: |-
+      Art. 4 RGPD
+    revisio: revisada
+
+  - id: G05-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Conceptes fonamentals
+    enunciat: |-
+      Com s'anomenen dos o més responsables que determinen conjuntament les finalitats i els mitjans d'un tractament?
+    opcions:
+      - |-
+        Encarregats solidaris.
+      - |-
+        Subencarregats.
+      - |-
+        Corresponsables.
+      - |-
+        Destinataris.
+    correcta: C
+    explicacio: |-
+      Són **corresponsables** del tractament (art. 26 RGPD) els responsables que determinen **conjuntament** les finalitats i els mitjans.
+    referencia: |-
+      Art. 26 RGPD
+    revisio: revisada
+
+  - id: G05-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Pseudonimització i anonimització
+    enunciat: |-
+      S'aplica el RGPD a les dades efectivament anonimitzades?
+    opcions:
+      - |-
+        Sí, igual que a les dades pseudonimitzades.
+      - |-
+        No, perquè la persona ja no és identificable.
+      - |-
+        Només si les dades es comuniquen a tercers.
+      - |-
+        Només si inclouen categories especials de dades.
+    correcta: B
+    explicacio: |-
+      L'**anonimització** transforma les dades de manera que la persona **deixa de ser identificable**, i per això queden **fora del RGPD**. Les dades **pseudonimitzades**, en canvi, continuen essent dades personals perquè es poden atribuir a una persona amb informació addicional.
+    referencia: |-
+      Art. 4 RGPD
+    revisio: revisada
+
+  - id: G05-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Marc normatiu
+    enunciat: |-
+      Des de quan és aplicable el Reglament general de protecció de dades (RGPD)?
+    opcions:
+      - |-
+        Des del 25 de maig de 2018.
+      - |-
+        Des del 27 d'abril de 2016.
+      - |-
+        Des del 5 de desembre de 2018.
+      - |-
+        Des de l'1 de gener de 2017.
+    correcta: A
+    explicacio: |-
+      El Reglament (UE) 2016/679 és **de 27 d'abril de 2016**, però és **aplicable des del 25 de maig de 2018**. L'LOPDGDD (LO 3/2018) és de 5 de desembre de 2018.
+    referencia: |-
+      Reglament (UE) 2016/679; LO 3/2018
+    revisio: revisada
+
+  - id: G05-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Principis del tractament
+    enunciat: |-
+      Quin principi del RGPD exigeix que les dades siguin adequades, pertinents i limitades al que és necessari?
+    opcions:
+      - |-
+        Exactitud.
+      - |-
+        Limitació de la finalitat.
+      - |-
+        Integritat i confidencialitat.
+      - |-
+        Minimització de dades.
+    correcta: D
+    explicacio: |-
+      El principi de **minimització de dades** (art. 5.1.c RGPD) exigeix dades **adequades, pertinents i limitades** al que és necessari per a les finalitats del tractament.
+    referencia: |-
+      Art. 5.1 RGPD
+    revisio: revisada
+
+  - id: G05-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Principis del tractament
+    enunciat: |-
+      En què consisteix el principi de responsabilitat proactiva de l'article 5.2 del RGPD?
+    opcions:
+      - |-
+        En l'obligació de designar un delegat de protecció de dades.
+      - |-
+        En complir els principis i poder demostrar-ne el compliment.
+      - |-
+        En la notificació prèvia de cada tractament a l'autoritat de control.
+      - |-
+        En l'obligació d'obtenir sempre el consentiment de l'interessat.
+    correcta: B
+    explicacio: |-
+      La **responsabilitat proactiva** (*accountability*) obliga el responsable a **complir els principis** de l'art. 5.1 i a **poder demostrar-ne el compliment**. La protecció de dades en el disseny i per defecte n'és una manifestació.
+    referencia: |-
+      Art. 5.2 RGPD
+    revisio: revisada
+
+  - id: G05-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Consentiment
+    enunciat: |-
+      Quina d'aquestes formes de prestar el consentiment és vàlida segons el RGPD?
+    opcions:
+      - |-
+        Una casella premarcada que la persona no desmarca.
+      - |-
+        El silenci de la persona després de ser informada.
+      - |-
+        Una acció afirmativa clara de la persona interessada.
+      - |-
+        La inacció de la persona durant el termini de resposta.
+    correcta: C
+    explicacio: |-
+      El consentiment ha de ser lliure, específic, informat i inequívoc, manifestat mitjançant una **declaració o una acció afirmativa clara**. **No són vàlids** el silenci, la inacció ni les caselles premarcades.
+    referencia: |-
+      Arts. 4.11 i 7 RGPD
+    revisio: revisada
+
+  - id: G05-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Dret d'oposició
+    enunciat: |-
+      Quin caràcter té el dret d'oposició al tractament amb finalitats de mercadotècnia directa?
+    opcions:
+      - |-
+        Absolut: les dades s'han de deixar de tractar amb aquesta finalitat.
+      - |-
+        Relatiu: el responsable pot al·legar motius legítims imperiosos.
+      - |-
+        Condicionat a acreditar un perjudici per a la persona interessada.
+      - |-
+        Limitat als tractaments basats en el consentiment de l'interessat.
+    correcta: A
+    explicacio: |-
+      En la **mercadotècnia directa**, l'oposició té **caràcter absolut**: les dades s'han de deixar de tractar amb aquesta finalitat. En els altres casos, el responsable pot continuar si acredita motius legítims imperiosos o necessitat per a reclamacions.
+    referencia: |-
+      Art. 21 RGPD
+    revisio: revisada
+
+  - id: G05-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Fonament del dret a la protecció de dades
+    enunciat: |-
+      Quina sentència del Tribunal Constitucional va configurar el dret a la protecció de dades com a autònom i independent del dret a la intimitat?
+    opcions:
+      - |-
+        La STC 254/1993.
+      - |-
+        La STC 94/1998.
+      - |-
+        La STC 292/2000.
+      - |-
+        La STC 104/2018.
+    correcta: C
+    explicacio: |-
+      La **STC 292/2000** configura el dret a la protecció de dades com a **autònom** respecte de la intimitat. La STC 254/1993 havia reconegut la llibertat informàtica o *habeas data*, i la STC 94/1998, expressament el dret a la protecció de dades.
+    referencia: |-
+      STC 254/1993, 94/1998 i 292/2000
+    revisio: revisada
+
+  - id: G05-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Limitació de la finalitat
+    enunciat: |-
+      Segons el RGPD, com es considera el tractament ulterior de dades personals amb finalitats estadístiques?
+    opcions:
+      - |-
+        Incompatible amb la finalitat inicial, llevat de consentiment nou.
+      - |-
+        No incompatible amb la inicial, amb les garanties de l'article 89.1.
+      - |-
+        Prohibit, si les dades no s'han anonimitzat prèviament.
+      - |-
+        Permès només si el fa el mateix responsable que va recollir les dades.
+    correcta: B
+    explicacio: |-
+      El tractament ulterior amb finalitats d'**arxiu en interès públic, recerca científica o històrica o estadístiques** **no es considera incompatible** amb la finalitat inicial, sempre que s'apliquin les garanties de l'**art. 89.1** (minimització, pseudonimització quan sigui possible…).
+    referencia: |-
+      Arts. 5.1.b i 89.1 RGPD
+    revisio: revisada
+
+  - id: G05-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Consentiment dels menors
+    enunciat: |-
+      A partir de quina edat pot consentir un menor el tractament de les seves dades, segons l'article 7 de l'LOPDGDD?
+    opcions:
+      - |-
+        13 anys.
+      - |-
+        16 anys.
+      - |-
+        12 anys.
+      - |-
+        14 anys.
+    correcta: D
+    explicacio: |-
+      L'art. 7 LOPDGDD fixa l'edat general de consentiment en **14 anys**, llevat dels casos en què la llei exigeix l'assistència dels titulars de la pàtria potestat o tutela. El RGPD fixa 16 anys com a regla general i permet als estats rebaixar-la fins als 13.
+    referencia: |-
+      Art. 8 RGPD; art. 7 LO 3/2018
+    revisio: revisada
+
+  - id: G05-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Encarregat del tractament
+    enunciat: |-
+      Què necessita un encarregat del tractament per subcontractar un altre encarregat?
+    opcions:
+      - |-
+        Autorització prèvia per escrit, específica o general, del responsable.
+      - |-
+        Comunicació a l'autoritat de control amb deu dies d'antelació.
+      - |-
+        El consentiment exprés de cadascuna de les persones interessades.
+      - |-
+        Res, si el subencarregat ofereix garanties suficients.
+    correcta: A
+    explicacio: |-
+      La subcontractació d'un altre encarregat exigeix **autorització prèvia, específica o general, per escrit, del responsable** (art. 28 RGPD). La relació amb l'encarregat s'ha de regular en un contracte o acte jurídic vinculant.
+    referencia: |-
+      Art. 28 RGPD
+    revisio: revisada
+
+  - id: G05-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Protecció de dades en el disseny i per defecte
+    enunciat: |-
+      En què consisteix la protecció de dades per defecte de l'article 25 del RGPD?
+    opcions:
+      - |-
+        En incorporar les garanties des del moment en què es projecta el tractament.
+      - |-
+        En xifrar per defecte totes les dades personals tractades.
+      - |-
+        En tractar, sense intervenció de l'interessat, només les dades necessàries.
+      - |-
+        En aplicar per defecte el nivell alt de mesures de seguretat.
+    correcta: C
+    explicacio: |-
+      La protecció **per defecte** garanteix que, **sense intervenció de l'interessat**, només es tractin les **dades necessàries** per a cada finalitat (quantitat, abast, conservació i accessibilitat). Incorporar garanties des que es projecta el tractament és la protecció **en el disseny**.
+    referencia: |-
+      Art. 25 RGPD
+    revisio: revisada
+
+  - id: G05-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dret d'accés
+    enunciat: |-
+      En l'exercici del dret d'accés del RGPD, quina còpia de les dades és gratuïta?
+    opcions:
+      - |-
+        Totes, sense cap límit.
+      - |-
+        La primera.
+      - |-
+        Les que es lliuren en paper.
+      - |-
+        Les dues primeres de cada any.
+    correcta: B
+    explicacio: |-
+      El responsable ha de facilitar una còpia de les dades. **La primera és gratuïta**, i per a les còpies addicionals es pot cobrar un cànon raonable. El dret a obtenir còpies no pot afectar negativament els drets d'altres persones.
+    referencia: |-
+      Art. 15 RGPD
+    revisio: revisada
+
+  - id: G05-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Dret d'informació
+    enunciat: |-
+      Què permet l'article 11 de l'LOPDGDD pel que fa al deure d'informar?
+    opcions:
+      - |-
+        Ometre la informació quan les dades s'obtenen de l'interessat.
+      - |-
+        Informar només quan la persona interessada ho sol·licita.
+      - |-
+        Substituir la informació per una inscripció en el RAT.
+      - |-
+        Informar per capes, amb una primera capa bàsica i accés a la resta.
+    correcta: D
+    explicacio: |-
+      L'art. 11 LOPDGDD permet la **informació per capes**: una primera capa amb la identitat del responsable, la finalitat i la possibilitat d'exercir els drets, i un mitjà fàcil d'accés a la informació completa. Si les dades s'han obtingut indirectament, la primera capa inclou també les categories i la procedència.
+    referencia: |-
+      Art. 11 LO 3/2018
+    revisio: revisada
+
+  - id: G05-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Conservació i avaluació documental
+    enunciat: |-
+      Segons la Llei 10/2001, en quina fase es troba la documentació que ha deixat de ser d'ús habitual però conserva vigència o utilitat administrativa?
+    opcions:
+      - |-
+        Semiactiva.
+      - |-
+        Activa.
+      - |-
+        Inactiva.
+      - |-
+        Històrica.
+    correcta: A
+    explicacio: |-
+      La Llei 10/2001 distingeix la fase **activa** (ús habitual o en tramitació), la **semiactiva** (sense ús habitual però amb vigència o utilitat administrativa) i la **inactiva** (sense utilitat administrativa immediata). Acabades les fases activa i semiactiva, els documents se sotmeten a avaluació documental.
+    referencia: |-
+      Llei 10/2001
+    revisio: revisada
+
+  - id: G05-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Seguretat del tractament
+    enunciat: |-
+      Quin esquema de mesures de seguretat s'aplica a les administracions públiques segons la disposició addicional primera de l'LOPDGDD?
+    opcions:
+      - |-
+        L'Esquema Nacional d'Interoperabilitat (ENI).
+      - |-
+        L'Esquema Nacional de Seguretat (ENS).
+      - |-
+        Els nivells bàsic, mitjà i alt de l'antic reglament de la LOPD.
+      - |-
+        La norma ISO 27001, de certificació obligatòria.
+    correcta: B
+    explicacio: |-
+      La DA 1a de l'LOPDGDD preveu aplicar a les administracions les mesures de l'**Esquema Nacional de Seguretat** (Reial decret 311/2022). El RGPD va substituir els nivells predeterminats (bàsic, mitjà i alt) per un enfocament basat en el risc.
+    referencia: |-
+      DA 1a LO 3/2018; RD 311/2022
+    revisio: revisada
+
+  - id: G05-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Àmbit d'aplicació del RGPD
+    enunciat: |-
+      Una plataforma en línia proporciona a particulars els mitjans per gestionar dades de contactes per a ús exclusivament personal. S'aplica el RGPD a la plataforma?
+    opcions:
+      - |-
+        No, perquè l'exclusió domèstica s'estén a tot el tractament.
+      - |-
+        No, llevat que els particulars en facin després un ús comercial.
+      - |-
+        Sí: l'exclusió domèstica no s'estén a qui proporciona els mitjans.
+      - |-
+        Només si la plataforma té la seu social en un estat de la Unió.
+    correcta: C
+    explicacio: |-
+      El RGPD exclou els tractaments de persones físiques en activitats exclusivament personals o domèstiques, però aquesta **exclusió no s'estén als responsables o encarregats que proporcionen els mitjans**. A més, el RGPD també s'aplica a qui no està establert a la UE si ofereix béns o serveis a persones que hi són.
+    referencia: |-
+      Arts. 2 i 3 RGPD
+    revisio: revisada
+
+  - id: G05-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Categories especials de dades
+    enunciat: |-
+      Segons l'article 9.1 de l'LOPDGDD, quan no és suficient per si sol el consentiment per aixecar la prohibició de tractar categories especials de dades?
+    opcions:
+      - |-
+        Quan la finalitat principal és identificar la ideologia o l'origen racial.
+      - |-
+        Quan el tractament el fa una administració pública en exercici de funcions.
+      - |-
+        Quan les dades s'utilitzen amb finalitats de recerca científica.
+      - |-
+        Quan l'interessat ha fet públiques les dades manifestament.
+    correcta: A
+    explicacio: |-
+      El consentiment per si sol **no és suficient** quan la **finalitat principal** del tractament és identificar la **ideologia, l'afiliació sindical, la religió, l'orientació sexual, les creences o l'origen racial o ètnic**. Les dades manifestament fetes públiques i la recerca són excepcions de l'art. 9.2 RGPD.
+    referencia: |-
+      Art. 9 RGPD; art. 9.1 LO 3/2018
+    revisio: revisada
+
+  - id: G05-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Identificació dels interessats
+    enunciat: |-
+      Segons la disposició addicional setena de l'LOPDGDD, com s'identifica en la publicació d'un acte una persona que no disposa de document identificatiu?
+    opcions:
+      - |-
+        Amb el nom, els cognoms i la data de naixement.
+      - |-
+        Amb les inicials i quatre xifres aleatòries.
+      - |-
+        Amb el número d'expedient i les inicials.
+      - |-
+        Únicament amb el nom i els cognoms.
+    correcta: D
+    explicacio: |-
+      Si la persona no disposa de document identificatiu, s'utilitzen **únicament el nom i els cognoms**. En cap cas es poden publicar conjuntament el nom i els cognoms i el número complet del document.
+    referencia: |-
+      DA 7a LO 3/2018
+    revisio: revisada
+
+  - id: G05-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Encarregat del tractament
+    enunciat: |-
+      Què passa si un encarregat del tractament determina pel seu compte les finalitats i els mitjans d'un tractament?
+    opcions:
+      - |-
+        El contracte d'encàrrec queda resolt automàticament.
+      - |-
+        Es considera responsable respecte d'aquest tractament.
+      - |-
+        El responsable original n'assumeix tota la responsabilitat.
+      - |-
+        Passa a ser corresponsable amb el responsable original.
+    correcta: B
+    explicacio: |-
+      Si l'encarregat determina pel seu compte les finalitats i els mitjans, **es considera responsable** respecte d'aquest tractament (art. 28.10 RGPD). La corresponsabilitat exigeix decidir **conjuntament** amb el responsable.
+    referencia: |-
+      Art. 28 RGPD
+    revisio: revisada
+
+  - id: G05-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Registre d'activitats de tractament
+    enunciat: |-
+      Quan no s'aplica a una organització de menys de 250 treballadors l'exempció de portar el registre d'activitats de tractament?
+    opcions:
+      - |-
+        Quan la seva activitat principal és la venda en línia.
+      - |-
+        Quan ha designat voluntàriament un delegat de protecció de dades.
+      - |-
+        Quan el tractament no és ocasional o pot comportar riscos.
+      - |-
+        Quan comunica dades a altres empreses del mateix grup.
+    correcta: C
+    explicacio: |-
+      L'exempció no s'aplica si el tractament **pot comportar riscos** per als drets i llibertats, **no és ocasional** o afecta categories especials de dades o dades sobre condemnes i infraccions penals (art. 30.5 RGPD).
+    referencia: |-
+      Art. 30 RGPD
+    revisio: revisada
+
+  - id: G05-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dret d'accés
+    enunciat: |-
+      Segons l'article 13 de l'LOPDGDD, quan es pot considerar repetitiu l'exercici del dret d'accés?
+    opcions:
+      - |-
+        Quan s'exerceix més d'una vegada en sis mesos, sense causa legítima.
+      - |-
+        Quan s'exerceix més de tres vegades en un any natural.
+      - |-
+        Quan s'exerceix més d'una vegada en un mes, sigui quina sigui la causa.
+      - |-
+        Quan s'exerceix sobre dades ja facilitades en els darrers dos anys.
+    correcta: A
+    explicacio: |-
+      Es pot considerar repetitiu l'exercici del dret d'accés **més d'una vegada durant sis mesos**, **llevat que hi hagi una causa legítima**. Davant sol·licituds manifestament infundades o excessives, el responsable pot cobrar un cànon raonable o negar-se a actuar, i n'ha de demostrar el caràcter excessiu.
+    referencia: |-
+      Art. 12 RGPD; art. 13 LO 3/2018
+    revisio: revisada
+
+  - id: G05-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dret d'informació
+    enunciat: |-
+      Si les dades no s'obtenen directament de l'interessat i no s'utilitzen per comunicar-s'hi ni es comuniquen a tercers, en quin termini màxim s'ha d'informar la persona?
+    opcions:
+      - |-
+        En deu dies hàbils des de l'obtenció de les dades.
+      - |-
+        En un mes des de l'obtenció de les dades.
+      - |-
+        En tres mesos des de l'obtenció de les dades.
+      - |-
+        En el moment en què la persona exerceixi un dret.
+    correcta: B
+    explicacio: |-
+      Segons l'art. 14 RGPD, cal informar en un termini raonable, **com a màxim d'un mes** des de l'obtenció. Si les dades serveixen per comunicar-se amb la persona o es comuniquen a un altre destinatari, com a màxim en la primera comunicació.
+    referencia: |-
+      Art. 14 RGPD
+    revisio: revisada
+
+  - id: G05-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Delegat de protecció de dades
+    enunciat: |-
+      En quin termini s'han de comunicar a l'autoritat de control les designacions, els nomenaments i els cessaments dels delegats de protecció de dades?
+    opcions:
+      - |-
+        En un mes.
+      - |-
+        En setanta-dues hores.
+      - |-
+        En quinze dies hàbils.
+      - |-
+        En deu dies.
+    correcta: D
+    explicacio: |-
+      L'art. 34.3 LOPDGDD fixa un termini de **deu dies** per comunicar les designacions, nomenaments i cessaments dels DPD. Les seves dades de contacte també s'han de publicar.
+    referencia: |-
+      Art. 34.3 LO 3/2018
+    revisio: revisada
+
+  - id: G05-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Delegat de protecció de dades: reclamacions
+    enunciat: |-
+      Si una persona presenta una reclamació prèvia davant el delegat de protecció de dades, en quin termini l'ha de respondre?
+    opcions:
+      - |-
+        En un mes, prorrogable dos mesos més.
+      - |-
+        En quinze dies hàbils.
+      - |-
+        En un màxim de dos mesos.
+      - |-
+        En setanta-dues hores.
+    correcta: C
+    explicacio: |-
+      Si l'interessat s'adreça al DPD abans de reclamar a l'autoritat de control, el DPD ha de comunicar la decisió en un **màxim de dos mesos**. Si l'autoritat trasllada una reclamació al DPD, aquest té **un mes** per respondre. La reclamació prèvia és voluntària (art. 37 LOPDGDD).
+    referencia: |-
+      Art. 37 LO 3/2018
+    revisio: revisada
+
+  - id: G05-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Consulta prèvia
+    enunciat: |-
+      En una consulta prèvia de l'article 36 del RGPD, quin termini té l'autoritat de control per donar el seu assessorament?
+    opcions:
+      - |-
+        Fins a vuit setmanes, ampliable sis setmanes més.
+      - |-
+        Fins a un mes, ampliable dos mesos més.
+      - |-
+        Fins a sis setmanes, ampliable vuit setmanes més.
+      - |-
+        Fins a tres mesos, sense possibilitat d'ampliació.
+    correcta: A
+    explicacio: |-
+      Quan l'avaluació d'impacte indica que les mesures no mitiguen prou el risc alt, cal consultar l'autoritat abans de començar. L'autoritat té **fins a vuit setmanes**, **ampliables sis setmanes** més segons la complexitat, i ha de comunicar la pròrroga dins del primer mes.
+    referencia: |-
+      Art. 36 RGPD
+    revisio: revisada
+
+  - id: G05-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Violacions de seguretat
+    enunciat: |-
+      Una violació de seguretat comporta probablement un risc alt, però les dades estaven xifrades de manera adequada. Cal comunicar-la individualment als afectats?
+    opcions:
+      - |-
+        Sí, en tot cas, en un màxim de 72 hores.
+      - |-
+        No, si el xifratge les fa inintel·ligibles per a tercers.
+      - |-
+        Sí, però només si ho ordena l'autoritat de control.
+      - |-
+        No, però cal fer-ne una comunicació pública equivalent.
+    correcta: B
+    explicacio: |-
+      La comunicació individual no és necessària si s'han aplicat mesures que fan les dades **inintel·ligibles** per a persones no autoritzades, com el **xifratge adequat**, o mesures posteriors que eviten el risc alt. La **comunicació pública** substitueix la individual quan aquesta exigeix un esforç desproporcionat. Totes les violacions s'han de documentar.
+    referencia: |-
+      Arts. 33 i 34 RGPD
+    revisio: revisada
+
+  - id: G05-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Règim de multes
+    enunciat: |-
+      Quin és l'import màxim de les multes de segon nivell del RGPD per a una empresa?
+    opcions:
+      - |-
+        10 milions d'euros o el 2% del volum de negoci anual, la quantia menor.
+      - |-
+        20 milions d'euros o el 4% del volum de negoci anual, la quantia menor.
+      - |-
+        10 milions d'euros o el 2% del volum de negoci anual, la més elevada.
+      - |-
+        20 milions d'euros o el 4% del volum de negoci anual, la més elevada.
+    correcta: D
+    explicacio: |-
+      El segon nivell (arts. 83.5 i 83.6) arriba fins a **20 milions d'euros** o, per a empreses, el **4% del volum de negoci** total anual global de l'exercici anterior, **la quantia més elevada**. El primer nivell és de 10 milions o el 2%. A les administracions públiques no se'ls imposen multes, sinó una amonestació (art. 77 LOPDGDD).
+    referencia: |-
+      Art. 83 RGPD; art. 77 LO 3/2018
+    revisio: revisada

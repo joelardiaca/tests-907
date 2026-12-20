@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       L'art. 102.1.a preveu la recuperació de documents decisius no aportats per força major com a causa excepcional de revisió.
     revisio: pendent
+
+  - id: G21-011
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Ordre social i prevenció de riscos
+    origen: |-
+      test2024: tema 21, pregunta 1
+    enunciat: |-
+      A quin ordre jurisdiccional correspon un litigi sobre prevenció de riscos laborals plantejat per una funcionària de carrera de la Generalitat?
+    opcions:
+      - |-
+        Al contenciós administratiu, perquè té una relació estatutària.
+      - |-
+        Al social, que en coneix respecte de tot el personal.
+      - |-
+        Al civil, com a ordre residual.
+      - |-
+        Al penal, si hi ha hagut un accident.
+    correcta: B
+    explicacio: |-
+      Els conflictes de la relació estatutària del personal funcionari corresponen al contenciós, llevat de la prevenció de riscos laborals: l'ordre social en coneix respecte de tot el personal, sigui funcionari, estatutari o laboral (art. 2 Llei 36/2011). També li corresponen els disciplinaris del personal laboral i les sancions en matèria laboral.
+    referencia: |-
+      Art. 2 Llei 36/2011
+    revisio: revisada
+
+  - id: G21-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Competència de les seccions territorials
+    origen: |-
+      test2024: tema 21, pregunta 2
+    enunciat: |-
+      Quin d'aquests assumptes no correspon a les seccions contencioses administratives dels tribunals d'instància (antics jutjats), sinó al TSJ?
+    opcions:
+      - |-
+        Una multa de 50.000 € imposada per un departament.
+      - |-
+        La resolució d'un concurs per a un lloc de cap de secció.
+      - |-
+        Una reclamació patrimonial de 100.000 € desestimada per un alcalde.
+      - |-
+        Una reclamació patrimonial de 50.000 € desestimada per un conseller.
+    correcta: D
+    explicacio: |-
+      Les seccions territorials coneixen dels actes dels ens locals (llevat del planejament) i dels actes autonòmics no dictats pel Govern en matèria de personal, de sancions de multa fins a 60.000 € i de responsabilitat patrimonial fins a 30.050 € (art. 8 LJCA). Una reclamació de 50.000 € resolta per un conseller supera aquest límit i correspon al TSJ.
+    referencia: |-
+      Arts. 8 i 10 LJCA
+    revisio: revisada
+
+  - id: G21-013
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Litigis entre administracions
+    origen: |-
+      test2024: tema 21, pregunta 3
+    enunciat: |-
+      En un litigi entre administracions, si una ha fet un requeriment previ a l'altra, en quin termini pot interposar el recurs contenciós?
+    opcions:
+      - |-
+        Dos mesos des de la resposta o del rebuig presumpte, que es produeix en un mes.
+      - |-
+        Dos mesos des que es coneix l'acte, encara que hi hagi hagut requeriment.
+      - |-
+        Un mes des del rebuig presumpte, que es produeix als dos mesos.
+      - |-
+        Sis mesos des del rebuig presumpte, perquè hi ha silenci administratiu.
+    correcta: A
+    explicacio: |-
+      En els litigis entre administracions no hi cap recurs administratiu. L'administració pot fer un requeriment previ a l'altra en el termini de dos mesos; si no es respon en un mes, s'entén rebutjat, i el recurs s'interposa en dos mesos des de la resposta o del rebuig presumpte (arts. 44 i 46.6 LJCA).
+    referencia: |-
+      Art. 44 LJCA
+    revisio: revisada
+
+  - id: G21-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Asseguradores com a part demandada
+    origen: |-
+      test2024: tema 21, pregunta 4
+    enunciat: |-
+      En un recurs contenciós per responsabilitat patrimonial contra una administració que té una assegurança, qui és part demandada?
+    opcions:
+      - |-
+        Només l'Administració, perquè l'asseguradora és un tercer.
+      - |-
+        L'Administració i, com a codemandada, la seva asseguradora.
+      - |-
+        Només l'asseguradora, perquè és qui pagarà la indemnització.
+      - |-
+        L'asseguradora, només si el recurrent la demanda expressament.
+    correcta: B
+    explicacio: |-
+      Tenen legitimació passiva l'administració autora de l'activitat, les persones els drets o interessos de les quals es puguin veure afectats per l'estimació i les asseguradores de l'administració quan es reclama responsabilitat patrimonial, que són sempre codemandades amb ella (art. 21.1.c LJCA). L'Administració no pot ser demandada per aquest motiu davant l'ordre civil.
+    referencia: |-
+      Art. 21 LJCA
+    revisio: revisada
+
+  - id: G21-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Termini contra el silenci desestimatori
+    origen: |-
+      test2024: tema 21, pregunta 5
+    enunciat: |-
+      Quin termini té l'interessat per interposar recurs contenciós contra una desestimació per silenci administratiu?
+    opcions:
+      - |-
+        Dos mesos, com contra els actes expressos.
+      - |-
+        Sis mesos, aplicats estrictament segons la LJCA.
+      - |-
+        Cap termini, mentre no hi hagi resolució expressa.
+      - |-
+        Un any des del venciment del termini per resoldre.
+    correcta: C
+    explicacio: |-
+      L'article 46 de la LJCA fixa sis mesos contra els actes presumptes, però en el silenci desestimatori la doctrina constitucional (STC 52/2014, entre altres) i la jurisprudència consideren que el recurs es pot interposar mentre no hi hagi resolució expressa. Contra els actes expressos el termini és de dos mesos des de l'endemà de la notificació.
+    referencia: |-
+      Art. 46 LJCA i STC 52/2014
+    revisio: revisada
+
+  - id: G21-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Competència en el recurs directe contra reglaments
+    origen: |-
+      test2024: tema 21, pregunta 6
+    enunciat: |-
+      Quin òrgan coneix del recurs contenciós directe contra un decret del Govern de la Generalitat?
+    opcions:
+      - |-
+        La Sala contenciosa del TSJ de Catalunya.
+      - |-
+        La secció contenciosa del tribunal d'instància.
+      - |-
+        La Sala tercera del Tribunal Suprem.
+      - |-
+        La Sala contenciosa de l'Audiència Nacional.
+    correcta: A
+    explicacio: |-
+      Les disposicions generals autonòmiques i locals corresponen al TSJ (art. 10 LJCA): a Catalunya, els reglaments del Govern i dels consellers els coneix el TSJC. Els del Consell de Ministres corresponen al Tribunal Suprem. La desestimació del recurs directe no impedeix la impugnació indirecta posterior (art. 26).
+    referencia: |-
+      Art. 10 LJCA
+    revisio: revisada
+
+  - id: G21-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Inexecució d'actes ferms
+    origen: |-
+      test2024: tema 21, pregunta 7
+    enunciat: |-
+      L'Administració no executa un acte ferm i els afectats n'han demanat l'execució. Quan poden interposar el recurs contenciós i en quin termini (art. 29.2 LJCA)?
+    opcions:
+      - |-
+        Si no s'executa en un mes; tenen dos mesos per recórrer.
+      - |-
+        Si no s'executa en tres mesos; tenen dos mesos per recórrer.
+      - |-
+        Si no s'executa en deu dies; tenen deu dies per recórrer.
+      - |-
+        Immediatament; tenen sis mesos per recórrer.
+    correcta: A
+    explicacio: |-
+      Si l'Administració no executa els seus actes ferms, els afectats en poden demanar l'execució i, si no es produeix en un mes, poden interposar el recurs. En la inactivitat de l'art. 29.1 (prestació concreta), el termini d'espera és de tres mesos. En tots dos casos el recurs s'interposa en dos mesos.
+    referencia: |-
+      Art. 29 LJCA
+    revisio: revisada
+
+  - id: G21-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Anul·lació de reglaments i actes ferms
+    origen: |-
+      test2024: tema 21, pregunta 8
+    enunciat: |-
+      Quins efectes té sobre els actes d'aplicació la sentència ferma que anul·la un reglament?
+    opcions:
+      - |-
+        Només afecta les parts del procés.
+      - |-
+        Afecta tots els actes d'aplicació, també els ferms.
+      - |-
+        No afecta els actes ferms, llevat de sancions no executades del tot.
+      - |-
+        No afecta els actes ferms, llevat de sancions, executades o no.
+    correcta: C
+    explicacio: |-
+      L'anul·lació d'una disposició té efectes generals des de la publicació de la sentència, però no afecta els actes ferms que l'havien aplicat, llevat que comporti l'exclusió o la reducció de sancions encara no executades completament (art. 73 LJCA).
+    referencia: |-
+      Arts. 72 i 73 LJCA
+    revisio: revisada
+
+  - id: G21-019
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Assentiment
+    origen: |-
+      test2024: tema 21, pregunta 9
+    enunciat: |-
+      Quan es produeix l'assentiment com a forma de terminació del procés contenciós?
+    opcions:
+      - |-
+        Quan el recurrent renuncia a la seva pretensió.
+      - |-
+        Quan l'Administració accepta les pretensions dins del procés.
+      - |-
+        Quan les parts arriben a un acord sobre les pretensions.
+      - |-
+        Quan l'Administració les reconeix en via administrativa.
+    correcta: B
+    explicacio: |-
+      L'assentiment es produeix quan l'Administració demandada accepta les pretensions del recurrent dins del procés (art. 75 LJCA). La renúncia del recurrent és el desistiment, l'acord entre les parts és la conciliació i el reconeixement en via administrativa és la satisfacció extraprocessal.
+    referencia: |-
+      Arts. 74 a 77 LJCA
+    revisio: revisada
+
+  - id: G21-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Apel·lació de les sentències de la secció central
+    origen: |-
+      test2024: tema 21, pregunta 10
+    enunciat: |-
+      Davant de quin òrgan s'interposa l'apel·lació contra una sentència de la secció contenciosa del Tribunal Central d'Instància?
+    opcions:
+      - |-
+        Davant la Sala contenciosa del TSJ del territori.
+      - |-
+        Davant la Sala tercera del Tribunal Suprem.
+      - |-
+        Davant la mateixa secció central, en reposició.
+      - |-
+        Davant la Sala contenciosa de l'Audiència Nacional.
+    correcta: D
+    explicacio: |-
+      Les sentències de les seccions territorials (antics jutjats) s'apel·len davant el TSJ, i les de la secció central del Tribunal Central d'Instància (antics jutjats centrals), davant l'Audiència Nacional (arts. 10 i 11 LJCA). El Tribunal Suprem coneix del recurs de cassació.
+    referencia: |-
+      Arts. 10, 11 i 81 LJCA
+    revisio: revisada
+
+  - id: G21-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Fonament constitucional del control
+    enunciat: |-
+      Segons l'art. 106.1 de la Constitució, què controlen els tribunals respecte de l'Administració?
+    opcions:
+      - |-
+        La potestat reglamentària i la legalitat de l'actuació administrativa.
+      - |-
+        Només els actes que els interessats no han pogut recórrer en via administrativa.
+      - |-
+        L'oportunitat política de les decisions que adopta el Govern.
+      - |-
+        Només els reglaments, perquè els actes els controla l'Administració.
+    correcta: A
+    explicacio: |-
+      L'**art. 106.1 CE** disposa que els tribunals controlen la **potestat reglamentària** i la **legalitat de l'actuació administrativa**, així com el seu sotmetiment als fins que la justifiquen. És una conseqüència del sotmetiment de l'Administració a la llei i al dret (arts. 9.3 i 103.1 CE) i del dret a la tutela judicial efectiva (art. 24). Els tribunals no controlen l'oportunitat política, sinó la legalitat.
+    referencia: |-
+      Arts. 24, 103.1 i 106.1 CE.
+    revisio: revisada
+
+  - id: G21-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Ordres jurisdiccionals
+    enunciat: |-
+      Quin ordre jurisdiccional té caràcter residual i coneix de les matèries que no estan atribuïdes a cap altre?
+    opcions:
+      - |-
+        L'ordre contenciós administratiu.
+      - |-
+        L'ordre civil.
+      - |-
+        L'ordre social.
+      - |-
+        L'ordre penal.
+    correcta: B
+    explicacio: |-
+      L'**ordre civil** és l'ordre **residual**: coneix de les matèries no atribuïdes a cap altre (art. 9.2 LOPJ). Respecte de l'Administració, hi van les relacions de dret privat (béns patrimonials), l'activitat de les empreses públiques sotmeses al dret privat i els efectes i l'extinció dels contractes privats. El contenciós és l'ordre ordinari de control de l'actuació administrativa subjecta al dret administratiu.
+    referencia: |-
+      Art. 9 LOPJ.
+    revisio: revisada
+
+  - id: G21-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Llei reguladora
+    enunciat: |-
+      Quina llei regula actualment la jurisdicció contenciosa administrativa?
+    opcions:
+      - |-
+        La Llei 39/2015, del procediment administratiu comú.
+      - |-
+        La Llei orgànica 6/1985, del poder judicial, de manera exclusiva.
+      - |-
+        La Llei 29/1998, reguladora de la jurisdicció contenciosa administrativa.
+      - |-
+        La Llei de la jurisdicció contenciosa administrativa de 1956, reformada.
+    correcta: C
+    explicacio: |-
+      La jurisdicció contenciosa administrativa es regeix per la **Llei 29/1998** (LJCA), que va substituir la llei preconstitucional de **1956** i va ampliar l'objecte del control: ja no només els actes, sinó qualsevol comportament il·lícit de l'Administració, inclosa la **inactivitat** i la **via de fet**. La LOPJ distribueix els ordres jurisdiccionals, i la Llei 39/2015 regula el procediment administratiu.
+    referencia: |-
+      Llei 29/1998 (LJCA).
+    revisio: revisada
+
+  - id: G21-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Responsabilitat patrimonial i ordre competent
+    enunciat: |-
+      Davant de quin ordre jurisdiccional s'ha de reclamar la responsabilitat patrimonial d'una administració pública?
+    opcions:
+      - |-
+        Davant el civil, si el dany deriva d'una activitat de dret privat.
+      - |-
+        Davant el social, si el perjudicat és un empleat de l'Administració.
+      - |-
+        Davant el civil, si hi concorre un particular o una asseguradora.
+      - |-
+        Davant el contenciós administratiu, sigui quina sigui l'activitat.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 2.e LJCA**, l'ordre contenciós coneix de la **responsabilitat patrimonial** de les administracions públiques, **sigui quina sigui la naturalesa de l'activitat** o el tipus de relació de què derivi. Les administracions no poden ser demandades per aquest motiu davant els ordres civil o social, encara que hi concorrin particulars o tinguin una assegurança (en aquest cas, l'asseguradora és codemandada).
+    referencia: |-
+      Arts. 2.e i 21 LJCA.
+    revisio: revisada
+
+  - id: G21-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Via de fet
+    enunciat: |-
+      Què és la via de fet, a efectes del recurs contenciós administratiu?
+    opcions:
+      - |-
+        Una actuació material de l'Administració sense cap cobertura jurídica.
+      - |-
+        La manca de resposta de l'Administració a una sol·licitud en termini.
+      - |-
+        L'execució forçosa d'un acte ferm seguint el procediment legal.
+      - |-
+        L'incompliment d'una prestació deguda establerta en un contracte.
+    correcta: A
+    explicacio: |-
+      La **via de fet** és una **actuació material** de l'Administració **sense cobertura jurídica**, per exemple l'ocupació d'una finca sense haver tramitat l'expropiació (**art. 30 LJCA**). Es diferencia del silenci (manca de resposta), de l'execució forçosa legítima i de la inactivitat de l'art. 29, que és l'incompliment d'una prestació deguda.
+    referencia: |-
+      Art. 30 LJCA.
+    revisio: revisada
+
+  - id: G21-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Mesures cautelars
+    enunciat: |-
+      La interposició d'un recurs contenciós administratiu suspèn automàticament l'execució de l'acte impugnat?
+    opcions:
+      - |-
+        Sí, fins que el tribunal dicti sentència ferma sobre el fons.
+      - |-
+        No, però el recurrent pot sol·licitar mesures cautelars.
+      - |-
+        Sí, si el recurrent és una persona física i no una empresa.
+      - |-
+        No, i el tribunal no la pot acordar fins a la sentència.
+    correcta: B
+    explicacio: |-
+      La interposició del recurs contenciós **no suspèn l'acte** impugnat. Els interessats poden demanar **mesures cautelars** en qualsevol moment del procés (**art. 129 LJCA**), que s'acorden quan l'execució pot fer perdre la finalitat legítima del recurs, després d'una valoració circumstanciada de tots els interessos en conflicte (art. 130). En casos d'especial urgència, es poden adoptar fins i tot sense escoltar l'altra part (art. 135).
+    referencia: |-
+      Arts. 129 a 136 LJCA.
+    revisio: revisada
+
+  - id: G21-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Inadmissibilitat del recurs
+    enunciat: |-
+      Quina d'aquestes situacions dona lloc a una sentència d'inadmissibilitat del recurs contenciós (art. 69 LJCA)?
+    opcions:
+      - |-
+        Que l'acte impugnat incorri en desviació de poder.
+      - |-
+        Que el recurrent no hagi demanat cap mesura cautelar.
+      - |-
+        Que el recurs s'hagi presentat fora de termini.
+      - |-
+        Que l'Administració hagi actuat amb potestats reglades.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 69 LJCA**, la sentència declara la **inadmissibilitat** del recurs per falta de jurisdicció, falta de capacitat, representació o legitimació, activitat no impugnable, cosa jutjada o litispendència, o **presentació fora de termini**. La desviació de poder és, en canvi, un motiu d'estimació (art. 70.2). Demanar o no mesures cautelars, o el caràcter reglat de la potestat, no afecten l'admissibilitat.
+    referencia: |-
+      Arts. 68 a 70 LJCA.
+    revisio: revisada
+
+  - id: G21-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Execució de sentències
+    enunciat: |-
+      A qui correspon la potestat d'executar les sentències dictades en el procés contenciós administratiu?
+    opcions:
+      - |-
+        A l'Administració condemnada, sense cap intervenció judicial posterior.
+      - |-
+        Al Govern, que decideix si la sentència s'executa o no per interès general.
+      - |-
+        A la Comissió Jurídica Assessora, quan la condemna afecta la Generalitat.
+      - |-
+        Exclusivament als jutges i tribunals, que fan executar el que han jutjat.
+    correcta: D
+    explicacio: |-
+      Jutjar i **fer executar el que s'ha jutjat** correspon exclusivament als jutges i tribunals (**art. 117.3 CE**). Segons l'**art. 103.1 LJCA**, la potestat d'executar les sentències correspon **exclusivament** als jutges i tribunals, i l'exerceix l'òrgan que va conèixer de l'assumpte en **primera o única instància**. L'Administració ha de complir la sentència, però no en pot suspendre el compliment ni declarar-ne la inexecució.
+    referencia: |-
+      Art. 117.3 CE; art. 103 LJCA.
+    revisio: revisada
+
+  - id: G21-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Drets protegits pel procediment especial
+    enunciat: |-
+      Quins drets es poden protegir pel procediment preferent i sumari de l'art. 53.2 de la Constitució davant els tribunals ordinaris?
+    opcions:
+      - |-
+        Els drets dels arts. 14 a 29 i l'objecció de consciència de l'art. 30.2.
+      - |-
+        Tots els drets i principis del títol I de la Constitució, inclosos els principis rectors.
+      - |-
+        Només el dret a la tutela judicial efectiva de l'art. 24 de la Constitució.
+      - |-
+        Els drets reconeguts a l'Estatut d'autonomia, però no els de la Constitució.
+    correcta: A
+    explicacio: |-
+      L'**art. 53.2 CE** preveu un procediment **preferent i sumari** davant els tribunals ordinaris per protegir els drets de l'**art. 14** i de la **secció primera del capítol segon del títol I** (arts. 15 a 29), i l'**objecció de consciència** de l'art. 30.2. La LJCA el regula als arts. 114 a 122. Els principis rectors (capítol tercer) no tenen aquesta protecció, i l'Estatut no s'hi inclou.
+    referencia: |-
+      Art. 53.2 CE; arts. 114 a 122 LJCA.
+    revisio: revisada
+
+  - id: G21-030
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Pretensions
+    enunciat: |-
+      A més de l'anul·lació de l'acte, quina pretensió pot formular el recurrent en un recurs contenciós (art. 31.2 LJCA)?
+    opcions:
+      - |-
+        La imposició d'una sanció disciplinària al funcionari que va dictar l'acte impugnat.
+      - |-
+        El reconeixement d'una situació jurídica individualitzada i les mesures per restablir-la.
+      - |-
+        Que el tribunal fixi la redacció que ha de tenir el precepte reglamentari anul·lat.
+      - |-
+        La destitució de l'autoritat que va dictar l'acte, si hi ha hagut desviació de poder.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 31 LJCA**, el recurrent pot demanar la **declaració de no conformitat a dret** i, si escau, l'**anul·lació** de l'acte o la disposició, i també el **reconeixement d'una situació jurídica individualitzada** i l'adopció de les mesures adequades per restablir-la, incloses les **indemnitzacions**. El tribunal no pot fixar com han de quedar redactats els preceptes anul·lats (art. 71.2), i la responsabilitat disciplinària s'exigeix per altres vies.
+    referencia: |-
+      Arts. 31 i 71 LJCA.
+    revisio: revisada
+
+  - id: G21-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Contractes privats i actes separables
+    enunciat: |-
+      Una administració ha celebrat un contracte privat. Quin ordre jurisdiccional coneix dels litigis sobre la seva adjudicació i sobre la seva extinció, respectivament?
+    opcions:
+      - |-
+        El civil en tots dos casos, perquè el contracte és privat.
+      - |-
+        El contenciós en tots dos casos, perquè hi intervé una administració.
+      - |-
+        El contenciós per a l'adjudicació i el civil per a l'extinció.
+      - |-
+        El civil per a l'adjudicació i el contenciós per a l'extinció.
+    correcta: C
+    explicacio: |-
+      Els **efectes i l'extinció** dels **contractes privats** de l'Administració corresponen a l'**ordre civil**. En canvi, els actes de **preparació i adjudicació**, anomenats **actes separables**, corresponen a l'**ordre contenciós** (art. 2.b LJCA), perquè s'hi aplica la legislació de contractació pública. Per això el mateix contracte pot donar lloc a litigis davant ordres diferents segons la fase.
+    referencia: |-
+      Art. 2.b LJCA.
+    revisio: revisada
+
+  - id: G21-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Qüestions prejudicials
+    enunciat: |-
+      Pot l'ordre contenciós resoldre qüestions prejudicials d'altres ordres jurisdiccionals directament relacionades amb el recurs (art. 4 LJCA)?
+    opcions:
+      - |-
+        No, ha de suspendre el procés fins que les resolgui l'ordre competent.
+      - |-
+        Sí, totes, i la decisió produeix efectes de cosa jutjada fora del procés.
+      - |-
+        Només les de l'ordre social, si el recurrent és personal laboral.
+      - |-
+        Sí, llevat de les penals, i la decisió no produeix efectes fora del procés.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 4 LJCA**, la competència de l'ordre contenciós s'estén al coneixement i la decisió de les **qüestions prejudicials i incidentals** no pertanyents a l'ordre administratiu directament relacionades amb el recurs, **llevat de les de caràcter penal**. La decisió que se'n pronunciï **no produeix efectes fora del procés** i no vincula l'ordre jurisdiccional corresponent. A més, la jurisdicció és improrrogable (art. 5).
+    referencia: |-
+      Arts. 4 i 5 LJCA.
+    revisio: revisada
+
+  - id: G21-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Límits de l'ordre contenciós
+    enunciat: |-
+      Quin d'aquests assumptes queda fora de l'ordre contenciós administratiu, segons l'art. 3 LJCA?
+    opcions:
+      - |-
+        Els conflictes d'atribucions entre òrgans d'una mateixa administració.
+      - |-
+        Els actes de personal del Parlament de Catalunya.
+      - |-
+        Els actes de les corporacions de dret públic en exercici de funcions públiques.
+      - |-
+        El control de l'administració concedent sobre els concessionaris de serveis.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 3 LJCA**, no corresponen a l'ordre contenciós les qüestions atribuïdes als ordres civil, penal i social, el recurs contenciós disciplinari militar, els **conflictes de jurisdicció** entre els tribunals i l'Administració i els **conflictes d'atribucions entre òrgans d'una mateixa administració**, i els recursos contra les normes forals fiscals del País Basc. En canvi, l'ordre contenciós sí que coneix dels actes de personal dels òrgans estatutaris, dels actes de les corporacions de dret públic en exercici de funcions públiques i del control sobre els concessionaris (arts. 1.3 i 2).
+    referencia: |-
+      Arts. 1 a 3 LJCA.
+    revisio: revisada
+
+  - id: G21-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Representació i defensa
+    enunciat: |-
+      Quina regla de representació i defensa s'aplica davant un òrgan contenciós unipersonal (art. 23 LJCA)?
+    opcions:
+      - |-
+        Són obligatoris l'advocat i el procurador en tots els casos.
+      - |-
+        L'advocat és obligatori i el procurador, facultatiu.
+      - |-
+        El procurador és obligatori i l'advocat, facultatiu.
+      - |-
+        No són obligatoris ni l'advocat ni el procurador.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 23 LJCA**, davant els òrgans **unipersonals** les parts poden conferir la representació a un procurador o a un advocat: la **defensa per advocat és obligatòria** i el **procurador, facultatiu**. Davant els òrgans **col·legiats**, tots dos són obligatoris. Els funcionaris públics poden comparèixer per si mateixos en defensa dels seus drets estatutaris en qüestions de personal que no impliquin la separació de funcionaris de carrera.
+    referencia: |-
+      Art. 23 LJCA.
+    revisio: revisada
+
+  - id: G21-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Actes no impugnables
+    enunciat: |-
+      Una persona no va recórrer en termini una resolució i, mesos després, demana a l'Administració que la reconsideri. L'òrgan respon confirmant-la. És admissible un recurs contenciós contra aquesta resposta?
+    opcions:
+      - |-
+        Sí, perquè és un acte nou que obre un nou termini de dos mesos.
+      - |-
+        Sí, si la persona hi aporta arguments jurídics diferents dels inicials.
+      - |-
+        No, perquè confirma un acte consentit en no haver-lo recorregut a temps.
+      - |-
+        No, perquè els actes de reconsideració només es poden recórrer en alçada.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 28 LJCA**, **no és admissible** el recurs contenciós contra els actes que siguin **reproducció** d'altres actes anteriors definitius i ferms ni contra els **confirmatoris d'actes consentits** per no haver estat recorreguts en temps i forma. Si no fos així, n'hi hauria prou de demanar una reconsideració per reobrir terminis ja exhaurits. Per atacar un acte ferm calen vies específiques, com la revisió d'ofici o el recurs extraordinari de revisió.
+    referencia: |-
+      Art. 28 LJCA.
+    revisio: revisada
+
+  - id: G21-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Impugnació indirecta de reglaments
+    enunciat: |-
+      Una persona no va impugnar un reglament quan es va publicar. Pot qüestionar-ne la legalitat amb motiu del recurs contra un acte que l'aplica?
+    opcions:
+      - |-
+        No, perquè el termini de dos mesos per impugnar el reglament ja ha passat.
+      - |-
+        No, llevat que el reglament hagi estat anul·lat abans per una altra sentència.
+      - |-
+        Només si interposa primer una qüestió d'il·legalitat davant el Tribunal Suprem.
+      - |-
+        Sí, la manca d'impugnació directa no impedeix la impugnació indirecta.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 26 LJCA**, a més de la impugnació **directa** de les disposicions generals, és admissible la impugnació dels **actes dictats en aplicació** seva, fonamentada en el fet que les disposicions no són conformes a dret (**impugnació indirecta**). La **falta d'impugnació directa** d'una disposició o la desestimació del recurs directe **no impedeixen** la impugnació indirecta. La qüestió d'il·legalitat la planteja el jutge, no el recurrent.
+    referencia: |-
+      Arts. 26 i 27 LJCA.
+    revisio: revisada
+
+  - id: G21-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Via de fet: terminis
+    enunciat: |-
+      Una persona vol recórrer contra una via de fet de l'Administració sense haver-ne requerit prèviament el cessament. Quin termini té per interposar el recurs contenciós?
+    opcions:
+      - |-
+        Vint dies des de l'inici de l'actuació material.
+      - |-
+        Deu dies des de l'inici de l'actuació material.
+      - |-
+        Dos mesos des que coneix l'actuació material.
+      - |-
+        Cap termini, mentre duri l'actuació material.
+    correcta: A
+    explicacio: |-
+      Segons els **arts. 30 i 46.3 LJCA**, davant una via de fet l'interessat pot formular un **requeriment** de cessament, que és **potestatiu**. Si el formula i no s'atén en **deu dies**, el recurs s'interposa en els **deu dies** següents. Si no fa el requeriment, el termini és de **vint dies** des de l'inici de l'actuació administrativa en via de fet.
+    referencia: |-
+      Arts. 30 i 46.3 LJCA.
+    revisio: revisada
+
+  - id: G21-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Procediment abreujat
+    enunciat: |-
+      Fins a quina quantia es tramiten pel procediment abreujat els assumptes de competència de les seccions territorials (art. 78 LJCA)?
+    opcions:
+      - |-
+        Fins a 60.000 euros.
+      - |-
+        Fins a 30.000 euros.
+      - |-
+        Fins a 30.050 euros.
+      - |-
+        Fins a 18.000 euros.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 78 LJCA**, el **procediment abreujat** s'aplica davant les seccions territorials (antics jutjats) a les qüestions de personal, estrangeria, inadmissió d'asil, dopatge en l'esport i els assumptes de quantia **no superior a 30.000 euros**. S'inicia per demanda i es resol en una vista. Els 60.000 euros són el límit de les sancions atribuïdes a les seccions territorials, i els 30.050, el de la responsabilitat patrimonial.
+    referencia: |-
+      Art. 78 LJCA.
+    revisio: revisada
+
+  - id: G21-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Formes de terminació del procés
+    enunciat: |-
+      Durant un procés contenciós, l'Administració demandada reconeix totalment en via administrativa les pretensions del demandant. Com s'anomena aquesta forma de terminació?
+    opcions:
+      - |-
+        Assentiment.
+      - |-
+        Desistiment.
+      - |-
+        Satisfacció extraprocessal.
+      - |-
+        Conciliació judicial.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 76 LJCA**, hi ha **satisfacció extraprocessal** quan, interposat el recurs, l'Administració demandada **reconeix totalment en via administrativa** les pretensions del demandant. L'**assentiment** (art. 75), en canvi, és l'acceptació de les pretensions **dins del procés**; el **desistiment** (art. 74) és l'abandonament per part del recurrent, i la **conciliació** (art. 77) és un acord entre les parts.
+    referencia: |-
+      Arts. 74 a 77 LJCA.
+    revisio: revisada
+
+  - id: G21-040
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Competència territorial
+    enunciat: |-
+      Una funcionària vol impugnar una sanció disciplinària. Quin òrgan és territorialment competent segons l'art. 14 LJCA?
+    opcions:
+      - |-
+        Sempre el de la seu de l'òrgan que va dictar la sanció, sense excepció.
+      - |-
+        Sempre el del lloc on la funcionària presta serveis actualment.
+      - |-
+        El de la seu del Tribunal Suprem, perquè afecta la funció pública.
+      - |-
+        El del domicili de la demandant o el de la seu de l'òrgan, a la seva elecció.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 14 LJCA**, la regla general de competència territorial és la **seu de l'òrgan** autor de l'acte originari. Ara bé, en matèria de **personal, propietats especials i sancions**, el demandant pot triar entre el **seu domicili** i la seu de l'òrgan autor de l'acte. En plans urbanístics, expropiacions i intervencions sobre la propietat privada, és competent l'òrgan del lloc on radiquen els immobles.
+    referencia: |-
+      Art. 14 LJCA.
+    revisio: revisada
+
+  - id: G21-041
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Efectes de la sentència
+    enunciat: |-
+      A qui afecta una sentència que desestima un recurs contenciós contra un acte administratiu?
+    opcions:
+      - |-
+        Només a les parts del procés.
+      - |-
+        A totes les persones afectades per l'acte impugnat.
+      - |-
+        A tothom, des que es publica al diari oficial.
+      - |-
+        A les parts i als qui en demanin l'extensió d'efectes.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 72 LJCA**, les sentències d'**inadmissibilitat** i de **desestimació** només produeixen efectes **entre les parts**. En canvi, l'**anul·lació** d'un acte o d'una disposició produeix efectes per a **totes les persones afectades**, i les sentències fermes que anul·len una disposició general tenen efectes generals des de la seva publicació. L'extensió d'efectes (art. 110) es refereix a sentències que reconeixen una situació jurídica individualitzada.
+    referencia: |-
+      Art. 72 LJCA.
+    revisio: revisada
+
+  - id: G21-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Competència objectiva en sancions
+    enunciat: |-
+      Un departament de la Generalitat imposa una sanció de multa de 50.000 euros. Quin òrgan coneix en primera instància del recurs contenciós?
+    opcions:
+      - |-
+        La Sala contenciosa del TSJ de Catalunya, perquè supera els 30.000 euros.
+      - |-
+        La secció contenciosa territorial, perquè no supera els 60.000 euros.
+      - |-
+        La Sala contenciosa de l'Audiència Nacional, per raó de la matèria.
+      - |-
+        La secció territorial, però només si la sanció no supera els 30.050 euros.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 8.3 LJCA**, les seccions contencioses territorials (antics jutjats) coneixen dels recursos contra actes autonòmics, **llevat dels del Govern**, en matèria de **sancions** de multa fins a **60.000 euros** i de cessaments o privacions de drets fins a sis mesos. Per tant, una multa de 50.000 euros d'un departament correspon a la secció territorial. Els 30.050 euros són el límit en responsabilitat patrimonial, i els 30.000, el del procediment abreujat i de l'apel·lació.
+    referencia: |-
+      Arts. 8 i 10 LJCA.
+    revisio: revisada
+
+  - id: G21-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Drets fonamentals: termini
+    enunciat: |-
+      Quin termini hi ha per interposar el recurs pel procediment especial de protecció dels drets fonamentals contra un acte exprés (art. 115.1 LJCA)?
+    opcions:
+      - |-
+        Dos mesos des de l'endemà de la notificació.
+      - |-
+        Vint dies des de l'endemà de la notificació.
+      - |-
+        Deu dies des de l'endemà de la notificació.
+      - |-
+        Quaranta-vuit hores des de la notificació.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 115.1 LJCA**, el termini per interposar el recurs pel procediment de protecció dels drets fonamentals és de **deu dies** des de l'endemà de la notificació de l'acte, la publicació de la disposició, el requeriment de cessament de la via de fet o el venciment del termini per resoldre. Si la lesió deriva de la inactivitat o d'una via de fet sense requeriment, o s'ha interposat un recurs administratiu potestatiu, els deu dies comencen passats **vint dies**. Les 48 hores corresponen al dret de reunió (art. 122).
+    referencia: |-
+      Art. 115 LJCA.
+    revisio: revisada
+
+  - id: G21-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Dret de reunió
+    enunciat: |-
+      L'autoritat governativa prohibeix una manifestació. En quin termini s'ha d'interposar el recurs contenciós i com es resol (art. 122 LJCA)?
+    opcions:
+      - |-
+        En deu dies, i se segueix el procediment preferent de drets fonamentals amb apel·lació.
+      - |-
+        En dos mesos, pel procediment abreujat, amb una vista oral i sentència apel·lable.
+      - |-
+        En vint-i-quatre hores, i el tribunal resol sense audiència de les parts.
+      - |-
+        En quaranta-vuit hores; audiència en quatre dies i resolució sense recurs posterior.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 122 LJCA**, contra la prohibició o la modificació d'una **reunió o manifestació**, el recurs s'interposa en el termini de **quaranta-vuit hores**. El tribunal convoca l'Administració, el Ministeri Fiscal i els recurrents a una **audiència en els quatre dies següents** i resol **sense recurs posterior**, sens perjudici del recurs d'empara davant el Tribunal Constitucional.
+    referencia: |-
+      Art. 122 LJCA.
+    revisio: revisada
+
+  - id: G21-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Execució: terminis
+    enunciat: |-
+      Quan una sentència contenciosa és ferma, quins terminis s'apliquen per a la seva comunicació i per instar-ne l'execució forçosa (art. 104 LJCA)?
+    opcions:
+      - |-
+        Comunicació en deu dies; execució forçosa passats dos mesos des de la comunicació.
+      - |-
+        Comunicació en un mes; execució forçosa passats sis mesos des de la comunicació.
+      - |-
+        Comunicació en cinc dies; execució forçosa passat un mes des de la fermesa.
+      - |-
+        Comunicació en deu dies; execució forçosa passats tres mesos des de la fermesa.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 104 LJCA**, quan la sentència és ferma, es comunica en el termini de **deu dies** a l'òrgan autor de l'activitat impugnada, que l'ha de dur a terme i ha d'indicar l'òrgan responsable del compliment. Transcorreguts **dos mesos** des de la comunicació de la sentència, o el termini que s'hi fixi, qualsevol de les parts i persones afectades poden instar-ne l'**execució forçosa**. Els tres mesos corresponen a les condemnes al pagament de quantitats líquides (art. 106).
+    referencia: |-
+      Arts. 104 i 106 LJCA.
+    revisio: revisada
+
+  - id: G21-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Execució: condemna al pagament
+    enunciat: |-
+      Una sentència condemna l'Administració a pagar una quantitat líquida. Què passa si no la paga en el termini de tres mesos (art. 106 LJCA)?
+    opcions:
+      - |-
+        La condemna caduca i el creditor ha d'iniciar un nou procés declaratiu.
+      - |-
+        Es pot instar l'execució forçosa i l'interès legal es pot incrementar en dos punts.
+      - |-
+        El creditor pot embargar directament qualsevol bé demanial de l'Administració.
+      - |-
+        L'Administració pot declarar la inexecució per manca de crèdit pressupostari.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 106 LJCA**, en les condemnes al **pagament d'una quantitat líquida**, la quantitat merita l'**interès legal** des de la notificació de la sentència. Si passen **tres mesos** sense pagar, el creditor pot instar l'**execució forçosa**, i el tribunal, si aprecia falta de diligència, pot **incrementar en dos punts** l'interès legal. L'Administració no pot declarar la inexecució, i els béns demanials són inembargables.
+    referencia: |-
+      Art. 106 LJCA.
+    revisio: revisada
+
+  - id: G21-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Execució: mitjans de compliment
+    enunciat: |-
+      Quines mesures pot adoptar el tribunal davant l'incompliment dels requeriments en l'execució d'una sentència contenciosa (art. 112 LJCA)?
+    opcions:
+      - |-
+        Destituir directament l'autoritat responsable i nomenar-ne una de substituta.
+      - |-
+        Imposar multes de fins a 60.000 euros a l'administració condemnada.
+      - |-
+        Multes coercitives de 150 a 1.500 euros a les autoritats i personal responsables.
+      - |-
+        Suspendre de funcions l'òrgan responsable fins que compleixi la sentència.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 112 LJCA**, un cop transcorreguts els terminis d'execució, el tribunal pot imposar **multes coercitives de 150 a 1.500 euros** a les autoritats, els funcionaris o els agents que incompleixin els requeriments, reiterades fins al compliment, i **deduir testimoni** per exigir la responsabilitat penal que correspongui. No preveu la destitució ni la suspensió de funcions de l'òrgan.
+    referencia: |-
+      Art. 112 LJCA.
+    revisio: revisada
+
+  - id: G21-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Extensió d'efectes
+    enunciat: |-
+      En quines condicions es poden estendre a altres persones els efectes d'una sentència ferma que reconeix una situació jurídica individualitzada (art. 110 LJCA)?
+    opcions:
+      - |-
+        En qualsevol matèria, si ho demanen en dos mesos des que la sentència es publica.
+      - |-
+        Només en matèria de responsabilitat patrimonial, si el dany té la mateixa causa.
+      - |-
+        En matèria urbanística, si les persones són veïnes del mateix àmbit afectat.
+      - |-
+        En matèria tributària, de personal o d'unitat de mercat, si la situació és idèntica.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 110 LJCA**, en matèria **tributària**, de **personal** i d'**unitat de mercat**, els efectes d'una sentència ferma que reconegui una situació jurídica individualitzada es poden estendre a altres persones si es troben en una **situació idèntica** als afectats per la sentència, si el tribunal és competent per raó del territori per conèixer de les seves pretensions i si ho sol·liciten en el termini d'**un any** des de la darrera notificació de la sentència a les parts.
+    referencia: |-
+      Art. 110 LJCA.
+    revisio: revisada
+
+  - id: G21-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Revisió de sentències fermes
+    enunciat: |-
+      Quina d'aquestes és una causa del recurs de revisió contra sentències fermes del contenciós (art. 102 LJCA)?
+    opcions:
+      - |-
+        Una sentència del TEDH que declari una violació del Conveni només reparable amb la revisió.
+      - |-
+        Un canvi posterior de la jurisprudència del Tribunal Suprem sobre la mateixa qüestió.
+      - |-
+        L'aprovació d'una llei posterior que reguli la matèria de manera més favorable.
+      - |-
+        La disconformitat del recurrent amb la valoració de la prova feta pel tribunal.
+    correcta: A
+    explicacio: |-
+      L'**art. 102 LJCA** admet la revisió de sentències fermes per causes taxades: recuperació de documents decisius retinguts per força major o per la part afavorida; sentència basada en documents declarats falsos o en testimonis condemnats per fals testimoni; sentència guanyada injustament per suborn, prevaricació, violència o maquinació fraudulenta, i **sentència del Tribunal Europeu de Drets Humans** que declari una vulneració del Conveni, quan la violació persisteixi i **només es pugui reparar mitjançant la revisió**. Els canvis de jurisprudència o de llei i el desacord amb la valoració de la prova no en són causes.
+    referencia: |-
+      Art. 102 LJCA.
+    revisio: revisada
+
+  - id: G21-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Impossibilitat d'executar la sentència
+    enunciat: |-
+      L'Administració considera que és materialment impossible executar una sentència en els seus propis termes. Què ha de fer (art. 105 LJCA)?
+    opcions:
+      - |-
+        Declarar-ne la inexecució per resolució motivada del Govern o del ple.
+      - |-
+        Comunicar-ho al tribunal en dos mesos, que fixarà les mesures i la indemnització.
+      - |-
+        Suspendre'n el compliment fins que desapareguin les causes que ho impedeixen.
+      - |-
+        Interposar un recurs de revisió contra la sentència davant el Tribunal Suprem.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 105 LJCA**, no es pot **suspendre** el compliment ni declarar la **inexecució** total o parcial d'una sentència. Si hi concorren causes d'**impossibilitat material o legal** d'executar-la, l'òrgan obligat al compliment ho ha de comunicar al tribunal dins del termini de **dos mesos**, perquè el tribunal, amb audiència de les parts, n'apreciï la concurrència i adopti les mesures necessàries per assegurar la màxima efectivitat de l'executòria, fixant, si escau, la **indemnització** que procedeixi.
+    referencia: |-
+      Art. 105 LJCA.
+    revisio: revisada

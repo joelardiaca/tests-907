@@ -746,3 +746,483 @@ preguntes:
     referencia: |-
       Art. 18.1 Llei 40/2015
     revisio: revisada
+
+  - id: G13-031
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Concepte d'Administració pública
+    enunciat: |-
+      Quina personalitat jurídica té cada administració pública segons l'article 3.4 de la Llei 40/2015?
+    opcions:
+      - |-
+        Una personalitat jurídica única.
+      - |-
+        Una personalitat per a cada òrgan.
+      - |-
+        Una personalitat per a cada departament.
+      - |-
+        Cap personalitat jurídica pròpia.
+    correcta: A
+    explicacio: |-
+      Cada administració actua amb **personalitat jurídica única**, encara que reparteixi les competències entre òrgans. Una direcció general no té personalitat pròpia: la seva actuació s'imputa a l'Administració de la qual forma part.
+    referencia: |-
+      Art. 3.4 Llei 40/2015
+    revisio: revisada
+
+  - id: G13-032
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Classes d'administracions
+    enunciat: |-
+      Com s'anomenen les administracions que tenen fins generals dins d'un territori, com l'Estat o els municipis?
+    opcions:
+      - |-
+        Instrumentals.
+      - |-
+        Territorials.
+      - |-
+        Corporatives.
+      - |-
+        Consultives.
+    correcta: B
+    explicacio: |-
+      Les administracions **territorials** tenen fins generals dins d'un territori. Les **instrumentals** es creen per a finalitats determinades, i les **corporatives** agrupen persones per defensar interessos professionals o econòmics.
+    referencia: |-
+      Temari, tema 13 (classes d'administracions)
+    revisio: revisada
+
+  - id: G13-033
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Activitat administrativa
+    enunciat: |-
+      A quina modalitat d'activitat administrativa corresponen les subvencions i els ajuts?
+    opcions:
+      - |-
+        A l'activitat d'ordenació o policia.
+      - |-
+        A l'activitat de servei públic.
+      - |-
+        A l'activitat de foment.
+      - |-
+        A l'activitat sancionadora.
+    correcta: C
+    explicacio: |-
+      Les subvencions i els ajuts són activitat de **foment**. L'activitat d'ordenació o policia comprèn autoritzacions, llicències, inspecció i sanció, i la de servei públic, la prestació de serveis a la ciutadania.
+    referencia: |-
+      Temari, tema 13 (activitat i prerrogatives)
+    revisio: revisada
+
+  - id: G13-034
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Principis d'organització
+    enunciat: |-
+      Quin principi organitzatiu reparteix funcions entre òrgans d'un mateix ens, sense crear noves persones jurídiques?
+    opcions:
+      - |-
+        La descentralització.
+      - |-
+        La coordinació.
+      - |-
+        La jerarquia.
+      - |-
+        La desconcentració.
+    correcta: D
+    explicacio: |-
+      La **desconcentració** reparteix funcions entre òrgans d'un mateix ens. La **descentralització** les reparteix entre ens amb personalitat jurídica pròpia.
+    referencia: |-
+      Art. 103.1 CE
+    revisio: revisada
+
+  - id: G13-035
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Potestats reglades i discrecionals
+    enunciat: |-
+      Comprovar si una persona té la titulació exigida en una convocatòria és exercici de quin tipus de potestat?
+    opcions:
+      - |-
+        Reglada.
+      - |-
+        Discrecional.
+      - |-
+        Implícita.
+      - |-
+        De supremacia especial.
+    correcta: A
+    explicacio: |-
+      És una potestat **reglada**: la norma determina el supòsit i la conseqüència, i si concorren els requisits l'Administració ha d'adoptar la decisió prevista, sense marge d'elecció.
+    referencia: |-
+      Temari, tema 13 (potestats reglades i discrecionals)
+    revisio: revisada
+
+  - id: G13-036
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Òrgans col·legiats: acords
+    enunciat: |-
+      Com es resolen els empats en les votacions d'un òrgan col·legiat?
+    opcions:
+      - |-
+        Repetint la votació fins a tres vegades.
+      - |-
+        Amb el vot de qualitat de la presidència.
+      - |-
+        Amb el vot del vocal de més antiguitat.
+      - |-
+        Ajornant l'assumpte a la sessió següent.
+    correcta: B
+    explicacio: |-
+      Els acords s'adopten per majoria simple, llevat que es prevegi una altra majoria, i en cas d'empat decideix el **vot de qualitat de la presidència**, a qui correspon dirimir els empats.
+    referencia: |-
+      Art. 15.1 Llei 26/2010
+    revisio: revisada
+
+  - id: G13-037
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Llengua
+    enunciat: |-
+      Quina condició té el català en les administracions públiques de Catalunya?
+    opcions:
+      - |-
+        Llengua cooficial d'ús preferent només a l'Administració local.
+      - |-
+        Llengua oficial d'ús voluntari, a elecció de cada òrgan.
+      - |-
+        Llengua pròpia i d'ús normal i preferent.
+      - |-
+        Llengua d'ús exclusiu en les relacions internes.
+    correcta: C
+    explicacio: |-
+      El català és la **llengua pròpia** i d'**ús normal i preferent** de les administracions de Catalunya (art. 6.1 EAC i Llei 1/1998). En els procediments autonòmics i locals, l'ús de la llengua es regeix per la normativa autonòmica.
+    referencia: |-
+      Art. 6.1 EAC; art. 15.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G13-038
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Prerrogatives de l'Administració
+    enunciat: |-
+      Quina prerrogativa permet a l'Administració dictar actes que es presumeixen vàlids i produeixen efectes des que es dicten?
+    opcions:
+      - |-
+        L'autotutela executiva.
+      - |-
+        La potestat reglamentària.
+      - |-
+        La inderogabilitat singular.
+      - |-
+        L'autotutela declarativa.
+    correcta: D
+    explicacio: |-
+      L'**autotutela declarativa** permet dictar actes que es presumeixen vàlids i eficaços. L'**autotutela executiva** permet executar-los forçosament sense acudir als tribunals. Totes dues estan sotmeses a control judicial.
+    referencia: |-
+      Temari, tema 13 (activitat i prerrogatives)
+    revisio: revisada
+
+  - id: G13-039
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Principis d'actuació
+    enunciat: |-
+      Què exigeix el principi d'intervenció mínima de l'article 33 de la Llei 26/2010 quan es limiten drets o s'exigeixen requisits per a una activitat?
+    opcions:
+      - |-
+        Escollir la mesura menys restrictiva i motivar-ne la necessitat.
+      - |-
+        Obtenir prèviament un informe de la Comissió Jurídica Assessora.
+      - |-
+        Limitar la intervenció als casos previstos per una norma europea.
+      - |-
+        Substituir l'autorització per una declaració responsable.
+    correcta: A
+    explicacio: |-
+      El principi d'**intervenció mínima** obliga a escollir la **mesura menys restrictiva** i a **motivar-ne la necessitat** quan es limiten drets o s'exigeixen requisits per exercir una activitat.
+    referencia: |-
+      Art. 33 Llei 26/2010
+    revisio: revisada
+
+  - id: G13-040
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Principi de legalitat
+    enunciat: |-
+      Pot un acte singular dictat per un òrgan superior apartar-se d'un reglament aprovat per un òrgan inferior?
+    opcions:
+      - |-
+        Sí, perquè l'òrgan superior pot derogar-lo per al cas concret.
+      - |-
+        No, perquè un acte singular no pot vulnerar una disposició general.
+      - |-
+        Sí, sempre que l'acte es motivi i es publiqui al diari oficial.
+      - |-
+        Només si l'acte singular és favorable a la persona interessada.
+    correcta: B
+    explicacio: |-
+      Per la **inderogabilitat singular dels reglaments**, un acte singular no pot vulnerar una disposició general, **encara que el dicti un òrgan de jerarquia igual o superior** al que va aprovar la disposició.
+    referencia: |-
+      Art. 37 Llei 39/2015
+    revisio: revisada
+
+  - id: G13-041
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Formes d'atribució de les potestats
+    enunciat: |-
+      Quina d'aquestes afirmacions sobre l'atribució implícita de potestats és correcta?
+    opcions:
+      - |-
+        És la forma ordinària d'atribució de les potestats administratives.
+      - |-
+        Permet a l'Administració actuar en matèries reservades a la llei.
+      - |-
+        S'interpreta restrictivament i no pot vulnerar les reserves de llei.
+      - |-
+        Només es pot fer mitjançant una ordre del conseller competent.
+    correcta: C
+    explicacio: |-
+      L'atribució **implícita** es dedueix d'una competència expressa perquè és imprescindible per exercir-la; **s'interpreta restrictivament i no pot vulnerar les reserves de llei**. La regla general és l'atribució expressa.
+    referencia: |-
+      Temari, tema 13 (formes d'atribució)
+    revisio: revisada
+
+  - id: G13-042
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Òrgans col·legiats: secretaria
+    enunciat: |-
+      Quins drets té en les sessions la persona que exerceix la secretaria d'un òrgan col·legiat quan no n'és membre, sinó personal al servei de l'Administració?
+    opcions:
+      - |-
+        Veu i vot, com qualsevol altre membre.
+      - |-
+        Vot, però no veu.
+      - |-
+        Ni veu ni vot, només aixeca l'acta.
+      - |-
+        Veu, però no vot.
+    correcta: D
+    explicacio: |-
+      La secretaria és obligatòria i la pot exercir un vocal o una persona al servei de l'Administració; en aquest darrer cas té **veu però no vot**.
+    referencia: |-
+      Art. 15.2 Llei 26/2010; art. 16 Llei 40/2015
+    revisio: revisada
+
+  - id: G13-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Òrgans col·legiats: constitució
+    enunciat: |-
+      Si les normes pròpies d'un òrgan col·legiat preveuen una segona convocatòria sense fixar-ne el quòrum, quin s'aplica segons la Llei 26/2010?
+    opcions:
+      - |-
+        Un terç dels membres, amb un mínim de tres.
+      - |-
+        La meitat dels membres, amb un mínim de tres.
+      - |-
+        Un quart dels membres, amb un mínim de dos.
+      - |-
+        Qualsevol nombre de membres presents.
+    correcta: A
+    explicacio: |-
+      En segona convocatòria n'hi ha prou amb **un terç dels membres, amb un mínim de tres** (art. 17.6 Llei 26/2010). En primera convocatòria cal la presidència, la secretaria i almenys la meitat dels membres.
+    referencia: |-
+      Art. 17.6 Llei 26/2010
+    revisio: revisada
+
+  - id: G13-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Òrgans col·legiats: acords
+    enunciat: |-
+      En quin termini poden formular per escrit un vot particular els membres discrepants d'un òrgan col·legiat, segons la Llei 26/2010?
+    opcions:
+      - |-
+        24 hores.
+      - |-
+        72 hores.
+      - |-
+        48 hores.
+      - |-
+        Cinc dies hàbils.
+    correcta: B
+    explicacio: |-
+      El **vot particular** s'ha de formular per escrit en el termini de **72 hores** i s'incorpora a l'acord (art. 20.2 Llei 26/2010). Les 48 hores són l'antelació mínima de la convocatòria.
+    referencia: |-
+      Art. 20.2 Llei 26/2010
+    revisio: revisada
+
+  - id: G13-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Òrgans col·legiats: sessions
+    enunciat: |-
+      Quan es pot tractar en un òrgan col·legiat un assumpte que no figura a l'ordre del dia?
+    opcions:
+      - |-
+        Quan ho decideixi la presidència per raons d'urgència motivada.
+      - |-
+        Quan ho demani almenys un terç dels membres presents.
+      - |-
+        Si hi són tots els membres i la majoria declara la urgència.
+      - |-
+        Quan hi ha quòrum i cap membre s'hi oposa expressament.
+    correcta: C
+    explicacio: |-
+      Només es poden tractar assumptes fora de l'ordre del dia si hi són **presents tots els membres** i la **urgència es declara pel vot favorable de la majoria** (art. 17.4 Llei 40/2015).
+    referencia: |-
+      Art. 17.4 Llei 40/2015
+    revisio: revisada
+
+  - id: G13-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Òrgans col·legiats: acords
+    enunciat: |-
+      Quan pot ser secreta la votació en un òrgan col·legiat de l'Administració catalana?
+    opcions:
+      - |-
+        Sempre que ho demani qualsevol membre de l'òrgan.
+      - |-
+        Quan es tracti de nomenaments de persones.
+      - |-
+        Quan ho acordi l'òrgan per majoria absoluta.
+      - |-
+        Només si ho permet la regulació específica de l'òrgan.
+    correcta: D
+    explicacio: |-
+      La votació només pot ser **secreta si ho permet la regulació específica** de l'òrgan (art. 19.2 Llei 26/2010).
+    referencia: |-
+      Art. 19.2 Llei 26/2010
+    revisio: revisada
+
+  - id: G13-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Discrecionalitat tècnica
+    enunciat: |-
+      Per quins motius poden els tribunals anul·lar la valoració d'un tribunal de selecció feta en exercici de la discrecionalitat tècnica?
+    opcions:
+      - |-
+        Per arbitrarietat, error patent o desviació de poder, entre d'altres.
+      - |-
+        Per qualsevol discrepància del jutge amb la puntuació que s'ha atorgat.
+      - |-
+        Només per defectes formals en la composició o la convocatòria del tribunal.
+      - |-
+        Per manca d'unanimitat dels membres del tribunal en la valoració.
+    correcta: A
+    explicacio: |-
+      Els tribunals no substitueixen la valoració tècnica dels òrgans especialitzats, però la poden anul·lar per **desviació de poder, arbitrarietat, error patent o vulneració dels elements reglats**.
+    referencia: |-
+      Temari, tema 13 (discrecionalitat tècnica)
+    revisio: revisada
+
+  - id: G13-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Llengua
+    enunciat: |-
+      En un procediment tramitat en català per l'Administració de la Generalitat, quan no cal traduir al castellà un document que ha de produir efectes fora de Catalunya?
+    opcions:
+      - |-
+        Quan el document té caràcter purament informatiu.
+      - |-
+        Quan va a una comunitat on el català també és cooficial.
+      - |-
+        Quan la persona interessada no ho ha demanat expressament.
+      - |-
+        Quan el document s'adreça a una administració local.
+    correcta: B
+    explicacio: |-
+      L'Administració instructora ha de traduir al castellà els documents que hagin de produir efectes fora de la comunitat i els que demanin els interessats, però **no cal si van a una comunitat on la mateixa llengua és cooficial**.
+    referencia: |-
+      Art. 15 Llei 39/2015
+    revisio: revisada
+
+  - id: G13-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Deures de les persones
+    enunciat: |-
+      En el deure de col·laboració amb l'Administració (art. 18 Llei 39/2015), quina excepció es preveu a la protecció del secret professional?
+    opcions:
+      - |-
+        La legislació tributària i la de la seguretat social.
+      - |-
+        Les inspeccions de treball i les de salut pública.
+      - |-
+        La normativa sobre blanqueig de capitals i terrorisme.
+      - |-
+        Els procediments sancionadors en matèria tributària.
+    correcta: C
+    explicacio: |-
+      El deure de col·laboració respecta l'honor, la intimitat i el **secret professional**, llevat del que disposa la legislació sobre **prevenció del blanqueig de capitals i del finançament del terrorisme**.
+    referencia: |-
+      Art. 18 Llei 39/2015
+    revisio: revisada
+
+  - id: G13-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Drets reconeguts per la Llei 26/2010
+    enunciat: |-
+      Segons l'article 22 ter de la Llei 26/2010, què passa amb una prestació per cobrir necessitats essencials concedida per un error imputable exclusivament a l'Administració?
+    opcions:
+      - |-
+        S'ha de retornar el principal amb els interessos de demora.
+      - |-
+        S'ha de retornar el principal sense interessos ni recàrrecs.
+      - |-
+        S'ha de retornar el principal en un termini màxim d'un any.
+      - |-
+        S'exclou la devolució de l'import percebut.
+    correcta: D
+    explicacio: |-
+      Si l'error és **imputable exclusivament a l'Administració, s'exclou la devolució**. En els altres supòsits es reclama el principal sense interessos de demora ni recàrrecs, amb plans de devolució flexibles (redacció de la Llei 11/2026).
+    referencia: |-
+      Art. 22 ter Llei 26/2010
+    revisio: revisada

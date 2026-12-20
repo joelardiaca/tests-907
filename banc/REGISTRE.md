@@ -990,3 +990,83 @@ a cada tema general, sense inventar-ne de noves encara. Procediment per tema:
   de complementària del mateix passatge (duplicació d'òrgans, conseller primer/vicepresident,
   subdirector general no és alt càrrec, negociats, membres nats de la CJA, coordinació de les
   delegacions…). Banc: 2.950.
+
+### G11–G27 · tests de 2024 integrats (2026-12-19 i 2026-12-20)
+
+Mateix procediment. Cada esborrany (`banc/_staging/GNN-esborrany.yml.integrat`) porta a la capçalera
+les coincidències amb els apunts i les claus corregides. Com que els apunts es van fer a partir dels
+tests de 2024, la majoria de preguntes duplicaven GNN-001…010 → s'hi pregunta des d'un angle
+complementari del mateix passatge del temari.
+
+- G11, G12 (10 cada un; G12-017 era `practica` → `teorica`). G13: T13 + T13bis (20). G14: la 10
+  (signatura de sancions) venia de la Llei 30/1992 → reformulada. G15 (10).
+- G16: T16 + T16bis (20). G17: T17 + T17bis (20); la 4 (oncle polític = afinitat 3r grau) i la
+  T17bis 3, 4 i 10 tenien claus discutibles → reformulades amb el temari. G18, G19, G20 (10 cada un).
+- G21: la 4 (asseguradora: és codemandada, art. 21.1.c LJCA) tenia la clau errònia; la 2 i la 10
+  s'adapten a la LO 1/2025 (seccions dels tribunals d'instància). G22 (10). G23: 5 i 6 ambigües.
+- G24: llindars SARA de 2024–2025 (143.000/221.000) → 140.000/216.000 des de 2026 (Ordre
+  HAC/1517/2025). G25: la 1 sense clau i la 5 amb «totes ho són» → resposta única. G26: la 5 amb
+  «totes» → legislació estatal (art. 149.1.18 CE). G27: T27 + T27bis (20); reincidència exigeix
+  resolució ferma (art. 29.3.d Llei 40/2015).
+- Avisos del build (només avisos): repartiment de dificultat poc equilibrat a G13, G16 i G17 (poques
+  baixes). Es corregirà en afegir-hi les preguntes noves.
+- Banc: 3.160 preguntes. Falten G28–G35 (T32bis inclòs) i, després, preguntes noves fins a 50/tema.
+
+### G28–G35 · tests de 2024 integrats (2026-12-20)
+
+- G28 (10). G29 (10; G29-020 reequilibrada). G30 (10; fórmula de l'IVA amb `1{,}21`).
+- G31: la 5 (matrícules) tenia la clau «taxes» → segons l'art. 57 LO 2/2023 són preus públics i drets,
+  ingressos de la universitat.
+- G32: T32 + T32bis (20). La T32bis 4: l'atribució legal és del titular del departament competent en
+  funció pública (art. 6.1.i DL 1/1997); la T32bis 7 → declaració d'ofici de l'art. 62 bis; la T32bis
+  10 (torn lliure) complementa G32-010 (promoció interna).
+- G33 (10). G34: la 9 no tenia clau (25 % del DIL) i la 10 tenia opcions repetides.
+- G35: la 2 confonia exempció (art. 20) i extinció (art. 130) → eximent incompleta com a atenuant;
+  la 10 tenia «totes» → falsedat ideològica (art. 390.1.4t, no aplicable a particulars).
+- **Tests de 2024 acabats a tots els temes generals.** Banc: 3.250 preguntes.
+
+### Part general: preguntes noves fins a 50 per tema
+
+Petició de l'usuari del 20-12-2026. Estat de partida: 10 dels apunts (`revisio: pendent`) + 10 del
+test de 2024 (20 als temes bis G13, G16, G17, G27, G32) → calen 30 noves per tema (20 als bis).
+- Ids: des de GNN-021 (GNN-031 als bis). `font: nova`, `tipus: teorica`, sense camp `origen`.
+- Dificultat: total del tema cap a 10/23/17 B/M/A, tenint en compte les que ja hi ha.
+- Lletres correctes equilibrades a les noves (8/8/7/7 o 5/5/5/5). Distractors amb el criteri
+  [[distractors-plausibles]] i `llargades.R` net.
+- Repartir-les per tots els apartats del tema al temari i evitar repetir les 20/30 existents.
+- `scripts/integra_tema.R GNN --sense-revisio` i `construir_banc.R`; una línia per tema aquí.
+- G01: 30 noves (G01-021…050; B9 M9 A12) → 50. Banc: 3.280.
+- G02: 30 noves (G02-021…050; B10 M7 A13) → 50. Banc: 3.310.
+- G03: 30 noves (G03-021…050; B9 M9 A12) → 50. Banc: 3.340.
+- G04: 30 noves (G04-021…050; B9 M11 A10) → 50. Banc: 3.370.
+- G05: 30 noves (G05-021…050; B9 M9 A12) → 50. Banc: 3.400.
+- G06: 30 noves (G06-021…050; B9 M10 A11) → 50. Banc: 3.430.
+- G07: 30 noves (G07-021…050; B9 M10 A11) → 50. Banc: 3.460.
+- G08: 30 noves (G08-021…050; B10 M10 A10) → 50. Banc: 3.490.
+- G09: 30 noves (G09-021…050; B8 M9 A13) → 50. Banc: 3.520.
+- G10: 30 noves (G10-021…050; B10 M10 A10) → 50. Banc: 3.550.
+- G11: 30 noves (G11-021…050; B9 M10 A11) → 50. Banc: 3.580.
+- G12: 30 noves (G12-021…050; B6 M11 A13) → 50. Banc: 3.610.
+- G13: 20 noves (G13-031…050; B8 M4 A8) → 50. Banc: 3.630.
+- G14: 30 noves (G14-021…050; B10 M10 A10) → 50. Banc: 3.660.
+- G15: 30 noves (G15-021…050; B10 M9 A11) → 50. Banc: 3.690.
+- G16: 20 noves (G16-031…050; B8 M6 A6) → 50. Banc: 3.710.
+- G17: 20 noves (G17-031…050; B9 M3 A8) → 50. Banc: 3.730.
+- G18: 30 noves (G18-021…050; B9 M8 A13) → 50. Banc: 3.760.
+- G19: 30 noves (G19-021…050; B8 M10 A12) → 50. Banc: 3.790.
+- G20: 30 noves (G20-021…050; B9 M9 A12) → 50. Banc: 3.820.
+- G21: 30 noves (G21-021…050; B10 M11 A9) → 50. Banc: 3.850.
+- G22: 30 noves (G22-021…050; B8 M7 A15) → 50. Banc: 3.880.
+- G23: 30 noves (G23-021…050; B9 M7 A14) → 50. Banc: 3.910.
+- G24: 30 noves (G24-021…050; B8 M9 A13) → 50. Banc: 3.940.
+- G25: 30 noves (G25-021…050; B8 M9 A13) → 50. Banc: 3.970. (G24-049 substituïda després d'integrar-la: repetia G25-016 sobre la durada de la concessió; ara llindar harmonitzat d'obres.)
+- G26: 30 noves (G26-021…050; B8 M10 A12) → 50. Banc: 4.000.
+- G27: 20 noves (G27-031…050; B6 M4 A10) → 50. Banc: 4.020.
+- G28: 30 noves (G28-021…050; B8 M9 A13) → 50. Banc: 4.050.
+- G29: 30 noves (G29-021…050; B8 M8 A14) → 50. Banc: 4.080.
+- G30: 30 noves (G30-021…050; B8 M9 A13) → 50. Banc: 4.110.
+- G31: 30 noves (G31-021…050; B8 M9 A13) → 50. Banc: 4.140.
+- G32: 20 noves (G32-031…050; B6 M4 A10) → 50. Banc: 4.160.
+- G33: 30 noves (G33-021…050; B8 M9 A13) → 50. Banc: 4.190.
+- G34: 30 noves (G34-021…050; B8 M9 A13) → 50. Banc: 4.220.
+- G35: 30 noves (G35-021…050; B8 M9 A13) → 50. Banc: 4.250. Banc general complet (35 temes × 50).

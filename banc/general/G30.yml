@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       El Tribunal de Comptes enjudicia la responsabilitat comptable. La Sindicatura de Comptes exerceix la fiscalització externa i pot detectar indicis d'aquesta responsabilitat.
     revisio: pendent
+
+  - id: G30-011
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Comptabilitat pública de la Generalitat
+    origen: |-
+      test2024: tema 30, pregunta 1
+    enunciat: |-
+      Quin pla de comptabilitat pública és aplicable a la Generalitat des de l'exercici comptable iniciat l'1 de gener de 2026?
+    opcions:
+      - |-
+        El que aprova l'Ordre VEH/137/2017.
+      - |-
+        El que aprova l'Ordre ECF/119/2025.
+      - |-
+        El que aprova l'Ordre VEH/6/2019.
+      - |-
+        El Pla estatal de l'Ordre EHA/1037/2010.
+    correcta: B
+    explicacio: |-
+      La comptabilitat pública registra l'execució del pressupost. Des de l'exercici iniciat l'**1 de gener de 2026** s'aplica el Pla de comptabilitat pública aprovat per l'**Ordre ECF/119/2025**, que substitueix el de l'Ordre VEH/137/2017. L'Ordre VEH/6/2019 regula la comptabilitat de la Generalitat i les anotacions comptables electròniques.
+    referencia: |-
+      Ordre ECF/119/2025; Ordre VEH/6/2019
+    revisio: revisada
+
+  - id: G30-012
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Control intern: modalitats
+    origen: |-
+      test2024: tema 30, pregunta 2
+    enunciat: |-
+      Com a regla general, a quina modalitat de control intern de la Intervenció General estan sotmesos els departaments i el Servei Català de la Salut?
+    opcions:
+      - |-
+        A la funció interventora.
+      - |-
+        Al control financer permanent.
+      - |-
+        Al control de gestió economicofinancer.
+      - |-
+        Només al control posterior.
+    correcta: A
+    explicacio: |-
+      La **Intervenció General** és el centre de control intern de la Generalitat. Com a regla general, els departaments, les entitats autònomes administratives i el Servei Català de la Salut se sotmeten a la **funció interventora** (fiscalització prèvia, intervenció de la liquidació i del pagament, comprovació de l'aplicació dels fons). La resta d'entitats del sector públic se sotmeten al control financer, sens perjudici dels canvis de modalitat de l'art. 69 TRLFPC.
+    referencia: |-
+      Arts. 68 i 69 TRLFPC
+    revisio: revisada
+
+  - id: G30-013
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Crèdit adequat i suficient
+    origen: |-
+      test2024: tema 30, pregunta 3
+    enunciat: |-
+      Un servei costa 15.000 euros més un IVA del 21%, i la despesa pressupostària inclou íntegrament l'impost. Al nivell de vinculació aplicable hi ha 10.000 euros disponibles i cap altre saldo utilitzable. Quant crèdit falta per autoritzar la despesa?
+    opcions:
+      - |-
+        5.000 euros.
+      - |-
+        3.150 euros.
+      - |-
+        8.150 euros.
+      - |-
+        18.150 euros.
+    correcta: C
+    explicacio: |-
+      L'autorització requereix crèdit **adequat** a la naturalesa i la finalitat de la despesa i **suficient** al nivell de vinculació. El crèdit necessari és $15.000 \times 1{,}21 =18.150$ euros; amb 10.000 disponibles, en falten $18.150 - 10.000 = 8.150$ euros. Els 5.000 euros oblidarien l'IVA.
+    referencia: |-
+      Arts. 35 i 38 TRLFPC
+    revisio: revisada
+
+  - id: G30-014
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Fases de la despesa: saldos
+    origen: |-
+      test2024: tema 30, pregunta 4
+    enunciat: |-
+      Una despesa contractual s'autoritza per 40.000 euros, s'adjudica per 38.000 euros i se'n reconeixen obligacions per 30.000 euros. Quin és el saldo de disposicions?
+    opcions:
+      - |-
+        2.000 euros.
+      - |-
+        10.000 euros.
+      - |-
+        38.000 euros.
+      - |-
+        8.000 euros.
+    correcta: D
+    explicacio: |-
+      El **saldo d'autoritzacions** és $A - D = 40.000 - 38.000 = 2.000$ euros (despesa autoritzada no compromesa, que es pot alliberar). El **saldo de disposicions** és $D - O = 38.000 - 30.000 = 8.000$ euros: despesa compromesa pendent de reconeixement de l'obligació.
+    referencia: |-
+      Art. 46 TRLFPC
+    revisio: revisada
+
+  - id: G30-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Control extern: Compte general
+    origen: |-
+      test2024: tema 30, pregunta 5
+    enunciat: |-
+      Qui formula el Compte general de la Generalitat i abans de quina data s'ha de presentar a la Sindicatura de Comptes?
+    opcions:
+      - |-
+        La Intervenció General, abans del 31 de juliol de l'any següent.
+      - |-
+        El Govern, abans del 30 de juny de l'any següent al tancament.
+      - |-
+        La Intervenció General, abans del 31 d'octubre de l'any següent.
+      - |-
+        El Parlament, abans del 31 de juliol de l'any següent al tancament.
+    correcta: A
+    explicacio: |-
+      La **Intervenció General formula** el Compte general i el presenta a la **Sindicatura abans del 31 de juliol** de l'any següent. Els comptes anuals consolidats que s'hi han d'incorporar es trameten abans del 31 d'octubre (art. 81.4 TRLFPC). La Sindicatura en fa la fiscalització tècnica externa i en tramet l'informe al **Parlament**, que n'exerceix el control.
+    referencia: |-
+      Art. 81 TRLFPC; Llei 18/2010
+    revisio: revisada
+
+  - id: G30-016
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Fases de la despesa: disposició
+    origen: |-
+      test2024: tema 30, pregunta 6
+    enunciat: |-
+      Quina fase de la despesa fixa les condicions i l'import exacte i, quan escau, identifica el tercer que serà creditor si es compleix la prestació?
+    opcions:
+      - |-
+        L'autorització de la despesa.
+      - |-
+        La disposició o compromís.
+      - |-
+        El reconeixement de l'obligació.
+      - |-
+        La reserva de crèdit (RC).
+    correcta: B
+    explicacio: |-
+      En la **disposició o compromís** (D) es concreta la realització de l'obra, el servei o el subministrament, se'n fixen les condicions i l'**import exacte** i s'identifica el **tercer**. L'autorització (A) admet un import aproximat per excés i és un acte intern; la RC és una operació prèvia; el reconeixement (O) declara el crèdit exigible.
+    referencia: |-
+      Art. 46 TRLFPC
+    revisio: revisada
+
+  - id: G30-017
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Fases de la despesa en un contracte
+    origen: |-
+      test2024: tema 30, pregunta 7
+    enunciat: |-
+      En la tramitació d'un contracte, quin acte permet concretar el compromís pressupostari amb rellevància davant tercers (fase D)?
+    opcions:
+      - |-
+        L'adjudicació del contracte.
+      - |-
+        L'aprovació de l'expedient.
+      - |-
+        La recepció de la factura.
+      - |-
+        L'expedició del manament.
+    correcta: A
+    explicacio: |-
+      L'autorització (A) és un acte intern que no compromet davant tercers. La **disposició** (D) té rellevància jurídica davant tercers: en un contracte, l'**adjudicació** permet concretar el compromís. La factura forma part de la justificació del reconeixement (O), i el manament de pagament correspon al pagament proposat (P).
+    referencia: |-
+      Art. 46 TRLFPC
+    revisio: revisada
+
+  - id: G30-018
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Pagament material
+    origen: |-
+      test2024: tema 30, pregunta 8
+    enunciat: |-
+      Quin òrgan executa materialment els pagaments de la Generalitat, d'acord amb l'article 48 del text refós de la Llei de finances públiques de Catalunya?
+    opcions:
+      - |-
+        La Intervenció General de la Generalitat.
+      - |-
+        La persona titular de cada departament.
+      - |-
+        La Sindicatura de Comptes de Catalunya.
+      - |-
+        La direcció general competent en Tresoreria.
+    correcta: D
+    explicacio: |-
+      Els òrgans dels departaments autoritzen i disposen les despeses, reconeixen les obligacions i en proposen el pagament. La **direcció general competent en matèria de Tresoreria** executa materialment els pagaments (art. 48 TRLFPC). Una obligació pot estar reconeguda i proposada per al pagament i continuar pendent de pagament material.
+    referencia: |-
+      Arts. 46-48 TRLFPC
+    revisio: revisada
+
+  - id: G30-019
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Reconeixement de l'obligació
+    origen: |-
+      test2024: tema 30, pregunta 9
+    enunciat: |-
+      En un contracte de serveis, quan es pot reconèixer l'obligació, és a dir, declarar l'existència d'un crèdit exigible contra la Generalitat?
+    opcions:
+      - |-
+        Quan el contractista presenta la factura, sense cap altra comprovació.
+      - |-
+        Quan s'adjudica el contracte i se'n fixa l'import exacte.
+      - |-
+        Quan s'ha comprovat la prestació i acreditat la conformitat.
+      - |-
+        Quan la Tresoreria efectua el pagament material del deute.
+    correcta: C
+    explicacio: |-
+      El **reconeixement de l'obligació** (O) declara un crèdit exigible un cop acreditat el dret de la persona creditora: en un contracte cal comprovar que la prestació s'ha executat satisfactòriament i que se n'ha acreditat la **conformitat**. La factura forma part de la justificació, però no n'hi ha prou. L'adjudicació correspon a la disposició.
+    referencia: |-
+      Art. 46 TRLFPC
+    revisio: revisada
+
+  - id: G30-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Modificacions pressupostàries: suplement de crèdit
+    origen: |-
+      test2024: tema 30, pregunta 10
+    enunciat: |-
+      Cal fer una despesa inajornable fins a l'exercici següent i el crèdit existent és insuficient i no té caràcter ampliable. Quina figura correspon, d'acord amb l'article 39 del text refós de la Llei de finances públiques de Catalunya?
+    opcions:
+      - |-
+        Una ampliació de crèdit.
+      - |-
+        Un suplement de crèdit.
+      - |-
+        Una generació de crèdit.
+      - |-
+        Un crèdit extraordinari.
+    correcta: B
+    explicacio: |-
+      L'art. 39 TRLFPC distingeix el **crèdit extraordinari** (es dota un crèdit que no existia) i el **suplement de crèdit** (s'incrementa un crèdit **existent insuficient i no ampliable**); la via ordinària és un projecte de llei del Govern al Parlament. L'ampliació exigeix que la norma atribueixi caràcter ampliable al crèdit, i la generació, un ingrés no previst en un supòsit legal.
+    referencia: |-
+      Art. 39 TRLFPC
+    revisio: revisada
+
+  - id: G30-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Modificacions: transferència de crèdit
+    enunciat: |-
+      Quin efecte té una transferència de crèdit sobre el total del pressupost de despeses?
+    opcions:
+      - |-
+        El manté, perquè consisteix en una baixa i una alta del mateix import.
+      - |-
+        L'augmenta en l'import transferit, que es finança amb romanent de tresoreria.
+      - |-
+        El redueix, perquè el crèdit d'origen s'anul·la i no es reassigna.
+      - |-
+        L'augmenta només si la transferència es fa entre agrupacions departamentals.
+    correcta: A
+    explicacio: |-
+      La **transferència de crèdit** trasllada crèdit entre aplicacions mitjançant una **baixa** i una **alta** del mateix import, de manera que **manté el total** del pressupost de despeses. Les modificacions que augmenten el total, com la generació o l'ampliació, necessiten una font de finançament.
+    referencia: |-
+      Arts. 6 a 8 Llei 10/2026; TRLFPC
+    revisio: revisada
+
+  - id: G30-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Sindicatura de Comptes: òrgans
+    enunciat: |-
+      Quants síndics integren el Ple de la Sindicatura de Comptes de Catalunya?
+    opcions:
+      - |-
+        Cinc síndics.
+      - |-
+        Set síndics.
+      - |-
+        Nou síndics.
+      - |-
+        Dotze síndics.
+    correcta: B
+    explicacio: |-
+      El **Ple** de la Sindicatura de Comptes està integrat per **set síndics**. Dotze és el nombre de consellers de comptes del Tribunal de Comptes, no el de síndics.
+    referencia: |-
+      Llei 18/2010, de la Sindicatura de Comptes
+    revisio: revisada
+
+  - id: G30-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Tribunal de Comptes: composició
+    enunciat: |-
+      Quants consellers de comptes té el Tribunal de Comptes i qui els designa?
+    opcions:
+      - |-
+        Nou: sis el Congrés i tres el Senat.
+      - |-
+        Dotze: vuit el Congrés i quatre el Senat.
+      - |-
+        Dotze: sis el Congrés i sis el Senat.
+      - |-
+        Dotze: sis les Corts i sis el Govern.
+    correcta: C
+    explicacio: |-
+      El Tribunal de Comptes compta amb **dotze consellers de comptes**: **sis** els designa el **Congrés** i **sis** el **Senat**, per majoria de tres cinquenes parts de cada cambra. El Govern no en designa cap.
+    referencia: |-
+      Llei orgànica 2/1982, del Tribunal de Comptes
+    revisio: revisada
+
+  - id: G30-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Romanents de crèdit
+    enunciat: |-
+      Què és un romanent de crèdit?
+    opcions:
+      - |-
+        L'excés dels drets liquidats sobre la previsió inicial d'ingressos.
+      - |-
+        La part d'una obligació reconeguda que encara no s'ha pagat.
+      - |-
+        La diferència entre la despesa autoritzada i la compromesa.
+      - |-
+        Una dotació de despesa que ha quedat sense aplicar.
+    correcta: D
+    explicacio: |-
+      El **romanent de crèdit** és una **dotació de despesa que ha quedat sense aplicar**. No s'ha de confondre amb el **romanent de tresoreria**, que és una magnitud financera de tancament que, quan la normativa ho permet, pot finançar una modificació. La part no pagada d'una obligació és una obligació pendent de pagament, i la diferència entre autoritzat i compromès és el saldo d'autoritzacions.
+    referencia: |-
+      Art. 37 TRLFPC
+    revisio: revisada
+
+  - id: G30-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Fases d'execució: reserva de crèdit
+    enunciat: |-
+      Què fa la reserva de crèdit (RC) en la tramitació d'una despesa?
+    opcions:
+      - |-
+        Reté saldo disponible per a l'actuació prevista, com a operació prèvia.
+      - |-
+        Compromet la despesa davant el tercer que ha resultat adjudicatari.
+      - |-
+        Declara l'existència d'un crèdit exigible contra la Generalitat.
+      - |-
+        Ordena a la Tresoreria la sortida material dels fons.
+    correcta: A
+    explicacio: |-
+      La **reserva de crèdit (RC)** **reté saldo disponible** per a l'actuació que es vol tramitar. És una operació **prèvia** a les fases jurídiques de la despesa que defineix l'art. 46 TRLFPC: autorització, disposició, reconeixement de l'obligació i pagament proposat.
+    referencia: |-
+      Art. 46 TRLFPC
+    revisio: revisada
+
+  - id: G30-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Tribunal de Comptes: naturalesa
+    enunciat: |-
+      De qui depèn directament el Tribunal de Comptes, d'acord amb l'article 136 de la Constitució?
+    opcions:
+      - |-
+        Del Govern de l'Estat, mitjançant el ministeri d'Hisenda.
+      - |-
+        De les Corts Generals.
+      - |-
+        Del Consell General del Poder Judicial.
+      - |-
+        Del Tribunal Suprem, com a sala especialitzada.
+    correcta: B
+    explicacio: |-
+      El Tribunal de Comptes és el **suprem òrgan fiscalitzador** dels comptes i de la gestió econòmica del sector públic. **Depèn directament de les Corts Generals** en els termes de l'art. 136 CE i exerceix les seves funcions amb independència. No forma part del poder judicial ni del Govern.
+    referencia: |-
+      Art. 136 CE; Llei orgànica 2/1982
+    revisio: revisada
+
+  - id: G30-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Compromisos d'exercicis futurs
+    enunciat: |-
+      Què és un compromís de despesa pluriennal?
+    opcions:
+      - |-
+        Un crèdit que es pot ampliar durant diversos exercicis sense límit.
+      - |-
+        Una despesa autoritzada que es paga en diversos terminis dins l'any.
+      - |-
+        Un compromís de despesa que afecta crèdits d'exercicis posteriors.
+      - |-
+        Un romanent que s'incorpora successivament a diversos pressupostos.
+    correcta: C
+    explicacio: |-
+      Un **compromís pluriennal** és un compromís de despesa que **afecta crèdits d'exercicis posteriors**. Permet contractar o programar actuacions que abasten diversos anys, com un servei adjudicat per tres anys amb càrrec a tres pressupostos successius.
+    referencia: |-
+      Art. 36 TRLFPC
+    revisio: revisada
+
+  - id: G30-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Modalitats de control intern
+    enunciat: |-
+      Quina modalitat de control analitza l'ús dels recursos públics des de la perspectiva de l'economia, l'eficiència i l'eficàcia?
+    opcions:
+      - |-
+        La funció interventora sobre els expedients de despesa.
+      - |-
+        El control posterior de les operacions ja tramitades.
+      - |-
+        La fiscalització prèvia dels actes amb efectes econòmics.
+      - |-
+        El control de gestió en l'àmbit economicofinancer.
+    correcta: D
+    explicacio: |-
+      El **control de gestió en l'àmbit economicofinancer** analitza l'ús dels recursos i el funcionament de la gestió des de la perspectiva de l'**economia**, l'**eficiència** i l'**eficàcia**. La funció interventora, que inclou la fiscalització prèvia, examina actes i expedients amb efectes econòmics, i el control posterior revisa operacions ja tramitades.
+    referencia: |-
+      Arts. 68 i 69 TRLFPC
+    revisio: revisada
+
+  - id: G30-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Acumulació de fases
+    enunciat: |-
+      Què implica tramitar una despesa mitjançant una anotació ADO?
+    opcions:
+      - |-
+        S'acumulen A, D i O en una anotació, però cal complir els requisits de cada fase.
+      - |-
+        Es prescindeix de la fase de disposició perquè no hi ha cap tercer identificat.
+      - |-
+        S'autoritza la despesa i se n'ordena el pagament sense comprovar la prestació.
+      - |-
+        Es reconeix l'obligació abans que la despesa estigui autoritzada, per urgència.
+    correcta: A
+    explicacio: |-
+      Quan el procediment i les instruccions comptables ho permeten, es poden **acumular fases** en una mateixa anotació, com AD o **ADO** (autorització, disposició i reconeixement de l'obligació). L'acumulació no elimina cap fase: els **requisits de cadascuna** s'han de complir igualment, inclosa la comprovació de la prestació abans de reconèixer l'obligació.
+    referencia: |-
+      Art. 46 TRLFPC; instruccions de comptabilitat
+    revisio: revisada
+
+  - id: G30-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Incorporació de romanents
+    enunciat: |-
+      Quina és la regla general aplicable als crèdits que queden sense aplicar en tancar l'exercici?
+    opcions:
+      - |-
+        S'incorporen automàticament al pressupost de l'exercici següent per l'import sobrant.
+      - |-
+        S'anul·len, llevat dels supòsits d'incorporació que preveu la normativa.
+      - |-
+        Es transfereixen al fons de contingència del pressupost de l'exercici següent.
+      - |-
+        Es mantenen disponibles fins al 31 de gener de l'any següent per a noves despeses.
+    correcta: B
+    explicacio: |-
+      La regla de tancament és l'**anul·lació** dels crèdits sobrants. Només es poden incorporar a l'exercici següent en els supòsits de l'**art. 37 TRLFPC** i de la llei anual, com determinats crèdits d'operacions de capital, crèdits que garanteixen compromisos anteriors o crèdits finançats amb ingressos afectats que compleixen els requisits.
+    referencia: |-
+      Art. 37 TRLFPC; art. 11 Llei 10/2026
+    revisio: revisada
+
+  - id: G30-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Intervenció General: funcions
+    enunciat: |-
+      A més de ser el centre de control intern, de quines matèries és centre directiu la Intervenció General, d'acord amb l'article 64 del TRLFPC?
+    opcions:
+      - |-
+        De la tresoreria, de l'endeutament i dels avals de la Generalitat.
+      - |-
+        De l'elaboració del pressupost i de les seves modificacions.
+      - |-
+        De la comptabilitat pública i de la gestió de subvencions i ajuts.
+      - |-
+        De la contractació centralitzada i del patrimoni de la Generalitat.
+    correcta: C
+    explicacio: |-
+      Segons l'art. 64 TRLFPC, la Intervenció General és també el **centre directiu de la comptabilitat pública** de la Generalitat i de la **gestió de subvencions i ajuts** en l'àmbit de l'Administració i del seu sector públic, amb funcions de seguiment i control. Actua amb autonomia respecte dels òrgans controlats, mitjançant la seva estructura central i les intervencions delegades.
+    referencia: |-
+      Art. 64 TRLFPC
+    revisio: revisada
+
+  - id: G30-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Objeccions i discrepàncies
+    enunciat: |-
+      Si l'objecció que suspèn un expedient la formula la mateixa Intervenció General i l'òrgan gestor hi discrepa, qui resol la discrepància?
+    opcions:
+      - |-
+        La persona titular del departament competent en finances.
+      - |-
+        El Parlament, mitjançant la comissió competent.
+      - |-
+        La Sindicatura de Comptes de Catalunya.
+      - |-
+        El Govern.
+    correcta: D
+    explicacio: |-
+      Segons l'art. 67 TRLFPC, resol el **Govern** quan l'objecció prové de la **mateixa Intervenció General** o quan es manté la discrepància després de la primera resolució. El Parlament i la Sindicatura exerceixen el control extern; no resolen discrepàncies del control intern.
+    referencia: |-
+      Art. 67 TRLFPC
+    revisio: revisada
+
+  - id: G30-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sindicatura de Comptes: actuacions
+    enunciat: |-
+      Com pot iniciar les seves actuacions de fiscalització la Sindicatura de Comptes?
+    opcions:
+      - |-
+        Per mandat legal, a instància del Parlament o d'ofici.
+      - |-
+        Per mandat legal o a petició del Govern, però no d'ofici.
+      - |-
+        A instància del Parlament o de qualsevol persona que ho sol·liciti.
+      - |-
+        Per encàrrec del Tribunal de Comptes o a petició del Govern.
+    correcta: A
+    explicacio: |-
+      La Sindicatura actua **per mandat legal**, **a instància del Parlament** o **d'ofici**. Les actuacions donen lloc a informes de fiscalització, en la tramitació dels quals l'entitat fiscalitzada pot presentar al·legacions; un cop aprovats pel Ple, es trameten al Parlament i es publiquen.
+    referencia: |-
+      Llei 18/2010, de la Sindicatura de Comptes
+    revisio: revisada
+
+  - id: G30-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tribunal de Comptes: funció fiscalitzadora
+    enunciat: |-
+      Com es caracteritza la funció fiscalitzadora del Tribunal de Comptes?
+    opcions:
+      - |-
+        És interna, prèvia i vinculant.
+      - |-
+        És externa, permanent i consuntiva.
+      - |-
+        És externa, prèvia i suspensiva.
+      - |-
+        És interna, periòdica i consultiva.
+    correcta: B
+    explicacio: |-
+      La funció fiscalitzadora del Tribunal de Comptes és **externa**, **permanent** i **consuntiva**: examina la gestió economicofinancera un cop realitzada i comprova si s'ha sotmès als principis de legalitat, eficiència i economia. El resultat es concreta en informes, memòries, mocions o notes que es posen en coneixement de les Corts Generals o, quan correspon, de l'assemblea legislativa autonòmica.
+    referencia: |-
+      Llei orgànica 2/1982 i Llei 7/1988
+    revisio: revisada
+
+  - id: G30-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Sindicatura de Comptes: naturalesa
+    enunciat: |-
+      Quina relació té la Sindicatura de Comptes de Catalunya amb el Parlament?
+    opcions:
+      - |-
+        És un òrgan del Govern adscrit al departament competent en finances públiques.
+      - |-
+        Depèn del Tribunal de Comptes, que n'aprova cada any el pla de fiscalització.
+      - |-
+        En depèn orgànicament, amb autonomia organitzativa, funcional i pressupostària.
+      - |-
+        És una comissió parlamentària permanent integrada per diputats i síndics.
+    correcta: C
+    explicacio: |-
+      L'art. 80 EAC i la Llei 18/2010 regulen la Sindicatura, que **depèn orgànicament del Parlament** i té **autonomia organitzativa, funcional i pressupostària**. Fa la fiscalització tècnica externa de la Generalitat, del sector públic local i dels altres ens que comprèn la llei. No forma part del Govern ni depèn del Tribunal de Comptes, tot i que s'hi pot coordinar.
+    referencia: |-
+      Art. 80 EAC; Llei 18/2010
+    revisio: revisada
+
+  - id: G30-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Supervisió contínua
+    enunciat: |-
+      Per quin procediment es duu a terme la supervisió contínua del sector públic institucional de la Generalitat, d'acord amb l'article 71.6 del TRLFPC?
+    opcions:
+      - |-
+        Per la funció interventora prèvia.
+      - |-
+        Per una auditoria de la Sindicatura de Comptes.
+      - |-
+        Per l'avaluació de polítiques públiques.
+      - |-
+        Pel procediment de control financer.
+    correcta: D
+    explicacio: |-
+      L'art. 71.6 TRLFPC regula la **supervisió contínua** del sector públic institucional i disposa que es duu a terme pel **procediment de control financer** de la Intervenció General. És, per tant, control intern; la Sindicatura fa control extern i l'avaluació de polítiques públiques és una altra eina.
+    referencia: |-
+      Art. 71.6 TRLFPC
+    revisio: revisada
+
+  - id: G30-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tribunal de Comptes: funció jurisdiccional
+    enunciat: |-
+      Quin és l'objectiu de l'enjudiciament de la responsabilitat comptable que fa el Tribunal de Comptes?
+    opcions:
+      - |-
+        Determinar-la i, si escau, obtenir el reintegrament del dany causat als fons públics.
+      - |-
+        Imposar sancions administratives als gestors que han infringit la normativa pressupostària.
+      - |-
+        Declarar la nul·litat dels actes de gestió pressupostària que són contraris a dret.
+      - |-
+        Determinar-la i, si escau, imposar les penes de presó i d'inhabilitació corresponents.
+    correcta: A
+    explicacio: |-
+      La **funció jurisdiccional comptable** enjudicia la responsabilitat de qui gestiona, recapta, custodia o utilitza cabals o efectes públics i hi causa un perjudici. La seva finalitat és determinar aquesta responsabilitat i, si escau, el **reintegrament del dany**. No imposa penes, que corresponen a la jurisdicció penal, ni sancions administratives, ni anul·la actes.
+    referencia: |-
+      Llei orgànica 2/1982 i Llei 7/1988
+    revisio: revisada
+
+  - id: G30-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Vinculació dels crèdits
+    enunciat: |-
+      D'acord amb l'article 5 de la Llei 10/2026, a quin nivell vinculen, amb caràcter general, els crèdits del capítol II finançats amb recursos propis?
+    opcions:
+      - |-
+        Per secció, programa i article.
+      - |-
+        Per servei, programa i capítol.
+      - |-
+        Per servei, programa i concepte.
+      - |-
+        Per secció i capítol, sense distingir programa.
+    correcta: B
+    explicacio: |-
+      L'art. 5 de la Llei 10/2026 estableix que els crèdits del capítol II finançats amb recursos propis vinculen, en general, per **servei, programa i capítol**. Determinats conceptes o aplicacions tenen una vinculació més detallada. El nivell de vinculació és l'àmbit en què es comprova si hi ha crèdit suficient.
+    referencia: |-
+      Art. 5 Llei 10/2026
+    revisio: revisada
+
+  - id: G30-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Vinculació dels crèdits finalistes
+    enunciat: |-
+      Quina particularitat té, com a regla general, la vinculació dels crèdits finalistes o afectats?
+    opcions:
+      - |-
+        Vinculen a nivell de secció, sense distingir programa.
+      - |-
+        No vinculen fins que s'ha recaptat l'ingrés afectat.
+      - |-
+        Incorporen el codi de finançament a la vinculació.
+      - |-
+        Vinculen per capítol, perquè no admeten transferències.
+    correcta: C
+    explicacio: |-
+      Els crèdits **finalistes o afectats** incorporen, com a regla general, el **codi de finançament** a la vinculació. D'aquesta manera, la suficiència del crèdit es comprova separadament per a cada font de finançament i els recursos afectats no financen altres despeses.
+    referencia: |-
+      Art. 5 Llei 10/2026
+    revisio: revisada
+
+  - id: G30-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Modificacions: generació de crèdit
+    enunciat: |-
+      Quin requisit general exigeix l'article 9 de la Llei 10/2026 perquè un ingrés generi crèdit, i quina particularitat té el finançament de tercers per a una finalitat específica?
+    opcions:
+      - |-
+        Que s'hagi liquidat; per a tercers, n'hi ha prou amb la sol·licitud formal de l'ajut.
+      - |-
+        Que figuri a la previsió inicial; per a tercers, cal que s'hagi cobrat íntegrament.
+      - |-
+        Que s'hagi recaptat; per a tercers, cal a més un acord del Govern per a cada cas.
+      - |-
+        Que s'hagi recaptat; per a tercers, basta el reconeixement de l'obligació d'aportar-lo.
+    correcta: D
+    explicacio: |-
+      L'art. 9 de la Llei 10/2026 exigeix amb caràcter general que l'ingrés **s'hagi recaptat**. Si es tracta de finançament de tercers per a una finalitat específica, es pot generar crèdit amb el **document que acrediti el reconeixement de l'obligació d'aportar els fons**; en aquest cas, el pagament queda generalment condicionat a la recepció efectiva de l'ingrés. La llei preveu altres excepcions expresses.
+    referencia: |-
+      Art. 9 Llei 10/2026
+    revisio: revisada
+
+  - id: G30-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Avançaments de Tresoreria
+    enunciat: |-
+      Quin límit anual tenen els avançaments de Tresoreria que preveu l'article 40 del TRLFPC per atendre pagaments inajornables?
+    opcions:
+      - |-
+        El 2 % dels crèdits del pressupost corresponent.
+      - |-
+        El 5 % dels crèdits del pressupost corresponent.
+      - |-
+        L'1 % dels crèdits del pressupost corresponent.
+      - |-
+        El 2 % dels ingressos tributaris de l'exercici anterior.
+    correcta: A
+    explicacio: |-
+      L'art. 40 TRLFPC regula els **avançaments de Tresoreria** per atendre pagaments inajornables en els supòsits taxats, amb un màxim anual del **2 % dels crèdits** del pressupost corresponent. És una via excepcional, diferent del crèdit extraordinari i del suplement de crèdit de l'art. 39.
+    referencia: |-
+      Art. 40 TRLFPC
+    revisio: revisada
+
+  - id: G30-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Transferències: límits el 2026
+    enunciat: |-
+      Quina limitació té el 2026 una transferència de crèdit, d'acord amb la Llei 10/2026?
+    opcions:
+      - |-
+        No pot habilitar una aplicació pressupostària nova, que requereix llei.
+      - |-
+        No pot crear crèdits destinats a subvencions nominatives.
+      - |-
+        No pot minorar crèdits del capítol II finançats amb recursos propis.
+      - |-
+        No es pot fer entre programes que pertanyen a una mateixa política.
+    correcta: B
+    explicacio: |-
+      El 2026 una transferència **no pot crear crèdits destinats a subvencions nominatives**. La Llei 10/2026 sí que permet **habilitar una aplicació nova** mitjançant una transferència, amb les limitacions de l'art. 8, que protegeixen, entre d'altres, determinats crèdits nominatius, els crèdits ampliables ja ampliats, els romanents incorporats i els crèdits vinculats a ingressos finalistes.
+    referencia: |-
+      Art. 8 Llei 10/2026
+    revisio: revisada
+
+  - id: G30-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Modificacions: ampliació de crèdit
+    enunciat: |-
+      Quins dels crèdits següents preveu l'article 10 de la Llei 10/2026 com a ampliables?
+    opcions:
+      - |-
+        Els crèdits del capítol II dels departaments que n'hagin esgotat la dotació inicial.
+      - |-
+        Els crèdits d'inversions reals que es financin amb el romanent de tresoreria.
+      - |-
+        Determinats crèdits de prestacions de dret subjectiu, classes passives i farmàcia.
+      - |-
+        Els crèdits per a subvencions nominatives que superin la previsió inicial.
+    correcta: C
+    explicacio: |-
+      L'art. 10 de la Llei 10/2026 atribueix caràcter ampliable, entre d'altres, a determinats crèdits per a **prestacions de dret subjectiu**, **classes passives** i **farmàcia**. L'ampliació incrementa la dotació d'aquests crèdits dins dels límits i amb el finançament previstos; esgotar la dotació no fa ampliable un crèdit.
+    referencia: |-
+      Art. 10 Llei 10/2026
+    revisio: revisada
+
+  - id: G30-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Competència per autoritzar modificacions
+    enunciat: |-
+      Qui autoritza, amb caràcter general, les ampliacions i les incorporacions de crèdit el 2026, d'acord amb l'article 12 de la Llei 10/2026?
+    opcions:
+      - |-
+        El Govern, a proposta de la persona titular del departament afectat.
+      - |-
+        El Parlament, mitjançant una llei específica per a cada modificació.
+      - |-
+        La persona titular del departament que gestiona el crèdit afectat.
+      - |-
+        La persona titular del departament competent en finances públiques.
+    correcta: D
+    explicacio: |-
+      L'art. 12 de la Llei 10/2026 distribueix les competències entre el Govern, el departament competent en finances públiques i els òrgans gestors. La **persona titular de finances públiques** autoritza, amb caràcter general, les **ampliacions** i les **incorporacions**, i també les generacions que no estiguin atribuïdes al Govern o a l'òrgan gestor. La competència la fixa cada llei anual.
+    referencia: |-
+      Art. 12 Llei 10/2026
+    revisio: revisada
+
+  - id: G30-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Compromisos pluriennals: límits
+    enunciat: |-
+      Quins supòsits de l'article 36.2 del TRLFPC queden fora del límit ordinari de quatre exercicis aplicable als compromisos pluriennals?
+    opcions:
+      - |-
+        Els arrendaments de béns immobles i les càrregues de l'endeutament.
+      - |-
+        Les inversions reals i les transferències de capital.
+      - |-
+        Els contractes de béns i serveis i els actius financers.
+      - |-
+        Les transferències corrents derivades de convenis i els arrendaments.
+    correcta: A
+    explicacio: |-
+      L'art. 36.2 TRLFPC admet compromisos pluriennals per a inversions reals i transferències de capital (a), transferències corrents derivades de normes amb rang de llei, convenis o contractes programa (b), béns i serveis derivats de contractes (c), arrendaments d'immobles (d), càrregues de l'endeutament (e) i actius financers (f). El límit ordinari de **quatre exercicis** de l'art. 36.3 afecta les lletres a, b, c i f; els **arrendaments** i les **càrregues de l'endeutament** en queden fora.
+    referencia: |-
+      Art. 36 TRLFPC
+    revisio: revisada
+
+  - id: G30-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Compromisos pluriennals: Llei 11/2026
+    enunciat: |-
+      Quin canvi va introduir la Llei 11/2026 en la lletra c de l'article 36.2 del TRLFPC, referida a les despeses de béns i serveis derivades de contractes?
+    opcions:
+      - |-
+        Va limitar aquests compromisos als contractes de més de 100.000 euros.
+      - |-
+        Va suprimir la condició que contractar per un any fos impossible o antieconòmic.
+      - |-
+        Va excloure aquests contractes del límit ordinari de quatre exercicis.
+      - |-
+        Va exigir autorització del Parlament per als contractes de més de quatre anys.
+    correcta: B
+    explicacio: |-
+      La **Llei 11/2026** va modificar la lletra c. La redacció vigent es refereix a les despeses de béns i serveis derivades de contractes de la legislació del sector públic. La redacció anterior hi afegia la condició que **contractar per un any fos impossible o antieconòmic**, que ha desaparegut. Aquests contractes continuen subjectes al límit ordinari d'exercicis.
+    referencia: |-
+      Art. 36.2.c TRLFPC, modificat per la Llei 11/2026
+    revisio: revisada
+
+  - id: G30-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Obligacions d'exercicis anteriors
+    enunciat: |-
+      Una prestació es va executar correctament l'any anterior a l'empara d'un compromís vàlid, però l'obligació no es va poder reconèixer per una causa justificada. Quina figura cal examinar?
+    opcions:
+      - |-
+        Una incorporació del romanent de crèdit de l'exercici tancat.
+      - |-
+        Un compromís de despesa pluriennal a càrrec de l'exercici vigent.
+      - |-
+        La seva aplicació al pressupost vigent (art. 38.2 TRLFPC).
+      - |-
+        Un suplement de crèdit, perquè la despesa és inajornable.
+    correcta: C
+    explicacio: |-
+      Quan una obligació d'un exercici anterior no es va poder reconèixer per una causa justificada, cal examinar la seva **aplicació al pressupost vigent** d'acord amb l'**art. 38.2 TRLFPC**. La incorporació de romanents serveix per traslladar un saldo de crèdit no utilitzat, no per imputar una obligació concreta, i el suplement de crèdit respon a una insuficiència davant d'una despesa inajornable.
+    referencia: |-
+      Art. 38.2 TRLFPC
+    revisio: revisada
+
+  - id: G30-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Fiscalització: informe condicionat
+    enunciat: |-
+      En fiscalitzar un expedient, la Intervenció detecta l'omissió d'un tràmit que no és essencial. Què pot fer?
+    opcions:
+      - |-
+        Formular una objecció que suspèn l'expedient fins que la resolgui el Govern.
+      - |-
+        Emetre un informe desfavorable i ordenar l'arxivament de l'expedient.
+      - |-
+        Remetre l'expedient a la Sindicatura perquè en valori l'esmena.
+      - |-
+        Emetre un informe favorable condicionat a l'esmena del tràmit.
+    correcta: D
+    explicacio: |-
+      Quan el tràmit o requisit omès **no és essencial**, es pot emetre un **informe favorable condicionat a l'esmena**. La fiscalització desfavorable amb suspensió de l'expedient (art. 66 TRLFPC) es reserva per a supòsits com el crèdit insuficient o inadequat, la incompetència de l'òrgan, la manca de requisits essencials o les irregularitats greus en la justificació.
+    referencia: |-
+      Arts. 65 a 67 TRLFPC
+    revisio: revisada
+
+  - id: G30-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Sindicatura de Comptes: síndic major
+    enunciat: |-
+      Com es designa el síndic major de la Sindicatura de Comptes i per a quin període?
+    opcions:
+      - |-
+        El proposa el Ple entre els síndics i el nomena la presidència de la Generalitat, per tres anys.
+      - |-
+        L'elegeix el Ple del Parlament per tres cinquenes parts entre els síndics, per sis anys.
+      - |-
+        El proposa el Ple entre els síndics i el nomena la presidència del Parlament, per sis anys.
+      - |-
+        El nomena el Govern a proposta del Ple, entre els síndics, per tres anys renovables una vegada.
+    correcta: A
+    explicacio: |-
+      El **síndic major** és proposat pel **Ple** de la Sindicatura entre els seus membres i nomenat per la **presidència de la Generalitat** per **tres anys**. Representa la institució i presideix el Ple i la Comissió de Govern, formada pel síndic major i dos síndics designats pel Ple.
+    referencia: |-
+      Llei 18/2010, de la Sindicatura de Comptes
+    revisio: revisada
+
+  - id: G30-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tribunal de Comptes: mandat i presidència
+    enunciat: |-
+      Quin és el mandat dels consellers de comptes del Tribunal de Comptes i com es nomena la presidència del Tribunal?
+    opcions:
+      - |-
+        Sis anys; la presidència l'elegeix el Congrés per majoria absoluta, per tres anys.
+      - |-
+        Nou anys; la presidència la nomena el rei, a proposta del Ple, per tres anys.
+      - |-
+        Nou anys; la presidència la nomena el Govern, a proposta del Ple, per cinc anys.
+      - |-
+        Dotze anys; la presidència la nomena el rei, a proposta del Ple, per nou anys.
+    correcta: B
+    explicacio: |-
+      Els consellers de comptes tenen un mandat de **nou anys**. La **presidència** la nomena el **rei**, a proposta del Ple, per **tres anys**. Entre els òrgans del Tribunal hi ha el Ple, la Secció de Fiscalització i la Secció d'Enjudiciament.
+    referencia: |-
+      Llei orgànica 2/1982, del Tribunal de Comptes
+    revisio: revisada

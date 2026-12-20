@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       En el projecte de col·laboració amb la Fundació, l'estada consistia en sis mesos de pràctiques. Amb una valoració favorable es preveia un conveni individual entre el departament i la Fundació, sense vinculació laboral.
     revisio: pendent
+
+  - id: G34-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      II Pla d'Igualtat: objectius generals
+    origen: |-
+      test2024: tema 34, pregunta 1
+    enunciat: |-
+      Quin dels enunciats següents correspon a un dels tres objectius generals del II Pla d'Igualtat de Gènere de l'Administració de la Generalitat?
+    opcions:
+      - |-
+        Assolir la paritat en tots els cossos de seguretat i emergències.
+      - |-
+        Garantir la igualtat efectiva en la presa de decisions i la governança.
+      - |-
+        Eliminar del tot la bretxa retributiva abans que acabi la vigència.
+      - |-
+        Aconseguir la paritat en totes les meses sectorials de negociació.
+    correcta: B
+    explicacio: |-
+      Els tres objectius generals del II Pla són: **reforçar les estructures i eines** de la transversalitat de gènere; **garantir la igualtat efectiva en la presa de decisions, la representació i la governança**; i garantir la **tolerància zero** davant la discriminació i les violències masclistes i LGBTI-fòbiques. Es despleguen en set àmbits d'intervenció.
+    referencia: |-
+      II Pla d'Igualtat de Gènere 2023–2027
+    revisio: revisada
+
+  - id: G34-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Programa DIL: selecció
+    origen: |-
+      test2024: tema 34, pregunta 2
+    enunciat: |-
+      Com es distribueix la puntuació del concurs de mèrits de les convocatòries restringides del Programa DIL, d'acord amb l'article 25.2 del VI Conveni col·lectiu únic?
+    opcions:
+      - |-
+        Preparació professional, 90%, i coneixement de català, 10%.
+      - |-
+        Preparació professional, 70%, i entrevista personal, 30%.
+      - |-
+        Experiència, 50%; formació, 40%, i coneixement de català, 10%.
+      - |-
+        Prova pràctica, 80%, i coneixement de català, 20%.
+    correcta: A
+    explicacio: |-
+      Les convocatòries restringides del Programa DIL es fan per **concurs de mèrits**: la **preparació professional** representa el **90%** de la puntuació i el **coneixement de català**, el **10%**. La preparació es pot acreditar amb formació ocupacional, programes d'inserció i experiència en tasques iguals o similars.
+    referencia: |-
+      Art. 25.2 VI Conveni col·lectiu únic
+    revisio: revisada
+
+  - id: G34-013
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Perspectiva de gènere
+    origen: |-
+      test2024: tema 34, pregunta 3
+    enunciat: |-
+      Com s'anomena la manera d'analitzar una norma o una política tenint en compte les diferents situacions de partida de dones i homes i els efectes que pot tenir sobre les desigualtats?
+    opcions:
+      - |-
+        Acció positiva.
+      - |-
+        Igualtat formal.
+      - |-
+        Perspectiva de gènere.
+      - |-
+        Discriminació per associació.
+    correcta: C
+    explicacio: |-
+      La **perspectiva de gènere** analitza una activitat, una norma o una política tenint en compte les situacions de partida de dones i homes i els seus efectes sobre les desigualtats. La transversalitat la incorpora a tots els àmbits i fases. L'acció positiva són mesures específiques per compensar un desavantatge, i la igualtat formal es limita a la igualtat jurídica.
+    referencia: |-
+      Art. 41 EAC; Llei 17/2015
+    revisio: revisada
+
+  - id: G34-014
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Marc estatutari: art. 41 EAC
+    origen: |-
+      test2024: tema 34, pregunta 4
+    enunciat: |-
+      Com configura l'article 41 de l'Estatut d'autonomia de Catalunya la perspectiva de gènere?
+    opcions:
+      - |-
+        Com un principi rector de les polítiques públiques.
+      - |-
+        Com un dret fonamental invocable davant els tribunals.
+      - |-
+        Com una competència compartida amb l'Estat.
+      - |-
+        Com un deure exclusiu del Parlament de Catalunya.
+    correcta: A
+    explicacio: |-
+      L'art. 41 EAC configura la perspectiva de gènere com a **principi rector**: els poders públics han de garantir la igualtat d'oportunitats en l'ocupació, la formació i la retribució, incorporar la perspectiva de gènere a les polítiques i abordar integralment les violències contra les dones. La competència en polítiques de gènere és **exclusiva** de la Generalitat (art. 153 EAC).
+    referencia: |-
+      Arts. 41 i 153 EAC
+    revisio: revisada
+
+  - id: G34-015
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Oficina d'Igualtat de Tracte i No-discriminació
+    origen: |-
+      test2024: tema 34, pregunta 5
+    enunciat: |-
+      Quina naturalesa té l'Oficina d'Igualtat de Tracte i No-discriminació d'acord amb la redacció de l'article 33 de la Llei 19/2020 introduïda per la Llei 11/2026?
+    opcions:
+      - |-
+        Organisme autònom amb personalitat jurídica pròpia adscrit al Parlament.
+      - |-
+        Òrgan col·legiat consultiu del Govern, sense independència funcional.
+      - |-
+        Secció especialitzada del Síndic de Greuges, sense òrgans propis.
+      - |-
+        Òrgan unipersonal amb independència funcional que ret comptes al Parlament.
+    correcta: D
+    explicacio: |-
+      L'**Oficina d'Igualtat de Tracte i No-discriminació** vetlla pel compliment de la Llei 19/2020 en els àmbits públic i privat. Després de la Llei 11/2026 és un **òrgan administratiu unipersonal** adscrit al departament competent en igualtat, amb **independència funcional** i rendició de comptes directa davant el **Parlament**. Abans s'anomenava Organisme de Protecció i Promoció de la Igualtat de Tracte i la No-discriminació.
+    referencia: |-
+      Art. 33 Llei 19/2020
+    revisio: revisada
+
+  - id: G34-016
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      II Pla d'Igualtat: seguiment
+    origen: |-
+      test2024: tema 34, pregunta 6
+    enunciat: |-
+      Quin òrgan és l'espai principal de participació en el seguiment i l'avaluació del II Pla d'Igualtat de Gènere de l'Administració de la Generalitat?
+    opcions:
+      - |-
+        L'Institut Català de les Dones.
+      - |-
+        L'Òrgan Paritari de Polítiques d'Igualtat.
+      - |-
+        La Comissió Tècnica de la Funció Pública.
+      - |-
+        L'Oficina d'Igualtat de Tracte i No-discriminació.
+    correcta: B
+    explicacio: |-
+      L'**Òrgan Paritari de Polítiques d'Igualtat** (OPPI), amb representació de l'Administració i de les organitzacions sindicals, és l'espai principal de participació en el seguiment i l'avaluació del Pla, que preveu 178 actuacions, informes anuals d'execució i una avaluació final. L'Institut Català de les Dones participa en la planificació estratègica general de les polítiques d'igualtat.
+    referencia: |-
+      II Pla d'Igualtat de Gènere 2023–2027
+    revisio: revisada
+
+  - id: G34-017
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Discapacitat: grau reconegut
+    origen: |-
+      test2024: tema 34, pregunta 7
+    enunciat: |-
+      Quin és el llindar ordinari de grau de discapacitat reconegut que s'utilitza per accedir a l'ocupació pública per la via de reserva?
+    opcions:
+      - |-
+        El 33%.
+      - |-
+        El 25%.
+      - |-
+        El 45%.
+      - |-
+        El 65%.
+    correcta: A
+    explicacio: |-
+      El llindar ordinari per accedir a la via de reserva és un grau reconegut del **33%**, sens perjudici de les assimilacions legals. El 25% és el llindar específic del Programa DIL (discapacitat derivada exclusivament del funcionament intel·lectual) i el 65%, el del projecte amb la Fundació Catalana Síndrome de Down.
+    referencia: |-
+      Art. 4 RDL 1/2013
+    revisio: revisada
+
+  - id: G34-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Col·laboració amb la Fundació Catalana Síndrome de Down
+    origen: |-
+      test2024: tema 34, pregunta 8
+    enunciat: |-
+      Quin grau de discapacitat havien de tenir les persones participants en el projecte de col·laboració amb la Fundació Catalana Síndrome de Down?
+    opcions:
+      - |-
+        Igual o superior al 33%.
+      - |-
+        Igual o superior al 25%.
+      - |-
+        Igual o superior al 65%.
+      - |-
+        Igual o superior al 45%.
+    correcta: C
+    explicacio: |-
+      El projecte, iniciat l'any 2000, adreçava a persones amb síndrome de Down o altres discapacitats intel·lectuals, amb un grau **igual o superior al 65%** i valorades com a usuàries de centres ocupacionals, una estada formativa de sis mesos en centres de la Generalitat i, si la valoració era favorable, un conveni individual sense vinculació laboral.
+    referencia: |-
+      Projecte amb la Fundació Catalana Síndrome de Down
+    revisio: revisada
+
+  - id: G34-019
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Programa DIL: contracte i suport
+    origen: |-
+      test2024: tema 34, pregunta 9
+    enunciat: |-
+      Quin tipus de contracte preveu el Programa DIL per a les persones seleccionades?
+    opcions:
+      - |-
+        Un contracte laboral temporal de 25 hores setmanals.
+      - |-
+        Un conveni individual de pràctiques sense vinculació laboral.
+      - |-
+        Un nomenament de personal funcionari interí a temps parcial.
+      - |-
+        Un contracte laboral fix de 25 hores setmanals.
+    correcta: D
+    explicacio: |-
+      El **Programa DIL** dona accés a llocs de **personal laboral fix** de la Generalitat, amb un **contracte de 25 hores setmanals**. La incorporació compta amb el suport d'una persona referent al lloc de treball i d'un equip tècnic d'inserció. El conveni sense vinculació laboral era propi del projecte amb la Fundació Catalana Síndrome de Down.
+    referencia: |-
+      Programa DIL
+    revisio: revisada
+
+  - id: G34-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      II Pla d'Igualtat: àmbit d'aplicació
+    origen: |-
+      test2024: tema 34, pregunta 10
+    enunciat: |-
+      Per a quins col·lectius preveu mesures específiques el II Pla d'Igualtat de Gènere de l'Administració de la Generalitat, a més de la part comuna?
+    opcions:
+      - |-
+        Mossos d'Esquadra, personal docent i personal sanitari.
+      - |-
+        Bombers, Agents Rurals i personal tècnic penitenciari.
+      - |-
+        Personal docent, personal estatutari i personal d'administració i serveis.
+      - |-
+        Alts càrrecs, personal eventual i personal extern en pràctiques.
+    correcta: B
+    explicacio: |-
+      El II Pla s'aplica al personal funcionari i interí de la Mesa Sectorial d'Administració i Tècnic i al personal laboral del Conveni únic. Té una **part comuna** i mesures específiques per a **Bombers, Agents Rurals i personal tècnic penitenciari**. Els alts càrrecs, el personal eventual i determinat personal extern n'han d'observar les disposicions. El personal docent i estatutari queda dins l'Acord marc, d'abast més ampli.
+    referencia: |-
+      II Pla d'Igualtat de Gènere 2023–2027
+    revisio: revisada
+
+  - id: G34-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Igualtat formal i efectiva
+    enunciat: |-
+      Quin article de la Constitució encomana als poders públics promoure les condicions perquè la llibertat i la igualtat siguin reals i efectives?
+    opcions:
+      - |-
+        L'article 9.2.
+      - |-
+        L'article 14.
+      - |-
+        L'article 103.3.
+      - |-
+        L'article 49.
+    correcta: A
+    explicacio: |-
+      L'**art. 9.2 CE** encomana als poders públics promoure les condicions perquè la llibertat i la igualtat siguin **reals i efectives**, remoure els obstacles que n'impedeixin el ple exercici i facilitar la participació de tothom. L'art. 14 reconeix la igualtat davant la llei i prohibeix la discriminació, i l'art. 49 es refereix a les persones amb discapacitat.
+    referencia: |-
+      Arts. 9.2 i 14 CE
+    revisio: revisada
+
+  - id: G34-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Formes de discriminació
+    enunciat: |-
+      Una administració denega a una treballadora l'accés a una formació perquè està embarassada. Quin tipus de discriminació és?
+    opcions:
+      - |-
+        Discriminació indirecta.
+      - |-
+        Discriminació directa.
+      - |-
+        Discriminació per associació.
+      - |-
+        Discriminació per error.
+    correcta: B
+    explicacio: |-
+      Hi ha **discriminació directa** quan una persona rep un tracte menys favorable que una altra en una situació comparable **per un motiu protegit**. Denegar una formació per raó d'**embaràs** n'és un exemple, perquè el motiu del tracte és la mateixa condició protegida.
+    referencia: |-
+      Llei 15/2022; Llei 19/2020
+    revisio: revisada
+
+  - id: G34-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Formes de discriminació
+    enunciat: |-
+      Quan es produeix una discriminació per error?
+    opcions:
+      - |-
+        Quan l'Administració s'equivoca en aplicar una norma, sense cap motiu protegit.
+      - |-
+        Quan la persona discriminada no denuncia els fets dins de termini.
+      - |-
+        Quan s'atribueix erròniament a una persona una característica protegida.
+      - |-
+        Quan una mesura d'acció positiva s'aplica a qui no en compleix els requisits.
+    correcta: C
+    explicacio: |-
+      La **discriminació per error** es produeix quan es tracta desfavorablement una persona perquè se li **atribueix erròniament una característica protegida**, per exemple un origen o una orientació sexual que no té. És discriminació encara que la persona no tingui realment aquella característica.
+    referencia: |-
+      Llei 15/2022; Llei 19/2020
+    revisio: revisada
+
+  - id: G34-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Marc català: violència masclista
+    enunciat: |-
+      Quina llei catalana articula el dret de les dones a erradicar la violència masclista?
+    opcions:
+      - |-
+        La Llei 17/2015.
+      - |-
+        La Llei 19/2020.
+      - |-
+        La Llei 13/2025.
+      - |-
+        La Llei 5/2008.
+    correcta: D
+    explicacio: |-
+      La **Llei 5/2008** articula el **dret de les dones a erradicar la violència masclista** i preveu actuacions de prevenció, detecció, atenció i recuperació. La Llei 17/2015 regula la igualtat efectiva de dones i homes, i la Llei 19/2020, la igualtat de tracte i la no-discriminació.
+    referencia: |-
+      Llei 5/2008
+    revisio: revisada
+
+  - id: G34-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Plans d'igualtat
+    enunciat: |-
+      Què és un pla d'igualtat?
+    opcions:
+      - |-
+        Un conjunt ordenat de mesures avaluables, basat en una diagnosi, amb objectius i seguiment.
+      - |-
+        Una declaració institucional de compromís amb la igualtat, sense mesures concretes.
+      - |-
+        Un protocol d'actuació davant l'assetjament sexual i per raó de sexe.
+      - |-
+        Un informe anual sobre la composició de la plantilla desagregada per sexe.
+    correcta: A
+    explicacio: |-
+      Un **pla d'igualtat** és un **conjunt ordenat de mesures avaluables**, adoptades a partir d'una **diagnosi**, que fixa objectius d'igualtat, actuacions per assolir-los i mecanismes de seguiment. El protocol davant l'assetjament i les dades desagregades per sexe en poden formar part o servir-li de base, però no són el pla.
+    referencia: |-
+      Art. 46 LO 3/2007; art. 15 Llei 17/2015
+    revisio: revisada
+
+  - id: G34-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Segregació i desigualtats
+    enunciat: |-
+      Què designa l'expressió «sostre de vidre»?
+    opcions:
+      - |-
+        La concentració de dones i homes en cossos o ocupacions diferents.
+      - |-
+        Les barreres que dificulten l'arribada de les dones als nivells superiors.
+      - |-
+        La diferència agregada entre les retribucions de dones i homes.
+      - |-
+        La manca de dades desagregades per sexe en les estadístiques de personal.
+    correcta: B
+    explicacio: |-
+      El **sostre de vidre** fa referència a les **barreres que dificulten l'arribada als nivells superiors** de responsabilitat. La concentració de dones i homes en cossos o ocupacions diferents és la **segregació horitzontal**, i la diferència agregada de retribucions és la bretxa retributiva.
+    referencia: |-
+      II Pla d'Igualtat de Gènere 2023-2027
+    revisio: revisada
+
+  - id: G34-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Accessibilitat i ajustos raonables
+    enunciat: |-
+      Què pretén l'accessibilitat universal, a diferència dels ajustos raonables?
+    opcions:
+      - |-
+        Atendre necessitats individuals que persisteixen en una situació concreta.
+      - |-
+        Reservar places a persones amb discapacitat en les ofertes públiques.
+      - |-
+        Eliminar barreres des del disseny general dels entorns, productes i serveis.
+      - |-
+        Compensar econòmicament les persones amb discapacitat per les barreres existents.
+    correcta: C
+    explicacio: |-
+      L'**accessibilitat universal** pretén **eliminar barreres des del disseny general**. Els **ajustos raonables** responen a necessitats individuals que persisteixen en una situació concreta. La reserva de places és una mesura d'accés diferent.
+    referencia: |-
+      Reial decret legislatiu 1/2013
+    revisio: revisada
+
+  - id: G34-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Drets de les persones LGBTI
+    enunciat: |-
+      Quina llei regula a Catalunya els drets de les persones LGBTI i l'erradicació de l'LGBTI-fòbia des del 2025?
+    opcions:
+      - |-
+        La Llei 11/2014, que continua vigent i s'aplica conjuntament amb la Llei 19/2020.
+      - |-
+        La Llei 15/2022, que va substituir íntegrament la normativa catalana.
+      - |-
+        La Llei 17/2015, que inclou un títol específic sobre les persones LGBTI.
+      - |-
+        La Llei 13/2025, que va derogar la Llei 11/2014.
+    correcta: D
+    explicacio: |-
+      La **Llei 13/2025**, dels drets de les persones LGBTI i l'erradicació de l'LGBTI-fòbia, va **derogar la Llei 11/2014** i regula mesures de garantia dels drets, prevenció, atenció i resposta davant la discriminació per orientació sexual, identitat o expressió de gènere i altres motius que recull.
+    referencia: |-
+      Llei 13/2025
+    revisio: revisada
+
+  - id: G34-029
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Acció positiva
+    enunciat: |-
+      Quins requisits han de complir les mesures d'acció positiva a favor de les dones previstes a l'article 11 de la Llei orgànica 3/2007?
+    opcions:
+      - |-
+        Han de ser raonables i proporcionades i s'apliquen mentre subsisteixi la desigualtat que les justifica.
+      - |-
+        Han de ser permanents i s'han d'aplicar encara que la desigualtat hagi desaparegut.
+      - |-
+        Han d'estar previstes en una llei orgànica i aplicar-se de manera automàtica a tot el personal.
+      - |-
+        Només es poden adoptar en l'àmbit privat, perquè en el públic vulnerarien l'article 14 CE.
+    correcta: A
+    explicacio: |-
+      L'art. 11 de la LO 3/2007 permet adoptar mesures a favor de les dones per corregir **situacions patents de desigualtat de fet**. Han de ser **raonables i proporcionades** en relació amb l'objectiu perseguit i s'apliquen **mentre subsisteixi** la situació que les justifica. Les administracions també les poden aplicar.
+    referencia: |-
+      Art. 11 LO 3/2007
+    revisio: revisada
+
+  - id: G34-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Formes de discriminació
+    enunciat: |-
+      Una treballadora rep un tracte desfavorable perquè té cura d'un fill amb discapacitat. Quin tipus de discriminació pot constituir?
+    opcions:
+      - |-
+        Discriminació per error.
+      - |-
+        Discriminació per associació.
+      - |-
+        Discriminació múltiple.
+      - |-
+        Discriminació directa per raó de sexe.
+    correcta: B
+    explicacio: |-
+      La **discriminació per associació** deriva de la **relació amb una persona o un grup** identificat per un motiu protegit. Aquí el motiu protegit és la discapacitat del fill, no una característica de la treballadora mateixa.
+    referencia: |-
+      Llei 15/2022; Llei 19/2020
+    revisio: revisada
+
+  - id: G34-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Assetjament i represàlies
+    enunciat: |-
+      A qui protegeix la prohibició de represàlies de la normativa d'igualtat de tracte?
+    opcions:
+      - |-
+        A les persones que han estat sancionades per una conducta discriminatòria.
+      - |-
+        A les víctimes, garantint la confidencialitat de les seves dades personals.
+      - |-
+        A qui ha denunciat o reclamat contra la discriminació, davant d'un tracte advers.
+      - |-
+        A l'Administració, davant les denúncies falses de discriminació.
+    correcta: C
+    explicacio: |-
+      La **prohibició de represàlies** protegeix davant el **tracte advers derivat d'haver denunciat o reclamat** contra la discriminació. Sense aquesta garantia, la por a les conseqüències podria impedir exercir el dret a la igualtat de tracte.
+    referencia: |-
+      Llei 15/2022; Llei 19/2020
+    revisio: revisada
+
+  - id: G34-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Seguiment i avaluació amb perspectiva de gènere
+    enunciat: |-
+      Una política de formació vol reduir la desigualtat en la promoció entre dones i homes. Quin dels indicadors següents aporta informació sobre el resultat i no només sobre l'execució?
+    opcions:
+      - |-
+        El nombre de persones formades.
+      - |-
+        El nombre de cursos programats durant l'any.
+      - |-
+        El pressupost executat en accions formatives.
+      - |-
+        El canvi en les taxes de promoció per sexe.
+    correcta: D
+    explicacio: |-
+      El nombre de persones formades, els cursos programats o el pressupost executat mesuren l'**execució**. Per saber si la política ha reduït la desigualtat cal observar el **resultat**, com el **canvi en les taxes de promoció per sexe**.
+    referencia: |-
+      Temari T34 (cicle de les polítiques públiques)
+    revisio: revisada
+
+  - id: G34-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Disseny i impacte de gènere
+    enunciat: |-
+      Quina funció té l'informe d'impacte de gènere en el disseny d'una norma o d'una política?
+    opcions:
+      - |-
+        Documentar l'anàlisi dels efectes diferencials i permetre correccions abans d'aprovar-la.
+      - |-
+        Avaluar, un cop finalitzada, si la política ha reduït la bretxa retributiva.
+      - |-
+        Recollir les queixes per discriminació presentades durant l'execució de la mesura.
+      - |-
+        Substituir la diagnosi quan no hi ha dades desagregades per sexe.
+    correcta: A
+    explicacio: |-
+      En la fase de **disseny**, l'**informe d'impacte de gènere** documenta l'anàlisi de a qui beneficia la mesura, qui hi pot accedir i quins **efectes diferencials** pot produir, i permet **incorporar correccions abans d'aprovar** la iniciativa. És una anàlisi prèvia, no una avaluació final ni un registre de queixes.
+    referencia: |-
+      Llei 17/2015; temari T34
+    revisio: revisada
+
+  - id: G34-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Planificació de les polítiques d'igualtat
+    enunciat: |-
+      Quina diferència hi ha entre el Pla estratègic d'igualtat efectiva de dones i homes 2026-2030 i el II Pla d'Igualtat de Gènere de l'Administració de la Generalitat?
+    opcions:
+      - |-
+        El primer s'aplica només al sector privat i el segon, a tot el sector públic català.
+      - |-
+        El primer ordena l'acció del Govern; el segon actua sobre l'organització i el personal.
+      - |-
+        El primer el va aprovar el Parlament i el segon, la Mesa General de Negociació.
+      - |-
+        Són el mateix instrument, actualitzat amb una vigència nova.
+    correcta: B
+    explicacio: |-
+      El **Pla estratègic 2026-2030** és un instrument de política pública de caràcter general que ordena l'**acció del Govern** en sis eixos, com les violències masclistes, el treball i la corresponsabilitat, la coeducació o la salut. El **II Pla d'Igualtat de Gènere 2023-2027** actua sobre l'**organització i el personal** de l'Administració de la Generalitat.
+    referencia: |-
+      Temari T34 (marc català i planificació)
+    revisio: revisada
+
+  - id: G34-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Plans d'igualtat a les administracions
+    enunciat: |-
+      Què estableix la disposició addicional setena del TREBEP en matèria d'igualtat?
+    opcions:
+      - |-
+        Que només les administracions amb més de 250 persones han d'aprovar un pla d'igualtat.
+      - |-
+        Que els plans d'igualtat de les administracions s'aproven per llei de cada parlament.
+      - |-
+        Que cada administració ha d'aplicar un pla d'igualtat, desenvolupat en el conveni o acord aplicable.
+      - |-
+        Que el pla d'igualtat substitueix la negociació col·lectiva sobre les condicions de treball.
+    correcta: C
+    explicacio: |-
+      La **DA 7a del TREBEP** obliga les administracions públiques a **elaborar i aplicar un pla d'igualtat**, que es desenvolupa en el **conveni col·lectiu o acord de condicions de treball** aplicable. També preveu la remissió dels plans i dels protocols davant l'assetjament sexual i per raó de sexe al Registre de Plans d'Igualtat.
+    referencia: |-
+      DA 7a TREBEP
+    revisio: revisada
+
+  - id: G34-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Marc estatutari
+    enunciat: |-
+      Quin dels mandats següents inclou l'article 41 de l'Estatut d'autonomia en relació amb la igualtat de dones i homes?
+    opcions:
+      - |-
+        Establir quotes del 50 % en els consells d'administració de totes les empreses privades.
+      - |-
+        Crear un cos específic d'inspecció de gènere dependent del Parlament.
+      - |-
+        Aprovar cada any, per llei, un pla d'igualtat per a cada departament.
+      - |-
+        Reconèixer el valor econòmic de les cures i l'autonomia de les dones sobre el seu cos.
+    correcta: D
+    explicacio: |-
+      L'**art. 41 EAC** obliga els poders públics, entre altres mandats, a garantir la igualtat d'oportunitats en l'ocupació, la formació, la promoció i la retribució, a prevenir la discriminació per embaràs o maternitat, a **reconèixer el valor econòmic de les cures** i a **respectar l'autonomia de les dones** en les decisions que afecten el seu cos i la seva salut.
+    referencia: |-
+      Art. 41 EAC
+    revisio: revisada
+
+  - id: G34-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Bretxa retributiva
+    enunciat: |-
+      Per interpretar una bretxa retributiva agregada entre dones i homes en una administració, quins factors cal examinar?
+    opcions:
+      - |-
+        La jornada, els grups professionals, els nivells i els complements.
+      - |-
+        Només el salari base de cada cos, perquè els complements no hi influeixen.
+      - |-
+        Exclusivament el nombre de dones i homes de la plantilla.
+      - |-
+        L'antiguitat mitjana, perquè és l'única causa de la diferència retributiva.
+    correcta: A
+    explicacio: |-
+      La **bretxa retributiva** és una diferència **agregada** entre les retribucions de dones i homes. Per interpretar-la cal examinar, entre altres factors, la **jornada**, els **grups professionals**, els **nivells** i els **complements**. La segregació en cossos i nivells diferents hi pot contribuir.
+    referencia: |-
+      II Pla d'Igualtat de Gènere 2023-2027
+    revisio: revisada
+
+  - id: G34-038
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Garanties: càrrega de la prova
+    enunciat: |-
+      Quan s'aporten indicis fonamentats de discriminació, a qui correspon justificar la conducta i en quins procediments no s'aplica aquesta regla, segons l'article 30 de la Llei 15/2022?
+    opcions:
+      - |-
+        Ho ha de provar plenament la persona denunciant; la regla no s'aplica en els processos laborals.
+      - |-
+        A la part a qui s'atribueix la conducta; no s'aplica en els processos penals ni en els sancionadors.
+      - |-
+        A l'Administració, que ha d'investigar d'ofici; la regla no s'aplica en els processos civils.
+      - |-
+        A la part a qui s'atribueix la conducta; la regla s'aplica en tots els procediments sense excepció.
+    correcta: B
+    explicacio: |-
+      Quan s'aporten **indicis fonamentats** de discriminació, la part a qui s'atribueix la conducta ha d'aportar una **justificació objectiva i raonable**, suficientment provada, i acreditar-ne la proporcionalitat. La regla té excepcions, entre les quals hi ha els **processos penals** i els **procediments administratius sancionadors** (art. 30 Llei 15/2022), en què regeix la presumpció d'innocència.
+    referencia: |-
+      Art. 30 Llei 15/2022
+    revisio: revisada
+
+  - id: G34-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Igualtat en l'ocupació pública
+    enunciat: |-
+      Quin article de la Llei orgànica 3/2007 fixa els criteris d'actuació de les administracions públiques en matèria d'igualtat en l'ocupació pública?
+    opcions:
+      - |-
+        L'article 11.
+      - |-
+        L'article 46.
+      - |-
+        L'article 51.
+      - |-
+        L'article 45.
+    correcta: C
+    explicacio: |-
+      L'**art. 51** de la LO 3/2007 fixa criteris d'actuació per a les administracions: igualtat en l'accés i la carrera, conciliació, formació, presència equilibrada i protecció davant l'assetjament. L'art. 46 defineix l'esquema dels plans d'igualtat de les empreses i l'art. 11 regula les mesures d'acció positiva.
+    referencia: |-
+      Art. 51 LO 3/2007
+    revisio: revisada
+
+  - id: G34-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Llei 17/2015: instruments
+    enunciat: |-
+      Quin dels instruments següents preveu la Llei 17/2015, d'igualtat efectiva de dones i homes?
+    opcions:
+      - |-
+        Una quota obligatòria del 50 % de dones en tots els llocs de comandament de les empreses privades.
+      - |-
+        La creació de l'Oficina d'Igualtat de Tracte i No-discriminació com a òrgan unipersonal.
+      - |-
+        Un sistema obligatori de quotes per sexe en l'accés a la funció pública.
+      - |-
+        L'adequació de les estadístiques i els estudis per incorporar-hi la perspectiva de gènere.
+    correcta: D
+    explicacio: |-
+      La **Llei 17/2015** estableix instruments com els **plans d'igualtat**, la incorporació de la **perspectiva de gènere als pressupostos** i l'**adequació de les estadístiques i els estudis**. L'Oficina d'Igualtat de Tracte i No-discriminació deriva de la Llei 19/2020, i la Llei 17/2015 no estableix quotes obligatòries d'accés.
+    referencia: |-
+      Llei 17/2015
+    revisio: revisada
+
+  - id: G34-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Llei 19/2020: instruments
+    enunciat: |-
+      Quin dels òrgans o instruments següents preveu la Llei 19/2020, d'igualtat de tracte i no-discriminació?
+    opcions:
+      - |-
+        L'Observatori de la Discriminació.
+      - |-
+        L'Òrgan Paritari de Polítiques d'Igualtat.
+      - |-
+        L'Observatori Català de la Justícia en Violència Masclista.
+      - |-
+        La Comissió Mixta d'Igualtat Estat-Generalitat.
+    correcta: A
+    explicacio: |-
+      La Llei 19/2020 preveu instruments de documentació, seguiment i participació com el **Centre de Memòria Històrica i Documentació de la Discriminació**, l'**Observatori de la Discriminació** i la **Comissió per a la Protecció i la Promoció de la Igualtat de Tracte i la No-discriminació**. Les altres opcions no deriven d'aquesta llei.
+    referencia: |-
+      Llei 19/2020
+    revisio: revisada
+
+  - id: G34-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      II Pla d'Igualtat: execució
+    enunciat: |-
+      Quines figures preveu el II Pla d'Igualtat de Gènere per impulsar-ne l'aplicació als departaments?
+    opcions:
+      - |-
+        Una comissió disciplinària de gènere a cada unitat administrativa.
+      - |-
+        L'agent d'igualtat i persones referents als departaments.
+      - |-
+        Un delegat de protecció de dades especialitzat en gènere.
+      - |-
+        Una inspecció de serveis específica adscrita a l'Institut Català de les Dones.
+    correcta: B
+    explicacio: |-
+      El II Pla preveu la figura de l'**agent d'igualtat** i **persones referents** als departaments. La Direcció General de Funció Pública, els departaments i les unitats responsables participen en l'execució de les actuacions, que tenen responsables, calendari i indicadors.
+    referencia: |-
+      II Pla d'Igualtat de Gènere 2023-2027
+    revisio: revisada
+
+  - id: G34-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      II Pla d'Igualtat: àmbits d'intervenció
+    enunciat: |-
+      En quin àmbit d'intervenció del II Pla d'Igualtat de Gènere s'analitzen la composició dels complements i la valoració dels llocs i les funcions?
+    opcions:
+      - |-
+        Accés, promoció i desenvolupament professional equitatiu.
+      - |-
+        Cultura i gestió organitzativa amb perspectiva de gènere.
+      - |-
+        Retribucions i valor dels treballs amb perspectiva de gènere.
+      - |-
+        Reorganització dels temps i foment de la corresponsabilitat.
+    correcta: C
+    explicacio: |-
+      L'àmbit **Retribucions i valor dels treballs amb perspectiva de gènere** analitza la bretxa retributiva, la **composició dels complements** i la **valoració dels llocs i les funcions**. L'àmbit d'accés i promoció actua sobre la selecció, la provisió i la carrera, i el de cultura organitzativa, sobre la transversalitat, les estructures d'igualtat i el llenguatge.
+    referencia: |-
+      II Pla d'Igualtat de Gènere 2023-2027
+    revisio: revisada
+
+  - id: G34-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      II Pla d'Igualtat: àmbits d'intervenció
+    enunciat: |-
+      En quin àmbit d'intervenció del II Pla d'Igualtat de Gènere s'examinen els usos dels permisos i les mesures de flexibilitat per afavorir una distribució més equilibrada de les cures?
+    opcions:
+      - |-
+        Condicions laborals i salut per a l'equitat.
+      - |-
+        Formació per a la transformació de gènere.
+      - |-
+        Erradicació de l'assetjament i de les violències masclistes i LGBTI-fòbiques.
+      - |-
+        Reorganització dels temps i foment de la corresponsabilitat.
+    correcta: D
+    explicacio: |-
+      L'àmbit **Reorganització dels temps i foment de la corresponsabilitat** examina els **usos de permisos**, les **mesures de flexibilitat** i altres instruments de conciliació. La **corresponsabilitat** cerca una distribució més equilibrada de les cures entre dones i homes.
+    referencia: |-
+      II Pla d'Igualtat de Gènere 2023-2027
+    revisio: revisada
+
+  - id: G34-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Discapacitat i acreditació del grau
+    enunciat: |-
+      Quines dues nocions diferencia l'article 4 del Reial decret legislatiu 1/2013, de drets de les persones amb discapacitat?
+    opcions:
+      - |-
+        La definició general, basada en la interacció amb les barreres, i el reconeixement del grau.
+      - |-
+        La discapacitat física i la intel·lectual, a les quals s'apliquen llindars de reserva diferents.
+      - |-
+        La discapacitat permanent i la temporal, que només dona dret a ajustos raonables durant un any.
+      - |-
+        La discapacitat reconeguda per l'Estat i la que reconeixen els òrgans de les comunitats autònomes.
+    correcta: A
+    explicacio: |-
+      L'art. 4 del RDL 1/2013 diferencia la **definició general de discapacitat**, que considera la **interacció** de la persona amb les **barreres de l'entorn**, del **reconeixement administratiu del grau**. El llindar ordinari per a la via de reserva es refereix al grau reconegut, sens perjudici de les assimilacions legals.
+    referencia: |-
+      Art. 4 Reial decret legislatiu 1/2013
+    revisio: revisada
+
+  - id: G34-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Processos específics per a discapacitat intel·lectual
+    enunciat: |-
+      Quin procés específic per a persones amb discapacitat intel·lectual va convocar la Generalitat mitjançant la Resolució PDA/2898/2019?
+    opcions:
+      - |-
+        75 places de personal laboral fix del Programa DIL, a temps complet.
+      - |-
+        151 places de l'agrupació professional de funcionaris del cos subaltern.
+      - |-
+        151 places del cos auxiliar d'administració, amb reserva del 7 %.
+      - |-
+        200 places de personal laboral temporal per a centres educatius.
+    correcta: B
+    explicacio: |-
+      La Generalitat ha convocat processos específics reservats a persones amb discapacitat intel·lectual. Un exemple és la convocatòria de **151 places** de l'**agrupació professional de funcionaris del cos subaltern** mitjançant la Resolució PDA/2898/2019.
+    referencia: |-
+      Resolució PDA/2898/2019
+    revisio: revisada
+
+  - id: G34-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Programa DIL
+    enunciat: |-
+      En quin any es va fer la primera convocatòria del Programa DIL?
+    opcions:
+      - |-
+        El 1999.
+      - |-
+        El 2000.
+      - |-
+        El 2003.
+      - |-
+        El 2010.
+    correcta: C
+    explicacio: |-
+      El **Programa DIL** facilita l'accés de persones amb dificultats d'integració laboral vinculades a la capacitat intel·lectual a llocs de personal laboral fix de la Generalitat. La **primera convocatòria es va fer el 2003**. El 2000 és l'any d'inici del projecte de col·laboració amb la Fundació Catalana Síndrome de Down.
+    referencia: |-
+      Informació de la Generalitat sobre el Programa DIL
+    revisio: revisada
+
+  - id: G34-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Programa DIL: requisits
+    enunciat: |-
+      A més del grau de discapacitat, quin requisit de capacitat s'exigeix a les persones que participen en el Programa DIL?
+    opcions:
+      - |-
+        Haver superat un període de pràctiques no laborals de sis mesos en un centre ocupacional.
+      - |-
+        Acreditar una titulació de graduat en ESO o equivalent.
+      - |-
+        Comptar amb el suport d'una persona tutora durant tota la relació laboral.
+      - |-
+        Poder fer les tasques sense supervisió o suport constants després del període d'adaptació.
+    correcta: D
+    explicacio: |-
+      El Programa DIL exigeix, a més del grau mínim de discapacitat derivada exclusivament del funcionament intel·lectual, la **capacitat per desenvolupar les tasques del lloc sense supervisió o suport constants** després del **període d'adaptació**.
+    referencia: |-
+      Art. 25.2 del VI Conveni col·lectiu únic
+    revisio: revisada
+
+  - id: G34-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Programa DIL: incorporació i seguiment
+    enunciat: |-
+      En la incorporació de les persones seleccionades pel Programa DIL, quina funció té l'equip tècnic d'inserció?
+    opcions:
+      - |-
+        Assessora l'entorn laboral, fa el seguiment de l'adaptació i pot proposar millores.
+      - |-
+        Explica les tasques diàries i resol els dubtes de la persona al lloc de treball.
+      - |-
+        Avalua el període de prova i decideix si el contracte esdevé fix.
+      - |-
+        Selecciona les persones candidates mitjançant el concurs de mèrits.
+    correcta: A
+    explicacio: |-
+      La incorporació combina l'acollida i la formació amb dos suports. La **persona referent** al lloc de treball explica les tasques, resol dubtes i facilita la integració en l'equip. L'**equip tècnic d'inserció** **assessora l'entorn laboral**, **fa el seguiment de l'adaptació** i **pot proposar millores**.
+    referencia: |-
+      Programa DIL; temari T34
+    revisio: revisada
+
+  - id: G34-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Adaptacions en la selecció
+    enunciat: |-
+      Sobre què es pot pronunciar el dictamen de l'equip de valoració i orientació en un procés selectiu amb persones amb discapacitat?
+    opcions:
+      - |-
+        Sobre la puntuació que correspon a la persona en cada prova del procés.
+      - |-
+        Sobre la compatibilitat amb les funcions i les adaptacions necessàries.
+      - |-
+        Sobre l'exclusió de la persona de la via de reserva per manca de places.
+      - |-
+        Sobre la composició del tribunal qualificador i la seva idoneïtat.
+    correcta: B
+    explicacio: |-
+      El **dictamen de l'equip de valoració i orientació** pot pronunciar-se sobre la **compatibilitat amb les funcions** i sobre les **adaptacions necessàries**. La valoració ha de tenir en compte les tasques concretes i els ajustos que permeten dur-les a terme. La qualificació de les proves correspon al tribunal.
+    referencia: |-
+      Art. 59.2 TREBEP; Decret 66/1999
+    revisio: revisada

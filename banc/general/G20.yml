@@ -225,3 +225,983 @@ preguntes:
     explicacio: |-
       L'art. 125.2 reserva els quatre anys a l'error de fet que resulta dels documents de l'expedient. La falsedat judicialment declarada té el termini de tres mesos.
     revisio: pendent
+
+  - id: G20-011
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Iniciativa de la revisió d'actes nuls
+    origen: |-
+      test2024: tema 20, pregunta 1
+    enunciat: |-
+      Qui pot iniciar o instar el procediment de revisió d'ofici d'un acte nul de ple dret?
+    opcions:
+      - |-
+        L'Administració d'ofici o qualsevol persona interessada.
+      - |-
+        Només l'Administració autora de l'acte.
+      - |-
+        Només les persones interessades en l'acte.
+      - |-
+        Qualsevol persona, encara que no hi sigui interessada.
+    correcta: A
+    explicacio: |-
+      La revisió d'actes nuls es pot iniciar per iniciativa de l'Administració o a sol·licitud de l'interessat, en qualsevol moment i amb dictamen previ i favorable de l'òrgan consultiu (art. 106.1 Llei 39/2015). No hi ha acció pública: qui no és interessat no la pot instar.
+    referencia: |-
+      Art. 106.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G20-012
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Efectes de la declaració de lesivitat
+    origen: |-
+      test2024: tema 20, pregunta 2
+    enunciat: |-
+      Un cop declarada la lesivitat d'un acte favorable anul·lable, què ha de fer l'Administració per obtenir-ne l'anul·lació?
+    opcions:
+      - |-
+        Res més: la declaració de lesivitat ja anul·la l'acte.
+      - |-
+        Interposar el recurs contenciós de lesivitat en dos mesos.
+      - |-
+        Demanar un dictamen vinculant a la Comissió Jurídica Assessora.
+      - |-
+        Notificar-la perquè l'interessat la pugui recórrer en alçada.
+    correcta: B
+    explicacio: |-
+      L'Administració no anul·la l'acte: en declara la lesivitat per a l'interès públic com a pressupòsit per impugnar-lo davant la jurisdicció contenciosa, que és qui l'anul·la si escau. El recurs contenciós de lesivitat s'interposa en dos mesos des de l'endemà de la declaració (art. 46.5 LJCA), que no és susceptible de recurs.
+    referencia: |-
+      Art. 107 Llei 39/2015 i art. 46.5 LJCA
+    revisio: revisada
+
+  - id: G20-013
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Caducitat del procediment de lesivitat
+    origen: |-
+      test2024: tema 20, pregunta 3
+    enunciat: |-
+      Quin termini màxim té el procediment de declaració de lesivitat, des que s'inicia?
+    opcions:
+      - |-
+        Tres mesos, perquè s'aplica el termini supletori.
+      - |-
+        Quatre anys, comptats des de l'inici.
+      - |-
+        Cap: es pot tramitar sense límit de temps.
+      - |-
+        Sis mesos; si no, el procediment caduca.
+    correcta: D
+    explicacio: |-
+      Si passen sis mesos des de l'inici del procediment sense que s'hagi declarat la lesivitat, es produeix la caducitat (art. 107.3 Llei 39/2015). No s'ha de confondre amb el termini de quatre anys, que és el límit per declarar la lesivitat comptat des que es va dictar l'acte.
+    referencia: |-
+      Art. 107 Llei 39/2015
+    revisio: revisada
+
+  - id: G20-014
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Objecte de la revocació
+    origen: |-
+      test2024: tema 20, pregunta 4
+    enunciat: |-
+      Quins actes pot revocar l'Administració d'acord amb l'article 109.1 de la Llei 39/2015?
+    opcions:
+      - |-
+        Actes i disposicions administratives.
+      - |-
+        Només els actes favorables per als interessats.
+      - |-
+        Només els actes de gravamen o desfavorables.
+      - |-
+        Els actes favorables i els desfavorables.
+    correcta: C
+    explicacio: |-
+      L'Administració pot revocar els seus actes de gravamen o desfavorables mentre no hagi transcorregut el termini de prescripció, sempre que la revocació no constitueixi una dispensa no permesa per les lleis ni sigui contrària a la igualtat, a l'interès públic o a l'ordenament. Les altres figures que afecten actes favorables (reserva de revocació, revocació-sanció) són diferents.
+    referencia: |-
+      Art. 109.1 Llei 39/2015
+    revisio: revisada
+
+  - id: G20-015
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Errors rectificables
+    origen: |-
+      test2024: tema 20, pregunta 5
+    enunciat: |-
+      Quin d'aquests errors d'una resolució es pot corregir per la via de la rectificació d'errors?
+    opcions:
+      - |-
+        Una suma mal feta en l'import d'un ajut.
+      - |-
+        Una qualificació jurídica equivocada dels fets.
+      - |-
+        Una interpretació errònia d'un requisit legal.
+      - |-
+        Una valoració discutible d'un mèrit al·legat.
+    correcta: A
+    explicacio: |-
+      L'Administració pot rectificar en qualsevol moment els errors materials, de fet o aritmètics (art. 109.2 Llei 39/2015). L'error ha de ser ostensible i rectificable de manera mecànica, sense judicis valoratius ni qualificació jurídica, i sense alterar el sentit de la decisió. Una suma mal feta ho és; canviar la interpretació d'un requisit, no.
+    referencia: |-
+      Art. 109.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G20-016
+    tipus: teorica
+    dificultat: baixa
+    font: test2024
+    subtema: |-
+      Legitimació per recórrer
+    origen: |-
+      test2024: tema 20, pregunta 6
+    enunciat: |-
+      Qui pot interposar un recurs administratiu contra una resolució?
+    opcions:
+      - |-
+        Qualsevol persona, perquè hi ha acció pública.
+      - |-
+        Només les persones interessades.
+      - |-
+        Només el destinatari directe de l'acte.
+      - |-
+        L'òrgan superior del que ha dictat l'acte.
+    correcta: B
+    explicacio: |-
+      Els recursos administratius són actes de l'interessat que impugnen una resolució o un acte de tràmit qualificat davant la mateixa administració perquè el deixi sense efecte o el modifiqui. La legitimació correspon als interessats, no a qualsevol persona.
+    referencia: |-
+      Arts. 112 i 115 Llei 39/2015
+    revisio: revisada
+
+  - id: G20-017
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Revisió de disposicions generals nul·les
+    origen: |-
+      test2024: tema 20, pregunta 7
+    enunciat: |-
+      Pot una persona interessada instar la revisió d'ofici d'una disposició general nul·la de ple dret?
+    opcions:
+      - |-
+        Sí, en qualsevol moment, igual que en els actes nuls.
+      - |-
+        Sí, però només dins dels quatre anys següents.
+      - |-
+        No: aquesta nul·litat només es declara d'ofici.
+      - |-
+        No: contra les disposicions només cap la reposició.
+    correcta: C
+    explicacio: |-
+      L'Administració pot declarar d'ofici la nul·litat de les disposicions en els supòsits de l'art. 47.2, amb dictamen favorable de l'òrgan consultiu (art. 106.2 Llei 39/2015), però aquesta via no es pot iniciar a sol·licitud de l'interessat. Contra les disposicions generals tampoc no hi cap recurs administratiu (art. 112.3).
+    referencia: |-
+      Art. 106.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G20-018
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Supòsits de suspensió
+    origen: |-
+      test2024: tema 20, pregunta 8
+    enunciat: |-
+      En quins casos pot l'òrgan competent per resoldre un recurs acordar la suspensió de l'acte recorregut (art. 117.2 Llei 39/2015)?
+    opcions:
+      - |-
+        Si causa perjudicis de difícil reparació o hi ha nul·litat.
+      - |-
+        Sempre que la persona recurrent la demani dins de termini.
+      - |-
+        Només si la persona recurrent presta una garantia suficient.
+      - |-
+        Només quan l'acte recorregut és una resolució sancionadora.
+    correcta: A
+    explicacio: |-
+      La interposició del recurs no suspèn l'execució, però l'òrgan la pot suspendre, d'ofici o a sol·licitud, ponderant motivadament els perjudicis, quan l'execució pugui causar perjudicis d'impossible o difícil reparació o quan la impugnació es fonamenti en una causa de nul·litat de ple dret. Es poden exigir garanties, però no són un requisit general.
+    referencia: |-
+      Art. 117.2 Llei 39/2015
+    revisio: revisada
+
+  - id: G20-019
+    tipus: teorica
+    dificultat: mitjana
+    font: test2024
+    subtema: |-
+      Terminis d'interposició
+    origen: |-
+      test2024: tema 20, pregunta 9
+    enunciat: |-
+      Quins són els terminis per interposar els recursos d'alçada i de reposició?
+    opcions:
+      - |-
+        Un mes contra els expressos i tres mesos contra els presumptes.
+      - |-
+        Un mes contra els expressos; contra els presumptes, sense termini.
+      - |-
+        Un mes tant contra actes expressos com contra presumptes.
+      - |-
+        Un mes per a l'alçada i dos mesos per a la reposició.
+    correcta: B
+    explicacio: |-
+      Tots dos recursos s'interposen en un mes si l'acte és exprés. Si no ho és, es poden interposar en qualsevol moment a partir de l'endemà que es produeixin els efectes del silenci (arts. 122 i 124 Llei 39/2015). L'alçada s'ha de resoldre en tres mesos i la reposició, en un mes.
+    referencia: |-
+      Arts. 122 i 124 Llei 39/2015
+    revisio: revisada
+
+  - id: G20-020
+    tipus: teorica
+    dificultat: alta
+    font: test2024
+    subtema: |-
+      Resolució del recurs extraordinari de revisió
+    origen: |-
+      test2024: tema 20, pregunta 10
+    enunciat: |-
+      Qui resol el recurs extraordinari de revisió en l'àmbit de la Generalitat, i en quin termini?
+    opcions:
+      - |-
+        El superior jeràrquic, en el termini d'un mes.
+      - |-
+        El mateix òrgan, en un mes i sense dictamen.
+      - |-
+        Sempre el conseller competent, en el termini de sis mesos.
+      - |-
+        El mateix òrgan, en tres mesos i amb dictamen.
+    correcta: D
+    explicacio: |-
+      El recurs extraordinari de revisió el resol el mateix òrgan que va dictar l'acte ferm, amb dictamen de la Comissió Jurídica Assessora llevat que s'inadmeti. Si passen tres mesos sense resolució, s'entén desestimat i queda oberta la via contenciosa (art. 126 Llei 39/2015 i art. 78 Llei 26/2010).
+    referencia: |-
+      Art. 126 Llei 39/2015
+    revisio: revisada
+
+  - id: G20-021
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Vies de revisió en via administrativa
+    enunciat: |-
+      Per quines dues vies pot l'Administració revisar en via administrativa els seus propis actes?
+    opcions:
+      - |-
+        La revisió d'ofici i els recursos administratius interposats pels interessats.
+      - |-
+        El recurs contenciós administratiu i la qüestió d'il·legalitat davant els jutges.
+      - |-
+        La revisió d'ofici i la queixa davant el Síndic de Greuges de Catalunya.
+      - |-
+        Els recursos administratius i el control previ de la Intervenció General.
+    correcta: A
+    explicacio: |-
+      L'Administració pot revisar els seus actes per la **revisió d'ofici** (revisió d'actes i disposicions nuls, declaració de lesivitat, revocació i rectificació d'errors, arts. 106 a 111 Llei 39/2015) i pels **recursos administratius** que interposen els interessats dins d'uns terminis (arts. 112 a 126). El contenciós és una via judicial, i el Síndic i la Intervenció exerceixen altres tipus de control.
+    referencia: |-
+      Arts. 106 a 126 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-022
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Recurs d'alçada: òrgan
+    enunciat: |-
+      Quin òrgan resol el recurs d'alçada?
+    opcions:
+      - |-
+        El mateix òrgan que va dictar l'acte recorregut.
+      - |-
+        El superior jeràrquic de l'òrgan que va dictar l'acte.
+      - |-
+        La Comissió Jurídica Assessora, amb caràcter vinculant.
+      - |-
+        El jutjat contenciós administratiu del domicili del recurrent.
+    correcta: B
+    explicacio: |-
+      El **recurs d'alçada** el resol el **superior jeràrquic** de l'òrgan que va dictar l'acte (art. 121.1 Llei 39/2015), tot i que es pot interposar davant de qualsevol dels dos. L'autor de l'acte resol la reposició i l'extraordinari de revisió; la CJA només dictamina en determinats procediments, i els jutjats resolen el recurs contenciós, que és judicial.
+    referencia: |-
+      Art. 121 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-023
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Recurs de reposició: òrgan
+    enunciat: |-
+      Davant de quin òrgan s'interposa el recurs potestatiu de reposició?
+    opcions:
+      - |-
+        Davant el superior jeràrquic de l'òrgan que ha dictat l'acte.
+      - |-
+        Davant el conseller del departament, en tots els casos.
+      - |-
+        Davant el mateix òrgan que ha dictat l'acte.
+      - |-
+        Davant el Govern de la Generalitat, com a òrgan col·legiat.
+    correcta: C
+    explicacio: |-
+      El **recurs de reposició** s'interposa davant el **mateix òrgan** que ha dictat l'acte, que també el resol (art. 123 Llei 39/2015). Té caràcter potestatiu: l'interessat pot optar per anar directament al contenciós.
+    referencia: |-
+      Art. 123 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-024
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Recurs de reposició: objecte
+    enunciat: |-
+      Contra quins actes es pot interposar el recurs potestatiu de reposició?
+    opcions:
+      - |-
+        Contra els actes que no posen fi a la via administrativa.
+      - |-
+        Contra les disposicions administratives de caràcter general.
+      - |-
+        Contra qualsevol acte de tràmit, encara que no sigui qualificat.
+      - |-
+        Contra els actes que posen fi a la via administrativa.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 123 Llei 39/2015**, els actes administratius que **posen fi a la via administrativa** es poden recórrer potestativament en reposició davant el mateix òrgan que els ha dictat, o bé impugnar-se directament davant la jurisdicció contenciosa. Els actes que no posen fi a la via es recorren en alçada; les disposicions generals no admeten recurs administratiu, i els actes de tràmit només són recurribles si són qualificats.
+    referencia: |-
+      Arts. 112 i 123 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-025
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Disposicions generals i recursos
+    enunciat: |-
+      Es pot interposar un recurs administratiu contra una disposició administrativa de caràcter general?
+    opcions:
+      - |-
+        No, perquè les disposicions generals no admeten recurs en via administrativa.
+      - |-
+        Sí, un recurs d'alçada davant el superior de l'òrgan que l'ha aprovada.
+      - |-
+        Sí, un recurs de reposició en el termini d'un mes des de la publicació.
+      - |-
+        Només el recurs extraordinari de revisió, per les causes legalment taxades.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 112.3 Llei 39/2015**, contra les **disposicions administratives de caràcter general no es pot interposar recurs en via administrativa**: s'impugnen directament davant la jurisdicció contenciosa administrativa.
+    referencia: |-
+      Art. 112.3 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-026
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Resolució del recurs
+    enunciat: |-
+      Quin contingut pot tenir la resolució d'un recurs administratiu (art. 119.1 Llei 39/2015)?
+    opcions:
+      - |-
+        Només pot estimar o desestimar el recurs, i no en pot declarar la inadmissió.
+      - |-
+        Pot estimar en tot o en part les pretensions, desestimar-les o declarar la inadmissió.
+      - |-
+        Només pot confirmar l'acte recorregut o anul·lar-lo, sense modificar-lo en cap cas.
+      - |-
+        Pot estimar o desestimar, però la inadmissió la decideix sempre el jutge contenciós.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 119.1 Llei 39/2015**, la resolució del recurs **estima en tot o en part** les pretensions formulades, les **desestima** o declara la **inadmissió** del recurs. L'estimació parcial permet modificar l'acte recorregut, i la inadmissió la declara el mateix òrgan administratiu quan hi concorre alguna de les causes de l'art. 116.
+    referencia: |-
+      Arts. 116 i 119 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-027
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Recurs extraordinari de revisió: objecte
+    enunciat: |-
+      Contra quins actes es pot interposar el recurs extraordinari de revisió?
+    opcions:
+      - |-
+        Contra els actes que encara es poden recórrer en alçada o en reposició.
+      - |-
+        Contra les disposicions generals declarades nul·les per sentència ferma.
+      - |-
+        Contra els actes ferms en via administrativa, per causes taxades.
+      - |-
+        Contra qualsevol acte de tràmit, sense limitació de causes ni terminis.
+    correcta: C
+    explicacio: |-
+      El **recurs extraordinari de revisió** (arts. 125 i 126 Llei 39/2015) es pot interposar contra els **actes ferms en via administrativa**, davant el mateix òrgan que els va dictar, només per les **causes taxades** de l'art. 125.1 i dins dels terminis previstos per a cadascuna. És extraordinari precisament perquè actua quan ja no es poden interposar els recursos ordinaris.
+    referencia: |-
+      Art. 125 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-028
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Recurs de reposició: recursos posteriors
+    enunciat: |-
+      Es pot interposar un nou recurs de reposició contra la resolució d'un recurs de reposició?
+    opcions:
+      - |-
+        Sí, una sola vegada més, en el termini d'un mes des de la notificació.
+      - |-
+        Sí, si la resolució s'ha dictat fora del termini d'un mes per resoldre.
+      - |-
+        Només si la primera resolució s'ha basat en fets nous no al·legats.
+      - |-
+        No, contra aquesta resolució no es pot tornar a interposar reposició.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 124.3 Llei 39/2015**, contra la resolució d'un recurs de reposició **no es pot tornar a interposar aquest recurs**. Resolta la reposició, queda oberta la via contenciosa administrativa i, si escau, el recurs extraordinari de revisió. El retard en la resolució no habilita una segona reposició: el silenci és desestimatori.
+    referencia: |-
+      Art. 124.3 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-029
+    tipus: teorica
+    dificultat: baixa
+    font: nova
+    subtema: |-
+      Revisió d'actes nuls: termini
+    enunciat: |-
+      Dins de quin termini pot l'Administració iniciar la revisió d'ofici d'un acte nul de ple dret?
+    opcions:
+      - |-
+        En qualsevol moment, amb els límits de l'art. 110 de la Llei 39/2015.
+      - |-
+        Dins dels quatre anys següents a la data en què es va dictar l'acte.
+      - |-
+        Dins del mes següent a la notificació de l'acte a les persones interessades.
+      - |-
+        Dins del termini de prescripció de l'acció de responsabilitat patrimonial.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 106.1 Llei 39/2015**, les administracions poden declarar d'ofici la nul·litat dels actes que hagin posat fi a la via administrativa o que no s'hagin recorregut en termini **en qualsevol moment**, amb el dictamen previ i favorable de l'òrgan consultiu. L'únic límit és el de l'**art. 110** (equitat, bona fe, dret dels particulars o les lleis). Els quatre anys corresponen a la declaració de lesivitat dels actes anul·lables.
+    referencia: |-
+      Arts. 106 i 110 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-030
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Actes de tràmit qualificats
+    enunciat: |-
+      Quin d'aquests actes de tràmit es pot recórrer de manera autònoma en via administrativa (art. 112.1 Llei 39/2015)?
+    opcions:
+      - |-
+        L'acord que obre un període de prova de quinze dies en el procediment.
+      - |-
+        L'acord que determina la impossibilitat de continuar el procediment.
+      - |-
+        La petició d'un informe facultatiu a un altre òrgan de l'Administració.
+      - |-
+        La notificació a l'interessat de l'obertura del tràmit d'audiència.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 112.1 Llei 39/2015**, són recurribles les resolucions i els **actes de tràmit qualificats**: els que decideixen directament o indirectament el fons de l'assumpte, **determinen la impossibilitat de continuar el procediment**, produeixen indefensió o perjudici irreparable a drets i interessos legítims. L'oposició als altres actes de tràmit, com obrir la prova, demanar un informe o obrir l'audiència, es pot al·legar perquè es tingui en compte en la resolució que posi fi al procediment.
+    referencia: |-
+      Art. 112.1 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-031
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Motius del recurs
+    enunciat: |-
+      Pot al·legar un vici d'anul·labilitat en el seu recurs la persona que l'ha causat?
+    opcions:
+      - |-
+        Sí, perquè qualsevol interessat pot al·legar qualsevol causa d'anul·labilitat.
+      - |-
+        Sí, però només si ho fa en el primer recurs que interposa contra l'acte.
+      - |-
+        No, els vicis i defectes d'anul·labilitat no els pot al·legar qui els ha causat.
+      - |-
+        No, perquè els vicis d'anul·labilitat només es poden apreciar d'ofici.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 115.3 Llei 39/2015**, els vicis i defectes que facin anul·lable un acte **no poden ser al·legats per qui els hagi causat**. És una aplicació del principi que ningú no es pot beneficiar del seu propi comportament irregular. Els recursos es poden fonamentar en qualsevol causa de nul·litat o anul·labilitat (arts. 47 i 48), però amb aquest límit.
+    referencia: |-
+      Art. 115.3 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-032
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Recurs d'alçada: interposició davant l'autor
+    enunciat: |-
+      Un recurs d'alçada es presenta davant l'òrgan que va dictar l'acte. Què ha de fer aquest òrgan?
+    opcions:
+      - |-
+        Inadmetre'l, perquè s'havia d'interposar davant el superior jeràrquic.
+      - |-
+        Resoldre'l ell mateix, si no hi ha altres interessats en el procediment.
+      - |-
+        Retornar-lo a l'interessat perquè el presenti davant l'òrgan competent.
+      - |-
+        Remetre'l al superior en deu dies, amb un informe i còpia de l'expedient.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 121.2 Llei 39/2015**, el recurs d'alçada es pot interposar davant l'òrgan que va dictar l'acte o davant el competent per resoldre'l. Si s'interposa davant l'autor, aquest l'ha de **remetre al competent en el termini de deu dies**, amb el seu **informe** i una **còpia completa i ordenada de l'expedient**. No es pot inadmetre ni retornar per aquest motiu.
+    referencia: |-
+      Art. 121.2 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-033
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Tramitació: altres interessats
+    enunciat: |-
+      En la tramitació d'un recurs, què s'ha de fer si hi ha altres persones interessades a més del recurrent?
+    opcions:
+      - |-
+        Donar-los trasllat del recurs perquè al·leguin en un termini de deu a quinze dies.
+      - |-
+        Suspendre el recurs fins que totes hi presentin un escrit d'adhesió formal.
+      - |-
+        Notificar-los només la resolució final, sense cap tràmit previ d'al·legacions.
+      - |-
+        Donar-los trasllat perquè al·leguin en cinc dies hàbils, improrrogables.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 118.2 Llei 39/2015**, si hi ha altres interessats, se'ls ha de **donar trasllat del recurs** perquè en un termini **no inferior a deu dies ni superior a quinze** hi al·leguin el que considerin procedent. El mateix termini s'aplica a l'audiència quan s'han de tenir en compte fets o documents nous que no consten a l'expedient (art. 118.1).
+    referencia: |-
+      Art. 118 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-034
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Resolució: vici de forma
+    enunciat: |-
+      En resoldre un recurs, l'òrgan aprecia un vici de forma que impedeix pronunciar-se sobre el fons. Què ha de fer?
+    opcions:
+      - |-
+        Estimar el recurs i anul·lar definitivament l'acte, sense cap altra actuació.
+      - |-
+        Ordenar la retroacció de les actuacions al moment en què es va cometre el vici.
+      - |-
+        Desestimar el recurs, perquè els vicis de forma no afecten la validesa de l'acte.
+      - |-
+        Remetre l'expedient a la jurisdicció contenciosa perquè decideixi sobre el vici.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 119.2 Llei 39/2015**, quan hi ha un **vici de forma** i no es considera procedent resoldre sobre el fons, s'ha d'ordenar la **retroacció de l'expedient al moment en què es va cometre el vici**, sens perjudici que es pugui acordar la convalidació d'actuacions (art. 52). L'òrgan administratiu no remet la qüestió al jutge, i el vici de forma pot causar anul·labilitat si priva l'acte dels requisits indispensables o produeix indefensió.
+    referencia: |-
+      Art. 119.2 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-035
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Suspensió en la revisió d'ofici
+    enunciat: |-
+      Iniciat un procediment de revisió d'ofici, pot l'òrgan competent suspendre l'execució de l'acte?
+    opcions:
+      - |-
+        No, perquè la suspensió només es pot acordar en via de recurs administratiu.
+      - |-
+        Sí, però només si ho sol·licita l'interessat i presta una garantia suficient.
+      - |-
+        Sí, si l'execució pot causar perjudicis d'impossible o difícil reparació.
+      - |-
+        No, fins que la Comissió Jurídica Assessora n'hagi emès el dictamen favorable.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 108 Llei 39/2015**, iniciat el procediment de revisió d'ofici (arts. 106 i 107), l'òrgan competent per declarar la nul·litat o la lesivitat pot **suspendre l'execució de l'acte** quan pugui causar **perjudicis d'impossible o difícil reparació**. Ho pot fer d'ofici, sense esperar el dictamen, i no és una facultat exclusiva de la via de recurs.
+    referencia: |-
+      Art. 108 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-036
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Revocació: límits
+    enunciat: |-
+      L'Administració vol revocar una sanció imposada a una persona, però manté sancions idèntiques a altres persones en circumstàncies equivalents. Quin límit de la revocació (art. 109.1 Llei 39/2015) ho impediria?
+    opcions:
+      - |-
+        El termini de quatre anys des que es va dictar la sanció.
+      - |-
+        La necessitat d'un dictamen previ de la Comissió Jurídica Assessora.
+      - |-
+        La prohibició de revocar actes que han posat fi a la via administrativa.
+      - |-
+        El principi d'igualtat, que la revocació no pot contradir.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 109.1 Llei 39/2015**, l'Administració pot revocar els seus actes de gravamen o desfavorables mentre no hagi transcorregut el termini de prescripció, sempre que la revocació **no constitueixi una dispensa o exempció** no permesa per les lleis ni sigui contrària al **principi d'igualtat**, a l'interès públic o a l'ordenament jurídic. Revocar una sola sanció mantenint les idèntiques d'altres persones vulneraria la igualtat. No hi ha un termini de quatre anys ni cal dictamen.
+    referencia: |-
+      Art. 109.1 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-037
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Revisió d'actes nuls: inadmissió
+    enunciat: |-
+      Quan pot l'òrgan competent inadmetre, sense demanar dictamen, una sol·licitud de revisió d'ofici d'un acte nul?
+    opcions:
+      - |-
+        Si no es basa en cap causa de nul·litat de l'art. 47.1 o manca manifestament de fonament.
+      - |-
+        Si l'acte té més de quatre anys d'antiguitat, perquè ha prescrit la revisió.
+      - |-
+        Si l'interessat no ha interposat abans el recurs d'alçada contra l'acte.
+      - |-
+        Si el procediment s'ha iniciat d'ofici, perquè llavors el dictamen és facultatiu.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 106.3 Llei 39/2015**, l'òrgan competent pot acordar motivadament la **inadmissió** de les sol·licituds de revisió formulades pels interessats, **sense necessitat de demanar dictamen** de l'òrgan consultiu, quan **no es basin en cap de les causes de nul·litat de l'art. 47.1**, quan **manquin manifestament de fonament** o quan s'hagin desestimat en el fons altres sol·licituds substancialment iguals. La revisió de nuls no té termini i no exigeix haver recorregut abans.
+    referencia: |-
+      Art. 106.3 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-038
+    tipus: teorica
+    dificultat: mitjana
+    font: nova
+    subtema: |-
+      Declaració de lesivitat: recursos
+    enunciat: |-
+      Es pot interposar recurs contra la declaració de lesivitat d'un acte?
+    opcions:
+      - |-
+        Sí, recurs d'alçada davant el superior de l'òrgan que l'ha declarada.
+      - |-
+        No, tot i que es pot notificar als interessats a efectes informatius.
+      - |-
+        Sí, recurs de reposició en el termini d'un mes des de la notificació.
+      - |-
+        Només el recurs extraordinari de revisió, per les causes taxades.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 107.3 Llei 39/2015**, la declaració de lesivitat **no és susceptible de recurs**, tot i que es pot notificar als interessats a efectes merament informatius. La lesivitat no anul·la l'acte: és el **pressupòsit** perquè l'Administració l'impugni davant la jurisdicció contenciosa, que és qui l'anul·la, si escau, i on l'interessat es pot defensar.
+    referencia: |-
+      Art. 107 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-039
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Documents no aportats en el procediment
+    enunciat: |-
+      En un recurs d'alçada, la persona recurrent aporta un document que podia haver presentat en el tràmit d'al·legacions del procediment, però no ho va fer. Com l'ha de tractar l'òrgan que resol (art. 118.1 Llei 39/2015)?
+    opcions:
+      - |-
+        L'ha de valorar sempre, si és rellevant per resoldre el fons de la qüestió.
+      - |-
+        Ha d'obrir un tràmit d'audiència de deu a quinze dies per als altres interessats.
+      - |-
+        No l'ha de tenir en compte en la resolució del recurs.
+      - |-
+        Ha d'inadmetre el recurs, perquè s'hi aporten documents fora de termini.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 118.1 Llei 39/2015**, quan s'hagin de tenir en compte **fets o documents nous** que no consten a l'expedient, s'han de posar de manifest als interessats perquè hi al·leguin en un termini de deu a quinze dies; els informes i les propostes no tenen aquest caràcter. A més, **no es tenen en compte en la resolució dels recursos els fets, documents o al·legacions del recurrent que, havent-los pogut aportar en el tràmit d'al·legacions, no ho va fer**. Això no comporta la inadmissió del recurs, que s'ha de resoldre amb la resta d'elements.
+    referencia: |-
+      Art. 118.1 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-040
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Recurs extraordinari de revisió: error de fet
+    enunciat: |-
+      Una resolució ferma conté un error de fet que resulta dels mateixos documents incorporats a l'expedient. En quin termini es pot interposar el recurs extraordinari de revisió?
+    opcions:
+      - |-
+        Tres mesos des que la persona interessada coneix l'error.
+      - |-
+        Un any des que la resolució va esdevenir ferma.
+      - |-
+        Tres mesos des de la notificació de la resolució.
+      - |-
+        Quatre anys des de la notificació de la resolució.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 125.2 Llei 39/2015**, quan el recurs extraordinari de revisió es fonamenta en la causa a) de l'art. 125.1 (**error de fet que resulti dels propis documents incorporats a l'expedient**), s'ha d'interposar dins dels **quatre anys** següents a la data de **notificació** de la resolució impugnada. En les altres causes (documents essencials apareguts després, documents o testimonis declarats falsos i conductes punibles declarades per sentència), el termini és de tres mesos des del coneixement dels documents o des de la fermesa de la sentència.
+    referencia: |-
+      Art. 125 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-041
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Revisió d'ofici: competència a la Generalitat
+    enunciat: |-
+      A l'Administració de la Generalitat, qui resol la revisió d'ofici d'un acte nul dictat per un director general (art. 71 Llei 26/2010)?
+    opcions:
+      - |-
+        El conseller competent per raó de la matèria.
+      - |-
+        El mateix director general que va dictar l'acte.
+      - |-
+        El secretari general del departament d'adscripció.
+      - |-
+        El Govern, amb el dictamen previ de la Comissió Jurídica Assessora.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 71 Llei 26/2010**, la revisió d'ofici la inicia l'òrgan que ha dictat l'acte. La **resol el mateix òrgan** si l'acte prové del president, del Govern o d'un conseller; si prové d'**altres òrgans**, inclosos els òrgans de govern dels organismes dependents, la resol el **conseller competent per raó de la matèria**. En tots els casos cal el dictamen previ i favorable de la Comissió Jurídica Assessora, però no la resol el Govern.
+    referencia: |-
+      Art. 71 Llei 26/2010.
+    revisio: revisada
+
+  - id: G20-042
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Actes que posen fi a la via a la Generalitat
+    enunciat: |-
+      A l'Administració de la Generalitat, quin d'aquests actes posa fi a la via administrativa, segons l'art. 75 de la Llei 26/2010?
+    opcions:
+      - |-
+        La resolució d'un director general sobre una subvenció a una entitat.
+      - |-
+        La resolució d'un director general en matèria de personal.
+      - |-
+        La resolució d'un cap de servei que denega una llicència d'activitat.
+      - |-
+        L'acte d'un subdirector general que imposa una sanció lleu.
+    correcta: B
+    explicacio: |-
+      L'**art. 75 Llei 26/2010** afegeix a l'art. 114 Llei 39/2015 diversos actes que posen fi a la via administrativa a la Generalitat. Per raó de l'òrgan, hi figuren els del president, del Govern i dels consellers; els dels **secretaris generals, directors generals i òrgans directius dels organismes dependents en matèria de personal**; els dels òrgans que actuen per delegació d'un òrgan que posa fi a la via, i els dels òrgans sense superior jeràrquic. Fora de la matèria de personal, els actes dels directors generals i dels òrgans inferiors es recorren en alçada.
+    referencia: |-
+      Art. 75 Llei 26/2010; art. 114 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-043
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Recurs d'alçada impropi
+    enunciat: |-
+      A efectes de recurs, quin és el superior dels òrgans de govern d'un organisme autònom dependent de la Generalitat, llevat que una llei disposi el contrari?
+    opcions:
+      - |-
+        El Govern de la Generalitat, en tots els casos.
+      - |-
+        El president de l'organisme, com a òrgan unipersonal.
+      - |-
+        El conseller del departament al qual està adscrit l'organisme.
+      - |-
+        Cap, perquè els seus actes posen fi sempre a la via administrativa.
+    correcta: C
+    explicacio: |-
+      Segons l'**art. 75.3 Llei 26/2010**, a efectes de recurs, els òrgans de govern dels **organismes dependents** de la Generalitat tenen com a superior el **conseller del departament d'adscripció**, llevat que una llei disposi el contrari. És l'anomenat **recurs d'alçada impropi**, perquè es basa en una relació de **tutela** i no de jerarquia.
+    referencia: |-
+      Art. 75.3 Llei 26/2010.
+    revisio: revisada
+
+  - id: G20-044
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Límits de la revisió
+    enunciat: |-
+      Quan no es poden exercir les facultats de revisió d'ofici, segons l'art. 110 de la Llei 39/2015?
+    opcions:
+      - |-
+        Quan l'acte ha estat confirmat per una resolució d'un recurs d'alçada.
+      - |-
+        Quan han passat més de quatre anys des que es va notificar l'acte nul.
+      - |-
+        Quan l'interessat s'hi oposa expressament en el tràmit d'audiència.
+      - |-
+        Quan exercir-les sigui contrari a l'equitat, a la bona fe o a les lleis.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 110 Llei 39/2015**, les facultats de revisió **no es poden exercir** quan, per prescripció d'accions, pel temps transcorregut o per altres circumstàncies, el seu exercici sigui **contrari a l'equitat, a la bona fe, al dret dels particulars o a les lleis**. Aquest límit afecta la revisió d'actes nuls, la lesivitat i la revocació. No hi ha un termini fix de quatre anys per als actes nuls, i ni l'oposició de l'interessat ni la confirmació en alçada impedeixen la revisió.
+    referencia: |-
+      Art. 110 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-045
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Recursos contra els òrgans de selecció
+    enunciat: |-
+      Quin recurs es pot interposar contra un acte d'un tribunal qualificador d'un procés selectiu, i davant de qui?
+    opcions:
+      - |-
+        Alçada, davant l'òrgan d'adscripció o, si no n'hi ha, el que n'ha nomenat el president.
+      - |-
+        Reposició, davant el mateix tribunal, perquè actua amb autonomia funcional.
+      - |-
+        Cap recurs administratiu: només es pot impugnar davant el jutjat contenciós administratiu.
+      - |-
+        Alçada, davant el Govern, perquè els tribunals no tenen superior jeràrquic.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 121.1 Llei 39/2015**, a efectes del recurs d'alçada, els **tribunals i òrgans de selecció del personal** i els altres òrgans que actuen amb autonomia funcional es consideren dependents de l'**òrgan al qual estan adscrits** o, si no n'hi ha, del que n'hagi **nomenat el president**. Per tant, contra els actes d'un tribunal qualificador que no posen fi a la via es pot interposar recurs d'alçada.
+    referencia: |-
+      Art. 121.1 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-046
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Recurs especial en matèria de contractació
+    enunciat: |-
+      En l'àmbit de la Generalitat, davant de quin òrgan i en quin termini s'interposa el recurs especial en matèria de contractació?
+    opcions:
+      - |-
+        Davant la Junta Consultiva de Contractació Administrativa, en un mes.
+      - |-
+        Davant el Tribunal Català de Contractes del Sector Públic, en quinze dies hàbils.
+      - |-
+        Davant l'òrgan de contractació, en deu dies naturals des de l'adjudicació.
+      - |-
+        Davant la Comissió Jurídica Assessora, en dos mesos des de la publicació.
+    correcta: B
+    explicacio: |-
+      El **recurs especial en matèria de contractació** és **potestatiu** i, en l'àmbit de la Generalitat, s'interposa davant el **Tribunal Català de Contractes del Sector Públic** en el termini de **quinze dies hàbils** (arts. 44 a 60 Llei 9/2017). La Junta Consultiva és un òrgan d'assessorament, i la CJA emet dictàmens en altres procediments.
+    referencia: |-
+      Arts. 44 a 60 Llei 9/2017.
+    revisio: revisada
+
+  - id: G20-047
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Tributs locals
+    enunciat: |-
+      Una persona vol impugnar la liquidació d'un tribut local. Quin recurs ha d'interposar abans d'anar al contenciós administratiu?
+    opcions:
+      - |-
+        El recurs d'alçada davant el ple de l'ajuntament, en un mes.
+      - |-
+        La reclamació davant la Junta de Tributs de Catalunya.
+      - |-
+        El recurs de reposició, que en aquest cas és preceptiu.
+      - |-
+        Cap: pot anar directament al contenciós en dos mesos.
+    correcta: C
+    explicacio: |-
+      En els **tributs locals**, el **recurs de reposició és preceptiu** abans d'interposar el recurs contenciós administratiu (**art. 14.2 TRLRHL**), a diferència del règim general, en què la reposició és potestativa. La Junta de Tributs de Catalunya coneix de les reclamacions economicoadministratives sobre els tributs propis de la Generalitat.
+    referencia: |-
+      Art. 14.2 RDL 2/2004 (TRLRHL).
+    revisio: revisada
+
+  - id: G20-048
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Substitució del recurs d'alçada
+    enunciat: |-
+      Amb quins requisits es pot substituir el recurs d'alçada per altres procediments d'impugnació (art. 112.2 Llei 39/2015)?
+    opcions:
+      - |-
+        Per decret del Govern, en qualsevol matèria, davant d'òrgans unipersonals.
+      - |-
+        Per ordre del conseller, si el procediment és més ràpid que l'alçada.
+      - |-
+        Per acord de les parts, sempre que el recurrent hi renunciï per escrit.
+      - |-
+        Per llei, quan ho justifiqui la matèria, davant òrgans no sotmesos a jerarquia.
+    correcta: D
+    explicacio: |-
+      Segons l'**art. 112.2 Llei 39/2015**, les **lleis** poden substituir el recurs d'alçada, en supòsits o àmbits sectorials determinats i quan l'**especificitat de la matèria** ho justifiqui, per procediments d'impugnació, reclamació, conciliació, mediació o arbitratge davant **òrgans col·legiats o comissions específiques no sotmesos a instruccions jeràrquiques**. El recurs de reposició també es pot substituir, però respectant-ne el caràcter potestatiu. A Catalunya, l'art. 79 Llei 26/2010 en regula el règim.
+    referencia: |-
+      Art. 112.2 Llei 39/2015; art. 79 Llei 26/2010.
+    revisio: revisada
+
+  - id: G20-049
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Recurs fundat en la nul·litat d'una disposició
+    enunciat: |-
+      Un recurs contra un acte administratiu es fonamenta únicament en la nul·litat de la disposició general en què es basa. Davant de quin òrgan es pot interposar?
+    opcions:
+      - |-
+        Davant l'òrgan que va dictar la disposició general.
+      - |-
+        Davant l'òrgan que va dictar l'acte, sense cap altra opció.
+      - |-
+        Davant la Comissió Jurídica Assessora, que ha de dictaminar.
+      - |-
+        Davant el Consell de Garanties Estatutàries de Catalunya.
+    correcta: A
+    explicacio: |-
+      Segons l'**art. 112.3 Llei 39/2015**, contra les disposicions generals no es pot interposar recurs en via administrativa, però els recursos contra un **acte administratiu** que es fonamentin **únicament en la nul·litat d'una disposició general** es poden interposar directament davant l'**òrgan que va dictar la disposició**. La CJA dictamina, no resol recursos, i el Consell de Garanties Estatutàries fa el control de normes amb rang de llei.
+    referencia: |-
+      Art. 112.3 Llei 39/2015.
+    revisio: revisada
+
+  - id: G20-050
+    tipus: teorica
+    dificultat: alta
+    font: nova
+    subtema: |-
+      Pluralitat de recursos i via judicial
+    enunciat: |-
+      S'han interposat molts recursos administratius contra un mateix acte, i un dels recurrents ja ha acudit a la via judicial contra la resolució d'un d'ells. Què pot fer l'òrgan que ha de resoldre la resta (art. 120 Llei 39/2015)?
+    opcions:
+      - |-
+        Inadmetre els recursos pendents per litispendència amb el procés judicial.
+      - |-
+        Suspendre el termini per resoldre els altres fins que hi hagi pronunciament judicial.
+      - |-
+        Remetre tots els recursos al jutjat perquè els acumuli al procés en curs.
+      - |-
+        Resoldre'ls tots en el sentit que proposi el recurrent que ha anat al contenciós.
+    correcta: B
+    explicacio: |-
+      Segons l'**art. 120 Llei 39/2015**, quan s'hagin de resoldre **una pluralitat de recursos administratius** que tinguin origen en un **mateix acte** i s'hagi interposat un recurs judicial contra una resolució administrativa o contra l'acte, l'òrgan administratiu pot acordar la **suspensió del termini per resoldre** fins que recaigui pronunciament judicial. L'acord s'ha de notificar als interessats, que el poden recórrer. Un cop dictada la sentència, es comunica als interessats i l'òrgan pot resoldre sense cap tràmit addicional, llevat de l'audiència quan escaigui.
+    referencia: |-
+      Art. 120 Llei 39/2015.
+    revisio: revisada
